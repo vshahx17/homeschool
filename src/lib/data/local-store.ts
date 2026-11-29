@@ -1,0 +1,139 @@
+import type { Child, ChildInput } from "@/lib/types";
+import type { FamilyStore, FeedbackInput } from "./store";
+import { PinLockedError } from "./store";
+
+const KEY = "lq:local-family:v1";
+
+type LocalState = {
+  family: { id: string; name: string } | null;
+  pinHash: string | null;
+  pinSalt: string | null;
+  failedAttempts: number;
+  lockedUntil: number | null;
+  children: Child[];
+  feedback?: (FeedbackInput & { at: string })[];
+};
+
+const empty: LocalState = {
+  family: null,
+  pinHash: null,
+  pinSalt: null,
+  failedAttempts: 0,
+  lockedUntil: null,
+  children: [],
+};
+
+function read(): LocalState {
+  try {
+    const raw = window.localStorage.getItem(KEY);
+    return raw ? { ...empty, ...(JSON.parse(raw) as LocalState) } : { ...empty };
+  } catch {
+    return { ...empty };
+  }
+}
+
+function write(state: LocalState) {
+  try {
+    window.localStorage.setItem(KEY, JSON.stringify(state));
+  } catch {
+    /* storage full or blocked: the session still works in memory */
+  }
+}
+
+function uuid() {
+  return typeof crypto !== "undefined" && "randomUUID" in crypto
+    ? crypto.randomUUID()
+    : `id-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+}
+
+async function hashPin(pin: string, salt: string): Promise<string> {
+  const data = new TextEncoder().encode(`${salt}:${pin}`);
+  if (typeof crypto !== "undefined" && crypto.subtle) {
+    const buf = await crypto.subtle.digest("SHA-256", data);
+    return Array.from(new Uint8Array(buf))
+      .map((b) => b.toString(16).padStart(2, "0"))
+      .join("");
+  }
+  // Non-secure context fallback (e.g. LAN IP over http). Local mode only.
+  let h = 0;
+  for (const b of data) h = (Math.imul(31, h) + b) | 0;
+  return `weak-${h}`;
+}
+
+export function isValidPin(pin: string) {
+  return /^[0-9]{4,8}$/.test(pin);
+}
+
+export class LocalStore implements FamilyStore {
+  readonly kind = "local" as const;
+
+  async getFamily() {
+    return read().family;
+  }
+
+  async createFamily(name: string, pin: string) {
+    if (!isValidPin(pin)) throw new Error("PIN must be 4–8 digits");
+    const salt = uuid();
+    const state = read();
+    state.family = { id: uuid(), name };
+    state.pinSalt = salt;
+    state.pinHash = await hashPin(pin, salt);
+    write(state);
+  }
+
+  async listChildren() {
+    return read().children;
+  }
+
+  async saveChild(input: ChildInput) {
+    const state = read();
+    const existing = input.id ? state.children.find((c) => c.id === input.id) : undefined;
+    const child: Child = {
+      id: existing?.id ?? uuid(),
+      xp_points: existing?.xp_points ?? 0,
+      name: input.name.trim(),
+      age: input.age,
+      grade_level: input.grade_level,
+      avatar_config: input.avatar_config,
+    };
+    state.children = existing
+      ? state.children.map((c) => (c.id === child.id ? child : c))
+      : [...state.children, child];
+    write(state);
+    return child;
+  }
+
+  async removeChild(id: string) {
+    const state = read();
+    state.children = state.children.filter((c) => c.id !== id);
+    write(state);
+  }
+
+  async verifyPin(pin: string) {
+    const state = read();
+    if (state.lockedUntil && state.lockedUntil > Date.now()) {
+      throw new PinLockedError("Too many attempts. Try again in a few minutes.");
+    }
+    if (!state.pinHash || !state.pinSalt) return false;
+    const ok = (await hashPin(pin, state.pinSalt)) === state.pinHash;
+    state.failedAttempts = ok ? 0 : state.failedAttempts + 1;
+    state.lockedUntil = !ok && state.failedAttempts >= 5 ? Date.now() + 5 * 60_000 : null;
+    write(state);
+    return ok;
+  }
+
+  async changePin(currentPin: string, newPin: string) {
+    if (!isValidPin(newPin)) throw new Error("PIN must be 4–8 digits");
+    if (!(await this.verifyPin(currentPin))) throw new Error("Current PIN is incorrect");
+    const state = read();
+    state.pinSalt = uuid();
+    state.pinHash = await hashPin(newPin, state.pinSalt);
+    write(state);
+  }
+
+  async recordFeedback(input: FeedbackInput) {
+    const state = read();
+    state.feedback = [...(state.feedback ?? []), { ...input, at: new Date().toISOString() }].slice(-500);
+    write(state);
+  }
+}
