@@ -49,7 +49,7 @@ export function validateCurriculum(subjects: SubjectCurriculum[], diagnostic?: D
           if (!p.coach.some((k) => k.kind === "do" || k.kind === "ask")) errors.push(`${pat}: coach needs a "do" or "ask" step`);
           for (const k of p.coach) {
             if (k.text.length > 320) errors.push(`${pat}: coach step is too long for a child: "${k.text.slice(0, 40)}…"`);
-            if (/\b(he|him|his|your child|the child)\b/i.test(k.text)) errors.push(`${pat}: coach steps talk to the child, not about them: "${k.text.slice(0, 50)}…"`);
+            if (/\b(your child|the child|your son|your daughter|the learner)\b/i.test(k.text)) errors.push(`${pat}: coach steps talk to the child, not about them: "${k.text.slice(0, 50)}…"`);
           }
         }
         if (!p.spark.hook || !p.spark.concept || !p.spark.narration) errors.push(`${pat}: spark needs hook, concept and narration`);

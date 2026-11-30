@@ -5,7 +5,7 @@
   "approach": "Year 2 of the path (advanced Grade 3–4 scope). Grammar as the architecture of thought (clauses and sentence types in the MCT spirit), stories read for how they work, word roots as keys to thousands of words, and writing that moves from the paragraph to the essay and the speech. Everything is read aloud and talked through.",
   "chapters": [
     {
-      "slug": "ela-9-clauses",
+      "slug": "ela-14-clauses",
       "title": "Clauses & Sentence Types",
       "summary": "What Makes a Clause. Compound Sentences with FANBOYS. Complex Sentences.",
       "big_idea": "A clause is a subject plus a predicate. Joining clauses in different ways makes simple, compound and complex sentences.",
@@ -34,7 +34,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-9-1-what-makes-clause",
+          "slug": "ela-14-1-what-makes-clause",
           "title": "What Makes a Clause",
           "difficulty": 2,
           "is_core": true,
@@ -124,7 +124,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-9-2-compound-sentences-fanboys",
+          "slug": "ela-14-2-compound-sentences-fanboys",
           "title": "Compound Sentences with FANBOYS",
           "difficulty": 2,
           "is_core": true,
@@ -137,7 +137,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-9-1-what-makes-clause"
+            "ela-14-1-what-makes-clause"
           ],
           "spark": {
             "hook": "Seven little words can glue two whole sentences together. Their initials spell a silly word, FANBOYS.",
@@ -207,7 +207,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-9-3-complex-sentences",
+          "slug": "ela-14-3-complex-sentences",
           "title": "Complex Sentences",
           "difficulty": 3,
           "is_core": true,
@@ -220,7 +220,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-9-2-compound-sentences-fanboys"
+            "ela-14-2-compound-sentences-fanboys"
           ],
           "spark": {
             "hook": "\"Because the bridge collapsed, the knights swam the moat.\" One clause is the boss, and one is the helper explaining why.",
@@ -289,7 +289,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-9-osce-sentence-architect",
+          "slug": "ela-14-osce-sentence-architect",
           "title": "The Sentence Architect",
           "minutes": 10,
           "xp": 25,
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "slug": "ela-10-story-elements",
+      "slug": "ela-15-story-elements",
       "title": "How Stories Work",
       "summary": "The Story Mountain. Character Change. Finding the Theme.",
       "big_idea": "Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.",
@@ -373,7 +373,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-10-1-story-mountain",
+          "slug": "ela-15-1-story-mountain",
           "title": "The Story Mountain",
           "difficulty": 2,
           "is_core": true,
@@ -461,7 +461,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-10-2-character-change",
+          "slug": "ela-15-2-character-change",
           "title": "Character Change",
           "difficulty": 3,
           "is_core": true,
@@ -474,7 +474,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-10-1-story-mountain"
+            "ela-15-1-story-mountain"
           ],
           "spark": {
             "hook": "At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?",
@@ -541,7 +541,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-10-3-finding-theme",
+          "slug": "ela-15-3-finding-theme",
           "title": "Finding the Theme",
           "difficulty": 3,
           "is_core": true,
@@ -554,7 +554,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-10-2-character-change"
+            "ela-15-2-character-change"
           ],
           "spark": {
             "hook": "The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?",
@@ -623,7 +623,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-10-osce-story-doctor",
+          "slug": "ela-15-osce-story-doctor",
           "title": "The Story Doctor",
           "minutes": 10,
           "xp": 25,
@@ -674,7 +674,7 @@
       ]
     },
     {
-      "slug": "ela-11-roots-two",
+      "slug": "ela-16-roots-two",
       "title": "Roots of Science & Number",
       "summary": "Number Roots. Measurement & Science Roots. Suffixes That Change Jobs.",
       "big_idea": "Greek and Latin roots for numbers, measurement and science unlock words in every subject.",
@@ -703,7 +703,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-11-1-number-roots",
+          "slug": "ela-16-1-number-roots",
           "title": "Number Roots",
           "difficulty": 2,
           "is_core": true,
@@ -781,7 +781,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-11-2-measurement-science-roots",
+          "slug": "ela-16-2-measurement-science-roots",
           "title": "Measurement & Science Roots",
           "difficulty": 3,
           "is_core": true,
@@ -794,7 +794,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-11-1-number-roots"
+            "ela-16-1-number-roots"
           ],
           "spark": {
             "hook": "Thermometer, speedometer, pedometer. What does every -meter do?",
@@ -864,7 +864,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-11-3-suffixes-that-change-jobs",
+          "slug": "ela-16-3-suffixes-that-change-jobs",
           "title": "Suffixes That Change Jobs",
           "difficulty": 3,
           "is_core": true,
@@ -877,7 +877,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-11-2-measurement-science-roots"
+            "ela-16-2-measurement-science-roots"
           ],
           "spark": {
             "hook": "Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!",
@@ -965,7 +965,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-11-osce-word-inventor",
+          "slug": "ela-16-osce-word-inventor",
           "title": "The Word Inventor",
           "minutes": 10,
           "xp": 25,
@@ -1015,7 +1015,7 @@
       ]
     },
     {
-      "slug": "ela-12-world-tales",
+      "slug": "ela-17-world-tales",
       "title": "Myths, Fables & Folktales",
       "summary": "Why Stories — Myths That Explain. Tricksters Around the World. Same Tale, Different Cultures.",
       "big_idea": "Cultures tell stories to explain the world and teach lessons. Comparing versions shows what people everywhere share.",
@@ -1044,7 +1044,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-12-1-why-stories-myths-that",
+          "slug": "ela-17-1-why-stories-myths-that",
           "title": "Why Stories — Myths That Explain",
           "difficulty": 2,
           "is_core": true,
@@ -1125,7 +1125,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-12-2-tricksters-around-world",
+          "slug": "ela-17-2-tricksters-around-world",
           "title": "Tricksters Around the World",
           "difficulty": 3,
           "is_core": true,
@@ -1141,7 +1141,7 @@
             "animals"
           ],
           "prerequisites": [
-            "ela-12-1-why-stories-myths-that"
+            "ela-17-1-why-stories-myths-that"
           ],
           "spark": {
             "hook": "Anansi the spider, Coyote, Br'er Rabbit and the Monkey King are all tricksters. Why does every culture love a clever troublemaker?",
@@ -1208,7 +1208,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-12-3-same-tale-different-cultures",
+          "slug": "ela-17-3-same-tale-different-cultures",
           "title": "Same Tale, Different Cultures",
           "difficulty": 3,
           "is_core": true,
@@ -1221,7 +1221,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-12-2-tricksters-around-world"
+            "ela-17-2-tricksters-around-world"
           ],
           "spark": {
             "hook": "There are hundreds of Cinderella stories — from China (Yeh-Shen), Egypt (Rhodopis) and Native America (the Rough-Face Girl). What changes and what stays?",
@@ -1290,7 +1290,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-12-osce-folktale-festival-storyteller",
+          "slug": "ela-17-osce-folktale-festival-storyteller",
           "title": "The Folktale Festival Storyteller",
           "minutes": 10,
           "xp": 25,
@@ -1340,7 +1340,7 @@
       ]
     },
     {
-      "slug": "ela-13-poetry-forms",
+      "slug": "ela-18-poetry-forms",
       "title": "Poetry Forms & Dialogue",
       "summary": "Haiku & Syllables. Limericks & Rhyme Schemes. Punctuating Dialogue.",
       "big_idea": "Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.",
@@ -1369,7 +1369,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-13-1-haiku-syllables",
+          "slug": "ela-18-1-haiku-syllables",
           "title": "Haiku & Syllables",
           "difficulty": 2,
           "is_core": true,
@@ -1437,7 +1437,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-13-2-limericks-rhyme-schemes",
+          "slug": "ela-18-2-limericks-rhyme-schemes",
           "title": "Limericks & Rhyme Schemes",
           "difficulty": 3,
           "is_core": true,
@@ -1450,7 +1450,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-13-1-haiku-syllables"
+            "ela-18-1-haiku-syllables"
           ],
           "spark": {
             "hook": "There once was a cat from Peru... Limericks are poems built for giggles.",
@@ -1517,7 +1517,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-13-3-punctuating-dialogue",
+          "slug": "ela-18-3-punctuating-dialogue",
           "title": "Punctuating Dialogue",
           "difficulty": 3,
           "is_core": true,
@@ -1530,7 +1530,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-13-2-limericks-rhyme-schemes"
+            "ela-18-2-limericks-rhyme-schemes"
           ],
           "spark": {
             "hook": "\"Help\" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.",
@@ -1602,7 +1602,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-13-osce-poetry-slam",
+          "slug": "ela-18-osce-poetry-slam",
           "title": "The Poetry Slam",
           "minutes": 10,
           "xp": 25,
@@ -1653,7 +1653,7 @@
       ]
     },
     {
-      "slug": "ela-14-research",
+      "slug": "ela-19-research",
       "title": "Research & Informational Writing",
       "summary": "Asking a Research Question. Notes in Your Own Words. Building a Report with Sections.",
       "big_idea": "Researchers ask a question, gather facts from reliable sources, take notes in their own words, and organise them into sections.",
@@ -1686,7 +1686,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-14-1-asking-research-question",
+          "slug": "ela-19-1-asking-research-question",
           "title": "Asking a Research Question",
           "difficulty": 2,
           "is_core": true,
@@ -1767,7 +1767,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-14-2-notes-your-own-words",
+          "slug": "ela-19-2-notes-your-own-words",
           "title": "Notes in Your Own Words",
           "difficulty": 3,
           "is_core": true,
@@ -1780,7 +1780,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-14-1-asking-research-question"
+            "ela-19-1-asking-research-question"
           ],
           "spark": {
             "hook": "Copying a sentence from a book isn't taking notes. It's photocopying with a pencil.",
@@ -1850,7 +1850,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-14-3-building-report-sections",
+          "slug": "ela-19-3-building-report-sections",
           "title": "Building a Report with Sections",
           "difficulty": 3,
           "is_core": true,
@@ -1863,7 +1863,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-14-2-notes-your-own-words"
+            "ela-19-2-notes-your-own-words"
           ],
           "spark": {
             "hook": "A great report is like a museum — an entrance, rooms with signs, and an exit you remember.",
@@ -1933,7 +1933,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-14-osce-mini-museum-exhibit",
+          "slug": "ela-19-osce-mini-museum-exhibit",
           "title": "The Mini Museum Exhibit",
           "minutes": 10,
           "xp": 25,
@@ -1984,7 +1984,7 @@
       ]
     },
     {
-      "slug": "ela-15-opinion",
+      "slug": "ela-20-opinion",
       "title": "Opinion Writing & Speeches",
       "summary": "Claims, Reasons & Evidence. Answering the Other Side. Speaking to Persuade.",
       "big_idea": "A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.",
@@ -2013,7 +2013,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-15-1-claims-reasons-evidence",
+          "slug": "ela-20-1-claims-reasons-evidence",
           "title": "Claims, Reasons & Evidence",
           "difficulty": 3,
           "is_core": true,
@@ -2091,7 +2091,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-15-2-answering-other-side",
+          "slug": "ela-20-2-answering-other-side",
           "title": "Answering the Other Side",
           "difficulty": 4,
           "is_core": true,
@@ -2104,7 +2104,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-15-1-claims-reasons-evidence"
+            "ela-20-1-claims-reasons-evidence"
           ],
           "spark": {
             "hook": "The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.",
@@ -2171,7 +2171,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-15-3-speaking-persuade",
+          "slug": "ela-20-3-speaking-persuade",
           "title": "Speaking to Persuade",
           "difficulty": 3,
           "is_core": false,
@@ -2186,7 +2186,7 @@
             "performing"
           ],
           "prerequisites": [
-            "ela-15-2-answering-other-side"
+            "ela-20-2-answering-other-side"
           ],
           "spark": {
             "hook": "The same speech can bore people or fire them up. The difference is how it's delivered.",
@@ -2255,7 +2255,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-15-osce-kids-council-speech",
+          "slug": "ela-20-osce-kids-council-speech",
           "title": "The Kids' Council Speech",
           "minutes": 10,
           "xp": 25,

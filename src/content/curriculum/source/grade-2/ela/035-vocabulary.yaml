@@ -1,0 +1,112 @@
+t: Word Detectives: Vocabulary Tools
+id: vocabulary
+qtr: 2
+idea: Unknown words can be cracked with clues from the sentence, the word's parts and reference tools, and similar words carry different shades of meaning.
+std: ['CCSS: L.2.4a Use sentence-level context as a clue to meaning', 'CCSS: L.2.4d Use the meaning of individual words to predict compound words', 'CCSS: L.2.4e Use glossaries and dictionaries', 'CCSS: L.2.5a Identify real-life connections between words and their use', 'CCSS: L.2.5b Distinguish shades of meaning among closely related verbs and adjectives', 'CCSS: L.2.6 Use words and phrases acquired through conversations and reading', 'Cambridge Primary English: Stage 3 Vocabulary and language (Rv)', 'Singapore EL Syllabus: Primary 2 Vocabulary', 'Beck, McKeown & Kucan (approach): Tier 2 word instruction']
+sum: Crack new words with context clues, build compound words, pick the perfect word from a shade-of-meaning ladder, use opposites and same-meaning words, catch words with two meanings, and use a dictionary like a pro.
+p:
+- t: Context Clues
+  id: context-clues
+  d: 2
+  tags: [vocabulary, context_clues]
+  int: [detective, animals]
+  hook: '"The enormous elephant was so gigantic it barely fit through the gate." You may not know "gigantic", but the sentence is shouting clues!'
+  idea: "**Context clues** are hints in the words **around** a new word. Look for a **definition** ('a **glacier**, a huge river of ice'), a **synonym** ('enormous… gigantic'), an **opposite** ('not timid but **bold**'), or an **example**. Try a meaning, then **reread** the sentence: does it make sense?"
+  cpa: ["Cover a hard word in a book with a sticky note; guess it from the sentence, then peek.", "Underline the clue words with a coloured pencil.", "Guess → check → reread."]
+  k: ["Hard words leave clues in the sentence, like footprints for a detective!", "do: Read: 'The puppy was famished, so it gobbled up all its food in seconds.'", "ask: What do you think 'famished' means? Which words gave you the clue?", "Try your meaning in the sentence. Does 'very hungry' make sense? Then you cracked it!"]
+  tip: Model thinking aloud: 'I don't know this word, but the sentence says…'. That's the habit to build.
+  q:
+    - "? 'The puppy was famished, so it gobbled its food.' Famished means | sleepy | *very hungry | angry :: Gobbled is the clue."
+    - "? 'Unlike his timid sister, Leo was bold.' Bold means | shy | *brave | tall :: 'Unlike timid' is an opposite clue."
+    - "? 'A glacier, a huge river of ice, moved slowly.' What kind of clue? | *definition | opposite | picture :: The meaning is given right after."
+  r:
+    - "? 'The path was so narrow only one person could pass.' Narrow means | *thin | long | wide :: Only one could pass."
+- t: Compound Words
+  id: compound-words
+  d: 1
+  tags: [vocabulary, compound_words, morphology]
+  int: [nature, games]
+  hook: Sun + flower = sunflower. Butter + fly = butterfly? Wait, does a butterfly fly made of butter?
+  idea: "A **compound word** joins **two words** into one: **sun + flower = sunflower**, **rain + bow = rainbow**, **foot + ball = football**. Usually the meaning comes from the parts: a **toothbrush** is a brush for teeth. But some compounds are surprising (butterfly!), so check that the meaning makes sense."
+  cpa: ["Make word cards and snap pairs together into compound words.", "Draw a silly picture of a compound word taken literally (a butter-fly!).", "word + word = new word."]
+  k: ["Some words are two words glued together! Let's build some.", "do: Write sun, rain, foot, flower, bow, ball on cards. Match pairs to make new words.", "ask: What is a toothbrush? How do its two parts tell you?", "do: Draw a silly picture of 'butterfly' as if it were made of butter. Words don't always mean their parts!"]
+  tip: The silly-literal pictures are memorable and highlight when parts do and don't predict meaning.
+  q:
+    - "? Which is a compound word? | running | *snowman | happy :: snow + man."
+    - "? A 'bookshelf' is | a book about shelves | *a shelf for books | a shelf made of books :: The parts tell you."
+    - "? Rain + coat = | *raincoat | rainy | coating :: Two words joined."
+  r:
+    - "? Which is NOT a compound word? | sunlight | *sunny | sunflower :: Sunny is sun + y."
+- t: Shades of Meaning
+  id: shades-of-meaning
+  d: 2
+  tags: [vocabulary, word_choice, synonyms]
+  int: [art, weather]
+  hook: Warm, hot, boiling, scorching. They all mean 'not cold', but would you want a scorching bath?
+  idea: "Similar words can have **different strengths**: tap → **knock** → **pound**; glad → **happy** → **thrilled**; look → **peek** → **stare**. Lining them up from weakest to strongest is a **shade-of-meaning ladder**. Writers choose the **exact** word that fits."
+  cpa: ["Act out peek, glance, look, stare, glare and order them.", "Colour a paint-chip strip from light to dark and write words on each shade.", "Weak → strong."]
+  k: ["Words are like colours. Some are pale, some are bright!", "do: Act out 'peek', 'look' and 'stare'. Which is the shortest? Which is the longest and strongest?", "ask: Put these in order from least to most: warm, boiling, hot.", "do: Write a ladder of words for 'happy', from a little happy to SUPER happy."]
+  tip: Paint-chip cards from a hardware store make great shade ladders.
+  q:
+    - "> Order from weakest to strongest | tap | knock | pound :: Each is harder than the last."
+    - "? Which is the strongest? | glad | happy | *thrilled :: Thrilled is very happy."
+    - "? Best word: 'The angry cat ___ at the dog.' | *glared | peeked | glanced :: Glare is an angry stare."
+  r:
+    - "> Order | whisper | talk | shout :: Quietest to loudest."
+- t: Same and Opposite (Synonyms & Antonyms)
+  id: synonyms-antonyms
+  d: 1
+  tags: [vocabulary, synonyms, antonyms]
+  int: [games]
+  hook: Big, huge, large, giant. Tiny, small, little. Why does English have so many words for the same idea?
+  idea: "**Synonyms** are words with **the same or similar** meaning (big/large, fast/quick). **Antonyms** are **opposites** (big/small, fast/slow, ancient/modern). Knowing synonyms lets you avoid saying 'very good' over and over. Knowing antonyms helps you spot contrast clues."
+  cpa: ["Play 'opposites' tossing a ball back and forth.", "Make a word web with a word in the middle and synonyms around it.", "Same → synonym; opposite → antonym."]
+  k: ["Let's play a word game: same and opposite!", "do: Throw a ball to a grown-up and say 'hot'. They throw it back with the opposite. Keep going!", "ask: What's a synonym for 'happy'? Can you find three?", "Synonyms make your writing more interesting. Antonyms help you spot clues in reading."]
+  tip: Keep a 'tired words' list (good, nice, big) and collect better synonyms over the year.
+  q:
+    - "? A synonym for 'quick' is | slow | *fast | quiet :: Same meaning."
+    - "? An antonym for 'ancient' is | old | *modern | tall :: Opposite."
+    - "~ Sort | Synonyms of big: huge, enormous / Antonyms of big: tiny, little :: Same or opposite."
+  r:
+    - "? Antonym of 'empty'? | *full | blank | bare :: Opposite."
+- t: Words with Two Meanings
+  id: multiple-meaning-words
+  d: 2
+  tags: [vocabulary, homographs, multiple_meanings]
+  int: [sports, animals]
+  hook: '"The bat flew out of the cave." "He swung the bat." Same word, totally different things! How does your brain know which one?'
+  idea: "Some words have **more than one meaning**: a **bat** (animal or baseball bat), a **bark** (dog sound or tree skin), **fair** (just, or a carnival). The **sentence** tells you which meaning fits. Jokes and riddles love these words!"
+  cpa: ["Draw both meanings of bat, bark and ring.", "Make up a riddle using a two-meaning word.", "Context picks the meaning."]
+  k: ["Some words are sneaky: one spelling, two meanings!", "do: Draw two pictures for 'bat': one that flies and one for baseball.", "ask: 'The dog's bark was loud.' 'The tree's bark was rough.' How do you know which bark?", "The rest of the sentence tells you. That's why jokes with these words are so funny!"]
+  tip: Riddles and puns are perfect practice. 'Why was the tree so tough? Its bark was worse than its bite.'
+  q:
+    - "? 'She wore a ring on her finger.' Ring means | a sound | *jewellery | a circle on the floor :: On her finger."
+    - "? 'The tree's bark was rough.' Bark means | *the outside of a tree | a dog's sound :: Tree context."
+    - "? Which word has two meanings? | apple | *fly | happy :: An insect, or moving through the air."
+  r:
+    - "? 'The ruler measured 30 cm.' Ruler means | a king | *a measuring stick :: Measuring context."
+- t: Dictionary Detectives
+  id: dictionary-skills
+  d: 3
+  tags: [vocabulary, dictionary, alphabetical_order, reference]
+  int: [detective, reading]
+  hook: A dictionary has about 100,000 words. How can you find one word in seconds?
+  idea: "Words in a dictionary are in **alphabetical order**. If two words start with the same letter, look at the **second** letter, then the **third** (cat, cow, cup). **Guide words** at the top of each page show the first and last words on that page. An entry gives the **meaning**, and often **how to say it** and an **example**."
+  cpa: ["Race to find 5 words in a real children's dictionary.", "Put word cards in ABC order using second letters.", "First letter, then second, then guide words."]
+  k: ["Dictionaries are word treasure chests. Let's learn to find things fast!", "do: Put these in ABC order: cup, cat, cow. Look at the second letter when the first letters match.", "ask: The guide words on a page are 'dog' and 'duck'. Would 'dragon' be on that page?", "do: Find a word you don't know in a real dictionary. Read its meaning and use it in a sentence!"]
+  tip: A real paper dictionary teaches alphabetical order in a way search bars don't. Keep one handy.
+  q:
+    - "> Put in ABC order | apple | banana | bread | cherry :: b-a before b-r."
+    - "? Guide words: 'dog — duck'. Which word is on that page? | cat | *dragon | egg :: dr comes between do and du."
+    - "? A dictionary entry tells you a word's | *meaning | author | price :: Meaning, and often pronunciation."
+  r:
+    - "> ABC order | sea | ship | sun :: e, h, u."
+o:
+- t: The Word Detective Agency
+  id: word-detective-agency
+  m: 15
+  set: A short passage from a book a little above the child's level, a children's dictionary, sticky notes. Read the task aloud.
+  ask: Find three words in the passage you don't know. For each, guess its meaning from context clues, then check it in the dictionary. Finish with one synonym and one antonym for each word where you can.
+  mat: [A challenging short passage, Children's dictionary, Sticky notes]
+  tw: One of your words has two meanings. Show how the sentence tells you which meaning the author used.
+  r: ['Uses context clues to make sensible guesses and finds the words in the dictionary.', 'Explains how context selects the right meaning of a multiple-meaning word.', 'Gives accurate synonyms and antonyms and uses each word in a new sentence.']

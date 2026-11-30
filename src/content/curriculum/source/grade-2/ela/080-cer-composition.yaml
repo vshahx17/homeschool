@@ -6,15 +6,16 @@ std: ['CCSS: W.2.1 Opinion pieces with reasons and a concluding statement', 'CCS
 p:
 - t: Crafting a Bold Topic Sentence (The Claim)
   id: crafting-bold-topic-sentence
-  d: 4
-  tags: [crafting_bold_topic]
-  int: []
-  hook: Hook your reader in sentence 1 with a bold, crisp Claim!
-  idea: Great paragraphs never start with 'I am going to tell you about...'. Lead with a sharp **Claim** that tells the reader your exact big idea in sentence 1.
-  tip: Read the examples aloud together and ask him to make up one of his own. Silly sentences are fine; they stick better.
-  q: ['? Which is the STRONGEST topic sentence (Claim) for a paragraph about honeybees? | *Honeybees are tiny agricultural engineers that keep human food systems alive. | This paragraph is about honeybees. | I like honeybees because they are yellow. | Bees fly around. :: Pick the sentence that makes a clear, interesting claim you can prove with evidence! ;; Pick the sentence that makes a clear, interesting claim you can prove with evidence!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [writing, topic_sentence, claim]
+  int: [animals, nature]
+  hook: '"This paragraph is about bees." Yawn. "Bees are tiny farmers that feed the world." Whoa! Which one makes you want to keep reading?'
+  idea: 'A **topic sentence** is the first sentence of a paragraph. In opinion writing it''s the **claim**: your big idea in one sharp sentence. Skip ''I am going to tell you about…''. A bold claim is **specific**, **interesting**, and something you can **prove** with evidence.'
+  cpa: ['Say three versions of a claim about a favourite animal, from boring to bold.', 'Write a topic sentence on a strip and check: specific? interesting? provable?', Bold claim = clear + interesting + provable.]
+  k: [The first sentence is like a movie trailer. It should make the reader want more!, 'ask: Which is better: ''This is about dogs'' or ''Dogs are heroes with super noses''? Why?', 'do: Think of an animal you love. Say a boring sentence about it, then a bold one.', 'Check your bold sentence: is it clear, interesting, and can you prove it with facts?']
+  tip: 'Make it a game: boring, better, BOLD. Children love upgrading a dull sentence.'
+  q: ['? Strongest topic sentence about honeybees? | *Honeybees are tiny engineers that keep our food growing. | This paragraph is about honeybees. | I like bees. | Bees fly. :: Clear, interesting, provable.', '? What''s wrong with ''I am going to tell you about volcanoes''? | it''s too long | *it doesn''t say a big idea | it has a spelling error :: It announces instead of claiming.', '@ Say a bold topic sentence about your favourite animal. | States a clear idea | Makes it interesting | Could be proven with facts']
+  r: ['? A good claim can be | *proven with evidence | any feeling | a question only :: Claims need evidence.']
 - t: Claim, Evidence, Reasoning
   id: cer-oral
   m: 13
@@ -23,6 +24,7 @@ p:
   int: [animals, sports]
   hook: '''Dogs are better than goldfish!'' ''No way!'' Arguments like this go in circles, unless someone knows the secret recipe: C-E-R.'
   idea: A Claim is what you believe ('Dogs make better pets than goldfish'). Evidence is a fact that supports it ('Dogs can learn many words'). Reasoning explains why the evidence proves the claim ('Because dogs understand us, they can be real companions'). Opinions without evidence are easy to ignore; evidence without reasoning leaves the listener guessing.
+  k: ["Smart arguers use three parts: what they think, the proof, and why the proof matters.", "ask: Do you think dogs or goldfish make better pets? That's your claim!", "do: Give one fact that supports your claim. That's your evidence.", "ask: Why does that fact prove your claim? That's your reasoning!"]
   narr: 'Want to win an argument fairly? Use the recipe: Claim, Evidence, Reasoning. Say what you think. Give a fact. Then explain why the fact proves your point.'
   tip: Have a friendly dinner-table debate. Award a point only when evidence AND reasoning are both given.
   pre: []
@@ -50,6 +52,7 @@ p:
   int: [nature]
   hook: You've argued out loud. Now let's put it on paper so it can persuade someone who isn't even in the room.
   idea: 'A persuasive paragraph has a shape: (1) a claim, (2) a first piece of evidence, (3) a second piece of evidence, (4) reasoning that ties them together, and (5) a conclusion that restates the claim in new words. Linking words guide the reader: ''For example,'' ''Also,'' ''This shows that,'' ''That is why.'''
+  k: ["A persuasive paragraph is like a hamburger: claim on top, evidence in the middle, a closing on the bottom.", "do: Pick something to persuade a grown-up about, like a later bedtime.", "do: Say your claim, two pieces of evidence, your reasoning, and a strong ending.", "ask: Did your grown-up agree? Which part of your argument was strongest?"]
   narr: A persuasive paragraph is like a sandwich. The claim is the top bread. The evidence and reasoning are the filling. And the conclusion is the bottom bread that holds it all together.
   tip: He can dictate while you write. The goal is structure and thinking, not handwriting stamina.
   q: ['> Put this paragraph in order. | Our school should have a garden. | For example, students could learn how plants grow by watching them every day. | Also, the vegetables could be used in school lunches. | This shows that a garden would help us learn and eat healthy food. | That is why every school should plant a garden. :: Claim, evidence, evidence, reasoning, conclusion.', '? Which sentence best ends a persuasive paragraph? | *That is why every family should recycle. | Once upon a time there was a bin. | Recycling bins are blue. :: It restates the claim.', '? Which linking words introduce evidence? | *For example, | Once upon a time | The end. :: ''For example'' signals a supporting fact.', '@ Dictate a 4–5 sentence paragraph arguing for one change at home. | Opens with a clear claim | Two pieces of evidence | A reasoning sentence | A concluding sentence | Uses at least one linking word', '? What is the job of the final (5th) sentence in a CER paragraph? | *Wrap up the big idea cleanly without introducing a brand-new unrelated topic. | Write ''THE END'' in giant letters. | Start talking about a different animal. | Repeat sentence 1 word-for-word. :: A great closing echoes your claim in fresh words! ;; A great closing echoes your claim in fresh words!']

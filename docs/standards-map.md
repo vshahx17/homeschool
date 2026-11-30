@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 108 of 112 |
-| IB PYP / MYP | 68 of 112 |
-| Common Core (CCSS) | 55 of 112 |
-| Gifted programs | 45 of 112 |
-| Singapore (Dimensions, MOE syllabi) | 45 of 112 |
-| NGSS | 27 of 112 |
-| C3 Social Studies | 22 of 112 |
-| ISTE | 21 of 112 |
-| California HSS | 21 of 112 |
-| Teaching approach notes | 20 of 112 |
-| CSTA Computer Science | 18 of 112 |
-| Cross-curricular | 2 of 112 |
-| Common Sense Media | 2 of 112 |
-| AI4K12 | 2 of 112 |
-| William & Mary | 1 of 112 |
-| Digital literacy | 1 of 112 |
-| Jump$tart Financial Literacy | 1 of 112 |
+| Cambridge Primary / Lower Secondary | 113 of 117 |
+| IB PYP / MYP | 68 of 117 |
+| Common Core (CCSS) | 60 of 117 |
+| Singapore (Dimensions, MOE syllabi) | 50 of 117 |
+| Gifted programs | 45 of 117 |
+| NGSS | 27 of 117 |
+| Teaching approach notes | 25 of 117 |
+| C3 Social Studies | 22 of 117 |
+| ISTE | 21 of 117 |
+| California HSS | 21 of 117 |
+| CSTA Computer Science | 18 of 117 |
+| Cross-curricular | 2 of 117 |
+| Common Sense Media | 2 of 117 |
+| AI4K12 | 2 of 117 |
+| William & Mary | 1 of 117 |
+| Digital literacy | 1 of 117 |
+| Jump$tart Financial Literacy | 1 of 117 |
 
 ## Math
 
@@ -282,7 +282,20 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ## ELA
 
-### Grade 2 · The Architecture of Language (`ela-1-architecture-of-language`)
+### Grade 2 · Word Study: Sounds, Syllables & Spelling (`ela-1-word-study`)
+
+- **CCSS**: RF.2.3a Distinguish long and short vowels in one-syllable words
+- **CCSS**: RF.2.3b Spelling-sound patterns for common vowel teams
+- **CCSS**: RF.2.3c Decode two-syllable words with long vowels
+- **CCSS**: RF.2.3d Decode words with common prefixes and suffixes
+- **CCSS**: RF.2.3f Recognize irregularly spelled words
+- **CCSS**: L.2.2d Generalize learned spelling patterns
+- **CCSS**: RF.2.4 Read with accuracy, fluency and expression
+- **Cambridge Primary English**: Stage 3 Word structure and spelling (Ww)
+- **Singapore EL Syllabus**: Primary 2 Word recognition and spelling
+- **Orton-Gillingham (approach)**: Explicit, multisensory phonics and syllable types
+
+### Grade 2 · The Architecture of Language (`ela-2-architecture-of-language`)
 
 - **CCSS**: L.2.1 Conventions of standard English grammar
 - **CCSS**: L.3.1a Explain the function of nouns, pronouns, verbs, adjectives and adverbs (stretch)
@@ -292,7 +305,21 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **MCT**: Grammar Island Ch.1-2
 - **Cambridge**: Stage 3 Gp
 
-### Grade 2 · Active Reading & Text Evidence (`ela-2-active-reading`)
+### Grade 2 · Grammar Toolkit: Word Forms & Punctuation (`ela-3-grammar-toolkit`)
+
+- **CCSS**: L.2.1a Use collective nouns
+- **CCSS**: L.2.1b Form and use irregular plural nouns
+- **CCSS**: L.2.1c Use reflexive pronouns
+- **CCSS**: L.2.1d Form and use the past tense of irregular verbs
+- **CCSS**: L.2.1e Use adjectives and adverbs, choosing between them
+- **CCSS**: L.2.2a Capitalize holidays, product names and geographic names
+- **CCSS**: L.2.2b Use commas in greetings and closings of letters
+- **CCSS**: L.2.2c Use an apostrophe for contractions and possessives
+- **Cambridge Primary English**: Stage 3 Grammar and punctuation (Gp)
+- **Singapore EL Syllabus**: Primary 2 Grammar: plurals, tenses, pronouns
+- **MCT (approach)**: Grammar Island word forms
+
+### Grade 2 · Active Reading & Text Evidence (`ela-4-active-reading`)
 
 - **CCSS**: RL.2.1 Ask and answer who, what, where, when, why and how questions
 - **CCSS**: RL.2.3 Describe how characters respond to major events
@@ -302,7 +329,19 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Language
 - **Cambridge**: Stage 3 Ri
 
-### Grade 2 · Latin & Greek Stems (`ela-3-etymology`)
+### Grade 2 · How Stories Are Built (`ela-5-stories`)
+
+- **CCSS**: RL.2.2 Recount stories, including fables and folktales, and determine their central message
+- **CCSS**: RL.2.3 Describe how characters respond to major events
+- **CCSS**: RL.2.5 Describe the overall structure of a story: beginning introduces, ending concludes
+- **CCSS**: RL.2.6 Acknowledge differences in the points of view of characters, including speaking in different voices
+- **CCSS**: RL.2.7 Use information from illustrations and words to understand characters, setting or plot
+- **CCSS**: SL.2.2 Recount key ideas from a text read aloud
+- **Cambridge Primary English**: Stage 3 Reading fiction (Rf)
+- **Singapore EL Syllabus**: Primary 2 Reading and viewing — narrative texts
+- **Junior Great Books (approach)**: Shared inquiry with interpretive questions
+
+### Grade 2 · Latin & Greek Stems (`ela-6-etymology`)
 
 - **CCSS**: L.2.4c Use a known root word as a clue to an unknown word
 - **CCSS**: L.4.4b Use Greek and Latin affixes and roots (stretch)
@@ -310,7 +349,19 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **MCT**: Building Language
 - **Cambridge**: Stage 3 Ww
 
-### Grade 2 · Sentence Architecture & Direct Objects (`ela-4-sentence-architecture`)
+### Grade 2 · Word Detectives: Vocabulary Tools (`ela-7-vocabulary`)
+
+- **CCSS**: L.2.4a Use sentence-level context as a clue to meaning
+- **CCSS**: L.2.4d Use the meaning of individual words to predict compound words
+- **CCSS**: L.2.4e Use glossaries and dictionaries
+- **CCSS**: L.2.5a Identify real-life connections between words and their use
+- **CCSS**: L.2.5b Distinguish shades of meaning among closely related verbs and adjectives
+- **CCSS**: L.2.6 Use words and phrases acquired through conversations and reading
+- **Cambridge Primary English**: Stage 3 Vocabulary and language (Rv)
+- **Singapore EL Syllabus**: Primary 2 Vocabulary
+- **Beck, McKeown & Kucan (approach)**: Tier 2 word instruction
+
+### Grade 2 · Sentence Architecture & Direct Objects (`ela-8-sentence-architecture`)
 
 - **MCT**: Sentence Island
 - **Cambridge**: Stage 3 Gp
@@ -318,7 +369,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: L.3.1.A (stretch) Function of nouns, pronouns, verbs, adjectives and adverbs
 - **IB PYP**: Language — written language conventions
 
-### Grade 2 · Poetics, Rhythm & Figurative Language (`ela-5-poetics`)
+### Grade 2 · Poetics, Rhythm & Figurative Language (`ela-9-poetics`)
 
 - **CCSS**: RL.2.3 Describe how characters respond to major events and challenges
 - **CCSS**: RL.2.4 Describe how words and phrases supply rhythm and meaning
@@ -327,15 +378,20 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **MCT**: Music of the Hemispheres
 - **Cambridge**: Stage 3 Rv
 
-### Grade 2 · Nonfiction Analysis & Visual Data (`ela-6-nonfiction`)
+### Grade 2 · Nonfiction Analysis & Visual Data (`ela-10-nonfiction`)
 
-- **IB PYP**: Research Skills
-- **Cambridge**: Stage 3 Ri
+- **CCSS**: RI.2.2 Identify the main topic of a multiparagraph text and the focus of specific paragraphs
+- **CCSS**: RI.2.3 Describe the connection between historical events, scientific ideas or steps
 - **CCSS**: RI.2.5 Use text features to locate information
+- **CCSS**: RI.2.6 Identify the main purpose of a text
 - **CCSS**: RI.2.7 Explain how images contribute to a text
+- **CCSS**: RI.2.8 Describe how reasons support specific points
+- **CCSS**: RI.2.9 Compare and contrast two texts on the same topic
+- **IB PYP**: Research Skills
+- **Cambridge Primary English**: Stage 3 Reading non-fiction (Ri)
 - **Singapore EL Syllabus**: Primary 2 Reading and viewing — information texts
 
-### Grade 2 · Four-Level Sentence Analysis (`ela-7-four-level-analysis`)
+### Grade 2 · Four-Level Sentence Analysis (`ela-11-four-level-analysis`)
 
 - **MCT**: Practice Island
 - **Cambridge**: Stage 3-4 Gp
@@ -343,7 +399,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: L.3.1.A (stretch) Explain the function of parts of speech
 - **IB PYP**: Language — written language conventions
 
-### Grade 2 · Claim-Evidence-Reasoning Composition (`ela-8-cer-composition`)
+### Grade 2 · Claim-Evidence-Reasoning Composition (`ela-12-cer-composition`)
 
 - **CCSS**: W.2.1 Opinion pieces with reasons and a concluding statement
 - **CCSS**: W.3.1 Opinion pieces with linking words (stretch)
@@ -352,7 +408,20 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Written Communication
 - **Cambridge**: Stage 3-4 Wa
 
-### Grade 3 · Clauses & Sentence Types (`ela-9-clauses`)
+### Grade 2 · Writer's Workshop (`ela-13-writers-workshop`)
+
+- **CCSS**: W.2.2 Write informative/explanatory texts with a topic, facts and a conclusion
+- **CCSS**: W.2.3 Write narratives with a sequence of events, details, temporal words and closure
+- **CCSS**: W.2.5 Strengthen writing by revising and editing with guidance
+- **CCSS**: W.2.6 Use digital tools to produce and publish writing
+- **CCSS**: W.2.8 Recall information from experiences to answer a question
+- **CCSS**: SL.2.1 Participate in collaborative conversations, following agreed-upon rules
+- **CCSS**: SL.2.4 Tell a story or recount an experience with facts and details, speaking audibly
+- **Cambridge Primary English**: Stage 3 Writing (Wc, Ws) and Speaking and listening
+- **Singapore EL Syllabus**: Primary 2 Writing and representing
+- **Writers Workshop (approach)**: Lucy Calkins–style mini-lessons with conferring
+
+### Grade 3 · Clauses & Sentence Types (`ela-14-clauses`)
 
 - **CCSS**: L.3.1.H Coordinating and subordinating conjunctions
 - **CCSS**: L.3.1.I Simple, compound and complex sentences
@@ -360,7 +429,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Grammar — complex sentences
 - **IB PYP**: Language — written language conventions
 
-### Grade 3 · How Stories Work (`ela-10-story-elements`)
+### Grade 3 · How Stories Work (`ela-15-story-elements`)
 
 - **CCSS**: RL.3.3 Describe characters and their actions
 - **CCSS**: RL.3.2 Central message
@@ -369,7 +438,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 3 Reading — narrative texts
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 3 · Roots of Science & Number (`ela-11-roots-two`)
+### Grade 3 · Roots of Science & Number (`ela-16-roots-two`)
 
 - **CCSS**: L.3.4.C Root words as clues
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
@@ -377,7 +446,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Vocabulary — word origins
 - **IB PYP**: Language — word study
 
-### Grade 3 · Myths, Fables & Folktales (`ela-12-world-tales`)
+### Grade 3 · Myths, Fables & Folktales (`ela-17-world-tales`)
 
 - **CCSS**: RL.3.2 Recount fables, folktales and myths
 - **CCSS**: RL.3.9 Compare themes of stories
@@ -385,7 +454,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Reading — traditional tales from different cultures
 - **Gifted**: Junior Great Books folktale series
 
-### Grade 3 · Poetry Forms & Dialogue (`ela-13-poetry-forms`)
+### Grade 3 · Poetry Forms & Dialogue (`ela-18-poetry-forms`)
 
 - **CCSS**: RL.3.5 Refer to parts of poems (stanza)
 - **CCSS**: L.3.2.C Commas and quotation marks in dialogue
@@ -393,7 +462,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Reading — poetry
 - **IB PYP**: How We Express Ourselves
 
-### Grade 3 · Research & Informational Writing (`ela-14-research`)
+### Grade 3 · Research & Informational Writing (`ela-19-research`)
 
 - **CCSS**: W.3.2 Informative/explanatory texts
 - **CCSS**: W.3.7 Short research projects
@@ -402,7 +471,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Research skills
 - **C3**: D1.5.3-5 (applied) Determine sources for a question
 
-### Grade 3 · Opinion Writing & Speeches (`ela-15-opinion`)
+### Grade 3 · Opinion Writing & Speeches (`ela-20-opinion`)
 
 - **CCSS**: W.3.1 Opinion pieces with reasons
 - **CCSS**: SL.3.4 Report with appropriate facts and clear speech
@@ -410,21 +479,21 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Speaking and listening — persuasive talk
 - **Gifted**: National Speech & Debate elementary habits
 
-### Grade 4 · Phrases & Four-Level Analysis (`ela-16-phrases-analysis`)
+### Grade 4 · Phrases & Four-Level Analysis (`ela-21-phrases-analysis`)
 
 - **CCSS**: L.4.1.E Prepositional phrases
 - **CCSS**: L.5.1.A (extension) Conjunctions, prepositions, interjections
 - **MCT (approach)**: Four-level analysis (Town level)
 - **Cambridge Primary English**: Stage 5 Grammar
 
-### Grade 4 · Point of View & Narration (`ela-17-point-of-view`)
+### Grade 4 · Point of View & Narration (`ela-22-point-of-view`)
 
 - **CCSS**: RL.4.6 Compare points of view, first and third person
 - **CCSS**: RL.5.6 (extension) Narrator's perspective influences description
 - **Cambridge Primary English**: Stage 5 Reading — viewpoint
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · Academic Roots & Allusions (`ela-18-academic-roots`)
+### Grade 4 · Academic Roots & Allusions (`ela-23-academic-roots`)
 
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
 - **CCSS**: L.4.5.B Idioms, adages and proverbs
@@ -433,14 +502,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Vocabulary — word origins and figurative language
 - **IB PYP**: Language — word study
 
-### Grade 4 · Narrative Craft (`ela-19-narrative-craft`)
+### Grade 4 · Narrative Craft (`ela-24-narrative-craft`)
 
 - **CCSS**: W.4.3 Narratives with technique and description
 - **CCSS**: W.5.3.B (extension) Dialogue and pacing
 - **Cambridge Primary English**: Stage 5 Writing — narrative
 - **IB PYP**: Communication — writing
 
-### Grade 4 · Text Structures in Nonfiction (`ela-20-text-structures`)
+### Grade 4 · Text Structures in Nonfiction (`ela-25-text-structures`)
 
 - **CCSS**: RI.4.5 Text structure
 - **CCSS**: RI.4.3 Explain events and ideas
@@ -449,14 +518,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 4 Reading — text types and features
 - **IB PYP**: Research skills
 
-### Grade 4 · Drama & Shakespeare for Young Readers (`ela-21-drama`)
+### Grade 4 · Drama & Shakespeare for Young Readers (`ela-26-drama`)
 
 - **CCSS**: RL.4.5 Structural elements of drama
 - **CCSS**: RL.5.7 (extension) Visual and multimedia elements
 - **Cambridge Primary English**: Stage 5 Plays
 - **IB PYP**: Arts — drama
 
-### Grade 4 · The Argument Essay (`ela-22-argument-essay`)
+### Grade 4 · The Argument Essay (`ela-27-argument-essay`)
 
 - **CCSS**: W.4.1 Opinion with logically ordered reasons
 - **CCSS**: W.5.1 (extension) Reasons supported by facts and details
@@ -465,7 +534,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Communication skills — writing
 - **Gifted**: Junior Great Books evaluative writing
 
-### Grade 4 · Formal Debate (`ela-23-debate`)
+### Grade 4 · Formal Debate (`ela-28-debate`)
 
 - **CCSS**: SL.4.1 Collaborative discussions
 - **CCSS**: SL.4.3 Identify reasons and evidence a speaker provides

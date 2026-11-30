@@ -1,0 +1,144 @@
+t: Grammar Toolkit: Word Forms & Punctuation
+id: grammar-toolkit
+qtr: 1
+idea: Words change form to show number, time and ownership, and punctuation marks are signals that tell the reader how to read.
+std: ['CCSS: L.2.1a Use collective nouns', 'CCSS: L.2.1b Form and use irregular plural nouns', 'CCSS: L.2.1c Use reflexive pronouns', 'CCSS: L.2.1d Form and use the past tense of irregular verbs', 'CCSS: L.2.1e Use adjectives and adverbs, choosing between them', 'CCSS: L.2.2a Capitalize holidays, product names and geographic names', 'CCSS: L.2.2b Use commas in greetings and closings of letters', 'CCSS: L.2.2c Use an apostrophe for contractions and possessives', 'Cambridge Primary English: Stage 3 Grammar and punctuation (Gp)', 'Singapore EL Syllabus: Primary 2 Grammar: plurals, tenses, pronouns', 'MCT (approach): Grammar Island word forms']
+sum: Name groups, make tricky plurals and past tenses, use myself and themselves, choose adjective or adverb, and master capitals, letter commas and both jobs of the apostrophe.
+p:
+- t: A Flock, a Pod and a Pride
+  id: collective-nouns
+  d: 1
+  tags: [grammar, nouns, collective_nouns]
+  int: [animals]
+  hook: A group of crows is called a 'murder'. A group of owls is a 'parliament'. Who makes up these names?
+  idea: "A **collective noun** names a **group** as one thing: a **flock** of birds, a **pod** of whales, a **pride** of lions, a **team** of players, a **class** of students. It's usually treated as **one**: 'The team **is** winning.' Some animal group names are centuries old, from hunting books in the Middle Ages."
+  cpa: ["Sort toy animals into groups and name each group.", "Draw a pod of whales and label it.", "One group = one noun."]
+  k: ["Groups have their own special names. Some are really funny!", "do: Gather some toys into a group. Make up a group name, then find out the real one for that animal.", "ask: A group of fish is a school. A group of lions is a pride. Which name do you like best? Why?", "We say 'The team IS ready', because a team is one group."]
+  tip: The weird animal names (a 'parliament' of owls) are a great hook. Let the child collect favourites.
+  q:
+    - "? A group of whales is a | flock | *pod | herd :: Whales swim in pods."
+    - "? 'The class ___ going on a trip.' | are | *is :: One class."
+    - "~ Match | Animals: herd, flock, pride / People: team, crowd, family :: Groups of different things."
+  r:
+    - "? A group of bees is a | pride | *swarm | pod :: A buzzing swarm."
+- t: Mice, Geese and Children
+  id: irregular-plurals
+  d: 2
+  tags: [grammar, plurals, spelling]
+  int: [animals, family]
+  hook: One mouse, two… mouses? One goose, two… gooses? English has rule-breaking plurals!
+  idea: "Most plurals add **-s** (cats) or **-es** after s, x, ch, sh (boxes, benches). Some words change inside: **mouse → mice**, **goose → geese**, **foot → feet**, **tooth → teeth**, **child → children**, **man → men**. A few stay the same: **sheep, fish, deer**. Words ending in consonant + **y** change to **-ies**: baby → babies."
+  cpa: ["Make a 'rule-breaker' card game: match singular and plural cards.", "Write a chart: add s, add es, change, same.", "Learn the changers by heart."]
+  k: ["Most words just add an s to mean more than one. But some words are rule-breakers!", "ask: One tooth, two… what? One child, three… what?", "do: Make cards for mouse, goose, foot, child, sheep. Write the plural on the back of each.", "Some words change in the middle, and some, like sheep, stay exactly the same!"]
+  tip: Quiz in silly sentences: 'Two gooses ate my tooths!' Kids love fixing them.
+  q:
+    - "? One foot, two | foots | *feet | feets :: A changer."
+    - "? One sheep, five | sheeps | *sheep :: It stays the same."
+    - "? One baby, two | babys | *babies :: Consonant + y → ies."
+  r:
+    - "? One child, many | childs | *children :: A changer."
+- t: Yesterday I Ran (Irregular Past Tense)
+  id: irregular-past-tense
+  d: 2
+  tags: [grammar, verbs, past_tense]
+  int: [sports, adventure]
+  hook: Yesterday I runned to the park and eated a sandwich. Something sounds wrong. What is it?
+  idea: "Most verbs add **-ed** for the past: jump → jump**ed**. **Irregular verbs** change in other ways: **run → ran**, **eat → ate**, **go → went**, **see → saw**, **sit → sat**, **tell → told**, **think → thought**, **bring → brought**. Little children say 'runned' because they've found the -ed rule. You're learning the exceptions!"
+  cpa: ["Act out verbs now, then say what you did yesterday.", "Make a two-column chart: today / yesterday.", "Learn the irregular ones by using them."]
+  k: ["Most verbs add -ed for yesterday. But some verbs change completely!", "do: Run on the spot. Now say what you did: 'I ___.' Is it runned or ran?", "ask: Today I eat, yesterday I…? Today I go, yesterday I…?", "Saying 'runned' means you know the -ed rule. Now you're learning the special words that break it!"]
+  tip: Never shame 'runned'. It shows the child has learned the rule; now add the exceptions.
+  q:
+    - "? Yesterday I ___ to the zoo. | goed | *went | wented :: Go → went."
+    - "? She ___ a whale last summer. | seed | *saw | seen :: See → saw."
+    - "~ Sort | Add -ed: jump, play / Irregular: eat, think :: Ate and thought are irregular."
+  r:
+    - "? Yesterday we ___ on the bench. | sitted | *sat :: Sit → sat."
+- t: Myself, Ourselves, Themselves
+  id: reflexive-pronouns
+  d: 2
+  tags: [grammar, pronouns, reflexive]
+  int: [family, art]
+  hook: '"I made it myself!" Why do we say "myself" and not "me" there?'
+  idea: "A **reflexive pronoun** points **back** to the subject: I → **myself**, you → **yourself**, he → **himself**, she → **herself**, it → **itself**, we → **ourselves**, they → **themselves**. Use it when the subject does something to itself or alone: 'The cat cleaned **itself**.' Never say 'hisself' or 'theirselves'."
+  cpa: ["Look in a mirror and say 'I see myself.' Point back at yourself.", "Match pronouns to their -self forms.", "-self for one, -selves for many."]
+  k: ["Reflexive pronouns are like mirrors. They point back to who's doing the action!", "do: Look in a mirror and say 'I see myself.' Point to the mirror, then to you.", "ask: 'The puppy hurt ___.' Which fits: itself or himself? 'We built it ___'?", "One person: -self. More than one: -selves. And never say 'hisself'!"]
+  tip: "'Hisself' and 'theirselves' are common in speech. Gently model the correct form."
+  q:
+    - "? 'They painted the fence ___.' | theirselves | *themselves | themself :: They → themselves."
+    - "? 'I made breakfast all by ___.' | me | *myself | mine :: I → myself."
+    - "? 'The cat washed ___.' | *itself | herselves | itsself :: It → itself."
+  r:
+    - "? 'We did it ___!' | *ourselves | ourself | weselves :: We → ourselves."
+- t: Adjective or Adverb?
+  id: adjective-or-adverb
+  d: 3
+  tags: [grammar, adjectives, adverbs]
+  int: [animals, sports]
+  hook: '"The turtle is slow." "The turtle walks slowly." Why does one need -ly and the other doesn''t?'
+  idea: "An **adjective** describes a **noun**: a **quick** fox, the turtle is **slow**. An **adverb** describes a **verb** (how, when, where): the fox ran **quickly**. Many adverbs add **-ly** to an adjective. Ask: **what is it describing?** A thing → adjective. An action → adverb."
+  cpa: ["Act out 'a quiet mouse' and then 'walk quietly'.", "Draw arrows from each describing word to the word it describes.", "Noun → adjective; verb → adverb."]
+  k: ["Describing words have two jobs: describing things or describing actions.", "do: Be a slow turtle. Now walk slowly. Which word described you? Which described your walking?", "ask: 'The dog barked loud' or 'loudly'? What is being described, the dog or the barking?", "Draw an arrow from the describing word to what it describes. That tells you which one to use!"]
+  tip: The arrow trick is the most reliable test. It also prepares for sentence diagramming.
+  q:
+    - "? 'The rabbit hopped ___.' | quick | *quickly :: It describes hopped (a verb)."
+    - "? 'She has a ___ voice.' | *soft | softly :: It describes voice (a noun)."
+    - "~ Sort | Adjective: happy, tall / Adverb: happily, carefully :: -ly often marks an adverb."
+  r:
+    - "? 'He sings ___.' | beautiful | *beautifully :: Describes sings."
+- t: Capital Letters for Special Names
+  id: capitalization
+  d: 1
+  tags: [punctuation, capitalization]
+  int: [travel, holidays]
+  hook: 'Is it "thanksgiving in new york" or "Thanksgiving in New York"? Capital letters are a sign that says: this name is special!'
+  idea: "Use a **capital letter** for: the **first word** of a sentence, the word **I**, **names** of people and pets, **places** (Paris, Mount Everest, Pacific Ocean), **days and months** (Monday, May), **holidays** (Diwali, Thanksgiving), and **brand names** (Lego). Ordinary nouns like 'city' or 'mountain' stay lowercase unless they're part of a name."
+  cpa: ["Hunt a page of a book and list every capital letter's reason.", "Fix a sentence written all lowercase.", "Special name → capital."]
+  k: ["Capital letters are like name tags. They tell you a word is a special name!", "do: Write your name, your town, your favourite holiday and today's day of the week. Did each start with a capital?", "ask: Why is 'Pacific Ocean' capitalised, but 'ocean' in 'I swam in the ocean' isn't?", "Special, specific names get capitals. Everyday words don't."]
+  tip: 'The specific vs general idea (Ocean vs ocean) is the subtle part. Use many examples.'
+  q:
+    - "? Which is correct? | we visited paris in july. | *We visited Paris in July. | We Visited Paris In July. :: Sentence start, place, month."
+    - "? Which word needs a capital? | river | *amazon | city :: Amazon River is a name."
+    - "~ Sort | Capital: Diwali, Tuesday, Lego / No capital: holiday, week, toy :: Specific names get capitals."
+  r:
+    - "? 'my friend and i went to texas.' How many capitals needed? | 1 | 2 | *3 :: My, I, Texas."
+- t: Dear Friend: Commas in Letters
+  id: letter-commas
+  d: 2
+  tags: [punctuation, commas, letter_writing]
+  int: [family]
+  hook: People wrote letters long before email, and they still send cards. A letter has a special shape, with commas in two important places. Where?
+  idea: "A **friendly letter** has a **date**, a **greeting** (Dear Grandma**,**), a **body**, a **closing** (Love**,** or Your friend**,**) and a **signature**. Put a **comma after the greeting** and **after the closing**. Commas also go between the day and year in a date: May 4**,** 2026."
+  cpa: ["Write and post a real card to a relative.", "Label the five parts of a letter.", "Comma after greeting and closing."]
+  k: ["Letters have a special shape. Let's write a real one!", "do: Write 'Dear' and the name of someone you love, then a comma.", "do: Write two sentences telling them something fun. Then write 'Love,' and your name.", "ask: Where did you put commas? Let's mail it for real!"]
+  tip: Post a real letter. A reply in the mailbox is the best reward.
+  q:
+    - "? Which greeting is punctuated correctly? | Dear Sam. | *Dear Sam, | Dear, Sam :: Comma after the greeting."
+    - "> Put the parts of a letter in order | Date | Greeting | Body | Closing | Signature :: That's the letter's shape."
+    - "? Which closing is correct? | Love Mia, | *Love, :: Comma after the closing word."
+  r:
+    - "? Date with a correct comma: | May 4 2026 | *May 4, 2026 :: Between day and year."
+- t: The Apostrophe's Two Jobs
+  id: apostrophes
+  d: 3
+  tags: [punctuation, apostrophes, contractions, possessives]
+  int: [animals, family]
+  hook: "\"It's\" and \"its\". \"The dog's bone\" and \"the dogs' bones\". One tiny mark changes the meaning. Let's crack it!"
+  idea: "An **apostrophe** has two jobs. **Job 1, contractions**: it shows where letters were squeezed out: do not → **don't**, I am → **I'm**, it is → **it's**. **Job 2, possession**: it shows something belongs to someone: the **dog's** bone. Watch out: **its** (belonging to it) has **no** apostrophe, because it's a pronoun like his."
+  cpa: ["Write 'do not' on a paper strip, cut out the 'o', and tape on an apostrophe.", "Label things in the house: Mum's cup, the cat's bowl.", "Squeezed letters or ownership."]
+  k: ["The apostrophe is a tiny mark with two big jobs!", "do: Write 'do not' on a strip of paper. Cut out the o and push the words together. Put an apostrophe where the o was.", "ask: What does 'the dog's bone' mean? Who owns the bone?", "Tricky one: 'it's' means 'it is'. 'Its' means belonging to it, with no apostrophe. Test it by saying 'it is'!"]
+  tip: The 'say it is' test fixes its/it's for life. Practise it often.
+  q:
+    - "? 'Can not' as a contraction is | cann't | *can't | cant :: The apostrophe replaces 'no'."
+    - "? 'The bowl belongs to the cat' is | the cats bowl | *the cat's bowl | the cats' bowl :: One cat owns it."
+    - "? 'The bird flapped ___ wings.' | it's | *its :: Belonging to it, no apostrophe."
+  r:
+    - "? 'I am' becomes | *I'm | Im | I'am :: The apostrophe replaces the a."
+o:
+- t: The Editor's Desk
+  id: editors-desk
+  m: 15
+  set: Write this note on paper for the child to edit, exactly as shown with its mistakes. 'dear grandpa. yesterday me and dad goed to the zoo on saturday. we seen three gooses and the lions was sleeping by theirselves. the monkeys stole it's banana! love max'
+  ask: You're the editor. Find and fix every mistake with a coloured pencil, then read the corrected letter aloud.
+  mat: [The note on paper, Coloured pencil]
+  tw: Explain why 'it's' was wrong and how you can test it next time.
+  r: ['Fixes capitals, letter commas, irregular verbs (went, saw), plurals (geese) and the reflexive pronoun (themselves).', 'Explains the its/it is test.', 'Reads the corrected letter fluently with expression.']
