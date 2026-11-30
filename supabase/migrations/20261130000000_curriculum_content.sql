@@ -87,3 +87,7 @@ $$;
 
 revoke all on function public.apply_diagnostic_placement(uuid) from public, anon;
 grant execute on function public.apply_diagnostic_placement(uuid) to authenticated;
+
+-- Parents can pin a subject's pace before the engine has created its row.
+create policy child_subject_pacing_insert on public.child_subject_pacing
+  for insert to authenticated with check (public.can_access_child(child_id));

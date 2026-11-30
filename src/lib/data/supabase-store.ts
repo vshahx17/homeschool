@@ -1,6 +1,8 @@
 import type { Child, ChildInput } from "@/lib/types";
 import { getSupabase } from "@/lib/supabase/client";
-import type { FamilyStore, FeedbackInput } from "./store";
+import type { SubjectSlug, Tier } from "@/lib/curriculum/types";
+import { emptyLearningState, type LearningState, type Mood, type PacingMode, type PearlProgress, type Review } from "@/lib/learning/engine";
+import type { DiagnosticSubmission, FamilyStore, FeedbackInput } from "./store";
 import { PinLockedError } from "./store";
 
 const CHILD_COLUMNS = "id, name, age, grade_level, avatar_config, xp_points";
@@ -100,5 +102,164 @@ export class SupabaseStore implements FamilyStore {
       note: input.note ?? null,
     });
     if (error) throw error;
+  }
+
+  // ---------------------------------------------------------------------------
+  // Learning. The database triggers run the adaptive engine; we write signals
+  // (attempts, OSCE logs, check-ins) and read the resulting state back.
+  // ---------------------------------------------------------------------------
+
+  private idCache = new Map<string, string>();
+
+  private async idOf(table: "pearls" | "osce_stations" | "subjects", slug: string) {
+    const k = `${table}:${slug}`;
+    const hit = this.idCache.get(k);
+    if (hit) return hit;
+    const { data, error } = await this.db.from(table).select("id").eq("slug", slug).single();
+    if (error) throw new Error(`"${slug}" isn't in the database yet. Run the curriculum seeder (npm run seed:sql).`);
+    this.idCache.set(k, data.id);
+    return data.id as string;
+  }
+
+  async getLearning(childId: string): Promise<LearningState> {
+    const since = new Date(Date.now() - 30 * 86_400_000).toISOString();
+    const [pacing, progress, reviews, interests, diag, attempts, osce] = await Promise.all([
+      this.db.from("child_subject_pacing").select("mode, difficulty_target, accuracy_ema, mood_ema, signals_count, streak_high, streak_low, parent_override, subjects(slug)").eq("child_id", childId),
+      this.db.from("student_progress").select("status, av_score, best_score, attempts, reinforcement_step, last_attempt_at, pearls(slug)").eq("child_id", childId),
+      this.db
+        .from("review_queue")
+        .select("id, source, kind, due_date, interval_days, trigger_score, pearls(slug, chapters(subjects(slug))), osce_stations(slug, chapters(subjects(slug)))")
+        .eq("child_id", childId)
+        .eq("status", "pending"),
+      this.db.from("child_interests").select("tag, weight").eq("child_id", childId).order("weight", { ascending: false }),
+      this.db
+        .from("diagnostic_sessions")
+        .select("completed_at, recommended_tier, domain_scores, subject_placements, interests")
+        .eq("child_id", childId)
+        .not("completed_at", "is", null)
+        .order("completed_at", { ascending: false })
+        .limit(1)
+        .maybeSingle(),
+      this.db.from("pearl_attempts").select("score_percent, attempted_at, pearls(slug, chapters(subjects(slug)))").eq("child_id", childId).gte("attempted_at", since),
+      this.db.from("osce_logs").select("total_score, performed_at, osce_stations(slug, chapters(subjects(slug)))").eq("child_id", childId),
+    ]);
+    for (const r of [pacing, progress, reviews, interests, diag, attempts, osce]) if (r.error) throw r.error;
+
+    type Nest = { slug: string; chapters?: { subjects?: { slug: string } | null } | null } | null;
+    const one = <T,>(v: T | T[] | null | undefined): T | null => (Array.isArray(v) ? (v[0] ?? null) : (v ?? null));
+    const subjectOf = (n: Nest) => one(one(n?.chapters)?.subjects)?.slug as SubjectSlug | undefined;
+
+    const state = emptyLearningState();
+    for (const row of pacing.data ?? []) {
+      const slug = one(row.subjects as { slug: string } | null)?.slug as SubjectSlug | undefined;
+      if (!slug) continue;
+      state.pacing[slug] = {
+        mode: row.mode as PacingMode,
+        difficulty_target: Number(row.difficulty_target),
+        accuracy_ema: row.accuracy_ema == null ? null : Number(row.accuracy_ema),
+        mood_ema: row.mood_ema == null ? null : Number(row.mood_ema),
+        signals_count: row.signals_count,
+        streak_high: row.streak_high,
+        streak_low: row.streak_low,
+        parent_override: (row.parent_override as PacingMode | null) ?? null,
+      };
+    }
+    for (const row of progress.data ?? []) {
+      const slug = one(row.pearls as { slug: string } | null)?.slug;
+      if (!slug || (row.status !== "mastered" && row.status !== "needs_review")) continue;
+      state.progress[slug] = {
+        status: row.status as PearlProgress["status"],
+        last_score: Number(row.av_score ?? 0),
+        best_score: Number(row.best_score ?? 0),
+        attempts: row.attempts,
+        reinforcement_step: row.reinforcement_step,
+        last_attempt_at: row.last_attempt_at ?? new Date().toISOString(),
+      };
+    }
+    for (const row of reviews.data ?? []) {
+      const item = (one(row.pearls as Nest) ?? one(row.osce_stations as Nest)) as Nest;
+      const subject = subjectOf(item);
+      if (!item?.slug || !subject) continue;
+      state.reviews.push({ id: row.id, source: row.source as Review["source"], slug: item.slug, subject, kind: row.kind as Review["kind"], due_date: row.due_date, interval_days: row.interval_days, trigger_score: Number(row.trigger_score) });
+    }
+    state.interests = (interests.data ?? []).map((r) => r.tag);
+    if (diag.data?.recommended_tier) {
+      state.placement = {
+        completed_at: diag.data.completed_at!,
+        tier: diag.data.recommended_tier as Tier,
+        domain_percent: diag.data.domain_scores ?? {},
+        subjects: diag.data.subject_placements ?? {},
+        executive_low: false,
+        interests: diag.data.interests ?? [],
+      };
+    }
+    for (const row of attempts.data ?? []) {
+      const p = one(row.pearls as Nest);
+      if (p?.slug) state.history.push({ at: row.attempted_at, kind: "pearl", slug: p.slug, subject: subjectOf(p), score: Number(row.score_percent) });
+    }
+    for (const row of osce.data ?? []) {
+      const o = one(row.osce_stations as Nest);
+      if (o?.slug) state.history.push({ at: row.performed_at, kind: "osce", slug: o.slug, subject: subjectOf(o), score: row.total_score ?? 0 });
+    }
+    state.history.sort((a, b) => a.at.localeCompare(b.at));
+    return state;
+  }
+
+  async recordPearlResult(childId: string, input: { slug: string; subject: SubjectSlug; score: number; mood?: Mood | null; isReview?: boolean }) {
+    const pearlId = await this.idOf("pearls", input.slug);
+    const { error } = await this.db.from("pearl_attempts").insert({ child_id: childId, pearl_id: pearlId, score_percent: input.score, is_review: input.isReview ?? false });
+    if (error) throw error;
+    if (input.mood != null) await this.recordFeedback({ childId, rating: input.mood, context: input.isReview ? "review" : "pearl", pearlId });
+    return this.getLearning(childId);
+  }
+
+  async recordOsceResult(childId: string, input: { slug: string; subject: SubjectSlug; scores: { concept: number; transfer: number; articulation: number }; mood?: Mood | null; notes?: string }) {
+    const osceId = await this.idOf("osce_stations", input.slug);
+    const { error } = await this.db.from("osce_logs").insert({
+      child_id: childId,
+      osce_id: osceId,
+      concept_score: input.scores.concept,
+      transfer_score: input.scores.transfer,
+      articulation_score: input.scores.articulation,
+      parent_notes: input.notes ?? null,
+    });
+    if (error) throw error;
+    if (input.mood != null) await this.recordFeedback({ childId, rating: input.mood, context: "osce", osceId });
+    return this.getLearning(childId);
+  }
+
+  async setPacingOverride(childId: string, subject: SubjectSlug, mode: PacingMode | null) {
+    const subjectId = await this.idOf("subjects", subject);
+    const { error } = await this.db
+      .from("child_subject_pacing")
+      .upsert({ child_id: childId, subject_id: subjectId, parent_override: mode }, { onConflict: "child_id,subject_id" });
+    if (error) throw error;
+    return this.getLearning(childId);
+  }
+
+  async completeDiagnostic(childId: string, input: DiagnosticSubmission) {
+    const p = input.placement;
+    const { data, error } = await this.db
+      .from("diagnostic_sessions")
+      .insert({
+        child_id: childId,
+        completed_at: p.completed_at,
+        recommended_tier: p.tier,
+        parent_summary: input.summary ?? null,
+        domain_scores: p.domain_percent,
+        subject_placements: p.subjects,
+        interests: p.interests,
+      })
+      .select("id")
+      .single();
+    if (error) throw error;
+    const rows = input.results.map((r) => ({ session_id: data.id, day_number: r.day, domain: r.domain, item_key: r.key, score: r.score, observation: r.note ?? null }));
+    if (rows.length) {
+      const res = await this.db.from("diagnostic_results").insert(rows);
+      if (res.error) throw res.error;
+    }
+    const rpc = await this.db.rpc("apply_diagnostic_placement", { p_session_id: data.id });
+    if (rpc.error) throw rpc.error;
+    return this.getLearning(childId);
   }
 }

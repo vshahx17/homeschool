@@ -9,7 +9,7 @@
     "lint": "eslint",
     "seed:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed-curriculum.mts",
     "seed:sql": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed-curriculum.mts --sql",
-    "test": "node --test tests/"
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/*.test.mts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

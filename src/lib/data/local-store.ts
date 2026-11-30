@@ -1,5 +1,8 @@
 import type { Child, ChildInput } from "@/lib/types";
-import type { FamilyStore, FeedbackInput } from "./store";
+import { SUBJECT_SLUGS, type SubjectSlug } from "@/lib/curriculum/types";
+import * as engine from "@/lib/learning/engine";
+import type { LearningState, Mood, PacingMode } from "@/lib/learning/engine";
+import type { DiagnosticSubmission, FamilyStore, FeedbackInput } from "./store";
 import { PinLockedError } from "./store";
 
 const KEY = "lq:local-family:v1";
@@ -135,5 +138,51 @@ export class LocalStore implements FamilyStore {
     const state = read();
     state.feedback = [...(state.feedback ?? []), { ...input, at: new Date().toISOString() }].slice(-500);
     write(state);
+    // Same as the database trigger: a whole-session smiley nudges every subject's pacing.
+    if (input.context === "session") {
+      const l = readLearning(input.childId);
+      writeLearning(input.childId, engine.recordSessionMood(l, input.rating, SUBJECT_SLUGS.filter((s) => l.pacing[s])));
+    }
   }
+
+  async getLearning(childId: string) {
+    return readLearning(childId);
+  }
+
+  async recordPearlResult(childId: string, input: { slug: string; subject: SubjectSlug; score: number; mood?: Mood | null; isReview?: boolean }) {
+    return writeLearning(childId, engine.recordPearlResult(readLearning(childId), input));
+  }
+
+  async recordOsceResult(childId: string, input: { slug: string; subject: SubjectSlug; scores: { concept: number; transfer: number; articulation: number }; mood?: Mood | null }) {
+    const total = input.scores.concept + input.scores.transfer + input.scores.articulation;
+    return writeLearning(childId, engine.recordOsceResult(readLearning(childId), { slug: input.slug, subject: input.subject, total, mood: input.mood }));
+  }
+
+  async setPacingOverride(childId: string, subject: SubjectSlug, mode: PacingMode | null) {
+    return writeLearning(childId, engine.setOverride(readLearning(childId), subject, mode));
+  }
+
+  async completeDiagnostic(childId: string, input: DiagnosticSubmission) {
+    return writeLearning(childId, engine.applyPlacement(readLearning(childId), input.placement));
+  }
+}
+
+const learningKey = (childId: string) => `lq:learning:${childId}:v1`;
+
+function readLearning(childId: string): LearningState {
+  try {
+    const raw = window.localStorage.getItem(learningKey(childId));
+    return raw ? { ...engine.emptyLearningState(), ...(JSON.parse(raw) as LearningState) } : engine.emptyLearningState();
+  } catch {
+    return engine.emptyLearningState();
+  }
+}
+
+function writeLearning(childId: string, state: LearningState): LearningState {
+  try {
+    window.localStorage.setItem(learningKey(childId), JSON.stringify(state));
+  } catch {
+    /* storage blocked: keep going in memory */
+  }
+  return state;
 }
