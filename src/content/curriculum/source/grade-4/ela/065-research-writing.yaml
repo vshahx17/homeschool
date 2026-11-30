@@ -1,0 +1,62 @@
+t: Research & Informative Writing
+id: research-writing
+qtr: 3
+idea: Good research uses several trustworthy sources, records what came from where, and turns notes into clear writing that teaches readers something new.
+std: ['CCSS: W.4.2 Write informative/explanatory texts to examine a topic and convey ideas clearly', 'CCSS: W.4.7 Conduct short research projects that build knowledge through investigation of different aspects of a topic', 'CCSS: W.4.8 Gather information from print and digital sources; take notes and categorize; provide a list of sources', 'CCSS: SL.4.4 Report on a topic in an organized manner using appropriate facts and details', 'Cambridge Primary English: Stage 5 Writing — non-fiction', 'IB PYP: Research skills']
+sum: Choose trustworthy sources, take notes that separate quotes from paraphrases, and write an informative article with headings, precise vocabulary and a source list.
+p:
+- t: Finding Trustworthy Sources
+  id: trustworthy-sources
+  d: 3
+  m: 14
+  tags: [research, source_evaluation, digital_literacy, credibility]
+  int: [science, animals, technology]
+  hook: You search "Do sharks sleep?" and get a museum website, a random blog, a video by a kid and an ad for shark toys. Which ones can you trust?
+  idea: 'Not every source is equally **trustworthy**. Check with **CARS**-style questions: **Who** made it? (an expert, a museum, a university, a government agency, or anyone?) **Why**? (to inform, to sell, to entertain?) **When**? (is it up to date?) **Can you check it** against another reliable source? Websites ending in **.gov** or **.edu** and well-known museums or encyclopedias are often reliable, but always **cross-check**. **AI chatbots** can be useful starting points but can make mistakes, so check their facts in real sources too.'
+  k: ['Researchers are picky about sources. Let''s learn to be picky too!', 'do: With your grown-up, search a question you''re curious about. Look at the first four results.', 'ask: For each one: who made it, and why? Are they trying to teach you or sell you something?', 'do: Rank the four results from most to least trustworthy.', 'ask: How could you check a fact from the blog? What would you look for?', 'ask: If an AI chatbot tells you a fact, what should you do before using it?']
+  cpa: ['Rank real search results with a trust checklist.', 'Trust checklist: who, why, when, can I check it?', 'Reliable = expert + informing + current + confirmed.']
+  tip: 'Use a kid-safe search engine together. Builds on Grade 3 fact-checking. CCSS W.4.8.'
+  pre: ['digital:fact-checking-online']
+  q: ['? Which source is likely most reliable for facts about sharks? | A shark-toy ad | *An aquarium or natural history museum website | An anonymous comment :: Experts informing. ;; Who knows the most about sharks?', '? A website is trying to sell you something. You should… | Trust every fact | *Be extra careful and cross-check :: Purpose matters.', '? Why check when a source was made? | *Facts can change as scientists learn more | Old websites are always wrong :: Up-to-date information.', '? An AI chatbot gives you a fact. What should you do? | Use it without checking | *Check it in a reliable source | Ignore all AI :: AI can make mistakes.', '@ Explain how you decided whether a source was trustworthy. | Checks who made it | Checks why and when | Cross-checks a fact']
+  r: ['? Cross-checking means… | *Confirming a fact in another reliable source | Crossing out sources :: Two sources agree.']
+- t: Quote, Paraphrase & List Your Sources
+  id: quote-paraphrase-sources
+  d: 3
+  m: 14
+  tags: [research, note_taking, paraphrase, quotation, citation]
+  int: [science, history]
+  hook: You find a perfect sentence in a book. Can you copy it into your report? Yes, but only if you do two important things.
+  idea: 'Notes can be **quotes** or **paraphrases**. A **quotation** uses the author''s **exact words** inside **quotation marks**, and is best for powerful or precise wording. A **paraphrase** puts the idea in **your own words** and sentence structure, and is best most of the time. Either way, **record the source**. At the end, make a **source list** (bibliography): author, title, publisher or website, and date. Using someone''s words or ideas without credit is **plagiarism**, which is a kind of stealing. Sort notes into **categories** (sub-topics) as you go.'
+  k: ['Researchers borrow facts, but always give credit. Let''s learn how!', 'do: Read a short paragraph from a nonfiction book. Copy one powerful sentence exactly, inside quotation marks.', 'do: Now cover the paragraph. Write another fact from it in your own words. That''s a paraphrase!', 'ask: When is a quote better? When is a paraphrase better?', 'do: Write a source entry for the book: author, title, publisher, year.', 'ask: Why is copying without credit unfair to the author?']
+  cpa: ['Note cards: Q for quote, P for paraphrase, plus source code.', 'Source list in a consistent format.', 'Exact words + quotation marks + source; or own words + source.']
+  tip: 'Colour-code: quotes in one colour, paraphrases in another. Builds on Grade 3 notes in your own words. CCSS W.4.8.'
+  pre: ['trustworthy-sources', 'ela:notes-your-own-words']
+  q: ['? A quotation must use… | *The author''s exact words in quotation marks | Your own words | No credit :: Exact words.', '? A paraphrase is… | Copying exactly | *Putting the idea in your own words and structure | Skipping the idea :: Own words, same idea.', '? What goes in a source list? | *Author, title, publisher or website, date | Only your name | Your favourite page :: Enough to find it again.', '? Using someone''s words without credit is… | Research | *Plagiarism | Paraphrasing :: Always give credit. ;; Whose words were they?', '@ Paraphrase a sentence from a book and write its source entry. | Paraphrase in own words | Meaning unchanged | Complete source entry']
+  r: ['? Most notes should be… | *Paraphrases | Long quotes :: Quote only special wording.']
+- t: Writing an Informative Article
+  id: informative-article
+  d: 4
+  m: 18
+  tags: [writing, informative, text_features, linking_words, domain_vocabulary]
+  int: [science, animals, technology]
+  hook: Your notes are sorted and your sources are listed. How do you turn piles of facts into an article a reader can't put down?
+  idea: 'An informative article: (1) **Introduction** with a **hook** (a surprising fact or question) and a clear **topic statement**. (2) **Body sections**, each with a **heading** and one sub-topic, using facts, definitions, quotations and examples. (3) **Linking words** to connect ideas: `for example`, `also`, `another`, `because`, `in contrast`, `as a result`. (4) **Domain-specific vocabulary** (the real science words), explained for readers. (5) **Text features**: a diagram, a caption, a bold glossary word. (6) A **conclusion** that sums up and leaves the reader thinking. (7) Your **source list**.'
+  k: ['Let''s turn your research into an article readers will love!', 'do: Write a hook: a surprising fact or a question about your topic.', 'do: Plan three body sections. Give each one a heading. Put your sorted notes under the right heading.', 'ask: What special topic words will you use? How will you explain them to readers?', 'do: Draft one section using at least two linking words, like for example and as a result.', 'ask: What diagram or caption could help readers understand? Add it, then write your conclusion.']
+  cpa: ['Notes sorted into heading piles; draft section by section.', 'Article planner: hook, three headings, conclusion, sources.', 'Intro → headed sections → conclusion → sources.']
+  tip: 'Publish it: a printed article for a family ''magazine'' or a short slideshow. Builds on Grade 3 report sections, now with sources, quotations and domain vocabulary. CCSS W.4.2.'
+  pre: ['quote-paraphrase-sources', 'ela:building-report-sections']
+  q: ['? A good hook for an article about octopuses is… | "This is about octopuses." | *"An octopus has three hearts and blue blood!" | "The end." :: Surprise the reader.', '? Each body section should have… | *A heading and one sub-topic | Every fact you found | No facts :: Organised by sub-topic. ;; How do readers find what they want?', '? Which is a linking word? | octopus | *for example | blue :: Connects ideas.', '? Why explain domain-specific words? | *So readers who don''t know them can understand | To make it longer :: Teach your reader.', '@ Plan an informative article: hook, three headings and a conclusion idea. | Hook | Three sub-topic headings | Conclusion that sums up']
+  r: ['? An informative article ends with… | *A conclusion and a source list | A new topic :: Wrap up and credit.']
+o:
+- t: The Kids' Encyclopedia Editor
+  id: kids-encyclopedia-editor
+  m: 30
+  set: Two or three kid-friendly sources on a topic of their choice, note cards, paper or a document.
+  ask: 'Say: ''You''re writing an entry for a kids'' encyclopedia. Use at least two trustworthy sources, include one quotation and several paraphrases, three headed sections, a diagram with a caption, and a source list.'''
+  mat: [2–3 sources, Note cards, Paper or document]
+  tw: '''The editor finds one sentence copied without quotation marks. Fix it two ways: as a quote and as a paraphrase.'''
+  r:
+  - {prompt: 'Are sources trustworthy, varied and listed correctly?', '0': One weak source or no list., '1': Two sources with an incomplete list., '2': Two or more trustworthy sources with a complete list.}
+  - {prompt: 'Is the article organised with a hook, headed sections, linking words and a conclusion?', '0': Unorganised., '1': Some structure., '2': Clear structure throughout.}
+  - {prompt: 'Did they quote and paraphrase correctly and fix the twist?', '0': Copies without credit., '1': Mostly correct., '2': Correct quote, paraphrase and fix.}
+  ext: Present the entry to the family as a 2-minute talk.

@@ -4,12 +4,27 @@ qtr: 3
 idea: Plays tell stories through dialogue and stage directions. Shakespeare's stories and phrases still shape how we speak.
 std: ['CCSS: RL.4.5 Structural elements of drama', 'CCSS: RL.5.7 (extension) Visual and multimedia elements', 'Cambridge Primary English: Stage 5 Plays', 'IB PYP: Arts — drama']
 p:
+- t: Poem, Story or Play? How Form Shapes Meaning
+  id: poem-story-play
+  d: 3
+  m: 14
+  tags: [reading, genre, poetry, prose, drama, structure]
+  int: [stories, theatre]
+  hook: The same story about a lost dog could be a poem, a short story or a play. How would each one look on the page, and would it make you feel differently?
+  idea: 'Writers choose a **form**. **Prose** (stories) is written in **sentences** and **paragraphs**, with a narrator. **Poetry** is written in **lines** and **stanzas (verses)**, often with **rhythm**, **meter** and **rhyme**, and every word and line break matters. **Drama** is written as a **script** with a **cast**, **dialogue** and **stage directions**, meant to be performed. When you **change the form**, you change how readers experience it: a poem can make a moment feel slow and intense; a play lets characters speak for themselves.'
+  k: ['One story, three forms. Let''s see how the form changes the feeling!', 'do: Write one sentence of a story: "Max searched the park for his lost dog."', 'do: Now turn it into four lines of poetry. Then into two lines of a play with a stage direction.', 'ask: What did you have to change for each form?', 'ask: Which version makes you feel the most? Why?', 'Prose uses paragraphs, poetry uses lines and stanzas, and drama uses dialogue and stage directions!']
+  cpa: ['Rewrite one moment as prose, poem and script.', 'Label features: paragraph, stanza, line break, cast list, stage direction.', Form = prose | poetry | drama.]
+  tip: CCSS RL.4.5 asks students to explain major differences between poems, drama and prose and refer to their structural elements.
+  pre: ['ela:limericks-rhyme-schemes']
+  q: ['? A group of lines in a poem is called a… | Paragraph | *Stanza | Scene :: Poetry is built from stanzas.', '? Which form uses stage directions? | Poetry | *Drama | Prose :: Scripts tell actors how to move.', '? Prose is written in… | *Sentences and paragraphs | Lines and stanzas only :: Stories and articles.', '? Why might a poet break a line in the middle of a sentence? | *To make the reader pause on a word | Because they ran out of paper :: Line breaks shape meaning. ;; What happens when you pause?', '@ Explain how a story would change if it became a play. | Narrator is replaced by dialogue | Adds stage directions | Says how it changes the experience']
+  r: ['? Meter in poetry is… | *The pattern of beats | The length of the poem in metres :: Rhythm.']
 - t: How a Script Works
   d: 2
   tags: [drama, scripts, stage_directions]
   int: [performing]
   hook: A novel describes everything. A script only gives you the words and a few hints. Actors and directors fill in the rest.
   idea: A **script** has a **cast of characters**, **dialogue** (character name + lines), **stage directions** in italics or brackets (how to move or speak), and is divided into **acts** and **scenes**.
+  k: ["Scripts are stories written for actors!", "do: Find the cast list, a character's name before their line, and stage directions in a short script.", "ask: How do stage directions help the actors?", "do: Write a short scene for two characters. Add one stage direction in brackets.", "do: Act it out with your grown-up!"]
   tip: Read a short script aloud with the family, each taking a role.
   q: ['? Stage directions tell actors | *how to move or speak | what to eat | the audience''s names | the price :: Performance instructions.', '? A play is divided into | chapters | *acts and scenes | stanzas | paragraphs :: Drama structure.', '? ''[whispering] Don''t move.'' The bracket part is | dialogue | *a stage direction | a scene | a title :: How to say it.']
   r: ['? The cast list shows | *the characters | the setting | the ending | the author''s life :: Who''s in it.']
@@ -19,6 +34,7 @@ p:
   tags: [shakespeare, drama, theme]
   hook: A shipwrecked duke with a magic staff, a fairy king who meddles with lovers, a king who divides his kingdom foolishly — Shakespeare wrote them 400 years ago.
   idea: 'Shakespeare wrote **comedies** (mix-ups, happy endings: *A Midsummer Night''s Dream*), **tragedies** (a hero''s flaw leads to downfall: *Macbeth*), and **histories**. His plays explore ambition, love, jealousy and forgiveness.'
+  k: ["Shakespeare wrote plays 400 years ago, and people still love them!", "Shakespeare wrote comedies with happy endings and tragedies where a hero's flaw causes their downfall.", "do: Listen to a kid's retelling of A Midsummer Night's Dream or Macbeth.", "ask: Was it a comedy or a tragedy? How do you know?", "ask: What big human feeling is the play about: love, jealousy, ambition or forgiveness?"]
   tip: Use a kids' retelling (Lamb's Tales or a graphic novel), then read one famous scene in the original together.
   q: ['? A tragedy usually ends | happily | *with the hero''s downfall | with a wedding | with a joke :: Tragic flaw.', '? In Macbeth, ambition leads to | *disaster | friendship | wealth | a party :: Tragic flaw.', '@ What is a ''tragic flaw'' in your own words, with an example? | Character weakness | Leads to downfall | Example']
   r: ['? A Midsummer Night''s Dream is a | tragedy | *comedy | history | poem only :: Mix-ups and a happy ending.']
@@ -29,6 +45,7 @@ p:
   tags: [etymology, shakespeare, language_history]
   hook: '"Break the ice," "wild-goose chase," "fair play," "in a pickle" — all from Shakespeare. You quote him without knowing it!'
   idea: Shakespeare coined or popularised hundreds of **words** (bedroom, lonely, eyeball, swagger) and **phrases**. Language grows when writers invent and people adopt.
+  k: ["Shakespeare invented words you use every day!", "ask: Did you know \"bedroom\", \"lonely\" and \"eyeball\" first appeared in Shakespeare's writing?", "do: Look up three more words or phrases Shakespeare made popular.", "ask: How do new words get into a language today? Think about words like \"selfie\".", "do: Invent a new word, define it, and use it in a sentence."]
   tip: Challenge him to invent a word this week and use it until the family adopts it.
   q: ['? Which phrase came from Shakespeare? | *a wild-goose chase | cool beans | LOL | rock and roll :: Romeo and Juliet.', '? Languages grow when | *people invent and adopt new words | dictionaries ban words | nobody writes | words never change :: Living language.', '@ Invent a new word, define it and use it in a sentence. | New word | Clear meaning | Used correctly']
   r: ['? ''In a pickle'' means | *in trouble | hungry | sour | at lunch :: The Tempest.']

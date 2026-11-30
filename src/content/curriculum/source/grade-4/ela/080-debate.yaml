@@ -10,6 +10,7 @@ p:
   int: [performing]
   hook: In a debate you might have to argue a side you don't agree with. Why would that make you a better thinker?
   idea: A **debate case** has a clear **resolution** (the statement debated), **contentions** (main arguments) with evidence, and anticipated **rebuttals**. Arguing both sides builds understanding.
+  k: ["Debaters build a case like lawyers!", "ask: Resolution: \"Kids should have homework.\" Which side would you argue?", "do: Write two main arguments (contentions) with evidence for your side.", "do: Now write the best argument for the OTHER side.", "ask: How would you answer that argument? Arguing both sides makes you stronger!"]
   tip: Pick light topics first ('Cats are better than dogs') so he can focus on structure.
   q: ['? A resolution is | *the statement being debated | the winner | the timer | a rebuttal :: Topic statement.', '? Contentions are | *the main arguments | questions | insults | judges :: Case pillars.', '@ Give two contentions for ''Every kid should learn an instrument.'' | Two distinct arguments | Each with a reason | Clear']
   r: ['? Arguing the other side helps you | *understand the issue deeply | lose | get confused | nothing :: Perspective-taking.']
@@ -19,6 +20,7 @@ p:
   tags: [debate, listening, rebuttal]
   hook: The best debaters are the best listeners. You can't answer an argument you didn't hear.
   idea: '**Flow** the debate: take notes of each opponent''s point. **Rebut** by naming the point, explaining the flaw (weak evidence, doesn''t follow, missing factor), and giving your counter-evidence. Attack ideas, never people.'
+  k: ["Great debaters listen carefully before they answer!", "do: Your grown-up makes an argument. Take notes of each point as they speak.", "ask: Which point is weakest? Is the evidence weak, or does it not follow?", "do: Rebut it: name the point, explain the flaw, give your counter-evidence.", "Remember: attack ideas, never people!"]
   tip: Practise 'say back' — before rebutting, he must restate your point accurately.
   q: ['? A respectful rebuttal starts with | *''My opponent argued that…, but…'' | ''You''re wrong!'' | ignoring them | laughing :: Name, then answer.', '? Attacking the person instead of the argument is | *a logical fallacy (ad hominem) | a strong rebuttal | evidence | allowed :: Address ideas.', '@ Rebut: ''Kids shouldn''t have phones because they''re distracting.'' | Names the point | Gives a flaw or counter | Evidence or example']
   r: ['? Flowing a debate means | *taking notes on each argument | arguing fast | singing | timing only :: Tracking points.']
@@ -30,6 +32,7 @@ p:
   int: [puzzles]
   hook: '"Everyone is doing it, so it must be right." Sounds convincing... but is it logical?'
   idea: '**Fallacies** are faulty reasoning: **bandwagon** (everyone does it), **ad hominem** (attack the person), **false choice** (only two options), **slippery slope** (one step leads to disaster), **hasty generalisation** (one example → all).'
+  k: ["Some arguments sound good but have a hidden flaw!", "ask: \"Everyone has this game, so you should buy it for me.\" What's wrong with that reasoning?", "That's the bandwagon fallacy: just because everyone does it doesn't make it right.", "do: Look at three ads. Can you spot any fallacies?", "ask: \"If we let you stay up 10 minutes later, soon you'll never sleep!\" Which fallacy is that?"]
   tip: Spot fallacies in adverts together. Make it a game with points.
   q: ['? ''Everybody has this toy, so you need it too'' is | *bandwagon | ad hominem | slippery slope | false choice :: Popularity ≠ proof.', '? ''If we let you stay up 10 minutes, soon you''ll never sleep!'' is | bandwagon | *slippery slope | hasty generalisation | evidence :: Exaggerated chain.', '? ''I met one rude tourist, so all tourists are rude'' is | *hasty generalisation | false choice | ad hominem | valid :: One example.']
   r: ['? ''Either you love math or you hate it'' is | *false choice | bandwagon | slippery slope | valid :: Ignores other options.']

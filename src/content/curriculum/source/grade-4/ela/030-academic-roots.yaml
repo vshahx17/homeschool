@@ -9,6 +9,7 @@ p:
   tags: [etymology, roots, academic_vocabulary]
   hook: Dictate, predict, contradict, verdict — what do they share? They all 'say' something.
   idea: '**dict** (say), **cred** (believe), **spec/spect** (look), **ject** (throw), **rupt** (break), **vers/vert** (turn), **mit/miss** (send), **duc/duct** (lead). `Inspect` = look into; `interrupt` = break between; `incredible` = not believable.'
+  k: ["Latin roots help you unlock hundreds of big words!", "do: Write these roots: dict (say), rupt (break), spect (look), ject (throw).", "ask: What do you think \"interrupt\" means? What about \"inspect\"?", "do: Find three words with each root. Use a dictionary to check.", "ask: Can you guess what \"predict\" means? Pre means before and dict means say!"]
   tip: Build a 'root wall' and add every new word he meets.
   q: ['? ''Spectator'' means someone who | *watches | throws | believes | breaks :: Spect = look.', '? ''Eject'' means to | lead out | *throw out | break out | look out :: Ject = throw.', '? ''Credible'' means | *believable | breakable | visible | talkative :: Cred = believe.']
   r: ['? ''Rupture'' means a | *break | look | turn | send :: Rupt = break.']
@@ -19,19 +20,25 @@ p:
   int: [mythology]
   hook: '"That homework was my Achilles'' heel." "Opening that box was a Pandora''s box." What do these mean — and where do they come from?'
   idea: 'An **allusion** refers to a famous story to make a point quickly: `Achilles'' heel` (a weakness), `Herculean task` (enormous effort), `Midas touch` (everything succeeds), `Trojan horse` (a hidden trick).'
+  k: ["Some phrases borrow their meaning from ancient myths!", "ask: Achilles was a hero who could only be hurt on his heel. What's an \"Achilles' heel\"?", "do: Read the myth of King Midas. What happened to everything he touched?", "ask: If someone has \"the Midas touch\", what does that mean?", "do: Use one mythological allusion in a sentence about your own life."]
   tip: Read the original myths, then hunt for allusions in news headlines and brand names (Nike!).
   q: ['? A ''Herculean task'' is | *extremely difficult | tiny | magical | quick :: Hercules'' twelve labours.', '? Someone with ''the Midas touch'' | *succeeds at everything | ruins things | is greedy only | is gold :: King Midas.', '? A computer virus called a ''Trojan horse'' | *hides inside something harmless | is very fast | is a game | is wooden :: The hidden soldiers.']
   r: ['? ''Opening Pandora''s box'' means | *starting many unexpected troubles | getting a gift | cleaning | finding hope only :: Unleashing problems.']
   id: allusions-myth
-- t: Idioms, Adages & Proverbs
-  d: 2
-  tags: [idioms, proverbs, figurative_language]
-  hook: '"It''s raining cats and dogs." Nobody has ever seen a falling poodle. So why do we say it?'
-  idea: '**Idioms** mean something different from their words (`break the ice`). **Adages** and **proverbs** are short sayings of wisdom (`The early bird catches the worm`). They often come from history and vary by culture.'
-  tip: Collect proverbs from your family's languages and compare their meanings.
-  q: ['? ''Break the ice'' means | *start a conversation in an awkward situation | smash ice | be cold | leave :: Easing tension.', '? ''Don''t count your chickens before they hatch'' advises | *don''t assume success too early | buy eggs | count carefully | farm :: Patience.', '@ Explain a proverb from your family''s culture. | States the proverb | Explains meaning | Gives an example']
-  r: ['? ''Piece of cake'' means | *very easy | dessert | sharing | hungry :: Idiom for easy.']
-  id: idioms-adages-proverbs
+- t: Adages & Proverbs Around the World
+  id: adages-proverbs
+  d: 3
+  m: 13
+  tags: [vocabulary, proverbs, adages, culture, figurative_language]
+  int: [stories, travel]
+  hook: '"Don''t count your chickens before they hatch." There are no chickens in your life. So why do grandparents keep saying it?'
+  idea: 'You met **idioms** in Grade 3. **Adages** and **proverbs** are different: they are short, old sayings that give **advice** or state a **truth** about life. "**Look before you leap**" (think before acting). "**Actions speak louder than words**." "**Many hands make light work**." Every culture has its own, and many say the **same idea** in different ways: English "Rome wasn''t built in a day" and the Chinese proverb "A journey of a thousand miles begins with a single step" both mean big things take time and small steps. To understand one, ask: **What advice is it giving? When would someone say this?**'
+  k: [Proverbs are tiny packages of wisdom. Let's unwrap some!, 'ask: "Don''t count your chickens before they hatch." What advice is hiding in it?', 'do: Ask a grandparent or family member for a proverb they grew up with, maybe in another language. Write it and its meaning.', 'ask: When would someone say "Actions speak louder than words"? Think of a real situation.', 'do: Match two proverbs from different cultures that give the same advice.', 'ask: Which proverb do you think gives the best advice? Why?']
+  cpa: [Collect family proverbs and their meanings., 'Proverb card: saying, advice, a time you''d use it.', Proverb → advice → situation.]
+  tip: Family proverbs in heritage languages make this rich. Builds on Grade 3 idioms. CCSS L.4.5.B.
+  pre: ['ela:idioms-nonliteral']
+  q: ['? "Look before you leap" advises you to… | *Think before you act | Jump very high | Always look down :: Be careful first. ;; What could go wrong if you leap without looking?', '? Which is a proverb, not an idiom? | It''s raining cats and dogs | *Many hands make light work | Break a leg :: Proverbs give advice or truths.', '? "Rome wasn''t built in a day" means… | *Big things take time | Rome is old | Building is easy :: Patience.', '~ Match the proverb to its advice. | Be patient: Rome wasn''t built in a day / Work together: Many hands make light work / Do, don''t just say: Actions speak louder than words :: Same advice, different words.', '@ Explain a proverb and describe a real situation where it fits. | States the advice | Describes a fitting situation | Explains the connection']
+  r: ['? Proverbs usually give… | *Advice about life | Science facts :: Wisdom.']
 o:
 - t: The Myth Museum Curator
   set: Gather 4 objects or pictures (a heel bandage, a gold coin, a toy horse, a box).

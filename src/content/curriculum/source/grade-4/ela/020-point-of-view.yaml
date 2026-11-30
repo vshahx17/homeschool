@@ -9,6 +9,7 @@ p:
   tags: [reading, point_of_view, narration]
   hook: '"I opened the door." "You open the door." "She opened the door." Same action, three different experiences.'
   idea: '**First person** (I, we): the narrator is in the story. **Second person** (you): rare, puts the reader inside. **Third person** (he, she, they): an outside narrator — **limited** (one character''s thoughts) or **omniscient** (everyone''s thoughts).'
+  k: ["Who's telling the story changes everything. Let's go deeper!", "ask: In third person, can the narrator know what every character thinks?", "A limited narrator knows one character's thoughts. An omniscient narrator knows everyone's!", "do: Write two sentences about a soccer match: one limited (only the goalie's thoughts), one omniscient (everyone's).", "ask: Second person uses \"you\". Why do you think it's rare in stories?"]
   tip: Rewrite a paragraph from a favourite book in a different person and compare how it feels.
   q: ['? ''I couldn''t believe my eyes'' is | *first person | second person | third person | omniscient :: I.', '? A narrator who knows every character''s thoughts is | first person | *third-person omniscient | third-person limited | second person :: All-knowing.', '? ''You walk into a dark cave'' is | first | *second | third | none :: You.']
   r: ['? ''He wondered if anyone noticed'' (only his thoughts shown) is | *third-person limited | omniscient | first person | second person :: One character''s mind.']
@@ -19,6 +20,7 @@ p:
   int: [mystery]
   hook: The wolf in "The True Story of the Three Little Pigs" claims he just had a cold. Do you believe him?
   idea: 'A narrator can be **unreliable** — mistaken, biased or lying. Readers look for **clues**: contradictions, what others say, and actions that don''t match the narrator''s claims.'
+  k: ["Sometimes the narrator doesn't tell the whole truth!", "ask: Your little brother says, \"I didn't touch your LEGO.\" But his hands are covered in LEGO pieces. Do you trust him?", "That's an unreliable narrator: what he says doesn't match the clues.", "do: Read a story told by a character. Look for clues that don't match what the narrator says.", "ask: Why might a narrator be biased, mistaken or not telling the whole truth?"]
   tip: Ask 'What would the pigs say?' Hearing the other side reveals the bias.
   q: ['? A clue that a narrator is unreliable | *their actions contradict their words | they use ''I'' | the story is long | it has pictures :: Contradictions.', '? Why might an author use an unreliable narrator? | *to make the reader think and question | to confuse on purpose for no reason | to save words | by accident :: Engagement and inference.', '@ Retell a fairy tale''s event as a biased villain. | First person villain | Shows bias | Reader can spot the spin']
   r: ['? A biased narrator | *tells events from a one-sided view | always lies | is the author | is a robot :: One-sided.']
@@ -28,6 +30,7 @@ p:
   tags: [reading, informational, accounts, compare]
   hook: An astronaut's diary of the Moon landing vs. a history book's description. Which tells you how it felt? Which tells you more facts?
   idea: A **firsthand account** is by someone who was there (feelings, details, limited view). A **secondhand account** is by someone who researched it (broader facts, less emotion). Comparing both gives the fullest picture.
+  k: ["Someone who was there, and someone who studied it later, tell stories differently!", "do: Read a firsthand account (a diary or letter) and a secondhand account (an encyclopedia entry) of the same event.", "ask: Which one has more feelings? Which one has more facts and numbers?", "ask: What can the firsthand account tell you that the secondhand one can't?", "Historians use both to get the fullest picture!"]
   tip: Pair a news article with an interview or diary entry on the same event.
   q: ['? A firsthand account usually includes | *personal feelings and sensory details | only statistics | many sources | footnotes :: Lived experience.', '? A secondhand account is better for | *the big picture and multiple sources | how it smelled | personal emotions | nothing :: Research overview.', '@ Compare what you''d learn from a soldier''s letter vs. a textbook about the same battle. | One thing from each | Strength of each | Limitation']
   r: ['? A grandparent describing their own childhood is | *firsthand | secondhand | fiction | a myth :: They were there.']

@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 122 of 127 |
-| IB PYP / MYP | 72 of 127 |
-| Common Core (CCSS) | 66 of 127 |
-| Singapore (Dimensions, MOE syllabi) | 54 of 127 |
-| Gifted programs | 43 of 127 |
-| NGSS | 28 of 127 |
-| Teaching approach notes | 27 of 127 |
-| C3 Social Studies | 25 of 127 |
-| California HSS | 24 of 127 |
-| ISTE | 21 of 127 |
-| CSTA Computer Science | 18 of 127 |
-| Cross-curricular | 2 of 127 |
-| Common Sense Media | 2 of 127 |
-| AI4K12 | 2 of 127 |
-| William & Mary | 1 of 127 |
-| Digital literacy | 1 of 127 |
-| Jump$tart Financial Literacy | 1 of 127 |
+| Cambridge Primary / Lower Secondary | 124 of 129 |
+| IB PYP / MYP | 73 of 129 |
+| Common Core (CCSS) | 68 of 129 |
+| Singapore (Dimensions, MOE syllabi) | 54 of 129 |
+| Gifted programs | 43 of 129 |
+| Teaching approach notes | 28 of 129 |
+| NGSS | 28 of 129 |
+| C3 Social Studies | 25 of 129 |
+| California HSS | 24 of 129 |
+| ISTE | 21 of 129 |
+| CSTA Computer Science | 18 of 129 |
+| Cross-curricular | 2 of 129 |
+| Common Sense Media | 2 of 129 |
+| AI4K12 | 2 of 129 |
+| William & Mary | 1 of 129 |
+| Digital literacy | 1 of 129 |
+| Jump$tart Financial Literacy | 1 of 129 |
 
 ## Math
 
@@ -546,14 +546,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **MCT (approach)**: Four-level analysis (Town level)
 - **Cambridge Primary English**: Stage 5 Grammar
 
-### Grade 4 · Point of View & Narration (`ela-26-point-of-view`)
+### Grade 4 · Grammar Power-Ups (`ela-26-grammar-power-ups`)
+
+- **CCSS**: L.4.1.B Form and use the progressive verb tenses
+- **CCSS**: L.4.1.C Use modal auxiliaries to convey various conditions
+- **CCSS**: L.4.1.D Order adjectives within sentences according to conventional patterns
+- **CCSS**: L.4.1.G Correctly use frequently confused words
+- **Cambridge Primary English**: Stage 5 Grammar and punctuation
+- **MCT (approach)**: Grammar Voyage
+
+### Grade 4 · Point of View & Narration (`ela-27-point-of-view`)
 
 - **CCSS**: RL.4.6 Compare points of view, first and third person
 - **CCSS**: RL.5.6 (extension) Narrator's perspective influences description
 - **Cambridge Primary English**: Stage 5 Reading — viewpoint
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · Academic Roots & Allusions (`ela-27-academic-roots`)
+### Grade 4 · Academic Roots & Allusions (`ela-28-academic-roots`)
 
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
 - **CCSS**: L.4.5.B Idioms, adages and proverbs
@@ -562,14 +571,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Vocabulary — word origins and figurative language
 - **IB PYP**: Language — word study
 
-### Grade 4 · Narrative Craft (`ela-28-narrative-craft`)
+### Grade 4 · Narrative Craft (`ela-29-narrative-craft`)
 
 - **CCSS**: W.4.3 Narratives with technique and description
 - **CCSS**: W.5.3.B (extension) Dialogue and pacing
 - **Cambridge Primary English**: Stage 5 Writing — narrative
 - **IB PYP**: Communication — writing
 
-### Grade 4 · Text Structures in Nonfiction (`ela-29-text-structures`)
+### Grade 4 · Text Structures in Nonfiction (`ela-30-text-structures`)
 
 - **CCSS**: RI.4.5 Text structure
 - **CCSS**: RI.4.3 Explain events and ideas
@@ -578,14 +587,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 4 Reading — text types and features
 - **IB PYP**: Research skills
 
-### Grade 4 · Drama & Shakespeare for Young Readers (`ela-30-drama`)
+### Grade 4 · Drama & Shakespeare for Young Readers (`ela-31-drama`)
 
 - **CCSS**: RL.4.5 Structural elements of drama
 - **CCSS**: RL.5.7 (extension) Visual and multimedia elements
 - **Cambridge Primary English**: Stage 5 Plays
 - **IB PYP**: Arts — drama
 
-### Grade 4 · The Argument Essay (`ela-31-argument-essay`)
+### Grade 4 · Research & Informative Writing (`ela-32-research-writing`)
+
+- **CCSS**: W.4.2 Write informative/explanatory texts to examine a topic and convey ideas clearly
+- **CCSS**: W.4.7 Conduct short research projects that build knowledge through investigation of different aspects of a topic
+- **CCSS**: W.4.8 Gather information from print and digital sources; take notes and categorize; provide a list of sources
+- **CCSS**: SL.4.4 Report on a topic in an organized manner using appropriate facts and details
+- **Cambridge Primary English**: Stage 5 Writing — non-fiction
+- **IB PYP**: Research skills
+
+### Grade 4 · The Argument Essay (`ela-33-argument-essay`)
 
 - **CCSS**: W.4.1 Opinion with logically ordered reasons
 - **CCSS**: W.5.1 (extension) Reasons supported by facts and details
@@ -594,7 +612,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Communication skills — writing
 - **Gifted**: Junior Great Books evaluative writing
 
-### Grade 4 · Formal Debate (`ela-32-debate`)
+### Grade 4 · Formal Debate (`ela-34-debate`)
 
 - **CCSS**: SL.4.1 Collaborative discussions
 - **CCSS**: SL.4.3 Identify reasons and evidence a speaker provides

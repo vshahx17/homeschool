@@ -4,20 +4,26 @@ qtr: 2
 idea: Great stories show instead of tell, use dialogue to reveal character, and control pacing so readers feel each moment.
 std: ['CCSS: W.4.3 Narratives with technique and description', 'CCSS: W.5.3.B (extension) Dialogue and pacing', 'Cambridge Primary English: Stage 5 Writing — narrative', 'IB PYP: Communication — writing']
 p:
-- t: Show, Don't Tell
+- t: Precise Words & Sensory Detail
+  id: precise-words-sensory
   d: 3
-  tags: [writing, show_dont_tell, description]
-  hook: '"Mia was nervous." vs. "Mia''s hands shook as she smoothed her paper for the third time." Which one lets you feel it?'
-  idea: '**Showing** uses actions, senses, dialogue and thoughts so readers infer the feeling. **Telling** names it. Strong writers mostly show, and tell only to move quickly.'
-  tip: Play 'charades writing' — he writes an emotion without naming it; you guess.
-  q: ['? Which shows anger? | He was angry. | *He slammed the door so hard the pictures rattled. | He felt mad. | Anger happened. :: Action reveals the feeling.', '? Showing makes writing | *more vivid and engaging | shorter always | less clear | boring :: Reader experiences it.', '@ Show ''the room was spooky'' without the word spooky. | Sensory details | No ''spooky'' | Creates mood']
-  r: ['? ''Her eyes sparkled as she tore open the gift'' shows | anger | *excitement | boredom | fear :: Actions and details.']
-  id: show-don-t-tell
+  m: 14
+  tags: [writing, word_choice, sensory_detail, precise_language, revision]
+  int: [stories, food, nature]
+  hook: '"The dog went across the yard." Or: "The muddy beagle bolted across the soggy lawn." Which sentence puts a movie in your head?'
+  idea: 'In Grade 3 you learned to **show** feelings. Now sharpen every sentence with **precise words**. Swap **general nouns** for **specific** ones (`dog` → `beagle`, `tree` → `oak`). Swap **weak verbs** for **strong** ones (`went` → `bolted`, `crept`, `trudged`). Add **sensory details** from all five senses, not just sight: the **smell** of wet pavement, the **crunch** of gravel. But don''t overload: one strong word beats three weak adjectives. Read aloud and ask: **Can the reader see, hear and feel it?**'
+  k: [Great writers pick the exact right word. Let's upgrade some sentences!, 'do: Write "The dog went across the yard."', 'ask: What kind of dog? How did it move? What was the yard like?', 'do: Rewrite it with a specific noun, a strong verb and one sensory detail.', 'do: Find a paragraph you wrote. Circle three weak words like went, said, nice, big. Upgrade each one.', 'ask: Which senses did you use? Can you add sound or smell, not just sight?']
+  cpa: ['Verb ladder: went → walked → trudged; noun ladder: bird → songbird → robin.', Five-senses chart for a scene before writing., Specific noun + strong verb + sensory detail.]
+  tip: Builds on Grade 3 'Show, Don't Tell'. Keep a 'tired words' list on the wall. CCSS W.4.3.D, L.4.3.A.
+  pre: ['ela:show-dont-tell']
+  q: ['? Which verb is most precise? | went | moved | *tiptoed :: Shows exactly how. ;; Which one makes a picture?', '? Which noun is most specific? | flower | plant | *sunflower :: Specific nouns paint pictures.', '? Which sentence uses a sound detail? | The sky was blue. | *Thunder rumbled over the hills. | The cake was big. :: Hearing.', '? What''s wrong with "the big, huge, giant, enormous tree"? | *Too many adjectives saying the same thing | Nothing | It needs more adjectives :: One strong word beats many weak ones.', '@ Upgrade "The man ate the food" with precise words and a sensory detail. | Specific noun | Strong verb | Sensory detail']
+  r: ['? "Trudged" is a stronger verb than… | *"walked" | "stomped" :: More precise.']
 - t: Dialogue That Reveals Character
   d: 3
   tags: [writing, dialogue, characterization]
   hook: '"Whatever," muttered Jake. One word, and you already know a lot about Jake.'
   idea: 'Good **dialogue** sounds natural, moves the plot, and reveals **personality** through word choice and tags (whispered, snapped). Use **action beats** instead of ''said'' every time: `"Fine." Jake crossed his arms.`'
+  k: ["What characters say, and how they say it, tells you who they are!", "do: Write the same line, \"Fine.\", for three characters: a grumpy teen, a nervous kid and a cheerful grandma.", "ask: How did you show who each one is? Did you change the words, the tag or the action?", "do: Replace \"said\" with an action beat: \"Fine.\" Jake crossed his arms.", "ask: What does Jake's action tell us that \"said\" didn't?"]
   tip: Eavesdrop (politely) on real conversations and notice how people really talk.
   q: ['? Which dialogue shows a shy character? | "Get out of my way!" | *"Um... sorry, is this seat taken?" | "I''m the best!" | "Hurry up!" :: Hesitation and politeness.', '? An action beat is | *an action next to dialogue that shows who''s speaking and how | a drum | a new chapter | a comma :: Replaces tags.', '@ Write two lines of dialogue between a brave knight and a nervous squire. | Distinct voices | Correct punctuation | Reveals character']
   r: ['? ''said'' can be replaced to show emotion with | *whispered or snapped | went | is | the :: Precise verbs.']
@@ -28,6 +34,7 @@ p:
   tags: [writing, pacing, structure]
   hook: In a great action scene, time seems to slow down. In a boring part, writers skip ahead. How do they control time?
   idea: '**Slow down** important moments with detail, short sentences and senses. **Speed up** transitions with summary (`Three days later…`). Build tension toward the **climax**, then resolve.'
+  k: ["Great writers speed up and slow down, like a movie director!", "ask: In a movie, when does everything go into slow motion?", "do: Write the most exciting moment of a story in slow motion: short sentences, senses, feelings.", "do: Now write a boring part fast: \"Three days later...\"", "ask: Where in your story should you slow down? Where should you speed up?"]
   tip: Have him slow down a 1-second moment (catching a ball) into a full paragraph.
   q: ['? To slow down a dramatic moment, writers | *add sensory detail and short sentences | skip it | summarise | end the chapter :: Stretch time.', '? ''Three weeks passed'' is a way to | slow down | *speed up | add dialogue | describe :: Summary.', '@ Slow down the moment of opening a mysterious letter in 3–4 sentences. | Sensory detail | Short punchy sentences | Builds suspense']
   r: ['? The climax should be | *the most intense moment | the first page | skipped | summarised :: Peak tension.']

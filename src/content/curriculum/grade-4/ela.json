@@ -119,7 +119,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Prepositional phrases tell where, when and which. Let's hunt them!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a toy on, under, beside, then behind a chair. Say where it is each time."
+            },
+            {
+              "kind": "ask",
+              "text": "Which little word changed each time? Those are prepositions!"
+            },
+            {
+              "kind": "do",
+              "text": "In \"The cat on the roof stared at the dog\", find both phrases that start with a preposition."
+            },
+            {
+              "kind": "ask",
+              "text": "Which phrase tells which cat? Which tells where it stared?"
+            },
+            {
+              "kind": "say",
+              "text": "A phrase can describe a noun like an adjective, or a verb like an adverb!"
+            }
+          ]
         },
         {
           "slug": "ela-25-2-appositives-clauses-action",
@@ -200,7 +226,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's add extra information to sentences, neatly tucked between commas!"
+            },
+            {
+              "kind": "do",
+              "text": "Write \"My dog loves the beach.\" Add who your dog is between commas: \"My dog, a fluffy poodle, loves the beach.\""
+            },
+            {
+              "kind": "ask",
+              "text": "If you remove the part between the commas, is the sentence still complete?"
+            },
+            {
+              "kind": "say",
+              "text": "That extra part is an appositive. It renames the noun!"
+            },
+            {
+              "kind": "do",
+              "text": "Now add a \"which\" clause: \"The robot, which I built, can dance.\""
+            },
+            {
+              "kind": "ask",
+              "text": "When do we need commas around a clause, and when don't we?"
+            }
+          ]
         },
         {
           "slug": "ela-25-3-four-level-sentence-x",
@@ -284,7 +336,29 @@
             ]
           },
           "depth": "full",
-          "extension": "Find a sentence in a classic novel with at least two phrases and two clauses, and X-ray it."
+          "extension": "Find a sentence in a classic novel with at least two phrases and two clauses, and X-ray it.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's X-ray a sentence on four levels, like a real grammarian!"
+            },
+            {
+              "kind": "do",
+              "text": "Write: \"The knight with the red shield rode toward the castle.\""
+            },
+            {
+              "kind": "do",
+              "text": "Level 1: label every word's part of speech. Level 2: find the subject and predicate."
+            },
+            {
+              "kind": "ask",
+              "text": "Level 3: which groups of words are prepositional phrases?"
+            },
+            {
+              "kind": "ask",
+              "text": "Level 4: how many clauses are there? Is it simple, compound or complex?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -339,7 +413,493 @@
       ]
     },
     {
-      "slug": "ela-26-point-of-view",
+      "slug": "ela-26-grammar-power-ups",
+      "title": "Grammar Power-Ups",
+      "summary": "Progressive tenses and modal verbs, the hidden rule for ordering adjectives, and the commonly confused words that trip up even adults.",
+      "big_idea": "Precise grammar lets you say exactly what you mean, from actions still happening, to how sure you are, to which word you really need.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.4.1.B Form and use the progressive verb tenses"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.4.1.C Use modal auxiliaries to convey various conditions"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.4.1.D Order adjectives within sentences according to conventional patterns"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.4.1.G Correctly use frequently confused words"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 5 Grammar and punctuation"
+        },
+        {
+          "framework": "MCT (approach)",
+          "ref": "Grammar Voyage"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-26-1-progressive-modals",
+          "title": "Ongoing Actions & How Sure You Are",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "verbs",
+            "progressive_tense",
+            "modals"
+          ],
+          "interest_tags": [
+            "adventure",
+            "sports"
+          ],
+          "prerequisites": [
+            "ela-16-2-verb-tenses"
+          ],
+          "spark": {
+            "hook": "\"I run.\" \"I am running.\" \"I might run.\" \"I must run!\" Same verb, but each one tells you something different. What?",
+            "concept": "**Progressive tenses** show an action **in progress**, using a form of **be** + **-ing**: past `I **was** running`, present `I **am** running`, future `I **will be** running`. Use them when an action is ongoing or interrupted (\"I **was reading** when the phone rang\"). **Modal verbs** are helpers that show **how likely**, **possible** or **necessary** something is: `can` / `could` (ability), `may` / `might` (possibility, permission), `should` (advice), `must` (necessity), `will` / `would`. \"You **might** win\" is less sure than \"You **will** win\".",
+            "narration": "\"I run.\" \"I am running.\" \"I might run.\" \"I must run!\" Same verb, but each one tells you something different. What? Progressive tenses show an action in progress, using a form of be + -ing: past I was running, present I am running, future I will be running. Use them when an action is ongoing or interrupted (\"I was reading when the phone rang\"). Modal verbs are helpers that show how likely, possible or necessary something is: can / could (ability), may / might (possibility, permission), should (advice), must (necessity), will / would. \"You might win\" is less sure than \"You will win\".",
+            "parent_tip": "The certainty line (might → may → could → should → will → must) is a great visual. CCSS L.4.1.B–C.",
+            "cpa": {
+              "concrete": "Act out: freeze mid-action and describe it in the progressive.",
+              "pictorial": "Certainty line from 'might' to 'must'.",
+              "abstract": "be + -ing; modal + verb."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which sentence is in the past progressive?",
+                "choices": [
+                  "I ran.",
+                  "I was running.",
+                  "I will run."
+                ],
+                "answer": 1,
+                "explain": "was + -ing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "\"I ___ reading when the bell rang.\"",
+                "choices": [
+                  "am",
+                  "was",
+                  "will"
+                ],
+                "answer": 1,
+                "hint": "When did the bell ring?",
+                "explain": "Past action interrupted."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which modal shows the action is necessary?",
+                "choices": [
+                  "might",
+                  "must",
+                  "could"
+                ],
+                "answer": 1,
+                "explain": "Must = no choice."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is least certain?",
+                "choices": [
+                  "It will snow.",
+                  "It might snow.",
+                  "It must snow."
+                ],
+                "answer": 1,
+                "explain": "Might is a maybe."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write a sentence using a progressive tense and another using a modal verb, and explain each.",
+                "look_for": [
+                  "Correct progressive",
+                  "Correct modal",
+                  "Explains the meaning"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "\"Will be swimming\" is…",
+                "choices": [
+                  "Future progressive",
+                  "Past progressive"
+                ],
+                "answer": 0,
+                "explain": "Future + ongoing."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Helper verbs can change time and certainty. Let's play with them!"
+            },
+            {
+              "kind": "do",
+              "text": "Say what you are doing right now with \"I am ___ing\". Then what you were doing an hour ago with \"I was ___ing\"."
+            },
+            {
+              "kind": "ask",
+              "text": "What do the -ing verbs tell us that \"I read\" doesn't?"
+            },
+            {
+              "kind": "do",
+              "text": "Finish this sentence five ways: \"Tomorrow it ___ rain.\" Use will, might, could, should and must."
+            },
+            {
+              "kind": "ask",
+              "text": "Which one sounds most sure? Which one sounds least sure?"
+            },
+            {
+              "kind": "do",
+              "text": "Write a sentence where one action interrupts another: \"I was ___ when ___.\""
+            }
+          ]
+        },
+        {
+          "slug": "ela-26-2-adjective-order",
+          "title": "The Secret Order of Adjectives",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "adjectives",
+            "word_order",
+            "language_patterns"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "food"
+          ],
+          "prerequisites": [
+            "ela-26-1-progressive-modals"
+          ],
+          "spark": {
+            "hook": "\"A red big old ball\" sounds strange. \"A big old red ball\" sounds right. You knew it, but do you know the rule you're following?",
+            "concept": "English speakers put adjectives in a hidden order: **Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose**, then the **noun**. \"A **lovely little old round red Italian wooden** sleeping box\"! A memory trick: **OSASCOMP**. You rarely use more than two or three, but the order still matters: \"a **lovely old** house\" sounds right and \"an old lovely house\" sounds odd. Native speakers learn this by ear; knowing the rule helps editing and helps people learning English.",
+            "narration": "\"A red big old ball\" sounds strange. \"A big old red ball\" sounds right. You knew it, but do you know the rule you're following? English speakers put adjectives in a hidden order: Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose, then the noun. \"A lovely little old round red Italian wooden sleeping box\"! A memory trick: OSASCOMP. You rarely use more than two or three, but the order still matters: \"a lovely old house\" sounds right and \"an old lovely house\" sounds odd. Native speakers learn this by ear; knowing the rule helps editing and helps people learning English.",
+            "parent_tip": "Kids learning English as a second language find this especially useful. Make it a game: whoever builds the longest correct chain wins. CCSS L.4.1.D.",
+            "cpa": {
+              "concrete": "Shuffle adjective cards and arrange them in order.",
+              "pictorial": "OSASCOMP chart with one example per column.",
+              "abstract": "Opinion, size, age, shape, colour, origin, material, purpose + noun."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is in the usual order?",
+                "choices": [
+                  "a red big ball",
+                  "a big red ball",
+                  "a ball big red"
+                ],
+                "answer": 1,
+                "explain": "Size before colour."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is in the usual order?",
+                "choices": [
+                  "a beautiful old wooden chair",
+                  "a wooden old beautiful chair",
+                  "an old wooden beautiful chair"
+                ],
+                "answer": 0,
+                "explain": "Opinion, age, material."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the adjectives in order before \"car\".",
+                "items": [
+                  "shiny",
+                  "small",
+                  "blue",
+                  "German"
+                ],
+                "explain": "Opinion, size, colour, origin."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In OSASCOMP, what does C stand for?",
+                "choices": [
+                  "Cost",
+                  "Colour",
+                  "Cute"
+                ],
+                "answer": 1,
+                "explain": "Opinion, Size, Age, Shape, Colour…"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe an object with three adjectives in the correct order and explain the order.",
+                "look_for": [
+                  "Three adjectives",
+                  "Correct order",
+                  "Names the categories"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Colour usually comes…",
+                "choices": [
+                  "After size",
+                  "Before opinion"
+                ],
+                "answer": 0,
+                "explain": "Size → colour."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You follow a secret rule about adjectives every day without knowing it. Let's uncover it!"
+            },
+            {
+              "kind": "ask",
+              "text": "Which sounds right: \"a red big ball\" or \"a big red ball\"? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "The secret order is: opinion, size, age, shape, colour, origin, material, purpose. Try saying OSASCOMP!"
+            },
+            {
+              "kind": "do",
+              "text": "Write adjective cards: lovely, little, old, round, red, Italian, wooden. Arrange them before the word \"box\"."
+            },
+            {
+              "kind": "ask",
+              "text": "Does your order match OSASCOMP? Read it aloud. Does it sound right?"
+            },
+            {
+              "kind": "do",
+              "text": "Describe your favourite toy using three adjectives in the right order."
+            }
+          ]
+        },
+        {
+          "slug": "ela-26-3-confused-words",
+          "title": "Commonly Confused Words",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "spelling",
+            "homophones",
+            "usage",
+            "editing"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "humour"
+          ],
+          "prerequisites": [
+            "ela-26-2-adjective-order"
+          ],
+          "spark": {
+            "hook": "\"Their going too the park to.\" Three mistakes in six words, and a spell-checker won't catch any of them! Why not?",
+            "concept": "**Homophones** sound the same but are spelled differently and mean different things, so spell-checkers miss them. Learn the big ones with tricks: **to** (direction: go to school) / **too** (also, or too much: it has an extra o, like extra) / **two** (2). **there** (place: here and there) / **their** (belongs to them: has \"heir\") / **they're** (they are). **your** (belongs to you) / **you're** (you are). **its** (belongs to it) / **it's** (it is). Test contractions by **expanding**: if \"it is\" fits, use **it's**.",
+            "narration": "\"Their going too the park to.\" Three mistakes in six words, and a spell-checker won't catch any of them! Why not? Homophones sound the same but are spelled differently and mean different things, so spell-checkers miss them. Learn the big ones with tricks: to (direction: go to school) / too (also, or too much: it has an extra o, like extra) / two (2). there (place: here and there) / their (belongs to them: has \"heir\") / they're (they are). your (belongs to you) / you're (you are). its (belongs to it) / it's (it is). Test contractions by expanding: if \"it is\" fits, use it's.",
+            "parent_tip": "Teach one pair per day and hunt for it in real writing. CCSS L.4.1.G.",
+            "cpa": {
+              "concrete": "Homophone trick cards; a 'homophone hunt' in your own writing.",
+              "pictorial": "Expand-the-contraction test: it's → it is.",
+              "abstract": "there/their/they're, to/too/two, your/you're, its/it's."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "\"___ going to the beach.\"",
+                "choices": [
+                  "Their",
+                  "There",
+                  "They're"
+                ],
+                "answer": 2,
+                "explain": "They are going."
+              },
+              {
+                "kind": "choice",
+                "prompt": "\"I want to come ___!\"",
+                "choices": [
+                  "to",
+                  "too",
+                  "two"
+                ],
+                "answer": 1,
+                "explain": "Too = also."
+              },
+              {
+                "kind": "choice",
+                "prompt": "\"The dog wagged ___ tail.\"",
+                "choices": [
+                  "it's",
+                  "its"
+                ],
+                "answer": 1,
+                "hint": "Try saying \"it is\" instead.",
+                "explain": "Belongs to it; \"it is tail\" doesn't work."
+              },
+              {
+                "kind": "choice",
+                "prompt": "\"___ the best!\"",
+                "choices": [
+                  "Your",
+                  "You're"
+                ],
+                "answer": 1,
+                "explain": "You are the best."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Fix this sentence and explain each change: \"Your going to love there new puppy, its so cute.\"",
+                "look_for": [
+                  "You're",
+                  "their",
+                  "it's, with explanations"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which means \"belongs to them\"?",
+                "choices": [
+                  "their",
+                  "there",
+                  "they're"
+                ],
+                "answer": 0,
+                "explain": "Has \"heir\" in it."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "These words sound the same, but they mean totally different things. Let's outsmart them!"
+            },
+            {
+              "kind": "say",
+              "text": "Trick: if you can say \"they are\", use they're. If it's a place, use there (it has \"here\" inside). If it belongs to them, use their."
+            },
+            {
+              "kind": "do",
+              "text": "Fix this: \"Their going too the park to.\" Read each word and test it."
+            },
+            {
+              "kind": "ask",
+              "text": "How did you know \"too\" should be \"to\"? What does the extra o in \"too\" mean?"
+            },
+            {
+              "kind": "do",
+              "text": "Write one sentence that uses there, their and they're correctly."
+            },
+            {
+              "kind": "ask",
+              "text": "Why can't a spell-checker find these mistakes?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-26-osce-grammar-rescue-squad",
+          "title": "The Grammar Rescue Squad",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "A short 'email from a friend' with 8 planted errors (confused words, adjective order, wrong progressive or modal). Red pen.",
+          "scenario_prompt": "Say: 'This email needs rescuing before it's sent! Find and fix all 8 errors and give the trick or rule for each.'",
+          "materials": [
+            "Email with 8 errors",
+            "Red pen"
+          ],
+          "twist_question": "'Your friend says \"Spell-check found nothing, so it's perfect.\" What do you tell them?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "How many of the 8 errors were fixed correctly?",
+              "max": 2,
+              "levels": {
+                "0": "0–3.",
+                "1": "4–6.",
+                "2": "7–8."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did they explain a rule or trick for each fix?",
+              "max": 2,
+              "levels": {
+                "0": "None.",
+                "1": "Some.",
+                "2": "Most fixes explained."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could they explain why spell-check misses these?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Partly.",
+                "2": "Explains homophones are real words"
+              }
+            }
+          ],
+          "extension": "Make a homophone quiz for the family."
+        }
+      ]
+    },
+    {
+      "slug": "ela-27-point-of-view",
       "title": "Point of View & Narration",
       "summary": "First, Second & Third Person. Unreliable & Biased Narrators. Firsthand vs. Secondhand Accounts.",
       "big_idea": "Who tells a story changes what we know and how we feel. Readers compare narrators, and writers choose them on purpose.",
@@ -364,7 +924,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-26-1-first-second-third-person",
+          "slug": "ela-27-1-first-second-third-person",
           "title": "First, Second & Third Person",
           "difficulty": 3,
           "is_core": true,
@@ -442,10 +1002,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Who's telling the story changes everything. Let's go deeper!"
+            },
+            {
+              "kind": "ask",
+              "text": "In third person, can the narrator know what every character thinks?"
+            },
+            {
+              "kind": "say",
+              "text": "A limited narrator knows one character's thoughts. An omniscient narrator knows everyone's!"
+            },
+            {
+              "kind": "do",
+              "text": "Write two sentences about a soccer match: one limited (only the goalie's thoughts), one omniscient (everyone's)."
+            },
+            {
+              "kind": "ask",
+              "text": "Second person uses \"you\". Why do you think it's rare in stories?"
+            }
+          ]
         },
         {
-          "slug": "ela-26-2-unreliable-biased-narrators",
+          "slug": "ela-27-2-unreliable-biased-narrators",
           "title": "Unreliable & Biased Narrators",
           "difficulty": 4,
           "is_core": true,
@@ -461,7 +1043,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "ela-26-1-first-second-third-person"
+            "ela-27-1-first-second-third-person"
           ],
           "spark": {
             "hook": "The wolf in \"The True Story of the Three Little Pigs\" claims he just had a cold. Do you believe him?",
@@ -525,10 +1107,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sometimes the narrator doesn't tell the whole truth!"
+            },
+            {
+              "kind": "ask",
+              "text": "Your little brother says, \"I didn't touch your LEGO.\" But his hands are covered in LEGO pieces. Do you trust him?"
+            },
+            {
+              "kind": "say",
+              "text": "That's an unreliable narrator: what he says doesn't match the clues."
+            },
+            {
+              "kind": "do",
+              "text": "Read a story told by a character. Look for clues that don't match what the narrator says."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might a narrator be biased, mistaken or not telling the whole truth?"
+            }
+          ]
         },
         {
-          "slug": "ela-26-3-firsthand-secondhand-accounts",
+          "slug": "ela-27-3-firsthand-secondhand-accounts",
           "title": "Firsthand vs. Secondhand Accounts",
           "difficulty": 4,
           "is_core": true,
@@ -542,7 +1146,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-26-2-unreliable-biased-narrators"
+            "ela-27-2-unreliable-biased-narrators"
           ],
           "spark": {
             "hook": "An astronaut's diary of the Moon landing vs. a history book's description. Which tells you how it felt? Which tells you more facts?",
@@ -606,12 +1210,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Someone who was there, and someone who studied it later, tell stories differently!"
+            },
+            {
+              "kind": "do",
+              "text": "Read a firsthand account (a diary or letter) and a secondhand account (an encyclopedia entry) of the same event."
+            },
+            {
+              "kind": "ask",
+              "text": "Which one has more feelings? Which one has more facts and numbers?"
+            },
+            {
+              "kind": "ask",
+              "text": "What can the firsthand account tell you that the secondhand one can't?"
+            },
+            {
+              "kind": "say",
+              "text": "Historians use both to get the fullest picture!"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-26-osce-two-witness-reporter",
+          "slug": "ela-27-osce-two-witness-reporter",
           "title": "The Two-Witness Reporter",
           "minutes": 10,
           "xp": 25,
@@ -661,9 +1287,9 @@
       ]
     },
     {
-      "slug": "ela-27-academic-roots",
+      "slug": "ela-28-academic-roots",
       "title": "Academic Roots & Allusions",
-      "summary": "Roots of Thinking & Speaking. Allusions to Myth. Idioms, Adages & Proverbs.",
+      "summary": "Roots of Thinking & Speaking. Allusions to Myth. Adages & Proverbs Around the World.",
       "big_idea": "Academic words are built from Greek and Latin parts, and many everyday expressions allude to myths and literature.",
       "quarter": 2,
       "standards": [
@@ -694,7 +1320,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-27-1-roots-thinking-speaking",
+          "slug": "ela-28-1-roots-thinking-speaking",
           "title": "Roots of Thinking & Speaking",
           "difficulty": 3,
           "is_core": true,
@@ -772,10 +1398,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Latin roots help you unlock hundreds of big words!"
+            },
+            {
+              "kind": "do",
+              "text": "Write these roots: dict (say), rupt (break), spect (look), ject (throw)."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you think \"interrupt\" means? What about \"inspect\"?"
+            },
+            {
+              "kind": "do",
+              "text": "Find three words with each root. Use a dictionary to check."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you guess what \"predict\" means? Pre means before and dict means say!"
+            }
+          ]
         },
         {
-          "slug": "ela-27-2-allusions-myth",
+          "slug": "ela-28-2-allusions-myth",
           "title": "Allusions to Myth",
           "difficulty": 3,
           "is_core": true,
@@ -790,7 +1438,7 @@
             "mythology"
           ],
           "prerequisites": [
-            "ela-27-1-roots-thinking-speaking"
+            "ela-28-1-roots-thinking-speaking"
           ],
           "spark": {
             "hook": "\"That homework was my Achilles' heel.\" \"Opening that box was a Pandora's box.\" What do these mean — and where do they come from?",
@@ -857,29 +1505,61 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some phrases borrow their meaning from ancient myths!"
+            },
+            {
+              "kind": "ask",
+              "text": "Achilles was a hero who could only be hurt on his heel. What's an \"Achilles' heel\"?"
+            },
+            {
+              "kind": "do",
+              "text": "Read the myth of King Midas. What happened to everything he touched?"
+            },
+            {
+              "kind": "ask",
+              "text": "If someone has \"the Midas touch\", what does that mean?"
+            },
+            {
+              "kind": "do",
+              "text": "Use one mythological allusion in a sentence about your own life."
+            }
+          ]
         },
         {
-          "slug": "ela-27-3-idioms-adages-proverbs",
-          "title": "Idioms, Adages & Proverbs",
-          "difficulty": 2,
+          "slug": "ela-28-3-adages-proverbs",
+          "title": "Adages & Proverbs Around the World",
+          "difficulty": 3,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 13,
           "xp": 10,
           "concept_tags": [
-            "idioms",
+            "vocabulary",
             "proverbs",
+            "adages",
+            "culture",
             "figurative_language"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "stories",
+            "travel"
+          ],
           "prerequisites": [
-            "ela-27-2-allusions-myth"
+            "ela-17-5-idioms-nonliteral"
           ],
           "spark": {
-            "hook": "\"It's raining cats and dogs.\" Nobody has ever seen a falling poodle. So why do we say it?",
-            "concept": "**Idioms** mean something different from their words (`break the ice`). **Adages** and **proverbs** are short sayings of wisdom (`The early bird catches the worm`). They often come from history and vary by culture.",
-            "narration": "\"It's raining cats and dogs.\" Nobody has ever seen a falling poodle. So why do we say it? Idioms mean something different from their words (break the ice). Adages and proverbs are short sayings of wisdom (The early bird catches the worm). They often come from history and vary by culture.",
-            "parent_tip": "Collect proverbs from your family's languages and compare their meanings."
+            "hook": "\"Don't count your chickens before they hatch.\" There are no chickens in your life. So why do grandparents keep saying it?",
+            "concept": "You met **idioms** in Grade 3. **Adages** and **proverbs** are different: they are short, old sayings that give **advice** or state a **truth** about life. \"**Look before you leap**\" (think before acting). \"**Actions speak louder than words**.\" \"**Many hands make light work**.\" Every culture has its own, and many say the **same idea** in different ways: English \"Rome wasn't built in a day\" and the Chinese proverb \"A journey of a thousand miles begins with a single step\" both mean big things take time and small steps. To understand one, ask: **What advice is it giving? When would someone say this?**",
+            "narration": "\"Don't count your chickens before they hatch.\" There are no chickens in your life. So why do grandparents keep saying it? You met idioms in Grade 3. Adages and proverbs are different: they are short, old sayings that give advice or state a truth about life. \"Look before you leap\" (think before acting). \"Actions speak louder than words.\" \"Many hands make light work.\" Every culture has its own, and many say the same idea in different ways: English \"Rome wasn't built in a day\" and the Chinese proverb \"A journey of a thousand miles begins with a single step\" both mean big things take time and small steps. To understand one, ask: What advice is it giving? When would someone say this?",
+            "parent_tip": "Family proverbs in heritage languages make this rich. Builds on Grade 3 idioms. CCSS L.4.5.B.",
+            "cpa": {
+              "concrete": "Collect family proverbs and their meanings.",
+              "pictorial": "Proverb card: saying, advice, a time you'd use it.",
+              "abstract": "Proverb → advice → situation."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -887,35 +1567,70 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "'Break the ice' means",
+                "prompt": "\"Look before you leap\" advises you to…",
                 "choices": [
-                  "start a conversation in an awkward situation",
-                  "smash ice",
-                  "be cold",
-                  "leave"
+                  "Think before you act",
+                  "Jump very high",
+                  "Always look down"
                 ],
                 "answer": 0,
-                "explain": "Easing tension."
+                "hint": "What could go wrong if you leap without looking?",
+                "explain": "Be careful first."
               },
               {
                 "kind": "choice",
-                "prompt": "'Don't count your chickens before they hatch' advises",
+                "prompt": "Which is a proverb, not an idiom?",
                 "choices": [
-                  "don't assume success too early",
-                  "buy eggs",
-                  "count carefully",
-                  "farm"
+                  "It's raining cats and dogs",
+                  "Many hands make light work",
+                  "Break a leg"
+                ],
+                "answer": 1,
+                "explain": "Proverbs give advice or truths."
+              },
+              {
+                "kind": "choice",
+                "prompt": "\"Rome wasn't built in a day\" means…",
+                "choices": [
+                  "Big things take time",
+                  "Rome is old",
+                  "Building is easy"
                 ],
                 "answer": 0,
                 "explain": "Patience."
               },
               {
+                "kind": "sort",
+                "prompt": "Match the proverb to its advice.",
+                "buckets": [
+                  {
+                    "label": "Be patient",
+                    "items": [
+                      "Rome wasn't built in a day"
+                    ]
+                  },
+                  {
+                    "label": "Work together",
+                    "items": [
+                      "Many hands make light work"
+                    ]
+                  },
+                  {
+                    "label": "Do, don't just say",
+                    "items": [
+                      "Actions speak louder than words"
+                    ]
+                  }
+                ],
+                "explain": "Same advice, different words."
+              },
+              {
                 "kind": "voice",
-                "prompt": "Explain a proverb from your family's culture.",
+                "prompt": "Explain a proverb and describe a real situation where it fits.",
                 "look_for": [
-                  "States the proverb",
-                  "Explains meaning",
-                  "Gives an example"
+                  "States the advice",
+                  "Describes a fitting situation",
+                  "Explains the connection"
                 ]
               }
             ]
@@ -925,24 +1640,48 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "'Piece of cake' means",
+                "prompt": "Proverbs usually give…",
                 "choices": [
-                  "very easy",
-                  "dessert",
-                  "sharing",
-                  "hungry"
+                  "Advice about life",
+                  "Science facts"
                 ],
                 "answer": 0,
-                "explain": "Idiom for easy."
+                "explain": "Wisdom."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Proverbs are tiny packages of wisdom. Let's unwrap some!"
+            },
+            {
+              "kind": "ask",
+              "text": "\"Don't count your chickens before they hatch.\" What advice is hiding in it?"
+            },
+            {
+              "kind": "do",
+              "text": "Ask a grandparent or family member for a proverb they grew up with, maybe in another language. Write it and its meaning."
+            },
+            {
+              "kind": "ask",
+              "text": "When would someone say \"Actions speak louder than words\"? Think of a real situation."
+            },
+            {
+              "kind": "do",
+              "text": "Match two proverbs from different cultures that give the same advice."
+            },
+            {
+              "kind": "ask",
+              "text": "Which proverb do you think gives the best advice? Why?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-27-osce-myth-museum-curator",
+          "slug": "ela-28-osce-myth-museum-curator",
           "title": "The Myth Museum Curator",
           "minutes": 10,
           "xp": 25,
@@ -992,9 +1731,9 @@
       ]
     },
     {
-      "slug": "ela-28-narrative-craft",
+      "slug": "ela-29-narrative-craft",
       "title": "Narrative Craft",
-      "summary": "Show, Don't Tell. Dialogue That Reveals Character. Pacing & Story Arcs.",
+      "summary": "Precise Words & Sensory Detail. Dialogue That Reveals Character. Pacing & Story Arcs.",
       "big_idea": "Great stories show instead of tell, use dialogue to reveal character, and control pacing so readers feel each moment.",
       "quarter": 2,
       "standards": [
@@ -1017,24 +1756,37 @@
       ],
       "pearls": [
         {
-          "slug": "ela-28-1-show-don-t-tell",
-          "title": "Show, Don't Tell",
+          "slug": "ela-29-1-precise-words-sensory",
+          "title": "Precise Words & Sensory Detail",
           "difficulty": 3,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 14,
           "xp": 10,
           "concept_tags": [
             "writing",
-            "show_dont_tell",
-            "description"
+            "word_choice",
+            "sensory_detail",
+            "precise_language",
+            "revision"
           ],
-          "interest_tags": [],
-          "prerequisites": [],
+          "interest_tags": [
+            "stories",
+            "food",
+            "nature"
+          ],
+          "prerequisites": [
+            "ela-20-2-show-dont-tell"
+          ],
           "spark": {
-            "hook": "\"Mia was nervous.\" vs. \"Mia's hands shook as she smoothed her paper for the third time.\" Which one lets you feel it?",
-            "concept": "**Showing** uses actions, senses, dialogue and thoughts so readers infer the feeling. **Telling** names it. Strong writers mostly show, and tell only to move quickly.",
-            "narration": "\"Mia was nervous.\" vs. \"Mia's hands shook as she smoothed her paper for the third time.\" Which one lets you feel it? Showing uses actions, senses, dialogue and thoughts so readers infer the feeling. Telling names it. Strong writers mostly show, and tell only to move quickly.",
-            "parent_tip": "Play 'charades writing' — he writes an emotion without naming it; you guess."
+            "hook": "\"The dog went across the yard.\" Or: \"The muddy beagle bolted across the soggy lawn.\" Which sentence puts a movie in your head?",
+            "concept": "In Grade 3 you learned to **show** feelings. Now sharpen every sentence with **precise words**. Swap **general nouns** for **specific** ones (`dog` → `beagle`, `tree` → `oak`). Swap **weak verbs** for **strong** ones (`went` → `bolted`, `crept`, `trudged`). Add **sensory details** from all five senses, not just sight: the **smell** of wet pavement, the **crunch** of gravel. But don't overload: one strong word beats three weak adjectives. Read aloud and ask: **Can the reader see, hear and feel it?**",
+            "narration": "\"The dog went across the yard.\" Or: \"The muddy beagle bolted across the soggy lawn.\" Which sentence puts a movie in your head? In Grade 3 you learned to show feelings. Now sharpen every sentence with precise words. Swap general nouns for specific ones (dog → beagle, tree → oak). Swap weak verbs for strong ones (went → bolted, crept, trudged). Add sensory details from all five senses, not just sight: the smell of wet pavement, the crunch of gravel. But don't overload: one strong word beats three weak adjectives. Read aloud and ask: Can the reader see, hear and feel it?",
+            "parent_tip": "Builds on Grade 3 'Show, Don't Tell'. Keep a 'tired words' list on the wall. CCSS W.4.3.D, L.4.3.A.",
+            "cpa": {
+              "concrete": "Verb ladder: went → walked → trudged; noun ladder: bird → songbird → robin.",
+              "pictorial": "Five-senses chart for a scene before writing.",
+              "abstract": "Specific noun + strong verb + sensory detail."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1042,35 +1794,56 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Which shows anger?",
+                "prompt": "Which verb is most precise?",
                 "choices": [
-                  "He was angry.",
-                  "He slammed the door so hard the pictures rattled.",
-                  "He felt mad.",
-                  "Anger happened."
+                  "went",
+                  "moved",
+                  "tiptoed"
                 ],
-                "answer": 1,
-                "explain": "Action reveals the feeling."
+                "answer": 2,
+                "hint": "Which one makes a picture?",
+                "explain": "Shows exactly how."
               },
               {
                 "kind": "choice",
-                "prompt": "Showing makes writing",
+                "prompt": "Which noun is most specific?",
                 "choices": [
-                  "more vivid and engaging",
-                  "shorter always",
-                  "less clear",
-                  "boring"
+                  "flower",
+                  "plant",
+                  "sunflower"
+                ],
+                "answer": 2,
+                "explain": "Specific nouns paint pictures."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which sentence uses a sound detail?",
+                "choices": [
+                  "The sky was blue.",
+                  "Thunder rumbled over the hills.",
+                  "The cake was big."
+                ],
+                "answer": 1,
+                "explain": "Hearing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What's wrong with \"the big, huge, giant, enormous tree\"?",
+                "choices": [
+                  "Too many adjectives saying the same thing",
+                  "Nothing",
+                  "It needs more adjectives"
                 ],
                 "answer": 0,
-                "explain": "Reader experiences it."
+                "explain": "One strong word beats many weak ones."
               },
               {
                 "kind": "voice",
-                "prompt": "Show 'the room was spooky' without the word spooky.",
+                "prompt": "Upgrade \"The man ate the food\" with precise words and a sensory detail.",
                 "look_for": [
-                  "Sensory details",
-                  "No 'spooky'",
-                  "Creates mood"
+                  "Specific noun",
+                  "Strong verb",
+                  "Sensory detail"
                 ]
               }
             ]
@@ -1080,22 +1853,46 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "'Her eyes sparkled as she tore open the gift' shows",
+                "prompt": "\"Trudged\" is a stronger verb than…",
                 "choices": [
-                  "anger",
-                  "excitement",
-                  "boredom",
-                  "fear"
+                  "\"walked\"",
+                  "\"stomped\""
                 ],
-                "answer": 1,
-                "explain": "Actions and details."
+                "answer": 0,
+                "explain": "More precise."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Great writers pick the exact right word. Let's upgrade some sentences!"
+            },
+            {
+              "kind": "do",
+              "text": "Write \"The dog went across the yard.\""
+            },
+            {
+              "kind": "ask",
+              "text": "What kind of dog? How did it move? What was the yard like?"
+            },
+            {
+              "kind": "do",
+              "text": "Rewrite it with a specific noun, a strong verb and one sensory detail."
+            },
+            {
+              "kind": "do",
+              "text": "Find a paragraph you wrote. Circle three weak words like went, said, nice, big. Upgrade each one."
+            },
+            {
+              "kind": "ask",
+              "text": "Which senses did you use? Can you add sound or smell, not just sight?"
+            }
+          ]
         },
         {
-          "slug": "ela-28-2-dialogue-that-reveals-character",
+          "slug": "ela-29-2-dialogue-that-reveals-character",
           "title": "Dialogue That Reveals Character",
           "difficulty": 3,
           "is_core": true,
@@ -1108,7 +1905,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-28-1-show-don-t-tell"
+            "ela-29-1-precise-words-sensory"
           ],
           "spark": {
             "hook": "\"Whatever,\" muttered Jake. One word, and you already know a lot about Jake.",
@@ -1172,10 +1969,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "What characters say, and how they say it, tells you who they are!"
+            },
+            {
+              "kind": "do",
+              "text": "Write the same line, \"Fine.\", for three characters: a grumpy teen, a nervous kid and a cheerful grandma."
+            },
+            {
+              "kind": "ask",
+              "text": "How did you show who each one is? Did you change the words, the tag or the action?"
+            },
+            {
+              "kind": "do",
+              "text": "Replace \"said\" with an action beat: \"Fine.\" Jake crossed his arms."
+            },
+            {
+              "kind": "ask",
+              "text": "What does Jake's action tell us that \"said\" didn't?"
+            }
+          ]
         },
         {
-          "slug": "ela-28-3-pacing-story-arcs",
+          "slug": "ela-29-3-pacing-story-arcs",
           "title": "Pacing & Story Arcs",
           "difficulty": 4,
           "is_core": false,
@@ -1188,7 +2007,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-28-2-dialogue-that-reveals-character"
+            "ela-29-2-dialogue-that-reveals-character"
           ],
           "spark": {
             "hook": "In a great action scene, time seems to slow down. In a boring part, writers skip ahead. How do they control time?",
@@ -1252,12 +2071,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Great writers speed up and slow down, like a movie director!"
+            },
+            {
+              "kind": "ask",
+              "text": "In a movie, when does everything go into slow motion?"
+            },
+            {
+              "kind": "do",
+              "text": "Write the most exciting moment of a story in slow motion: short sentences, senses, feelings."
+            },
+            {
+              "kind": "do",
+              "text": "Now write a boring part fast: \"Three days later...\""
+            },
+            {
+              "kind": "ask",
+              "text": "Where in your story should you slow down? Where should you speed up?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-28-osce-short-story-studio",
+          "slug": "ela-29-osce-short-story-studio",
           "title": "The Short Story Studio",
           "minutes": 10,
           "xp": 25,
@@ -1307,9 +2148,9 @@
       ]
     },
     {
-      "slug": "ela-29-text-structures",
+      "slug": "ela-30-text-structures",
       "title": "Text Structures in Nonfiction",
-      "summary": "Five Text Structures. Main Idea with Multiple Details. Reading Diagrams, Maps & Timelines.",
+      "summary": "Comparing How Two Texts Are Built. Reading Like a Researcher: Combining Two Sources. Reading Diagrams, Maps & Timelines.",
       "big_idea": "Informational writers organise ideas in patterns — chronology, cause and effect, compare and contrast, problem and solution. Spotting the pattern unlocks the text.",
       "quarter": 3,
       "standards": [
@@ -1340,126 +2181,35 @@
       ],
       "pearls": [
         {
-          "slug": "ela-29-1-five-text-structures",
-          "title": "Five Text Structures",
-          "difficulty": 3,
+          "slug": "ela-30-1-compare-text-structures",
+          "title": "Comparing How Two Texts Are Built",
+          "difficulty": 4,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
             "reading",
             "text_structure",
-            "informational"
+            "compare_texts",
+            "author_choice"
           ],
-          "interest_tags": [],
-          "prerequisites": [],
-          "spark": {
-            "hook": "Articles have hidden skeletons. Find the skeleton and the whole article makes sense.",
-            "concept": "Five common **structures**: description, **sequence/chronology** (first, then), **cause–effect** (because, as a result), **compare–contrast** (however, similarly), **problem–solution** (one answer is). Signal words give them away.",
-            "narration": "Articles have hidden skeletons. Find the skeleton and the whole article makes sense. Five common structures: description, sequence/chronology (first, then), cause–effect (because, as a result), compare–contrast (however, similarly), problem–solution (one answer is). Signal words give them away.",
-            "parent_tip": "Highlight signal words in a news article with different colours."
-          },
-          "check": {
-            "type": "multiple_choice",
-            "pass_percent": 75,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "'As a result, the river flooded' signals",
-                "choices": [
-                  "sequence",
-                  "cause and effect",
-                  "compare",
-                  "description"
-                ],
-                "answer": 1,
-                "explain": "As a result."
-              },
-              {
-                "kind": "choice",
-                "prompt": "An article explaining how frogs and toads differ is",
-                "choices": [
-                  "compare and contrast",
-                  "sequence",
-                  "problem–solution",
-                  "cause–effect"
-                ],
-                "answer": 0,
-                "explain": "Differences and similarities."
-              },
-              {
-                "kind": "sort",
-                "prompt": "Sort signal words",
-                "buckets": [
-                  {
-                    "label": "Sequence",
-                    "items": [
-                      "first",
-                      "next",
-                      "finally"
-                    ]
-                  },
-                  {
-                    "label": "Cause–effect",
-                    "items": [
-                      "because",
-                      "therefore",
-                      "so"
-                    ]
-                  },
-                  {
-                    "label": "Compare",
-                    "items": [
-                      "however",
-                      "similarly",
-                      "both"
-                    ]
-                  }
-                ],
-                "explain": "Clue words."
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "'The town lacked water. Engineers built a reservoir.' is",
-                "choices": [
-                  "problem–solution",
-                  "description",
-                  "compare",
-                  "sequence"
-                ],
-                "answer": 0,
-                "explain": "Problem then fix."
-              }
-            ]
-          },
-          "depth": "full"
-        },
-        {
-          "slug": "ela-29-2-main-idea-multiple-details",
-          "title": "Main Idea with Multiple Details",
-          "difficulty": 3,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "reading",
-            "main_idea",
-            "summarizing"
+          "interest_tags": [
+            "science",
+            "history"
           ],
-          "interest_tags": [],
           "prerequisites": [
-            "ela-29-1-five-text-structures"
+            "ela-22-2-text-structures"
           ],
           "spark": {
-            "hook": "A paragraph has 6 facts about bees. What's the one sentence that holds them all together?",
-            "concept": "The **main idea** is what the whole text is mostly about; **key details** support it. Texts can have **more than one** main idea. A **summary** states the main ideas briefly, in your own words, without opinions.",
-            "narration": "A paragraph has 6 facts about bees. What's the one sentence that holds them all together? The main idea is what the whole text is mostly about; key details support it. Texts can have more than one main idea. A summary states the main ideas briefly, in your own words, without opinions.",
-            "parent_tip": "The 'tweet test' — summarise a page in 25 words or fewer."
+            "hook": "Two articles about the Titanic. One tells it minute by minute. The other explains why it sank and what changed afterwards. Same event, different blueprint. Why?",
+            "concept": "You already know the five **text structures**. Now look at **whole texts**: many use a **main** structure with **mini-structures** inside (a cause-effect article with a sequence paragraph). Authors **choose** a structure to fit their **purpose**: **chronology** to tell what happened, **cause-effect** to explain why, **compare-contrast** to weigh options, **problem-solution** to persuade or inform about fixes. Comparing two texts on the same topic shows how **structure shapes** what readers learn.",
+            "narration": "Two articles about the Titanic. One tells it minute by minute. The other explains why it sank and what changed afterwards. Same event, different blueprint. Why? You already know the five text structures. Now look at whole texts: many use a main structure with mini-structures inside (a cause-effect article with a sequence paragraph). Authors choose a structure to fit their purpose: chronology to tell what happened, cause-effect to explain why, compare-contrast to weigh options, problem-solution to persuade or inform about fixes. Comparing two texts on the same topic shows how structure shapes what readers learn.",
+            "parent_tip": "Builds on Grade 3 'How Is It Built?'. CCSS RI.4.5 asks students to compare the overall structure of events, ideas or information in two texts.",
+            "cpa": {
+              "concrete": "Two articles on one topic; draw each one's organiser side by side.",
+              "pictorial": "Highlight signal words in two colours.",
+              "abstract": "Purpose → structure → what readers learn."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1467,35 +2217,52 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "A main idea is",
+                "prompt": "An article tells the Titanic story hour by hour. Its structure is…",
                 "choices": [
-                  "a small fact",
-                  "what the text is mostly about",
-                  "the title only",
-                  "an opinion"
+                  "Chronology (sequence)",
+                  "Compare-contrast"
                 ],
-                "answer": 1,
-                "explain": "The big point."
+                "answer": 0,
+                "explain": "Time order."
               },
               {
                 "kind": "choice",
-                "prompt": "A good summary",
+                "prompt": "An article explains why the Titanic sank and what safety laws followed. Its structure is…",
                 "choices": [
-                  "is brief, accurate and in your own words",
-                  "includes every detail",
-                  "adds opinions",
-                  "copies sentences"
+                  "Description",
+                  "Cause and effect"
+                ],
+                "answer": 1,
+                "hint": "Which signal words would it use?",
+                "explain": "Why and what followed."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why might an author choose problem-solution?",
+                "choices": [
+                  "To explain a problem and ways to fix it",
+                  "To list random facts"
                 ],
                 "answer": 0,
-                "explain": "Concise."
+                "explain": "Purpose drives structure."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Can one text use more than one structure?",
+                "choices": [
+                  "Yes, with smaller structures inside the main one",
+                  "No, never"
+                ],
+                "answer": 0,
+                "explain": "Mini-structures."
               },
               {
                 "kind": "voice",
-                "prompt": "Summarise a news story you heard this week in two sentences.",
+                "prompt": "Compare the structures of two texts on the same topic and explain the authors' choices.",
                 "look_for": [
-                  "Main idea",
-                  "Key detail",
-                  "No opinion"
+                  "Names both structures",
+                  "Gives signal-word evidence",
+                  "Links structure to purpose"
                 ]
               }
             ]
@@ -1505,22 +2272,180 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Which is a detail, not a main idea?",
+                "prompt": "An author who wants to weigh two options might use…",
                 "choices": [
-                  "Bees help plants grow.",
-                  "A bee visits about 50 flowers per trip.",
-                  "Pollinators matter.",
-                  "Insects are important."
+                  "Compare and contrast",
+                  "Chronology"
                 ],
-                "answer": 1,
-                "explain": "Specific fact."
+                "answer": 0,
+                "explain": "Alike and different."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Two authors, one event, two different blueprints. Let's compare!"
+            },
+            {
+              "kind": "do",
+              "text": "Read two short texts about the same event or topic."
+            },
+            {
+              "kind": "ask",
+              "text": "What is the main structure of each one? What signal words gave it away?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw each text's blueprint: a timeline, a cause-effect chain, a Venn diagram or a problem-solution box."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might each author have chosen that structure? What did each one want you to learn?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which text helped you understand more? Why?"
+            }
+          ]
         },
         {
-          "slug": "ela-29-3-reading-diagrams-maps-timelines",
+          "slug": "ela-30-2-combine-two-sources",
+          "title": "Reading Like a Researcher: Combining Two Sources",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "synthesis",
+            "research",
+            "main_idea",
+            "multiple_sources"
+          ],
+          "interest_tags": [
+            "animals",
+            "science"
+          ],
+          "prerequisites": [
+            "ela-22-4-two-authors-my-view"
+          ],
+          "spark": {
+            "hook": "One book says honeybees dance to share directions. A website explains how bees see colours we can't. Neither one tells the whole story. Can you put them together?",
+            "concept": "Researchers **combine** (integrate) information from several sources to understand a topic fully. Steps: (1) Read each source and note its **main ideas** and **key details**. (2) Sort the notes by **sub-topic**, not by source. (3) Look for what sources **agree** on, what **only one** adds, and any **conflicts**. (4) Write or speak about the topic using **both**, **naming** each source (\"According to…\"). This is different from summarising one text: you're building **new understanding** from several.",
+            "narration": "One book says honeybees dance to share directions. A website explains how bees see colours we can't. Neither one tells the whole story. Can you put them together? Researchers combine (integrate) information from several sources to understand a topic fully. Steps: (1) Read each source and note its main ideas and key details. (2) Sort the notes by sub-topic, not by source. (3) Look for what sources agree on, what only one adds, and any conflicts. (4) Write or speak about the topic using both, naming each source (\"According to…\"). This is different from summarising one text: you're building new understanding from several.",
+            "parent_tip": "Two-colour sticky notes make synthesis visible. CCSS RI.4.9 asks students to integrate information from two texts to write or speak knowledgeably.",
+            "cpa": {
+              "concrete": "Two-colour sticky notes sorted by sub-topic.",
+              "pictorial": "Synthesis chart: sub-topic | source A | source B | both.",
+              "abstract": "Read → note → sort by topic → write with both."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "When combining sources, sort notes by…",
+                "choices": [
+                  "Sub-topic",
+                  "Which book is longer",
+                  "Colour only"
+                ],
+                "answer": 0,
+                "hint": "How would a reader want the facts grouped?",
+                "explain": "Organise by idea."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two sources give different numbers for a fact. What should you do?",
+                "choices": [
+                  "Pick the bigger number",
+                  "Check a third reliable source and note the difference",
+                  "Ignore both"
+                ],
+                "answer": 1,
+                "explain": "Resolve conflicts."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why name your sources when writing?",
+                "choices": [
+                  "So readers know where facts came from",
+                  "To make it longer"
+                ],
+                "answer": 0,
+                "explain": "Credit and trust."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Integrating sources means…",
+                "choices": [
+                  "Copying one source",
+                  "Combining ideas from several to explain a topic",
+                  "Reading only titles"
+                ],
+                "answer": 1,
+                "explain": "Synthesis."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write three sentences about a topic using facts from two sources.",
+                "look_for": [
+                  "Facts from both sources",
+                  "Names the sources",
+                  "Facts grouped by idea"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "\"According to National Geographic Kids…\" shows…",
+                "choices": [
+                  "The source of a fact",
+                  "An opinion"
+                ],
+                "answer": 0,
+                "explain": "Attribution."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Real researchers never trust just one source. Let's combine two!"
+            },
+            {
+              "kind": "do",
+              "text": "Read two short texts about one animal. Write each key fact on a sticky note, using a different colour for each source."
+            },
+            {
+              "kind": "do",
+              "text": "Now sort the notes into piles by sub-topic, like food, home and behaviour, not by source."
+            },
+            {
+              "kind": "ask",
+              "text": "Where do the sources agree? What does only one of them tell you? Do they disagree anywhere?"
+            },
+            {
+              "kind": "do",
+              "text": "Write a paragraph that uses facts from both. Name each source: \"According to...\""
+            },
+            {
+              "kind": "ask",
+              "text": "What do you know now that neither source told you alone?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-30-3-reading-diagrams-maps-timelines",
           "title": "Reading Diagrams, Maps & Timelines",
           "difficulty": 3,
           "is_core": false,
@@ -1536,7 +2461,7 @@
             "maps"
           ],
           "prerequisites": [
-            "ela-29-2-main-idea-multiple-details"
+            "ela-30-2-combine-two-sources"
           ],
           "spark": {
             "hook": "Sometimes one diagram explains more than a page of words. Can you read pictures like text?",
@@ -1600,12 +2525,38 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Pictures in nonfiction aren't decorations. They hold information the words leave out!"
+            },
+            {
+              "kind": "do",
+              "text": "Find a nonfiction page with a diagram, map or timeline. Read its title, labels, key and caption first."
+            },
+            {
+              "kind": "ask",
+              "text": "What does the visual show that the words on the page don't?"
+            },
+            {
+              "kind": "do",
+              "text": "Explain the visual to your grown-up in your own words, without reading the text."
+            },
+            {
+              "kind": "ask",
+              "text": "How do the words and the visual work together? Which helped you more, and why?"
+            },
+            {
+              "kind": "do",
+              "text": "Add your own labelled diagram or timeline to something you've written."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-29-osce-science-magazine-editor",
+          "slug": "ela-30-osce-science-magazine-editor",
           "title": "The Science Magazine Editor",
           "minutes": 10,
           "xp": 25,
@@ -1655,9 +2606,9 @@
       ]
     },
     {
-      "slug": "ela-30-drama",
+      "slug": "ela-31-drama",
       "title": "Drama & Shakespeare for Young Readers",
-      "summary": "How a Script Works. Shakespeare's Stories. Words Shakespeare Gave Us.",
+      "summary": "Poem, Story or Play? How Form Shapes Meaning. How a Script Works. Shakespeare's Stories. Words Shakespeare Gave Us.",
       "big_idea": "Plays tell stories through dialogue and stage directions. Shakespeare's stories and phrases still shape how we speak.",
       "quarter": 3,
       "standards": [
@@ -1680,7 +2631,141 @@
       ],
       "pearls": [
         {
-          "slug": "ela-30-1-how-script-works",
+          "slug": "ela-31-1-poem-story-play",
+          "title": "Poem, Story or Play? How Form Shapes Meaning",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "genre",
+            "poetry",
+            "prose",
+            "drama",
+            "structure"
+          ],
+          "interest_tags": [
+            "stories",
+            "theatre"
+          ],
+          "prerequisites": [
+            "ela-21-2-limericks-rhyme-schemes"
+          ],
+          "spark": {
+            "hook": "The same story about a lost dog could be a poem, a short story or a play. How would each one look on the page, and would it make you feel differently?",
+            "concept": "Writers choose a **form**. **Prose** (stories) is written in **sentences** and **paragraphs**, with a narrator. **Poetry** is written in **lines** and **stanzas (verses)**, often with **rhythm**, **meter** and **rhyme**, and every word and line break matters. **Drama** is written as a **script** with a **cast**, **dialogue** and **stage directions**, meant to be performed. When you **change the form**, you change how readers experience it: a poem can make a moment feel slow and intense; a play lets characters speak for themselves.",
+            "narration": "The same story about a lost dog could be a poem, a short story or a play. How would each one look on the page, and would it make you feel differently? Writers choose a form. Prose (stories) is written in sentences and paragraphs, with a narrator. Poetry is written in lines and stanzas (verses), often with rhythm, meter and rhyme, and every word and line break matters. Drama is written as a script with a cast, dialogue and stage directions, meant to be performed. When you change the form, you change how readers experience it: a poem can make a moment feel slow and intense; a play lets characters speak for themselves.",
+            "parent_tip": "CCSS RL.4.5 asks students to explain major differences between poems, drama and prose and refer to their structural elements.",
+            "cpa": {
+              "concrete": "Rewrite one moment as prose, poem and script.",
+              "pictorial": "Label features: paragraph, stanza, line break, cast list, stage direction.",
+              "abstract": "Form = prose | poetry | drama."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A group of lines in a poem is called a…",
+                "choices": [
+                  "Paragraph",
+                  "Stanza",
+                  "Scene"
+                ],
+                "answer": 1,
+                "explain": "Poetry is built from stanzas."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which form uses stage directions?",
+                "choices": [
+                  "Poetry",
+                  "Drama",
+                  "Prose"
+                ],
+                "answer": 1,
+                "explain": "Scripts tell actors how to move."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Prose is written in…",
+                "choices": [
+                  "Sentences and paragraphs",
+                  "Lines and stanzas only"
+                ],
+                "answer": 0,
+                "explain": "Stories and articles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why might a poet break a line in the middle of a sentence?",
+                "choices": [
+                  "To make the reader pause on a word",
+                  "Because they ran out of paper"
+                ],
+                "answer": 0,
+                "hint": "What happens when you pause?",
+                "explain": "Line breaks shape meaning."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how a story would change if it became a play.",
+                "look_for": [
+                  "Narrator is replaced by dialogue",
+                  "Adds stage directions",
+                  "Says how it changes the experience"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Meter in poetry is…",
+                "choices": [
+                  "The pattern of beats",
+                  "The length of the poem in metres"
+                ],
+                "answer": 0,
+                "explain": "Rhythm."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "One story, three forms. Let's see how the form changes the feeling!"
+            },
+            {
+              "kind": "do",
+              "text": "Write one sentence of a story: \"Max searched the park for his lost dog.\""
+            },
+            {
+              "kind": "do",
+              "text": "Now turn it into four lines of poetry. Then into two lines of a play with a stage direction."
+            },
+            {
+              "kind": "ask",
+              "text": "What did you have to change for each form?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which version makes you feel the most? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "Prose uses paragraphs, poetry uses lines and stanzas, and drama uses dialogue and stage directions!"
+            }
+          ]
+        },
+        {
+          "slug": "ela-31-2-how-script-works",
           "title": "How a Script Works",
           "difficulty": 2,
           "is_core": true,
@@ -1694,7 +2779,9 @@
           "interest_tags": [
             "performing"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "ela-31-1-poem-story-play"
+          ],
           "spark": {
             "hook": "A novel describes everything. A script only gives you the words and a few hints. Actors and directors fill in the rest.",
             "concept": "A **script** has a **cast of characters**, **dialogue** (character name + lines), **stage directions** in italics or brackets (how to move or speak), and is divided into **acts** and **scenes**.",
@@ -1760,10 +2847,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scripts are stories written for actors!"
+            },
+            {
+              "kind": "do",
+              "text": "Find the cast list, a character's name before their line, and stage directions in a short script."
+            },
+            {
+              "kind": "ask",
+              "text": "How do stage directions help the actors?"
+            },
+            {
+              "kind": "do",
+              "text": "Write a short scene for two characters. Add one stage direction in brackets."
+            },
+            {
+              "kind": "do",
+              "text": "Act it out with your grown-up!"
+            }
+          ]
         },
         {
-          "slug": "ela-30-2-shakespeares-stories",
+          "slug": "ela-31-3-shakespeares-stories",
           "title": "Shakespeare's Stories",
           "difficulty": 4,
           "is_core": true,
@@ -1776,7 +2885,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-30-1-how-script-works"
+            "ela-31-2-how-script-works"
           ],
           "spark": {
             "hook": "A shipwrecked duke with a magic staff, a fairy king who meddles with lovers, a king who divides his kingdom foolishly — Shakespeare wrote them 400 years ago.",
@@ -1840,10 +2949,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Shakespeare wrote plays 400 years ago, and people still love them!"
+            },
+            {
+              "kind": "say",
+              "text": "Shakespeare wrote comedies with happy endings and tragedies where a hero's flaw causes their downfall."
+            },
+            {
+              "kind": "do",
+              "text": "Listen to a kid's retelling of A Midsummer Night's Dream or Macbeth."
+            },
+            {
+              "kind": "ask",
+              "text": "Was it a comedy or a tragedy? How do you know?"
+            },
+            {
+              "kind": "ask",
+              "text": "What big human feeling is the play about: love, jealousy, ambition or forgiveness?"
+            }
+          ]
         },
         {
-          "slug": "ela-30-3-words-shakespeare-gave-us",
+          "slug": "ela-31-4-words-shakespeare-gave-us",
           "title": "Words Shakespeare Gave Us",
           "difficulty": 3,
           "is_core": false,
@@ -1856,7 +2987,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-30-2-shakespeares-stories"
+            "ela-31-3-shakespeares-stories"
           ],
           "spark": {
             "hook": "\"Break the ice,\" \"wild-goose chase,\" \"fair play,\" \"in a pickle\" — all from Shakespeare. You quote him without knowing it!",
@@ -1920,12 +3051,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Shakespeare invented words you use every day!"
+            },
+            {
+              "kind": "ask",
+              "text": "Did you know \"bedroom\", \"lonely\" and \"eyeball\" first appeared in Shakespeare's writing?"
+            },
+            {
+              "kind": "do",
+              "text": "Look up three more words or phrases Shakespeare made popular."
+            },
+            {
+              "kind": "ask",
+              "text": "How do new words get into a language today? Think about words like \"selfie\"."
+            },
+            {
+              "kind": "do",
+              "text": "Invent a new word, define it, and use it in a sentence."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-30-osce-directors-chair",
+          "slug": "ela-31-osce-directors-chair",
           "title": "The Director's Chair",
           "minutes": 10,
           "xp": 25,
@@ -1976,7 +3129,499 @@
       ]
     },
     {
-      "slug": "ela-31-argument-essay",
+      "slug": "ela-32-research-writing",
+      "title": "Research & Informative Writing",
+      "summary": "Choose trustworthy sources, take notes that separate quotes from paraphrases, and write an informative article with headings, precise vocabulary and a source list.",
+      "big_idea": "Good research uses several trustworthy sources, records what came from where, and turns notes into clear writing that teaches readers something new.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "W.4.2 Write informative/explanatory texts to examine a topic and convey ideas clearly"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.4.7 Conduct short research projects that build knowledge through investigation of different aspects of a topic"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.4.8 Gather information from print and digital sources; take notes and categorize; provide a list of sources"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "SL.4.4 Report on a topic in an organized manner using appropriate facts and details"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 5 Writing — non-fiction"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Research skills"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-32-1-trustworthy-sources",
+          "title": "Finding Trustworthy Sources",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "research",
+            "source_evaluation",
+            "digital_literacy",
+            "credibility"
+          ],
+          "interest_tags": [
+            "science",
+            "animals",
+            "technology"
+          ],
+          "prerequisites": [
+            "digital-12-2-fact-checking-online"
+          ],
+          "spark": {
+            "hook": "You search \"Do sharks sleep?\" and get a museum website, a random blog, a video by a kid and an ad for shark toys. Which ones can you trust?",
+            "concept": "Not every source is equally **trustworthy**. Check with **CARS**-style questions: **Who** made it? (an expert, a museum, a university, a government agency, or anyone?) **Why**? (to inform, to sell, to entertain?) **When**? (is it up to date?) **Can you check it** against another reliable source? Websites ending in **.gov** or **.edu** and well-known museums or encyclopedias are often reliable, but always **cross-check**. **AI chatbots** can be useful starting points but can make mistakes, so check their facts in real sources too.",
+            "narration": "You search \"Do sharks sleep?\" and get a museum website, a random blog, a video by a kid and an ad for shark toys. Which ones can you trust? Not every source is equally trustworthy. Check with CARS-style questions: Who made it? (an expert, a museum, a university, a government agency, or anyone?) Why? (to inform, to sell, to entertain?) When? (is it up to date?) Can you check it against another reliable source? Websites ending in .gov or .edu and well-known museums or encyclopedias are often reliable, but always cross-check. AI chatbots can be useful starting points but can make mistakes, so check their facts in real sources too.",
+            "parent_tip": "Use a kid-safe search engine together. Builds on Grade 3 fact-checking. CCSS W.4.8.",
+            "cpa": {
+              "concrete": "Rank real search results with a trust checklist.",
+              "pictorial": "Trust checklist: who, why, when, can I check it?",
+              "abstract": "Reliable = expert + informing + current + confirmed."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which source is likely most reliable for facts about sharks?",
+                "choices": [
+                  "A shark-toy ad",
+                  "An aquarium or natural history museum website",
+                  "An anonymous comment"
+                ],
+                "answer": 1,
+                "hint": "Who knows the most about sharks?",
+                "explain": "Experts informing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A website is trying to sell you something. You should…",
+                "choices": [
+                  "Trust every fact",
+                  "Be extra careful and cross-check"
+                ],
+                "answer": 1,
+                "explain": "Purpose matters."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why check when a source was made?",
+                "choices": [
+                  "Facts can change as scientists learn more",
+                  "Old websites are always wrong"
+                ],
+                "answer": 0,
+                "explain": "Up-to-date information."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An AI chatbot gives you a fact. What should you do?",
+                "choices": [
+                  "Use it without checking",
+                  "Check it in a reliable source",
+                  "Ignore all AI"
+                ],
+                "answer": 1,
+                "explain": "AI can make mistakes."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you decided whether a source was trustworthy.",
+                "look_for": [
+                  "Checks who made it",
+                  "Checks why and when",
+                  "Cross-checks a fact"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Cross-checking means…",
+                "choices": [
+                  "Confirming a fact in another reliable source",
+                  "Crossing out sources"
+                ],
+                "answer": 0,
+                "explain": "Two sources agree."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Researchers are picky about sources. Let's learn to be picky too!"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, search a question you're curious about. Look at the first four results."
+            },
+            {
+              "kind": "ask",
+              "text": "For each one: who made it, and why? Are they trying to teach you or sell you something?"
+            },
+            {
+              "kind": "do",
+              "text": "Rank the four results from most to least trustworthy."
+            },
+            {
+              "kind": "ask",
+              "text": "How could you check a fact from the blog? What would you look for?"
+            },
+            {
+              "kind": "ask",
+              "text": "If an AI chatbot tells you a fact, what should you do before using it?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-32-2-quote-paraphrase-sources",
+          "title": "Quote, Paraphrase & List Your Sources",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "research",
+            "note_taking",
+            "paraphrase",
+            "quotation",
+            "citation"
+          ],
+          "interest_tags": [
+            "science",
+            "history"
+          ],
+          "prerequisites": [
+            "ela-32-1-trustworthy-sources",
+            "ela-23-2-notes-your-own-words"
+          ],
+          "spark": {
+            "hook": "You find a perfect sentence in a book. Can you copy it into your report? Yes, but only if you do two important things.",
+            "concept": "Notes can be **quotes** or **paraphrases**. A **quotation** uses the author's **exact words** inside **quotation marks**, and is best for powerful or precise wording. A **paraphrase** puts the idea in **your own words** and sentence structure, and is best most of the time. Either way, **record the source**. At the end, make a **source list** (bibliography): author, title, publisher or website, and date. Using someone's words or ideas without credit is **plagiarism**, which is a kind of stealing. Sort notes into **categories** (sub-topics) as you go.",
+            "narration": "You find a perfect sentence in a book. Can you copy it into your report? Yes, but only if you do two important things. Notes can be quotes or paraphrases. A quotation uses the author's exact words inside quotation marks, and is best for powerful or precise wording. A paraphrase puts the idea in your own words and sentence structure, and is best most of the time. Either way, record the source. At the end, make a source list (bibliography): author, title, publisher or website, and date. Using someone's words or ideas without credit is plagiarism, which is a kind of stealing. Sort notes into categories (sub-topics) as you go.",
+            "parent_tip": "Colour-code: quotes in one colour, paraphrases in another. Builds on Grade 3 notes in your own words. CCSS W.4.8.",
+            "cpa": {
+              "concrete": "Note cards: Q for quote, P for paraphrase, plus source code.",
+              "pictorial": "Source list in a consistent format.",
+              "abstract": "Exact words + quotation marks + source; or own words + source."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A quotation must use…",
+                "choices": [
+                  "The author's exact words in quotation marks",
+                  "Your own words",
+                  "No credit"
+                ],
+                "answer": 0,
+                "explain": "Exact words."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A paraphrase is…",
+                "choices": [
+                  "Copying exactly",
+                  "Putting the idea in your own words and structure",
+                  "Skipping the idea"
+                ],
+                "answer": 1,
+                "explain": "Own words, same idea."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What goes in a source list?",
+                "choices": [
+                  "Author, title, publisher or website, date",
+                  "Only your name",
+                  "Your favourite page"
+                ],
+                "answer": 0,
+                "explain": "Enough to find it again."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Using someone's words without credit is…",
+                "choices": [
+                  "Research",
+                  "Plagiarism",
+                  "Paraphrasing"
+                ],
+                "answer": 1,
+                "hint": "Whose words were they?",
+                "explain": "Always give credit."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Paraphrase a sentence from a book and write its source entry.",
+                "look_for": [
+                  "Paraphrase in own words",
+                  "Meaning unchanged",
+                  "Complete source entry"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most notes should be…",
+                "choices": [
+                  "Paraphrases",
+                  "Long quotes"
+                ],
+                "answer": 0,
+                "explain": "Quote only special wording."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Researchers borrow facts, but always give credit. Let's learn how!"
+            },
+            {
+              "kind": "do",
+              "text": "Read a short paragraph from a nonfiction book. Copy one powerful sentence exactly, inside quotation marks."
+            },
+            {
+              "kind": "do",
+              "text": "Now cover the paragraph. Write another fact from it in your own words. That's a paraphrase!"
+            },
+            {
+              "kind": "ask",
+              "text": "When is a quote better? When is a paraphrase better?"
+            },
+            {
+              "kind": "do",
+              "text": "Write a source entry for the book: author, title, publisher, year."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is copying without credit unfair to the author?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-32-3-informative-article",
+          "title": "Writing an Informative Article",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 18,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "informative",
+            "text_features",
+            "linking_words",
+            "domain_vocabulary"
+          ],
+          "interest_tags": [
+            "science",
+            "animals",
+            "technology"
+          ],
+          "prerequisites": [
+            "ela-32-2-quote-paraphrase-sources",
+            "ela-23-3-building-report-sections"
+          ],
+          "spark": {
+            "hook": "Your notes are sorted and your sources are listed. How do you turn piles of facts into an article a reader can't put down?",
+            "concept": "An informative article: (1) **Introduction** with a **hook** (a surprising fact or question) and a clear **topic statement**. (2) **Body sections**, each with a **heading** and one sub-topic, using facts, definitions, quotations and examples. (3) **Linking words** to connect ideas: `for example`, `also`, `another`, `because`, `in contrast`, `as a result`. (4) **Domain-specific vocabulary** (the real science words), explained for readers. (5) **Text features**: a diagram, a caption, a bold glossary word. (6) A **conclusion** that sums up and leaves the reader thinking. (7) Your **source list**.",
+            "narration": "Your notes are sorted and your sources are listed. How do you turn piles of facts into an article a reader can't put down? An informative article: (1) Introduction with a hook (a surprising fact or question) and a clear topic statement. (2) Body sections, each with a heading and one sub-topic, using facts, definitions, quotations and examples. (3) Linking words to connect ideas: for example, also, another, because, in contrast, as a result. (4) Domain-specific vocabulary (the real science words), explained for readers. (5) Text features: a diagram, a caption, a bold glossary word. (6) A conclusion that sums up and leaves the reader thinking. (7) Your source list.",
+            "parent_tip": "Publish it: a printed article for a family 'magazine' or a short slideshow. Builds on Grade 3 report sections, now with sources, quotations and domain vocabulary. CCSS W.4.2.",
+            "cpa": {
+              "concrete": "Notes sorted into heading piles; draft section by section.",
+              "pictorial": "Article planner: hook, three headings, conclusion, sources.",
+              "abstract": "Intro → headed sections → conclusion → sources."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A good hook for an article about octopuses is…",
+                "choices": [
+                  "\"This is about octopuses.\"",
+                  "\"An octopus has three hearts and blue blood!\"",
+                  "\"The end.\""
+                ],
+                "answer": 1,
+                "explain": "Surprise the reader."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Each body section should have…",
+                "choices": [
+                  "A heading and one sub-topic",
+                  "Every fact you found",
+                  "No facts"
+                ],
+                "answer": 0,
+                "hint": "How do readers find what they want?",
+                "explain": "Organised by sub-topic."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a linking word?",
+                "choices": [
+                  "octopus",
+                  "for example",
+                  "blue"
+                ],
+                "answer": 1,
+                "explain": "Connects ideas."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why explain domain-specific words?",
+                "choices": [
+                  "So readers who don't know them can understand",
+                  "To make it longer"
+                ],
+                "answer": 0,
+                "explain": "Teach your reader."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Plan an informative article: hook, three headings and a conclusion idea.",
+                "look_for": [
+                  "Hook",
+                  "Three sub-topic headings",
+                  "Conclusion that sums up"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An informative article ends with…",
+                "choices": [
+                  "A conclusion and a source list",
+                  "A new topic"
+                ],
+                "answer": 0,
+                "explain": "Wrap up and credit."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's turn your research into an article readers will love!"
+            },
+            {
+              "kind": "do",
+              "text": "Write a hook: a surprising fact or a question about your topic."
+            },
+            {
+              "kind": "do",
+              "text": "Plan three body sections. Give each one a heading. Put your sorted notes under the right heading."
+            },
+            {
+              "kind": "ask",
+              "text": "What special topic words will you use? How will you explain them to readers?"
+            },
+            {
+              "kind": "do",
+              "text": "Draft one section using at least two linking words, like for example and as a result."
+            },
+            {
+              "kind": "ask",
+              "text": "What diagram or caption could help readers understand? Add it, then write your conclusion."
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-32-osce-kids-encyclopedia-editor",
+          "title": "The Kids' Encyclopedia Editor",
+          "minutes": 30,
+          "xp": 25,
+          "setup": "Two or three kid-friendly sources on a topic of their choice, note cards, paper or a document.",
+          "scenario_prompt": "Say: 'You're writing an entry for a kids' encyclopedia. Use at least two trustworthy sources, include one quotation and several paraphrases, three headed sections, a diagram with a caption, and a source list.'",
+          "materials": [
+            "2–3 sources",
+            "Note cards",
+            "Paper or document"
+          ],
+          "twist_question": "'The editor finds one sentence copied without quotation marks. Fix it two ways: as a quote and as a paraphrase.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Are sources trustworthy, varied and listed correctly?",
+              "max": 2,
+              "levels": {
+                "0": "One weak source or no list.",
+                "1": "Two sources with an incomplete list.",
+                "2": "Two or more trustworthy sources with a complete list."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Is the article organised with a hook, headed sections, linking words and a conclusion?",
+              "max": 2,
+              "levels": {
+                "0": "Unorganised.",
+                "1": "Some structure.",
+                "2": "Clear structure throughout."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Did they quote and paraphrase correctly and fix the twist?",
+              "max": 2,
+              "levels": {
+                "0": "Copies without credit.",
+                "1": "Mostly correct.",
+                "2": "Correct quote"
+              }
+            }
+          ],
+          "extension": "Present the entry to the family as a 2-minute talk."
+        }
+      ]
+    },
+    {
+      "slug": "ela-33-argument-essay",
       "title": "The Argument Essay",
       "summary": "Thesis & Outline. Evidence from Sources. Revising for Logic & Flow.",
       "big_idea": "An argument essay organises a claim, reasons, evidence and counterclaims into paragraphs that lead the reader to a conclusion.",
@@ -2009,7 +3654,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-31-1-thesis-outline",
+          "slug": "ela-33-1-thesis-outline",
           "title": "Thesis & Outline",
           "difficulty": 3,
           "is_core": true,
@@ -2084,10 +3729,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A strong essay is built from a strong thesis and a clear plan!"
+            },
+            {
+              "kind": "ask",
+              "text": "What do you think: should schools start later? That's your claim!"
+            },
+            {
+              "kind": "do",
+              "text": "Write a thesis with your claim and three reasons: \"Schools should start later because...\""
+            },
+            {
+              "kind": "do",
+              "text": "Make an outline: intro, one paragraph per reason, a counterclaim paragraph, and a conclusion."
+            },
+            {
+              "kind": "ask",
+              "text": "Does every body paragraph support your thesis?"
+            }
+          ]
         },
         {
-          "slug": "ela-31-2-evidence-from-sources",
+          "slug": "ela-33-2-evidence-from-sources",
           "title": "Evidence from Sources",
           "difficulty": 4,
           "is_core": true,
@@ -2101,7 +3768,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-31-1-thesis-outline"
+            "ela-33-1-thesis-outline"
           ],
           "spark": {
             "hook": "\"Scientists say kids need 9–12 hours of sleep.\" Which scientists? Where? Evidence is only strong if readers can trust it.",
@@ -2168,10 +3835,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Strong arguments use evidence from real sources!"
+            },
+            {
+              "kind": "do",
+              "text": "Find one fact from a source that supports one of your reasons."
+            },
+            {
+              "kind": "do",
+              "text": "Write it as a quotation, then as a paraphrase."
+            },
+            {
+              "kind": "ask",
+              "text": "After the evidence, explain how it supports your reason. That's the reasoning bridge!"
+            },
+            {
+              "kind": "do",
+              "text": "Name your source: \"According to...\""
+            }
+          ]
         },
         {
-          "slug": "ela-31-3-revising-logic-flow",
+          "slug": "ela-33-3-revising-logic-flow",
           "title": "Revising for Logic & Flow",
           "difficulty": 4,
           "is_core": false,
@@ -2184,7 +3873,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-31-2-evidence-from-sources"
+            "ela-33-2-evidence-from-sources"
           ],
           "spark": {
             "hook": "A first draft is getting it down. A great essay is made in revision.",
@@ -2248,12 +3937,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Revising makes good writing great!"
+            },
+            {
+              "kind": "do",
+              "text": "Read your essay aloud. Does every reason support your thesis?"
+            },
+            {
+              "kind": "ask",
+              "text": "Where do ideas jump without a connection? Add a transition like furthermore or as a result."
+            },
+            {
+              "kind": "do",
+              "text": "Circle three weak words and replace them with precise ones."
+            },
+            {
+              "kind": "say",
+              "text": "Then edit for spelling and punctuation last!"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-31-osce-op-ed-desk",
+          "slug": "ela-33-osce-op-ed-desk",
           "title": "The Op-Ed Desk",
           "minutes": 10,
           "xp": 25,
@@ -2304,7 +4015,7 @@
       ]
     },
     {
-      "slug": "ela-32-debate",
+      "slug": "ela-34-debate",
       "title": "Formal Debate",
       "summary": "Building a Case. Listening & Rebuttal. Logical Fallacies.",
       "big_idea": "Debate tests ideas in public. Speakers build cases, listen carefully, rebut respectfully and adapt in real time.",
@@ -2333,7 +4044,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-32-1-building-case",
+          "slug": "ela-34-1-building-case",
           "title": "Building a Case",
           "difficulty": 3,
           "is_core": true,
@@ -2410,10 +4121,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Debaters build a case like lawyers!"
+            },
+            {
+              "kind": "ask",
+              "text": "Resolution: \"Kids should have homework.\" Which side would you argue?"
+            },
+            {
+              "kind": "do",
+              "text": "Write two main arguments (contentions) with evidence for your side."
+            },
+            {
+              "kind": "do",
+              "text": "Now write the best argument for the OTHER side."
+            },
+            {
+              "kind": "ask",
+              "text": "How would you answer that argument? Arguing both sides makes you stronger!"
+            }
+          ]
         },
         {
-          "slug": "ela-32-2-listening-rebuttal",
+          "slug": "ela-34-2-listening-rebuttal",
           "title": "Listening & Rebuttal",
           "difficulty": 4,
           "is_core": true,
@@ -2426,7 +4159,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-32-1-building-case"
+            "ela-34-1-building-case"
           ],
           "spark": {
             "hook": "The best debaters are the best listeners. You can't answer an argument you didn't hear.",
@@ -2490,10 +4223,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Great debaters listen carefully before they answer!"
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up makes an argument. Take notes of each point as they speak."
+            },
+            {
+              "kind": "ask",
+              "text": "Which point is weakest? Is the evidence weak, or does it not follow?"
+            },
+            {
+              "kind": "do",
+              "text": "Rebut it: name the point, explain the flaw, give your counter-evidence."
+            },
+            {
+              "kind": "say",
+              "text": "Remember: attack ideas, never people!"
+            }
+          ]
         },
         {
-          "slug": "ela-32-3-logical-fallacies",
+          "slug": "ela-34-3-logical-fallacies",
           "title": "Logical Fallacies",
           "difficulty": 5,
           "is_core": false,
@@ -2508,7 +4263,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "ela-32-2-listening-rebuttal"
+            "ela-34-2-listening-rebuttal"
           ],
           "spark": {
             "hook": "\"Everyone is doing it, so it must be right.\" Sounds convincing... but is it logical?",
@@ -2575,12 +4330,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some arguments sound good but have a hidden flaw!"
+            },
+            {
+              "kind": "ask",
+              "text": "\"Everyone has this game, so you should buy it for me.\" What's wrong with that reasoning?"
+            },
+            {
+              "kind": "say",
+              "text": "That's the bandwagon fallacy: just because everyone does it doesn't make it right."
+            },
+            {
+              "kind": "do",
+              "text": "Look at three ads. Can you spot any fallacies?"
+            },
+            {
+              "kind": "ask",
+              "text": "\"If we let you stay up 10 minutes later, soon you'll never sleep!\" Which fallacy is that?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "ela-32-osce-junior-parliament",
+          "slug": "ela-34-osce-junior-parliament",
           "title": "The Junior Parliament",
           "minutes": 10,
           "xp": 25,

@@ -9,6 +9,7 @@ p:
   tags: [grammar, prepositional_phrases, modifiers]
   hook: '"The cat on the roof stared at the dog under the car." Three nouns, two phrases — and every phrase starts with a tiny word.'
   idea: A **prepositional phrase** begins with a preposition (on, under, after, through, with) and ends with a noun or pronoun (its **object**). It works like an adjective (`the cat on the roof`) or an adverb (`stared at the dog`).
+  k: ["Prepositional phrases tell where, when and which. Let's hunt them!", "do: Put a toy on, under, beside, then behind a chair. Say where it is each time.", "ask: Which little word changed each time? Those are prepositions!", "do: In \"The cat on the roof stared at the dog\", find both phrases that start with a preposition.", "ask: Which phrase tells which cat? Which tells where it stared?", "A phrase can describe a noun like an adjective, or a verb like an adverb!"]
   tip: Prepositions are 'anywhere a squirrel can go' words — around the tree, under the log. Silly but sticky.
   q: ['? Which is a prepositional phrase? | the big dog | *across the river | ran quickly | and then | :: Preposition + object.', '? In ''The box under the bed is mine,'' the phrase describes | *the box (adjective) | is (adverb) | mine | nothing :: Which box?', '~ Sort | Preposition: through, beneath, during / Not a preposition: quickly, happy, jump :: Prepositions show relationships.']
   r: ['? The object of ''with my sister'' is | with | my | *sister | the whole phrase :: The noun ending the phrase.']
@@ -18,6 +19,7 @@ p:
   tags: [grammar, appositives, clauses, commas]
   hook: '"Marie Curie, a brilliant scientist, won two Nobel Prizes." The middle part renames her. It''s called an appositive.'
   idea: 'An **appositive** renames a noun and is set off by commas. **Relative clauses** (who, which, that) add information: `The robot, which I built, can dance.` Commas mark extra (nonessential) information.'
+  k: ["Let's add extra information to sentences, neatly tucked between commas!", "do: Write \"My dog loves the beach.\" Add who your dog is between commas: \"My dog, a fluffy poodle, loves the beach.\"", "ask: If you remove the part between the commas, is the sentence still complete?", "That extra part is an appositive. It renames the noun!", "do: Now add a \"which\" clause: \"The robot, which I built, can dance.\"", "ask: When do we need commas around a clause, and when don't we?"]
   tip: Have him add an appositive to a family member's name ('Grandma, the best cook in California, ...').
   q: ['? Which sentence has an appositive? | I like pie. | *Leo, my cousin, plays chess. | We ran fast. | The dog barked. :: ''my cousin'' renames Leo.', '? Correct punctuation: | My dog Max who is old sleeps a lot. | *My dog, Max, who is old, sleeps a lot. | My dog Max, who is old sleeps. | My, dog Max who is old sleeps. :: Commas around extra info.', '@ Combine ''Paris is in France. Paris is the city of lights.'' with an appositive. | Uses an appositive | Correct commas | One sentence']
   r: ['? ''who won the race'' is a | phrase | *relative clause | appositive | verb :: Has a subject and verb, starts with who.']
@@ -27,6 +29,7 @@ p:
   tags: [grammar, sentence_analysis, mct]
   hook: Doctors use X-rays to see bones. Grammarians use four-level analysis to see a sentence's skeleton.
   idea: 'Analyse every word on **four levels**: (1) part of speech, (2) part of sentence (subject, predicate, object, complement), (3) phrases, (4) clauses. `The knight [with the red shield] / rode [toward the castle].`'
+  k: ["Let's X-ray a sentence on four levels, like a real grammarian!", "do: Write: \"The knight with the red shield rode toward the castle.\"", "do: Level 1: label every word's part of speech. Level 2: find the subject and predicate.", "ask: Level 3: which groups of words are prepositional phrases?", "ask: Level 4: how many clauses are there? Is it simple, compound or complex?"]
   tip: Do one rich sentence per day from his reading book. Ten minutes, big payoff.
   q: ['? In ''The fox jumped over the fence,'' the simple subject is | The | *fox | jumped | fence :: Who did it.', '? In the same sentence, ''over the fence'' is | a clause | *a prepositional phrase acting as an adverb | the subject | a verb :: Tells where it jumped.', '? ''Because it rained, the game stopped'' has how many clauses? | 1 | *2 | 3 | 0 :: One dependent, one independent.']
   r: ['? The direct object in ''Ana threw the ball'' is | Ana | threw | *ball | the :: What was thrown.']
