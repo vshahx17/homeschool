@@ -6,37 +6,40 @@ std: ['NGSS: K-2-ETS1 / 3-5-ETS1', 'IB PYP: How the World Works', 'Cambridge Pri
 p:
 - t: Criteria, Constraints & Blueprints
   id: criteria-constraints-blueprints
-  d: 4
-  tags: [criteria_constraints_blueprints]
-  int: []
-  hook: Think like a NASA or Bay Bridge structural engineer!
-  idea: 'Every real engineering mission has **Criteria** (what success looks like: ''must span 6 inches and hold 20 pennies'') and **Constraints** (limits: ''only 10 index cards, tape, and 15 minutes''). Always sketch a blueprint BEFORE touching tape!'
-  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
-  q: ['? In a bridge challenge, ''You may only use 10 index cards and 1 foot of tape'' is an example of a: | *Constraint (limit) | Hypothesis | Variable | Conclusion :: Constraints are the rules and limits you must work inside! ;; Constraints are the rules and limits you must work inside!']
-  r: []
-  depth: outline
+  d: 2
+  tags: [engineering, design_process, planning]
+  int: [building, space]
+  hook: NASA engineers once had to fix a broken air filter on Apollo 13 using only what was on board. Every engineering problem has rules. What were theirs?
+  idea: 'Every engineering challenge has **criteria** (what success looks like: ''must span 15 cm and hold 20 coins'') and **constraints** (limits you must work within: ''10 index cards and 30 cm of tape'', ''finish in 20 minutes''). Engineers **sketch a blueprint** (a labelled plan) before building, so they can think before they spend materials.'
+  cpa: [Set a bridge challenge with written criteria and constraints; sketch before building., Draw a labelled blueprint with measurements., Criteria = success; constraints = limits.]
+  k: ['Real engineers always know two things before they build: what counts as success, and what the rules are.', 'do: Here''s a challenge: build a bridge between two books 15 cm apart that holds 10 coins, using only paper and tape.', 'ask: What''s the success goal? What are the limits? Those are the criteria and constraints!', 'do: Before building, sketch your plan and label it. That''s your blueprint.']
+  tip: 'Write criteria and constraints on a card. Refer back to it after testing: did we meet them?'
+  q: ['? ''You may use only 10 index cards and 30 cm of tape'' is a | *constraint | criterion | hypothesis :: A limit.', '? ''The bridge must hold 20 coins'' is a | constraint | *criterion | blueprint :: What success looks like.', '? Why sketch a blueprint first? | *To plan before using materials | because it''s required by law | to make it look pretty :: Think first, build second.']
+  r: ['? Constraints are | *limits you must work within | the prize | the materials you wish you had :: Rules and limits.']
 - t: Why Triangles & Corrugation Are Super Strong
   id: why-triangles-corrugation-are
-  d: 4
-  tags: [why_triangles_corrugation]
-  int: []
-  hook: Turn flimsy paper into a skyscraper-grade beam using geometry!
-  idea: A flat sheet of paper flops under 1 penny. Fold that exact same paper into **accordion pleats (triangles)** or roll it into a **cylinder**, and it can hold a heavy book! Shapes distribute weight and resist bending.
-  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
-  q: ['? Why do steel bridges (like the San Mateo–Hayward or Golden Gate approaches) use tons of triangles in their trusses? | *Triangles cannot be squished out of shape without bending a side. | Triangles use less paint. | Squares are invisible. | Circles are illegal on bridges. :: Push on the corner of a square and it leans; push on a triangle and it locks rigid! ;; Push on the corner of a square and it leans; push on a triangle and it locks rigid!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [engineering, structures, shapes]
+  int: [building, architecture]
+  hook: A flat sheet of paper flops under one coin. Fold that same paper like an accordion and it holds a pile of coins. Same paper, how?
+  idea: '**Shape** gives strength. A square frame **squishes** into a diamond when pushed, but a **triangle can''t change shape** without bending a side, so bridges and cranes are full of triangles (**trusses**). Folding paper into **pleats** (corrugation) or rolling it into a **tube** makes it much stiffer. Cardboard has a wavy layer inside for exactly this reason.'
+  cpa: ['Test a flat paper bridge, a pleated one and a tube one with coins.', Make a square and a triangle from straws and pins; push the corners., Triangles and folds resist bending.]
+  k: ['Same paper, different shape, totally different strength. Let''s test it!', 'do: Put a flat paper strip between two books and add coins until it sags.', 'do: Now fold the paper like an accordion and test again. Count the coins!', 'ask: Why did the folded paper hold more? Look at cardboard''s wavy middle. Same trick!']
+  tip: Record coin counts in a table. Data makes the shape-strength link undeniable.
+  q: ['? Why do bridges use lots of triangles? | *A triangle can''t be squished without bending a side | triangles are cheaper | they look nice :: Triangles are rigid.', '? Which paper beam holds the most? | flat sheet | *pleated (folded) sheet | crumpled ball :: Folds add stiffness.', '? A square straw frame pushed on one corner becomes a | *diamond (it squishes) | triangle | circle :: Squares aren''t rigid.']
+  r: ['? The wavy middle of cardboard is called | *corrugation | lamination | glue :: Folds for strength.']
 - t: Fail Fast, Measure & Iterate (V1 -> V2)
   id: fail-fast-measure-iterate
-  d: 4
-  tags: [fail_fast_measure]
-  int: []
-  hook: Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable!
-  idea: In engineering, a collapsed prototype isn't a 'bad grade'—it's **gold-mine data**! Watch *where* Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.
-  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
-  q: ['@ Tap the mic and explain: If your paper bridge sags right in the middle when you add coins, what is ONE structural upgrade you would make for Version 2? | Mentions fold | Mentions triangle | Mentions arch | Mentions beam | Mentions cylinder | Mentions middle | Hint if stuck: Think about folding pleats, adding an arch underneath, or rolling tubes!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [engineering, iteration, testing, growth_mindset]
+  int: [building, inventing]
+  hook: James Dyson built 5,127 prototypes before his vacuum cleaner worked. Was he failing 5,126 times, or learning 5,126 times?
+  idea: 'Engineers **test** a prototype, **measure** how it did, find **where** it failed, then **change one thing** and test again: Version 1 → Version 2. A broken prototype isn''t a bad grade; it''s **data**. Keep a log: what you changed and what happened.'
+  cpa: ['Build a paper bridge, test with coins, note where it sagged, improve one thing, retest.', 'Keep a two-row log: V1 result, change, V2 result.', Test → measure → change one thing → retest.]
+  k: ['Engineers love it when things break, because breaking shows them what to fix!', 'do: Test your paper bridge with coins. Watch exactly where it sags or breaks.', 'ask: What one change would make it stronger? A fold? A tube? A support in the middle?', 'do: Make Version 2 with that one change and test again. Write down both results. Did it improve?']
+  tip: Celebrate the first collapse loudly. It sets the tone that failure is data.
+  q: ['? Your bridge sags in the middle. A good Version 2 change is | *add folds or a support under the middle | use the same design again | give up :: Fix the weak spot.', '? Why change only one thing between versions? | it''s faster | *so you know what made the difference | it''s a rule :: A fair test.', '@ Explain how you would improve a bridge that sagged in the middle. | Names where it failed | Suggests one change | Says how to test it']
+  r: ['? A broken prototype gives you | a bad grade | *useful data :: Learn from it.']
 o:
 - t: The Bridge Inspector Capstone
   id: bridge-inspector-capstone

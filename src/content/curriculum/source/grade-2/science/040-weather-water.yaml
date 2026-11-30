@@ -1,8 +1,9 @@
-t: Weather, Atmosphere & Water Cycle
+t: Weather, Water & a Changing Earth
 id: weather-water
 qtr: 3
 idea: The sun powers the water cycle, and air pressure and temperature differences make wind and weather.
-std: ['NGSS: 2-ESS2-3 Water is found in solid and liquid forms', 'NGSS: 2-ESS1-1 Earth events can occur quickly or slowly', 'NGSS: 2-ESS2-1 Compare solutions to slow or prevent wind or water changing land', 'NGSS: 5-LS2-1 Movement of matter among plants, animals and decomposers (stretch)', 'IB PYP: Sharing the planet', 'Beast Academy: Science 3B Weather', 'NGSS: 3-ESS2', 'Cambridge: Stage 3 Es']
+std: ['NGSS: 2-ESS2-3 Water is found in solid and liquid forms', 'NGSS: 2-ESS2-2 Develop a model to represent the shapes and kinds of land and bodies of water', 'NGSS: 2-ESS1-1 Earth events can occur quickly or slowly', 'NGSS: 2-ESS2-1 Compare solutions to slow or prevent wind or water changing land', 'NGSS: 3-ESS2-1 Represent weather data to describe typical conditions (stretch)', 'NGSS: 5-ESS2-1 Earth systems interact (stretch)', 'IB PYP: Sharing the planet', 'Cambridge Primary Science: Stage 3 Earth and space (Es)']
+sum: Follow water around the planet, read wind and clouds, map land and water, and tell fast Earth changes (earthquakes, eruptions) from slow ones (erosion), then design ways to slow erosion.
 p:
 - t: The Never-Ending Water Journey
   id: water-cycle-weather
@@ -19,24 +20,52 @@ p:
   r: ['? Clouds form by… | *Condensation | Evaporation :: Vapor cools into droplets.']
 - t: Air Pressure, Wind & Coastal Fog
   id: air-pressure-wind-coastal
-  tags: [air_pressure_wind]
-  int: []
-  hook: Uncover the invisible engine that drives wind and Bay Area coastal fog!
-  idea: Air has weight! Warm air expands and rises (**low pressure**); cool air sinks (**high pressure**). **Wind** is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!
-  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
-  q: ['? On a sunny afternoon, land heats up faster than the ocean, causing warm inland air to rise. Which way does the cool ocean breeze blow? | *From the cool ocean toward the warm land | Straight down into the ground | From the land out to space | Air never moves :: Cool air rushes in to replace the rising warm air! ;; Cool air rushes in to replace the rising warm air!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [weather, wind, air_pressure]
+  int: [nature, science_magic]
+  hook: On a hot summer afternoon near the coast, a cool breeze always seems to blow in from the sea. Who turned on the giant fan?
+  idea: Air has **weight** and pushes on everything (**air pressure**). **Warm air** spreads out and **rises**; **cool air** is heavier and **sinks**. **Wind** is air moving from where it's **cool and heavy** to where it's **warm and rising**. On sunny days land heats faster than the sea, so cool sea air rushes inland as a **sea breeze**, often carrying **fog** with it.
+  cpa: ['With a grown-up, hold a light paper spiral above a warm (not hot) radiator or lamp and watch it spin on rising air.', 'Draw land and sea with arrows: warm air up over land, cool air moving in from the sea.', Cool → warm = wind.]
+  k: ['Wind is invisible, but we can catch it in action!', 'do: With a grown-up, cut a paper spiral and hold it above a warm lamp. Watch what happens.', 'ask: Why does the spiral turn? Which way is the warm air moving?', Warm air rises and cool air rushes in to take its place. That moving air is wind!]
+  tip: Keep heat sources safe and adult-run. A spiral over a warm (not hot) light bulb works well.
+  q: ['? On a sunny afternoon, land warms faster than the ocean. Which way does the breeze blow? | *From the cool ocean toward the warm land | From the land out to sea | Straight down :: Cool air moves in to replace rising warm air.', '? Warm air | sinks | *rises | stays still :: It spreads out and gets lighter.', '? Wind is | *moving air | rain | clouds :: Air on the move.']
+  r: ['? Cool air is heavier and | rises | *sinks :: Cool air sinks.']
 - t: Cloud Detective (Cumulus, Stratus, Cirrus)
   id: cloud-detective
-  tags: [cloud_detective]
-  int: []
-  hook: Look up! Read the clouds to predict tomorrow's weather.
-  idea: 'Clouds are sky forecasts: **Cumulus** (puffy cotton balls = fair weather, unless they tower into dark *cumulonimbus* storm anvils), **Stratus** (flat grey blankets = drizzle/fog), **Cirrus** (high wispy ice feathers = weather changing soon).'
-  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
-  q: ['@ Tap the mic and describe the difference between fluffy Cumulus clouds and flat Stratus clouds. | Mentions puffy | Mentions cotton | Mentions flat | Mentions blanket | Mentions fog | Hint if stuck: Stratus sounds like ''stratosphere/layers''—a flat blanket!']
-  r: []
-  depth: outline
+  d: 2
+  tags: [weather, clouds, observation]
+  int: [nature, art]
+  hook: Sailors and farmers predicted weather long before weather apps. Their secret? Reading the clouds!
+  idea: 'Clouds are made of tiny water droplets or ice crystals. **Cumulus** clouds are **puffy**, like cotton: usually fair weather, unless they tower tall and dark into **cumulonimbus** thunderclouds. **Stratus** clouds are **flat, grey blankets**, often bringing drizzle or fog. **Cirrus** clouds are **thin and wispy**, high up and made of ice; they can mean the weather will change.'
+  cpa: ['Go outside daily for a week, sketch the clouds and note the weather the next day.', 'Make cloud models with cotton balls: puffed, stretched flat, and pulled thin.', 'Puffy, flat, wispy.']
+  k: [Clouds are the sky's weather report. Let's learn to read them!, 'do: Go outside and look up. Are the clouds puffy, flat like a blanket, or thin and wispy?', 'do: Stretch cotton balls into the three cloud shapes: puffy cumulus, flat stratus, wispy cirrus.', 'ask: Look again tomorrow. Did the clouds help you guess the weather?']
+  tip: 'A one-week cloud diary turns this into real science: observation, prediction, checking.'
+  q: ['? Puffy cotton-ball clouds are | stratus | *cumulus | cirrus :: Cumulus means heap.', '? A flat grey blanket over the whole sky is | *stratus | cumulus | cirrus :: Stratus means layer.', '? Tall, dark, towering clouds might bring | sunshine | *thunderstorms | snowmen :: Cumulonimbus.', '@ Describe the difference between cumulus and stratus clouds. | Cumulus are puffy | Stratus are flat layers | Says what weather each brings']
+  r: ['? Thin wispy clouds high up are | *cirrus | cumulus | fog :: Made of ice.']
+- t: Mapping Land and Water
+  id: land-water-maps
+  d: 2
+  tags: [earth_science, landforms, maps]
+  int: [travel, nature]
+  hook: From space, Earth looks mostly blue. How much of our planet is water, and where is the water hiding?
+  idea: 'Earth''s surface has **landforms**: **mountains** (very high), **hills**, **valleys** (low land between hills), **plains** (flat) and **islands** (land surrounded by water). It also has **bodies of water**: **oceans** (huge and salty), **rivers** (flowing fresh water), **lakes** (still water surrounded by land) and **ponds**. About **70%** of Earth is covered by water, mostly salty ocean. Maps use **colours and symbols** to show them.'
+  cpa: ['Build a landscape in a baking tray from play dough: mountain, valley, island, river; pour in water.', Draw a map of your model with a key., Landforms + water bodies on a map with a key.]
+  k: [Let's build a tiny world and map it!, 'do: In a tray, use play dough to make a mountain, a valley and an island. Carefully pour in a little water.', 'ask: Where did the water go? Did it make a lake, a river or an ocean around your island?', 'do: Draw a map of your world from above. Use blue for water and add a key.']
+  tip: 'The tray model is the NGSS 2-ESS2-2 ''model''. Let the water find its own way: it''s a lesson in itself.'
+  q: ['? Land with water all around it is | a valley | *an island | a plain :: Surrounded by water.', '? Which body of water is salty? | river | lake | *ocean :: Oceans are salty.', '~ Sort | Landforms: mountain, valley, plain / Water: river, lake, ocean :: Land or water.']
+  r: ['? About how much of Earth is covered by water? | a little | half | *about 70% :: Mostly ocean.']
+- t: Fast and Slow Earth Changes
+  id: fast-slow-earth-changes
+  d: 3
+  tags: [earth_science, erosion, earthquakes, volcanoes]
+  int: [volcanoes, nature]
+  hook: The Grand Canyon took millions of years to carve. A volcano can build a new hill in a week. How can Earth change both so slowly and so fast?
+  idea: 'Some changes are **fast**: **earthquakes**, **volcanic eruptions**, **landslides** and **floods** happen in minutes or days. Others are **slow**: **erosion** by water and wind carves canyons and wears mountains down over **thousands to millions of years**. Scientists read rock layers like the pages of a history book.'
+  cpa: [Build a sand mountain; pour water slowly (erosion) vs knock it (landslide)., Draw a timeline with fast events as dots and slow events as long arrows., 'Fast: minutes to days. Slow: thousands of years.']
+  k: ['Earth changes all the time. Some changes are super fast, and some are super slow!', 'do: Build a sand mountain on a tray. Drip water on it slowly for a minute. What happens?', 'do: Build it again and give the tray a quick shake. What happens now?', 'ask: Which was like erosion, slow and steady? Which was like an earthquake or landslide?']
+  tip: 'The Grand Canyon is a perfect anchor: show a photo and ask how long it took.'
+  q: ['~ Sort | Fast: earthquake, volcanic eruption, landslide / Slow: canyon carved by a river, mountain wearing down :: Minutes vs millions of years.', '? The Grand Canyon was made | in one day | *slowly, over millions of years | by people :: River erosion.', '? Erosion is caused by | *water and wind wearing land away | magnets | sunlight only :: Moving water and wind.']
+  r: ['? A volcanic eruption is a | slow change | *fast change :: Hours or days.']
 - t: Moving Plates, Wearing Rock
   id: plates-erosion
   d: 4

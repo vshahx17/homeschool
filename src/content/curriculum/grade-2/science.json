@@ -1107,10 +1107,6 @@
           "ref": "K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function"
         },
         {
-          "framework": "Beast Academy",
-          "ref": "Science 3A Forces"
-        },
-        {
           "framework": "Cambridge",
           "ref": "Stage 3 Pf"
         },
@@ -1572,14 +1568,18 @@
     },
     {
       "slug": "science-4-weather-water",
-      "title": "Weather, Atmosphere & Water Cycle",
-      "summary": "The Never-Ending Water Journey. Air Pressure, Wind & Coastal Fog. Cloud Detective (Cumulus, Stratus, Cirrus). Moving Plates, Wearing Rock.",
+      "title": "Weather, Water & a Changing Earth",
+      "summary": "Follow water around the planet, read wind and clouds, map land and water, and tell fast Earth changes (earthquakes, eruptions) from slow ones (erosion), then design ways to slow erosion.",
       "big_idea": "The sun powers the water cycle, and air pressure and temperature differences make wind and weather.",
       "quarter": 3,
       "standards": [
         {
           "framework": "NGSS",
           "ref": "2-ESS2-3 Water is found in solid and liquid forms"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-ESS2-2 Develop a model to represent the shapes and kinds of land and bodies of water"
         },
         {
           "framework": "NGSS",
@@ -1591,23 +1591,19 @@
         },
         {
           "framework": "NGSS",
-          "ref": "5-LS2-1 Movement of matter among plants, animals and decomposers (stretch)"
+          "ref": "3-ESS2-1 Represent weather data to describe typical conditions (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-ESS2-1 Earth systems interact (stretch)"
         },
         {
           "framework": "IB PYP",
           "ref": "Sharing the planet"
         },
         {
-          "framework": "Beast Academy",
-          "ref": "Science 3B Weather"
-        },
-        {
-          "framework": "NGSS",
-          "ref": "3-ESS2"
-        },
-        {
-          "framework": "Cambridge",
-          "ref": "Stage 3 Es"
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 3 Earth and space (Es)"
         }
       ],
       "pearls": [
@@ -1723,17 +1719,27 @@
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "air_pressure_wind"
+            "weather",
+            "wind",
+            "air_pressure"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "nature",
+            "science_magic"
+          ],
           "prerequisites": [
             "science-4-1-water-cycle-weather"
           ],
           "spark": {
-            "hook": "Uncover the invisible engine that drives wind and Bay Area coastal fog!",
-            "concept": "Air has weight! Warm air expands and rises (**low pressure**); cool air sinks (**high pressure**). **Wind** is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!",
-            "narration": "Uncover the invisible engine that drives wind and Bay Area coastal fog! Air has weight! Warm air expands and rises (low pressure); cool air sinks (high pressure). Wind is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "On a hot summer afternoon near the coast, a cool breeze always seems to blow in from the sea. Who turned on the giant fan?",
+            "concept": "Air has **weight** and pushes on everything (**air pressure**). **Warm air** spreads out and **rises**; **cool air** is heavier and **sinks**. **Wind** is air moving from where it's **cool and heavy** to where it's **warm and rising**. On sunny days land heats faster than the sea, so cool sea air rushes inland as a **sea breeze**, often carrying **fog** with it.",
+            "narration": "On a hot summer afternoon near the coast, a cool breeze always seems to blow in from the sea. Who turned on the giant fan? Air has weight and pushes on everything (air pressure). Warm air spreads out and rises; cool air is heavier and sinks. Wind is air moving from where it's cool and heavy to where it's warm and rising. On sunny days land heats faster than the sea, so cool sea air rushes inland as a sea breeze, often carrying fog with it.",
+            "parent_tip": "Keep heat sources safe and adult-run. A spiral over a warm (not hot) light bulb works well.",
+            "cpa": {
+              "concrete": "With a grown-up, hold a light paper spiral above a warm (not hot) radiator or lamp and watch it spin on rising air.",
+              "pictorial": "Draw land and sea with arrows: warm air up over land, cool air moving in from the sea.",
+              "abstract": "Cool → warm = wind."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1741,71 +1747,423 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "On a sunny afternoon, land heats up faster than the ocean, causing warm inland air to rise. Which way does the cool ocean breeze blow?",
+                "prompt": "On a sunny afternoon, land warms faster than the ocean. Which way does the breeze blow?",
                 "choices": [
                   "From the cool ocean toward the warm land",
-                  "Straight down into the ground",
-                  "From the land out to space",
-                  "Air never moves"
+                  "From the land out to sea",
+                  "Straight down"
                 ],
                 "answer": 0,
-                "hint": "Cool air rushes in to replace the rising warm air!",
-                "explain": "Cool air rushes in to replace the rising warm air!"
+                "explain": "Cool air moves in to replace rising warm air."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Warm air",
+                "choices": [
+                  "sinks",
+                  "rises",
+                  "stays still"
+                ],
+                "answer": 1,
+                "explain": "It spreads out and gets lighter."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Wind is",
+                "choices": [
+                  "moving air",
+                  "rain",
+                  "clouds"
+                ],
+                "answer": 0,
+                "explain": "Air on the move."
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Cool air is heavier and",
+                "choices": [
+                  "rises",
+                  "sinks"
+                ],
+                "answer": 1,
+                "explain": "Cool air sinks."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Wind is invisible, but we can catch it in action!"
+            },
+            {
+              "kind": "do",
+              "text": "With a grown-up, cut a paper spiral and hold it above a warm lamp. Watch what happens."
+            },
+            {
+              "kind": "ask",
+              "text": "Why does the spiral turn? Which way is the warm air moving?"
+            },
+            {
+              "kind": "say",
+              "text": "Warm air rises and cool air rushes in to take its place. That moving air is wind!"
+            }
+          ]
         },
         {
           "slug": "science-4-3-cloud-detective",
           "title": "Cloud Detective (Cumulus, Stratus, Cirrus)",
-          "difficulty": 3,
+          "difficulty": 2,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "cloud_detective"
+            "weather",
+            "clouds",
+            "observation"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "nature",
+            "art"
+          ],
           "prerequisites": [
             "science-4-2-air-pressure-wind-coastal"
           ],
           "spark": {
-            "hook": "Look up! Read the clouds to predict tomorrow's weather.",
-            "concept": "Clouds are sky forecasts: **Cumulus** (puffy cotton balls = fair weather, unless they tower into dark *cumulonimbus* storm anvils), **Stratus** (flat grey blankets = drizzle/fog), **Cirrus** (high wispy ice feathers = weather changing soon).",
-            "narration": "Look up! Read the clouds to predict tomorrow's weather. Clouds are sky forecasts: Cumulus (puffy cotton balls = fair weather, unless they tower into dark cumulonimbus storm anvils), Stratus (flat grey blankets = drizzle/fog), Cirrus (high wispy ice feathers = weather changing soon).",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "Sailors and farmers predicted weather long before weather apps. Their secret? Reading the clouds!",
+            "concept": "Clouds are made of tiny water droplets or ice crystals. **Cumulus** clouds are **puffy**, like cotton: usually fair weather, unless they tower tall and dark into **cumulonimbus** thunderclouds. **Stratus** clouds are **flat, grey blankets**, often bringing drizzle or fog. **Cirrus** clouds are **thin and wispy**, high up and made of ice; they can mean the weather will change.",
+            "narration": "Sailors and farmers predicted weather long before weather apps. Their secret? Reading the clouds! Clouds are made of tiny water droplets or ice crystals. Cumulus clouds are puffy, like cotton: usually fair weather, unless they tower tall and dark into cumulonimbus thunderclouds. Stratus clouds are flat, grey blankets, often bringing drizzle or fog. Cirrus clouds are thin and wispy, high up and made of ice; they can mean the weather will change.",
+            "parent_tip": "A one-week cloud diary turns this into real science: observation, prediction, checking.",
+            "cpa": {
+              "concrete": "Go outside daily for a week, sketch the clouds and note the weather the next day.",
+              "pictorial": "Make cloud models with cotton balls: puffed, stretched flat, and pulled thin.",
+              "abstract": "Puffy, flat, wispy."
+            }
           },
           "check": {
-            "type": "voice_response",
+            "type": "multiple_choice",
             "pass_percent": 75,
             "items": [
               {
+                "kind": "choice",
+                "prompt": "Puffy cotton-ball clouds are",
+                "choices": [
+                  "stratus",
+                  "cumulus",
+                  "cirrus"
+                ],
+                "answer": 1,
+                "explain": "Cumulus means heap."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A flat grey blanket over the whole sky is",
+                "choices": [
+                  "stratus",
+                  "cumulus",
+                  "cirrus"
+                ],
+                "answer": 0,
+                "explain": "Stratus means layer."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Tall, dark, towering clouds might bring",
+                "choices": [
+                  "sunshine",
+                  "thunderstorms",
+                  "snowmen"
+                ],
+                "answer": 1,
+                "explain": "Cumulonimbus."
+              },
+              {
                 "kind": "voice",
-                "prompt": "Tap the mic and describe the difference between fluffy Cumulus clouds and flat Stratus clouds.",
+                "prompt": "Describe the difference between cumulus and stratus clouds.",
                 "look_for": [
-                  "Mentions puffy",
-                  "Mentions cotton",
-                  "Mentions flat",
-                  "Mentions blanket",
-                  "Mentions fog",
-                  "Hint if stuck: Stratus sounds like 'stratosphere/layers'—a flat blanket!"
+                  "Cumulus are puffy",
+                  "Stratus are flat layers",
+                  "Says what weather each brings"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Thin wispy clouds high up are",
+                "choices": [
+                  "cirrus",
+                  "cumulus",
+                  "fog"
+                ],
+                "answer": 0,
+                "explain": "Made of ice."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Clouds are the sky's weather report. Let's learn to read them!"
+            },
+            {
+              "kind": "do",
+              "text": "Go outside and look up. Are the clouds puffy, flat like a blanket, or thin and wispy?"
+            },
+            {
+              "kind": "do",
+              "text": "Stretch cotton balls into the three cloud shapes: puffy cumulus, flat stratus, wispy cirrus."
+            },
+            {
+              "kind": "ask",
+              "text": "Look again tomorrow. Did the clouds help you guess the weather?"
+            }
+          ]
         },
         {
-          "slug": "science-4-4-plates-erosion",
+          "slug": "science-4-4-land-water-maps",
+          "title": "Mapping Land and Water",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "earth_science",
+            "landforms",
+            "maps"
+          ],
+          "interest_tags": [
+            "travel",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-4-3-cloud-detective"
+          ],
+          "spark": {
+            "hook": "From space, Earth looks mostly blue. How much of our planet is water, and where is the water hiding?",
+            "concept": "Earth's surface has **landforms**: **mountains** (very high), **hills**, **valleys** (low land between hills), **plains** (flat) and **islands** (land surrounded by water). It also has **bodies of water**: **oceans** (huge and salty), **rivers** (flowing fresh water), **lakes** (still water surrounded by land) and **ponds**. About **70%** of Earth is covered by water, mostly salty ocean. Maps use **colours and symbols** to show them.",
+            "narration": "From space, Earth looks mostly blue. How much of our planet is water, and where is the water hiding? Earth's surface has landforms: mountains (very high), hills, valleys (low land between hills), plains (flat) and islands (land surrounded by water). It also has bodies of water: oceans (huge and salty), rivers (flowing fresh water), lakes (still water surrounded by land) and ponds. About 70% of Earth is covered by water, mostly salty ocean. Maps use colours and symbols to show them.",
+            "parent_tip": "The tray model is the NGSS 2-ESS2-2 'model'. Let the water find its own way: it's a lesson in itself.",
+            "cpa": {
+              "concrete": "Build a landscape in a baking tray from play dough: mountain, valley, island, river; pour in water.",
+              "pictorial": "Draw a map of your model with a key.",
+              "abstract": "Landforms + water bodies on a map with a key."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Land with water all around it is",
+                "choices": [
+                  "a valley",
+                  "an island",
+                  "a plain"
+                ],
+                "answer": 1,
+                "explain": "Surrounded by water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which body of water is salty?",
+                "choices": [
+                  "river",
+                  "lake",
+                  "ocean"
+                ],
+                "answer": 2,
+                "explain": "Oceans are salty."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Landforms",
+                    "items": [
+                      "mountain",
+                      "valley",
+                      "plain"
+                    ]
+                  },
+                  {
+                    "label": "Water",
+                    "items": [
+                      "river",
+                      "lake",
+                      "ocean"
+                    ]
+                  }
+                ],
+                "explain": "Land or water."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "About how much of Earth is covered by water?",
+                "choices": [
+                  "a little",
+                  "half",
+                  "about 70%"
+                ],
+                "answer": 2,
+                "explain": "Mostly ocean."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's build a tiny world and map it!"
+            },
+            {
+              "kind": "do",
+              "text": "In a tray, use play dough to make a mountain, a valley and an island. Carefully pour in a little water."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did the water go? Did it make a lake, a river or an ocean around your island?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a map of your world from above. Use blue for water and add a key."
+            }
+          ]
+        },
+        {
+          "slug": "science-4-5-fast-slow-earth-changes",
+          "title": "Fast and Slow Earth Changes",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "earth_science",
+            "erosion",
+            "earthquakes",
+            "volcanoes"
+          ],
+          "interest_tags": [
+            "volcanoes",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-4-4-land-water-maps"
+          ],
+          "spark": {
+            "hook": "The Grand Canyon took millions of years to carve. A volcano can build a new hill in a week. How can Earth change both so slowly and so fast?",
+            "concept": "Some changes are **fast**: **earthquakes**, **volcanic eruptions**, **landslides** and **floods** happen in minutes or days. Others are **slow**: **erosion** by water and wind carves canyons and wears mountains down over **thousands to millions of years**. Scientists read rock layers like the pages of a history book.",
+            "narration": "The Grand Canyon took millions of years to carve. A volcano can build a new hill in a week. How can Earth change both so slowly and so fast? Some changes are fast: earthquakes, volcanic eruptions, landslides and floods happen in minutes or days. Others are slow: erosion by water and wind carves canyons and wears mountains down over thousands to millions of years. Scientists read rock layers like the pages of a history book.",
+            "parent_tip": "The Grand Canyon is a perfect anchor: show a photo and ask how long it took.",
+            "cpa": {
+              "concrete": "Build a sand mountain; pour water slowly (erosion) vs knock it (landslide).",
+              "pictorial": "Draw a timeline with fast events as dots and slow events as long arrows.",
+              "abstract": "Fast: minutes to days. Slow: thousands of years."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Fast",
+                    "items": [
+                      "earthquake",
+                      "volcanic eruption",
+                      "landslide"
+                    ]
+                  },
+                  {
+                    "label": "Slow",
+                    "items": [
+                      "canyon carved by a river",
+                      "mountain wearing down"
+                    ]
+                  }
+                ],
+                "explain": "Minutes vs millions of years."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Grand Canyon was made",
+                "choices": [
+                  "in one day",
+                  "slowly, over millions of years",
+                  "by people"
+                ],
+                "answer": 1,
+                "explain": "River erosion."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Erosion is caused by",
+                "choices": [
+                  "water and wind wearing land away",
+                  "magnets",
+                  "sunlight only"
+                ],
+                "answer": 0,
+                "explain": "Moving water and wind."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A volcanic eruption is a",
+                "choices": [
+                  "slow change",
+                  "fast change"
+                ],
+                "answer": 1,
+                "explain": "Hours or days."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Earth changes all the time. Some changes are super fast, and some are super slow!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a sand mountain on a tray. Drip water on it slowly for a minute. What happens?"
+            },
+            {
+              "kind": "do",
+              "text": "Build it again and give the tray a quick shake. What happens now?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which was like erosion, slow and steady? Which was like an earthquake or landslide?"
+            }
+          ]
+        },
+        {
+          "slug": "science-4-6-plates-erosion",
           "title": "Moving Plates, Wearing Rock",
           "difficulty": 4,
           "is_core": false,
@@ -1996,7 +2354,7 @@
     {
       "slug": "science-5-ecosystems",
       "title": "Ecosystems, Food Webs & Energy Flow",
-      "summary": "Producers, Consumers & Decomposers. Food Webs & Trophic Cascades. Adaptations & Human Stewardship.",
+      "summary": "Producers, Consumers & Decomposers. Food Webs & Trophic Cascades. Adaptations & Human Stewardship. Habitats Full of Life.",
       "big_idea": "Energy flows from the sun through producers, consumers and decomposers, and every link matters.",
       "quarter": 4,
       "standards": [
@@ -2025,20 +2383,30 @@
         {
           "slug": "science-5-1-producers-consumers-decomposers",
           "title": "Producers, Consumers & Decomposers",
-          "difficulty": 4,
+          "difficulty": 2,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "producers_consumers_decomposers"
+            "ecosystems",
+            "energy",
+            "decomposers"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "nature",
+            "animals"
+          ],
           "prerequisites": [],
           "spark": {
-            "hook": "Trace solar energy as it flows through every living thing on Earth!",
-            "concept": "Almost all energy on Earth starts at the **Sun**. **Producers** (plants/algae) capture sunlight to make food. **Consumers** eat plants or animals. **Decomposers** (fungi, worms, bacteria) recycle dead matter back into rich soil!",
-            "narration": "Trace solar energy as it flows through every living thing on Earth! Almost all energy on Earth starts at the Sun. Producers (plants/algae) capture sunlight to make food. Consumers eat plants or animals. Decomposers (fungi, worms, bacteria) recycle dead matter back into rich soil!",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "Where does the energy in your breakfast come from? Follow it back far enough and you'll always end up at the Sun!",
+            "concept": "Almost all energy in living things starts with the **Sun**. **Producers** (plants and algae) use sunlight to **make their own food**. **Consumers** (animals) get energy by **eating** plants or other animals. **Decomposers** (worms, mushrooms, bacteria) break down dead things and waste into **nutrients** that go back into the soil for plants. Without decomposers, dead leaves would pile up forever.",
+            "narration": "Where does the energy in your breakfast come from? Follow it back far enough and you'll always end up at the Sun! Almost all energy in living things starts with the Sun. Producers (plants and algae) use sunlight to make their own food. Consumers (animals) get energy by eating plants or other animals. Decomposers (worms, mushrooms, bacteria) break down dead things and waste into nutrients that go back into the soil for plants. Without decomposers, dead leaves would pile up forever.",
+            "parent_tip": "A small worm bin or compost jar makes decomposition visible over weeks.",
+            "cpa": {
+              "concrete": "Dig gently in a compost heap or leaf pile and look for decomposers (wash hands after).",
+              "pictorial": "Draw a circle: Sun → plant → animal → decomposer → soil → plant.",
+              "abstract": "Producers make, consumers eat, decomposers recycle."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2046,24 +2414,92 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "What would happen to a forest if all DECOMPOSERS (mushrooms, worms, bacteria) disappeared?",
+                "prompt": "What would happen if all decomposers disappeared?",
                 "choices": [
-                  "Dead leaves and logs would pile up forever and soil would lose its nutrients.",
-                  "Trees would grow twice as fast.",
-                  "Animals would stop breathing.",
-                  "Sunlight would turn off."
+                  "Dead leaves and logs would pile up and soil would lose nutrients",
+                  "Trees would grow faster",
+                  "Nothing"
                 ],
                 "answer": 0,
-                "hint": "Decomposers are nature's recycling crew!",
-                "explain": "Decomposers are nature's recycling crew!"
+                "explain": "Decomposers recycle nutrients."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Producers",
+                    "items": [
+                      "oak tree",
+                      "grass",
+                      "algae"
+                    ]
+                  },
+                  {
+                    "label": "Consumers",
+                    "items": [
+                      "rabbit",
+                      "hawk"
+                    ]
+                  },
+                  {
+                    "label": "Decomposers",
+                    "items": [
+                      "mushroom",
+                      "worm"
+                    ]
+                  }
+                ],
+                "explain": "Make, eat, recycle."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Almost all energy in food chains starts with",
+                "choices": [
+                  "water",
+                  "the Sun",
+                  "soil"
+                ],
+                "answer": 1,
+                "explain": "Plants capture sunlight."
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A plant is a",
+                "choices": [
+                  "producer",
+                  "consumer",
+                  "decomposer"
+                ],
+                "answer": 0,
+                "explain": "It makes food from sunlight."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every living thing needs energy. Let's follow it all the way back to where it starts!"
+            },
+            {
+              "kind": "ask",
+              "text": "You ate cereal. Where did the grain get its energy? Where did the plant get it?"
+            },
+            {
+              "kind": "do",
+              "text": "With a grown-up, look under a log or in a leaf pile. Find a worm, beetle or mushroom. Wash your hands after!"
+            },
+            {
+              "kind": "say",
+              "text": "Those are decomposers, nature's recyclers. They turn dead stuff back into food for plants!"
+            }
+          ]
         },
         {
           "slug": "science-5-2-food-webs",
@@ -2180,47 +2616,230 @@
         {
           "slug": "science-5-3-adaptations-human-stewardship",
           "title": "Adaptations & Human Stewardship",
-          "difficulty": 4,
+          "difficulty": 3,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "adaptations_human_stewardship"
+            "ecosystems",
+            "adaptations",
+            "conservation"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
           "prerequisites": [
             "science-5-2-food-webs"
           ],
           "spark": {
-            "hook": "Spot the survival superpowers built into Bay Area wildlife!",
-            "concept": "Every organism has **structural** (pelican pouch, webbed feet) and **behavioral** (migration, burrowing) adaptations suited to its habitat. Healthy cities protect local wetlands and bays so wildlife and humans thrive together.",
-            "narration": "Spot the survival superpowers built into Bay Area wildlife! Every organism has structural (pelican pouch, webbed feet) and behavioral (migration, burrowing) adaptations suited to its habitat. Healthy cities protect local wetlands and bays so wildlife and humans thrive together.",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "A pelican's beak is a fishing net. A duck's feet are paddles. A polar bear wears a built-in winter coat. How did animals get such perfect tools?",
+            "concept": "**Adaptations** are features that help a living thing **survive** in its habitat. **Body** adaptations: a pelican's **pouch**, webbed **feet**, thick **fur**, **camouflage**. **Behaviour** adaptations: **migrating** south, **hibernating**, hunting at night. People can **help** or **harm** habitats; **stewardship** means protecting them: cleaning up litter, saving water, planting native plants.",
+            "narration": "A pelican's beak is a fishing net. A duck's feet are paddles. A polar bear wears a built-in winter coat. How did animals get such perfect tools? Adaptations are features that help a living thing survive in its habitat. Body adaptations: a pelican's pouch, webbed feet, thick fur, camouflage. Behaviour adaptations: migrating south, hibernating, hunting at night. People can help or harm habitats; stewardship means protecting them: cleaning up litter, saving water, planting native plants.",
+            "parent_tip": "The beak-tool game is a classic and genuinely shows why adaptations fit food.",
+            "cpa": {
+              "concrete": "Try picking up beans with tweezers, a spoon and chopsticks: 'beaks' for different foods.",
+              "pictorial": "Draw an animal and label three adaptations.",
+              "abstract": "Body + behaviour adaptations; people as stewards."
+            }
           },
           "check": {
-            "type": "voice_response",
+            "type": "multiple_choice",
             "pass_percent": 75,
             "items": [
               {
+                "kind": "choice",
+                "prompt": "A duck's webbed feet are an adaptation for",
+                "choices": [
+                  "flying",
+                  "swimming",
+                  "climbing"
+                ],
+                "answer": 1,
+                "explain": "Paddles for water."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Body adaptation",
+                    "items": [
+                      "thick fur",
+                      "sharp claws"
+                    ]
+                  },
+                  {
+                    "label": "Behaviour adaptation",
+                    "items": [
+                      "migrating",
+                      "hibernating"
+                    ]
+                  }
+                ],
+                "explain": "Body parts vs actions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which helps a habitat?",
+                "choices": [
+                  "dropping litter",
+                  "planting native flowers",
+                  "wasting water"
+                ],
+                "answer": 1,
+                "explain": "That's stewardship."
+              },
+              {
                 "kind": "voice",
-                "prompt": "Tap the mic and name ONE structural adaptation of a bird or ocean animal, and explain how it helps it survive.",
+                "prompt": "Name one adaptation of a bird or sea animal and how it helps.",
                 "look_for": [
-                  "Mentions beak",
-                  "Mentions webbed",
-                  "Mentions feathers",
-                  "Mentions fins",
-                  "Mentions camouflage",
-                  "Mentions survive",
-                  "Hint if stuck: Think of a pelican's scoop beak, a heron's long legs, or a seal's blubber!"
+                  "Names the feature",
+                  "Says what it does",
+                  "Links it to survival"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Camouflage helps an animal",
+                "choices": [
+                  "hide",
+                  "swim",
+                  "sleep"
+                ],
+                "answer": 0,
+                "explain": "Blend into the background."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Animals have built-in tools that help them survive. Let's test some 'beaks'!"
+            },
+            {
+              "kind": "do",
+              "text": "Spread beans and rice on a plate. Try picking them up with tweezers, a spoon and a clothes peg."
+            },
+            {
+              "kind": "ask",
+              "text": "Which 'beak' worked best for beans? For rice? Why do birds have different beaks?"
+            },
+            {
+              "kind": "say",
+              "text": "We can help animals too, by cleaning up litter and planting flowers for bees. That's being a steward!"
+            }
+          ]
+        },
+        {
+          "slug": "science-5-4-habitats-biodiversity",
+          "title": "Habitats Full of Life",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "ecosystems",
+            "habitats",
+            "biodiversity"
+          ],
+          "interest_tags": [
+            "nature",
+            "animals"
+          ],
+          "prerequisites": [
+            "science-5-3-adaptations-human-stewardship"
+          ],
+          "spark": {
+            "hook": "Lift a rock in the garden. Count the creatures. Now count a rock on a sidewalk. Why so different?",
+            "concept": "A **habitat** is a home that gives living things **food, water, shelter and space**. Different habitats (ocean, forest, desert, pond, backyard) hold **different** plants and animals. **Biodiversity** means **how many different kinds** of living things live in a place. More biodiversity usually means a **healthier** habitat that recovers better from problems.",
+            "narration": "Lift a rock in the garden. Count the creatures. Now count a rock on a sidewalk. Why so different? A habitat is a home that gives living things food, water, shelter and space. Different habitats (ocean, forest, desert, pond, backyard) hold different plants and animals. Biodiversity means how many different kinds of living things live in a place. More biodiversity usually means a healthier habitat that recovers better from problems.",
+            "parent_tip": "A 10-minute bio-blitz is real field science. Count kinds, not individuals.",
+            "cpa": {
+              "concrete": "Do a 'bio-blitz': count different living things in one square metre of garden and one of pavement.",
+              "pictorial": "Make a tally chart of kinds found in each place.",
+              "abstract": "Habitat = food + water + shelter + space."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A habitat gives living things",
+                "choices": [
+                  "food, water, shelter and space",
+                  "only sunshine",
+                  "toys"
+                ],
+                "answer": 0,
+                "explain": "Their basic needs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Biodiversity means",
+                "choices": [
+                  "how big animals are",
+                  "how many different kinds of living things live somewhere",
+                  "how much it rains"
+                ],
+                "answer": 1,
+                "explain": "Variety of life."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which probably has more biodiversity?",
+                "choices": [
+                  "a rainforest",
+                  "a parking lot"
+                ],
+                "answer": 0,
+                "explain": "Many habitats and food sources."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A pond is a",
+                "choices": [
+                  "habitat",
+                  "producer",
+                  "food chain"
+                ],
+                "answer": 0,
+                "explain": "A home for living things."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be scientists and count life in two different places!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a square with string on grass or soil. Count every different kind of plant or bug you see inside it."
+            },
+            {
+              "kind": "do",
+              "text": "Now make the same square on a sidewalk or patio. Count again."
+            },
+            {
+              "kind": "ask",
+              "text": "Which place had more kinds of living things? Why do you think so?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -2306,20 +2925,30 @@
         {
           "slug": "science-6-1-criteria-constraints-blueprints",
           "title": "Criteria, Constraints & Blueprints",
-          "difficulty": 4,
+          "difficulty": 2,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "criteria_constraints_blueprints"
+            "engineering",
+            "design_process",
+            "planning"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "building",
+            "space"
+          ],
           "prerequisites": [],
           "spark": {
-            "hook": "Think like a NASA or Bay Bridge structural engineer!",
-            "concept": "Every real engineering mission has **Criteria** (what success looks like: 'must span 6 inches and hold 20 pennies') and **Constraints** (limits: 'only 10 index cards, tape, and 15 minutes'). Always sketch a blueprint BEFORE touching tape!",
-            "narration": "Think like a NASA or Bay Bridge structural engineer! Every real engineering mission has Criteria (what success looks like: 'must span 6 inches and hold 20 pennies') and Constraints (limits: 'only 10 index cards, tape, and 15 minutes'). Always sketch a blueprint BEFORE touching tape!",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "NASA engineers once had to fix a broken air filter on Apollo 13 using only what was on board. Every engineering problem has rules. What were theirs?",
+            "concept": "Every engineering challenge has **criteria** (what success looks like: 'must span 15 cm and hold 20 coins') and **constraints** (limits you must work within: '10 index cards and 30 cm of tape', 'finish in 20 minutes'). Engineers **sketch a blueprint** (a labelled plan) before building, so they can think before they spend materials.",
+            "narration": "NASA engineers once had to fix a broken air filter on Apollo 13 using only what was on board. Every engineering problem has rules. What were theirs? Every engineering challenge has criteria (what success looks like: 'must span 15 cm and hold 20 coins') and constraints (limits you must work within: '10 index cards and 30 cm of tape', 'finish in 20 minutes'). Engineers sketch a blueprint (a labelled plan) before building, so they can think before they spend materials.",
+            "parent_tip": "Write criteria and constraints on a card. Refer back to it after testing: did we meet them?",
+            "cpa": {
+              "concrete": "Set a bridge challenge with written criteria and constraints; sketch before building.",
+              "pictorial": "Draw a labelled blueprint with measurements.",
+              "abstract": "Criteria = success; constraints = limits."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2327,44 +2956,104 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "In a bridge challenge, 'You may only use 10 index cards and 1 foot of tape' is an example of a:",
+                "prompt": "'You may use only 10 index cards and 30 cm of tape' is a",
                 "choices": [
-                  "Constraint (limit)",
-                  "Hypothesis",
-                  "Variable",
-                  "Conclusion"
+                  "constraint",
+                  "criterion",
+                  "hypothesis"
                 ],
                 "answer": 0,
-                "hint": "Constraints are the rules and limits you must work inside!",
-                "explain": "Constraints are the rules and limits you must work inside!"
+                "explain": "A limit."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'The bridge must hold 20 coins' is a",
+                "choices": [
+                  "constraint",
+                  "criterion",
+                  "blueprint"
+                ],
+                "answer": 1,
+                "explain": "What success looks like."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why sketch a blueprint first?",
+                "choices": [
+                  "To plan before using materials",
+                  "because it's required by law",
+                  "to make it look pretty"
+                ],
+                "answer": 0,
+                "explain": "Think first, build second."
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Constraints are",
+                "choices": [
+                  "limits you must work within",
+                  "the prize",
+                  "the materials you wish you had"
+                ],
+                "answer": 0,
+                "explain": "Rules and limits."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Real engineers always know two things before they build: what counts as success, and what the rules are."
+            },
+            {
+              "kind": "do",
+              "text": "Here's a challenge: build a bridge between two books 15 cm apart that holds 10 coins, using only paper and tape."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the success goal? What are the limits? Those are the criteria and constraints!"
+            },
+            {
+              "kind": "do",
+              "text": "Before building, sketch your plan and label it. That's your blueprint."
+            }
+          ]
         },
         {
           "slug": "science-6-2-why-triangles-corrugation-are",
           "title": "Why Triangles & Corrugation Are Super Strong",
-          "difficulty": 4,
+          "difficulty": 3,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "why_triangles_corrugation"
+            "engineering",
+            "structures",
+            "shapes"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "building",
+            "architecture"
+          ],
           "prerequisites": [
             "science-6-1-criteria-constraints-blueprints"
           ],
           "spark": {
-            "hook": "Turn flimsy paper into a skyscraper-grade beam using geometry!",
-            "concept": "A flat sheet of paper flops under 1 penny. Fold that exact same paper into **accordion pleats (triangles)** or roll it into a **cylinder**, and it can hold a heavy book! Shapes distribute weight and resist bending.",
-            "narration": "Turn flimsy paper into a skyscraper-grade beam using geometry! A flat sheet of paper flops under 1 penny. Fold that exact same paper into accordion pleats (triangles) or roll it into a cylinder, and it can hold a heavy book! Shapes distribute weight and resist bending.",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "A flat sheet of paper flops under one coin. Fold that same paper like an accordion and it holds a pile of coins. Same paper, how?",
+            "concept": "**Shape** gives strength. A square frame **squishes** into a diamond when pushed, but a **triangle can't change shape** without bending a side, so bridges and cranes are full of triangles (**trusses**). Folding paper into **pleats** (corrugation) or rolling it into a **tube** makes it much stiffer. Cardboard has a wavy layer inside for exactly this reason.",
+            "narration": "A flat sheet of paper flops under one coin. Fold that same paper like an accordion and it holds a pile of coins. Same paper, how? Shape gives strength. A square frame squishes into a diamond when pushed, but a triangle can't change shape without bending a side, so bridges and cranes are full of triangles (trusses). Folding paper into pleats (corrugation) or rolling it into a tube makes it much stiffer. Cardboard has a wavy layer inside for exactly this reason.",
+            "parent_tip": "Record coin counts in a table. Data makes the shape-strength link undeniable.",
+            "cpa": {
+              "concrete": "Test a flat paper bridge, a pleated one and a tube one with coins.",
+              "pictorial": "Make a square and a triangle from straws and pins; push the corners.",
+              "abstract": "Triangles and folds resist bending."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2372,69 +3061,177 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Why do steel bridges (like the San Mateo–Hayward or Golden Gate approaches) use tons of triangles in their trusses?",
+                "prompt": "Why do bridges use lots of triangles?",
                 "choices": [
-                  "Triangles cannot be squished out of shape without bending a side.",
-                  "Triangles use less paint.",
-                  "Squares are invisible.",
-                  "Circles are illegal on bridges."
+                  "A triangle can't be squished without bending a side",
+                  "triangles are cheaper",
+                  "they look nice"
                 ],
                 "answer": 0,
-                "hint": "Push on the corner of a square and it leans; push on a triangle and it locks rigid!",
-                "explain": "Push on the corner of a square and it leans; push on a triangle and it locks rigid!"
+                "explain": "Triangles are rigid."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which paper beam holds the most?",
+                "choices": [
+                  "flat sheet",
+                  "pleated (folded) sheet",
+                  "crumpled ball"
+                ],
+                "answer": 1,
+                "explain": "Folds add stiffness."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A square straw frame pushed on one corner becomes a",
+                "choices": [
+                  "diamond (it squishes)",
+                  "triangle",
+                  "circle"
+                ],
+                "answer": 0,
+                "explain": "Squares aren't rigid."
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The wavy middle of cardboard is called",
+                "choices": [
+                  "corrugation",
+                  "lamination",
+                  "glue"
+                ],
+                "answer": 0,
+                "explain": "Folds for strength."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Same paper, different shape, totally different strength. Let's test it!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a flat paper strip between two books and add coins until it sags."
+            },
+            {
+              "kind": "do",
+              "text": "Now fold the paper like an accordion and test again. Count the coins!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why did the folded paper hold more? Look at cardboard's wavy middle. Same trick!"
+            }
+          ]
         },
         {
           "slug": "science-6-3-fail-fast-measure-iterate",
           "title": "Fail Fast, Measure & Iterate (V1 -> V2)",
-          "difficulty": 4,
+          "difficulty": 3,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "fail_fast_measure"
+            "engineering",
+            "iteration",
+            "testing",
+            "growth_mindset"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
           "prerequisites": [
             "science-6-2-why-triangles-corrugation-are"
           ],
           "spark": {
-            "hook": "Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable!",
-            "concept": "In engineering, a collapsed prototype isn't a 'bad grade'—it's **gold-mine data**! Watch *where* Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.",
-            "narration": "Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable! In engineering, a collapsed prototype isn't a 'bad grade'—it's gold-mine data! Watch where Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.",
-            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+            "hook": "James Dyson built 5,127 prototypes before his vacuum cleaner worked. Was he failing 5,126 times, or learning 5,126 times?",
+            "concept": "Engineers **test** a prototype, **measure** how it did, find **where** it failed, then **change one thing** and test again: Version 1 → Version 2. A broken prototype isn't a bad grade; it's **data**. Keep a log: what you changed and what happened.",
+            "narration": "James Dyson built 5,127 prototypes before his vacuum cleaner worked. Was he failing 5,126 times, or learning 5,126 times? Engineers test a prototype, measure how it did, find where it failed, then change one thing and test again: Version 1 → Version 2. A broken prototype isn't a bad grade; it's data. Keep a log: what you changed and what happened.",
+            "parent_tip": "Celebrate the first collapse loudly. It sets the tone that failure is data.",
+            "cpa": {
+              "concrete": "Build a paper bridge, test with coins, note where it sagged, improve one thing, retest.",
+              "pictorial": "Keep a two-row log: V1 result, change, V2 result.",
+              "abstract": "Test → measure → change one thing → retest."
+            }
           },
           "check": {
-            "type": "voice_response",
+            "type": "multiple_choice",
             "pass_percent": 75,
             "items": [
               {
+                "kind": "choice",
+                "prompt": "Your bridge sags in the middle. A good Version 2 change is",
+                "choices": [
+                  "add folds or a support under the middle",
+                  "use the same design again",
+                  "give up"
+                ],
+                "answer": 0,
+                "explain": "Fix the weak spot."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why change only one thing between versions?",
+                "choices": [
+                  "it's faster",
+                  "so you know what made the difference",
+                  "it's a rule"
+                ],
+                "answer": 1,
+                "explain": "A fair test."
+              },
+              {
                 "kind": "voice",
-                "prompt": "Tap the mic and explain: If your paper bridge sags right in the middle when you add coins, what is ONE structural upgrade you would make for Version 2?",
+                "prompt": "Explain how you would improve a bridge that sagged in the middle.",
                 "look_for": [
-                  "Mentions fold",
-                  "Mentions triangle",
-                  "Mentions arch",
-                  "Mentions beam",
-                  "Mentions cylinder",
-                  "Mentions middle",
-                  "Hint if stuck: Think about folding pleats, adding an arch underneath, or rolling tubes!"
+                  "Names where it failed",
+                  "Suggests one change",
+                  "Says how to test it"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A broken prototype gives you",
+                "choices": [
+                  "a bad grade",
+                  "useful data"
+                ],
+                "answer": 1,
+                "explain": "Learn from it."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Engineers love it when things break, because breaking shows them what to fix!"
+            },
+            {
+              "kind": "do",
+              "text": "Test your paper bridge with coins. Watch exactly where it sags or breaks."
+            },
+            {
+              "kind": "ask",
+              "text": "What one change would make it stronger? A fold? A tube? A support in the middle?"
+            },
+            {
+              "kind": "do",
+              "text": "Make Version 2 with that one change and test again. Write down both results. Did it improve?"
+            }
+          ]
         }
       ],
       "osce_stations": [
