@@ -10,6 +10,7 @@ p:
   hook: How many different rectangles can you make with exactly 24 square tiles? Each one reveals a factor pair.
   idea: '**Factors** divide a number evenly. Find them in **pairs**: 24 = 1×24, 2×12, 3×8, 4×6. Stop when the pairs meet (around the square root).'
   cpa: [Build every rectangle of 24 tiles., List factor pairs in a 'rainbow' (connect pairs with arcs)., 'Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.']
+  k: ["Factors are the numbers that build a number in rectangles!", "do: Take 24 tiles. Make every rectangle you can with all 24.", "ask: How many different rectangles did you make? Write each as a pair, like 4 × 6.", "do: Try 13 tiles. How many rectangles can you make?", "ask: When can you stop looking for factor pairs? What happens when the pairs meet?"]
   tip: The rainbow method makes it easy to see you haven't missed a pair.
   q: ['# How many factors does 36 have? = 9 :: 1, 2, 3, 4, 6, 9, 12, 18, 36.', '? Which is NOT a factor of 48? | 6 | 8 | 16 | *18 :: 48 ÷ 18 isn''t whole.', '@ Why does a square number have an odd number of factors? | One pair repeats | e.g. 6 × 6 | The middle factor counts once']
   r: ['# How many factors does 20 have? = 6 :: 1, 2, 4, 5, 10, 20.']
@@ -21,6 +22,7 @@ p:
   hook: Some numbers can't be broken into smaller factors at all. They're the atoms of arithmetic.
   idea: 'A **prime** has exactly two factors (1 and itself): 2, 3, 5, 7, 11, 13… A **composite** has more. 1 is neither. The **Sieve of Eratosthenes** finds primes by crossing out multiples.'
   cpa: [Run the sieve on a 1–100 chart with coloured pencils., 'Circle primes, cross out multiples of 2, 3, 5, 7.', There are 25 primes below 100.]
+  k: ["Some numbers can only make one rectangle. They're called primes!", "do: Write the numbers 1 to 50 in a grid.", "do: Cross out 1. Circle 2, then cross out every multiple of 2. Do the same for 3, 5 and 7.", "ask: The circled numbers left over are primes. Why are they left?", "ask: Is 1 prime? Why or why not?"]
   tip: The sieve is a 20-minute activity he'll remember for years.
   q: ['? Which is prime? | 21 | 27 | *29 | 33 :: 29 has only 1 and 29.', '? Why is 2 the only even prime? | *Every other even number has 2 as a factor | it''s small | it''s odd | it isn''t :: Even numbers divide by 2.', '? Is 1 prime? | Yes | *No — it has only one factor | Sometimes | Only on Tuesdays :: Primes need exactly two.']
   r: ['? Which is composite? | 13 | 17 | *51 | 19 :: 51 = 3 × 17.']
@@ -31,6 +33,7 @@ p:
   hook: Every number has a unique 'prime fingerprint'. 60 is always 2 × 2 × 3 × 5, no matter how you start.
   idea: 'Break a number into factors until every branch is prime: `60 → 6 × 10 → 2 × 3 × 2 × 5`. Write it as `2² × 3 × 5`. This is the **Fundamental Theorem of Arithmetic**.'
   cpa: [Build factor trees with sticky notes., Start 60 two different ways and compare the leaves., 60 = 2 × 2 × 3 × 5.]
+  k: ["Every number can be broken down into prime building blocks!", "do: Start with 60. Split it into any two factors, like 6 × 10.", "do: Keep splitting each branch until every number at the end is prime.", "ask: What primes are at the bottom of your tree?", "do: Start again with a different split, like 4 × 15. Do you get the same primes?", "Every number has exactly one set of prime building blocks. Amazing!"]
   tip: Let him start trees differently and discover the same primes appear — that's a theorem!
   q: ['? Prime factorization of 36 | 6 × 6 | 4 × 9 | *2 × 2 × 3 × 3 | 2 × 18 :: All primes.', '# 2 × 2 × 2 × 5 = ? = 40 :: 8 × 5.', '? 84 = 2 × 2 × 3 × ? | 5 | *7 | 11 | 9 :: 84 ÷ 12 = 7.']
   r: ['? Prime factorization of 18 | *2 × 3 × 3 | 2 × 9 | 3 × 6 | 1 × 18 :: Primes only.']
@@ -42,6 +45,7 @@ p:
   int: [space, music]
   hook: One lighthouse flashes every 6 seconds, another every 8. They just flashed together. When will they next flash together?
   idea: 'The **least common multiple** (LCM) is the first number in both skip-count lists: 6, 12, 18, **24**; 8, 16, **24**. The **greatest common factor** (GCF) is the biggest shared factor. Cycles, gears and schedules use LCM.'
+  k: ["When do two repeating things line up again? Let's find out!", "do: Skip count by 6 and by 8. Write both lists.", "ask: What's the first number in both lists? That's the least common multiple!", "ask: A bus comes every 6 minutes and a train every 8. Both just arrived. When will they arrive together again?", "do: Find the biggest number that divides both 12 and 18. That's the greatest common factor!"]
   tip: Clap rhythms in 2s and 3s together to hear the LCM of 6.
   q: ['# LCM of 4 and 6? = 12 :: 4, 8, 12; 6, 12.', '# GCF of 18 and 24? = 6 :: Biggest shared factor.', '# Buses leave every 10 and 15 minutes, both at 8:00. Minutes until they leave together again? = 30 :: LCM(10, 15).']
   r: ['# LCM of 3 and 5? = 15 :: No smaller common multiple.']

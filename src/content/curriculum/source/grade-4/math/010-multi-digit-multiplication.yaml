@@ -4,12 +4,27 @@ qtr: 1
 idea: Every multi-digit product is a sum of place-value pieces. The area model and the standard algorithm are the same idea written two ways.
 std: ['CCSS: 4.NBT.B.5 Multiply 4-digit by 1-digit and 2-digit by 2-digit', 'CCSS: 5.NBT.B.5 (extension) Fluent standard algorithm', 'Singapore Dimensions: 4A Multiplication', 'Cambridge Primary: Stage 5 Number — multiplication', 'Beast Academy: 4A Multiplication']
 p:
+- t: Times as Many (Multiplicative Comparison)
+  id: times-as-many
+  d: 3
+  m: 14
+  tags: [multiplication, comparison, bar_models, word_problems, division]
+  int: [animals, sports]
+  hook: A cheetah can run 4 times as fast as a person jogging. Is that the same as running 4 km/h more? Let's see the huge difference.
+  idea: '**Additive comparison** asks "how many **more**?": 12 is **8 more** than 4. **Multiplicative comparison** asks "how many **times** as many?": 12 is **3 times** as many as 4. Draw **bar models**: one bar for the smaller amount, and the bigger amount as **several copies** of it. `35 = 5 × 7` can be read as "35 is 5 times as many as 7" **and** "35 is 7 times as many as 5". To find the smaller amount, **divide**: if Max has 24 cards, 3 times as many as Lily, then Lily has 24 ÷ 3 = **8**.'
+  k: ['"More than" and "times as many" sound alike but are very different. Let''s see why!', 'do: Draw a bar for 4 cubes. Now draw a bar 8 more than it. Then draw a bar 3 times as long as the first.', 'ask: Which bar is 12? Which is the "more than" bar, and which is the "times as many" bar?', Times as many means copies of the smaller bar. More than means adding on!, 'do: Max has 24 cards. That''s 3 times as many as Lily. Draw the bars. How many does Lily have?', 'ask: Did you multiply or divide? Why?']
+  cpa: ['Cube trains: one train, then 3 copies of it vs 8 more cubes.', Bar models labelled '× 3' vs '+ 8'., 12 = 3 × 4 (times as many) vs 12 = 4 + 8 (more than).]
+  tip: The bar model is the key. Ask 'Is it copies, or adding on?' CCSS 4.OA.A.1–2.
+  pre: ['math:equal-groups-word-problems']
+  q: ['# A rope is 6 m. Another is 4 times as long. How long is it in m? = 24 m :: 4 copies of 6.', '# A tree is 45 ft. That''s 5 times as tall as a shed. How tall is the shed in ft? = 9 ft :: 45 ÷ 5.', '? 20 is how many times as many as 5? | 15 | *4 | 25 :: 5 × 4 = 20. ;; How many 5s fit in 20?', '? Which statement matches 6 × 3 = 18? | *18 is 6 times as many as 3 | 18 is 6 more than 3 :: Multiplicative comparison.', '@ Explain the difference between "8 more than 4" and "3 times as many as 4" with bars. | 8 more than 4 is 12 by adding | 3 times 4 is 12 with three copies | Bars drawn correctly']
+  r: ['# A cat weighs 4 kg. A dog weighs 7 times as much. How many kg? = 28 kg :: 7 × 4.']
 - t: Two-Digit by Two-Digit Area Models
   d: 3
   tags: [multiplication, area_model, place_value]
   hook: A stadium section has 23 rows of 47 seats. Count every seat? No — draw a rectangle and cut it into four friendly pieces.
   idea: 'Split both factors by place value: `23 × 47 = (20 + 3) × (40 + 7)`. The area model has **four partial products**: 800 + 140 + 120 + 21 = **981**.'
   cpa: [Build 23 × 47 on grid paper and cut it into four rectangles., Draw the 2 × 2 box and fill each partial product., 23 × 47 = 800 + 140 + 120 + 21 = 981.]
+  k: ["Big multiplication is just four small ones hiding in a rectangle!", "do: Draw a rectangle for 23 × 47. Split 23 into 20 and 3, and 47 into 40 and 7.", "ask: How many small rectangles do you have? What's the area of each one?", "do: Find all four: 20 × 40, 20 × 7, 3 × 40 and 3 × 7. Add them up.", "ask: Does 981 make sense? Estimate: about 20 × 50."]
   tip: Insist on labelling each box with its own multiplication. Mistakes hide in unlabelled boxes.
   q: ['# 34 × 26 = ? = 884 :: 600 + 120 + 180 + 24.', '? The partial products of 52 × 18 are | 50, 2, 10, 8 | *500, 400, 20, 16 | 520, 18 | 52, 18, 10, 8 :: 50×10, 50×8, 2×10, 2×8.', '# 45 × 45 = ? = 2025 :: 1600 + 200 + 200 + 25.']
   r: ['# 21 × 32 = ? = 672 :: 600 + 40 + 30 + 2.']
@@ -19,6 +34,7 @@ p:
   tags: [multiplication, algorithm, regrouping]
   hook: The algorithm squeezes four boxes into two lines. Can you see the boxes hiding inside?
   idea: 'In `47 × 23`, line 1 is `47 × 3 = 141`; line 2 is `47 × 20 = 940` (that''s why we write a 0 placeholder). Add: **1,081**. Each line is a row of the area model.'
+  k: ["The standard method is the area model in disguise!", "do: Do 47 × 23 with an area model first.", "do: Now write it the standard way: first 47 × 3, then 47 × 20 on the next line.", "ask: Why do we write a 0 at the start of the second line?", "The 0 is there because we're really multiplying by 20, not 2!", "ask: Where are your two lines hiding in the area model?"]
   tip: Have him write the area model beside the algorithm and colour-match the pieces.
   q: ['# 68 × 35 = ? = 2380 :: 68 × 5 = 340; 68 × 30 = 2,040; total 2,380.', '? Why is there a 0 at the start of the second line in 47 × 23? | It''s a mistake | *We''re multiplying by 20, not 2 | for neatness | to make it longer :: Tens place.', '# 312 × 24 = ? = 7488 :: 1,248 + 6,240.']
   r: ['# 56 × 14 = ? = 784 :: 224 + 560.']
@@ -29,6 +45,7 @@ p:
   int: [markets]
   hook: A calculator says 49 × 51 = 24,990. Your brain should shout 'impossible!' within two seconds. Why?
   idea: 'Round to **compatible numbers** first: `49 × 51 ≈ 50 × 50 = 2,500`. If the exact answer is wildly off, recheck. The last digit also checks: 9 × 1 ends in 9, so the answer must end in 9 (2,499).'
+  k: ["Estimating first keeps big answers honest!", "ask: 49 × 51. What friendly numbers are close to these?", "do: Estimate with 50 × 50. Then work out the exact answer.", "ask: Is your exact answer close to 2,500? What would you do if it were 25,000?", "do: Check the last digit: 9 × 1 ends in 9. Does your answer end in 9?"]
   tip: Make 'estimate first' automatic — it prevents most careless errors.
   q: ['? 38 × 62 is about | 180 | *2,400 | 24,000 | 240 :: 40 × 60 = 2,400.', '? Which could be 27 × 33? | 8,910 | *891 | 900 | 89 :: About 30 × 30 = 900; last digit 7×3 = 21 → ends in 1.', '@ How can the last digit catch a wrong answer? | Multiply the ones digits | Compare to the answer''s ones digit | Quick check']
   r: ['? 19 × 21 is about | 40 | *400 | 4,000 | 200 :: 20 × 20.']
@@ -40,6 +57,7 @@ p:
   int: [puzzles]
   hook: 'Some people multiply 25 × 48 in their heads instantly. Their secret: 25 × 4 = 100.'
   idea: 'Use structure: **halve and double** (`25 × 48 = 50 × 24 = 100 × 12 = 1,200`), **near squares** (`19 × 21 = 20² − 1 = 399`), and ×11 (`43 × 11 = 473`).'
+  k: ["Clever mathematicians use tricks to multiply in their heads!", "do: Try halve and double: 25 × 48. Double 25 and halve 48. Keep going!", "ask: Why does the answer stay the same when you halve one number and double the other?", "do: Try 43 × 11: add the digits 4 + 3 and put the sum in the middle.", "ask: Does the 11 trick always work? Try 87 × 11. What changes?"]
   tip: Learn one trick per week and use it at the grocery store.
   q: ['# 25 × 36 = ? = 900 :: 100 × 9.', '# 29 × 31 = ? = 899 :: 30² − 1.', '# 52 × 11 = ? = 572 :: 5, 5+2, 2.']
   r: ['# 50 × 64 = ? = 3200 :: 100 × 32.']

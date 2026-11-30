@@ -10,15 +10,31 @@ p:
   int: [sports, travel]
   hook: A marathon is about 42 kilometres. How many metres is that? How many football fields?
   idea: 'Bigger unit → smaller unit: **multiply** (1 km = 1,000 m, so 42 km = 42,000 m). Smaller → bigger: **divide**. Make a **conversion table**: 1 ft = 12 in, 1 yd = 3 ft, 1 hr = 60 min, 1 kg = 1,000 g.'
+  k: ["Big units and small units can describe the same thing!", "ask: 1 km is 1,000 m. Is 42 km more or fewer metres?", "When you change to a smaller unit, you need more of them, so multiply!", "do: Make a conversion table: feet to inches for 1 to 5 feet.", "ask: You have 180 minutes. How many hours is that? Did you multiply or divide?"]
   tip: 'Use real contexts: his height in cm and mm, trip distances in km and m.'
   q: ['# 5 ft = ? in = 60 :: 5 × 12.', '# 3,500 m = ? km (decimal) = 3.5 :: 3,500 ÷ 1,000.', '# 2 h 15 min = ? min = 135 :: 120 + 15.']
   r: ['# 4 kg = ? g = 4000 :: × 1,000.']
   id: converting-units
+- t: 'Measurement Problems: Time, Money & Distance'
+  id: measurement-problems-time-money
+  d: 4
+  m: 15
+  tags: [measurement, time, money, distance, word_problems, conversion]
+  int: [travel, sports, food]
+  hook: A train leaves at 9:45 a.m. and the trip takes 2 hours 35 minutes. You also need $3.75 for a snack from your $10. When do you arrive, and how much change do you get?
+  idea: 'Real measurement problems mix **units**: hours and minutes, dollars and cents, km and m. Tips: **convert** to one unit first when you need to (2 h 35 min = 155 min). Use a **number line** for time: 9:45 → 10:00 (15 min) → 12:00 (2 h) → 12:20 (20 min) = 12:20 p.m. For money, line up the **decimal points** ($10.00 − $3.75 = $6.25) or count up. For distances on a map, use a **number line** or bar model. Always write the **unit** in the answer.'
+  k: [Real life is full of measurement problems. Let's plan a trip!, 'do: The train leaves at 9:45 and the trip takes 2 hours 35 minutes. Draw a time number line and hop to the arrival time.', 'ask: What friendly times did you hop to? When do you arrive?', 'do: You have $10.00 and buy a $3.75 snack. Count up from $3.75 to $10.00 to find your change.', 'ask: Why is it important to write the unit with your answer?', 'do: Make up your own trip problem with time and money for your grown-up to solve.']
+  cpa: [Use a clock and play money to act out the trip., Time number line with hops; money counted up in a bar., 'Convert units, solve, label the answer.']
+  tip: Use a real train or bus timetable if you can. CCSS 4.MD.A.2.
+  pre: [converting-units, adding-subtracting-decimals, 'math:elapsed-time-timeline']
+  q: ['? A trip starts at 9:45 a.m. and lasts 2 h 35 min. When does it end? | 11:20 a.m. | *12:20 p.m. | 12:80 p.m. :: 9:45 + 15 min + 2 h + 20 min. ;; Hop to 10:00 first.', '# How much change from $10.00 for a $3.75 snack, in dollars? = 6.25 :: Count up: $3.75 → $4.00 → $10.00.', '# How many minutes are in 2 h 35 min? = 155 :: 120 + 35.', '# A runner runs 2 km 400 m, then 1 km 800 m. How many metres altogether? = 4200 m :: 2,400 + 1,800.', '@ Make and solve a problem that uses both time and money. | Uses two kinds of units | Correct solution | Answer has units']
+  r: ['# 3 quarters and 2 dimes is how many cents? = 95 :: 75 + 20.']
 - t: Area & Perimeter Formulas
   d: 3
   tags: [area, perimeter, formulas]
   hook: A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.
   idea: 'Rectangles: **A = l × w**, **P = 2l + 2w** (or 2 × (l + w)). Use them backwards to find a missing side, and split composite shapes into rectangles.'
+  k: ["Formulas are shortcuts for things you already know!", "ask: How do you find the area of a rectangle? How about the perimeter?", "do: Measure a table. Use A = l × w and P = 2 × (l + w).", "ask: A rectangle has area 48 and length 8. How can you find the width?", "do: Draw an L-shaped room. Split it into rectangles and find its area."]
   q: ['# Area 48, length 8. Perimeter? = 28 :: w = 6, P = 2(8 + 6).', '# A square has perimeter 36. Its area? = 81 :: Side 9.', '# An L-shape: 10 × 4 rectangle plus a 3 × 3 square attached. Total area? = 49 :: 40 + 9.']
   tip: Have him sketch every problem, even when the picture seems obvious.
   r: ['# Rectangle 7 × 5. Perimeter? = 24 :: 2 × 12.']
@@ -29,6 +45,7 @@ p:
   int: [nature, science]
   hook: You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?
   idea: '**Line plots** with fraction scales (0, 1/4, 1/2, 3/4, 1…) show measurement data. Use fraction operations to find totals, differences and the **range**.'
+  k: ["Line plots can show measurements with fractions!", "do: Measure 10 leaves or pencils to the nearest quarter inch.", "do: Make a line plot with 0, 1/4, 1/2, 3/4, 1 and so on. Put an X for each.", "ask: What's the most common length? What's the difference between longest and shortest?", "ask: If you put all the 1/2-inch pencils end to end, how long would they be?"]
   tip: Real measuring (leaf lengths, pencil stubs) gives authentic messy data.
   q: ['? Data: 1/4, 1/2, 1/2, 3/4, 1/2. Most common? | 1/4 | *1/2 | 3/4 | 1 :: Three times.', '? Range of 1/4 to 1 1/4 | 1/4 | *1 | 1 1/2 | 5/4 only :: 1 1/4 − 1/4.', '? Total of 1/2, 1/2, 3/4, 1/4 | 1 | 1 1/2 | *2 | 2 1/4 :: 2/4 + 2/4 + 3/4 + 1/4 = 8/4.']
   r: ['? Difference between longest 1 and shortest 1/4 | *3/4 | 1/2 | 1 1/4 | 1/4 :: 1 − 1/4.']

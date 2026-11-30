@@ -11,6 +11,7 @@ p:
   hook: 3 eighths of a pizza plus 2 eighths of a pizza. Is that 5/16? Your stomach knows the answer is 5/8.
   idea: 'The denominator is the **unit** (eighths). Add the numerators and keep the unit: `3/8 + 2/8 = 5/8`. Just as 3 apples + 2 apples = 5 apples, never 5 ''double-apples''.'
   cpa: [Combine paper eighths of a circle., Draw a fraction bar and shade 3 then 2 more eighths., 3/8 + 2/8 = 5/8.]
+  k: ["Adding fractions is like adding apples, as long as the units match!", "ask: 3 apples plus 2 apples is how many apples? 3 eighths plus 2 eighths is how many eighths?", "do: Use fraction strips to show 3/8 + 2/8.", "ask: Why doesn't the answer become 5/16?", "The denominator is the unit. When you add, you count units, so the unit stays the same!"]
   tip: Say the unit as a word ('three eighths plus two eighths'). The mistake vanishes.
   q: ['? 4/9 + 3/9 = | 7/18 | *7/9 | 1/9 | 12/9 :: Same unit, add counts.', '? 7/10 − 4/10 = | *3/10 | 3/0 | 11/10 | 3/20 :: Subtract the counts.', '? 5/6 + 4/6 = | 9/12 | *1 3/6 (= 1 1/2) | 9/36 | 1/6 :: 9/6 is more than a whole.']
   r: ['? 2/5 + 2/5 = | 4/10 | *4/5 | 2/5 | 1 :: Fifths.']
@@ -21,10 +22,25 @@ p:
   hook: A recipe needs 1 3/4 cups of flour, and you only have a 1/4 cup scoop. How many scoops?
   idea: 'A **mixed number** has a whole part and a fraction: `1 3/4 = 4/4 + 3/4 = 7/4`. Convert either way. Add mixed numbers by adding wholes and fractions, then regroup.'
   cpa: [Count quarter-cup scoops of rice into a 1¾ cup measure., Draw 1 whole + 3 quarters as a bar., 1 3/4 = 7/4.]
+  k: ["A mixed number has wholes and a fraction together!", "do: Draw 1 3/4 with circles: one whole circle and 3 quarters.", "ask: How many quarters are there altogether?", "do: Write it both ways: 1 3/4 and 7/4.", "ask: How would you write 11/4 as a mixed number?"]
   tip: Real measuring cups. Cooking makes mixed numbers concrete.
   q: ['# 2 1/3 as an improper fraction has numerator ? (over 3) = 7 :: 6/3 + 1/3.', '? 11/4 as a mixed number | 2 1/4 | *2 3/4 | 3 1/4 | 1 3/4 :: 8/4 = 2, plus 3/4.', '? 1 2/5 + 2 4/5 = | 3 6/5 only | *4 1/5 | 3 2/5 | 4 6/10 :: 3 + 6/5 = 4 1/5.']
   r: ['# How many 1/4 scoops make 1 3/4 cups? = 7 :: 7/4.']
   id: mixed-numbers
+- t: Breaking Apart & Taking Away Fractions
+  id: decompose-subtract-fractions
+  d: 3
+  m: 14
+  tags: [fractions, decomposition, subtraction, mixed_numbers, regrouping]
+  int: [food, building]
+  hook: You have 2 1/4 pizzas and eat 3/4 of a pizza. You can't take 3 quarters from just 1 quarter. What can you do?
+  idea: 'A fraction can be **broken apart** (decomposed) in many ways: `5/8 = 1/8 + 1/8 + 3/8 = 2/8 + 3/8`. Subtract like fractions by subtracting **numerators**: `7/8 − 3/8 = 4/8`. With **mixed numbers**, if the fraction part is too small, **regroup** one whole into fractions: `2 1/4 = 1 + 4/4 + 1/4 = 1 5/4`. Then `1 5/4 − 3/4 = 1 2/4`. Or turn both into improper fractions: `9/4 − 3/4 = 6/4 = 1 2/4`.'
+  k: [Sometimes you need to break a whole apart to subtract. Let's try with pizza!, 'do: Draw 2 whole pizzas and 1 extra quarter. Cut every pizza into quarters.', 'ask: How many quarters do you have altogether?', 'do: Now cross out 3 quarters. How much pizza is left?', 'ask: You had to cut a whole pizza into quarters first. That''s regrouping! When do you need to do it?', 'do: Break 5/8 apart three different ways using only eighths.']
+  cpa: ['Fraction circles: trade one whole for four quarters before taking away.', 'Number line from 0 to 3 in quarters, hopping back 3/4.', 2 1/4 = 1 5/4; 1 5/4 − 3/4 = 1 2/4.]
+  tip: Regrouping a whole into fractions is exactly like regrouping a ten into ones. Say that out loud. CCSS 4.NF.B.3.
+  pre: [adding-fractions-like-units, mixed-numbers]
+  q: ['? Which is a correct way to break apart 5/6? | *2/6 + 3/6 | 2/3 + 3/3 | 5/3 + 1/6 :: Same unit, numerators add to 5.', '? 7/8 − 3/8 = | 4/0 | *4/8 | 10/8 :: Subtract numerators; keep the unit.', '? 2 1/4 − 3/4 = | 2 2/4 | *1 2/4 | 1 3/4 :: Regroup a whole: 1 5/4 − 3/4. ;; Can you take 3 quarters from 1 quarter?', '? 3 − 1/3 = | *2 2/3 | 3 1/3 | 2 1/3 :: 3 = 2 3/3; take 1/3.', '@ Explain how to solve 3 1/5 − 4/5 with a drawing. | Regroups a whole into fifths | Gets 2 2/5 | Drawing matches the steps']
+  r: ['? 1 = how many eighths? | *8/8 | 1/8 :: A whole in eighths.']
 - t: Fraction × Whole Number
   d: 3
   tags: [fractions, multiplication]
@@ -32,6 +48,7 @@ p:
   hook: Each kid drinks 2/3 of a cup of juice. Six kids. How many cups?
   idea: '`6 × 2/3` means six groups of 2/3: `2/3 + 2/3 + … = 12/3 = 4` cups. Shortcut: multiply the numerator by the whole number and keep the unit.'
   cpa: [Pour 2/3 cups six times into a measuring jug., Draw 6 bars each with 2 of 3 parts shaded., 6 × 2/3 = 12/3 = 4.]
+  k: ["Multiplying a fraction by a whole number is just repeated adding!", "ask: A recipe needs 2/3 cup of flour. You make it 6 times. How much flour?", "do: Draw 6 groups of 2/3. Count the thirds.", "ask: 12 thirds is how many whole cups?", "Shortcut: multiply the top number by the whole number, and keep the unit!"]
   tip: Connect it back to 'groups of' from Grade 3 multiplication.
   q: ['? 4 × 3/5 = | 12/20 | *12/5 = 2 2/5 | 7/5 | 3/20 :: Four groups of 3 fifths.', '# 9 × 1/3 = ? = 3 :: 9/3.', '? 5 × 3/4 lies between | 2 and 3 | *3 and 4 | 4 and 5 | 1 and 2 :: 15/4 = 3 3/4.']
   r: ['# 8 × 3/4 = ? = 6 :: 24/4.']
@@ -42,6 +59,7 @@ p:
   tags: [fractions, common_denominators]
   hook: 1/2 + 1/3 — you can't add halves and thirds directly. But you can turn them both into sixths.
   idea: 'Rename with a **common denominator** (a common multiple): `1/2 = 3/6`, `1/3 = 2/6`, so `1/2 + 1/3 = 5/6`. This links fractions to LCM.'
+  k: ["You can't add halves and thirds until they're the same unit!", "do: Fold one strip into halves and another into thirds. Then fold both into sixths.", "ask: How many sixths match one half? How many sixths match one third?", "do: Now add 1/2 + 1/3 using sixths.", "ask: How did you choose sixths? What do 2 and 3 have in common?"]
   tip: Fraction bars stacked under each other show why sixths work for both.
   q: ['? 1/4 + 1/2 = | 2/6 | *3/4 | 2/4 | 1/8 :: 1/4 + 2/4.', '? 2/3 + 1/6 = | 3/9 | *5/6 | 3/6 | 1/2 :: 4/6 + 1/6.', '? 3/4 − 1/3 = | 2/1 | *5/12 | 2/12 | 1/2 :: 9/12 − 4/12.']
   r: ['? 1/2 + 1/4 = | *3/4 | 2/6 | 1/6 | 2/4 :: 2/4 + 1/4.']

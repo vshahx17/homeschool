@@ -11,6 +11,7 @@ p:
   hook: Olympic sprinters win by 0.01 seconds — one hundredth. How tiny is that?
   idea: 'Place value continues right of the decimal point: **tenths**, then **hundredths**. `0.7 = 7/10`, `0.07 = 7/100`, `0.70 = 70/100 = 7/10`.'
   cpa: ['Shade a 10 × 10 grid: one column = 0.1, one square = 0.01.', Write the place-value chart with ones . tenths hundredths., 0.35 = 35/100 = 3 tenths + 5 hundredths.]
+  k: ["Decimals are fractions in disguise!", "do: On a 10 × 10 grid, shade 7 whole columns. That's 7 tenths.", "ask: How many tiny squares did you shade? So 0.7 = 70 hundredths. Is that the same amount?", "do: Shade just 7 tiny squares on a new grid. That's 0.07.", "ask: Which is bigger: 0.7 or 0.07? How do you know?"]
   tip: Money is the best decimal model — dimes are tenths, pennies are hundredths of a dollar.
   q: ['? 0.6 = | 6/100 | *6/10 | 60/10 | 6 :: Six tenths.', '? Which equals 0.40? | *0.4 | 0.04 | 4.0 | 40 :: Trailing zero adds nothing.', '? 3/100 as a decimal | 0.3 | *0.03 | 3.00 | 0.300 :: Hundredths place.']
   r: ['? 0.25 means | 25 tenths | *25 hundredths | 2.5 | 25 ones :: Hundredths.']
@@ -20,6 +21,7 @@ p:
   tags: [decimals, comparison, number_line]
   hook: Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.
   idea: 'Line up the decimal points and compare place by place, or rewrite with the same number of digits: `0.50 vs 0.45` → 50 hundredths > 45 hundredths. More digits doesn''t mean bigger.'
+  k: ["More digits doesn't always mean bigger!", "ask: Which is bigger: 0.5 or 0.45? Many people get this wrong!", "do: Write both with two digits: 0.50 and 0.45. Now compare.", "do: Shade both on hundredths grids to prove it.", "ask: Why can adding a 0 at the end of 0.5 help you compare?"]
   tip: 'Use money: 50 cents vs 45 cents. The misconception disappears.'
   q: ['? Biggest? | 0.45 | *0.5 | 0.405 | 0.09 :: 0.50 is greatest.', '> Order smallest to largest | 0.09 | 0.2 | 0.25 | 0.3 :: Compare tenths first.', '? 1.07 vs 1.7 | 1.07 is bigger | *1.7 is bigger | equal | can''t tell :: 1.70 > 1.07.']
   r: ['? Smallest? | 0.8 | *0.08 | 0.18 | 0.81 :: 8 hundredths.']
@@ -30,6 +32,7 @@ p:
   int: [markets]
   hook: Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?
   idea: 'Line up the **decimal points** so tenths add to tenths and hundredths to hundredths. Fill empty places with zeros: `12.4 = 12.40`. `3.75 + 12.40 + 0.99 = 17.14`.'
+  k: ["Line up the decimal points, and decimals add just like whole numbers!", "do: Add $3.75 + $12.40 using play money.", "ask: Why must tenths line up with tenths, and hundredths with hundredths?", "do: Now write it on paper with the decimal points lined up. Fill empty places with zeros.", "ask: Estimate first: about $4 + $12. Is your answer close?"]
   tip: Real receipts make great practice — check the store's maths!
   q: ['# 3.75 + 12.40 + 0.99 = ? = 17.14 :: Line up the points.', '# 10 − 3.45 = ? = 6.55 :: 10.00 − 3.45.', '? 2.5 + 0.35 = | 0.60 | 2.40 | *2.85 | 5.85 :: 2.50 + 0.35.']
   r: ['# 5.2 − 1.75 = ? = 3.45 :: 5.20 − 1.75.']

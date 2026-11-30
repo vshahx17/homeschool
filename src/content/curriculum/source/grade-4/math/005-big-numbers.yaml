@@ -1,0 +1,62 @@
+t: Place Value to a Million
+id: big-numbers
+qtr: 1
+idea: Each place is worth ten times the place to its right. That one pattern explains reading, rounding, adding and subtracting numbers in the millions.
+std: ['CCSS: 4.NBT.A.1 A digit in one place represents ten times what it represents in the place to its right', 'CCSS: 4.NBT.A.2 Read, write and compare multi-digit whole numbers', 'CCSS: 4.NBT.A.3 Round multi-digit whole numbers to any place', 'CCSS: 4.NBT.B.4 Fluently add and subtract multi-digit whole numbers using the standard algorithm', 'Singapore Dimensions: 4A Numbers to 100,000', 'Cambridge Primary Mathematics: Stage 5 Number — place value and rounding']
+sum: The times-ten pattern of place value, rounding to any place, and fluent addition and subtraction of big numbers with estimates as a safety net.
+p:
+- t: Each Place Is Ten Times Bigger
+  id: place-value-ten-times
+  d: 3
+  m: 13
+  tags: [place_value, powers_of_ten, multiplication, reasoning]
+  int: [space, money]
+  hook: In 7,777 every digit is a 7. But one of those 7s is worth 1,000 times more than another. Which one, and why?
+  idea: 'Moving **one place left** makes a digit worth **ten times more**. In 7,777: the ones 7 is worth **7**, the tens 7 is **70** (10 × 7), the hundreds 7 is **700**, the thousands 7 is **7,000**. So the 7 in the thousands place is **10 × 10 × 10 = 1,000 times** the 7 in the ones place. This works for **every** place, out to hundred thousands and millions. It''s also why `30 × 10 = 300`: every digit shifts one place left.'
+  k: ['Same digit, different value. Let''s find out how much more a place is worth!', 'do: Write 7,777. Underline each 7 and write what it''s worth: 7, 70, 700, 7,000.', 'ask: How many times bigger is the tens 7 than the ones 7? The hundreds 7 than the tens 7?', 'Every place to the left is worth ten times more. That never changes!', 'ask: So how many times bigger is the thousands 7 than the ones 7?', 'do: Write 4 in the ones place, then move it one place left each time until it''s in the millions. What''s it worth each time?']
+  cpa: ['Place-value chart with discs: trade ten ones for a ten, ten tens for a hundred.', 'Arrows between places labelled × 10.', 'Each place = 10 × the place to its right.']
+  tip: 'Ask ''how many times bigger?'' not ''how many more?'' — the answer is ×10, ×100, ×1,000. CCSS 4.NBT.A.1.'
+  pre: ['math:thousands-make-world']
+  q: ['? In 5,555, the 5 in the hundreds place is how many times the 5 in the tens place? | 5 | *10 | 100 :: One place left = × 10.', '? In 3,333, the thousands 3 is how many times the ones 3? | 10 | 100 | *1,000 :: 10 × 10 × 10. ;; Count the places between them.', '# What is 600 × 10? = 6000 :: Every digit moves one place left.', '# What is 4,000 ÷ 10? = 400 :: One place right.', '@ Explain why the 2 in 2,000 is worth 100 times the 2 in 20. | Names the places | Uses × 10 twice | Gives the values 2,000 and 20']
+  r: ['? Moving a digit one place left makes it worth… | *Ten times more | One more :: × 10.']
+- t: Reading, Comparing & Rounding to Any Place
+  id: rounding-any-place
+  d: 3
+  m: 14
+  tags: [place_value, rounding, comparing, number_line, big_numbers]
+  int: [space, sports]
+  hook: A stadium holds 68,349 fans. A news headline says "about 70,000". Another says "about 68,000". Are they both right?
+  idea: 'Read big numbers in **periods** of three digits: 4**68,349** is "four hundred sixty-eight **thousand**, three hundred forty-nine". **Compare** from the **biggest place** first. **Round** to any place: find the place, look at the digit **to its right**, and if it''s **5 or more** round **up**, otherwise keep it. 68,349 rounded to the **ten thousands** is **70,000**; to the **thousands** is **68,000**; to the **hundreds** is **68,300**. Both headlines are right: they rounded to different places.'
+  k: ['Big numbers are easy to read once you chunk them. Let''s round them too!', 'do: Write 468,349. Put a comma between every group of three digits from the right. Read it aloud.', 'ask: Which digit is in the ten-thousands place? Which is in the thousands place?', 'do: Round 68,349 to the nearest thousand. Look at the digit just to the right of the thousands. Is it 5 or more?', 'ask: Now round it to the nearest ten thousand. Why did you get a different answer?', 'Both roundings are correct. It depends on how close you need to be!']
+  cpa: ['Number line from 68,000 to 69,000 with 68,349 marked.', 'Underline the rounding place; circle the digit to its right.', '5 or more → round up; less than 5 → keep.']
+  tip: 'Builds on Grade 3 rounding to tens and hundreds. A vertical number line helps see ''which landmark is closer''. CCSS 4.NBT.A.2–3.'
+  pre: ['place-value-ten-times', 'math:rounding-landmarks']
+  q: ['# Round 68,349 to the nearest thousand. = 68000 :: The hundreds digit is 3, so keep 68,000.', '# Round 68,349 to the nearest ten thousand. = 70000 :: The thousands digit is 8, so round up.', '? Which is greater? | 409,998 | *410,001 :: Compare the ten-thousands: 1 > 0. ;; Start comparing at the biggest place.', '> Order from least to greatest. | 98,765 | 105,000 | 150,000 | 501,000 :: Compare the biggest place first.', '@ Read 307,045 aloud and explain the value of the 3 and the 4. | Reads it correctly | 3 is 300,000 | 4 is 40']
+  r: ['# Round 452,610 to the nearest hundred thousand. = 500000 :: The ten-thousands digit is 5.']
+- t: Big-Number Addition & Subtraction
+  id: big-number-add-subtract
+  d: 3
+  m: 14
+  tags: [addition, subtraction, standard_algorithm, estimation, big_numbers]
+  int: [space, travel]
+  hook: The Moon is about 384,400 km away. A spacecraft has flown 197,850 km so far. How much farther? Let's estimate first, then solve exactly.
+  idea: 'The **standard algorithm** works for numbers of any size because every place follows the same ×10 rule. **Line up** places, start at the **ones**, and **regroup** when needed (10 of a place = 1 of the next). For subtraction across zeros, unbundle from the next non-zero place. **Always estimate first**: 384,400 − 197,850 ≈ 380,000 − 200,000 = 180,000. Then the exact answer (**186,550**) should be close. **Check** subtraction by adding back.'
+  k: ['Big numbers use the same rules as small ones. Let''s go to the Moon!', 'ask: About how far is left: 384,400 minus 197,850? Round first and estimate.', 'do: Now subtract exactly. Line up every place and start at the ones.', 'ask: Where did you need to regroup? Is your exact answer close to your estimate?', 'do: Check it by adding your answer to 197,850. Do you get back to 384,400?', 'Estimate, solve, check. That''s how real engineers avoid big mistakes!']
+  cpa: ['Place-value discs for one regrouping step; graph paper to keep columns straight.', 'Estimate box beside every calculation.', 'Estimate → algorithm → check with the inverse.']
+  tip: 'G2 and G3 built column methods; here the focus is fluency, estimation and checking with large numbers. CCSS 4.NBT.B.4.'
+  pre: ['rounding-any-place', 'math:regrouping-across-zeros']
+  q: ['# 384,400 − 197,850 = ? = 186550 :: Estimate 180,000 first.', '# 256,789 + 143,211 = ? = 400000 :: Line up places and regroup.', '? Estimate 612,300 − 289,900 to the nearest hundred thousand. | 200,000 | *300,000 | 900,000 :: 600,000 − 300,000. ;; Round each number first.', '? How can you check a subtraction answer? | *Add the answer to the number you subtracted | Subtract again | Guess :: Inverse operations.', '@ Solve 500,000 − 123,456 and explain how you regrouped across the zeros. | Correct answer 376,544 | Explains unbundling | Checks with addition or estimate']
+  r: ['# 99,999 + 1 = ? = 100000 :: Regrouping ripples through every place.']
+o:
+- t: The Space Mission Budget
+  id: space-mission-budget
+  m: 12
+  set: 'A mission card: Budget $950,000. Rocket $412,500, fuel $186,250, crew training $97,800, food $23,450, safety kit $64,000.'
+  ask: 'Say: ''You''re the mission budget officer. Estimate first: can we afford everything? Then find the exact total and how much is left. Report the leftover money rounded to the nearest thousand for the newspaper.'''
+  mat: [Mission budget card, Paper and pencil]
+  tw: '''The rocket cost goes up by $85,000. Can we still launch? What would you cut, and why?'''
+  r:
+  - {prompt: 'Is the estimate reasonable and done first?', '0': No estimate., '1': Estimate after calculating or far off., '2': Sensible estimate first.}
+  - {prompt: 'Are the exact total ($784,000) and leftover ($166,000) correct?', '0': Both wrong., '1': One correct., '2': Both correct with clear work.}
+  - {prompt: 'Did they handle the twist with correct reasoning?', '0': No reasoning., '1': Answer without numbers., '2': Shows $81,000 left and justifies any cut.}
+  ext: Research the real cost of a space mission and compare.

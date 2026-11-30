@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 121 of 126 |
-| IB PYP / MYP | 72 of 126 |
-| Common Core (CCSS) | 65 of 126 |
-| Singapore (Dimensions, MOE syllabi) | 53 of 126 |
-| Gifted programs | 43 of 126 |
-| NGSS | 28 of 126 |
-| Teaching approach notes | 27 of 126 |
-| C3 Social Studies | 25 of 126 |
-| California HSS | 24 of 126 |
-| ISTE | 21 of 126 |
-| CSTA Computer Science | 18 of 126 |
-| Cross-curricular | 2 of 126 |
-| Common Sense Media | 2 of 126 |
-| AI4K12 | 2 of 126 |
-| William & Mary | 1 of 126 |
-| Digital literacy | 1 of 126 |
-| Jump$tart Financial Literacy | 1 of 126 |
+| Cambridge Primary / Lower Secondary | 122 of 127 |
+| IB PYP / MYP | 72 of 127 |
+| Common Core (CCSS) | 66 of 127 |
+| Singapore (Dimensions, MOE syllabi) | 54 of 127 |
+| Gifted programs | 43 of 127 |
+| NGSS | 28 of 127 |
+| Teaching approach notes | 27 of 127 |
+| C3 Social Studies | 25 of 127 |
+| California HSS | 24 of 127 |
+| ISTE | 21 of 127 |
+| CSTA Computer Science | 18 of 127 |
+| Cross-curricular | 2 of 127 |
+| Common Sense Media | 2 of 127 |
+| AI4K12 | 2 of 127 |
+| William & Mary | 1 of 127 |
+| Digital literacy | 1 of 127 |
+| Jump$tart Financial Literacy | 1 of 127 |
 
 ## Math
 
@@ -223,7 +223,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 4 Thinking and Working Mathematically
 - **Gifted**: MOEMS Division E
 
-### Grade 4 · Multiplying Big Numbers (`math-21-multi-digit-multiplication`)
+### Grade 4 · Place Value to a Million (`math-21-big-numbers`)
+
+- **CCSS**: 4.NBT.A.1 A digit in one place represents ten times what it represents in the place to its right
+- **CCSS**: 4.NBT.A.2 Read, write and compare multi-digit whole numbers
+- **CCSS**: 4.NBT.A.3 Round multi-digit whole numbers to any place
+- **CCSS**: 4.NBT.B.4 Fluently add and subtract multi-digit whole numbers using the standard algorithm
+- **Singapore Dimensions**: 4A Numbers to 100,000
+- **Cambridge Primary Mathematics**: Stage 5 Number — place value and rounding
+
+### Grade 4 · Multiplying Big Numbers (`math-22-multi-digit-multiplication`)
 
 - **CCSS**: 4.NBT.B.5 Multiply 4-digit by 1-digit and 2-digit by 2-digit
 - **CCSS**: 5.NBT.B.5 (extension) Fluent standard algorithm
@@ -231,7 +240,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Number — multiplication
 - **Beast Academy**: 4A Multiplication
 
-### Grade 4 · Factors, Multiples & Primes (`math-22-number-theory`)
+### Grade 4 · Factors, Multiples & Primes (`math-23-number-theory`)
 
 - **CCSS**: 4.OA.B.4 Factors, multiples, prime and composite
 - **CCSS**: 6.NS.B.4 (extension) GCF and LCM
@@ -239,7 +248,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Number properties
 - **Beast Academy**: 4B Factors
 
-### Grade 4 · Division with Big Numbers (`math-23-long-division`)
+### Grade 4 · Division with Big Numbers (`math-24-long-division`)
 
 - **CCSS**: 4.NBT.B.6 Divide up to 4-digit by 1-digit
 - **CCSS**: 5.NBT.B.6 (extension) Divide by 2-digit divisors
@@ -247,7 +256,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4A Division
 - **Cambridge Primary**: Stage 5 Division
 
-### Grade 4 · Fraction Operations (`math-24-fraction-operations`)
+### Grade 4 · Fraction Operations (`math-25-fraction-operations`)
 
 - **CCSS**: 4.NF.A.1-2 Equivalence and comparison
 - **CCSS**: 4.NF.B.3 Add and subtract with like denominators
@@ -256,7 +265,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Fractions
 - **Cambridge Primary**: Stage 5 Fractions
 
-### Grade 4 · Decimals & Money (`math-25-decimals`)
+### Grade 4 · Decimals & Money (`math-26-decimals`)
 
 - **CCSS**: 4.NF.C.5-7 Decimal notation and comparison
 - **CCSS**: 5.NBT.A.3 (extension) Thousandths
@@ -264,7 +273,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Decimals
 - **Cambridge Primary**: Stage 5 Decimals
 
-### Grade 4 · Angles & Geometry (`math-26-angles`)
+### Grade 4 · Angles & Geometry (`math-27-angles`)
 
 - **CCSS**: 4.MD.C.5-7 Angle concepts and measurement
 - **CCSS**: 4.G.A.1-3 Lines, angles, symmetry
@@ -272,7 +281,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Geometry
 - **Beast Academy**: 4C Geometry
 
-### Grade 4 · Measurement & Data (`math-27-measurement-data`)
+### Grade 4 · Measurement & Data (`math-28-measurement-data`)
 
 - **CCSS**: 4.MD.A.1-2 Conversions and word problems
 - **CCSS**: 4.MD.A.3 Area and perimeter formulas
@@ -280,7 +289,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Measurement
 - **Cambridge Primary**: Stage 5 Measure and Statistics
 
-### Grade 4 · Algebraic Thinking & Counting (`math-28-algebra-counting`)
+### Grade 4 · Algebraic Thinking & Counting (`math-29-algebra-counting`)
 
 - **CCSS**: 4.OA.A.3 Multistep problems with a letter for the unknown
 - **CCSS**: 4.OA.C.5 Generate and analyse patterns

@@ -5,9 +5,462 @@
   "approach": "Year 3 of the path (advanced Grade 4–5 scope). Multi-digit multiplication and division understood through place value, number theory (factors, primes, divisibility), fractions and decimals as one number system, angle geometry, and early algebra and counting. Benchmarked to Common Core 4 with Grade 5 extensions, Singapore Dimensions 4, Cambridge Primary Stage 5 and gifted programs (Beast Academy 4, MathCounts-style problem solving).",
   "chapters": [
     {
-      "slug": "math-21-multi-digit-multiplication",
+      "slug": "math-21-big-numbers",
+      "title": "Place Value to a Million",
+      "summary": "The times-ten pattern of place value, rounding to any place, and fluent addition and subtraction of big numbers with estimates as a safety net.",
+      "big_idea": "Each place is worth ten times the place to its right. That one pattern explains reading, rounding, adding and subtracting numbers in the millions.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "4.NBT.A.1 A digit in one place represents ten times what it represents in the place to its right"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.NBT.A.2 Read, write and compare multi-digit whole numbers"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.NBT.A.3 Round multi-digit whole numbers to any place"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.NBT.B.4 Fluently add and subtract multi-digit whole numbers using the standard algorithm"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "4A Numbers to 100,000"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 5 Number — place value and rounding"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-21-1-place-value-ten-times",
+          "title": "Each Place Is Ten Times Bigger",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "powers_of_ten",
+            "multiplication",
+            "reasoning"
+          ],
+          "interest_tags": [
+            "space",
+            "money"
+          ],
+          "prerequisites": [
+            "math-15-1-thousands-make-world"
+          ],
+          "spark": {
+            "hook": "In 7,777 every digit is a 7. But one of those 7s is worth 1,000 times more than another. Which one, and why?",
+            "concept": "Moving **one place left** makes a digit worth **ten times more**. In 7,777: the ones 7 is worth **7**, the tens 7 is **70** (10 × 7), the hundreds 7 is **700**, the thousands 7 is **7,000**. So the 7 in the thousands place is **10 × 10 × 10 = 1,000 times** the 7 in the ones place. This works for **every** place, out to hundred thousands and millions. It's also why `30 × 10 = 300`: every digit shifts one place left.",
+            "narration": "In 7,777 every digit is a 7. But one of those 7s is worth 1,000 times more than another. Which one, and why? Moving one place left makes a digit worth ten times more. In 7,777: the ones 7 is worth 7, the tens 7 is 70 (10 × 7), the hundreds 7 is 700, the thousands 7 is 7,000. So the 7 in the thousands place is 10 × 10 × 10 = 1,000 times the 7 in the ones place. This works for every place, out to hundred thousands and millions. It's also why 30 × 10 = 300: every digit shifts one place left.",
+            "parent_tip": "Ask 'how many times bigger?' not 'how many more?' — the answer is ×10, ×100, ×1,000. CCSS 4.NBT.A.1.",
+            "cpa": {
+              "concrete": "Place-value chart with discs: trade ten ones for a ten, ten tens for a hundred.",
+              "pictorial": "Arrows between places labelled × 10.",
+              "abstract": "Each place = 10 × the place to its right."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In 5,555, the 5 in the hundreds place is how many times the 5 in the tens place?",
+                "choices": [
+                  "5",
+                  "10",
+                  "100"
+                ],
+                "answer": 1,
+                "explain": "One place left = × 10."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 3,333, the thousands 3 is how many times the ones 3?",
+                "choices": [
+                  "10",
+                  "100",
+                  "1,000"
+                ],
+                "answer": 2,
+                "hint": "Count the places between them.",
+                "explain": "10 × 10 × 10."
+              },
+              {
+                "kind": "number",
+                "prompt": "What is 600 × 10?",
+                "answer": 6000,
+                "explain": "Every digit moves one place left."
+              },
+              {
+                "kind": "number",
+                "prompt": "What is 4,000 ÷ 10?",
+                "answer": 400,
+                "explain": "One place right."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why the 2 in 2,000 is worth 100 times the 2 in 20.",
+                "look_for": [
+                  "Names the places",
+                  "Uses × 10 twice",
+                  "Gives the values 2,000 and 20"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Moving a digit one place left makes it worth…",
+                "choices": [
+                  "Ten times more",
+                  "One more"
+                ],
+                "answer": 0,
+                "explain": "× 10."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Same digit, different value. Let's find out how much more a place is worth!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 7,777. Underline each 7 and write what it's worth: 7, 70, 700, 7,000."
+            },
+            {
+              "kind": "ask",
+              "text": "How many times bigger is the tens 7 than the ones 7? The hundreds 7 than the tens 7?"
+            },
+            {
+              "kind": "say",
+              "text": "Every place to the left is worth ten times more. That never changes!"
+            },
+            {
+              "kind": "ask",
+              "text": "So how many times bigger is the thousands 7 than the ones 7?"
+            },
+            {
+              "kind": "do",
+              "text": "Write 4 in the ones place, then move it one place left each time until it's in the millions. What's it worth each time?"
+            }
+          ]
+        },
+        {
+          "slug": "math-21-2-rounding-any-place",
+          "title": "Reading, Comparing & Rounding to Any Place",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "rounding",
+            "comparing",
+            "number_line",
+            "big_numbers"
+          ],
+          "interest_tags": [
+            "space",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-21-1-place-value-ten-times",
+            "math-15-2-rounding-landmarks"
+          ],
+          "spark": {
+            "hook": "A stadium holds 68,349 fans. A news headline says \"about 70,000\". Another says \"about 68,000\". Are they both right?",
+            "concept": "Read big numbers in **periods** of three digits: 4**68,349** is \"four hundred sixty-eight **thousand**, three hundred forty-nine\". **Compare** from the **biggest place** first. **Round** to any place: find the place, look at the digit **to its right**, and if it's **5 or more** round **up**, otherwise keep it. 68,349 rounded to the **ten thousands** is **70,000**; to the **thousands** is **68,000**; to the **hundreds** is **68,300**. Both headlines are right: they rounded to different places.",
+            "narration": "A stadium holds 68,349 fans. A news headline says \"about 70,000\". Another says \"about 68,000\". Are they both right? Read big numbers in periods of three digits: 468,349 is \"four hundred sixty-eight thousand, three hundred forty-nine\". Compare from the biggest place first. Round to any place: find the place, look at the digit to its right, and if it's 5 or more round up, otherwise keep it. 68,349 rounded to the ten thousands is 70,000; to the thousands is 68,000; to the hundreds is 68,300. Both headlines are right: they rounded to different places.",
+            "parent_tip": "Builds on Grade 3 rounding to tens and hundreds. A vertical number line helps see 'which landmark is closer'. CCSS 4.NBT.A.2–3.",
+            "cpa": {
+              "concrete": "Number line from 68,000 to 69,000 with 68,349 marked.",
+              "pictorial": "Underline the rounding place; circle the digit to its right.",
+              "abstract": "5 or more → round up; less than 5 → keep."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 68,349 to the nearest thousand.",
+                "answer": 68000,
+                "explain": "The hundreds digit is 3, so keep 68,000."
+              },
+              {
+                "kind": "number",
+                "prompt": "Round 68,349 to the nearest ten thousand.",
+                "answer": 70000,
+                "explain": "The thousands digit is 8, so round up."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is greater?",
+                "choices": [
+                  "409,998",
+                  "410,001"
+                ],
+                "answer": 1,
+                "hint": "Start comparing at the biggest place.",
+                "explain": "Compare the ten-thousands: 1 > 0."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order from least to greatest.",
+                "items": [
+                  "98,765",
+                  "105,000",
+                  "150,000",
+                  "501,000"
+                ],
+                "explain": "Compare the biggest place first."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Read 307,045 aloud and explain the value of the 3 and the 4.",
+                "look_for": [
+                  "Reads it correctly",
+                  "3 is 300,000",
+                  "4 is 40"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 452,610 to the nearest hundred thousand.",
+                "answer": 500000,
+                "explain": "The ten-thousands digit is 5."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big numbers are easy to read once you chunk them. Let's round them too!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 468,349. Put a comma between every group of three digits from the right. Read it aloud."
+            },
+            {
+              "kind": "ask",
+              "text": "Which digit is in the ten-thousands place? Which is in the thousands place?"
+            },
+            {
+              "kind": "do",
+              "text": "Round 68,349 to the nearest thousand. Look at the digit just to the right of the thousands. Is it 5 or more?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now round it to the nearest ten thousand. Why did you get a different answer?"
+            },
+            {
+              "kind": "say",
+              "text": "Both roundings are correct. It depends on how close you need to be!"
+            }
+          ]
+        },
+        {
+          "slug": "math-21-3-big-number-add-subtract",
+          "title": "Big-Number Addition & Subtraction",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "subtraction",
+            "standard_algorithm",
+            "estimation",
+            "big_numbers"
+          ],
+          "interest_tags": [
+            "space",
+            "travel"
+          ],
+          "prerequisites": [
+            "math-21-2-rounding-any-place",
+            "math-16-1-regrouping-across-zeros"
+          ],
+          "spark": {
+            "hook": "The Moon is about 384,400 km away. A spacecraft has flown 197,850 km so far. How much farther? Let's estimate first, then solve exactly.",
+            "concept": "The **standard algorithm** works for numbers of any size because every place follows the same ×10 rule. **Line up** places, start at the **ones**, and **regroup** when needed (10 of a place = 1 of the next). For subtraction across zeros, unbundle from the next non-zero place. **Always estimate first**: 384,400 − 197,850 ≈ 380,000 − 200,000 = 180,000. Then the exact answer (**186,550**) should be close. **Check** subtraction by adding back.",
+            "narration": "The Moon is about 384,400 km away. A spacecraft has flown 197,850 km so far. How much farther? Let's estimate first, then solve exactly. The standard algorithm works for numbers of any size because every place follows the same ×10 rule. Line up places, start at the ones, and regroup when needed (10 of a place = 1 of the next). For subtraction across zeros, unbundle from the next non-zero place. Always estimate first: 384,400 − 197,850 ≈ 380,000 − 200,000 = 180,000. Then the exact answer (186,550) should be close. Check subtraction by adding back.",
+            "parent_tip": "G2 and G3 built column methods; here the focus is fluency, estimation and checking with large numbers. CCSS 4.NBT.B.4.",
+            "cpa": {
+              "concrete": "Place-value discs for one regrouping step; graph paper to keep columns straight.",
+              "pictorial": "Estimate box beside every calculation.",
+              "abstract": "Estimate → algorithm → check with the inverse."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "384,400 − 197,850 = ?",
+                "answer": 186550,
+                "explain": "Estimate 180,000 first."
+              },
+              {
+                "kind": "number",
+                "prompt": "256,789 + 143,211 = ?",
+                "answer": 400000,
+                "explain": "Line up places and regroup."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Estimate 612,300 − 289,900 to the nearest hundred thousand.",
+                "choices": [
+                  "200,000",
+                  "300,000",
+                  "900,000"
+                ],
+                "answer": 1,
+                "hint": "Round each number first.",
+                "explain": "600,000 − 300,000."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How can you check a subtraction answer?",
+                "choices": [
+                  "Add the answer to the number you subtracted",
+                  "Subtract again",
+                  "Guess"
+                ],
+                "answer": 0,
+                "explain": "Inverse operations."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Solve 500,000 − 123,456 and explain how you regrouped across the zeros.",
+                "look_for": [
+                  "Correct answer 376,544",
+                  "Explains unbundling",
+                  "Checks with addition or estimate"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "99,999 + 1 = ?",
+                "answer": 100000,
+                "explain": "Regrouping ripples through every place."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big numbers use the same rules as small ones. Let's go to the Moon!"
+            },
+            {
+              "kind": "ask",
+              "text": "About how far is left: 384,400 minus 197,850? Round first and estimate."
+            },
+            {
+              "kind": "do",
+              "text": "Now subtract exactly. Line up every place and start at the ones."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did you need to regroup? Is your exact answer close to your estimate?"
+            },
+            {
+              "kind": "do",
+              "text": "Check it by adding your answer to 197,850. Do you get back to 384,400?"
+            },
+            {
+              "kind": "say",
+              "text": "Estimate, solve, check. That's how real engineers avoid big mistakes!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-21-osce-space-mission-budget",
+          "title": "The Space Mission Budget",
+          "minutes": 12,
+          "xp": 25,
+          "setup": "A mission card: Budget $950,000. Rocket $412,500, fuel $186,250, crew training $97,800, food $23,450, safety kit $64,000.",
+          "scenario_prompt": "Say: 'You're the mission budget officer. Estimate first: can we afford everything? Then find the exact total and how much is left. Report the leftover money rounded to the nearest thousand for the newspaper.'",
+          "materials": [
+            "Mission budget card",
+            "Paper and pencil"
+          ],
+          "twist_question": "'The rocket cost goes up by $85,000. Can we still launch? What would you cut, and why?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the estimate reasonable and done first?",
+              "max": 2,
+              "levels": {
+                "0": "No estimate.",
+                "1": "Estimate after calculating or far off.",
+                "2": "Sensible estimate first."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Are the exact total ($784,000) and leftover ($166,000) correct?",
+              "max": 2,
+              "levels": {
+                "0": "Both wrong.",
+                "1": "One correct.",
+                "2": "Both correct with clear work."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Did they handle the twist with correct reasoning?",
+              "max": 2,
+              "levels": {
+                "0": "No reasoning.",
+                "1": "Answer without numbers.",
+                "2": "Shows $81"
+              }
+            }
+          ],
+          "extension": "Research the real cost of a space mission and compare."
+        }
+      ]
+    },
+    {
+      "slug": "math-22-multi-digit-multiplication",
       "title": "Multiplying Big Numbers",
-      "summary": "Two-Digit by Two-Digit Area Models. The Standard Algorithm, Explained. Estimate and Check Products. Mental Multiplication Tricks.",
+      "summary": "Times as Many (Multiplicative Comparison). Two-Digit by Two-Digit Area Models. The Standard Algorithm, Explained. Estimate and Check Products. Mental Multiplication Tricks.",
       "big_idea": "Every multi-digit product is a sum of place-value pieces. The area model and the standard algorithm are the same idea written two ways.",
       "quarter": 1,
       "standards": [
@@ -34,7 +487,130 @@
       ],
       "pearls": [
         {
-          "slug": "math-21-1-two-digit-by-two",
+          "slug": "math-22-1-times-as-many",
+          "title": "Times as Many (Multiplicative Comparison)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "comparison",
+            "bar_models",
+            "word_problems",
+            "division"
+          ],
+          "interest_tags": [
+            "animals",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-14-5-equal-groups-word-problems"
+          ],
+          "spark": {
+            "hook": "A cheetah can run 4 times as fast as a person jogging. Is that the same as running 4 km/h more? Let's see the huge difference.",
+            "concept": "**Additive comparison** asks \"how many **more**?\": 12 is **8 more** than 4. **Multiplicative comparison** asks \"how many **times** as many?\": 12 is **3 times** as many as 4. Draw **bar models**: one bar for the smaller amount, and the bigger amount as **several copies** of it. `35 = 5 × 7` can be read as \"35 is 5 times as many as 7\" **and** \"35 is 7 times as many as 5\". To find the smaller amount, **divide**: if Max has 24 cards, 3 times as many as Lily, then Lily has 24 ÷ 3 = **8**.",
+            "narration": "A cheetah can run 4 times as fast as a person jogging. Is that the same as running 4 km/h more? Let's see the huge difference. Additive comparison asks \"how many more?\": 12 is 8 more than 4. Multiplicative comparison asks \"how many times as many?\": 12 is 3 times as many as 4. Draw bar models: one bar for the smaller amount, and the bigger amount as several copies of it. 35 = 5 × 7 can be read as \"35 is 5 times as many as 7\" and \"35 is 7 times as many as 5\". To find the smaller amount, divide: if Max has 24 cards, 3 times as many as Lily, then Lily has 24 ÷ 3 = 8.",
+            "parent_tip": "The bar model is the key. Ask 'Is it copies, or adding on?' CCSS 4.OA.A.1–2.",
+            "cpa": {
+              "concrete": "Cube trains: one train, then 3 copies of it vs 8 more cubes.",
+              "pictorial": "Bar models labelled '× 3' vs '+ 8'.",
+              "abstract": "12 = 3 × 4 (times as many) vs 12 = 4 + 8 (more than)."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A rope is 6 m. Another is 4 times as long. How long is it in m?",
+                "answer": 24,
+                "unit": "m",
+                "explain": "4 copies of 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "A tree is 45 ft. That's 5 times as tall as a shed. How tall is the shed in ft?",
+                "answer": 9,
+                "unit": "ft",
+                "explain": "45 ÷ 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "20 is how many times as many as 5?",
+                "choices": [
+                  "15",
+                  "4",
+                  "25"
+                ],
+                "answer": 1,
+                "hint": "How many 5s fit in 20?",
+                "explain": "5 × 4 = 20."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which statement matches 6 × 3 = 18?",
+                "choices": [
+                  "18 is 6 times as many as 3",
+                  "18 is 6 more than 3"
+                ],
+                "answer": 0,
+                "explain": "Multiplicative comparison."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between \"8 more than 4\" and \"3 times as many as 4\" with bars.",
+                "look_for": [
+                  "8 more than 4 is 12 by adding",
+                  "3 times 4 is 12 with three copies",
+                  "Bars drawn correctly"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A cat weighs 4 kg. A dog weighs 7 times as much. How many kg?",
+                "answer": 28,
+                "unit": "kg",
+                "explain": "7 × 4."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "\"More than\" and \"times as many\" sound alike but are very different. Let's see why!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a bar for 4 cubes. Now draw a bar 8 more than it. Then draw a bar 3 times as long as the first."
+            },
+            {
+              "kind": "ask",
+              "text": "Which bar is 12? Which is the \"more than\" bar, and which is the \"times as many\" bar?"
+            },
+            {
+              "kind": "say",
+              "text": "Times as many means copies of the smaller bar. More than means adding on!"
+            },
+            {
+              "kind": "do",
+              "text": "Max has 24 cards. That's 3 times as many as Lily. Draw the bars. How many does Lily have?"
+            },
+            {
+              "kind": "ask",
+              "text": "Did you multiply or divide? Why?"
+            }
+          ]
+        },
+        {
+          "slug": "math-22-2-two-digit-by-two",
           "title": "Two-Digit by Two-Digit Area Models",
           "difficulty": 3,
           "is_core": true,
@@ -46,7 +622,9 @@
             "place_value"
           ],
           "interest_tags": [],
-          "prerequisites": [],
+          "prerequisites": [
+            "math-22-1-times-as-many"
+          ],
           "spark": {
             "hook": "A stadium section has 23 rows of 47 seats. Count every seat? No — draw a rectangle and cut it into four friendly pieces.",
             "concept": "Split both factors by place value: `23 × 47 = (20 + 3) × (40 + 7)`. The area model has **four partial products**: 800 + 140 + 120 + 21 = **981**.",
@@ -99,10 +677,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big multiplication is just four small ones hiding in a rectangle!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a rectangle for 23 × 47. Split 23 into 20 and 3, and 47 into 40 and 7."
+            },
+            {
+              "kind": "ask",
+              "text": "How many small rectangles do you have? What's the area of each one?"
+            },
+            {
+              "kind": "do",
+              "text": "Find all four: 20 × 40, 20 × 7, 3 × 40 and 3 × 7. Add them up."
+            },
+            {
+              "kind": "ask",
+              "text": "Does 981 make sense? Estimate: about 20 × 50."
+            }
+          ]
         },
         {
-          "slug": "math-21-2-standard-algorithm-explained",
+          "slug": "math-22-3-standard-algorithm-explained",
           "title": "The Standard Algorithm, Explained",
           "difficulty": 4,
           "is_core": true,
@@ -115,7 +715,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-21-1-two-digit-by-two"
+            "math-22-2-two-digit-by-two"
           ],
           "spark": {
             "hook": "The algorithm squeezes four boxes into two lines. Can you see the boxes hiding inside?",
@@ -164,10 +764,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The standard method is the area model in disguise!"
+            },
+            {
+              "kind": "do",
+              "text": "Do 47 × 23 with an area model first."
+            },
+            {
+              "kind": "do",
+              "text": "Now write it the standard way: first 47 × 3, then 47 × 20 on the next line."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we write a 0 at the start of the second line?"
+            },
+            {
+              "kind": "say",
+              "text": "The 0 is there because we're really multiplying by 20, not 2!"
+            },
+            {
+              "kind": "ask",
+              "text": "Where are your two lines hiding in the area model?"
+            }
+          ]
         },
         {
-          "slug": "math-21-3-estimate-check-products",
+          "slug": "math-22-4-estimate-check-products",
           "title": "Estimate and Check Products",
           "difficulty": 3,
           "is_core": true,
@@ -182,7 +808,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-21-2-standard-algorithm-explained"
+            "math-22-3-standard-algorithm-explained"
           ],
           "spark": {
             "hook": "A calculator says 49 × 51 = 24,990. Your brain should shout 'impossible!' within two seconds. Why?",
@@ -246,10 +872,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Estimating first keeps big answers honest!"
+            },
+            {
+              "kind": "ask",
+              "text": "49 × 51. What friendly numbers are close to these?"
+            },
+            {
+              "kind": "do",
+              "text": "Estimate with 50 × 50. Then work out the exact answer."
+            },
+            {
+              "kind": "ask",
+              "text": "Is your exact answer close to 2,500? What would you do if it were 25,000?"
+            },
+            {
+              "kind": "do",
+              "text": "Check the last digit: 9 × 1 ends in 9. Does your answer end in 9?"
+            }
+          ]
         },
         {
-          "slug": "math-21-4-mental-multiplication-tricks",
+          "slug": "math-22-5-mental-multiplication-tricks",
           "title": "Mental Multiplication Tricks",
           "difficulty": 4,
           "is_core": false,
@@ -264,7 +912,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-21-3-estimate-check-products"
+            "math-22-4-estimate-check-products"
           ],
           "spark": {
             "hook": "Some people multiply 25 × 48 in their heads instantly. Their secret: 25 × 4 = 100.",
@@ -307,12 +955,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Clever mathematicians use tricks to multiply in their heads!"
+            },
+            {
+              "kind": "do",
+              "text": "Try halve and double: 25 × 48. Double 25 and halve 48. Keep going!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why does the answer stay the same when you halve one number and double the other?"
+            },
+            {
+              "kind": "do",
+              "text": "Try 43 × 11: add the digits 4 + 3 and put the sum in the middle."
+            },
+            {
+              "kind": "ask",
+              "text": "Does the 11 trick always work? Try 87 × 11. What changes?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-21-osce-stadium-seating-consultant",
+          "slug": "math-22-osce-stadium-seating-consultant",
           "title": "The Stadium Seating Consultant",
           "minutes": 10,
           "xp": 25,
@@ -363,7 +1033,7 @@
       ]
     },
     {
-      "slug": "math-22-number-theory",
+      "slug": "math-23-number-theory",
       "title": "Factors, Multiples & Primes",
       "summary": "Factor Pairs & Rectangles. Primes, Composites & the Sieve. Prime Factorization Trees. Common Multiples & Cycles.",
       "big_idea": "Every whole number is built from primes in exactly one way. Factors and multiples reveal how numbers fit together.",
@@ -392,7 +1062,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-22-1-factor-pairs-rectangles",
+          "slug": "math-23-1-factor-pairs-rectangles",
           "title": "Factor Pairs & Rectangles",
           "difficulty": 3,
           "is_core": true,
@@ -460,10 +1130,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Factors are the numbers that build a number in rectangles!"
+            },
+            {
+              "kind": "do",
+              "text": "Take 24 tiles. Make every rectangle you can with all 24."
+            },
+            {
+              "kind": "ask",
+              "text": "How many different rectangles did you make? Write each as a pair, like 4 × 6."
+            },
+            {
+              "kind": "do",
+              "text": "Try 13 tiles. How many rectangles can you make?"
+            },
+            {
+              "kind": "ask",
+              "text": "When can you stop looking for factor pairs? What happens when the pairs meet?"
+            }
+          ]
         },
         {
-          "slug": "math-22-2-primes-composites-sieve",
+          "slug": "math-23-2-primes-composites-sieve",
           "title": "Primes, Composites & the Sieve",
           "difficulty": 3,
           "is_core": true,
@@ -479,7 +1171,7 @@
             "codes"
           ],
           "prerequisites": [
-            "math-22-1-factor-pairs-rectangles"
+            "math-23-1-factor-pairs-rectangles"
           ],
           "spark": {
             "hook": "Some numbers can't be broken into smaller factors at all. They're the atoms of arithmetic.",
@@ -551,10 +1243,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some numbers can only make one rectangle. They're called primes!"
+            },
+            {
+              "kind": "do",
+              "text": "Write the numbers 1 to 50 in a grid."
+            },
+            {
+              "kind": "do",
+              "text": "Cross out 1. Circle 2, then cross out every multiple of 2. Do the same for 3, 5 and 7."
+            },
+            {
+              "kind": "ask",
+              "text": "The circled numbers left over are primes. Why are they left?"
+            },
+            {
+              "kind": "ask",
+              "text": "Is 1 prime? Why or why not?"
+            }
+          ]
         },
         {
-          "slug": "math-22-3-prime-factorization-trees",
+          "slug": "math-23-3-prime-factorization-trees",
           "title": "Prime Factorization Trees",
           "difficulty": 4,
           "is_core": true,
@@ -566,7 +1280,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-22-2-primes-composites-sieve"
+            "math-23-2-primes-composites-sieve"
           ],
           "spark": {
             "hook": "Every number has a unique 'prime fingerprint'. 60 is always 2 × 2 × 3 × 5, no matter how you start.",
@@ -632,10 +1346,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every number can be broken down into prime building blocks!"
+            },
+            {
+              "kind": "do",
+              "text": "Start with 60. Split it into any two factors, like 6 × 10."
+            },
+            {
+              "kind": "do",
+              "text": "Keep splitting each branch until every number at the end is prime."
+            },
+            {
+              "kind": "ask",
+              "text": "What primes are at the bottom of your tree?"
+            },
+            {
+              "kind": "do",
+              "text": "Start again with a different split, like 4 × 15. Do you get the same primes?"
+            },
+            {
+              "kind": "say",
+              "text": "Every number has exactly one set of prime building blocks. Amazing!"
+            }
+          ]
         },
         {
-          "slug": "math-22-4-common-multiples-cycles",
+          "slug": "math-23-4-common-multiples-cycles",
           "title": "Common Multiples & Cycles",
           "difficulty": 4,
           "is_core": false,
@@ -652,7 +1392,7 @@
             "music"
           ],
           "prerequisites": [
-            "math-22-3-prime-factorization-trees"
+            "math-23-3-prime-factorization-trees"
           ],
           "spark": {
             "hook": "One lighthouse flashes every 6 seconds, another every 8. They just flashed together. When will they next flash together?",
@@ -695,12 +1435,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When do two repeating things line up again? Let's find out!"
+            },
+            {
+              "kind": "do",
+              "text": "Skip count by 6 and by 8. Write both lists."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the first number in both lists? That's the least common multiple!"
+            },
+            {
+              "kind": "ask",
+              "text": "A bus comes every 6 minutes and a train every 8. Both just arrived. When will they arrive together again?"
+            },
+            {
+              "kind": "do",
+              "text": "Find the biggest number that divides both 12 and 18. That's the greatest common factor!"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-22-osce-gear-train-engineer",
+          "slug": "math-23-osce-gear-train-engineer",
           "title": "The Gear Train Engineer",
           "minutes": 10,
           "xp": 25,
@@ -750,9 +1512,9 @@
       ]
     },
     {
-      "slug": "math-23-long-division",
+      "slug": "math-24-long-division",
       "title": "Division with Big Numbers",
-      "summary": "Partial Quotients. The Long Division Algorithm. Remainders in Real Problems.",
+      "summary": "Partial Quotients. The Long Division Algorithm. Remainders in Real Problems. Multi-Step Problems: Plan, Solve, Check.",
       "big_idea": "Division asks how many groups fit. Partial quotients take away big friendly chunks; the long-division algorithm is the same process, tidied up.",
       "quarter": 2,
       "standards": [
@@ -779,7 +1541,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-23-1-partial-quotients",
+          "slug": "math-24-1-partial-quotients",
           "title": "Partial Quotients",
           "difficulty": 3,
           "is_core": true,
@@ -844,10 +1606,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Division can be done in friendly chunks!"
+            },
+            {
+              "kind": "do",
+              "text": "Divide 952 by 7. Start by taking away 100 groups of 7. How much is left?"
+            },
+            {
+              "kind": "ask",
+              "text": "What's another big friendly chunk you can take away?"
+            },
+            {
+              "kind": "do",
+              "text": "Keep taking chunks until nothing is left. Add up all your groups."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you take the same chunks as someone else would? Does the answer change?"
+            }
+          ]
         },
         {
-          "slug": "math-23-2-long-division-algorithm",
+          "slug": "math-24-2-long-division-algorithm",
           "title": "The Long Division Algorithm",
           "difficulty": 4,
           "is_core": true,
@@ -860,7 +1644,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-23-1-partial-quotients"
+            "math-24-1-partial-quotients"
           ],
           "spark": {
             "hook": "\"Divide, multiply, subtract, bring down.\" Here's why those four steps actually work.",
@@ -909,10 +1693,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Long division shares one place at a time, from the biggest place!"
+            },
+            {
+              "kind": "do",
+              "text": "Use place-value discs to share 957 among 4 groups. Start with the hundreds."
+            },
+            {
+              "kind": "ask",
+              "text": "How many hundreds does each group get? What do you do with the leftover hundred?"
+            },
+            {
+              "kind": "say",
+              "text": "Trade the leftover hundred for 10 tens. Then share the tens!"
+            },
+            {
+              "kind": "do",
+              "text": "Now write the same steps on paper as long division."
+            },
+            {
+              "kind": "ask",
+              "text": "Where do you see the trading in the written steps?"
+            }
+          ]
         },
         {
-          "slug": "math-23-3-remainders-real-problems",
+          "slug": "math-24-3-remainders-real-problems",
           "title": "Remainders in Real Problems",
           "difficulty": 4,
           "is_core": true,
@@ -928,7 +1738,7 @@
             "food"
           ],
           "prerequisites": [
-            "math-23-2-long-division-algorithm"
+            "math-24-2-long-division-algorithm"
           ],
           "spark": {
             "hook": "The same calculation — 100 ÷ 8 = 12 R4 — can mean 12, 13, 12½ or \"4 left over\". The story decides.",
@@ -977,12 +1787,156 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The remainder can mean different things. The story decides!"
+            },
+            {
+              "kind": "ask",
+              "text": "50 eggs go into boxes of 12. How many boxes do you need for all the eggs?"
+            },
+            {
+              "kind": "ask",
+              "text": "How many full boxes can you sell? What about the leftover eggs?"
+            },
+            {
+              "kind": "ask",
+              "text": "25 pizzas shared by 2 people. What do you do with the extra pizza?"
+            },
+            {
+              "kind": "do",
+              "text": "Write your own problem where the remainder must be rounded up."
+            }
+          ]
+        },
+        {
+          "slug": "math-24-4-multistep-problems",
+          "title": "Multi-Step Problems: Plan, Solve, Check",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 16,
+          "xp": 10,
+          "concept_tags": [
+            "word_problems",
+            "multi_step",
+            "bar_models",
+            "estimation",
+            "equations"
+          ],
+          "interest_tags": [
+            "food",
+            "travel"
+          ],
+          "prerequisites": [
+            "math-24-3-remainders-real-problems",
+            "math-20-1-two-step-problems-bar"
+          ],
+          "spark": {
+            "hook": "\"A school buys 8 boxes of 144 pencils and gives them equally to 6 classes. Each class already has 50. How many does each class have now?\" Where do you even start?",
+            "concept": "Multi-step problems need a **plan**. (1) **Understand**: what is asked? Underline the question. (2) **Plan**: draw a **bar model** and list the steps in order. (3) **Solve** each step, writing an **equation** with a letter for the unknown (`8 × 144 = p`). (4) **Check**: estimate (8 × 150 ≈ 1,200; ÷ 6 ≈ 200; + 50 ≈ 250) and ask if the answer makes sense. Here: `8 × 144 = 1,152`, `1,152 ÷ 6 = 192`, `192 + 50 = 242`.",
+            "narration": "\"A school buys 8 boxes of 144 pencils and gives them equally to 6 classes. Each class already has 50. How many does each class have now?\" Where do you even start? Multi-step problems need a plan. (1) Understand: what is asked? Underline the question. (2) Plan: draw a bar model and list the steps in order. (3) Solve each step, writing an equation with a letter for the unknown (8 × 144 = p). (4) Check: estimate (8 × 150 ≈ 1,200; ÷ 6 ≈ 200; + 50 ≈ 250) and ask if the answer makes sense. Here: 8 × 144 = 1,152, 1,152 ÷ 6 = 192, 192 + 50 = 242.",
+            "parent_tip": "Insist on the estimate. It catches most multi-step mistakes. CCSS 4.OA.A.3.",
+            "cpa": {
+              "concrete": "Act out with base-ten blocks for one step; draw a bar model for the whole problem.",
+              "pictorial": "Step list with an equation for each step.",
+              "abstract": "Understand → plan → solve → check."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 boxes of 144 pencils are shared equally by 6 classes. Each class already had 50. How many does each class have now?",
+                "answer": 242,
+                "explain": "1,152 ÷ 6 = 192; 192 + 50 = 242."
+              },
+              {
+                "kind": "number",
+                "prompt": "A family drives 186 miles each day for 4 days, then 95 miles. How many miles altogether?",
+                "answer": 839,
+                "explain": "744 + 95."
+              },
+              {
+                "kind": "number",
+                "prompt": "3 friends share $135 equally, then each spends $18. How much does each have left in dollars?",
+                "answer": 27,
+                "unit": "dollars",
+                "explain": "45 − 18."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the best first step for: \"5 packs of 12 cups are shared by 4 tables\"?",
+                "choices": [
+                  "Find 5 × 12",
+                  "Find 12 ÷ 4",
+                  "Find 5 + 4"
+                ],
+                "answer": 0,
+                "hint": "How many cups are there in all?",
+                "explain": "Find the total first."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Solve a multi-step problem and show your estimate check.",
+                "look_for": [
+                  "Lists steps",
+                  "Equations with a letter",
+                  "Estimate confirms the answer"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "After solving, you should…",
+                "choices": [
+                  "Check with an estimate",
+                  "Stop immediately"
+                ],
+                "answer": 0,
+                "explain": "Does it make sense?"
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big problems are just small problems in a line. Let's plan before we solve!"
+            },
+            {
+              "kind": "do",
+              "text": "Read the pencil problem and underline the question at the end."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you need to find first? What comes next? What comes last?"
+            },
+            {
+              "kind": "do",
+              "text": "Write each step as an equation with a letter for the unknown, like 8 × 144 = p."
+            },
+            {
+              "kind": "do",
+              "text": "Before solving, estimate: 8 × 150 is about 1,200. What would the answer be about?"
+            },
+            {
+              "kind": "ask",
+              "text": "Solve each step. Is your answer close to your estimate? Does it make sense?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-23-osce-food-bank-logistics-manager",
+          "slug": "math-24-osce-food-bank-logistics-manager",
           "title": "The Food Bank Logistics Manager",
           "minutes": 10,
           "xp": 25,
@@ -1032,9 +1986,9 @@
       ]
     },
     {
-      "slug": "math-24-fraction-operations",
+      "slug": "math-25-fraction-operations",
       "title": "Fraction Operations",
-      "summary": "Adding Fractions with Like Units. Mixed Numbers. Fraction × Whole Number. Unlike Denominators (Common Units).",
+      "summary": "Adding Fractions with Like Units. Mixed Numbers. Breaking Apart & Taking Away Fractions. Fraction × Whole Number. Unlike Denominators (Common Units).",
       "big_idea": "Fractions with the same unit add like apples. Equivalent fractions let you change units, and multiplying a fraction by a whole number is repeated addition.",
       "quarter": 2,
       "standards": [
@@ -1065,7 +2019,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-24-1-adding-fractions-like-units",
+          "slug": "math-25-1-adding-fractions-like-units",
           "title": "Adding Fractions with Like Units",
           "difficulty": 3,
           "is_core": true,
@@ -1150,10 +2104,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Adding fractions is like adding apples, as long as the units match!"
+            },
+            {
+              "kind": "ask",
+              "text": "3 apples plus 2 apples is how many apples? 3 eighths plus 2 eighths is how many eighths?"
+            },
+            {
+              "kind": "do",
+              "text": "Use fraction strips to show 3/8 + 2/8."
+            },
+            {
+              "kind": "ask",
+              "text": "Why doesn't the answer become 5/16?"
+            },
+            {
+              "kind": "say",
+              "text": "The denominator is the unit. When you add, you count units, so the unit stays the same!"
+            }
+          ]
         },
         {
-          "slug": "math-24-2-mixed-numbers",
+          "slug": "math-25-2-mixed-numbers",
           "title": "Mixed Numbers",
           "difficulty": 3,
           "is_core": true,
@@ -1166,7 +2142,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-24-1-adding-fractions-like-units"
+            "math-25-1-adding-fractions-like-units"
           ],
           "spark": {
             "hook": "A recipe needs 1 3/4 cups of flour, and you only have a 1/4 cup scoop. How many scoops?",
@@ -1226,10 +2202,168 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A mixed number has wholes and a fraction together!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw 1 3/4 with circles: one whole circle and 3 quarters."
+            },
+            {
+              "kind": "ask",
+              "text": "How many quarters are there altogether?"
+            },
+            {
+              "kind": "do",
+              "text": "Write it both ways: 1 3/4 and 7/4."
+            },
+            {
+              "kind": "ask",
+              "text": "How would you write 11/4 as a mixed number?"
+            }
+          ]
         },
         {
-          "slug": "math-24-3-fraction-whole-number",
+          "slug": "math-25-3-decompose-subtract-fractions",
+          "title": "Breaking Apart & Taking Away Fractions",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "fractions",
+            "decomposition",
+            "subtraction",
+            "mixed_numbers",
+            "regrouping"
+          ],
+          "interest_tags": [
+            "food",
+            "building"
+          ],
+          "prerequisites": [
+            "math-25-1-adding-fractions-like-units",
+            "math-25-2-mixed-numbers"
+          ],
+          "spark": {
+            "hook": "You have 2 1/4 pizzas and eat 3/4 of a pizza. You can't take 3 quarters from just 1 quarter. What can you do?",
+            "concept": "A fraction can be **broken apart** (decomposed) in many ways: `5/8 = 1/8 + 1/8 + 3/8 = 2/8 + 3/8`. Subtract like fractions by subtracting **numerators**: `7/8 − 3/8 = 4/8`. With **mixed numbers**, if the fraction part is too small, **regroup** one whole into fractions: `2 1/4 = 1 + 4/4 + 1/4 = 1 5/4`. Then `1 5/4 − 3/4 = 1 2/4`. Or turn both into improper fractions: `9/4 − 3/4 = 6/4 = 1 2/4`.",
+            "narration": "You have 2 1/4 pizzas and eat 3/4 of a pizza. You can't take 3 quarters from just 1 quarter. What can you do? A fraction can be broken apart (decomposed) in many ways: 5/8 = 1/8 + 1/8 + 3/8 = 2/8 + 3/8. Subtract like fractions by subtracting numerators: 7/8 − 3/8 = 4/8. With mixed numbers, if the fraction part is too small, regroup one whole into fractions: 2 1/4 = 1 + 4/4 + 1/4 = 1 5/4. Then 1 5/4 − 3/4 = 1 2/4. Or turn both into improper fractions: 9/4 − 3/4 = 6/4 = 1 2/4.",
+            "parent_tip": "Regrouping a whole into fractions is exactly like regrouping a ten into ones. Say that out loud. CCSS 4.NF.B.3.",
+            "cpa": {
+              "concrete": "Fraction circles: trade one whole for four quarters before taking away.",
+              "pictorial": "Number line from 0 to 3 in quarters, hopping back 3/4.",
+              "abstract": "2 1/4 = 1 5/4; 1 5/4 − 3/4 = 1 2/4."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a correct way to break apart 5/6?",
+                "choices": [
+                  "2/6 + 3/6",
+                  "2/3 + 3/3",
+                  "5/3 + 1/6"
+                ],
+                "answer": 0,
+                "explain": "Same unit, numerators add to 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "7/8 − 3/8 =",
+                "choices": [
+                  "4/0",
+                  "4/8",
+                  "10/8"
+                ],
+                "answer": 1,
+                "explain": "Subtract numerators; keep the unit."
+              },
+              {
+                "kind": "choice",
+                "prompt": "2 1/4 − 3/4 =",
+                "choices": [
+                  "2 2/4",
+                  "1 2/4",
+                  "1 3/4"
+                ],
+                "answer": 1,
+                "hint": "Can you take 3 quarters from 1 quarter?",
+                "explain": "Regroup a whole: 1 5/4 − 3/4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "3 − 1/3 =",
+                "choices": [
+                  "2 2/3",
+                  "3 1/3",
+                  "2 1/3"
+                ],
+                "answer": 0,
+                "explain": "3 = 2 3/3; take 1/3."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how to solve 3 1/5 − 4/5 with a drawing.",
+                "look_for": [
+                  "Regroups a whole into fifths",
+                  "Gets 2 2/5",
+                  "Drawing matches the steps"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "1 = how many eighths?",
+                "choices": [
+                  "8/8",
+                  "1/8"
+                ],
+                "answer": 0,
+                "explain": "A whole in eighths."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sometimes you need to break a whole apart to subtract. Let's try with pizza!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw 2 whole pizzas and 1 extra quarter. Cut every pizza into quarters."
+            },
+            {
+              "kind": "ask",
+              "text": "How many quarters do you have altogether?"
+            },
+            {
+              "kind": "do",
+              "text": "Now cross out 3 quarters. How much pizza is left?"
+            },
+            {
+              "kind": "ask",
+              "text": "You had to cut a whole pizza into quarters first. That's regrouping! When do you need to do it?"
+            },
+            {
+              "kind": "do",
+              "text": "Break 5/8 apart three different ways using only eighths."
+            }
+          ]
+        },
+        {
+          "slug": "math-25-4-fraction-whole-number",
           "title": "Fraction × Whole Number",
           "difficulty": 3,
           "is_core": true,
@@ -1243,7 +2377,7 @@
             "food"
           ],
           "prerequisites": [
-            "math-24-2-mixed-numbers"
+            "math-25-3-decompose-subtract-fractions"
           ],
           "spark": {
             "hook": "Each kid drinks 2/3 of a cup of juice. Six kids. How many cups?",
@@ -1303,10 +2437,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Multiplying a fraction by a whole number is just repeated adding!"
+            },
+            {
+              "kind": "ask",
+              "text": "A recipe needs 2/3 cup of flour. You make it 6 times. How much flour?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw 6 groups of 2/3. Count the thirds."
+            },
+            {
+              "kind": "ask",
+              "text": "12 thirds is how many whole cups?"
+            },
+            {
+              "kind": "say",
+              "text": "Shortcut: multiply the top number by the whole number, and keep the unit!"
+            }
+          ]
         },
         {
-          "slug": "math-24-4-unlike-denominators",
+          "slug": "math-25-5-unlike-denominators",
           "title": "Unlike Denominators (Common Units)",
           "difficulty": 5,
           "is_core": false,
@@ -1318,7 +2474,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-24-3-fraction-whole-number"
+            "math-25-4-fraction-whole-number"
           ],
           "spark": {
             "hook": "1/2 + 1/3 — you can't add halves and thirds directly. But you can turn them both into sixths.",
@@ -1385,12 +2541,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You can't add halves and thirds until they're the same unit!"
+            },
+            {
+              "kind": "do",
+              "text": "Fold one strip into halves and another into thirds. Then fold both into sixths."
+            },
+            {
+              "kind": "ask",
+              "text": "How many sixths match one half? How many sixths match one third?"
+            },
+            {
+              "kind": "do",
+              "text": "Now add 1/2 + 1/3 using sixths."
+            },
+            {
+              "kind": "ask",
+              "text": "How did you choose sixths? What do 2 and 3 have in common?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-24-osce-recipe-scaler",
+          "slug": "math-25-osce-recipe-scaler",
           "title": "The Recipe Scaler",
           "minutes": 10,
           "xp": 25,
@@ -1440,7 +2618,7 @@
       ]
     },
     {
-      "slug": "math-25-decimals",
+      "slug": "math-26-decimals",
       "title": "Decimals & Money",
       "summary": "Tenths & Hundredths. Comparing & Ordering Decimals. Adding & Subtracting Decimals.",
       "big_idea": "Decimals are fractions with tenths and hundredths units, written in place-value columns to the right of the ones.",
@@ -1469,7 +2647,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-25-1-tenths-hundredths",
+          "slug": "math-26-1-tenths-hundredths",
           "title": "Tenths & Hundredths",
           "difficulty": 3,
           "is_core": true,
@@ -1554,10 +2732,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Decimals are fractions in disguise!"
+            },
+            {
+              "kind": "do",
+              "text": "On a 10 × 10 grid, shade 7 whole columns. That's 7 tenths."
+            },
+            {
+              "kind": "ask",
+              "text": "How many tiny squares did you shade? So 0.7 = 70 hundredths. Is that the same amount?"
+            },
+            {
+              "kind": "do",
+              "text": "Shade just 7 tiny squares on a new grid. That's 0.07."
+            },
+            {
+              "kind": "ask",
+              "text": "Which is bigger: 0.7 or 0.07? How do you know?"
+            }
+          ]
         },
         {
-          "slug": "math-25-2-comparing-ordering-decimals",
+          "slug": "math-26-2-comparing-ordering-decimals",
           "title": "Comparing & Ordering Decimals",
           "difficulty": 3,
           "is_core": true,
@@ -1570,7 +2770,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-25-1-tenths-hundredths"
+            "math-26-1-tenths-hundredths"
           ],
           "spark": {
             "hook": "Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.",
@@ -1636,10 +2836,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "More digits doesn't always mean bigger!"
+            },
+            {
+              "kind": "ask",
+              "text": "Which is bigger: 0.5 or 0.45? Many people get this wrong!"
+            },
+            {
+              "kind": "do",
+              "text": "Write both with two digits: 0.50 and 0.45. Now compare."
+            },
+            {
+              "kind": "do",
+              "text": "Shade both on hundredths grids to prove it."
+            },
+            {
+              "kind": "ask",
+              "text": "Why can adding a 0 at the end of 0.5 help you compare?"
+            }
+          ]
         },
         {
-          "slug": "math-25-3-adding-subtracting-decimals",
+          "slug": "math-26-3-adding-subtracting-decimals",
           "title": "Adding & Subtracting Decimals",
           "difficulty": 4,
           "is_core": true,
@@ -1655,7 +2877,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-25-2-comparing-ordering-decimals"
+            "math-26-2-comparing-ordering-decimals"
           ],
           "spark": {
             "hook": "Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?",
@@ -1704,12 +2926,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Line up the decimal points, and decimals add just like whole numbers!"
+            },
+            {
+              "kind": "do",
+              "text": "Add $3.75 + $12.40 using play money."
+            },
+            {
+              "kind": "ask",
+              "text": "Why must tenths line up with tenths, and hundredths with hundredths?"
+            },
+            {
+              "kind": "do",
+              "text": "Now write it on paper with the decimal points lined up. Fill empty places with zeros."
+            },
+            {
+              "kind": "ask",
+              "text": "Estimate first: about $4 + $12. Is your answer close?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-25-osce-corner-store-cashier",
+          "slug": "math-26-osce-corner-store-cashier",
           "title": "The Corner Store Cashier",
           "minutes": 10,
           "xp": 25,
@@ -1759,9 +3003,9 @@
       ]
     },
     {
-      "slug": "math-26-angles",
+      "slug": "math-27-angles",
       "title": "Angles & Geometry",
-      "summary": "Angles Measure Turn. Angle Arithmetic. Lines, Symmetry & Classifying Triangles.",
+      "summary": "Angles Measure Turn. Measuring & Drawing with a Protractor. Angle Arithmetic. Lines, Symmetry & Classifying Triangles.",
       "big_idea": "An angle measures turn. Angles add, lines have relationships, and shapes are classified by their angles and sides.",
       "quarter": 3,
       "standards": [
@@ -1788,7 +3032,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-26-1-angles-measure-turn",
+          "slug": "math-27-1-angles-measure-turn",
           "title": "Angles Measure Turn",
           "difficulty": 3,
           "is_core": true,
@@ -1862,10 +3106,167 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Angles measure how much something turns!"
+            },
+            {
+              "kind": "do",
+              "text": "Stand up and turn all the way around. That's 360°."
+            },
+            {
+              "kind": "do",
+              "text": "Now turn halfway. Then a quarter turn. How many degrees is each?"
+            },
+            {
+              "kind": "ask",
+              "text": "What's the name for a quarter turn angle? Is it like a square corner?"
+            },
+            {
+              "kind": "do",
+              "text": "Find an acute angle and an obtuse angle in your room."
+            }
+          ]
         },
         {
-          "slug": "math-26-2-angle-arithmetic",
+          "slug": "math-27-2-using-a-protractor",
+          "title": "Measuring & Drawing with a Protractor",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "angles",
+            "protractor",
+            "measurement",
+            "geometry"
+          ],
+          "interest_tags": [
+            "sports",
+            "building",
+            "art"
+          ],
+          "prerequisites": [
+            "math-27-1-angles-measure-turn"
+          ],
+          "spark": {
+            "hook": "A skateboard ramp tilted at 30° is fun. At 60° it's scary. How can you measure the angle exactly?",
+            "concept": "A **protractor** measures angles in **degrees**. (1) Put the **centre point** exactly on the angle's **vertex**. (2) Line up the **zero line** with one **arm**. (3) Read where the other arm crosses the scale. Protractors have **two scales**: use the one that **starts at 0** on your arm. **Estimate first**: is it acute (less than 90°) or obtuse? That stops you reading the wrong scale (e.g. 140° instead of 40°). To **draw** an angle, draw one arm, place the protractor, mark the degree, and join it to the vertex.",
+            "narration": "A skateboard ramp tilted at 30° is fun. At 60° it's scary. How can you measure the angle exactly? A protractor measures angles in degrees. (1) Put the centre point exactly on the angle's vertex. (2) Line up the zero line with one arm. (3) Read where the other arm crosses the scale. Protractors have two scales: use the one that starts at 0 on your arm. Estimate first: is it acute (less than 90°) or obtuse? That stops you reading the wrong scale (e.g. 140° instead of 40°). To draw an angle, draw one arm, place the protractor, mark the degree, and join it to the vertex.",
+            "parent_tip": "The two-scale mix-up is the most common error. Always estimate first. CCSS 4.MD.C.6.",
+            "cpa": {
+              "concrete": "Measure the angles of objects: an open book, scissors, a door.",
+              "pictorial": "Draw angles of 30°, 90°, 135° and label them.",
+              "abstract": "Vertex on centre, arm on zero, read the matching scale."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Where does the protractor's centre point go?",
+                "choices": [
+                  "On the end of an arm",
+                  "On the vertex",
+                  "Anywhere"
+                ],
+                "answer": 1,
+                "explain": "The corner of the angle."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An angle looks acute, but you read 150°. What probably happened?",
+                "choices": [
+                  "You read the wrong scale",
+                  "The protractor is broken",
+                  "Angles can't be measured"
+                ],
+                "answer": 0,
+                "hint": "Is 150° acute?",
+                "explain": "Acute is under 90°; it's 30°."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which angle is obtuse?",
+                "choices": [
+                  "45°",
+                  "90°",
+                  "120°"
+                ],
+                "answer": 2,
+                "explain": "More than 90°, less than 180°."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the steps to measure an angle.",
+                "items": [
+                  "Estimate: acute or obtuse?",
+                  "Put the centre on the vertex",
+                  "Line zero up with one arm",
+                  "Read the scale that starts at 0"
+                ],
+                "explain": "Estimate, place, align, read."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Draw a 75° angle and explain each step.",
+                "look_for": [
+                  "Draws one arm first",
+                  "Uses the protractor correctly",
+                  "Marks 75° and joins to the vertex"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A right angle measures…",
+                "choices": [
+                  "90°",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "A square corner."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's measure angles exactly, like engineers and architects!"
+            },
+            {
+              "kind": "ask",
+              "text": "Before measuring, look at the angle. Is it smaller or bigger than a square corner?"
+            },
+            {
+              "kind": "do",
+              "text": "Put the protractor's centre on the corner of the angle. Line up the zero line with one arm."
+            },
+            {
+              "kind": "do",
+              "text": "Follow the scale that starts at 0 on your arm and read where the other arm crosses."
+            },
+            {
+              "kind": "ask",
+              "text": "Does your number match your estimate? If it's acute but you read 140°, what went wrong?"
+            },
+            {
+              "kind": "do",
+              "text": "Now draw an angle of 65°. Ask your grown-up to measure it to check."
+            }
+          ]
+        },
+        {
+          "slug": "math-27-3-angle-arithmetic",
           "title": "Angle Arithmetic",
           "difficulty": 4,
           "is_core": true,
@@ -1880,7 +3281,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-26-1-angles-measure-turn"
+            "math-27-2-using-a-protractor"
           ],
           "spark": {
             "hook": "Two angles sit side by side on a straight line. One is 65°. You can find the other without a protractor.",
@@ -1928,10 +3329,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Angles add up, and that helps you find missing ones!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a straight line. Draw a ray from a point on it to make two angles."
+            },
+            {
+              "kind": "ask",
+              "text": "If one angle is 130°, what must the other be? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "Angles on a straight line add to 180°. Around a point, they add to 360°."
+            },
+            {
+              "kind": "do",
+              "text": "Cut out a paper triangle. Tear off its three corners and line them up. What do they make?"
+            }
+          ]
         },
         {
-          "slug": "math-26-3-lines-symmetry-classifying-triangles",
+          "slug": "math-27-4-lines-symmetry-classifying-triangles",
           "title": "Lines, Symmetry & Classifying Triangles",
           "difficulty": 3,
           "is_core": true,
@@ -1948,7 +3371,7 @@
             "art"
           ],
           "prerequisites": [
-            "math-26-2-angle-arithmetic"
+            "math-27-3-angle-arithmetic"
           ],
           "spark": {
             "hook": "Railway tracks never meet. A plus sign makes perfect corners. A butterfly is the same on both sides. Geometry is everywhere.",
@@ -2009,12 +3432,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's sort lines and triangles like a geometry detective!"
+            },
+            {
+              "kind": "do",
+              "text": "Find parallel lines (like train tracks) and perpendicular lines (like a plus sign) in your home."
+            },
+            {
+              "kind": "do",
+              "text": "Fold a heart shape in half. Does it match? That fold is a line of symmetry."
+            },
+            {
+              "kind": "ask",
+              "text": "How many lines of symmetry does a square have? A rectangle?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw three triangles: one with all sides equal, one with two equal, one with none equal."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-26-osce-skate-park-ramp-designer",
+          "slug": "math-27-osce-skate-park-ramp-designer",
           "title": "The Skate Park Ramp Designer",
           "minutes": 10,
           "xp": 25,
@@ -2065,9 +3510,9 @@
       ]
     },
     {
-      "slug": "math-27-measurement-data",
+      "slug": "math-28-measurement-data",
       "title": "Measurement & Data",
-      "summary": "Converting Units. Area & Perimeter Formulas. Line Plots with Fractions.",
+      "summary": "Converting Units. Measurement Problems: Time, Money & Distance. Area & Perimeter Formulas. Line Plots with Fractions.",
       "big_idea": "Converting units is multiplying or dividing by the conversion factor. Data with fractions can be plotted and analysed to answer real questions.",
       "quarter": 4,
       "standards": [
@@ -2094,7 +3539,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-27-1-converting-units",
+          "slug": "math-28-1-converting-units",
           "title": "Converting Units",
           "difficulty": 3,
           "is_core": true,
@@ -2151,10 +3596,153 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big units and small units can describe the same thing!"
+            },
+            {
+              "kind": "ask",
+              "text": "1 km is 1,000 m. Is 42 km more or fewer metres?"
+            },
+            {
+              "kind": "say",
+              "text": "When you change to a smaller unit, you need more of them, so multiply!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a conversion table: feet to inches for 1 to 5 feet."
+            },
+            {
+              "kind": "ask",
+              "text": "You have 180 minutes. How many hours is that? Did you multiply or divide?"
+            }
+          ]
         },
         {
-          "slug": "math-27-2-area-perimeter-formulas",
+          "slug": "math-28-2-measurement-problems-time-money",
+          "title": "Measurement Problems: Time, Money & Distance",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "measurement",
+            "time",
+            "money",
+            "distance",
+            "word_problems",
+            "conversion"
+          ],
+          "interest_tags": [
+            "travel",
+            "sports",
+            "food"
+          ],
+          "prerequisites": [
+            "math-28-1-converting-units",
+            "math-26-3-adding-subtracting-decimals",
+            "math-18-2-elapsed-time-timeline"
+          ],
+          "spark": {
+            "hook": "A train leaves at 9:45 a.m. and the trip takes 2 hours 35 minutes. You also need $3.75 for a snack from your $10. When do you arrive, and how much change do you get?",
+            "concept": "Real measurement problems mix **units**: hours and minutes, dollars and cents, km and m. Tips: **convert** to one unit first when you need to (2 h 35 min = 155 min). Use a **number line** for time: 9:45 → 10:00 (15 min) → 12:00 (2 h) → 12:20 (20 min) = 12:20 p.m. For money, line up the **decimal points** ($10.00 − $3.75 = $6.25) or count up. For distances on a map, use a **number line** or bar model. Always write the **unit** in the answer.",
+            "narration": "A train leaves at 9:45 a.m. and the trip takes 2 hours 35 minutes. You also need $3.75 for a snack from your $10. When do you arrive, and how much change do you get? Real measurement problems mix units: hours and minutes, dollars and cents, km and m. Tips: convert to one unit first when you need to (2 h 35 min = 155 min). Use a number line for time: 9:45 → 10:00 (15 min) → 12:00 (2 h) → 12:20 (20 min) = 12:20 p.m. For money, line up the decimal points ($10.00 − $3.75 = $6.25) or count up. For distances on a map, use a number line or bar model. Always write the unit in the answer.",
+            "parent_tip": "Use a real train or bus timetable if you can. CCSS 4.MD.A.2.",
+            "cpa": {
+              "concrete": "Use a clock and play money to act out the trip.",
+              "pictorial": "Time number line with hops; money counted up in a bar.",
+              "abstract": "Convert units, solve, label the answer."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A trip starts at 9:45 a.m. and lasts 2 h 35 min. When does it end?",
+                "choices": [
+                  "11:20 a.m.",
+                  "12:20 p.m.",
+                  "12:80 p.m."
+                ],
+                "answer": 1,
+                "hint": "Hop to 10:00 first.",
+                "explain": "9:45 + 15 min + 2 h + 20 min."
+              },
+              {
+                "kind": "number",
+                "prompt": "How much change from $10.00 for a $3.75 snack, in dollars?",
+                "answer": 6.25,
+                "explain": "Count up: $3.75 → $4.00 → $10.00."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many minutes are in 2 h 35 min?",
+                "answer": 155,
+                "explain": "120 + 35."
+              },
+              {
+                "kind": "number",
+                "prompt": "A runner runs 2 km 400 m, then 1 km 800 m. How many metres altogether?",
+                "answer": 4200,
+                "unit": "m",
+                "explain": "2,400 + 1,800."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Make and solve a problem that uses both time and money.",
+                "look_for": [
+                  "Uses two kinds of units",
+                  "Correct solution",
+                  "Answer has units"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "3 quarters and 2 dimes is how many cents?",
+                "answer": 95,
+                "explain": "75 + 20."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Real life is full of measurement problems. Let's plan a trip!"
+            },
+            {
+              "kind": "do",
+              "text": "The train leaves at 9:45 and the trip takes 2 hours 35 minutes. Draw a time number line and hop to the arrival time."
+            },
+            {
+              "kind": "ask",
+              "text": "What friendly times did you hop to? When do you arrive?"
+            },
+            {
+              "kind": "do",
+              "text": "You have $10.00 and buy a $3.75 snack. Count up from $3.75 to $10.00 to find your change."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it important to write the unit with your answer?"
+            },
+            {
+              "kind": "do",
+              "text": "Make up your own trip problem with time and money for your grown-up to solve."
+            }
+          ]
+        },
+        {
+          "slug": "math-28-3-area-perimeter-formulas",
           "title": "Area & Perimeter Formulas",
           "difficulty": 3,
           "is_core": true,
@@ -2167,7 +3755,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-27-1-converting-units"
+            "math-28-2-measurement-problems-time-money"
           ],
           "spark": {
             "hook": "A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.",
@@ -2210,10 +3798,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Formulas are shortcuts for things you already know!"
+            },
+            {
+              "kind": "ask",
+              "text": "How do you find the area of a rectangle? How about the perimeter?"
+            },
+            {
+              "kind": "do",
+              "text": "Measure a table. Use A = l × w and P = 2 × (l + w)."
+            },
+            {
+              "kind": "ask",
+              "text": "A rectangle has area 48 and length 8. How can you find the width?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw an L-shaped room. Split it into rectangles and find its area."
+            }
+          ]
         },
         {
-          "slug": "math-27-3-line-plots-fractions",
+          "slug": "math-28-4-line-plots-fractions",
           "title": "Line Plots with Fractions",
           "difficulty": 4,
           "is_core": true,
@@ -2229,7 +3839,7 @@
             "science"
           ],
           "prerequisites": [
-            "math-27-2-area-perimeter-formulas"
+            "math-28-3-area-perimeter-formulas"
           ],
           "spark": {
             "hook": "You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?",
@@ -2296,12 +3906,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Line plots can show measurements with fractions!"
+            },
+            {
+              "kind": "do",
+              "text": "Measure 10 leaves or pencils to the nearest quarter inch."
+            },
+            {
+              "kind": "do",
+              "text": "Make a line plot with 0, 1/4, 1/2, 3/4, 1 and so on. Put an X for each."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the most common length? What's the difference between longest and shortest?"
+            },
+            {
+              "kind": "ask",
+              "text": "If you put all the 1/2-inch pencils end to end, how long would they be?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-27-osce-garden-bed-contractor",
+          "slug": "math-28-osce-garden-bed-contractor",
           "title": "The Garden Bed Contractor",
           "minutes": 10,
           "xp": 25,
@@ -2351,7 +3983,7 @@
       ]
     },
     {
-      "slug": "math-28-algebra-counting",
+      "slug": "math-29-algebra-counting",
       "title": "Algebraic Thinking & Counting",
       "summary": "Variables & Expressions. Solving Equations as Balances. The Counting Principle. Handshakes & Hidden Patterns.",
       "big_idea": "Letters stand for unknown numbers, equations are balances, and organised counting reveals how many possibilities exist.",
@@ -2384,7 +4016,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-28-1-variables-expressions",
+          "slug": "math-29-1-variables-expressions",
           "title": "Variables & Expressions",
           "difficulty": 3,
           "is_core": true,
@@ -2446,10 +4078,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A letter can stand for a number that changes!"
+            },
+            {
+              "kind": "ask",
+              "text": "You earn $5 per chore plus $20 birthday money. How much if you do 7 chores?"
+            },
+            {
+              "kind": "do",
+              "text": "Write it as an expression: 5n + 20. Now try n = 3 and n = 10."
+            },
+            {
+              "kind": "ask",
+              "text": "What does the n stand for? What does the 20 stand for?"
+            },
+            {
+              "kind": "do",
+              "text": "Write an expression for the cost of n movie tickets at $9 each plus $6 popcorn."
+            }
+          ]
         },
         {
-          "slug": "math-28-2-solving-equations-as-balances",
+          "slug": "math-29-2-solving-equations-as-balances",
           "title": "Solving Equations as Balances",
           "difficulty": 4,
           "is_core": true,
@@ -2462,7 +4116,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-28-1-variables-expressions"
+            "math-29-1-variables-expressions"
           ],
           "spark": {
             "hook": "3 mystery bags and 4 marbles balance 19 marbles. How many marbles are in each bag?",
@@ -2510,10 +4164,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "An equation is a balance scale, and both sides must stay equal!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a balance: 3 bags plus 4 marbles on one side, 19 marbles on the other."
+            },
+            {
+              "kind": "ask",
+              "text": "What can you take off both sides to keep it balanced?"
+            },
+            {
+              "kind": "do",
+              "text": "Take 4 marbles off both sides. Now 3 bags = 15 marbles. How many in each bag?"
+            },
+            {
+              "kind": "ask",
+              "text": "Check: put your answer back in. Does 3 × 5 + 4 make 19?"
+            }
+          ]
         },
         {
-          "slug": "math-28-3-counting-principle",
+          "slug": "math-29-3-counting-principle",
           "title": "The Counting Principle",
           "difficulty": 4,
           "is_core": true,
@@ -2529,7 +4205,7 @@
             "games"
           ],
           "prerequisites": [
-            "math-28-2-solving-equations-as-balances"
+            "math-29-2-solving-equations-as-balances"
           ],
           "spark": {
             "hook": "An ice cream shop has 5 flavours, 3 cones and 4 toppings. How many different single-scoop orders are possible?",
@@ -2577,10 +4253,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Counting choices can be done super fast with multiplication!"
+            },
+            {
+              "kind": "do",
+              "text": "You have 3 shirts and 2 pairs of shorts. Draw a tree diagram of every outfit."
+            },
+            {
+              "kind": "ask",
+              "text": "How many outfits? Can you see a faster way than counting branches?"
+            },
+            {
+              "kind": "say",
+              "text": "Choices multiply: 3 × 2 = 6."
+            },
+            {
+              "kind": "ask",
+              "text": "Add 4 hats. How many outfits now?"
+            }
+          ]
         },
         {
-          "slug": "math-28-4-handshakes-hidden-patterns",
+          "slug": "math-29-4-handshakes-hidden-patterns",
           "title": "Handshakes & Hidden Patterns",
           "difficulty": 5,
           "is_core": false,
@@ -2595,7 +4293,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-28-3-counting-principle"
+            "math-29-3-counting-principle"
           ],
           "spark": {
             "hook": "At a party of 10 people, everyone shakes hands with everyone once. How many handshakes?",
@@ -2641,12 +4339,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "How many handshakes if everyone shakes everyone's hand once?"
+            },
+            {
+              "kind": "do",
+              "text": "With 3 people, count the handshakes. Then try 4 people, then 5."
+            },
+            {
+              "kind": "ask",
+              "text": "Make a table: people and handshakes. What pattern do you see?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we divide by 2 when everyone shakes everyone's hand?"
+            },
+            {
+              "kind": "do",
+              "text": "Predict the handshakes for 10 people. Check with the pattern."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-28-osce-pizza-shop-menu-mathematician",
+          "slug": "math-29-osce-pizza-shop-menu-mathematician",
           "title": "The Pizza Shop Menu Mathematician",
           "minutes": 10,
           "xp": 25,
