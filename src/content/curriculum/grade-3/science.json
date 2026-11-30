@@ -5,7 +5,7 @@
   "approach": "Year 2 of the path (advanced Grade 3–4 scope). Phenomenon first: every chapter opens with something puzzling to observe, then builds the model that explains it. Fair tests, claims from evidence, and an engineering design challenge in every unit (NGSS 3–4 and Cambridge Stage 4 aligned, in the spirit of William & Mary units).",
   "chapters": [
     {
-      "slug": "science-7-forces-magnets",
+      "slug": "science-8-forces-magnets",
       "title": "Forces, Magnets & Motion",
       "summary": "Push, Pull & Net Force. Magnets & Fields. Patterns of Motion. Design a Magnetic Latch.",
       "big_idea": "Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.",
@@ -42,7 +42,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-7-1-push-pull-net-force",
+          "slug": "science-8-1-push-pull-net-force",
           "title": "Push, Pull & Net Force",
           "difficulty": 2,
           "is_core": true,
@@ -124,7 +124,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-7-2-magnets-fields",
+          "slug": "science-8-2-magnets-fields",
           "title": "Magnets & Fields",
           "difficulty": 3,
           "is_core": true,
@@ -140,7 +140,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-7-1-push-pull-net-force"
+            "science-8-1-push-pull-net-force"
           ],
           "spark": {
             "hook": "A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through?",
@@ -223,7 +223,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-7-3-patterns-motion",
+          "slug": "science-8-3-patterns-motion",
           "title": "Patterns of Motion",
           "difficulty": 3,
           "is_core": true,
@@ -239,7 +239,7 @@
             "amusement_parks"
           ],
           "prerequisites": [
-            "science-7-2-magnets-fields"
+            "science-8-2-magnets-fields"
           ],
           "spark": {
             "hook": "A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds?",
@@ -311,7 +311,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-7-4-design-magnetic-latch",
+          "slug": "science-8-4-design-magnetic-latch",
           "title": "Design a Magnetic Latch",
           "difficulty": 4,
           "is_core": false,
@@ -327,7 +327,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-7-3-patterns-motion"
+            "science-8-3-patterns-motion"
           ],
           "spark": {
             "hook": "Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door?",
@@ -396,7 +396,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-7-osce-magnetic-sorting-machine",
+          "slug": "science-8-osce-magnetic-sorting-machine",
           "title": "The Magnetic Sorting Machine",
           "minutes": 10,
           "xp": 25,
@@ -448,7 +448,7 @@
       ]
     },
     {
-      "slug": "science-8-life-cycles",
+      "slug": "science-9-life-cycles",
       "title": "Life Cycles & Inheritance",
       "summary": "Life Cycles Compared. Traits from Parents. Nature and Nurture.",
       "big_idea": "Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.",
@@ -481,7 +481,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-8-1-life-cycles-compared",
+          "slug": "science-9-1-life-cycles-compared",
           "title": "Life Cycles Compared",
           "difficulty": 2,
           "is_core": true,
@@ -569,7 +569,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-8-2-traits-from-parents",
+          "slug": "science-9-2-traits-from-parents",
           "title": "Traits from Parents",
           "difficulty": 3,
           "is_core": true,
@@ -584,7 +584,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-8-1-life-cycles-compared"
+            "science-9-1-life-cycles-compared"
           ],
           "spark": {
             "hook": "Why does a kitten look like its mother but not exactly like her? And why do siblings look different?",
@@ -662,7 +662,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-8-3-nature-nurture",
+          "slug": "science-9-3-nature-nurture",
           "title": "Nature and Nurture",
           "difficulty": 3,
           "is_core": true,
@@ -678,7 +678,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-8-2-traits-from-parents"
+            "science-9-2-traits-from-parents"
           ],
           "spark": {
             "hook": "Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different!",
@@ -752,7 +752,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-8-osce-seed-bank-detective",
+          "slug": "science-9-osce-seed-bank-detective",
           "title": "The Seed Bank Detective",
           "minutes": 10,
           "xp": 25,
@@ -802,7 +802,7 @@
       ]
     },
     {
-      "slug": "science-9-adaptations",
+      "slug": "science-10-adaptations",
       "title": "Ecosystems, Adaptations & Fossils",
       "summary": "Adaptations for Survival. Living in Groups. Fossils Tell Stories. When Environments Change.",
       "big_idea": "Organisms survive where their traits fit the environment. When environments change, some survive, some move, and some go extinct — fossils tell the story.",
@@ -839,7 +839,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-9-1-adaptations-survival",
+          "slug": "science-10-1-adaptations-survival",
           "title": "Adaptations for Survival",
           "difficulty": 2,
           "is_core": true,
@@ -920,7 +920,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-9-2-living-groups",
+          "slug": "science-10-2-living-groups",
           "title": "Living in Groups",
           "difficulty": 3,
           "is_core": true,
@@ -935,7 +935,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-9-1-adaptations-survival"
+            "science-10-1-adaptations-survival"
           ],
           "spark": {
             "hook": "Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo?",
@@ -1002,7 +1002,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-9-3-fossils-tell-stories",
+          "slug": "science-10-3-fossils-tell-stories",
           "title": "Fossils Tell Stories",
           "difficulty": 3,
           "is_core": true,
@@ -1018,7 +1018,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-9-2-living-groups"
+            "science-10-2-living-groups"
           ],
           "spark": {
             "hook": "Scientists found sea shell fossils on top of a mountain. How did shells get up there?",
@@ -1093,7 +1093,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-9-4-when-environments-change",
+          "slug": "science-10-4-when-environments-change",
           "title": "When Environments Change",
           "difficulty": 4,
           "is_core": false,
@@ -1108,7 +1108,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-9-3-fossils-tell-stories"
+            "science-10-3-fossils-tell-stories"
           ],
           "spark": {
             "hook": "When a pond dries up, the frogs can't stay. What are their choices?",
@@ -1177,7 +1177,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-9-osce-museum-fossil-puzzle",
+          "slug": "science-10-osce-museum-fossil-puzzle",
           "title": "The Museum Fossil Puzzle",
           "minutes": 10,
           "xp": 25,
@@ -1227,7 +1227,7 @@
       ]
     },
     {
-      "slug": "science-10-weather-climate",
+      "slug": "science-11-weather-climate",
       "title": "Weather & Climate",
       "summary": "Weather vs. Climate. Reading Weather Data. Preparing for Weather Hazards.",
       "big_idea": "Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.",
@@ -1260,7 +1260,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-10-1-weather-climate",
+          "slug": "science-11-1-weather-climate",
           "title": "Weather vs. Climate",
           "difficulty": 2,
           "is_core": true,
@@ -1340,7 +1340,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-10-2-reading-weather-data",
+          "slug": "science-11-2-reading-weather-data",
           "title": "Reading Weather Data",
           "difficulty": 3,
           "is_core": true,
@@ -1355,7 +1355,7 @@
             "data"
           ],
           "prerequisites": [
-            "science-10-1-weather-climate"
+            "science-11-1-weather-climate"
           ],
           "spark": {
             "hook": "A weather station records temperature every day. Can its graph tell you the best month for a beach trip?",
@@ -1424,7 +1424,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-10-3-preparing-weather-hazards",
+          "slug": "science-11-3-preparing-weather-hazards",
           "title": "Preparing for Weather Hazards",
           "difficulty": 3,
           "is_core": true,
@@ -1439,7 +1439,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-10-2-reading-weather-data"
+            "science-11-2-reading-weather-data"
           ],
           "spark": {
             "hook": "California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.",
@@ -1508,7 +1508,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-10-osce-junior-meteorologist-forecast",
+          "slug": "science-11-osce-junior-meteorologist-forecast",
           "title": "The Junior Meteorologist Forecast",
           "minutes": 10,
           "xp": 25,
@@ -1559,7 +1559,7 @@
       ]
     },
     {
-      "slug": "science-11-light-sound",
+      "slug": "science-12-light-sound",
       "title": "Light, Sound & Waves",
       "summary": "Sound Is Vibration. How Light Travels & Bounces. Waves Carry Energy & Messages.",
       "big_idea": "Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.",
@@ -1592,7 +1592,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-11-1-sound-is-vibration",
+          "slug": "science-12-1-sound-is-vibration",
           "title": "Sound Is Vibration",
           "difficulty": 2,
           "is_core": true,
@@ -1680,7 +1680,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-11-2-how-light-travels-bounces",
+          "slug": "science-12-2-how-light-travels-bounces",
           "title": "How Light Travels & Bounces",
           "difficulty": 3,
           "is_core": true,
@@ -1693,7 +1693,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "science-11-1-sound-is-vibration"
+            "science-12-1-sound-is-vibration"
           ],
           "spark": {
             "hook": "You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?",
@@ -1784,7 +1784,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-11-3-waves-carry-energy-messages",
+          "slug": "science-12-3-waves-carry-energy-messages",
           "title": "Waves Carry Energy & Messages",
           "difficulty": 4,
           "is_core": false,
@@ -1800,7 +1800,7 @@
             "robots"
           ],
           "prerequisites": [
-            "science-11-2-how-light-travels-bounces"
+            "science-12-2-how-light-travels-bounces"
           ],
           "spark": {
             "hook": "Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves.",
@@ -1869,7 +1869,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-11-osce-spy-signal-challenge",
+          "slug": "science-12-osce-spy-signal-challenge",
           "title": "The Spy Signal Challenge",
           "minutes": 10,
           "xp": 25,
@@ -1920,7 +1920,7 @@
       ]
     },
     {
-      "slug": "science-12-design-studio",
+      "slug": "science-13-design-studio",
       "title": "Engineering Design Studio",
       "summary": "Criteria & Constraints. Comparing Solutions with a Decision Matrix. Failure Points & Iteration.",
       "big_idea": "Engineers define problems precisely, compare solutions against criteria, and improve designs through testing.",
@@ -1957,7 +1957,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-12-1-criteria-constraints",
+          "slug": "science-13-1-criteria-constraints",
           "title": "Criteria & Constraints",
           "difficulty": 3,
           "is_core": true,
@@ -2037,7 +2037,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-12-2-comparing-solutions-decision-matrix",
+          "slug": "science-13-2-comparing-solutions-decision-matrix",
           "title": "Comparing Solutions with a Decision Matrix",
           "difficulty": 3,
           "is_core": true,
@@ -2052,7 +2052,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-12-1-criteria-constraints"
+            "science-13-1-criteria-constraints"
           ],
           "spark": {
             "hook": "Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly?",
@@ -2121,7 +2121,7 @@
           "depth": "full"
         },
         {
-          "slug": "science-12-3-failure-points-iteration",
+          "slug": "science-13-3-failure-points-iteration",
           "title": "Failure Points & Iteration",
           "difficulty": 4,
           "is_core": true,
@@ -2134,7 +2134,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "science-12-2-comparing-solutions-decision-matrix"
+            "science-13-2-comparing-solutions-decision-matrix"
           ],
           "spark": {
             "hook": "The first iPhone prototype broke constantly. Every break told engineers exactly what to fix.",
@@ -2203,7 +2203,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-12-osce-egg-drop-engineering-firm",
+          "slug": "science-13-osce-egg-drop-engineering-firm",
           "title": "The Egg Drop Engineering Firm",
           "minutes": 10,
           "xp": 25,

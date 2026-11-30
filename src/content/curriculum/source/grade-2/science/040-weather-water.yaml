@@ -13,6 +13,7 @@ p:
   int: [weather, ocean]
   hook: The water in your glass may once have been rain over the Amazon, a dinosaur's drink, or a cloud over the Pacific.
   idea: The sun heats water, which evaporates into invisible water vapor. High in the cool sky, vapor condenses into tiny droplets that form clouds. When droplets join and get heavy, they fall as precipitation (rain, snow, hail). Water collects in oceans, lakes and the ground, and the loop begins again. Meteorologists predict weather by measuring temperature, rain, wind and clouds, and spotting patterns in the data.
+  k: ["The water you drink is super old. It's been travelling around Earth for millions of years!", "do: Put a little warm water in a clear bowl. Cover it with plastic wrap and put an ice cube on top.", "ask: Wait ten minutes. What do you see forming under the plastic? Where did those drops come from?", "The sun heats water and it rises as invisible vapor. That's evaporation. Up high it cools into droplets and makes clouds: condensation!", "ask: What happens when the cloud droplets get big and heavy?", "That's precipitation: rain, snow or hail. Then the water flows back to the sea, and the journey starts again!"]
   narr: Up, up, up goes the water when the sun warms it. It cools into clouds. Then down it comes as rain. And round and round it goes, forever!
   tip: 'Start a one-week weather log in a simple spreadsheet together: date, temperature, rain, clouds. It''s the data for this chapter''s OSCE.'
   pre: [states-of-matter]
@@ -75,6 +76,7 @@ p:
   int: [volcanoes, dinosaurs]
   hook: The ground under California is creeping northwest about as fast as your fingernails grow. One day, millions of years from now, Los Angeles will be next to San Francisco.
   idea: 'Earth''s outer shell is cracked into giant plates that slowly move. Where plates meet, they can crash (making mountains), pull apart (letting lava rise) or grind past each other (causing earthquakes, like the San Andreas Fault). Meanwhile wind, water and ice wear rock down and carry it away: erosion. Some Earth changes are fast (earthquakes, landslides); others take millions of years (canyons).'
+  k: ["The ground under your feet is moving, just super slowly!", "do: Put two crackers side by side on a plate of frosting or pudding. Slowly slide them past each other.", "ask: What happened at the edges where the crackers rubbed? That's like an earthquake fault!", "do: Make a small hill of sand or soil on a tray. Pour water on top from a cup, slowly.", "ask: Where did the sand go? Water carrying rock and soil away is called erosion.", "Some Earth changes take seconds, like earthquakes. Others take thousands of years, like canyons."]
   narr: The Earth's crust is like a cracked eggshell, and the pieces are always slowly moving. Where they bump, we get earthquakes and volcanoes. And rivers slowly carve canyons, grain by grain.
   tip: 'Model plates with graham crackers on frosting: push together, pull apart, slide past.'
   pre: []

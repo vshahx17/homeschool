@@ -17,6 +17,10 @@
         },
         {
           "framework": "NGSS",
+          "ref": "2-PS1-3 An object made of a small set of pieces can be taken apart and made into a new object"
+        },
+        {
+          "framework": "NGSS",
           "ref": "2-PS1-2 Test materials to find which best suits a purpose"
         },
         {
@@ -177,7 +181,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scientists have one secret rule: change only ONE thing at a time. Let's see why!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a ramp from a book and a board. Roll a toy car down it and mark where it stops."
+            },
+            {
+              "kind": "do",
+              "text": "Now add a second book under the ramp to make it higher. Keep the same car and the same start line. Roll it again."
+            },
+            {
+              "kind": "ask",
+              "text": "What was the ONE thing you changed? What stayed the same?"
+            },
+            {
+              "kind": "ask",
+              "text": "If you had changed the ramp AND the car at the same time, could you tell which one made it go farther?"
+            },
+            {
+              "kind": "say",
+              "text": "That's a fair test: one change, everything else the same. Before you test, always say your prediction and why!"
+            }
+          ]
         },
         {
           "slug": "science-1-2-states-of-matter",
@@ -315,7 +345,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Everything is made of particles too tiny to see, and they never stop moving!"
+            },
+            {
+              "kind": "do",
+              "text": "Be a solid! Stand close together with your grown-up, link arms and just wiggle in place."
+            },
+            {
+              "kind": "do",
+              "text": "Now be a liquid: let go and slide around each other, staying close. Then be a gas: zoom all over the room!"
+            },
+            {
+              "kind": "ask",
+              "text": "Which dance keeps its shape? Which one spreads out to fill the whole room?"
+            },
+            {
+              "kind": "say",
+              "text": "When you heat something, the particles dance faster. That's why ice melts and puddles dry up."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you think happens to the particles when water goes in the freezer?"
+            }
+          ]
         },
         {
           "slug": "science-1-3-density-buoyancy",
@@ -432,10 +488,181 @@
             ]
           },
           "depth": "full",
-          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers."
+          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Heavy things always sink, right? Let's test that idea!"
+            },
+            {
+              "kind": "do",
+              "text": "Roll a ball of play dough or clay and gently drop it in a bowl of water. What happens?"
+            },
+            {
+              "kind": "do",
+              "text": "Now take the SAME clay and press it into a wide, thin bowl shape. Set it on the water."
+            },
+            {
+              "kind": "ask",
+              "text": "It's the same clay, with the same weight. Why does one sink and one float?"
+            },
+            {
+              "kind": "say",
+              "text": "The bowl shape pushes lots of water out of the way, and the water pushes back up. Its hollow shape full of air makes it float!"
+            },
+            {
+              "kind": "ask",
+              "text": "Look at a big log and a little pebble. Which floats? Is it about size, or about how packed the stuff is?"
+            }
+          ]
         },
         {
-          "slug": "science-1-4-mixtures-reactions",
+          "slug": "science-1-4-build-break-rebuild",
+          "title": "Build It, Break It, Build Something New",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "matter",
+            "small_pieces",
+            "models",
+            "properties"
+          ],
+          "interest_tags": [
+            "building",
+            "toys"
+          ],
+          "prerequisites": [
+            "science-1-2-states-of-matter"
+          ],
+          "spark": {
+            "hook": "A castle made of 40 blocks gets knocked down. Can those exact same 40 blocks become a rocket ship? What does that tell us about everything around us?",
+            "concept": "Many objects are made of **smaller pieces** put together. You can take an object apart and use the **same pieces** to build something **completely different**. A wooden fence, a toy house and a tower can all be made of the same kind of block. Big things are built from small parts, and the parts don't change when the shape does. This is how scientists think about matter too: everything is built from tiny pieces too small to see.",
+            "narration": "A castle made of 40 blocks gets knocked down. Can those exact same 40 blocks become a rocket ship? What does that tell us about everything around us? Many objects are made of smaller pieces put together. You can take an object apart and use the same pieces to build something completely different. A wooden fence, a toy house and a tower can all be made of the same kind of block. Big things are built from small parts, and the parts don't change when the shape does. This is how scientists think about matter too: everything is built from tiny pieces too small to see.",
+            "parent_tip": "This is NGSS 2-PS1-3. Counting the pieces before and after is the evidence: let the count do the convincing.",
+            "cpa": {
+              "concrete": "Build a house from 20 blocks, then rebuild the same 20 blocks into a boat.",
+              "pictorial": "Draw both builds side by side and label: same pieces, new shape.",
+              "abstract": "Same parts + new arrangement = new object."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A tower is made of 30 blocks. You take it apart and build a bridge with all of them. How many blocks are in the bridge?",
+                "choices": [
+                  "20",
+                  "30",
+                  "60"
+                ],
+                "answer": 1,
+                "hint": "Did you add any blocks or throw any away?",
+                "explain": "Same pieces, new shape. Nothing was added or taken away."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What changed when the tower became a bridge?",
+                "choices": [
+                  "The blocks melted",
+                  "The way the blocks were arranged",
+                  "The blocks got heavier"
+                ],
+                "answer": 1,
+                "explain": "The arrangement changed, not the pieces."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which of these is made of many smaller pieces put together?",
+                "choices": [
+                  "A brick wall",
+                  "A single marble"
+                ],
+                "answer": 0,
+                "explain": "A wall is many bricks joined together."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Made of many smaller parts, or one solid piece?",
+                "buckets": [
+                  {
+                    "label": "Many parts",
+                    "items": [
+                      "A puzzle",
+                      "A brick wall",
+                      "A necklace of beads"
+                    ]
+                  },
+                  {
+                    "label": "One piece",
+                    "items": [
+                      "A marble",
+                      "A single coin"
+                    ]
+                  }
+                ],
+                "explain": "Look for the joins."
+              },
+              {
+                "kind": "voice",
+                "prompt": "You have a pile of 10 LEGO bricks. Describe two different things you could build with them and what stays the same.",
+                "look_for": [
+                  "Names two different builds",
+                  "Says the same bricks are used",
+                  "Says only the shape or arrangement changes"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "If you rebuild a house of 12 blocks into a car, how many blocks does the car have?",
+                "choices": [
+                  "12",
+                  "24",
+                  "6"
+                ],
+                "answer": 0,
+                "explain": "Same pieces."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be builders AND scientists today!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a small house with 20 blocks or LEGO bricks. Count them so you know your number."
+            },
+            {
+              "kind": "do",
+              "text": "Now break your house apart. Use the SAME 20 pieces to build something totally different, like a boat or a robot."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the number of pieces change? Did the pieces themselves change? What changed?"
+            },
+            {
+              "kind": "say",
+              "text": "Only the shape changed! The pieces stayed the same. Everything around you, even water and air, is built from tiny pieces like this."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you name something at home that is built from many smaller pieces?"
+            }
+          ]
+        },
+        {
+          "slug": "science-1-5-mixtures-reactions",
           "title": "Mix It or Make It New?",
           "difficulty": 4,
           "is_core": true,
@@ -534,10 +761,196 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some changes just mix things up. Others make something brand new. Let's be chemistry detectives!"
+            },
+            {
+              "kind": "do",
+              "text": "Stir a spoon of sand into a cup of water. Wait a minute. Where did the sand go?"
+            },
+            {
+              "kind": "ask",
+              "text": "Could you get the sand back out? How?"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, put a spoon of baking soda in a cup on a tray and pour in a little vinegar."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you see? Bubbles mean a new gas was made. Could you ever get the baking soda back?"
+            },
+            {
+              "kind": "say",
+              "text": "Clues that something NEW was made: bubbles, a color change, heat, light or a new smell."
+            }
+          ]
         },
         {
-          "slug": "science-1-5-oobleck",
+          "slug": "science-1-6-reversible-heating-cooling",
+          "title": "Heat It, Cool It, Can It Go Back?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "reversible_change",
+            "irreversible_change",
+            "heating",
+            "cooling"
+          ],
+          "interest_tags": [
+            "food",
+            "cooking"
+          ],
+          "prerequisites": [
+            "science-1-2-states-of-matter",
+            "science-1-5-mixtures-reactions"
+          ],
+          "spark": {
+            "hook": "Melt butter, then put it in the fridge. It's solid again! Now cook an egg, then put it in the fridge. Does it go back to runny? Why not?",
+            "concept": "Heating and cooling change materials. Some changes are **reversible**: you can undo them. Ice melts into water, and freezing makes ice again. Chocolate and butter melt and harden again. Some changes are **irreversible**: you can't undo them. Cooking an egg, baking bread, toasting bread and burning paper make something new. A good test question: **If I cool it back down (or warm it back up), does it return to how it started?**",
+            "narration": "Melt butter, then put it in the fridge. It's solid again! Now cook an egg, then put it in the fridge. Does it go back to runny? Why not? Heating and cooling change materials. Some changes are reversible: you can undo them. Ice melts into water, and freezing makes ice again. Chocolate and butter melt and harden again. Some changes are irreversible: you can't undo them. Cooking an egg, baking bread, toasting bread and burning paper make something new. A good test question: If I cool it back down (or warm it back up), does it return to how it started?",
+            "parent_tip": "NGSS 2-PS1-4 asks for an evidence-based argument. Push for 'I know because when we cooled it, it…'. Keep heat sources adult-only.",
+            "cpa": {
+              "concrete": "Melt chocolate, then chill it. Look at a cooked egg and a raw egg (with an adult).",
+              "pictorial": "Make a two-column chart: Can go back | Can't go back. Draw each example.",
+              "abstract": "Reversible: change can be undone. Irreversible: something new is made."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Reversible or irreversible?",
+                "buckets": [
+                  {
+                    "label": "Can go back",
+                    "items": [
+                      "Melting ice",
+                      "Melting butter",
+                      "Freezing juice into a popsicle"
+                    ]
+                  },
+                  {
+                    "label": "Can't go back",
+                    "items": [
+                      "Cooking an egg",
+                      "Baking a cake",
+                      "Burning paper"
+                    ]
+                  }
+                ],
+                "explain": "Cool or warm it again. Does it return?"
+              },
+              {
+                "kind": "choice",
+                "prompt": "A puddle freezes into ice at night and melts again in the morning. That change is…",
+                "choices": [
+                  "Reversible",
+                  "Irreversible"
+                ],
+                "answer": 0,
+                "hint": "Does it return to water when it warms?",
+                "explain": "It goes back and forth with temperature."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is cooking an egg irreversible?",
+                "choices": [
+                  "It only changes shape",
+                  "Heating made a new material that can't turn back into runny egg",
+                  "Eggs are always cold"
+                ],
+                "answer": 1,
+                "explain": "Cooling a cooked egg doesn't make it runny again."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is the best test to see if melting wax is reversible?",
+                "choices": [
+                  "Eat it",
+                  "Let it cool and see if it becomes solid again",
+                  "Paint it"
+                ],
+                "answer": 1,
+                "explain": "Undo the heating and watch."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell your grown-up one reversible change and one irreversible change from your kitchen, and how you know.",
+                "look_for": [
+                  "Names a reversible change (melting, freezing)",
+                  "Names an irreversible change (cooking, baking, toasting, burning)",
+                  "Gives evidence: what happens when you cool or warm it again"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Toasting bread is…",
+                "choices": [
+                  "Irreversible",
+                  "Reversible"
+                ],
+                "answer": 0,
+                "explain": "You can't un-toast it."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Freezing water into ice is…",
+                "choices": [
+                  "Reversible",
+                  "Irreversible"
+                ],
+                "answer": 0,
+                "explain": "It melts back."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some changes can be undone, and some can't. Let's test which is which!"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, put a square of chocolate on a warm plate in the sun or near a warm mug. Watch it melt."
+            },
+            {
+              "kind": "do",
+              "text": "Now put the melted chocolate in the fridge for 10 minutes. Check it."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the chocolate go back to solid? So is melting chocolate reversible or irreversible?"
+            },
+            {
+              "kind": "say",
+              "text": "Now think about toast. Bread goes in the toaster soft and comes out crunchy and brown."
+            },
+            {
+              "kind": "ask",
+              "text": "If you cool the toast down, does it turn back into soft bread? So toasting is reversible or irreversible?"
+            },
+            {
+              "kind": "say",
+              "text": "Here's a scientist's test: cool it down or warm it up. If it goes back to how it started, the change is reversible!"
+            }
+          ]
+        },
+        {
+          "slug": "science-1-7-oobleck",
           "title": "Stretch: Is Oobleck a Solid or a Liquid?",
           "difficulty": 5,
           "is_core": false,
@@ -612,7 +1025,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Today we're meeting a rule-breaker material!"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, mix 2 cups of cornstarch with 1 cup of water in a bowl on a tray."
+            },
+            {
+              "kind": "do",
+              "text": "Punch it fast with your fist. Then let your hand rest gently on top."
+            },
+            {
+              "kind": "ask",
+              "text": "When does it act like a solid? When does it act like a liquid?"
+            },
+            {
+              "kind": "say",
+              "text": "When you push fast, the tiny grains jam together. When you go slow, they slide past each other."
+            },
+            {
+              "kind": "ask",
+              "text": "Some things don't fit neat boxes. How would you describe oobleck to a friend who's never seen it?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -835,7 +1274,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A force is a push or a pull. Let's see what happens when forces team up or fight!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold a pillow between you and your grown-up. Both push equally hard. Does it move?"
+            },
+            {
+              "kind": "ask",
+              "text": "Both of you are pushing. Why doesn't the pillow move?"
+            },
+            {
+              "kind": "say",
+              "text": "Equal pushes from opposite sides are balanced. Balanced forces mean nothing changes."
+            },
+            {
+              "kind": "do",
+              "text": "Now push a little harder than your grown-up. What happens to the pillow?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which way did it move? Why? An unbalanced force always makes a change."
+            }
+          ]
         },
         {
           "slug": "science-2-2-gravity-friction",
@@ -937,7 +1402,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Two invisible forces are working on you right now: gravity and friction!"
+            },
+            {
+              "kind": "do",
+              "text": "Drop a ball. What pulled it down? That's gravity, pulling everything toward Earth."
+            },
+            {
+              "kind": "do",
+              "text": "Roll the same ball on a smooth floor, then on a carpet or grass. Push it the same way each time."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did it roll farther? What slowed it down on the carpet?"
+            },
+            {
+              "kind": "say",
+              "text": "That's friction: a rubbing force that slows things down. Rough surfaces have more friction."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it hard to walk on ice? Is friction big or small there?"
+            }
+          ]
         },
         {
           "slug": "science-2-3-gravity-air-resistance",
@@ -1027,7 +1518,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Do heavy things always fall faster? Let's be like the astronaut on the Moon!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold a flat sheet of paper and a book at the same height. Drop them together."
+            },
+            {
+              "kind": "ask",
+              "text": "Which landed first? Why do you think the paper floated down?"
+            },
+            {
+              "kind": "do",
+              "text": "Now crumple the paper into a tight ball. Drop it with the book again."
+            },
+            {
+              "kind": "ask",
+              "text": "What changed? The paper weighs the same! What was slowing the flat sheet down?"
+            },
+            {
+              "kind": "say",
+              "text": "Air pushes back on falling things. That's air resistance. Wide, flat shapes catch more air, like a parachute!"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1237,7 +1754,33 @@
             ]
           },
           "depth": "full",
-          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf."
+          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Simple machines are tricks that let a small push move something heavy!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a lever: lay a ruler over a pencil. Put a small toy on one end. Press down on the other end."
+            },
+            {
+              "kind": "do",
+              "text": "Slide the pencil closer to the toy and press again."
+            },
+            {
+              "kind": "ask",
+              "text": "When was it easier to lift the toy: with the pencil close to the toy or far away?"
+            },
+            {
+              "kind": "say",
+              "text": "A long push on one side makes a strong lift on the other. You trade distance for strength!"
+            },
+            {
+              "kind": "ask",
+              "text": "Can you find a lever at home? Think about a seesaw, scissors or a bottle opener."
+            }
+          ]
         },
         {
           "slug": "science-3-2-inclined-planes-wedges-screws",
@@ -1331,7 +1874,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A ramp, an axe and a screw are secretly the same machine!"
+            },
+            {
+              "kind": "do",
+              "text": "Pull a toy car straight up onto a stack of books with a string. Then pull it up a long ramp made from a board."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way was easier? Which way was longer?"
+            },
+            {
+              "kind": "say",
+              "text": "A ramp is an inclined plane. A longer path means a smaller push. That's the trade!"
+            },
+            {
+              "kind": "do",
+              "text": "Wrap a paper triangle around a pencil. Look at the edge. What machine does it look like?"
+            },
+            {
+              "kind": "ask",
+              "text": "A screw is a ramp wrapped around a pole. A wedge is two ramps back to back. Where have you seen each one?"
+            }
+          ]
         },
         {
           "slug": "science-3-3-pulleys-wheels-gears",
@@ -1423,7 +1992,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Wheels can do amazing jobs, like lifting a flag high up a pole!"
+            },
+            {
+              "kind": "do",
+              "text": "Loop a string over a broom handle held up by your grown-up. Tie a small bag to one end and pull the other end down."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way did you pull? Which way did the bag go? A pulley changes the direction of your pull."
+            },
+            {
+              "kind": "do",
+              "text": "Look at a bike's gears or a toy with gears. Turn one gear slowly."
+            },
+            {
+              "kind": "ask",
+              "text": "When a big gear turns once, how many times does the small gear turn? Count!"
+            }
+          ]
         },
         {
           "slug": "science-3-4-energy",
@@ -1511,7 +2102,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Energy can be stored up and then let go. Let's catch it changing!"
+            },
+            {
+              "kind": "do",
+              "text": "Stretch a rubber band and hold it. Feel how it wants to snap back? That's stored energy."
+            },
+            {
+              "kind": "do",
+              "text": "Build a ramp and roll a marble from low on the ramp, then from high up. Mark where each stops."
+            },
+            {
+              "kind": "ask",
+              "text": "Which marble went farther? Where did the extra energy come from?"
+            },
+            {
+              "kind": "say",
+              "text": "High up means more stored energy. When it rolls down, stored energy turns into moving energy!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why does a roller coaster climb a big hill first, before the big drop?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1709,7 +2326,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The water you drink is super old. It's been travelling around Earth for millions of years!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a little warm water in a clear bowl. Cover it with plastic wrap and put an ice cube on top."
+            },
+            {
+              "kind": "ask",
+              "text": "Wait ten minutes. What do you see forming under the plastic? Where did those drops come from?"
+            },
+            {
+              "kind": "say",
+              "text": "The sun heats water and it rises as invisible vapor. That's evaporation. Up high it cools into droplets and makes clouds: condensation!"
+            },
+            {
+              "kind": "ask",
+              "text": "What happens when the cloud droplets get big and heavy?"
+            },
+            {
+              "kind": "say",
+              "text": "That's precipitation: rain, snow or hail. Then the water flows back to the sea, and the journey starts again!"
+            }
+          ]
         },
         {
           "slug": "science-4-2-air-pressure-wind-coastal",
@@ -2248,7 +2891,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The ground under your feet is moving, just super slowly!"
+            },
+            {
+              "kind": "do",
+              "text": "Put two crackers side by side on a plate of frosting or pudding. Slowly slide them past each other."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened at the edges where the crackers rubbed? That's like an earthquake fault!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a small hill of sand or soil on a tray. Pour water on top from a cup, slowly."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did the sand go? Water carrying rock and soil away is called erosion."
+            },
+            {
+              "kind": "say",
+              "text": "Some Earth changes take seconds, like earthquakes. Others take thousands of years, like canyons."
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -2352,7 +3021,706 @@
       ]
     },
     {
-      "slug": "science-5-ecosystems",
+      "slug": "science-5-plants-habitats",
+      "title": "Plants, Seeds & Pollinators",
+      "summary": "Run a real plant experiment, name the parts of a plant and their jobs, and model how seeds travel and how bees carry pollen.",
+      "big_idea": "Plants need light and water to grow, and they depend on animals, wind and water to move their pollen and seeds.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "2-LS2-1 Plan and conduct an investigation to determine if plants need sunlight and water to grow"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-LS2-2 Develop a simple model that mimics the function of an animal in dispersing seeds or pollinating plants"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-2 Develop a simple sketch or physical model"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 2-3 Biology: plants"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-LS2"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet (plants and pollinators)"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-5-1-plants-need-light-water",
+          "title": "What Do Plants Need? A Real Experiment",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "plants",
+            "fair_test",
+            "experiment",
+            "light",
+            "water"
+          ],
+          "interest_tags": [
+            "nature",
+            "gardening"
+          ],
+          "prerequisites": [
+            "science-1-1-fair-test"
+          ],
+          "spark": {
+            "hook": "A plant forgotten in a dark cupboard turns pale and droopy. Was it the dark, or did nobody water it? Let's find out the scientist's way.",
+            "concept": "Plants need **sunlight**, **water**, **air** and space to grow. Plants make their own food using light, so a plant in the dark turns pale and weak. To prove what a plant needs, run a **fair test**: use the **same kind of plant**, the **same soil** and the **same pot**, and change only **one** thing. Plant A gets light and water. Plant B gets water but no light. Plant C gets light but no water. **Measure** height and **observe** colour every few days, and record it.",
+            "narration": "A plant forgotten in a dark cupboard turns pale and droopy. Was it the dark, or did nobody water it? Let's find out the scientist's way. Plants need sunlight, water, air and space to grow. Plants make their own food using light, so a plant in the dark turns pale and weak. To prove what a plant needs, run a fair test: use the same kind of plant, the same soil and the same pot, and change only one thing. Plant A gets light and water. Plant B gets water but no light. Plant C gets light but no water. Measure height and observe colour every few days, and record it.",
+            "parent_tip": "Bean seeds sprout in 4 to 7 days. Soaking them overnight speeds things up. The dark-cupboard plant often grows tall and pale at first while it hunts for light: a great surprise to discuss.",
+            "cpa": {
+              "concrete": "Grow three bean plants: light and water, water only, light only.",
+              "pictorial": "Keep a table: Day | Cup A height | Cup B height | Cup C height | colour notes.",
+              "abstract": "Change one thing (light or water); measure height; compare."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "You want to test if plants need light. Plant A is in the sun. Plant B is in a dark cupboard. What must be the same?",
+                "choices": [
+                  "The water, soil, pot and kind of plant",
+                  "Nothing needs to be the same",
+                  "Only the pot"
+                ],
+                "answer": 0,
+                "hint": "If B also got less water, what would you not know?",
+                "explain": "Change only light."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A plant kept in the dark for two weeks is pale and weak. What does this show?",
+                "choices": [
+                  "Plants need light to grow healthy",
+                  "Plants need darkness",
+                  "Plants need music"
+                ],
+                "answer": 0,
+                "explain": "Light lets plants make food."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the best evidence for your experiment?",
+                "choices": [
+                  "Measuring each plant's height every two days",
+                  "Guessing which looks happiest",
+                  "Asking a friend"
+                ],
+                "answer": 0,
+                "explain": "Measurements are evidence."
+              },
+              {
+                "kind": "number",
+                "prompt": "Plant A grew from 3 cm to 11 cm. How many centimetres did it grow?",
+                "answer": 8,
+                "unit": "cm",
+                "explain": "11 − 3 = 8."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you would test whether a plant needs water.",
+                "look_for": [
+                  "Uses two identical plants",
+                  "Gives water to one and not the other",
+                  "Keeps light, soil and pot the same",
+                  "Measures or observes over several days"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a fair plant test, how many things do you change?",
+                "choices": [
+                  "One",
+                  "Three"
+                ],
+                "answer": 0,
+                "explain": "One variable."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What do plants use to make their own food?",
+                "choices": [
+                  "Sunlight",
+                  "Rocks"
+                ],
+                "answer": 0,
+                "explain": "Light."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Today you'll start a real science experiment that lasts two weeks!"
+            },
+            {
+              "kind": "do",
+              "text": "Plant bean seeds in three cups with the same soil. Label them A, B and C."
+            },
+            {
+              "kind": "do",
+              "text": "Cup A goes on a sunny windowsill and gets water. Cup B gets water but lives in a dark cupboard. Cup C sits in the sun but gets NO water."
+            },
+            {
+              "kind": "ask",
+              "text": "What ONE thing is different for cup B? And for cup C? What stays the same for all three?"
+            },
+            {
+              "kind": "ask",
+              "text": "Make a prediction! Which cup will grow best, and why?"
+            },
+            {
+              "kind": "do",
+              "text": "Every two days, measure each plant with a ruler and write the height and colour in your science notebook."
+            },
+            {
+              "kind": "say",
+              "text": "Your measurements are your evidence. In two weeks you'll know the answer, not just guess it!"
+            }
+          ]
+        },
+        {
+          "slug": "science-5-2-plant-parts",
+          "title": "Parts of a Plant and Their Jobs",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "plants",
+            "structure_function",
+            "roots",
+            "stems",
+            "leaves",
+            "flowers"
+          ],
+          "interest_tags": [
+            "nature",
+            "food"
+          ],
+          "prerequisites": [
+            "science-5-1-plants-need-light-water"
+          ],
+          "spark": {
+            "hook": "When you eat a carrot, you're eating a root. Celery? A stem. Spinach? Leaves. Broccoli? Tiny flowers! Every part of a plant has a job.",
+            "concept": "Each plant part has a **job**. **Roots** hold the plant in the ground and drink up water. The **stem** holds the plant up and carries water to the leaves, like a straw. **Leaves** catch sunlight to make food. **Flowers** make **seeds**, and **fruits** protect the seeds. Shape matches job: wide flat leaves catch lots of light, long roots reach deep water.",
+            "narration": "When you eat a carrot, you're eating a root. Celery? A stem. Spinach? Leaves. Broccoli? Tiny flowers! Every part of a plant has a job. Each plant part has a job. Roots hold the plant in the ground and drink up water. The stem holds the plant up and carries water to the leaves, like a straw. Leaves catch sunlight to make food. Flowers make seeds, and fruits protect the seeds. Shape matches job: wide flat leaves catch lots of light, long roots reach deep water.",
+            "parent_tip": "The celery test needs about 24 hours. Cut the bottom of the stalk fresh before standing it in the water.",
+            "cpa": {
+              "concrete": "Celery in coloured water; sort vegetables by plant part.",
+              "pictorial": "Draw a plant and label roots, stem, leaves, flower, seeds, with each job.",
+              "abstract": "Part → job: roots drink, stem carries, leaves make food, flowers make seeds."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which part of the plant drinks water from the soil?",
+                "choices": [
+                  "Roots",
+                  "Leaves",
+                  "Flowers"
+                ],
+                "answer": 0,
+                "explain": "Roots soak up water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The stem is like a…",
+                "choices": [
+                  "Straw that carries water up",
+                  "Hat",
+                  "Spoon"
+                ],
+                "answer": 0,
+                "hint": "Remember the coloured celery.",
+                "explain": "It carries water to the leaves."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which plant part do we eat?",
+                "buckets": [
+                  {
+                    "label": "Root",
+                    "items": [
+                      "Carrot",
+                      "Radish"
+                    ]
+                  },
+                  {
+                    "label": "Stem",
+                    "items": [
+                      "Celery",
+                      "Asparagus"
+                    ]
+                  },
+                  {
+                    "label": "Leaf",
+                    "items": [
+                      "Lettuce",
+                      "Spinach"
+                    ]
+                  },
+                  {
+                    "label": "Flower",
+                    "items": [
+                      "Broccoli",
+                      "Cauliflower"
+                    ]
+                  }
+                ],
+                "explain": "We eat every plant part!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is the job of a flower?",
+                "choices": [
+                  "To make seeds",
+                  "To drink water",
+                  "To hold the plant up"
+                ],
+                "answer": 0,
+                "explain": "Flowers make seeds."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the life of a bean plant.",
+                "items": [
+                  "Seed",
+                  "Sprout",
+                  "Young plant",
+                  "Flowering plant",
+                  "New seeds in a pod"
+                ],
+                "explain": "A life cycle starts and ends with seeds."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Leaves catch…",
+                "choices": [
+                  "Sunlight to make food",
+                  "Water from the soil"
+                ],
+                "answer": 0,
+                "explain": "Leaves are food factories."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's find out what each part of a plant does!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a stick of celery in a glass of water with a few drops of food colouring. Leave it for a day."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did the colour go? What does that tell you about the stem's job?"
+            },
+            {
+              "kind": "say",
+              "text": "The stem is like a straw. It carries water up from the roots to the leaves!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a carrot, celery, spinach and broccoli. Sort them: root, stem, leaf or flower."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think leaves are wide and flat?"
+            }
+          ]
+        },
+        {
+          "slug": "science-5-3-seed-dispersal",
+          "title": "How Seeds Travel",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "seeds",
+            "dispersal",
+            "models",
+            "animals",
+            "structure_function"
+          ],
+          "interest_tags": [
+            "nature",
+            "animals"
+          ],
+          "prerequisites": [
+            "science-5-2-plant-parts"
+          ],
+          "spark": {
+            "hook": "A plant can't walk. So how does a dandelion get its babies all the way across the park?",
+            "concept": "Plants need their seeds to move **away** from the parent plant, so the new plants get their own light, water and space. Seeds travel in different ways, and their **shape** tells you how. **Wind**: light seeds with fluffy parachutes (dandelion) or wings (maple helicopters). **Animals**: hooks and burrs stick to fur (burdock), and tasty fruits get eaten and the seeds come out later in a new place. **Water**: coconuts float. **Pop**: some pods burst and fling seeds.",
+            "narration": "A plant can't walk. So how does a dandelion get its babies all the way across the park? Plants need their seeds to move away from the parent plant, so the new plants get their own light, water and space. Seeds travel in different ways, and their shape tells you how. Wind: light seeds with fluffy parachutes (dandelion) or wings (maple helicopters). Animals: hooks and burrs stick to fur (burdock), and tasty fruits get eaten and the seeds come out later in a new place. Water: coconuts float. Pop: some pods burst and fling seeds.",
+            "parent_tip": "This is the NGSS 2-LS2-2 model. If you can, collect real seeds on a walk (maple, dandelion, burrs on socks) and sort them.",
+            "cpa": {
+              "concrete": "Build a paper 'helicopter' seed and a sticky 'burr' seed; test them.",
+              "pictorial": "Draw four seeds and arrows showing how each travels: wind, animal fur, animal eating, water.",
+              "abstract": "Shape → way of travelling."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A dandelion seed has a fluffy parachute. How does it travel?",
+                "choices": [
+                  "The wind blows it",
+                  "It floats on a river",
+                  "A squirrel buries it"
+                ],
+                "answer": 0,
+                "explain": "Light and fluffy = wind."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A burr has tiny hooks. How does it travel?",
+                "choices": [
+                  "It sticks to animal fur",
+                  "It rolls downhill",
+                  "It swims"
+                ],
+                "answer": 0,
+                "explain": "Hooks grab fur."
+              },
+              {
+                "kind": "sort",
+                "prompt": "How does each seed travel?",
+                "buckets": [
+                  {
+                    "label": "Wind",
+                    "items": [
+                      "Dandelion",
+                      "Maple helicopter"
+                    ]
+                  },
+                  {
+                    "label": "Animals",
+                    "items": [
+                      "Burr",
+                      "Berry"
+                    ]
+                  },
+                  {
+                    "label": "Water",
+                    "items": [
+                      "Coconut"
+                    ]
+                  }
+                ],
+                "explain": "Look at the shape."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is it good for seeds to travel away from the parent plant?",
+                "choices": [
+                  "So the new plant gets its own light, water and space",
+                  "So the parent can rest",
+                  "Seeds don't like their parents"
+                ],
+                "answer": 0,
+                "explain": "Less crowding."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Design a seed that travels by wind. Describe its shape and why it would work.",
+                "look_for": [
+                  "Light weight",
+                  "A wing or parachute shape",
+                  "Explains it falls slowly so wind carries it far"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A berry seed often travels…",
+                "choices": [
+                  "Inside an animal that ate the berry",
+                  "On the wind"
+                ],
+                "answer": 0,
+                "explain": "Animals eat fruit and drop the seeds elsewhere."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Plants can't walk, but their seeds are amazing travellers!"
+            },
+            {
+              "kind": "ask",
+              "text": "If all the seeds fell right under the parent tree, what problem would the baby plants have?"
+            },
+            {
+              "kind": "say",
+              "text": "They'd have to share light and water, and fight for space! So seeds need to travel."
+            },
+            {
+              "kind": "do",
+              "text": "Make a model seed! Use a paper scrap and a paper clip. Make it fall slowly by adding wings or a parachute."
+            },
+            {
+              "kind": "do",
+              "text": "Drop your seed from the same height as a plain paper clip. Which lands farther from your feet?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now be a burr! Make a seed with tape sticky-side-out and walk it across a fuzzy sock. What animal does the sock pretend to be?"
+            }
+          ]
+        },
+        {
+          "slug": "science-5-4-pollinators",
+          "title": "Busy Pollinators",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "pollination",
+            "bees",
+            "interdependence",
+            "models"
+          ],
+          "interest_tags": [
+            "animals",
+            "insects",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-5-2-plant-parts",
+            "science-6-1-producers-consumers-decomposers"
+          ],
+          "spark": {
+            "hook": "About one out of every three bites of food you eat exists thanks to a bee or another pollinator. What are they doing in those flowers?",
+            "concept": "Flowers make a sticky powder called **pollen**. To make seeds, pollen has to move from **one flower to another** flower of the same kind. That's **pollination**. Bees, butterflies, hummingbirds and even bats are **pollinators**: they visit flowers to drink sweet **nectar**, pollen sticks to their bodies, and they carry it to the next flower. The plant gets its pollen moved, and the animal gets food: they **help each other**. Bright colours and sweet smells invite pollinators in.",
+            "narration": "About one out of every three bites of food you eat exists thanks to a bee or another pollinator. What are they doing in those flowers? Flowers make a sticky powder called pollen. To make seeds, pollen has to move from one flower to another flower of the same kind. That's pollination. Bees, butterflies, hummingbirds and even bats are pollinators: they visit flowers to drink sweet nectar, pollen sticks to their bodies, and they carry it to the next flower. The plant gets its pollen moved, and the animal gets food: they help each other. Bright colours and sweet smells invite pollinators in.",
+            "parent_tip": "This is the second NGSS 2-LS2-2 model. Watch real bees in a garden from a calm distance; they rarely sting when left alone.",
+            "cpa": {
+              "concrete": "Pipe-cleaner bee carries powdered 'pollen' between two paper flowers.",
+              "pictorial": "Draw a bee's trip with arrows: flower 1 → bee → flower 2, labelled pollen and nectar.",
+              "abstract": "Pollen moves flower to flower → seeds. Bee gets nectar; flower gets pollinated."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What does a bee carry from one flower to another?",
+                "choices": [
+                  "Pollen",
+                  "Seeds",
+                  "Water"
+                ],
+                "answer": 0,
+                "explain": "Pollen sticks to its fuzzy body."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do bees visit flowers?",
+                "choices": [
+                  "To drink sweet nectar",
+                  "To sleep",
+                  "To lay eggs in the petals"
+                ],
+                "answer": 0,
+                "explain": "Nectar is bee food."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How do the bee and the flower help each other?",
+                "choices": [
+                  "The bee gets food and the flower's pollen gets moved",
+                  "Only the bee is helped",
+                  "Only the flower is helped"
+                ],
+                "answer": 0,
+                "hint": "What does each one get?",
+                "explain": "Both win."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which of these is NOT a pollinator?",
+                "choices": [
+                  "Bee",
+                  "Hummingbird",
+                  "Butterfly",
+                  "Rock"
+                ],
+                "answer": 3,
+                "explain": "Pollinators are living animals that visit flowers."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the pollination steps in order.",
+                "items": [
+                  "A bee lands on a flower to drink nectar",
+                  "Pollen sticks to the bee",
+                  "The bee flies to another flower",
+                  "Pollen rubs off on the new flower",
+                  "The flower can make seeds"
+                ],
+                "explain": "Visit, stick, fly, rub off, seeds."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What could happen to apple trees if there were no bees? Explain.",
+                "look_for": [
+                  "Says flowers would not get pollen moved",
+                  "Says fewer apples or seeds",
+                  "Mentions other pollinators or people helping"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Pollination means moving pollen…",
+                "choices": [
+                  "From one flower to another",
+                  "From the soil to the leaves"
+                ],
+                "answer": 0,
+                "explain": "Flower to flower."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Flowers and bees are a team. Let's find out how they help each other!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a spoonful of cheese puff dust or cocoa powder in the middle of two paper flowers. That's pollen."
+            },
+            {
+              "kind": "do",
+              "text": "Use a fuzzy pipe cleaner as your bee. Visit flower one to 'drink', then fly to flower two."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the pipe cleaner? What did your bee carry to flower two?"
+            },
+            {
+              "kind": "say",
+              "text": "That's pollination! The pollen moved from one flower to another, so the flower can make seeds."
+            },
+            {
+              "kind": "ask",
+              "text": "What does the bee get from the flower? And what does the flower get from the bee?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-5-osce-seed-travel-agency",
+          "title": "The Seed Travel Agency",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Paper, tape, paper clips, cotton balls, pipe cleaners, a fuzzy sock or scarf, a fan or a gentle breeze, a tape measure.",
+          "scenario_prompt": "Say: 'You run a seed travel agency! Design a seed that travels as far as possible by wind OR by hitching a ride on an animal (the sock). Explain your design before you test it. Measure how far it went, then make Version 2.'",
+          "materials": [
+            "Paper and tape",
+            "Paper clips (seed weight)",
+            "Cotton balls",
+            "Pipe cleaners",
+            "Fuzzy sock or scarf",
+            "Fan",
+            "Tape measure"
+          ],
+          "twist_question": "'A new plant grows in a place with no wind but lots of rabbits. Which design should it use, and why?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did the design match the way of travelling (wings or parachute for wind, hooks for fur)?",
+              "max": 2,
+              "levels": {
+                "0": "Shape doesn't match the travel method.",
+                "1": "Partly matches but can't explain why.",
+                "2": "Shape clearly matches and the reason is explained."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did they measure and use the result to improve Version 2?",
+              "max": 2,
+              "levels": {
+                "0": "No measurement.",
+                "1": "Measured but V2 isn't based on it.",
+                "2": "Measured both and V2 fixes what they saw."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could they reason about the twist (no wind, lots of rabbits)?",
+              "max": 2,
+              "levels": {
+                "0": "No idea.",
+                "1": "Picks animal travel without a reason.",
+                "2": "Picks hooks or tasty fruit and explains that rabbits carry it."
+              }
+            }
+          ],
+          "extension": "Collect five real seeds on a walk and sort them by how they travel."
+        }
+      ]
+    },
+    {
+      "slug": "science-6-ecosystems",
       "title": "Ecosystems, Food Webs & Energy Flow",
       "summary": "Producers, Consumers & Decomposers. Food Webs & Trophic Cascades. Adaptations & Human Stewardship. Habitats Full of Life.",
       "big_idea": "Energy flows from the sun through producers, consumers and decomposers, and every link matters.",
@@ -2381,7 +3749,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-5-1-producers-consumers-decomposers",
+          "slug": "science-6-1-producers-consumers-decomposers",
           "title": "Producers, Consumers & Decomposers",
           "difficulty": 2,
           "is_core": true,
@@ -2502,7 +3870,7 @@
           ]
         },
         {
-          "slug": "science-5-2-food-webs",
+          "slug": "science-6-2-food-webs",
           "title": "Food Webs & Trophic Cascades",
           "difficulty": 4,
           "is_core": true,
@@ -2611,10 +3979,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In nature, everyone is connected. Change one animal, and the whole web wiggles!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw grass, a rabbit, a deer, a fox and a wolf on paper. Draw arrows from food to the animal that eats it."
+            },
+            {
+              "kind": "ask",
+              "text": "What would happen to the deer if all the wolves disappeared?"
+            },
+            {
+              "kind": "say",
+              "text": "Lots of deer would eat all the young trees by the river. With no tree roots, the riverbanks wash away!"
+            },
+            {
+              "kind": "ask",
+              "text": "So how could wolves change a river? Can you tell the whole chain?"
+            },
+            {
+              "kind": "say",
+              "text": "Scientists call this a trophic cascade. Every link in a food web matters."
+            }
+          ]
         },
         {
-          "slug": "science-5-3-adaptations-human-stewardship",
+          "slug": "science-6-3-adaptations-human-stewardship",
           "title": "Adaptations & Human Stewardship",
           "difficulty": 3,
           "is_core": true,
@@ -2630,7 +4024,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-5-2-food-webs"
+            "science-6-2-food-webs"
           ],
           "spark": {
             "hook": "A pelican's beak is a fishing net. A duck's feet are paddles. A polar bear wears a built-in winter coat. How did animals get such perfect tools?",
@@ -2738,7 +4132,7 @@
           ]
         },
         {
-          "slug": "science-5-4-habitats-biodiversity",
+          "slug": "science-6-4-habitats-biodiversity",
           "title": "Habitats Full of Life",
           "difficulty": 2,
           "is_core": true,
@@ -2754,7 +4148,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-5-3-adaptations-human-stewardship"
+            "science-6-3-adaptations-human-stewardship"
           ],
           "spark": {
             "hook": "Lift a rock in the garden. Count the creatures. Now count a rock on a sidewalk. Why so different?",
@@ -2844,7 +4238,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-5-osce-baylands-ecologist",
+          "slug": "science-6-osce-baylands-ecologist",
           "title": "The Baylands Ecologist",
           "minutes": 10,
           "xp": 25,
@@ -2894,7 +4288,7 @@
       ]
     },
     {
-      "slug": "science-6-engineering-design",
+      "slug": "science-7-engineering-design",
       "title": "Iterative Engineering Design Capstone",
       "summary": "Criteria, Constraints & Blueprints. Why Triangles & Corrugation Are Super Strong. Fail Fast, Measure & Iterate (V1 -> V2).",
       "big_idea": "Engineers define the problem, build, test, measure and improve, and failure is data.",
@@ -2923,7 +4317,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-6-1-criteria-constraints-blueprints",
+          "slug": "science-7-1-criteria-constraints-blueprints",
           "title": "Criteria, Constraints & Blueprints",
           "difficulty": 2,
           "is_core": true,
@@ -3026,7 +4420,7 @@
           ]
         },
         {
-          "slug": "science-6-2-why-triangles-corrugation-are",
+          "slug": "science-7-2-why-triangles-corrugation-are",
           "title": "Why Triangles & Corrugation Are Super Strong",
           "difficulty": 3,
           "is_core": true,
@@ -3042,7 +4436,7 @@
             "architecture"
           ],
           "prerequisites": [
-            "science-6-1-criteria-constraints-blueprints"
+            "science-7-1-criteria-constraints-blueprints"
           ],
           "spark": {
             "hook": "A flat sheet of paper flops under one coin. Fold that same paper like an accordion and it holds a pile of coins. Same paper, how?",
@@ -3131,7 +4525,7 @@
           ]
         },
         {
-          "slug": "science-6-3-fail-fast-measure-iterate",
+          "slug": "science-7-3-fail-fast-measure-iterate",
           "title": "Fail Fast, Measure & Iterate (V1 -> V2)",
           "difficulty": 3,
           "is_core": true,
@@ -3148,7 +4542,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-6-2-why-triangles-corrugation-are"
+            "science-7-2-why-triangles-corrugation-are"
           ],
           "spark": {
             "hook": "James Dyson built 5,127 prototypes before his vacuum cleaner worked. Was he failing 5,126 times, or learning 5,126 times?",
@@ -3236,7 +4630,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-6-osce-bridge-inspector-capstone",
+          "slug": "science-7-osce-bridge-inspector-capstone",
           "title": "The Bridge Inspector Capstone",
           "minutes": 10,
           "xp": 25,
@@ -3287,7 +4681,7 @@
           ]
         },
         {
-          "slug": "science-6-osce-bridge-inspector",
+          "slug": "science-7-osce-bridge-inspector",
           "title": "The Bridge Inspector",
           "minutes": 8,
           "xp": 25,

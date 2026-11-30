@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 113 of 117 |
-| IB PYP / MYP | 68 of 117 |
-| Common Core (CCSS) | 60 of 117 |
-| Singapore (Dimensions, MOE syllabi) | 50 of 117 |
-| Gifted programs | 45 of 117 |
-| NGSS | 27 of 117 |
-| Teaching approach notes | 25 of 117 |
-| C3 Social Studies | 22 of 117 |
-| ISTE | 21 of 117 |
-| California HSS | 21 of 117 |
-| CSTA Computer Science | 18 of 117 |
-| Cross-curricular | 2 of 117 |
-| Common Sense Media | 2 of 117 |
-| AI4K12 | 2 of 117 |
-| William & Mary | 1 of 117 |
-| Digital literacy | 1 of 117 |
-| Jump$tart Financial Literacy | 1 of 117 |
+| Cambridge Primary / Lower Secondary | 114 of 118 |
+| IB PYP / MYP | 69 of 118 |
+| Common Core (CCSS) | 60 of 118 |
+| Singapore (Dimensions, MOE syllabi) | 50 of 118 |
+| Gifted programs | 43 of 118 |
+| NGSS | 28 of 118 |
+| Teaching approach notes | 25 of 118 |
+| C3 Social Studies | 22 of 118 |
+| ISTE | 21 of 118 |
+| California HSS | 21 of 118 |
+| CSTA Computer Science | 18 of 118 |
+| Cross-curricular | 2 of 118 |
+| Common Sense Media | 2 of 118 |
+| AI4K12 | 2 of 118 |
+| William & Mary | 1 of 118 |
+| Digital literacy | 1 of 118 |
+| Jump$tart Financial Literacy | 1 of 118 |
 
 ## Math
 
@@ -547,6 +547,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 ### Grade 2 · Scientific Method, Matter & Buoyancy (`science-1-matter`)
 
 - **NGSS**: 2-PS1-1 Describe and classify materials by their properties
+- **NGSS**: 2-PS1-3 An object made of a small set of pieces can be taken apart and made into a new object
 - **NGSS**: 2-PS1-2 Test materials to find which best suits a purpose
 - **NGSS**: 2-PS1-4 Some changes from heating or cooling can be reversed and some cannot
 - **NGSS**: K-2-ETS1-3 Compare two designs that solve the same problem
@@ -570,22 +571,30 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **NGSS**: 3-PS2-1 Balanced and unbalanced forces (stretch)
 - **NGSS**: 4-PS3-3 Energy changes when objects collide (stretch)
 - **NGSS**: K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function
-- **Beast Academy**: Science 3A Forces
 - **Cambridge**: Stage 3 Pf
 - **IB PYP**: How the World Works
 
-### Grade 2 · Weather, Atmosphere & Water Cycle (`science-4-weather-water`)
+### Grade 2 · Weather, Water & a Changing Earth (`science-4-weather-water`)
 
 - **NGSS**: 2-ESS2-3 Water is found in solid and liquid forms
+- **NGSS**: 2-ESS2-2 Develop a model to represent the shapes and kinds of land and bodies of water
 - **NGSS**: 2-ESS1-1 Earth events can occur quickly or slowly
 - **NGSS**: 2-ESS2-1 Compare solutions to slow or prevent wind or water changing land
-- **NGSS**: 5-LS2-1 Movement of matter among plants, animals and decomposers (stretch)
+- **NGSS**: 3-ESS2-1 Represent weather data to describe typical conditions (stretch)
+- **NGSS**: 5-ESS2-1 Earth systems interact (stretch)
 - **IB PYP**: Sharing the planet
-- **Beast Academy**: Science 3B Weather
-- **NGSS**: 3-ESS2
-- **Cambridge**: Stage 3 Es
+- **Cambridge Primary Science**: Stage 3 Earth and space (Es)
 
-### Grade 2 · Ecosystems, Food Webs & Energy Flow (`science-5-ecosystems`)
+### Grade 2 · Plants, Seeds & Pollinators (`science-5-plants-habitats`)
+
+- **NGSS**: 2-LS2-1 Plan and conduct an investigation to determine if plants need sunlight and water to grow
+- **NGSS**: 2-LS2-2 Develop a simple model that mimics the function of an animal in dispersing seeds or pollinating plants
+- **NGSS**: K-2-ETS1-2 Develop a simple sketch or physical model
+- **Cambridge Primary Science**: Stage 2-3 Biology: plants
+- **NGSS**: 2-LS2
+- **IB PYP**: Sharing the Planet (plants and pollinators)
+
+### Grade 2 · Ecosystems, Food Webs & Energy Flow (`science-6-ecosystems`)
 
 - **NGSS**: 2-LS4 / 5-LS2
 - **Cambridge**: Stage 3-4 Be
@@ -593,7 +602,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **NGSS**: 5-PS3-1 (stretch) Energy in animals' food was once energy from the Sun
 - **Singapore Primary Science**: Interactions — food chains and food webs
 
-### Grade 2 · Iterative Engineering Design Capstone (`science-6-engineering-design`)
+### Grade 2 · Iterative Engineering Design Capstone (`science-7-engineering-design`)
 
 - **NGSS**: K-2-ETS1 / 3-5-ETS1
 - **IB PYP**: How the World Works
@@ -601,7 +610,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Interactions (enriched)
 - **ISTE**: 4 Innovative Designer
 
-### Grade 3 · Forces, Magnets & Motion (`science-7-forces-magnets`)
+### Grade 3 · Forces, Magnets & Motion (`science-8-forces-magnets`)
 
 - **NGSS**: 3-PS2-1 Balanced and unbalanced forces
 - **NGSS**: 3-PS2-2 Patterns of motion
@@ -611,7 +620,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Interactions — magnets
 - **IB PYP**: How the World Works
 
-### Grade 3 · Life Cycles & Inheritance (`science-8-life-cycles`)
+### Grade 3 · Life Cycles & Inheritance (`science-9-life-cycles`)
 
 - **NGSS**: 3-LS1-1 Life cycles
 - **NGSS**: 3-LS3-1 Inherited traits
@@ -620,7 +629,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Cycles — life cycles of plants and animals
 - **IB PYP**: Who We Are
 
-### Grade 3 · Ecosystems, Adaptations & Fossils (`science-9-adaptations`)
+### Grade 3 · Ecosystems, Adaptations & Fossils (`science-10-adaptations`)
 
 - **NGSS**: 3-LS4-1 Fossils and past environments
 - **NGSS**: 3-LS4-3 Survival in habitats
@@ -630,7 +639,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Diversity and Interactions
 - **IB PYP**: Sharing the Planet
 
-### Grade 3 · Weather & Climate (`science-10-weather-climate`)
+### Grade 3 · Weather & Climate (`science-11-weather-climate`)
 
 - **NGSS**: 3-ESS2-1 Weather data
 - **NGSS**: 3-ESS2-2 Climate around the world
@@ -639,7 +648,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Cycles — water cycle
 - **IB PYP**: Sharing the Planet
 
-### Grade 3 · Light, Sound & Waves (`science-11-light-sound`)
+### Grade 3 · Light, Sound & Waves (`science-12-light-sound`)
 
 - **NGSS**: 1-PS4-1 Sound and vibration
 - **NGSS**: 4-PS4-1 Wave patterns
@@ -648,7 +657,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Energy — light
 - **IB PYP**: How We Express Ourselves
 
-### Grade 3 · Engineering Design Studio (`science-12-design-studio`)
+### Grade 3 · Engineering Design Studio (`science-13-design-studio`)
 
 - **NGSS**: 3-5-ETS1-1 Define a problem
 - **NGSS**: 3-5-ETS1-2 Compare solutions
@@ -658,7 +667,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Design cycle
 - **Gifted**: Future Problem Solving Program
 
-### Grade 4 · Energy, Speed & Collisions (`science-13-energy-collisions`)
+### Grade 4 · Energy, Speed & Collisions (`science-14-energy-collisions`)
 
 - **NGSS**: 4-PS3-1 Speed relates to energy
 - **NGSS**: 4-PS3-3 Energy changes in collisions
@@ -668,7 +677,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How the world works — energy
 - **Gifted**: William & Mary 'Energy Quest' inquiry habits
 
-### Grade 4 · Waves, Light & Sound (`science-14-waves-light-sound`)
+### Grade 4 · Waves, Light & Sound (`science-15-waves-light-sound`)
 
 - **NGSS**: 4-PS4-1 Wave patterns of amplitude and wavelength
 - **NGSS**: 4-PS4-2 Light reflecting into the eye allows seeing
@@ -677,7 +686,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Energy — light and heat
 - **IB PYP**: How we express ourselves — sound and signals
 
-### Grade 4 · Earth's Changing Surface (`science-15-earths-surface`)
+### Grade 4 · Earth's Changing Surface (`science-16-earths-surface`)
 
 - **NGSS**: 4-ESS1-1 Rock layers and fossils show change over time
 - **NGSS**: 4-ESS2-1 Weathering and erosion
@@ -687,7 +696,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Cycles — rock and water
 - **IB PYP**: Sharing the planet — natural hazards
 
-### Grade 4 · Body Systems & Senses (`science-16-body-systems`)
+### Grade 4 · Body Systems & Senses (`science-17-body-systems`)
 
 - **NGSS**: 4-LS1-1 Structures support survival, growth, behavior and reproduction
 - **NGSS**: 4-LS1-2 Senses process information
@@ -696,7 +705,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Systems — human digestive, respiratory and circulatory systems
 - **IB PYP**: Who we are — body systems and health
 
-### Grade 4 · Electricity & Circuits (`science-17-electricity-circuits`)
+### Grade 4 · Electricity & Circuits (`science-18-electricity-circuits`)
 
 - **NGSS**: 4-PS3-2 Energy transferred by electric currents
 - **NGSS**: 4-PS3-4 Design a device that converts energy
@@ -705,7 +714,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Systems — electrical systems and circuits
 - **IB PYP**: How the world works — energy systems
 
-### Grade 4 · Earth, Moon & Stars (`science-18-earth-moon-stars`)
+### Grade 4 · Earth, Moon & Stars (`science-19-earth-moon-stars`)
 
 - **NGSS**: 5-ESS1-1 Apparent brightness of stars depends on distance
 - **NGSS**: 5-ESS1-2 Patterns of shadows, day and night, and stars
@@ -715,7 +724,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Where we are in place and time — our place in space
 - **Gifted**: Johns Hopkins CTY 'Exploring the Universe' scope
 
-### Grade 4 · Matter & Its Changes (`science-19-matter-changes`)
+### Grade 4 · Matter & Its Changes (`science-20-matter-changes`)
 
 - **NGSS**: 5-PS1-1 Matter is made of particles too small to be seen
 - **NGSS**: 5-PS1-2 Weight is conserved in changes
@@ -725,7 +734,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Primary Science**: Diversity of materials; Cycles — changes of state
 - **IB PYP**: How the world works — materials and change
 
-### Grade 4 · Energy Resources & Engineering Design (`science-20-energy-resources`)
+### Grade 4 · Energy Resources & Engineering Design (`science-21-energy-resources`)
 
 - **NGSS**: 4-ESS3-1 Energy and fuels from natural resources affect the environment
 - **NGSS**: 5-ESS3-1 Communities protect Earth's resources

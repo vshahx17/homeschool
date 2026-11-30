@@ -24,6 +24,7 @@ p:
   int: [animals, nature]
   hook: When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?
   idea: 'Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.'
+  k: ["In nature, everyone is connected. Change one animal, and the whole web wiggles!", "do: Draw grass, a rabbit, a deer, a fox and a wolf on paper. Draw arrows from food to the animal that eats it.", "ask: What would happen to the deer if all the wolves disappeared?", "Lots of deer would eat all the young trees by the river. With no tree roots, the riverbanks wash away!", "ask: So how could wolves change a river? Can you tell the whole chain?", "Scientists call this a trophic cascade. Every link in a food web matters."]
   narr: The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!
   tip: 'Build a web with yarn: each family member is a creature holding strings. ''Remove'' one and see who feels the tug.'
   pre: []
