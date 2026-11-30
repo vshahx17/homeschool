@@ -2,7 +2,7 @@ t: Reading the Past Like a Historian
 id: historian-skills
 qtr: 1
 idea: History is built from evidence. Primary sources are clues from the time; historians ask who made them, when, and why.
-std: ['C3: D2.His.9.3-5 Summarise primary and secondary sources', 'C3: D2.His.10.3-5 Compare information from sources', 'CA HSS: Historical and Social Sciences Analysis Skills 3–5', 'IB PYP: Where We Are in Place and Time', 'Cambridge Primary: Global Perspectives Stage 3 Research']
+std: ['C3: D2.His.14.3-5 Explain probable causes and effects of events', 'C3: D2.His.9.3-5 Summarise primary and secondary sources', 'C3: D2.His.10.3-5 Compare information from sources', 'CA HSS: Historical and Social Sciences Analysis Skills 3–5', 'IB PYP: Where We Are in Place and Time', 'Cambridge Primary: Global Perspectives Stage 3 Research']
 p:
 - t: Reading a Primary Source Closely
   id: read-primary-source
@@ -24,17 +24,31 @@ p:
   hook: The pyramids were already 2,000 years old when Julius Caesar visited Egypt. How do we picture such enormous spans of time?
   idea: '**Timelines** place events in order with even spacing. **BCE** years count down to year 1; **CE** years count up. A **century** is 100 years; the 1400s are the **15th century**.'
   cpa: ['Make a toilet-paper timeline: 1 square = 100 years.', Draw a timeline from 3000 BCE to 2000 CE with 5 events., 'Years between 500 BCE and 500 CE = 1,000 (no year 0).']
-  k: ["Let's stretch a timeline way back, before year 1!", "do: Draw a long line. Put year 1 in the middle. Mark 500 to the right and 500 to the left.", "Years after year 1 are CE. Years before it are BCE, and they count down toward year 1.", "ask: Which is older: 500 BCE or 100 BCE? Why does the bigger number mean older here?", "do: Mark the year you were born and the year the pyramids were built (about 2500 BCE).", "ask: The 1400s are called the 15th century. What century are we in now?"]
+  k: ['Let''s stretch a timeline way back, before year 1!', 'do: Draw a long line. Put year 1 in the middle. Mark 500 to the right and 500 to the left.', 'Years after year 1 are CE. Years before it are BCE, and they count down toward year 1.', 'ask: Which is older: 500 BCE or 100 BCE? Why does the bigger number mean older here?', 'do: Mark the year you were born and the year the pyramids were built (about 2500 BCE).', 'ask: The 1400s are called the 15th century. What century are we in now?']
   tip: The toilet-paper timeline across the hallway is unforgettable. Mark his birth year at the very end.
   q: ['? Which came first? | 200 CE | *200 BCE | They''re the same | Can''t tell :: BCE years are earlier.', '? The 1700s are the | 17th century | *18th century | 7th century | 70th century :: Add one to the hundreds.', '# How many years from 500 BCE to 100 BCE? = 400 :: BCE counts down: 500 − 100 = 400.']
   r: ['? 1066 is in the | 10th century | *11th century | 12th century | 106th century :: 1000s = 11th century.']
   id: timelines-eras
+- t: Causes & Consequences
+  id: causes-consequences-history
+  d: 3
+  m: 12
+  tags: [historical_thinking, cause_effect, consequences]
+  int: [history, stories, puzzles]
+  hook: A horseshoe nail falls out. The horse goes lame. The rider can't deliver the message. The battle is lost. Can one tiny thing really change history?
+  idea: 'Historians ask **why** things happened (**causes**) and **what happened because of them** (**consequences**). Most big events have **several causes**: some **long-term** (building up for years) and some **short-term** (the spark). Consequences can be **intended** or **unintended**, and **short-** or **long-term**. Historians argue about which cause mattered **most** and support their answer with evidence. Draw a **cause-and-consequence web** to show the connections.'
+  cpa: [Make a web for a family event (why we moved; what happened after); label long-term and short-term causes., Draw a web for the fall of Rome or the Black Death with at least 3 causes and 3 consequences., Many causes → event → many consequences.]
+  k: [Historians are like detectives asking why and what next!, 'ask: Think of a big change in your family, like a move or a new pet. What caused it? Were there several reasons?', 'do: Draw a web: the event in the middle, causes on the left, consequences on the right.', 'ask: Which cause had been building for a long time? Which was the final spark?', 'do: Add one consequence nobody expected.', 'ask: Which cause do you think mattered MOST? What''s your evidence?']
+  tip: C3 D2.His.14. Use the web again for every history chapter this year.
+  pre: [timelines-eras, 'humanities:timelines-past-present-future']
+  q: ['? A long-term cause is | *something that built up over many years | the very last thing that happened | a consequence | always a war :: Slow build-up.', '? An unintended consequence is | *a result nobody planned | the main goal | a cause | a date :: A surprise effect. ;; Did anyone plan it?', '? Most big historical events have | *several causes | exactly one cause | no causes | only consequences :: Many threads.', '@ Pick an event you''ve studied and explain two causes and one consequence. | Two causes | One consequence | Says which cause mattered most']
+  r: ['? The ''spark'' that sets off an event is a | *short-term cause | long-term cause | consequence | timeline :: The trigger.']
 - t: Whose Story Is It?
   d: 3
   tags: [history, perspective, bias]
   hook: The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth?
   idea: Every source has a **perspective** shaped by who wrote it and why. Historians compare several sources, look for **corroboration** (agreement), and ask what voices are missing (women, workers, children, the defeated).
-  k: ["The same event can be told very differently. It depends on who's telling it!", "do: Ask two family members to describe the same family event, separately. Write down both.", "ask: What's the same in both stories? What's different?", "ask: Whose voice is missing? Who else was there but didn't get asked?", "Historians compare many sources and look for where they agree. That's called corroboration!"]
+  k: [The same event can be told very differently. It depends on who's telling it!, 'do: Ask two family members to describe the same family event, separately. Write down both.', 'ask: What''s the same in both stories? What''s different?', 'ask: Whose voice is missing? Who else was there but didn''t get asked?', Historians compare many sources and look for where they agree. That's called corroboration!]
   tip: Retell a family event from two people's points of view. It makes perspective personal.
   q: ['? Two sources disagree. A historian should | pick the older one | *compare them and look for more evidence | ignore both | pick the longer one :: Corroborate.', '? Whose voices are often missing from old records? | kings | *ordinary people like farmers and children | generals | scribes :: Few wrote.', '@ Why would a king''s official historian describe him kindly? | Worked for the king | Wanted to please him | Fear or reward']
   r: ['? Corroboration means | *sources agree on something | one source only | a guess | bias :: Agreement increases confidence.']

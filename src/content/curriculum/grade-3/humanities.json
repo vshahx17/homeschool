@@ -7,10 +7,14 @@
     {
       "slug": "humanities-11-historian-skills",
       "title": "Reading the Past Like a Historian",
-      "summary": "Reading a Primary Source Closely. Timelines & Eras. Whose Story Is It?.",
+      "summary": "Reading a Primary Source Closely. Timelines & Eras. Causes & Consequences. Whose Story Is It?.",
       "big_idea": "History is built from evidence. Primary sources are clues from the time; historians ask who made them, when, and why.",
       "quarter": 1,
       "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.His.14.3-5 Explain probable causes and effects of events"
+        },
         {
           "framework": "C3",
           "ref": "D2.His.9.3-5 Summarise primary and secondary sources"
@@ -275,7 +279,136 @@
           ]
         },
         {
-          "slug": "humanities-11-3-whose-story-is-it",
+          "slug": "humanities-11-3-causes-consequences-history",
+          "title": "Causes & Consequences",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "historical_thinking",
+            "cause_effect",
+            "consequences"
+          ],
+          "interest_tags": [
+            "history",
+            "stories",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "humanities-11-2-timelines-eras",
+            "humanities-1-1-timelines-past-present-future"
+          ],
+          "spark": {
+            "hook": "A horseshoe nail falls out. The horse goes lame. The rider can't deliver the message. The battle is lost. Can one tiny thing really change history?",
+            "concept": "Historians ask **why** things happened (**causes**) and **what happened because of them** (**consequences**). Most big events have **several causes**: some **long-term** (building up for years) and some **short-term** (the spark). Consequences can be **intended** or **unintended**, and **short-** or **long-term**. Historians argue about which cause mattered **most** and support their answer with evidence. Draw a **cause-and-consequence web** to show the connections.",
+            "narration": "A horseshoe nail falls out. The horse goes lame. The rider can't deliver the message. The battle is lost. Can one tiny thing really change history? Historians ask why things happened (causes) and what happened because of them (consequences). Most big events have several causes: some long-term (building up for years) and some short-term (the spark). Consequences can be intended or unintended, and short- or long-term. Historians argue about which cause mattered most and support their answer with evidence. Draw a cause-and-consequence web to show the connections.",
+            "parent_tip": "C3 D2.His.14. Use the web again for every history chapter this year.",
+            "cpa": {
+              "concrete": "Make a web for a family event (why we moved; what happened after); label long-term and short-term causes.",
+              "pictorial": "Draw a web for the fall of Rome or the Black Death with at least 3 causes and 3 consequences.",
+              "abstract": "Many causes → event → many consequences."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A long-term cause is",
+                "choices": [
+                  "something that built up over many years",
+                  "the very last thing that happened",
+                  "a consequence",
+                  "always a war"
+                ],
+                "answer": 0,
+                "explain": "Slow build-up."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An unintended consequence is",
+                "choices": [
+                  "a result nobody planned",
+                  "the main goal",
+                  "a cause",
+                  "a date"
+                ],
+                "answer": 0,
+                "hint": "Did anyone plan it?",
+                "explain": "A surprise effect."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Most big historical events have",
+                "choices": [
+                  "several causes",
+                  "exactly one cause",
+                  "no causes",
+                  "only consequences"
+                ],
+                "answer": 0,
+                "explain": "Many threads."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick an event you've studied and explain two causes and one consequence.",
+                "look_for": [
+                  "Two causes",
+                  "One consequence",
+                  "Says which cause mattered most"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The 'spark' that sets off an event is a",
+                "choices": [
+                  "short-term cause",
+                  "long-term cause",
+                  "consequence",
+                  "timeline"
+                ],
+                "answer": 0,
+                "explain": "The trigger."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Historians are like detectives asking why and what next!"
+            },
+            {
+              "kind": "ask",
+              "text": "Think of a big change in your family, like a move or a new pet. What caused it? Were there several reasons?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a web: the event in the middle, causes on the left, consequences on the right."
+            },
+            {
+              "kind": "ask",
+              "text": "Which cause had been building for a long time? Which was the final spark?"
+            },
+            {
+              "kind": "do",
+              "text": "Add one consequence nobody expected."
+            },
+            {
+              "kind": "ask",
+              "text": "Which cause do you think mattered MOST? What's your evidence?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-11-4-whose-story-is-it",
           "title": "Whose Story Is It?",
           "difficulty": 3,
           "is_core": true,
@@ -288,7 +421,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-11-2-timelines-eras"
+            "humanities-11-3-causes-consequences-history"
           ],
           "spark": {
             "hook": "The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth?",
@@ -431,10 +564,14 @@
     {
       "slug": "humanities-12-ancient-greece",
       "title": "Ancient Greece",
-      "summary": "Geography Makes City-States. Athens vs. Sparta. Gifts of the Greeks.",
+      "summary": "Geography Makes City-States. Athens vs. Sparta. Olympics, Theatre & Everyday Greece. Gifts of the Greeks. Alexander & the Library of Alexandria.",
       "big_idea": "Small Greek city-states, shaped by mountains and sea, invented ideas still used today — democracy, theatre, philosophy and the Olympics.",
       "quarter": 1,
       "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "6.4.8 (enriched) Alexander the Great and the spread of Greek culture"
+        },
         {
           "framework": "CA HSS",
           "ref": "6.4 (enriched) Ancient Greece"
@@ -663,7 +800,149 @@
           ]
         },
         {
-          "slug": "humanities-12-3-gifts-greeks",
+          "slug": "humanities-12-3-greek-olympics-theatre",
+          "title": "Olympics, Theatre & Everyday Greece",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_greece",
+            "culture",
+            "olympics",
+            "theatre",
+            "daily_life"
+          ],
+          "interest_tags": [
+            "sports",
+            "drama",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-12-2-athens-sparta"
+          ],
+          "spark": {
+            "hook": "The first Olympic Games were held in 776 BCE. Wars stopped so athletes could travel safely. What sport would you have competed in?",
+            "concept": "Greek culture lives on in daily life. The **Olympic Games** honoured the god Zeus at Olympia every **four years**; city-states paused fighting during the **Olympic truce**. Events included running, wrestling, chariot racing and the **pentathlon**. Greeks invented **theatre**: huge open-air **amphitheatres** with amazing **acoustics**, actors in **masks**, **comedies** and **tragedies**. Daily life differed: boys from wealthy families went to school, girls mostly learned at home, and many people were **enslaved**. Historians use pottery paintings as evidence of daily life.",
+            "narration": "The first Olympic Games were held in 776 BCE. Wars stopped so athletes could travel safely. What sport would you have competed in? Greek culture lives on in daily life. The Olympic Games honoured the god Zeus at Olympia every four years; city-states paused fighting during the Olympic truce. Events included running, wrestling, chariot racing and the pentathlon. Greeks invented theatre: huge open-air amphitheatres with amazing acoustics, actors in masks, comedies and tragedies. Daily life differed: boys from wealthy families went to school, girls mostly learned at home, and many people were enslaved. Historians use pottery paintings as evidence of daily life.",
+            "parent_tip": "Look at museum pottery images together; ask what the painting can and can't tell us.",
+            "cpa": {
+              "concrete": "Hold a family 'pentathlon' of 5 mini events and give olive-leaf crowns.",
+              "pictorial": "Make a theatre mask from a paper plate: one comedy face, one tragedy face.",
+              "abstract": "Pottery pictures = primary source evidence."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The ancient Olympics were held every",
+                "choices": [
+                  "four years",
+                  "year",
+                  "ten years",
+                  "month"
+                ],
+                "answer": 0,
+                "explain": "Like today."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Olympic truce meant",
+                "choices": [
+                  "city-states paused fighting so athletes could travel",
+                  "only Athens could compete",
+                  "women ran the Games",
+                  "no prizes were given"
+                ],
+                "answer": 0,
+                "explain": "Peace for the Games."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Greek actors wore masks to",
+                "choices": [
+                  "show the character's feelings to a big audience",
+                  "stay warm",
+                  "hide from the king",
+                  "look scary only"
+                ],
+                "answer": 0,
+                "hint": "Could people in the back row see faces?",
+                "explain": "Visible from far away."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Historians learn about Greek daily life from",
+                "choices": [
+                  "paintings on pottery and writings",
+                  "photographs",
+                  "videos",
+                  "text messages"
+                ],
+                "answer": 0,
+                "explain": "Primary sources."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Compare one thing about the ancient Olympics with today's Olympics.",
+                "look_for": [
+                  "One similarity",
+                  "One difference",
+                  "Evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Greek plays were either comedies or",
+                "choices": [
+                  "tragedies",
+                  "cartoons",
+                  "operas",
+                  "news"
+                ],
+                "answer": 0,
+                "explain": "Sad, serious plays."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's travel to an ancient Greek festival!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold a mini pentathlon at home: a running race, a long jump, a throw, a balancing contest and a wrestling-free tug of war!"
+            },
+            {
+              "kind": "ask",
+              "text": "The Greeks stopped wars for the Games. Why might that matter?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a comedy mask and a tragedy mask from paper plates. Act out one line with each."
+            },
+            {
+              "kind": "ask",
+              "text": "How do we know what Greek daily life was like? Look at a picture of Greek pottery. What do you see?"
+            },
+            {
+              "kind": "ask",
+              "text": "Was daily life the same for everyone in Greece? Who had fewer choices?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-12-4-gifts-greeks",
           "title": "Gifts of the Greeks",
           "difficulty": 3,
           "is_core": true,
@@ -679,7 +958,7 @@
             "performing"
           ],
           "prerequisites": [
-            "humanities-12-2-athens-sparta"
+            "humanities-12-3-greek-olympics-theatre"
           ],
           "spark": {
             "hook": "Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention.",
@@ -766,6 +1045,135 @@
               "text": "Which Greek gift do you think matters most today? Why?"
             }
           ]
+        },
+        {
+          "slug": "humanities-12-5-alexander-hellenistic",
+          "title": "Alexander & the Library of Alexandria",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_greece",
+            "empire",
+            "knowledge",
+            "cultural_exchange"
+          ],
+          "interest_tags": [
+            "adventure",
+            "books",
+            "maps"
+          ],
+          "prerequisites": [
+            "humanities-12-4-gifts-greeks"
+          ],
+          "spark": {
+            "hook": "By age 30, Alexander had built an empire from Greece to India. But his greatest legacy might be a library. Why?",
+            "concept": "**Alexander the Great** of Macedonia, taught by the philosopher **Aristotle**, conquered a huge empire by **323 BCE**. Greek language and ideas **mixed** with Egyptian, Persian and Indian cultures, creating the **Hellenistic** world. In **Alexandria**, Egypt, rulers built a giant **library** that tried to collect every book in the world. Scholars there measured Earth's size (**Eratosthenes**) and studied geometry (**Euclid**). Conquest spread ideas, but it also brought war and suffering to the conquered.",
+            "narration": "By age 30, Alexander had built an empire from Greece to India. But his greatest legacy might be a library. Why? Alexander the Great of Macedonia, taught by the philosopher Aristotle, conquered a huge empire by 323 BCE. Greek language and ideas mixed with Egyptian, Persian and Indian cultures, creating the Hellenistic world. In Alexandria, Egypt, rulers built a giant library that tried to collect every book in the world. Scholars there measured Earth's size (Eratosthenes) and studied geometry (Euclid). Conquest spread ideas, but it also brought war and suffering to the conquered.",
+            "parent_tip": "Connects to the Grade 4 maths of angles and the science of shadows (Eratosthenes). Discuss multiple perspectives on conquest.",
+            "cpa": {
+              "concrete": "Trace Alexander's route on a map from Macedonia to India and measure it with string.",
+              "pictorial": "Make a 'mixing cultures' chart: Greek idea + local idea → new idea.",
+              "abstract": "Conquest → cultures mix → knowledge spreads (and costs)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Alexander the Great's teacher was",
+                "choices": [
+                  "Aristotle",
+                  "Zeus",
+                  "Julius Caesar",
+                  "Confucius"
+                ],
+                "answer": 0,
+                "explain": "A famous philosopher."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Library of Alexandria tried to",
+                "choices": [
+                  "collect every book in the world",
+                  "sell books",
+                  "ban books",
+                  "only store maps"
+                ],
+                "answer": 0,
+                "explain": "A huge collection."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Hellenistic' describes",
+                "choices": [
+                  "Greek culture mixing with other cultures",
+                  "a type of food",
+                  "a Roman law",
+                  "a desert"
+                ],
+                "answer": 0,
+                "hint": "What happened when cultures met?",
+                "explain": "Hellas = Greece."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain one good and one harmful result of Alexander's conquests.",
+                "look_for": [
+                  "Spread of ideas or knowledge",
+                  "War or suffering",
+                  "Balanced view"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Alexandria, home of the great library, is in",
+                "choices": [
+                  "Egypt",
+                  "Italy",
+                  "India",
+                  "Spain"
+                ],
+                "answer": 0,
+                "explain": "Founded by Alexander."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's follow a young king who changed three continents!"
+            },
+            {
+              "kind": "do",
+              "text": "Trace Alexander's route on a map: Greece, Egypt, Persia, all the way to India."
+            },
+            {
+              "kind": "ask",
+              "text": "What happens when people from very different places live together? What could they learn from each other?"
+            },
+            {
+              "kind": "say",
+              "text": "The Library of Alexandria tried to collect every book in the world!"
+            },
+            {
+              "kind": "ask",
+              "text": "A scientist there figured out how big Earth is, using shadows. Why would a library help scientists?"
+            },
+            {
+              "kind": "ask",
+              "text": "Was Alexander a hero? Who might disagree?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -822,10 +1230,14 @@
     {
       "slug": "humanities-13-ancient-rome",
       "title": "Ancient Rome",
-      "summary": "Republic to Empire. Why Did Rome Fall?. Laws for Everyone.",
+      "summary": "Republic to Empire. Pompeii: A Day Frozen in Time. Why Did Rome Fall?. Rome Splits & Constantinople Rises. Laws for Everyone.",
       "big_idea": "Rome grew from a small republic into a vast empire held together by roads, laws and engineering — and its ideas still shape governments today.",
       "quarter": 2,
       "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "7.1.3 (enriched) Byzantine Empire; archaeology of daily life"
+        },
         {
           "framework": "CA HSS",
           "ref": "6.7 (enriched) Ancient Rome"
@@ -950,7 +1362,137 @@
           ]
         },
         {
-          "slug": "humanities-13-2-why-rome-fell",
+          "slug": "humanities-13-2-pompeii-daily-life",
+          "title": "Pompeii: A Day Frozen in Time",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_rome",
+            "archaeology",
+            "daily_life",
+            "evidence"
+          ],
+          "interest_tags": [
+            "volcanoes",
+            "mysteries",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-13-1-republic-empire",
+            "humanities-11-1-read-primary-source"
+          ],
+          "spark": {
+            "hook": "In 79 CE, Mount Vesuvius buried a whole Roman town in ash in a single day. Bread was still in the ovens. What can a frozen town tell us?",
+            "concept": "When **Vesuvius** erupted, ash buried **Pompeii**, preserving streets, shops, homes, paintings and even graffiti. **Archaeologists** study these **artifacts** to learn about **everyday Roman life**: bakeries, fast-food counters (*thermopolia*), public baths, an amphitheatre, and political slogans painted on walls. Some people were rich, many were working families, and many were **enslaved**. Archaeologists work slowly and carefully, record **where** each object was found, and use evidence to make **inferences**.",
+            "narration": "In 79 CE, Mount Vesuvius buried a whole Roman town in ash in a single day. Bread was still in the ovens. What can a frozen town tell us? When Vesuvius erupted, ash buried Pompeii, preserving streets, shops, homes, paintings and even graffiti. Archaeologists study these artifacts to learn about everyday Roman life: bakeries, fast-food counters (thermopolia), public baths, an amphitheatre, and political slogans painted on walls. Some people were rich, many were working families, and many were enslaved. Archaeologists work slowly and carefully, record where each object was found, and use evidence to make inferences.",
+            "parent_tip": "Image galleries of Pompeii (graffiti, thermopolium, bakery) make great primary sources. Keep the human-casts discussion gentle.",
+            "cpa": {
+              "concrete": "Bury 6 household objects in a tray of sand; excavate with a brush and record where each was found.",
+              "pictorial": "Make an inference card: object → what it tells us → how sure we are.",
+              "abstract": "Artifact + context = inference."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Pompeii was buried by",
+                "choices": [
+                  "the eruption of Mount Vesuvius",
+                  "a flood",
+                  "an earthquake only",
+                  "a war"
+                ],
+                "answer": 0,
+                "explain": "79 CE."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is Pompeii so useful to historians?",
+                "choices": [
+                  "Ash preserved everyday life just as it was",
+                  "It was the capital",
+                  "It was never found",
+                  "It had no people"
+                ],
+                "answer": 0,
+                "hint": "What did the ash do to the town?",
+                "explain": "A snapshot."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An archaeologist records where each object is found because",
+                "choices": [
+                  "the location helps explain what it was used for",
+                  "it looks neat",
+                  "it's required by law only",
+                  "it doesn't matter"
+                ],
+                "answer": 0,
+                "explain": "Context matters."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose an artifact from Pompeii and explain what it tells us about Roman life.",
+                "look_for": [
+                  "Names the artifact",
+                  "Makes an inference",
+                  "Says how certain"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Scientists who dig up and study the past are",
+                "choices": [
+                  "archaeologists",
+                  "astronauts",
+                  "astronomers",
+                  "architects"
+                ],
+                "answer": 0,
+                "explain": "Arch-ae-ology."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be archaeologists digging up a Roman town!"
+            },
+            {
+              "kind": "do",
+              "text": "Have your grown-up bury 6 small objects in a tray of sand. Dig them up slowly with a paintbrush. Draw where each one was."
+            },
+            {
+              "kind": "ask",
+              "text": "What could someone in 2,000 years learn about your family from these objects?"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a photo of a Pompeii bakery or street. List 3 things you notice."
+            },
+            {
+              "kind": "ask",
+              "text": "What can you infer about Roman daily life from them? How sure are you?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do archaeologists record exactly where each thing was found?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-13-3-why-rome-fell",
           "title": "Why Did Rome Fall?",
           "difficulty": 4,
           "is_core": true,
@@ -1084,7 +1626,142 @@
           ]
         },
         {
-          "slug": "humanities-13-3-laws-everyone",
+          "slug": "humanities-13-4-byzantium-constantinople",
+          "title": "Rome Splits & Constantinople Rises",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_rome",
+            "byzantium",
+            "empire",
+            "continuity"
+          ],
+          "interest_tags": [
+            "maps",
+            "castles",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-13-3-why-rome-fell"
+          ],
+          "spark": {
+            "hook": "Rome 'fell' in 476 CE. But a Roman Empire kept going for almost 1,000 more years. How can both be true?",
+            "concept": "The Roman Empire grew so big it was **split** into **West** and **East**. The West, with the city of Rome, collapsed in **476 CE**. The East, ruled from **Constantinople** (today's **Istanbul**), lasted until **1453**. We call it the **Byzantine Empire**. It kept Roman **law** (Emperor **Justinian's** law code), built the giant church **Hagia Sophia**, guarded Greek books, and traded between Europe and Asia. History often has both **change** and **continuity**.",
+            "narration": "Rome 'fell' in 476 CE. But a Roman Empire kept going for almost 1,000 more years. How can both be true? The Roman Empire grew so big it was split into West and East. The West, with the city of Rome, collapsed in 476 CE. The East, ruled from Constantinople (today's Istanbul), lasted until 1453. We call it the Byzantine Empire. It kept Roman law (Emperor Justinian's law code), built the giant church Hagia Sophia, guarded Greek books, and traded between Europe and Asia. History often has both change and continuity.",
+            "parent_tip": "Links forward to the Grade 3 medieval chapter (House of Wisdom kept Greek books too) and Grade 4 Renaissance.",
+            "cpa": {
+              "concrete": "Colour a map of the split empire: West and East, with Rome and Constantinople.",
+              "pictorial": "Make a timeline from 330 (Constantinople founded) to 1453.",
+              "abstract": "Change + continuity."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Eastern Roman Empire is also called the",
+                "choices": [
+                  "Byzantine Empire",
+                  "Mongol Empire",
+                  "Mali Empire",
+                  "Greek Republic"
+                ],
+                "answer": 0,
+                "explain": "Ruled from Constantinople."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Constantinople is today called",
+                "choices": [
+                  "Istanbul",
+                  "Rome",
+                  "Athens",
+                  "Cairo"
+                ],
+                "answer": 0,
+                "explain": "In Türkiye."
+              },
+              {
+                "kind": "number",
+                "prompt": "The West fell in 476 and the East in 1453. How many more years did the East last?",
+                "answer": 977,
+                "explain": "1453 − 476."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Emperor Justinian is famous for",
+                "choices": [
+                  "organising Roman laws into a code",
+                  "building the pyramids",
+                  "the Olympic Games",
+                  "sailing to America"
+                ],
+                "answer": 0,
+                "hint": "What did the Byzantines keep from Rome?",
+                "explain": "Justinian's Code."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how the Roman Empire both fell and continued.",
+                "look_for": [
+                  "West fell 476",
+                  "East continued to 1453",
+                  "Change and continuity"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Hagia Sophia is a famous",
+                "choices": [
+                  "building in Constantinople",
+                  "Roman road",
+                  "Greek play",
+                  "ship"
+                ],
+                "answer": 0,
+                "explain": "A giant domed church, later a mosque."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Rome fell... but it also didn't! Let's solve the puzzle."
+            },
+            {
+              "kind": "do",
+              "text": "Colour a map of the Roman Empire. Draw a line splitting it into West and East. Mark Rome and Constantinople."
+            },
+            {
+              "kind": "ask",
+              "text": "The West fell in 476. What happened to the East?"
+            },
+            {
+              "kind": "do",
+              "text": "Find Istanbul on a modern map. It used to be Constantinople!"
+            },
+            {
+              "kind": "ask",
+              "text": "What did the Byzantine Empire keep from Rome? What did it change?"
+            },
+            {
+              "kind": "ask",
+              "text": "How can an empire 'fall' and continue at the same time?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-13-5-laws-everyone",
           "title": "Laws for Everyone",
           "difficulty": 4,
           "is_core": true,
@@ -1097,7 +1774,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-13-2-why-rome-fell"
+            "humanities-13-4-byzantium-constantinople"
           ],
           "spark": {
             "hook": "In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.",
@@ -1243,10 +1920,14 @@
     {
       "slug": "humanities-14-medieval-world",
       "title": "The Medieval World",
-      "summary": "Castles & the Feudal Pyramid. The House of Wisdom. Inventions of Tang & Song China. The Black Death & Change.",
+      "summary": "Castles & the Feudal Pyramid. Samurai & Shoguns. The House of Wisdom. Mali, Gold & Timbuktu. Inventions of Tang & Song China. Maya Astronomers & Mathematicians. The Black Death & Change.",
       "big_idea": "After Rome fell, different regions built very different worlds — feudal Europe, the Islamic Golden Age, and Tang/Song China — connected by trade and faith.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "7.4, 7.5, 7.7 (enriched) West African empires, feudal Japan and the Maya"
+        },
         {
           "framework": "CA HSS",
           "ref": "7.1–7.6 (enriched) Medieval civilisations"
@@ -1380,7 +2061,135 @@
           ]
         },
         {
-          "slug": "humanities-14-2-house-wisdom",
+          "slug": "humanities-14-2-feudal-japan",
+          "title": "Samurai & Shoguns",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "japan",
+            "feudalism",
+            "compare_cultures"
+          ],
+          "interest_tags": [
+            "warriors",
+            "castles",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-14-1-castles-feudal-pyramid"
+          ],
+          "spark": {
+            "hook": "Europe had knights and lords. Japan had samurai and shoguns. Were they the same system on opposite sides of the world?",
+            "concept": "**Feudal Japan** (about 1185–1868) had an **emperor** with little real power, a military ruler called the **shogun**, lords called **daimyo**, and warriors called **samurai** who followed a code of loyalty called **bushido**. Most people were **peasants** who farmed rice. Like European feudalism, land and loyalty were traded for protection. But there were differences: samurai also practised poetry, calligraphy and tea ceremony, and Japan's island **geography** kept it more isolated. Comparing systems shows **similar solutions** to similar problems.",
+            "narration": "Europe had knights and lords. Japan had samurai and shoguns. Were they the same system on opposite sides of the world? Feudal Japan (about 1185–1868) had an emperor with little real power, a military ruler called the shogun, lords called daimyo, and warriors called samurai who followed a code of loyalty called bushido. Most people were peasants who farmed rice. Like European feudalism, land and loyalty were traded for protection. But there were differences: samurai also practised poetry, calligraphy and tea ceremony, and Japan's island geography kept it more isolated. Comparing systems shows similar solutions to similar problems.",
+            "parent_tip": "Comparative history builds abstract thinking. CA HSS 7.5 enriched.",
+            "cpa": {
+              "concrete": "Draw the Japanese feudal pyramid next to the European one and connect matching levels.",
+              "pictorial": "Make a Venn diagram: knights vs. samurai.",
+              "abstract": "Land ↔ loyalty ↔ protection."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In feudal Japan, the military ruler with real power was the",
+                "choices": [
+                  "shogun",
+                  "emperor",
+                  "peasant",
+                  "samurai"
+                ],
+                "answer": 0,
+                "explain": "The emperor was mostly symbolic."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Samurai followed a code called",
+                "choices": [
+                  "bushido",
+                  "chivalry",
+                  "the Twelve Tables",
+                  "feudalism"
+                ],
+                "answer": 0,
+                "hint": "Knights had chivalry; samurai had…?",
+                "explain": "Way of the warrior."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Feudal Japan and feudal Europe were similar because both",
+                "choices": [
+                  "traded land and loyalty for protection",
+                  "had shoguns",
+                  "had no farmers",
+                  "were islands"
+                ],
+                "answer": 0,
+                "explain": "Similar systems."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Compare a samurai and a knight.",
+                "look_for": [
+                  "One similarity",
+                  "One difference",
+                  "Uses evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most people in feudal Japan were",
+                "choices": [
+                  "peasant farmers",
+                  "samurai",
+                  "shoguns",
+                  "emperors"
+                ],
+                "answer": 0,
+                "explain": "The base of the pyramid."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's compare two warrior worlds on opposite sides of the planet!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw the feudal pyramid from Japan: emperor, shogun, daimyo, samurai, peasants. Put it next to Europe's: king, lords, knights, peasants."
+            },
+            {
+              "kind": "ask",
+              "text": "Which levels match up? Who really held the power in Japan?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a Venn diagram comparing knights and samurai."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might two places far apart invent similar systems?"
+            },
+            {
+              "kind": "ask",
+              "text": "How might being an island country have shaped Japan?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-14-3-house-wisdom",
           "title": "The House of Wisdom",
           "difficulty": 3,
           "is_core": true,
@@ -1396,7 +2205,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-14-1-castles-feudal-pyramid"
+            "humanities-14-2-feudal-japan"
           ],
           "spark": {
             "hook": "The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?",
@@ -1492,7 +2301,137 @@
           ]
         },
         {
-          "slug": "humanities-14-3-inventions-tang-song-china",
+          "slug": "humanities-14-4-mali-empire-timbuktu",
+          "title": "Mali, Gold & Timbuktu",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "africa",
+            "empires",
+            "trade",
+            "learning"
+          ],
+          "interest_tags": [
+            "money",
+            "books",
+            "maps"
+          ],
+          "prerequisites": [
+            "humanities-14-3-house-wisdom",
+            "humanities-5-2-what-makes-good-money"
+          ],
+          "spark": {
+            "hook": "In 1324, Mansa Musa of Mali travelled to Mecca with so much gold that prices in Cairo crashed for years. Who was he, and where did all that gold come from?",
+            "concept": "The **Mali Empire** (about 1235–1600) in **West Africa** grew rich from the **gold–salt trade**: gold from the south, salt carried by **camel caravans** across the **Sahara** from the north. Its most famous ruler, **Mansa Musa**, made a pilgrimage to Mecca in **1324** and gave away so much gold he caused **inflation** in Cairo. He built mosques and supported scholars in **Timbuktu**, a city of libraries and universities where thousands of manuscripts on maths, astronomy and law survive today.",
+            "narration": "In 1324, Mansa Musa of Mali travelled to Mecca with so much gold that prices in Cairo crashed for years. Who was he, and where did all that gold come from? The Mali Empire (about 1235–1600) in West Africa grew rich from the gold–salt trade: gold from the south, salt carried by camel caravans across the Sahara from the north. Its most famous ruler, Mansa Musa, made a pilgrimage to Mecca in 1324 and gave away so much gold he caused inflation in Cairo. He built mosques and supported scholars in Timbuktu, a city of libraries and universities where thousands of manuscripts on maths, astronomy and law survive today.",
+            "parent_tip": "Balances the medieval chapter beyond Europe. Links to Grade 4 economics (scarcity, prices). CA HSS 7.4 enriched.",
+            "cpa": {
+              "concrete": "Role-play the gold-salt trade: one side has 'gold' coins, the other 'salt' bags; trade to meet needs.",
+              "pictorial": "Map the trade routes across the Sahara and mark Timbuktu.",
+              "abstract": "Trade → wealth → learning."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Mali grew rich mainly from trading",
+                "choices": [
+                  "gold and salt",
+                  "oil and coal",
+                  "silk and tea",
+                  "cars"
+                ],
+                "answer": 0,
+                "explain": "Across the Sahara."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Timbuktu was famous for",
+                "choices": [
+                  "libraries, scholars and manuscripts",
+                  "pyramids",
+                  "castles with moats",
+                  "ice skating"
+                ],
+                "answer": 0,
+                "explain": "A centre of learning."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mansa Musa's gifts made gold less valuable in Cairo because",
+                "choices": [
+                  "there was suddenly much more gold around",
+                  "gold melted",
+                  "Cairo banned gold",
+                  "gold turned into salt"
+                ],
+                "answer": 0,
+                "hint": "What happens to the price of something when there's lots of it?",
+                "explain": "More supply, lower value."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how trade made Mali powerful.",
+                "look_for": [
+                  "Gold-salt trade",
+                  "Caravans across the Sahara",
+                  "Wealth funded learning or building"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Traders crossed the Sahara using",
+                "choices": [
+                  "camel caravans",
+                  "trains",
+                  "ships",
+                  "cars"
+                ],
+                "answer": 0,
+                "explain": "Ships of the desert."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's travel by camel caravan across the Sahara to a city of books!"
+            },
+            {
+              "kind": "do",
+              "text": "Find Mali, the Sahara and Timbuktu on a map."
+            },
+            {
+              "kind": "ask",
+              "text": "Salt was as precious as gold in West Africa. Why would people who live in heat need salt?"
+            },
+            {
+              "kind": "do",
+              "text": "Play a trade game: you have gold, your grown-up has salt. Agree on a fair trade."
+            },
+            {
+              "kind": "ask",
+              "text": "Mansa Musa gave away so much gold that prices went up in Cairo. Why would more gold make things cost more?"
+            },
+            {
+              "kind": "ask",
+              "text": "How did trade help Timbuktu become a city of scholars?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-14-5-inventions-tang-song-china",
           "title": "Inventions of Tang & Song China",
           "difficulty": 3,
           "is_core": true,
@@ -1507,7 +2446,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-14-2-house-wisdom"
+            "humanities-14-4-mali-empire-timbuktu"
           ],
           "spark": {
             "hook": "Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.",
@@ -1596,7 +2535,143 @@
           ]
         },
         {
-          "slug": "humanities-14-4-black-death-change",
+          "slug": "humanities-14-6-maya-astronomers",
+          "title": "Maya Astronomers & Mathematicians",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "americas",
+            "maya",
+            "astronomy",
+            "mathematics",
+            "calendars"
+          ],
+          "interest_tags": [
+            "space",
+            "math",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "humanities-14-5-inventions-tang-song-china",
+            "humanities-7-1-indus-valley-urban-planning"
+          ],
+          "spark": {
+            "hook": "Without telescopes, Maya astronomers predicted eclipses and tracked Venus so accurately they were off by only a few hours over centuries. How?",
+            "concept": "The **Maya** of Mexico and Central America built great cities like **Tikal** and **Chichén Itzá**. Priests and astronomers watched the sky for **centuries**, recording movements in books (**codices**) to build very accurate **calendars**. Maya mathematicians used **base 20** (counting fingers and toes) and had a symbol for **zero**, one of the first civilisations to use it. Buildings like El Castillo were lined up so the **equinox** sun makes a shadow serpent on its steps. Maya people still live in the region today and speak Maya languages.",
+            "narration": "Without telescopes, Maya astronomers predicted eclipses and tracked Venus so accurately they were off by only a few hours over centuries. How? The Maya of Mexico and Central America built great cities like Tikal and Chichén Itzá. Priests and astronomers watched the sky for centuries, recording movements in books (codices) to build very accurate calendars. Maya mathematicians used base 20 (counting fingers and toes) and had a symbol for zero, one of the first civilisations to use it. Buildings like El Castillo were lined up so the equinox sun makes a shadow serpent on its steps. Maya people still live in the region today and speak Maya languages.",
+            "parent_tip": "Pairs with the Indus 'gift of zero' lesson from Grade 2. Note that Maya communities continue today.",
+            "cpa": {
+              "concrete": "Write numbers 1–20 in Maya dots (1) and bars (5) with a shell for zero.",
+              "pictorial": "Watch where the sun sets for a week and mark it on a window with tape.",
+              "abstract": "Base 20: dots, bars and a shell."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Maya counted in",
+                "choices": [
+                  "base 20",
+                  "base 10",
+                  "base 2",
+                  "base 100"
+                ],
+                "answer": 0,
+                "explain": "Fingers and toes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In Maya numbers, a bar stands for",
+                "choices": [
+                  "1",
+                  "5",
+                  "10",
+                  "20"
+                ],
+                "answer": 1,
+                "explain": "Dots are 1, bars are 5."
+              },
+              {
+                "kind": "number",
+                "prompt": "In Maya numbers, how many is two bars and three dots?",
+                "answer": 13,
+                "explain": "5 + 5 + 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Maya astronomers made accurate calendars by",
+                "choices": [
+                  "watching and recording the sky for centuries",
+                  "using telescopes",
+                  "guessing",
+                  "asking travellers"
+                ],
+                "answer": 0,
+                "hint": "What tools did they NOT have?",
+                "explain": "Patient observation."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why having a zero symbol matters in mathematics.",
+                "look_for": [
+                  "Placeholder",
+                  "Big numbers",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Are there Maya people today?",
+                "choices": [
+                  "Yes, millions still live in the region",
+                  "No, they disappeared",
+                  "Only in museums"
+                ],
+                "answer": 0,
+                "explain": "Living cultures."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The Maya were sky-watchers and number geniuses. Let's try their maths!"
+            },
+            {
+              "kind": "do",
+              "text": "Write Maya numbers: a dot is 1, a bar is 5, a shell is 0. Write 7, 13 and 19."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might people count in twenties? (Hint: look down!)"
+            },
+            {
+              "kind": "say",
+              "text": "The Maya had a symbol for zero, long before Europeans used one."
+            },
+            {
+              "kind": "do",
+              "text": "Mark where the sun sets from your window each evening for a week. Does it move?"
+            },
+            {
+              "kind": "ask",
+              "text": "How could watching the sky for hundreds of years help make a calendar?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-14-7-black-death-change",
           "title": "The Black Death & Change",
           "difficulty": 4,
           "is_core": false,
@@ -1609,7 +2684,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-14-3-inventions-tang-song-china"
+            "humanities-14-6-maya-astronomers"
           ],
           "spark": {
             "hook": "In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?",
@@ -1757,10 +2832,14 @@
     {
       "slug": "humanities-15-regions",
       "title": "Maps, Regions & Climate Zones",
-      "summary": "How Climate Shapes How People Live. Why People Live Where They Live. Map Projections Lie (A Little).",
+      "summary": "How Climate Shapes How People Live. Why People Live Where They Live. Reading Thematic Maps. Why People Move. Map Projections Lie (A Little).",
       "big_idea": "Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.7.3-5 Explain how migration and cultural characteristics spread"
+        },
         {
           "framework": "C3",
           "ref": "D2.Geo.2.3-5 Use maps to explain relationships"
@@ -2019,7 +3098,267 @@
           ]
         },
         {
-          "slug": "humanities-15-3-map-projections-lie",
+          "slug": "humanities-15-3-thematic-maps",
+          "title": "Reading Thematic Maps",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "geography",
+            "maps",
+            "population",
+            "data"
+          ],
+          "interest_tags": [
+            "maps",
+            "data",
+            "travel"
+          ],
+          "prerequisites": [
+            "humanities-15-2-why-people-live-where",
+            "humanities-2-3-physical-maps"
+          ],
+          "spark": {
+            "hook": "One map of California is covered in dots in some places and nearly empty in others. Another is shaded green and brown. What story is each map telling?",
+            "concept": "**Thematic maps** show one **theme** across a place: **population**, **rainfall**, **elevation**, **land use** or **languages**. Read the **title** and **key** first. **Dot maps** show where things are crowded or sparse; **choropleth maps** shade areas darker for more. **Population density** means how many people live in an area. Comparing two thematic maps reveals **relationships**: people often cluster near water, flat land and jobs.",
+            "narration": "One map of California is covered in dots in some places and nearly empty in others. Another is shaded green and brown. What story is each map telling? Thematic maps show one theme across a place: population, rainfall, elevation, land use or languages. Read the title and key first. Dot maps show where things are crowded or sparse; choropleth maps shade areas darker for more. Population density means how many people live in an area. Comparing two thematic maps reveals relationships: people often cluster near water, flat land and jobs.",
+            "parent_tip": "C3 D2.Geo.2. Grade 2 read physical maps; thematic maps add data and comparison.",
+            "cpa": {
+              "concrete": "Compare a California population map and a rainfall or elevation map side by side; list 3 patterns.",
+              "pictorial": "Make your own thematic map of your home: shade rooms by how much time you spend in each.",
+              "abstract": "Title → key → pattern → explanation."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The first thing to read on a thematic map is",
+                "choices": [
+                  "the title and key",
+                  "the smallest town",
+                  "the ocean",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Know what's shown."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Population density means",
+                "choices": [
+                  "how many people live in an area",
+                  "how tall people are",
+                  "how old a city is",
+                  "how hot it is"
+                ],
+                "answer": 0,
+                "explain": "Crowdedness."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Comparing a population map with a rainfall map can show",
+                "choices": [
+                  "whether people live near water",
+                  "the time of day",
+                  "how to spell city names",
+                  "nothing"
+                ],
+                "answer": 0,
+                "hint": "What might people need to live somewhere?",
+                "explain": "Relationships."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a pattern you found by comparing two thematic maps.",
+                "look_for": [
+                  "Names both themes",
+                  "Describes the pattern",
+                  "Explains it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A map shaded darker where more people live shows",
+                "choices": [
+                  "population",
+                  "elevation only",
+                  "roads",
+                  "time zones"
+                ],
+                "answer": 0,
+                "explain": "A choropleth of population."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some maps tell one big story. Let's read them like geographers!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a population map of California. Read the title and key first."
+            },
+            {
+              "kind": "ask",
+              "text": "Where do most people live? Where do very few live?"
+            },
+            {
+              "kind": "do",
+              "text": "Now look at an elevation or rainfall map. Put them side by side."
+            },
+            {
+              "kind": "ask",
+              "text": "What patterns do you see between the two maps? Why might people live where they do?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a thematic map of your home showing where you spend the most time."
+            }
+          ]
+        },
+        {
+          "slug": "humanities-15-4-why-people-move",
+          "title": "Why People Move",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "geography",
+            "migration",
+            "push_pull",
+            "people"
+          ],
+          "interest_tags": [
+            "people",
+            "stories",
+            "travel"
+          ],
+          "prerequisites": [
+            "humanities-15-3-thematic-maps",
+            "humanities-1-3-family-then-now"
+          ],
+          "spark": {
+            "hook": "Maybe your family, or your grandparents, came from somewhere else. What makes people leave everything behind to start over?",
+            "concept": "**Migration** means moving from one place to live in another. **Push factors** make people leave (war, drought, no jobs, unfairness). **Pull factors** draw people somewhere (jobs, safety, family, schools, freedom). Some moves are **chosen**; some are **forced**. Migrants bring **food, languages, music and ideas**, changing communities. Every family history has movement in it somewhere, if you go back far enough.",
+            "narration": "Maybe your family, or your grandparents, came from somewhere else. What makes people leave everything behind to start over? Migration means moving from one place to live in another. Push factors make people leave (war, drought, no jobs, unfairness). Pull factors draw people somewhere (jobs, safety, family, schools, freedom). Some moves are chosen; some are forced. Migrants bring food, languages, music and ideas, changing communities. Every family history has movement in it somewhere, if you go back far enough.",
+            "parent_tip": "Be sensitive with family stories. This sets up Grade 4's Gold Rush and Dust Bowl migrations.",
+            "cpa": {
+              "concrete": "Interview a family member about a move; sort their reasons into push and pull.",
+              "pictorial": "Mark your family's moves on a world map with string.",
+              "abstract": "Push (leave) + pull (come) = migration."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A push factor makes people",
+                "choices": [
+                  "want to leave a place",
+                  "want to come to a place",
+                  "stay forever",
+                  "build roads"
+                ],
+                "answer": 0,
+                "explain": "Pushes you away."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a pull factor?",
+                "choices": [
+                  "war",
+                  "drought",
+                  "good jobs",
+                  "no schools"
+                ],
+                "answer": 2,
+                "hint": "Would it make you want to go there?",
+                "explain": "Draws people in."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Migrants often change their new communities by bringing",
+                "choices": [
+                  "food, languages and traditions",
+                  "nothing",
+                  "only luggage",
+                  "bad weather"
+                ],
+                "answer": 0,
+                "explain": "Cultural exchange."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell a migration story (your family's or one you know) using push and pull.",
+                "look_for": [
+                  "Names push factors",
+                  "Names pull factors",
+                  "What they brought"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Moving from one place to live in another is",
+                "choices": [
+                  "migration",
+                  "vacation",
+                  "commuting",
+                  "tourism"
+                ],
+                "answer": 0,
+                "explain": "Changing homes."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "People have always moved. Let's find out why!"
+            },
+            {
+              "kind": "do",
+              "text": "Ask a grown-up in your family about a time they or their family moved to a new place."
+            },
+            {
+              "kind": "ask",
+              "text": "What made them leave? What drew them to the new place?"
+            },
+            {
+              "kind": "do",
+              "text": "Sort their reasons into push factors and pull factors."
+            },
+            {
+              "kind": "ask",
+              "text": "What did they bring with them, like food, language or traditions?"
+            },
+            {
+              "kind": "do",
+              "text": "Mark the move on a map with string. How far was it?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-15-5-map-projections-lie",
           "title": "Map Projections Lie (A Little)",
           "difficulty": 4,
           "is_core": false,
@@ -2032,7 +3371,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-15-2-why-people-live-where"
+            "humanities-15-4-why-people-move"
           ],
           "spark": {
             "hook": "On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!",
@@ -2179,6 +3518,10 @@
       "big_idea": "The place where you live has layers of history, from the first people who lived on the land to the town and nation you belong to today.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "3.3.3 Trace why people came to the local region and how they changed it"
+        },
         {
           "framework": "CA HSS",
           "ref": "3.2 Describe the American Indian nations in the local region long ago and in the recent past"
@@ -2476,7 +3819,137 @@
           ]
         },
         {
-          "slug": "humanities-16-3-symbols-landmarks",
+          "slug": "humanities-16-3-immigrant-community-stories",
+          "title": "Newcomers Who Built Our Community",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "local_history",
+            "immigration",
+            "community",
+            "diversity"
+          ],
+          "interest_tags": [
+            "people",
+            "food",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-16-2-marsh-to-town",
+            "humanities-15-4-why-people-move"
+          ],
+          "spark": {
+            "hook": "Walk down a Bay Area street and you might pass a taqueria, a dim sum shop and a Filipino bakery. Whose stories are hiding in those signs?",
+            "concept": "The Bay Area has been shaped by **waves of newcomers**: Spanish and Mexican settlers, Chinese workers in the Gold Rush and railroad era, Italian fishermen, Japanese farmers, Filipino, Vietnamese, Indian and many more communities. Each brought **skills, foods, faiths and festivals**. Many faced **unfair treatment** (like the Chinese Exclusion Act or Japanese American incarceration) and worked to change it. Local **museums, street names and businesses** are clues to these histories.",
+            "narration": "Walk down a Bay Area street and you might pass a taqueria, a dim sum shop and a Filipino bakery. Whose stories are hiding in those signs? The Bay Area has been shaped by waves of newcomers: Spanish and Mexican settlers, Chinese workers in the Gold Rush and railroad era, Italian fishermen, Japanese farmers, Filipino, Vietnamese, Indian and many more communities. Each brought skills, foods, faiths and festivals. Many faced unfair treatment (like the Chinese Exclusion Act or Japanese American incarceration) and worked to change it. Local museums, street names and businesses are clues to these histories.",
+            "parent_tip": "CA HSS 3.3.3. Grade 4 goes deeper into the Chinese Exclusion Act and wartime incarceration; keep it introductory here.",
+            "cpa": {
+              "concrete": "Walk or virtually tour a local street; list businesses that show different cultures.",
+              "pictorial": "Make a timeline of 4 groups who came to your area and when.",
+              "abstract": "Clues: names, foods, buildings, festivals."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Clues to a community's immigrant history include",
+                "choices": [
+                  "street names, foods, businesses and festivals",
+                  "only the weather",
+                  "the number of cars",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "History hides in plain sight."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Newcomers to a community often bring",
+                "choices": [
+                  "skills, foods, faiths and festivals",
+                  "nothing useful",
+                  "only problems",
+                  "snow"
+                ],
+                "answer": 0,
+                "hint": "What do you enjoy that came from another culture?",
+                "explain": "Contributions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Chinese Exclusion Act was",
+                "choices": [
+                  "an unfair law that banned Chinese immigration",
+                  "a festival",
+                  "a railroad",
+                  "a school"
+                ],
+                "answer": 0,
+                "explain": "Later repealed."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe how one immigrant group shaped your community.",
+                "look_for": [
+                  "Names the group",
+                  "A contribution",
+                  "A challenge they faced"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Communities with people from many cultures are called",
+                "choices": [
+                  "diverse",
+                  "identical",
+                  "empty",
+                  "ancient"
+                ],
+                "answer": 0,
+                "explain": "Many backgrounds."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Our community was built by people from all over the world. Let's find their clues!"
+            },
+            {
+              "kind": "do",
+              "text": "Walk down a local street (or look online) and list shops, restaurants or places of worship from different cultures."
+            },
+            {
+              "kind": "ask",
+              "text": "Which cultures did you find? Where in the world are they from?"
+            },
+            {
+              "kind": "do",
+              "text": "Pick one group and find out when they came to the Bay Area and why."
+            },
+            {
+              "kind": "ask",
+              "text": "Did they face any unfair treatment? How did people work to change it?"
+            },
+            {
+              "kind": "ask",
+              "text": "What would our community be missing without them?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-16-4-symbols-landmarks",
           "title": "Symbols, Landmarks & Founding Words",
           "difficulty": 2,
           "is_core": true,
@@ -2675,10 +4148,18 @@
     {
       "slug": "humanities-17-civics-economics",
       "title": "Community, Government & Money",
-      "summary": "How a Town Makes a Decision. Our Local Economy: Goods, Services & Jobs. Citizens Who Changed Unfair Rules.",
+      "summary": "How a Town Makes a Decision. Our Local Economy: Goods, Services & Jobs. Taxes Pay for Things We Share. Citizens Who Changed Unfair Rules. How Elections Work.",
       "big_idea": "Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.",
       "quarter": 4,
       "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.12.3-5 Rules and laws, voting and elections"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.12.3-5 Public goods and taxes"
+        },
         {
           "framework": "CA HSS",
           "ref": "3.4 Citizenship and government"
@@ -2982,7 +4463,137 @@
           ]
         },
         {
-          "slug": "humanities-17-3-citizens-change-rules",
+          "slug": "humanities-17-3-taxes-public-goods",
+          "title": "Taxes Pay for Things We Share",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "economics",
+            "taxes",
+            "public_goods",
+            "government"
+          ],
+          "interest_tags": [
+            "money",
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-17-2-local-economy",
+            "humanities-17-1-town-decision",
+            "humanities-8-2-scarcity-opportunity-cost"
+          ],
+          "spark": {
+            "hook": "Who pays for the playground, the library and the fire truck? Nobody hands over money at the door. So where does it come from?",
+            "concept": "**Public goods and services** are things everyone can use: roads, parks, libraries, schools, police and fire departments. Governments pay for them with **taxes**: money people and businesses pay, like **sales tax** on purchases and **property tax** on homes. Citizens and their representatives **decide** how tax money is spent through **budgets**, and there are always **trade-offs**: more for parks may mean less for roads.",
+            "narration": "Who pays for the playground, the library and the fire truck? Nobody hands over money at the door. So where does it come from? Public goods and services are things everyone can use: roads, parks, libraries, schools, police and fire departments. Governments pay for them with taxes: money people and businesses pay, like sales tax on purchases and property tax on homes. Citizens and their representatives decide how tax money is spent through budgets, and there are always trade-offs: more for parks may mean less for roads.",
+            "parent_tip": "CA HSS 3.5 enriched; C3 D2.Eco. Pairs with the town-decision lesson.",
+            "cpa": {
+              "concrete": "Look at a receipt and find the sales tax line; calculate what fraction of the total it is.",
+              "pictorial": "Run a pretend town budget: 100 counters to split among parks, roads, library, police and schools.",
+              "abstract": "Taxes → budget → public services."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Public goods are",
+                "choices": [
+                  "things everyone can use, like parks and roads",
+                  "things only one person owns",
+                  "always free to make",
+                  "sold in shops"
+                ],
+                "answer": 0,
+                "explain": "Shared."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Governments pay for public services mainly with",
+                "choices": [
+                  "taxes",
+                  "lemonade stands",
+                  "lottery wins",
+                  "gifts from kings"
+                ],
+                "answer": 0,
+                "explain": "Taxes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If a town spends more on a new park, it might have to",
+                "choices": [
+                  "spend less on something else",
+                  "spend more on everything",
+                  "close all roads",
+                  "stop collecting taxes"
+                ],
+                "answer": 0,
+                "hint": "What happens when money is limited?",
+                "explain": "Trade-off."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how your town's library is paid for.",
+                "look_for": [
+                  "Taxes",
+                  "Government budget",
+                  "Citizens decide"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A tax added when you buy something is",
+                "choices": [
+                  "sales tax",
+                  "property tax",
+                  "a tip",
+                  "a discount"
+                ],
+                "answer": 0,
+                "explain": "On purchases."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Who pays for the park? Let's follow the money!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a shopping receipt. Find the line that says tax. How much was it?"
+            },
+            {
+              "kind": "ask",
+              "text": "Where do you think that tax money goes?"
+            },
+            {
+              "kind": "do",
+              "text": "Pretend you run a town with 100 counters of money. Split it among parks, roads, the library, police and schools."
+            },
+            {
+              "kind": "ask",
+              "text": "What did you have to give up? Did everyone in your family agree with your budget?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it important that citizens get a say in how taxes are spent?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-17-4-citizens-change-rules",
           "title": "Citizens Who Changed Unfair Rules",
           "difficulty": 3,
           "is_core": true,
@@ -3112,6 +4723,142 @@
             {
               "kind": "ask",
               "text": "Which peaceful tools could you use: a letter, a petition, a speech or a vote?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-17-5-elections-voting",
+          "title": "How Elections Work",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "voting",
+            "elections",
+            "fairness"
+          ],
+          "interest_tags": [
+            "games",
+            "people",
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-17-4-citizens-change-rules",
+            "humanities-6-1-direct-democracy-republic"
+          ],
+          "spark": {
+            "hook": "Three friends want pizza, one wants tacos, and two want sushi. Pizza wins with 3 votes. But 3 out of 6 people DIDN'T want pizza. Was the vote fair?",
+            "concept": "In an **election**, citizens **vote** to choose leaders or decide questions. Fair elections need a **secret ballot** (no one sees how you voted), **one person, one vote**, honest **counting**, and **rules** everyone knows in advance. A **majority** is more than half; a **plurality** is the most votes even if under half. Candidates share their ideas in **campaigns**, and voters research them. In the US, citizens can vote at **18**. Different voting rules can lead to different winners, so rules matter.",
+            "narration": "Three friends want pizza, one wants tacos, and two want sushi. Pizza wins with 3 votes. But 3 out of 6 people DIDN'T want pizza. Was the vote fair? In an election, citizens vote to choose leaders or decide questions. Fair elections need a secret ballot (no one sees how you voted), one person, one vote, honest counting, and rules everyone knows in advance. A majority is more than half; a plurality is the most votes even if under half. Candidates share their ideas in campaigns, and voters research them. In the US, citizens can vote at 18. Different voting rules can lead to different winners, so rules matter.",
+            "parent_tip": "C3 D2.Civ. Grade 2 covered direct democracy vs republic; this is the mechanics of fair elections.",
+            "cpa": {
+              "concrete": "Hold a family secret-ballot vote on dinner with a ballot box; count publicly.",
+              "pictorial": "Re-run the same vote with a runoff between the top two; did the winner change?",
+              "abstract": "Majority = more than half."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A secret ballot means",
+                "choices": [
+                  "no one else can see how you voted",
+                  "you don't vote",
+                  "you vote out loud",
+                  "only leaders vote"
+                ],
+                "answer": 0,
+                "explain": "Privacy prevents pressure."
+              },
+              {
+                "kind": "number",
+                "prompt": "6 people vote. How many votes are needed for a majority?",
+                "answer": 4,
+                "explain": "More than half of 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Pizza gets 3 of 7 votes, tacos 2, sushi 2. Pizza has",
+                "choices": [
+                  "a plurality",
+                  "a majority",
+                  "no votes",
+                  "all votes"
+                ],
+                "answer": 0,
+                "hint": "Is 3 more than half of 7?",
+                "explain": "Most votes but not more than half."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In the US, citizens can vote in national elections at age",
+                "choices": [
+                  "12",
+                  "16",
+                  "18",
+                  "25"
+                ],
+                "answer": 2,
+                "explain": "Since 1971."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain two things that make an election fair.",
+                "look_for": [
+                  "Secret ballot or one person one vote",
+                  "Honest counting or clear rules",
+                  "Why each matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "More than half of the votes is called a",
+                "choices": [
+                  "majority",
+                  "plurality",
+                  "ballot",
+                  "campaign"
+                ],
+                "answer": 0,
+                "explain": "Over 50%."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's run a real election at home!"
+            },
+            {
+              "kind": "do",
+              "text": "Make paper ballots with 3 dinner choices. Everyone votes secretly and puts the ballot in a box."
+            },
+            {
+              "kind": "do",
+              "text": "Count the votes out loud with a witness. Who won? Did they get more than half?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why is a secret ballot important?"
+            },
+            {
+              "kind": "do",
+              "text": "Run a second round with only the top two choices. Did the winner change?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do the rules of an election need to be decided BEFORE voting?"
             }
           ]
         }

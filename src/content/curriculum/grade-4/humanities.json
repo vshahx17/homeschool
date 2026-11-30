@@ -4647,7 +4647,7 @@
           ],
           "prerequisites": [
             "humanities-2-4-latitude-longitude",
-            "humanities-15-3-map-projections-lie"
+            "humanities-15-5-map-projections-lie"
           ],
           "spark": {
             "hook": "When it's 8 in the morning in San Francisco, it's already 4 in the afternoon in London. How can it be two different times at the same moment?",

@@ -973,6 +973,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Reading the Past Like a Historian (`humanities-11-historian-skills`)
 
+- **C3**: D2.His.14.3-5 Explain probable causes and effects of events
 - **C3**: D2.His.9.3-5 Summarise primary and secondary sources
 - **C3**: D2.His.10.3-5 Compare information from sources
 - **CA HSS**: Historical and Social Sciences Analysis Skills 3–5
@@ -981,6 +982,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Ancient Greece (`humanities-12-ancient-greece`)
 
+- **CA HSS**: 6.4.8 (enriched) Alexander the Great and the spread of Greek culture
 - **CA HSS**: 6.4 (enriched) Ancient Greece
 - **C3**: D2.Civ.2.3-5 Origins of civic ideas
 - **IB PYP**: How We Organise Ourselves
@@ -988,6 +990,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Ancient Rome (`humanities-13-ancient-rome`)
 
+- **CA HSS**: 7.1.3 (enriched) Byzantine Empire; archaeology of daily life
 - **CA HSS**: 6.7 (enriched) Ancient Rome
 - **C3**: D2.Civ.3.3-5 Purposes of rules and laws
 - **IB PYP**: How We Organise Ourselves
@@ -995,6 +998,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · The Medieval World (`humanities-14-medieval-world`)
 
+- **CA HSS**: 7.4, 7.5, 7.7 (enriched) West African empires, feudal Japan and the Maya
 - **CA HSS**: 7.1–7.6 (enriched) Medieval civilisations
 - **C3**: D2.His.1.3-5 Context of events
 - **IB PYP**: Where We Are in Place and Time
@@ -1002,6 +1006,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Maps, Regions & Climate Zones (`humanities-15-regions`)
 
+- **C3**: D2.Geo.7.3-5 Explain how migration and cultural characteristics spread
 - **C3**: D2.Geo.2.3-5 Use maps to explain relationships
 - **C3**: D2.Geo.4.3-5 Environmental characteristics and culture
 - **CA HSS**: 3.1 Physical and human geography
@@ -1009,6 +1014,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Our Community Over Time (`humanities-16-community-over-time`)
 
+- **CA HSS**: 3.3.3 Trace why people came to the local region and how they changed it
 - **CA HSS**: 3.2 Describe the American Indian nations in the local region long ago and in the recent past
 - **CA HSS**: 3.3 Draw sequence maps and timelines of local history
 - **CA HSS**: 3.4.3 Know the histories of important local and national landmarks, symbols and essential documents
@@ -1018,6 +1024,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Community, Government & Money (`humanities-17-civics-economics`)
 
+- **C3**: D2.Civ.12.3-5 Rules and laws, voting and elections
+- **C3**: D2.Eco.12.3-5 Public goods and taxes
 - **CA HSS**: 3.4 Citizenship and government
 - **CA HSS**: 3.5 Local economy
 - **C3**: D2.Eco.1.3-5 Choices and opportunity cost

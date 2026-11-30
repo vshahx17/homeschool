@@ -2,7 +2,7 @@ t: Ancient Greece
 id: ancient-greece
 qtr: 1
 idea: Small Greek city-states, shaped by mountains and sea, invented ideas still used today — democracy, theatre, philosophy and the Olympics.
-std: ['CA HSS: 6.4 (enriched) Ancient Greece', 'C3: D2.Civ.2.3-5 Origins of civic ideas', 'IB PYP: How We Organise Ourselves', 'Cambridge Primary: Global Perspectives Stage 4 Values']
+std: ['CA HSS: 6.4.8 (enriched) Alexander the Great and the spread of Greek culture', 'CA HSS: 6.4 (enriched) Ancient Greece', 'C3: D2.Civ.2.3-5 Origins of civic ideas', 'IB PYP: How We Organise Ourselves', 'Cambridge Primary: Global Perspectives Stage 4 Values']
 p:
 - t: Geography Makes City-States
   d: 2
@@ -10,7 +10,7 @@ p:
   int: [travel, maps]
   hook: Greece has so many mountains that walking to the next town could take days, but the sea is everywhere. How would that shape a country?
   idea: Mountains divided Greece into independent **city-states** (polis) like Athens and Sparta, each with its own government and army. The sea made Greeks **traders, sailors and colonists** around the Mediterranean.
-  k: ["Greece is full of mountains and surrounded by sea. Let's see how that shaped its history!", "do: Look at a map of Greece. Trace the mountains and the coastline with your finger.", "ask: If mountains separate every valley, would it be easy for one king to rule them all?", "Instead, each valley had its own city-state, with its own rules and army!", "ask: With the sea all around, what jobs might many Greeks have had?", "do: Draw a mountain map with three city-states in different valleys, and boats on the sea."]
+  k: [Greece is full of mountains and surrounded by sea. Let's see how that shaped its history!, 'do: Look at a map of Greece. Trace the mountains and the coastline with your finger.', 'ask: If mountains separate every valley, would it be easy for one king to rule them all?', 'Instead, each valley had its own city-state, with its own rules and army!', 'ask: With the sea all around, what jobs might many Greeks have had?', 'do: Draw a mountain map with three city-states in different valleys, and boats on the sea.']
   tip: Use a relief map or Google Earth tilted view to see how mountains split the land.
   q: ['? Mountains in Greece led to | one big empire | *many independent city-states | no farming | flat cities :: Geography divided them.', '? Greeks became great sailors because | *the sea surrounded them | they had no mountains | Rome told them | they disliked land :: Coasts everywhere.', '@ How might living on an island change your daily life? | Trade by sea | Fishing | Isolation or independence']
   r: ['? A polis is a | *Greek city-state | temple | ship | god :: Independent city.']
@@ -20,22 +20,50 @@ p:
   tags: [greece, government, compare_contrast]
   hook: Two neighbours, two completely different ways of life. One trained philosophers; the other trained warriors from age seven.
   idea: '**Athens** valued learning, arts and trade, and invented **direct democracy** (citizens voted on laws, though women, slaves and foreigners couldn''t). **Sparta** was an **oligarchy** focused on military strength and discipline.'
-  k: ["Two Greek city-states, two very different ways of life!", "Athens loved learning, art and trade, and let citizens vote. Sparta trained everyone to be tough soldiers.", "ask: Which city would you rather grow up in? Why?", "do: Make a chart: Athens and Sparta. Compare school, government, and what each city valued.", "ask: In Athens, women and enslaved people couldn't vote. Was Athens fair to everyone?"]
+  k: ['Two Greek city-states, two very different ways of life!', 'Athens loved learning, art and trade, and let citizens vote. Sparta trained everyone to be tough soldiers.', 'ask: Which city would you rather grow up in? Why?', 'do: Make a chart: Athens and Sparta. Compare school, government, and what each city valued.', 'ask: In Athens, women and enslaved people couldn''t vote. Was Athens fair to everyone?']
   tip: A two-column chart (school, women, government, army) makes a great debate starter.
   q: ['? In Athenian democracy, who could vote? | everyone | *adult male citizens | only the king | women only :: Limited democracy.', '? Spartan boys began military training at about age | 2 | *7 | 15 | 30 :: The agoge.', '@ Would you rather live in Athens or Sparta? Give two reasons. | Clear choice | Two reasons | Uses facts']
   r: ['? Sparta''s government was mainly | democracy | *oligarchy | anarchy | empire :: Rule by a few.']
   id: athens-sparta
+- t: Olympics, Theatre & Everyday Greece
+  id: greek-olympics-theatre
+  d: 3
+  m: 12
+  tags: [ancient_greece, culture, olympics, theatre, daily_life]
+  int: [sports, drama, history]
+  hook: The first Olympic Games were held in 776 BCE. Wars stopped so athletes could travel safely. What sport would you have competed in?
+  idea: 'Greek culture lives on in daily life. The **Olympic Games** honoured the god Zeus at Olympia every **four years**; city-states paused fighting during the **Olympic truce**. Events included running, wrestling, chariot racing and the **pentathlon**. Greeks invented **theatre**: huge open-air **amphitheatres** with amazing **acoustics**, actors in **masks**, **comedies** and **tragedies**. Daily life differed: boys from wealthy families went to school, girls mostly learned at home, and many people were **enslaved**. Historians use pottery paintings as evidence of daily life.'
+  cpa: [Hold a family 'pentathlon' of 5 mini events and give olive-leaf crowns., 'Make a theatre mask from a paper plate: one comedy face, one tragedy face.', Pottery pictures = primary source evidence.]
+  k: [Let's travel to an ancient Greek festival!, 'do: Hold a mini pentathlon at home: a running race, a long jump, a throw, a balancing contest and a wrestling-free tug of war!', 'ask: The Greeks stopped wars for the Games. Why might that matter?', 'do: Make a comedy mask and a tragedy mask from paper plates. Act out one line with each.', 'ask: How do we know what Greek daily life was like? Look at a picture of Greek pottery. What do you see?', 'ask: Was daily life the same for everyone in Greece? Who had fewer choices?']
+  tip: Look at museum pottery images together; ask what the painting can and can't tell us.
+  pre: [athens-sparta]
+  q: ['? The ancient Olympics were held every | *four years | year | ten years | month :: Like today.', '? The Olympic truce meant | *city-states paused fighting so athletes could travel | only Athens could compete | women ran the Games | no prizes were given :: Peace for the Games.', '? Greek actors wore masks to | *show the character''s feelings to a big audience | stay warm | hide from the king | look scary only :: Visible from far away. ;; Could people in the back row see faces?', '? Historians learn about Greek daily life from | *paintings on pottery and writings | photographs | videos | text messages :: Primary sources.', '@ Compare one thing about the ancient Olympics with today''s Olympics. | One similarity | One difference | Evidence']
+  r: ['? Greek plays were either comedies or | *tragedies | cartoons | operas | news :: Sad, serious plays.']
 - t: Gifts of the Greeks
   d: 3
   tags: [greece, legacy, ideas]
   int: [sports, performing]
   hook: Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention.
   idea: 'Greek **legacies**: democracy, the Olympic Games, theatre (comedy and tragedy), philosophy (Socrates asked questions to find truth), geometry (Euclid), medicine (Hippocrates) and columns in architecture.'
-  k: ["Ancient Greeks gave us things we still use every day!", "ask: Have you heard of the Olympic Games? Where did they begin?", "do: Hunt for Greek gifts: look for columns on buildings, a geometry shape, or a theatre near you.", "Greeks gave us democracy, the Olympics, theatre, geometry, medicine ideas and philosophy.", "ask: Which Greek gift do you think matters most today? Why?"]
+  k: [Ancient Greeks gave us things we still use every day!, 'ask: Have you heard of the Olympic Games? Where did they begin?', 'do: Hunt for Greek gifts: look for columns on buildings, a geometry shape, or a theatre near you.', 'Greeks gave us democracy, the Olympics, theatre, geometry, medicine ideas and philosophy.', 'ask: Which Greek gift do you think matters most today? Why?']
   tip: Spot Greek columns on buildings in town. Doric, Ionic, Corinthian — make it a game.
   q: ['? The Socratic method is | memorising | *asking questions to test ideas | voting | building temples :: Questions lead to truth.', '? Which is a Greek legacy? | gunpowder | *the Olympic Games | paper money | the compass :: Olympia, 776 BCE.', '@ Ask me three Socratic questions about ''What makes a good friend?'' | Three questions | Each digs deeper | Open-ended']
   r: ['? Hippocrates is known as the father of | geometry | *medicine | theatre | democracy :: Doctors'' Hippocratic Oath.']
   id: gifts-greeks
+- t: Alexander & the Library of Alexandria
+  id: alexander-hellenistic
+  d: 3
+  m: 12
+  tags: [ancient_greece, empire, knowledge, cultural_exchange]
+  int: [adventure, books, maps]
+  hook: By age 30, Alexander had built an empire from Greece to India. But his greatest legacy might be a library. Why?
+  idea: '**Alexander the Great** of Macedonia, taught by the philosopher **Aristotle**, conquered a huge empire by **323 BCE**. Greek language and ideas **mixed** with Egyptian, Persian and Indian cultures, creating the **Hellenistic** world. In **Alexandria**, Egypt, rulers built a giant **library** that tried to collect every book in the world. Scholars there measured Earth''s size (**Eratosthenes**) and studied geometry (**Euclid**). Conquest spread ideas, but it also brought war and suffering to the conquered.'
+  cpa: [Trace Alexander's route on a map from Macedonia to India and measure it with string., 'Make a ''mixing cultures'' chart: Greek idea + local idea → new idea.', Conquest → cultures mix → knowledge spreads (and costs).]
+  k: [Let's follow a young king who changed three continents!, 'do: Trace Alexander''s route on a map: Greece, Egypt, Persia, all the way to India.', 'ask: What happens when people from very different places live together? What could they learn from each other?', The Library of Alexandria tried to collect every book in the world!, 'ask: A scientist there figured out how big Earth is, using shadows. Why would a library help scientists?', 'ask: Was Alexander a hero? Who might disagree?']
+  tip: Connects to the Grade 4 maths of angles and the science of shadows (Eratosthenes). Discuss multiple perspectives on conquest.
+  pre: [gifts-greeks]
+  q: ['? Alexander the Great''s teacher was | *Aristotle | Zeus | Julius Caesar | Confucius :: A famous philosopher.', '? The Library of Alexandria tried to | *collect every book in the world | sell books | ban books | only store maps :: A huge collection.', '? ''Hellenistic'' describes | *Greek culture mixing with other cultures | a type of food | a Roman law | a desert :: Hellas = Greece. ;; What happened when cultures met?', '@ Explain one good and one harmful result of Alexander''s conquests. | Spread of ideas or knowledge | War or suffering | Balanced view']
+  r: ['? Alexandria, home of the great library, is in | *Egypt | Italy | India | Spain :: Founded by Alexander.']
 o:
 - t: The Agora Debate
   set: Set up the room as the Athenian assembly (the agora). Prepare a question card — 'Should Athens build a bigger navy or new temples?'

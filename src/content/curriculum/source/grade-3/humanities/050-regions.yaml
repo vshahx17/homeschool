@@ -2,7 +2,7 @@ t: Maps, Regions & Climate Zones
 id: regions
 qtr: 3
 idea: Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.
-std: ['C3: D2.Geo.2.3-5 Use maps to explain relationships', 'C3: D2.Geo.4.3-5 Environmental characteristics and culture', 'CA HSS: 3.1 Physical and human geography', 'Cambridge Primary: Geography Stage 4']
+std: ['C3: D2.Geo.7.3-5 Explain how migration and cultural characteristics spread', 'C3: D2.Geo.2.3-5 Use maps to explain relationships', 'C3: D2.Geo.4.3-5 Environmental characteristics and culture', 'CA HSS: 3.1 Physical and human geography', 'Cambridge Primary: Geography Stage 4']
 p:
 - t: How Climate Shapes How People Live
   id: climate-shapes-living
@@ -24,18 +24,46 @@ p:
   int: [maps]
   hook: A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern?
   idea: People settle near **water**, **flat fertile land**, **mild climates**, **resources** and **trade routes**. Population density maps show crowded cities and empty regions. Technology (irrigation, AC) changes where people can live.
-  k: ["People choose where to live for good reasons. Let's find them!", "do: Look at a population map of the US or the world at night. Where are the bright, crowded places?", "ask: What do many big cities have nearby? Look for rivers, coasts and flat land.", "People settle near water, good farmland, mild weather, resources and trade routes.", "ask: How has technology, like air conditioning or irrigation, changed where people can live?"]
+  k: [People choose where to live for good reasons. Let's find them!, 'do: Look at a population map of the US or the world at night. Where are the bright, crowded places?', 'ask: What do many big cities have nearby? Look for rivers, coasts and flat land.', 'People settle near water, good farmland, mild weather, resources and trade routes.', 'ask: How has technology, like air conditioning or irrigation, changed where people can live?']
   tip: Look at a night-lights map of Earth together and explain the bright and dark spots.
   q: ['? Most big cities grew near | *coasts and rivers | deserts | ice caps | mountain tops :: Water and trade.', '? Population density means | *how many people live in an area | how tall people are | the number of cities | land size :: People per area.', '@ Why do so many people live in the Bay Area? | Mild climate | Jobs and trade | Coast and bay']
   r: ['? A desert usually has | high density | *low population density | many rivers | snow :: Few people.']
   id: why-people-live-where
+- t: Reading Thematic Maps
+  id: thematic-maps
+  d: 3
+  m: 12
+  tags: [geography, maps, population, data]
+  int: [maps, data, travel]
+  hook: One map of California is covered in dots in some places and nearly empty in others. Another is shaded green and brown. What story is each map telling?
+  idea: '**Thematic maps** show one **theme** across a place: **population**, **rainfall**, **elevation**, **land use** or **languages**. Read the **title** and **key** first. **Dot maps** show where things are crowded or sparse; **choropleth maps** shade areas darker for more. **Population density** means how many people live in an area. Comparing two thematic maps reveals **relationships**: people often cluster near water, flat land and jobs.'
+  cpa: [Compare a California population map and a rainfall or elevation map side by side; list 3 patterns., 'Make your own thematic map of your home: shade rooms by how much time you spend in each.', Title → key → pattern → explanation.]
+  k: [Some maps tell one big story. Let's read them like geographers!, 'do: Look at a population map of California. Read the title and key first.', 'ask: Where do most people live? Where do very few live?', 'do: Now look at an elevation or rainfall map. Put them side by side.', 'ask: What patterns do you see between the two maps? Why might people live where they do?', 'do: Make a thematic map of your home showing where you spend the most time.']
+  tip: C3 D2.Geo.2. Grade 2 read physical maps; thematic maps add data and comparison.
+  pre: [why-people-live-where, 'humanities:physical-maps']
+  q: ['? The first thing to read on a thematic map is | *the title and key | the smallest town | the ocean | nothing :: Know what''s shown.', '? Population density means | *how many people live in an area | how tall people are | how old a city is | how hot it is :: Crowdedness.', '? Comparing a population map with a rainfall map can show | *whether people live near water | the time of day | how to spell city names | nothing :: Relationships. ;; What might people need to live somewhere?', '@ Describe a pattern you found by comparing two thematic maps. | Names both themes | Describes the pattern | Explains it']
+  r: ['? A map shaded darker where more people live shows | *population | elevation only | roads | time zones :: A choropleth of population.']
+- t: Why People Move
+  id: why-people-move
+  d: 3
+  m: 12
+  tags: [geography, migration, push_pull, people]
+  int: [people, stories, travel]
+  hook: Maybe your family, or your grandparents, came from somewhere else. What makes people leave everything behind to start over?
+  idea: '**Migration** means moving from one place to live in another. **Push factors** make people leave (war, drought, no jobs, unfairness). **Pull factors** draw people somewhere (jobs, safety, family, schools, freedom). Some moves are **chosen**; some are **forced**. Migrants bring **food, languages, music and ideas**, changing communities. Every family history has movement in it somewhere, if you go back far enough.'
+  cpa: [Interview a family member about a move; sort their reasons into push and pull., Mark your family's moves on a world map with string., Push (leave) + pull (come) = migration.]
+  k: [People have always moved. Let's find out why!, 'do: Ask a grown-up in your family about a time they or their family moved to a new place.', 'ask: What made them leave? What drew them to the new place?', 'do: Sort their reasons into push factors and pull factors.', 'ask: What did they bring with them, like food, language or traditions?', 'do: Mark the move on a map with string. How far was it?']
+  tip: Be sensitive with family stories. This sets up Grade 4's Gold Rush and Dust Bowl migrations.
+  pre: [thematic-maps, 'humanities:family-then-now']
+  q: ['? A push factor makes people | *want to leave a place | want to come to a place | stay forever | build roads :: Pushes you away.', '? Which is a pull factor? | war | drought | *good jobs | no schools :: Draws people in. ;; Would it make you want to go there?', '? Migrants often change their new communities by bringing | *food, languages and traditions | nothing | only luggage | bad weather :: Cultural exchange.', '@ Tell a migration story (your family''s or one you know) using push and pull. | Names push factors | Names pull factors | What they brought']
+  r: ['? Moving from one place to live in another is | *migration | vacation | commuting | tourism :: Changing homes.']
 - t: Map Projections Lie (A Little)
   d: 4
   x: 1
   tags: [geography, maps, projections]
   hook: On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!
   idea: Flattening a round Earth always **distorts** something. The **Mercator** projection keeps directions for sailors but stretches land near the poles. Equal-area maps keep sizes but warp shapes. Globes are most accurate.
-  k: ["Flattening a round Earth onto paper is impossible to do perfectly!", "do: Draw a face on an orange peel. Peel it and try to lay it flat.", "ask: What happened to the face? Did it stretch or tear?", "Every flat map stretches something. Some maps make Greenland look as big as Africa!", "ask: Africa is actually about 14 times bigger than Greenland. Why is a globe more accurate?"]
+  k: [Flattening a round Earth onto paper is impossible to do perfectly!, 'do: Draw a face on an orange peel. Peel it and try to lay it flat.', 'ask: What happened to the face? Did it stretch or tear?', Every flat map stretches something. Some maps make Greenland look as big as Africa!, 'ask: Africa is actually about 14 times bigger than Greenland. Why is a globe more accurate?']
   tip: Try peeling an orange and flattening the peel. It tears — that's the projection problem.
   q: ['? On a Mercator map, Greenland looks | *much bigger than it is | smaller than it is | correct | invisible :: Stretched near poles.', '? Mercator maps were designed for | *navigation by sea | measuring area | weather | space :: Constant compass bearings.', '@ Why can''t a flat map be perfect? | Earth is a sphere | Flattening stretches or tears | Trade-offs']
   r: ['? The most accurate model of Earth is | *a globe | a Mercator map | a street map | a photo :: Round like Earth.']
