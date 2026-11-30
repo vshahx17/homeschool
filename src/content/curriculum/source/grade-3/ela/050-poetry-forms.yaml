@@ -10,6 +10,7 @@ p:
   int: [nature]
   hook: A whole moment captured in just 17 syllables. Japanese poets have done it for centuries.
   idea: 'A **haiku** has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: `fog-horn` = 2.'
+  k: ["A haiku is a tiny poem that paints one moment in nature!", "do: Clap the syllables in your name. Then clap \"butterfly\" and \"rain\".", "A haiku has 3 lines: 5 syllables, then 7, then 5.", "do: Look out the window. Pick one small thing you see.", "do: Write a haiku about it. Clap each line to check your count.", "ask: Does your haiku paint just one moment? What picture does it make in your mind?"]
   tip: Go outside and write a haiku together about something you can see right now.
   q: ['# How many syllables in ''butterfly''? = 3 :: but-ter-fly.', '? A haiku''s syllable pattern is | 7-5-7 | *5-7-5 | 5-5-5 | 3-5-3 :: Five, seven, five.', '@ Say a 5-syllable line about the weather. | Exactly 5 syllables | About weather | A clear image']
   r: ['# Syllables in ''elephant''? = 3 :: el-e-phant.']
@@ -19,6 +20,7 @@ p:
   tags: [poetry, limerick, rhyme_scheme]
   hook: There once was a cat from Peru... Limericks are poems built for giggles.
   idea: 'A **limerick** has 5 lines with rhyme scheme **AABBA**: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending.'
+  k: ["Limericks are silly five-line poems with a bouncy beat!", "do: Read a limerick aloud and clap the rhythm.", "ask: Which lines rhyme with each other? Label them with A and B.", "Lines 1, 2 and 5 rhyme (A). Lines 3 and 4 are short and rhyme with each other (B). That's AABBA!", "do: Write a limerick that starts: \"There once was a cat from...\""]
   tip: Laugh! Write a limerick about a family member (kindly).
   q: ['? A limerick''s rhyme scheme is | ABAB | *AABBA | AABB | ABCD :: Lines 1, 2, 5 rhyme; 3 and 4 rhyme.', '? Which word rhymes with ''Peru'' for line 2? | cat | *shoe | hat | dog :: Peru / shoe.', '@ Make up the first two lines of a limerick. | Two lines rhyme | Bouncy rhythm | Sets up a character']
   r: ['? How many lines in a limerick? | 3 | 4 | *5 | 14 :: Five lines.']
@@ -28,6 +30,7 @@ p:
   tags: [writing, punctuation, dialogue]
   hook: '"Help" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.'
   idea: 'Quotation marks go around the **exact words** spoken. Punctuation goes **inside**: `"Help!" shouted the knight.` Use a comma before a tag: `The knight said, "Run."` Start a new paragraph for each new speaker.'
+  k: ["Quotation marks are like a speech bubble around the exact words someone says!", "do: Write: Help shouted the knight. Now add quotation marks around only the words the knight said.", "ask: Where does the exclamation mark go: inside or outside the quotation marks?", "Punctuation goes inside: \"Help!\" shouted the knight.", "do: Write a short conversation between two characters. Start a new line each time the speaker changes."]
   tip: Have him write a 4-line conversation between two toys. New speaker, new line.
   q: ['? Which is correct? | "Run", said Mom. | *"Run," said Mom. | "Run" said Mom. | Run, "said Mom." :: The comma goes inside the quotes.', '? Where do quotation marks go? | Around the whole sentence | *Around the exact words spoken | Around the speaker''s name | Nowhere :: Only the spoken words.', '? When does a new paragraph start in dialogue? | Every sentence | *When the speaker changes | Never | After 5 lines :: New speaker, new paragraph.']
   r: ['? Correct: | She said "hi." | *She said, "Hi." | She said, hi. | "She said hi." :: Comma, quotes, capital.']

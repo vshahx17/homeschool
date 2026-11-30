@@ -1,0 +1,62 @@
+t: Writing Stories That Grip
+id: narrative-writing
+qtr: 2
+idea: A strong story has a character with a problem, events in a clear order, dialogue and feelings that bring it alive, and an ending that ties it up.
+std: ['CCSS: W.3.3 Write narratives using effective technique, descriptive details and clear event sequences', 'CCSS: W.3.3.A Establish a situation and introduce a narrator and/or characters', 'CCSS: W.3.3.B Use dialogue and descriptions of actions, thoughts and feelings', 'CCSS: W.3.3.C Use temporal words and phrases to signal event order', 'CCSS: W.3.3.D Provide a sense of closure', 'CCSS: W.3.5 Develop and strengthen writing by planning, revising and editing', 'Cambridge Primary English: Stage 4 Writing — narrative', 'Singapore EL Syllabus: Primary 3 Writing — recounts and narratives']
+sum: Plan a story on a mountain map, bring it to life with dialogue, actions and feelings, move it along with time words, and land a satisfying ending.
+p:
+- t: Planning a Story Around a Problem
+  id: planning-story-problem
+  d: 3
+  m: 15
+  tags: [writing, narrative, planning, story_structure]
+  int: [adventure, animals]
+  hook: A story where nothing goes wrong is boring. "Max ate breakfast. Then he played. Then he slept." Yawn! What's missing?
+  idea: 'Every gripping story needs a **character** who **wants** something and a **problem** that gets in the way. Before writing, **plan** on a story mountain: **Beginning** (who, where, what they want), **Problem** (what goes wrong), **Rising events** (tries that fail or make it worse, usually three), **Climax** (the big moment), **Ending** (how it''s solved and how the character changed). Choose a **narrator**: first person ("I") or third person ("she", "he", "they").'
+  cpa: ['Plan on a drawn story mountain with sticky notes for each event.', 'Fill a planner: Character | Wants | Problem | Try 1, 2, 3 | Climax | Ending.', 'Want + problem + tries + climax + change.']
+  k: ["Great stories need trouble! Let's plan one with a real problem.", "ask: Think of a character. What do they want more than anything?", "do: Now give them a problem that gets in the way. Write it at the bottom of your story mountain.", "do: Plan three tries to fix the problem. Make the first two fail!", "ask: How does it end? How has your character changed?"]
+  tip: 'Planning first stops ''and then… and then…'' stories. Builds on Grade 3 ''The Story Mountain'' reading lesson.'
+  pre: ['story-mountain']
+  q: ['? What does every gripping story need? | *A character with a problem | Lots of characters | A happy beginning :: Trouble makes a story. ;; What makes you want to keep reading?', '> Put the story parts in order. | Meet the character | The problem starts | Tries that fail | The big moment | How it ends :: Story mountain.', '? "I ran to the door." This story is told in… | *First person | Third person :: I = first person.', '? Why should early tries to fix the problem fail? | *It builds excitement | It makes it shorter | Stories must be sad :: Rising action.', '@ Tell your story plan: character, want, problem, three tries and ending. | Character with a want | A clear problem | Tries and an ending that solves it']
+  r: ['? The climax is… | *The biggest, most exciting moment | The first sentence :: Top of the mountain.']
+- t: Show, Don't Tell: Dialogue, Actions & Feelings
+  id: show-dont-tell
+  d: 3
+  m: 15
+  tags: [writing, dialogue, description, feelings, craft]
+  int: [stories, theatre]
+  hook: '"Mia was scared." Or: "Mia''s hands shook. She whispered, ''Is someone there?''" Which one makes you feel it?'
+  idea: 'Instead of **telling** the reader a feeling, **show** it. Use **actions** (`her knees wobbled`), **thoughts** (`What if it''s a bear?` she wondered), **senses** (what the character hears, sees, smells) and **dialogue** (what characters say). Punctuate dialogue correctly: quotation marks around the spoken words, a comma before the closing mark, and a **new paragraph** each time the speaker changes. Strong verbs help: `whispered`, `shouted`, `muttered` instead of `said` every time.'
+  k: ['Writers don''t just tell feelings. They show them! Let''s try.', 'do: Act out being scared without saying the word scared. What does your body do?', 'ask: What did your hands, face and voice do? Those are clues you can write!', 'do: Rewrite "Leo was happy" using an action, a thought and something Leo says.', 'Remember: quotation marks go around the spoken words, and a new speaker gets a new paragraph.', 'ask: Which sentence makes the reader feel more: yours, or "Leo was happy"?']
+  cpa: ['Act out emotions and list the body clues.', 'Turn three telling sentences into showing sentences with dialogue.', 'Action + thought + dialogue = show.']
+  tip: 'Uses ''Punctuating Dialogue'' from the poetry chapter. Keep a ''said is tired'' list of better speech verbs on the wall.'
+  pre: ['planning-story-problem', 'punctuating-dialogue']
+  q: ['? Which sentence SHOWS that Sam is nervous? | Sam was nervous. | *Sam chewed his pencil and tapped his foot. | Sam had a pencil. :: Actions reveal feelings. ;; Which one lets you picture it?', '? Which is punctuated correctly? | "Wait for me" Ana yelled. | *"Wait for me!" Ana yelled. | Wait for me! "Ana yelled." :: Marks around the spoken words.', '? When a new character starts speaking, you should… | *Start a new paragraph | Use capital letters only | Stop writing :: New speaker, new line.', '? Which verb shows the most feeling? | said | *sobbed | went :: Strong verbs show.', '@ Turn "Grandpa was angry" into two showing sentences with dialogue. | Uses an action | Uses dialogue punctuated correctly | Doesn''t use the word angry']
+  r: ['? Show, don''t tell means… | *Use actions, thoughts and dialogue to reveal feelings | Draw pictures instead of writing :: Let the reader feel it.']
+- t: Time Words & Endings That Land
+  id: time-words-endings
+  d: 3
+  m: 14
+  tags: [writing, transitions, temporal_words, closure, revising]
+  int: [adventure]
+  hook: '"And then… and then… and then…" Readers get dizzy. And a story that ends "Then I woke up, it was a dream" feels like a trick. How do real authors do it?'
+  idea: '**Time words** (temporal words) help readers follow events: `first`, `later that day`, `meanwhile`, `suddenly`, `after a while`, `finally`, `the next morning`. Use a variety instead of "and then". A strong **ending** solves the problem **because of something the character did**, shows how the character **feels or changed**, and might echo the beginning. Avoid "it was all a dream" and "the end" with no resolution. Then **revise**: read it aloud, cut boring parts, and add details where readers might be confused.'
+  k: ['Time words keep readers on track, and good endings make them smile. Let''s practise both!', 'do: Read your story draft and circle every "and then".', 'do: Replace each one with a different time word: suddenly, later, meanwhile, the next morning, finally.', 'ask: Does it sound smoother? Which time word made the biggest difference?', 'ask: Does your character solve the problem themselves? How do they feel at the end?', 'do: Rewrite your last paragraph so the ending ties back to what the character wanted at the start.']
+  cpa: ['Swap ''and then'' for time-word cards in your draft.', 'Draw a time-word ladder from first to finally.', 'Problem solved by the character + feeling + echo of the beginning.']
+  tip: 'Read the draft aloud together. Ask ''Where were you confused?'' rather than ''What''s wrong?'' Revising is W.3.5.'
+  pre: ['show-dont-tell', 'ela:revising']
+  q: ['? Which is a time word? | purple | *meanwhile | happy :: It tells when.', '> Put the time words in a sensible order. | First | Later that morning | After lunch | Finally :: Time moves forward.', '? Which ending is strongest? | "Then I woke up. It was a dream." | *"Lia fixed the kite herself and grinned as it soared above the hill." | "The end." :: The character solves it and shows feeling. ;; Who solved the problem?', '? How can you fix "and then… and then…"? | *Use different time words | Write shorter | Add more "and then" :: Vary your transitions.', '@ Read your story''s ending aloud and explain why it''s satisfying. | Problem is solved | Character solves it | Shows feeling or change']
+  r: ['? "Finally" usually comes… | *Near the end | At the start :: It signals the last event.']
+o:
+- t: The Story Contest Entry
+  id: story-contest-entry
+  m: 25
+  set: Lined paper or a document, the story mountain planner, and 25 minutes. Offer three picture prompts (a lost key, a strange door, a storm on a camping trip).
+  ask: 'Say: ''Enter the Young Authors'' Story Contest! Plan on your story mountain, then write a story of at least three paragraphs with dialogue, time words and an ending your character earns.'''
+  mat: [Story mountain planner, Paper or document, Three picture prompts]
+  tw: '''The judges want one more showing sentence. Find a telling sentence in your story and upgrade it.'''
+  r:
+  - {prompt: 'Does the story have a clear character, problem, rising events and resolution?', '0': No clear problem., '1': Problem but weak events or ending., '2': Full arc with the character solving the problem.}
+  - {prompt: 'Does it use dialogue and showing details, punctuated correctly?', '0': None., '1': Some dialogue or detail with errors., '2': Natural dialogue and showing details, mostly correct punctuation.}
+  - {prompt: 'Are events ordered with varied time words, and did the twist upgrade work?', '0': 'And then… throughout.', '1': Some variety., '2': Varied time words and a strong upgraded sentence.}
+  ext: Type it up, illustrate it and send it to a relative.

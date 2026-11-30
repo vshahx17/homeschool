@@ -5,7 +5,7 @@
   "approach": "Year 3 of the path (advanced Grade 4–5 scope). Four-level sentence analysis with phrases and clauses, reading for point of view, text structure and allusion, Greek and Latin academic vocabulary, and writing that moves from crafted narrative to the multi-paragraph argument and formal debate. Benchmarked to Common Core 4–5, Cambridge Primary English Stage 5, IB PYP language scope and gifted programs (MCT Town level, Junior Great Books).",
   "chapters": [
     {
-      "slug": "ela-21-phrases-analysis",
+      "slug": "ela-25-phrases-analysis",
       "title": "Phrases & Four-Level Analysis",
       "summary": "Prepositional Phrases. Appositives & Clauses in Action. Four-Level Sentence X-Ray.",
       "big_idea": "Sentences have layers — parts of speech, parts of the sentence, phrases and clauses. Seeing all four levels lets you build any sentence you want.",
@@ -30,7 +30,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-21-1-prepositional-phrases",
+          "slug": "ela-25-1-prepositional-phrases",
           "title": "Prepositional Phrases",
           "difficulty": 3,
           "is_core": true,
@@ -122,7 +122,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-21-2-appositives-clauses-action",
+          "slug": "ela-25-2-appositives-clauses-action",
           "title": "Appositives & Clauses in Action",
           "difficulty": 4,
           "is_core": true,
@@ -136,7 +136,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-21-1-prepositional-phrases"
+            "ela-25-1-prepositional-phrases"
           ],
           "spark": {
             "hook": "\"Marie Curie, a brilliant scientist, won two Nobel Prizes.\" The middle part renames her. It's called an appositive.",
@@ -203,7 +203,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-21-3-four-level-sentence-x",
+          "slug": "ela-25-3-four-level-sentence-x",
           "title": "Four-Level Sentence X-Ray",
           "difficulty": 4,
           "is_core": true,
@@ -216,7 +216,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-21-2-appositives-clauses-action"
+            "ela-25-2-appositives-clauses-action"
           ],
           "spark": {
             "hook": "Doctors use X-rays to see bones. Grammarians use four-level analysis to see a sentence's skeleton.",
@@ -289,7 +289,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-21-osce-sentence-surgeon-general",
+          "slug": "ela-25-osce-sentence-surgeon-general",
           "title": "The Sentence Surgeon General",
           "minutes": 10,
           "xp": 25,
@@ -339,7 +339,7 @@
       ]
     },
     {
-      "slug": "ela-22-point-of-view",
+      "slug": "ela-26-point-of-view",
       "title": "Point of View & Narration",
       "summary": "First, Second & Third Person. Unreliable & Biased Narrators. Firsthand vs. Secondhand Accounts.",
       "big_idea": "Who tells a story changes what we know and how we feel. Readers compare narrators, and writers choose them on purpose.",
@@ -364,7 +364,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-22-1-first-second-third-person",
+          "slug": "ela-26-1-first-second-third-person",
           "title": "First, Second & Third Person",
           "difficulty": 3,
           "is_core": true,
@@ -445,7 +445,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-22-2-unreliable-biased-narrators",
+          "slug": "ela-26-2-unreliable-biased-narrators",
           "title": "Unreliable & Biased Narrators",
           "difficulty": 4,
           "is_core": true,
@@ -461,7 +461,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "ela-22-1-first-second-third-person"
+            "ela-26-1-first-second-third-person"
           ],
           "spark": {
             "hook": "The wolf in \"The True Story of the Three Little Pigs\" claims he just had a cold. Do you believe him?",
@@ -528,7 +528,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-22-3-firsthand-secondhand-accounts",
+          "slug": "ela-26-3-firsthand-secondhand-accounts",
           "title": "Firsthand vs. Secondhand Accounts",
           "difficulty": 4,
           "is_core": true,
@@ -542,7 +542,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-22-2-unreliable-biased-narrators"
+            "ela-26-2-unreliable-biased-narrators"
           ],
           "spark": {
             "hook": "An astronaut's diary of the Moon landing vs. a history book's description. Which tells you how it felt? Which tells you more facts?",
@@ -611,7 +611,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-22-osce-two-witness-reporter",
+          "slug": "ela-26-osce-two-witness-reporter",
           "title": "The Two-Witness Reporter",
           "minutes": 10,
           "xp": 25,
@@ -661,7 +661,7 @@
       ]
     },
     {
-      "slug": "ela-23-academic-roots",
+      "slug": "ela-27-academic-roots",
       "title": "Academic Roots & Allusions",
       "summary": "Roots of Thinking & Speaking. Allusions to Myth. Idioms, Adages & Proverbs.",
       "big_idea": "Academic words are built from Greek and Latin parts, and many everyday expressions allude to myths and literature.",
@@ -694,7 +694,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-23-1-roots-thinking-speaking",
+          "slug": "ela-27-1-roots-thinking-speaking",
           "title": "Roots of Thinking & Speaking",
           "difficulty": 3,
           "is_core": true,
@@ -775,7 +775,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-23-2-allusions-myth",
+          "slug": "ela-27-2-allusions-myth",
           "title": "Allusions to Myth",
           "difficulty": 3,
           "is_core": true,
@@ -790,7 +790,7 @@
             "mythology"
           ],
           "prerequisites": [
-            "ela-23-1-roots-thinking-speaking"
+            "ela-27-1-roots-thinking-speaking"
           ],
           "spark": {
             "hook": "\"That homework was my Achilles' heel.\" \"Opening that box was a Pandora's box.\" What do these mean — and where do they come from?",
@@ -860,7 +860,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-23-3-idioms-adages-proverbs",
+          "slug": "ela-27-3-idioms-adages-proverbs",
           "title": "Idioms, Adages & Proverbs",
           "difficulty": 2,
           "is_core": true,
@@ -873,7 +873,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-23-2-allusions-myth"
+            "ela-27-2-allusions-myth"
           ],
           "spark": {
             "hook": "\"It's raining cats and dogs.\" Nobody has ever seen a falling poodle. So why do we say it?",
@@ -942,7 +942,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-23-osce-myth-museum-curator",
+          "slug": "ela-27-osce-myth-museum-curator",
           "title": "The Myth Museum Curator",
           "minutes": 10,
           "xp": 25,
@@ -992,7 +992,7 @@
       ]
     },
     {
-      "slug": "ela-24-narrative-craft",
+      "slug": "ela-28-narrative-craft",
       "title": "Narrative Craft",
       "summary": "Show, Don't Tell. Dialogue That Reveals Character. Pacing & Story Arcs.",
       "big_idea": "Great stories show instead of tell, use dialogue to reveal character, and control pacing so readers feel each moment.",
@@ -1017,7 +1017,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-24-1-show-don-t-tell",
+          "slug": "ela-28-1-show-don-t-tell",
           "title": "Show, Don't Tell",
           "difficulty": 3,
           "is_core": true,
@@ -1095,7 +1095,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-24-2-dialogue-that-reveals-character",
+          "slug": "ela-28-2-dialogue-that-reveals-character",
           "title": "Dialogue That Reveals Character",
           "difficulty": 3,
           "is_core": true,
@@ -1108,7 +1108,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-24-1-show-don-t-tell"
+            "ela-28-1-show-don-t-tell"
           ],
           "spark": {
             "hook": "\"Whatever,\" muttered Jake. One word, and you already know a lot about Jake.",
@@ -1175,7 +1175,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-24-3-pacing-story-arcs",
+          "slug": "ela-28-3-pacing-story-arcs",
           "title": "Pacing & Story Arcs",
           "difficulty": 4,
           "is_core": false,
@@ -1188,7 +1188,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-24-2-dialogue-that-reveals-character"
+            "ela-28-2-dialogue-that-reveals-character"
           ],
           "spark": {
             "hook": "In a great action scene, time seems to slow down. In a boring part, writers skip ahead. How do they control time?",
@@ -1257,7 +1257,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-24-osce-short-story-studio",
+          "slug": "ela-28-osce-short-story-studio",
           "title": "The Short Story Studio",
           "minutes": 10,
           "xp": 25,
@@ -1307,7 +1307,7 @@
       ]
     },
     {
-      "slug": "ela-25-text-structures",
+      "slug": "ela-29-text-structures",
       "title": "Text Structures in Nonfiction",
       "summary": "Five Text Structures. Main Idea with Multiple Details. Reading Diagrams, Maps & Timelines.",
       "big_idea": "Informational writers organise ideas in patterns — chronology, cause and effect, compare and contrast, problem and solution. Spotting the pattern unlocks the text.",
@@ -1340,7 +1340,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-25-1-five-text-structures",
+          "slug": "ela-29-1-five-text-structures",
           "title": "Five Text Structures",
           "difficulty": 3,
           "is_core": true,
@@ -1440,7 +1440,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-25-2-main-idea-multiple-details",
+          "slug": "ela-29-2-main-idea-multiple-details",
           "title": "Main Idea with Multiple Details",
           "difficulty": 3,
           "is_core": true,
@@ -1453,7 +1453,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-25-1-five-text-structures"
+            "ela-29-1-five-text-structures"
           ],
           "spark": {
             "hook": "A paragraph has 6 facts about bees. What's the one sentence that holds them all together?",
@@ -1520,7 +1520,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-25-3-reading-diagrams-maps-timelines",
+          "slug": "ela-29-3-reading-diagrams-maps-timelines",
           "title": "Reading Diagrams, Maps & Timelines",
           "difficulty": 3,
           "is_core": false,
@@ -1536,7 +1536,7 @@
             "maps"
           ],
           "prerequisites": [
-            "ela-25-2-main-idea-multiple-details"
+            "ela-29-2-main-idea-multiple-details"
           ],
           "spark": {
             "hook": "Sometimes one diagram explains more than a page of words. Can you read pictures like text?",
@@ -1605,7 +1605,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-25-osce-science-magazine-editor",
+          "slug": "ela-29-osce-science-magazine-editor",
           "title": "The Science Magazine Editor",
           "minutes": 10,
           "xp": 25,
@@ -1655,7 +1655,7 @@
       ]
     },
     {
-      "slug": "ela-26-drama",
+      "slug": "ela-30-drama",
       "title": "Drama & Shakespeare for Young Readers",
       "summary": "How a Script Works. Shakespeare's Stories. Words Shakespeare Gave Us.",
       "big_idea": "Plays tell stories through dialogue and stage directions. Shakespeare's stories and phrases still shape how we speak.",
@@ -1680,7 +1680,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-26-1-how-script-works",
+          "slug": "ela-30-1-how-script-works",
           "title": "How a Script Works",
           "difficulty": 2,
           "is_core": true,
@@ -1763,7 +1763,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-26-2-shakespeares-stories",
+          "slug": "ela-30-2-shakespeares-stories",
           "title": "Shakespeare's Stories",
           "difficulty": 4,
           "is_core": true,
@@ -1776,7 +1776,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-26-1-how-script-works"
+            "ela-30-1-how-script-works"
           ],
           "spark": {
             "hook": "A shipwrecked duke with a magic staff, a fairy king who meddles with lovers, a king who divides his kingdom foolishly — Shakespeare wrote them 400 years ago.",
@@ -1843,7 +1843,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-26-3-words-shakespeare-gave-us",
+          "slug": "ela-30-3-words-shakespeare-gave-us",
           "title": "Words Shakespeare Gave Us",
           "difficulty": 3,
           "is_core": false,
@@ -1856,7 +1856,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-26-2-shakespeares-stories"
+            "ela-30-2-shakespeares-stories"
           ],
           "spark": {
             "hook": "\"Break the ice,\" \"wild-goose chase,\" \"fair play,\" \"in a pickle\" — all from Shakespeare. You quote him without knowing it!",
@@ -1925,7 +1925,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-26-osce-directors-chair",
+          "slug": "ela-30-osce-directors-chair",
           "title": "The Director's Chair",
           "minutes": 10,
           "xp": 25,
@@ -1976,7 +1976,7 @@
       ]
     },
     {
-      "slug": "ela-27-argument-essay",
+      "slug": "ela-31-argument-essay",
       "title": "The Argument Essay",
       "summary": "Thesis & Outline. Evidence from Sources. Revising for Logic & Flow.",
       "big_idea": "An argument essay organises a claim, reasons, evidence and counterclaims into paragraphs that lead the reader to a conclusion.",
@@ -2009,7 +2009,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-27-1-thesis-outline",
+          "slug": "ela-31-1-thesis-outline",
           "title": "Thesis & Outline",
           "difficulty": 3,
           "is_core": true,
@@ -2087,7 +2087,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-27-2-evidence-from-sources",
+          "slug": "ela-31-2-evidence-from-sources",
           "title": "Evidence from Sources",
           "difficulty": 4,
           "is_core": true,
@@ -2101,7 +2101,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-27-1-thesis-outline"
+            "ela-31-1-thesis-outline"
           ],
           "spark": {
             "hook": "\"Scientists say kids need 9–12 hours of sleep.\" Which scientists? Where? Evidence is only strong if readers can trust it.",
@@ -2171,7 +2171,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-27-3-revising-logic-flow",
+          "slug": "ela-31-3-revising-logic-flow",
           "title": "Revising for Logic & Flow",
           "difficulty": 4,
           "is_core": false,
@@ -2184,7 +2184,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-27-2-evidence-from-sources"
+            "ela-31-2-evidence-from-sources"
           ],
           "spark": {
             "hook": "A first draft is getting it down. A great essay is made in revision.",
@@ -2253,7 +2253,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-27-osce-op-ed-desk",
+          "slug": "ela-31-osce-op-ed-desk",
           "title": "The Op-Ed Desk",
           "minutes": 10,
           "xp": 25,
@@ -2304,7 +2304,7 @@
       ]
     },
     {
-      "slug": "ela-28-debate",
+      "slug": "ela-32-debate",
       "title": "Formal Debate",
       "summary": "Building a Case. Listening & Rebuttal. Logical Fallacies.",
       "big_idea": "Debate tests ideas in public. Speakers build cases, listen carefully, rebut respectfully and adapt in real time.",
@@ -2333,7 +2333,7 @@
       ],
       "pearls": [
         {
-          "slug": "ela-28-1-building-case",
+          "slug": "ela-32-1-building-case",
           "title": "Building a Case",
           "difficulty": 3,
           "is_core": true,
@@ -2413,7 +2413,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-28-2-listening-rebuttal",
+          "slug": "ela-32-2-listening-rebuttal",
           "title": "Listening & Rebuttal",
           "difficulty": 4,
           "is_core": true,
@@ -2426,7 +2426,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-28-1-building-case"
+            "ela-32-1-building-case"
           ],
           "spark": {
             "hook": "The best debaters are the best listeners. You can't answer an argument you didn't hear.",
@@ -2493,7 +2493,7 @@
           "depth": "full"
         },
         {
-          "slug": "ela-28-3-logical-fallacies",
+          "slug": "ela-32-3-logical-fallacies",
           "title": "Logical Fallacies",
           "difficulty": 5,
           "is_core": false,
@@ -2508,7 +2508,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "ela-28-2-listening-rebuttal"
+            "ela-32-2-listening-rebuttal"
           ],
           "spark": {
             "hook": "\"Everyone is doing it, so it must be right.\" Sounds convincing... but is it logical?",
@@ -2580,7 +2580,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "ela-28-osce-junior-parliament",
+          "slug": "ela-32-osce-junior-parliament",
           "title": "The Junior Parliament",
           "minutes": 10,
           "xp": 25,

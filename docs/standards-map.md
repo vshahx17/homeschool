@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 117 of 121 |
-| IB PYP / MYP | 71 of 121 |
-| Common Core (CCSS) | 61 of 121 |
-| Singapore (Dimensions, MOE syllabi) | 50 of 121 |
-| Gifted programs | 43 of 121 |
-| NGSS | 28 of 121 |
-| Teaching approach notes | 26 of 121 |
-| C3 Social Studies | 24 of 121 |
-| California HSS | 23 of 121 |
-| ISTE | 21 of 121 |
-| CSTA Computer Science | 18 of 121 |
-| Cross-curricular | 2 of 121 |
-| Common Sense Media | 2 of 121 |
-| AI4K12 | 2 of 121 |
-| William & Mary | 1 of 121 |
-| Digital literacy | 1 of 121 |
-| Jump$tart Financial Literacy | 1 of 121 |
+| Cambridge Primary / Lower Secondary | 121 of 125 |
+| IB PYP / MYP | 71 of 125 |
+| Common Core (CCSS) | 65 of 125 |
+| Singapore (Dimensions, MOE syllabi) | 53 of 125 |
+| Gifted programs | 43 of 125 |
+| NGSS | 28 of 125 |
+| Teaching approach notes | 27 of 125 |
+| C3 Social Studies | 24 of 125 |
+| California HSS | 23 of 125 |
+| ISTE | 21 of 125 |
+| CSTA Computer Science | 18 of 125 |
+| Cross-curricular | 2 of 125 |
+| Common Sense Media | 2 of 125 |
+| AI4K12 | 2 of 125 |
+| William & Mary | 1 of 125 |
+| Digital literacy | 1 of 125 |
+| Jump$tart Financial Literacy | 1 of 125 |
 
 ## Math
 
@@ -430,7 +430,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 2 Writing and representing
 - **Writers Workshop (approach)**: Lucy Calkins–style mini-lessons with conferring
 
-### Grade 3 · Clauses & Sentence Types (`ela-14-clauses`)
+### Grade 3 · Word Study & Fluent Reading (`ela-14-word-study-fluency`)
+
+- **CCSS**: RF.3.3 Know and apply grade-level phonics and word analysis skills in decoding words
+- **CCSS**: RF.3.4 Read with sufficient accuracy and fluency to support comprehension
+- **CCSS**: L.3.2.E Use conventional spelling for adding suffixes to base words
+- **CCSS**: L.3.2.F Use spelling patterns and generalizations
+- **Cambridge Primary English**: Stage 3 Reading — word structure and fluency
+- **Singapore EL Syllabus**: Primary 3 Word recognition and fluency
+
+### Grade 3 · Clauses & Sentence Types (`ela-15-clauses`)
 
 - **CCSS**: L.3.1.H Coordinating and subordinating conjunctions
 - **CCSS**: L.3.1.I Simple, compound and complex sentences
@@ -438,7 +447,18 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Grammar — complex sentences
 - **IB PYP**: Language — written language conventions
 
-### Grade 3 · How Stories Work (`ela-15-story-elements`)
+### Grade 3 · Grammar in Action (`ela-16-grammar-in-action`)
+
+- **CCSS**: L.3.1.C Use abstract nouns
+- **CCSS**: L.3.1.E Form and use the simple verb tenses
+- **CCSS**: L.3.1.F Ensure subject-verb and pronoun-antecedent agreement
+- **CCSS**: L.3.1.G Form and use comparative and superlative adjectives and adverbs
+- **CCSS**: L.3.2.A Capitalize appropriate words in titles
+- **CCSS**: L.3.2.B Use commas in addresses
+- **Cambridge Primary English**: Stage 3–4 Grammar and punctuation
+- **MCT (approach)**: Grammar Town parts of speech
+
+### Grade 3 · How Stories Work (`ela-17-story-elements`)
 
 - **CCSS**: RL.3.3 Describe characters and their actions
 - **CCSS**: RL.3.2 Central message
@@ -447,7 +467,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 3 Reading — narrative texts
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 3 · Roots of Science & Number (`ela-16-roots-two`)
+### Grade 3 · Roots of Science & Number (`ela-18-roots-two`)
 
 - **CCSS**: L.3.4.C Root words as clues
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
@@ -455,7 +475,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Vocabulary — word origins
 - **IB PYP**: Language — word study
 
-### Grade 3 · Myths, Fables & Folktales (`ela-17-world-tales`)
+### Grade 3 · Myths, Fables & Folktales (`ela-19-world-tales`)
 
 - **CCSS**: RL.3.2 Recount fables, folktales and myths
 - **CCSS**: RL.3.9 Compare themes of stories
@@ -463,7 +483,18 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Reading — traditional tales from different cultures
 - **Gifted**: Junior Great Books folktale series
 
-### Grade 3 · Poetry Forms & Dialogue (`ela-18-poetry-forms`)
+### Grade 3 · Writing Stories That Grip (`ela-20-narrative-writing`)
+
+- **CCSS**: W.3.3 Write narratives using effective technique, descriptive details and clear event sequences
+- **CCSS**: W.3.3.A Establish a situation and introduce a narrator and/or characters
+- **CCSS**: W.3.3.B Use dialogue and descriptions of actions, thoughts and feelings
+- **CCSS**: W.3.3.C Use temporal words and phrases to signal event order
+- **CCSS**: W.3.3.D Provide a sense of closure
+- **CCSS**: W.3.5 Develop and strengthen writing by planning, revising and editing
+- **Cambridge Primary English**: Stage 4 Writing — narrative
+- **Singapore EL Syllabus**: Primary 3 Writing — recounts and narratives
+
+### Grade 3 · Poetry Forms & Dialogue (`ela-21-poetry-forms`)
 
 - **CCSS**: RL.3.5 Refer to parts of poems (stanza)
 - **CCSS**: L.3.2.C Commas and quotation marks in dialogue
@@ -471,7 +502,18 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Reading — poetry
 - **IB PYP**: How We Express Ourselves
 
-### Grade 3 · Research & Informational Writing (`ela-19-research`)
+### Grade 3 · Reading to Learn (`ela-22-reading-to-learn`)
+
+- **CCSS**: RI.3.2 Determine the main idea and recount key details
+- **CCSS**: RI.3.3 Describe the relationship between events, ideas or steps using time, sequence and cause/effect
+- **CCSS**: RI.3.5 Use text features and search tools to locate information
+- **CCSS**: RI.3.6 Distinguish their own point of view from that of the author
+- **CCSS**: RI.3.8 Describe the logical connection between sentences and paragraphs
+- **CCSS**: RI.3.9 Compare and contrast the most important points in two texts on the same topic
+- **Cambridge Primary English**: Stage 4 Reading — non-fiction
+- **Singapore EL Syllabus**: Primary 3 Reading — information texts
+
+### Grade 3 · Research & Informational Writing (`ela-23-research`)
 
 - **CCSS**: W.3.2 Informative/explanatory texts
 - **CCSS**: W.3.7 Short research projects
@@ -480,7 +522,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Research skills
 - **C3**: D1.5.3-5 (applied) Determine sources for a question
 
-### Grade 3 · Opinion Writing & Speeches (`ela-20-opinion`)
+### Grade 3 · Opinion Writing & Speeches (`ela-24-opinion`)
 
 - **CCSS**: W.3.1 Opinion pieces with reasons
 - **CCSS**: SL.3.4 Report with appropriate facts and clear speech
@@ -488,21 +530,21 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 4 Speaking and listening — persuasive talk
 - **Gifted**: National Speech & Debate elementary habits
 
-### Grade 4 · Phrases & Four-Level Analysis (`ela-21-phrases-analysis`)
+### Grade 4 · Phrases & Four-Level Analysis (`ela-25-phrases-analysis`)
 
 - **CCSS**: L.4.1.E Prepositional phrases
 - **CCSS**: L.5.1.A (extension) Conjunctions, prepositions, interjections
 - **MCT (approach)**: Four-level analysis (Town level)
 - **Cambridge Primary English**: Stage 5 Grammar
 
-### Grade 4 · Point of View & Narration (`ela-22-point-of-view`)
+### Grade 4 · Point of View & Narration (`ela-26-point-of-view`)
 
 - **CCSS**: RL.4.6 Compare points of view, first and third person
 - **CCSS**: RL.5.6 (extension) Narrator's perspective influences description
 - **Cambridge Primary English**: Stage 5 Reading — viewpoint
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · Academic Roots & Allusions (`ela-23-academic-roots`)
+### Grade 4 · Academic Roots & Allusions (`ela-27-academic-roots`)
 
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
 - **CCSS**: L.4.5.B Idioms, adages and proverbs
@@ -511,14 +553,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Vocabulary — word origins and figurative language
 - **IB PYP**: Language — word study
 
-### Grade 4 · Narrative Craft (`ela-24-narrative-craft`)
+### Grade 4 · Narrative Craft (`ela-28-narrative-craft`)
 
 - **CCSS**: W.4.3 Narratives with technique and description
 - **CCSS**: W.5.3.B (extension) Dialogue and pacing
 - **Cambridge Primary English**: Stage 5 Writing — narrative
 - **IB PYP**: Communication — writing
 
-### Grade 4 · Text Structures in Nonfiction (`ela-25-text-structures`)
+### Grade 4 · Text Structures in Nonfiction (`ela-29-text-structures`)
 
 - **CCSS**: RI.4.5 Text structure
 - **CCSS**: RI.4.3 Explain events and ideas
@@ -527,14 +569,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 4 Reading — text types and features
 - **IB PYP**: Research skills
 
-### Grade 4 · Drama & Shakespeare for Young Readers (`ela-26-drama`)
+### Grade 4 · Drama & Shakespeare for Young Readers (`ela-30-drama`)
 
 - **CCSS**: RL.4.5 Structural elements of drama
 - **CCSS**: RL.5.7 (extension) Visual and multimedia elements
 - **Cambridge Primary English**: Stage 5 Plays
 - **IB PYP**: Arts — drama
 
-### Grade 4 · The Argument Essay (`ela-27-argument-essay`)
+### Grade 4 · The Argument Essay (`ela-31-argument-essay`)
 
 - **CCSS**: W.4.1 Opinion with logically ordered reasons
 - **CCSS**: W.5.1 (extension) Reasons supported by facts and details
@@ -543,7 +585,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Communication skills — writing
 - **Gifted**: Junior Great Books evaluative writing
 
-### Grade 4 · Formal Debate (`ela-28-debate`)
+### Grade 4 · Formal Debate (`ela-32-debate`)
 
 - **CCSS**: SL.4.1 Collaborative discussions
 - **CCSS**: SL.4.3 Identify reasons and evidence a speaker provides

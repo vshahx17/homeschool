@@ -1,0 +1,62 @@
+t: Word Study & Fluent Reading
+id: word-study-fluency
+qtr: 1
+idea: Long words are made of parts you already know, and fluent reading sounds like talking. Spelling rules explain why words change when we add endings.
+std: ['CCSS: RF.3.3 Know and apply grade-level phonics and word analysis skills in decoding words', 'CCSS: RF.3.4 Read with sufficient accuracy and fluency to support comprehension', 'CCSS: L.3.2.E Use conventional spelling for adding suffixes to base words', 'CCSS: L.3.2.F Use spelling patterns and generalizations', 'Cambridge Primary English: Stage 3 Reading — word structure and fluency', 'Singapore EL Syllabus: Primary 3 Word recognition and fluency']
+sum: Break long words into syllables and parts, learn the three big spelling rules for endings, and read aloud with phrasing, pace and expression.
+p:
+- t: Cracking Long Words
+  id: cracking-long-words
+  d: 2
+  m: 13
+  tags: [phonics, multisyllable_words, decoding, prefixes, suffixes]
+  int: [puzzles]
+  hook: '"Unbelievable" has 12 letters. It looks scary, but you can read every piece of it already. Want to see?'
+  idea: 'Long words are built from **parts**. To read one: (1) **Circle the prefix** at the front (un-, re-, dis-, pre-). (2) **Box the suffix** at the end (-able, -ful, -tion, -ness). (3) **Read the base word** in the middle. (4) Put it back together and **check it makes sense**. If there''s no prefix or suffix, split between consonants (`bas-ket`, `num-ber`) and remember: every syllable has **one vowel sound**. "Un-believ-able" means "not able to be believed".'
+  k: ['Big words are just small parts stuck together. Let''s crack some!', 'do: Write "unbelievable". Circle the part at the front and box the part at the end.', 'ask: What''s left in the middle? Can you read it now?', 'Now put the parts back together: un-believ-able. Not able to be believed!', 'do: Try these: "replacement", "disagreement", "thankfulness". Circle, box, read.', 'ask: Which part changed the meaning the most in each word?']
+  cpa: ['Write long words on cards and cut them apart at prefix, base and suffix.', 'Circle prefixes, box suffixes, underline the base word.', 'prefix + base + suffix = meaning.']
+  tip: 'Builds on Grade 2 syllable splitting and prefixes. Have him read the word in a sentence afterwards so meaning stays in charge.'
+  pre: ['ela:syllables']
+  q: ['? In "replacement", which part is the prefix? | *re- | -ment | place :: Prefixes come first.', '? What does "unbreakable" mean? | *Not able to be broken | Broken again | Very broken :: un- = not, -able = able to be.', '> Put the parts in order to make "disagreement". | dis | agree | ment :: Prefix, base, suffix.', '? How many syllables are in "fantastic"? | 2 | *3 | 4 :: fan-tas-tic. ;; Clap it out. Count vowel sounds.', '@ Read the word "unhelpfulness" and explain each part. | Names un- as not | Names help as the base | Names -ful and -ness']
+  r: ['? Every syllable has… | *One vowel sound | Two consonants :: Count vowel sounds.']
+- t: Three Spelling Rules for Endings
+  id: three-spelling-rules
+  d: 3
+  m: 14
+  tags: [spelling, suffixes, doubling_rule, drop_e, y_to_i]
+  int: [puzzles]
+  hook: Why does "hop" become "hopping" with two p's, but "hope" becomes "hoping" with one? There's a rule!
+  idea: 'Three rules for adding endings that start with a **vowel** (-ing, -ed, -er, -est): (1) **Doubling rule**: one syllable, one short vowel, one final consonant → **double** it: `hop → hopping`, `big → bigger`. (2) **Drop the e**: word ends in silent e → **drop** it: `hope → hoping`, `make → making`. (3) **Change y to i**: consonant + y → **change y to i**: `cry → cried`, `happy → happier`. But keep the y before -ing (`crying`) and after a vowel (`play → played`).'
+  k: ['Spelling has secret rules! Learn three, and you can spell hundreds of words.', 'Rule 1: short word, short vowel, one last consonant? Double it! hop becomes hopping.', 'do: Write hop + ing, sit + ing and big + er using the doubling rule.', 'Rule 2: ends in a silent e? Drop the e! hope becomes hoping.', 'Rule 3: ends in a consonant and y? Change y to i! cry becomes cried.', 'ask: Why do you think "play" becomes "played" and not "plaied"?']
+  cpa: ['Use letter tiles to build hop → hopping and hope → hoping.', 'Make a three-column chart: Double | Drop e | y to i.', 'Check the ending, then pick the rule.']
+  tip: 'CCSS L.3.2.E–F. Build on the Grade 2 suffix lesson. Ask ''Which rule?'' before he writes.'
+  pre: ['ela:suffix-spelling', 'cracking-long-words']
+  q: ['? hop + ing = | hoping | *hopping | hopeing :: Short vowel: double the p.', '? hope + ing = | hopping | *hoping | hopeing :: Drop the silent e.', '? cry + ed = | cryed | *cried | cride :: Consonant + y → change y to i.', '? play + ed = | plaied | *played | playd :: Vowel + y: keep the y. ;; What letter comes before the y?', '~ Which rule? | Double: run + ing, sad + er / Drop e: bake + ing, smile + ed / y to i: happy + er, carry + ed :: Look at the ending.', '@ Spell "shining" and "shinning" and explain the difference. | shine drops the e | shin doubles the n | Says they are different words']
+  r: ['? big + est = | *biggest | bigest :: Double the g.']
+- t: Reading Like You Talk
+  id: reading-like-you-talk
+  d: 2
+  m: 12
+  tags: [fluency, prosody, self_correction, reading_aloud]
+  int: [stories, theatre]
+  hook: A robot reads, "I. Am. So. Ex. Cit. Ed." A storyteller reads, "I am SO excited!" Which one helps you understand?
+  idea: '**Fluent** reading is **accurate** (the right words), at a good **pace** (not too fast or slow) and with **expression** (sounds like talking). Read in **phrases**, not word by word: "The big dog / ran across / the yard." Let **punctuation** steer your voice: pause at commas, stop at full stops, go up at question marks, show excitement at exclamation marks. When something doesn''t make sense, **stop, reread and self-correct**: that''s what good readers do.'
+  k: ['Great readers sound like they''re talking, not like robots!', 'do: Read a sentence like a robot, one word at a time. Then read it like you''re telling a friend.', 'ask: Which way was easier to understand? Why?', 'do: Read a page from a favourite book. Pause at commas, stop at full stops, and make your voice go up at question marks.', 'If a sentence doesn''t make sense, stop and read it again. Fixing your own mistakes is a reader''s superpower!', 'do: Read the same page three times. Record yourself the first and third time. What changed?']
+  cpa: ['Repeated reading of one page with a recording on days 1 and 3.', 'Mark phrases with slashes and punctuation with voice arrows.', 'Accuracy + pace + expression = fluency.']
+  tip: 'Repeated reading of the same short passage is one of the best-evidenced fluency practices. Aim for about 90 to 110 words a minute by year end, but expression matters more than speed. CCSS RF.3.4.'
+  pre: ['ela:reading-fluency']
+  q: ['? Which is fluent reading? | Very fast with mistakes | One word at a time | *Smooth phrases with expression, like talking :: Sounds like talking.', '? What should your voice do at a question mark? | Stop flat | *Go up | Whisper :: Questions rise.', '? You read a sentence and it makes no sense. What should you do? | Keep going | *Stop, reread and fix it | Skip the page :: Self-correct.', '> Mark the phrases in order: "After lunch, / the class / walked to the park." | After lunch | the class | walked to the park :: Read in chunks.', '@ Read a short passage aloud with expression. | Reads accurately | Pauses at punctuation | Uses expression']
+  r: ['? Fluent readers read in… | *Phrases | Single letters :: Chunks of meaning.']
+o:
+- t: The Radio Story Hour
+  id: radio-story-hour
+  m: 8
+  set: A short, unfamiliar picture book or chapter-book passage (about 150 words) and a phone to record audio.
+  ask: 'Say: ''You''re the host of a radio story hour. Practise this passage twice, then record it for listeners who can''t see the pictures. Then find three long words in it and show how you cracked them.'''
+  mat: [Unfamiliar passage of about 150 words, Phone or recorder]
+  tw: '''A listener says it was too fast. Re-record one paragraph to fix it.'''
+  r:
+  - {prompt: 'Is the reading accurate, with self-corrections when needed?', '0': Many uncorrected errors., '1': A few errors; some self-corrected., '2': Accurate or self-corrects every slip.}
+  - {prompt: 'Does it sound like talking: phrasing, pace, expression?', '0': Word by word., '1': Some phrasing., '2': Natural phrasing and expressive voice.}
+  - {prompt: 'Can they break down three long words?', '0': None., '1': One or two., '2': Three, naming the parts and meaning.}
+  ext: Record a chapter for a younger child or a grandparent.

@@ -10,6 +10,7 @@ p:
   int: [space, animals]
   hook: An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern?
   idea: '**Number roots**: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions.'
+  k: ["Numbers hide inside lots of words. Let's find them!", "ask: A bicycle has two wheels. A tricycle has three. What do bi and tri mean?", "do: Hunt for number roots: unicorn, octopus, century, pentagon, triangle. What number hides in each?", "ask: Why do you think a centipede is called that? Does it really have 100 legs?", "do: Invent a new word using a number root, like \"octoshoe\". What would it mean?"]
   tip: Hunt for number roots in the world (bicycle, tripod, centipede) and keep a running list.
   q: ['? A pentagon has how many sides? | 4 | *5 | 6 | 8 :: Penta = 5.', '? ''Bilingual'' means speaking | one language | *two languages | three languages | no languages :: Bi = 2.', '# How many years in a century? = 100 :: Cent = 100.']
   r: ['? A tripod has | *three legs | two legs | four legs | one leg :: Tri = 3.']
@@ -19,6 +20,7 @@ p:
   tags: [etymology, roots, science]
   hook: Thermometer, speedometer, pedometer. What does every -meter do?
   idea: '**meter/metr** (measure), **therm** (heat), **photo** (light), **scope** (look), **graph** (write), **phon** (sound). Combine them: `thermometer` = heat measurer, `telescope` = far looker.'
+  k: ["Science words are made of building blocks. Let's take them apart!", "therm means heat, meter means measure, tele means far, scope means look.", "ask: So what does a thermometer do? What does a telescope do?", "do: Make a word chart: photo, graph, phon, scope, meter. Write what each one means.", "ask: Can you guess what a \"phonograph\" was? Phon means sound and graph means write."]
   tip: Have him invent words with roots (a 'photometer' measures light!). It shows he owns them.
   q: ['? A thermos keeps drinks | *hot or cold | light | loud | wet :: Therm = heat.', '? A microscope helps you | hear small sounds | *see small things | write small | measure heat :: Micro + scope.', '? ''Phonograph'' literally means | *sound writer | light looker | heat measurer | far writer :: Phon + graph.']
   r: ['? A periscope lets you | *look around | measure | write | hear :: Peri = around, scope = look.']
@@ -28,6 +30,7 @@ p:
   tags: [etymology, suffixes, parts_of_speech]
   hook: Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!
   idea: '**Suffixes** change a word''s job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). `Move` → `movement` (noun) → `movable` (adjective).'
+  k: ["Suffixes are like costumes that change a word's job!", "do: Start with \"move\". Add -ment. Add -able. Say each new word in a sentence.", "ask: Is \"movement\" a thing, an action or a describing word? What about \"movable\"?", "do: Make three new words from \"hope\" using -ful, -less and -fully.", "ask: How does -less change the meaning of a word?"]
   tip: Pick one base word and see how many forms he can build (act, action, active, actor, activate).
   q: ['? Which suffix turns ''kind'' into a noun? | -ly | *-ness | -ful | -ize :: Kindness is a thing.', '? ''Fearless'' means | full of fear | *without fear | fear again | before fear :: -less = without.', '~ Sort by part of speech | Noun: happiness, movement / Adjective: joyful, dangerous / Adverb: quickly, softly :: Suffixes signal the word''s job.']
   r: ['? ''Enjoyment'' is a | verb | *noun | adjective | adverb :: -ment makes nouns.']
