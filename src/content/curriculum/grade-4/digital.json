@@ -124,7 +124,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Today you start typing real code, the same kind scientists and game makers use!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a Scratch program that says 'Hello' and then your favourite animal. Now type the same thing in Python with two print lines."
+            },
+            {
+              "kind": "ask",
+              "text": "What was the same? What was harder about typing it?"
+            },
+            {
+              "kind": "say",
+              "text": "Python needs exact grammar, called syntax. One missing quote and it gets confused."
+            },
+            {
+              "kind": "do",
+              "text": "Take out one quote mark on purpose and run it. Read the error message out loud."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the message give you a clue about where the problem was?"
+            }
+          ]
         },
         {
           "slug": "digital-13-2-variables-input",
@@ -225,7 +251,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A variable is a box with a name on it. You can look inside, or swap what's inside."
+            },
+            {
+              "kind": "do",
+              "text": "Label a paper cup 'score' and put a 0 card in it. Now follow this: score = score + 10. What card goes in the cup?"
+            },
+            {
+              "kind": "do",
+              "text": "In Python, write: name = input('What is your name? ') then print('Hi ' + name). Run it."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the difference between 'Ava', 7 and 3.5? Which is text, which is a whole number, which is a decimal?"
+            },
+            {
+              "kind": "ask",
+              "text": "What happens if you try to add a word and a number together? Try it and read the error!"
+            }
+          ]
         },
         {
           "slug": "digital-13-3-turtle-graphics-loops",
@@ -311,7 +359,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's draw with code! Python's turtle drags a pen wherever you tell it."
+            },
+            {
+              "kind": "do",
+              "text": "Walk a square on the floor: forward 4 steps, turn left 90°, four times. Then code it with forward(100) and left(90)."
+            },
+            {
+              "kind": "ask",
+              "text": "You wrote the same two lines 4 times. How could a loop help?"
+            },
+            {
+              "kind": "do",
+              "text": "Use for i in range(4): and indent the two lines underneath. Run it."
+            },
+            {
+              "kind": "ask",
+              "text": "To draw a hexagon, how many degrees should the turtle turn each time? Hint: 360 ÷ number of sides."
+            }
+          ]
         },
         {
           "slug": "digital-13-4-spirograph-art",
@@ -388,7 +458,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A loop inside a loop can make art that looks like magic!"
+            },
+            {
+              "kind": "do",
+              "text": "Write a loop that draws a square. Then put that whole loop inside another loop that turns 10° and repeats 36 times."
+            },
+            {
+              "kind": "ask",
+              "text": "What pattern appeared? Why 36 times? (36 × 10 = ?)"
+            },
+            {
+              "kind": "do",
+              "text": "Change just one number, like the turn angle or the number of sides. Run it again."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the whole pattern when you changed one number?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -446,7 +538,7 @@
     {
       "slug": "digital-14-functions-debugging",
       "title": "Decisions, Functions & Debugging",
-      "summary": "If, Elif & Else. Functions with Parameters. Debugging Like a Detective. Number Guessing Game.",
+      "summary": "If, Elif & Else. Functions with Parameters. Lists Hold Many Things. Reading Python Error Messages. Number Guessing Game.",
       "big_idea": "Programs make choices with conditionals, reuse code with functions, and get better through systematic debugging. Good programmers break big problems into small named pieces.",
       "quarter": 1,
       "standards": [
@@ -563,7 +655,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Code can make choices, just like you do!"
+            },
+            {
+              "kind": "do",
+              "text": "Play guess my number out loud. Your grown-up picks a number. For each guess, they say 'too high', 'too low' or 'got it'."
+            },
+            {
+              "kind": "ask",
+              "text": "That's three possible answers. How would you write that as if, elif and else?"
+            },
+            {
+              "kind": "do",
+              "text": "Write it in Python: if guess > secret: print('Too high'), elif guess < secret: print('Too low'), else: print('Got it!')."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the difference between = and == in Python?"
+            }
+          ]
         },
         {
           "slug": "digital-14-2-functions-parameters",
@@ -648,11 +762,158 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A function is like a recipe card. Write it once, use it again and again!"
+            },
+            {
+              "kind": "do",
+              "text": "Write a sandwich recipe card where the filling is a blank. Make a cheese one and a jam one using the same card."
+            },
+            {
+              "kind": "ask",
+              "text": "The blank on the card is like a parameter. What does a parameter let you do?"
+            },
+            {
+              "kind": "do",
+              "text": "In Python, write def square(size): with a turtle loop inside. Call square(50) and square(100)."
+            },
+            {
+              "kind": "ask",
+              "text": "How did one function make two different squares?"
+            }
+          ]
         },
         {
-          "slug": "digital-14-3-debugging-like-detective",
-          "title": "Debugging Like a Detective",
+          "slug": "digital-14-3-python-lists",
+          "title": "Lists Hold Many Things",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "python",
+            "lists",
+            "loops",
+            "data"
+          ],
+          "interest_tags": [
+            "games",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-14-2-functions-parameters",
+            "digital-13-3-turtle-graphics-loops"
+          ],
+          "spark": {
+            "hook": "Your game needs to remember 50 high scores. Would you really make 50 variables called score1, score2, score3...?",
+            "concept": "A **list** stores many values in one variable: `pets = ['cat', 'dog', 'fish']`. Each item has an **index** (its position), and Python starts counting at **0**, so `pets[0]` is `'cat'`. `len(pets)` tells how many items. `pets.append('hamster')` adds one to the end. A `for` loop can visit every item: `for p in pets: print(p)`. Lists plus loops let a few lines of code handle a thousand items.",
+            "narration": "Your game needs to remember 50 high scores. Would you really make 50 variables called score1, score2, score3...? A list stores many values in one variable: pets = ['cat', 'dog', 'fish']. Each item has an index (its position), and Python starts counting at 0, so pets[0] is 'cat'. len(pets) tells how many items. pets.append('hamster') adds one to the end. A for loop can visit every item: for p in pets: print(p). Lists plus loops let a few lines of code handle a thousand items.",
+            "parent_tip": "The zero-start index trips everyone up. Use the numbered-cups model until he says 'index 0' without thinking.",
+            "cpa": {
+              "concrete": "Line up 4 labelled cups, numbered 0 to 3, each holding a slip of paper. Fetch cup 0, then cup 2.",
+              "pictorial": "Draw a list as boxes in a row with the index under each box.",
+              "abstract": "pets[0] = first item; len(pets) = how many; last item = pets[len(pets) − 1]."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "colours = ['red', 'green', 'blue']. What is colours[1]?",
+                "choices": [
+                  "red",
+                  "green",
+                  "blue",
+                  "an error"
+                ],
+                "answer": 1,
+                "hint": "Which item is at position 0?",
+                "explain": "Counting starts at 0."
+              },
+              {
+                "kind": "number",
+                "prompt": "nums = [4, 8, 15, 16, 23]. What does len(nums) give?",
+                "answer": 5,
+                "explain": "Five items."
+              },
+              {
+                "kind": "choice",
+                "prompt": "After pets = ['cat'] and pets.append('dog'), pets is",
+                "choices": [
+                  "['cat', 'dog']",
+                  "['dog', 'cat']",
+                  "['dog']",
+                  "['catdog']"
+                ],
+                "answer": 0,
+                "explain": "append adds to the end."
+              },
+              {
+                "kind": "number",
+                "prompt": "scores = [3, 5, 2]. A loop adds every score to a total that starts at 0. What is the total?",
+                "answer": 10,
+                "explain": "3 + 5 + 2."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why a list is better than lots of separate variables for a high-score table.",
+                "look_for": [
+                  "One name for many values",
+                  "Loops can visit every item",
+                  "Easy to add more"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In Python, the first item in a list is at index",
+                "choices": [
+                  "0",
+                  "1",
+                  "-1",
+                  "first"
+                ],
+                "answer": 0,
+                "explain": "Python counts from 0."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "What if your game needs to remember 50 scores? A list can hold them all in one place!"
+            },
+            {
+              "kind": "do",
+              "text": "Line up 4 cups numbered 0, 1, 2, 3, each with a slip of paper inside. Fetch cup 0. Then cup 2."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think Python starts counting at 0 instead of 1?"
+            },
+            {
+              "kind": "do",
+              "text": "In Python, write pets = ['cat', 'dog', 'fish']. Print pets[0], then len(pets). Then pets.append('hamster') and print the whole list."
+            },
+            {
+              "kind": "ask",
+              "text": "How could a for loop print every pet, even if the list had 1,000 pets?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-14-4-python-error-types",
+          "title": "Reading Python Error Messages",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
@@ -667,13 +928,14 @@
             "coding"
           ],
           "prerequisites": [
-            "digital-14-2-functions-parameters"
+            "digital-14-2-functions-parameters",
+            "digital-7-5-debugging-like-detective"
           ],
           "spark": {
             "hook": "The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them?",
-            "concept": "Bugs come in types: **syntax errors** (Python can't read it), **runtime errors** (crashes while running, like dividing by zero) and **logic errors** (runs but gives wrong answers). Debug with a plan: **reproduce** it, **read the error**, **print** values, change **one thing**, **retest**.",
-            "narration": "The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them? Bugs come in types: syntax errors (Python can't read it), runtime errors (crashes while running, like dividing by zero) and logic errors (runs but gives wrong answers). Debug with a plan: reproduce it, read the error, print values, change one thing, retest.",
-            "parent_tip": "Rubber-duck debugging is real. Have him explain the code line by line to a toy.",
+            "concept": "Text code has three kinds of bugs. **Syntax errors**: Python can't read it (a missing colon or bracket). **Runtime errors**: it crashes while running (dividing by zero, a variable that doesn't exist). **Logic errors**: it runs but gives the wrong answer. Python's **traceback** points to the problem: read the **last line first** (the error type), then the **line number**. Then use your block-coding detective plan: reproduce, **print** values, change **one thing**, retest.",
+            "narration": "The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them? Text code has three kinds of bugs. Syntax errors: Python can't read it (a missing colon or bracket). Runtime errors: it crashes while running (dividing by zero, a variable that doesn't exist). Logic errors: it runs but gives the wrong answer. Python's traceback points to the problem: read the last line first (the error type), then the line number. Then use your block-coding detective plan: reproduce, print values, change one thing, retest.",
+            "parent_tip": "Last year he debugged block code. Now deliberately break working Python in three ways and have him read each traceback aloud: error type, then line number.",
             "cpa": {
               "concrete": "Fix 5 'buggy' programs with one bug each.",
               "pictorial": "Keep a bug journal: bug, clue, fix.",
@@ -754,10 +1016,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Python's error messages are clues from a helpful detective. Let's learn to read them!"
+            },
+            {
+              "kind": "do",
+              "text": "Run a program with a missing colon after an if. Look at the last line of the error first. Then find the line number."
+            },
+            {
+              "kind": "ask",
+              "text": "What type of error was it? Syntax, runtime or logic?"
+            },
+            {
+              "kind": "do",
+              "text": "Now try print(10 / 0). Read the error type."
+            },
+            {
+              "kind": "say",
+              "text": "A logic error is the sneakiest: the program runs but gives the wrong answer, and Python can't tell you!"
+            },
+            {
+              "kind": "ask",
+              "text": "How would you hunt down a logic error? (Hint: print values to see what's happening.)"
+            }
+          ]
         },
         {
-          "slug": "digital-14-4-number-guessing-game",
+          "slug": "digital-14-5-number-guessing-game",
           "title": "Number Guessing Game",
           "difficulty": 4,
           "is_core": false,
@@ -773,7 +1061,7 @@
             "coding"
           ],
           "prerequisites": [
-            "digital-14-3-debugging-like-detective"
+            "digital-14-4-python-error-types"
           ],
           "spark": {
             "hook": "Can you write a game that picks a secret number and tells you 'higher' or 'lower' until you win, counting your guesses?",
@@ -837,7 +1125,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's put it all together and build a real game!"
+            },
+            {
+              "kind": "do",
+              "text": "Use import random and secret = random.randint(1, 100) to pick a secret number."
+            },
+            {
+              "kind": "do",
+              "text": "Write a while loop: while guess != secret: ask for a guess, then say 'too high' or 'too low'. Count the guesses."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the smartest guessing strategy? How many guesses should it take at most?"
+            },
+            {
+              "kind": "ask",
+              "text": "What happens if someone types a word instead of a number? How could you protect your game?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1006,7 +1316,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "How fast can you find one card among 16? It depends on your plan!"
+            },
+            {
+              "kind": "do",
+              "text": "Have your grown-up hide a number behind one of 16 sorted cards. First, check one by one. Count your checks."
+            },
+            {
+              "kind": "do",
+              "text": "Now try again, but always check the middle card and throw away the wrong half. Count again."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way took fewer checks? Why does the halving trick only work if the cards are sorted?"
+            },
+            {
+              "kind": "say",
+              "text": "For 1,000 items, checking one by one could take 1,000 checks. Halving takes at most 10!"
+            }
+          ]
         },
         {
           "slug": "digital-15-2-sorting-algorithms",
@@ -1098,7 +1430,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sorting is one of the most important jobs a computer does. There are lots of ways to do it!"
+            },
+            {
+              "kind": "do",
+              "text": "Sort 8 playing cards using bubble sort: compare neighbours, swap if they're out of order, repeat until no swaps. Count your swaps."
+            },
+            {
+              "kind": "do",
+              "text": "Shuffle and try selection sort: find the smallest, move it to the front, repeat."
+            },
+            {
+              "kind": "ask",
+              "text": "Which felt faster? Which did more swaps?"
+            },
+            {
+              "kind": "ask",
+              "text": "Merge sort splits the pile in halves, sorts each, then merges. Why might splitting help with a really big pile?"
+            }
+          ]
         },
         {
           "slug": "digital-15-3-counting-steps",
@@ -1180,7 +1534,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Computer scientists don't just ask 'does it work?' They ask 'how much slower does it get as the list grows?'"
+            },
+            {
+              "kind": "do",
+              "text": "Time yourself bubble-sorting 4 cards, then 8, then 16. Write down the times."
+            },
+            {
+              "kind": "ask",
+              "text": "When the cards doubled, did your time double, or grow even more?"
+            },
+            {
+              "kind": "say",
+              "text": "That's the difference between linear (double the work) and quadratic (four times the work)."
+            },
+            {
+              "kind": "ask",
+              "text": "Binary search only adds one step when the list doubles. Why is that so powerful for huge lists?"
+            }
+          ]
         },
         {
           "slug": "digital-15-4-sorting-networks-parallel-thinking",
@@ -1263,7 +1639,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "What if several people could sort at the same time? That's parallel thinking!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a sorting network on the floor with chalk or tape for 4 people. At each box, two people compare numbers and the smaller goes left."
+            },
+            {
+              "kind": "do",
+              "text": "Have family members walk through it holding number cards. Did it sort them?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which comparisons happened at the same time? Why does that make it faster?"
+            },
+            {
+              "kind": "say",
+              "text": "Computers have many processor cores, so splitting work cleverly makes things faster."
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1426,7 +1824,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Computers count using only 0 and 1. Let's learn their secret language!"
+            },
+            {
+              "kind": "do",
+              "text": "Make 5 cards with 1, 2, 4, 8 and 16 dots. Lay them in a row with 16 on the left. Flip cards face up to make 11."
+            },
+            {
+              "kind": "ask",
+              "text": "Which cards are up? Write 1 for face up and 0 for face down. That's 11 in binary!"
+            },
+            {
+              "kind": "do",
+              "text": "Make every number from 0 to 31. What's the biggest number you can make with 5 cards?"
+            },
+            {
+              "kind": "ask",
+              "text": "Each place is double the one to its right. What would the next card be?"
+            }
+          ]
         },
         {
           "slug": "digital-16-2-text-pixels-sound-as",
@@ -1513,7 +1933,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Everything in a computer is numbers: letters, pictures and even music!"
+            },
+            {
+              "kind": "do",
+              "text": "Colour an 8×8 grid using a list of 1s and 0s: 1 means colour it in, 0 means leave it white. What picture appears?"
+            },
+            {
+              "kind": "ask",
+              "text": "How would you store a picture with colours, not just black and white?"
+            },
+            {
+              "kind": "say",
+              "text": "Each pixel stores red, green and blue numbers from 0 to 255."
+            },
+            {
+              "kind": "ask",
+              "text": "The letter A is 65. If each letter is a number, how could a computer store your name?"
+            }
+          ]
         },
         {
           "slug": "digital-16-3-logic-gates",
@@ -1604,7 +2046,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Computers make decisions with tiny switches called logic gates."
+            },
+            {
+              "kind": "do",
+              "text": "Build a circuit with two switches in a row and a bulb. When does it light? That's an AND gate."
+            },
+            {
+              "kind": "do",
+              "text": "Build another with the switches side by side. When does it light now? That's an OR gate."
+            },
+            {
+              "kind": "ask",
+              "text": "Write a table: both off, one on, the other on, both on. What does each gate output?"
+            },
+            {
+              "kind": "ask",
+              "text": "How could a NOT gate be useful? Can you think of a real example, like a night light?"
+            }
+          ]
         },
         {
           "slug": "digital-16-4-inside-computer",
@@ -1624,7 +2088,7 @@
             "building"
           ],
           "prerequisites": [
-            "digital-16-3-logic-gates"
+            "digital-2-1-inside-a-computer"
           ],
           "spark": {
             "hook": "If you opened up a computer, what would you find, and what does each part do?",
@@ -1706,7 +2170,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every computer has a brain, short-term memory, long-term memory, and ways to talk to us."
+            },
+            {
+              "kind": "ask",
+              "text": "You already know input, process, store, output. Which part of the computer does each job?"
+            },
+            {
+              "kind": "do",
+              "text": "With a grown-up, look inside an old computer or find a labelled picture. Point to the CPU, RAM and storage."
+            },
+            {
+              "kind": "ask",
+              "text": "Why does a game forget your unsaved progress when the power goes off? Which memory was it in?"
+            },
+            {
+              "kind": "say",
+              "text": "The operating system is the manager that lets all the apps share the computer."
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1900,7 +2386,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Electricity moving through wires is a lot like water moving through pipes."
+            },
+            {
+              "kind": "do",
+              "text": "Blow water (or air) through a wide straw and a narrow straw. Which was easier?"
+            },
+            {
+              "kind": "ask",
+              "text": "The narrow straw is like a resistor. What does a resistor do to the flow?"
+            },
+            {
+              "kind": "say",
+              "text": "Voltage is the push, current is the flow, and resistance slows it down."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would an LED burn out without a resistor?"
+            }
+          ]
         },
         {
           "slug": "digital-17-2-ohms-law",
@@ -1975,7 +2483,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "There's a simple rule that connects push, flow and resistance: V = I × R."
+            },
+            {
+              "kind": "ask",
+              "text": "If you know the battery voltage and the resistor, how could you work out the current?"
+            },
+            {
+              "kind": "do",
+              "text": "Work it out: a 6 V battery and a 300 Ω resistor. 6 ÷ 300 = ? amps."
+            },
+            {
+              "kind": "do",
+              "text": "With a grown-up, build an LED circuit with 3 different resistors. Rank them from brightest to dimmest."
+            },
+            {
+              "kind": "ask",
+              "text": "Which resistor made it brightest? Does that match what Ohm's law predicts?"
+            }
+          ]
         },
         {
           "slug": "digital-17-3-microcontrollers-sensors",
@@ -1996,7 +2526,7 @@
             "nature"
           ],
           "prerequisites": [
-            "digital-17-2-ohms-law"
+            "digital-9-3-sensors-make-decisions"
           ],
           "spark": {
             "hook": "A plant pot that texts you when the soil is dry. A doorbell that knows who's there. What tiny computer makes them smart?",
@@ -2076,7 +2606,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A microcontroller is a tiny computer that runs one program over and over. You met the micro:bit already. Now let's make it smart!"
+            },
+            {
+              "kind": "ask",
+              "text": "What's the loop every smart gadget runs? Read, decide, act!"
+            },
+            {
+              "kind": "do",
+              "text": "Program a micro:bit to show a happy face when it's bright and a sad face when it's dark."
+            },
+            {
+              "kind": "do",
+              "text": "Cover the light sensor with your hand and test it."
+            },
+            {
+              "kind": "ask",
+              "text": "What number did the light sensor give when it was dark? How did you choose where to switch faces?"
+            }
+          ]
         },
         {
           "slug": "digital-17-4-smart-plant-monitor",
@@ -2153,7 +2705,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's give a plant a voice! It'll tell you when it's thirsty."
+            },
+            {
+              "kind": "do",
+              "text": "Push a moisture sensor into a plant pot and log the reading every hour for a day."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the numbers as the soil dried? Draw a graph."
+            },
+            {
+              "kind": "do",
+              "text": "Set a threshold: if moisture drops below a number you pick, show an alert."
+            },
+            {
+              "kind": "ask",
+              "text": "How did you pick the threshold? What would happen if it was set too high or too low?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -2347,7 +2921,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A robot senses, thinks and acts all by itself. Let's test what that means."
+            },
+            {
+              "kind": "do",
+              "text": "Play 'robot'. Your grown-up is blindfolded, and you give exact commands to walk them to the kitchen."
+            },
+            {
+              "kind": "ask",
+              "text": "What went wrong? How did you have to change your commands?"
+            },
+            {
+              "kind": "say",
+              "text": "A real robot needs sensors to know where it is, a program to decide, and motors to move."
+            },
+            {
+              "kind": "ask",
+              "text": "Is a remote-control car a robot? Is a robot vacuum? Why?"
+            }
+          ]
         },
         {
           "slug": "digital-18-2-motors-gears",
@@ -2433,7 +3029,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Gears can make things faster or stronger, but not both at once!"
+            },
+            {
+              "kind": "do",
+              "text": "Turn a small gear connected to a big gear. Count how many times the small one turns for one turn of the big one."
+            },
+            {
+              "kind": "ask",
+              "text": "Which gear turns faster? Which one is harder to stop?"
+            },
+            {
+              "kind": "say",
+              "text": "An 8-tooth gear driving a 24-tooth gear is a 3:1 ratio: three times slower, but three times stronger."
+            },
+            {
+              "kind": "ask",
+              "text": "If a robot needs to climb a steep ramp, which gears would you use?"
+            }
+          ]
         },
         {
           "slug": "digital-18-3-feedback-line-following",
@@ -2524,7 +3142,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Robots check, correct and check again. That's called a feedback loop."
+            },
+            {
+              "kind": "do",
+              "text": "Close your eyes and walk along a tape line while your partner says 'left' or 'right'."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you zigzag? What if your partner said 'a little left' or 'a lot left'?"
+            },
+            {
+              "kind": "say",
+              "text": "Smarter robots turn more the farther they drift. That's proportional control, and it makes them smooth."
+            },
+            {
+              "kind": "ask",
+              "text": "What sensor would a line-following robot need, and what would it measure?"
+            }
+          ]
         },
         {
           "slug": "digital-18-4-rescue-robot-challenge",
@@ -2607,7 +3247,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Real robots work in messy places. Wheels slip and batteries get weaker. Engineers test, fix and test again."
+            },
+            {
+              "kind": "do",
+              "text": "Build or code a robot to drive to a toy 'person' and stop before touching it."
+            },
+            {
+              "kind": "ask",
+              "text": "Did it work every time? Where did it fail?"
+            },
+            {
+              "kind": "do",
+              "text": "Change only one thing, like speed or the stopping distance, and test 3 more times."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is a distance sensor better than just driving for 3 seconds?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -2666,7 +3328,7 @@
     {
       "slug": "digital-19-parametric-cad",
       "title": "Parametric CAD & Engineered Prints",
-      "summary": "Parametric Thinking. Tolerances & Fit. Print Settings & Strength. Print-in-Place Mechanisms.",
+      "summary": "Parametric Thinking. Tolerances & Fit. Designing Prints for Strength. Print-in-Place Mechanisms.",
       "big_idea": "Parametric design uses dimensions and variables so a model can be resized or changed by editing numbers. Engineers design for printing with tolerances, wall thickness and orientation, then test parts that move and fit together.",
       "quarter": 4,
       "standards": [
@@ -2783,7 +3445,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "What if you could change one number and your whole 3D design updated itself? That's parametric design!"
+            },
+            {
+              "kind": "do",
+              "text": "In Tinkercad Codeblocks, make a box with width, depth and height variables."
+            },
+            {
+              "kind": "do",
+              "text": "Change only the width. Watch the box update."
+            },
+            {
+              "kind": "ask",
+              "text": "How is a CAD parameter like a variable in Python?"
+            },
+            {
+              "kind": "ask",
+              "text": "If you're making boxes for 5 different toys, why is parametric design faster?"
+            }
+          ]
         },
         {
           "slug": "digital-19-2-tolerances-fit",
@@ -2870,11 +3554,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "3D printers aren't perfect. Plastic squishes out a tiny bit, so parts can be too tight to fit!"
+            },
+            {
+              "kind": "do",
+              "text": "Print or look at a tolerance test: pegs with gaps of 0.1, 0.2, 0.3, 0.4 and 0.5 mm."
+            },
+            {
+              "kind": "ask",
+              "text": "Which peg slid in easily? Which was stuck? Which held tight but still went in?"
+            },
+            {
+              "kind": "say",
+              "text": "A sliding gap is a clearance fit. A tight hold is a press fit."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do engineers print a small test piece before printing the real thing?"
+            }
+          ]
         },
         {
-          "slug": "digital-19-3-print-settings-strength",
-          "title": "Print Settings & Strength",
+          "slug": "digital-19-3-print-strength-orientation",
+          "title": "Designing Prints for Strength",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
@@ -2890,13 +3596,14 @@
             "inventing"
           ],
           "prerequisites": [
-            "digital-19-2-tolerances-fit"
+            "digital-19-2-tolerances-fit",
+            "digital-11-1-slicing-settings"
           ],
           "spark": {
             "hook": "Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside?",
-            "concept": "A **slicer** turns a model into layers. **Infill** (10–100%) is the inside pattern: more is stronger but slower. **Orientation** matters: prints are weakest **between layers**, so lay parts so force doesn't pull layers apart. **Supports** hold up overhangs steeper than about 45°.",
-            "narration": "Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside? A slicer turns a model into layers. Infill (10–100%) is the inside pattern: more is stronger but slower. Orientation matters: prints are weakest between layers, so lay parts so force doesn't pull layers apart. Supports hold up overhangs steeper than about 45°.",
-            "parent_tip": "Break test parts on purpose. Look closely at where they snapped.",
+            "concept": "Last year you met slicer settings. Now think like a mechanical engineer. A print is like a stack of pancakes: strong **along** the layers, weakest **between** them. So **orientation** matters: lay a hook so the force doesn't peel layers apart. Extra **walls** (perimeters) often add more strength than extra **infill**. Sharp inside corners crack first, so add a **fillet** (rounded corner). Test like engineers do: hang weights until it breaks, then improve the weak spot.",
+            "narration": "Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside? Last year you met slicer settings. Now think like a mechanical engineer. A print is like a stack of pancakes: strong along the layers, weakest between them. So orientation matters: lay a hook so the force doesn't peel layers apart. Extra walls (perimeters) often add more strength than extra infill. Sharp inside corners crack first, so add a fillet (rounded corner). Test like engineers do: hang weights until it breaks, then improve the weak spot.",
+            "parent_tip": "Print two identical hooks, one standing up and one lying flat, and load each with water bottles until one fails.",
             "cpa": {
               "concrete": "Print two hooks, one standing and one lying flat; test with weights.",
               "pictorial": "Sketch layer lines and show where the force pulls.",
@@ -2957,7 +3664,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A 3D print is like a stack of pancakes. It's easy to peel the pancakes apart!"
+            },
+            {
+              "kind": "do",
+              "text": "Print two identical hooks, one standing up and one lying flat. Hang weights on each until one breaks."
+            },
+            {
+              "kind": "ask",
+              "text": "Which broke first? Where did it break, between layers or across them?"
+            },
+            {
+              "kind": "say",
+              "text": "Orientation matters. Lay a part so the force doesn't peel the layers apart."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might extra walls help more than extra infill? Where would you add a rounded corner?"
+            }
+          ]
         },
         {
           "slug": "digital-19-4-print-place-mechanisms",
@@ -2977,7 +3706,7 @@
             "games"
           ],
           "prerequisites": [
-            "digital-19-3-print-settings-strength"
+            "digital-19-3-print-strength-orientation"
           ],
           "spark": {
             "hook": "Some 3D printers can make a hinge, a chain or a moving toy that comes off the printer already assembled. How?",
@@ -3041,24 +3770,46 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Imagine printing a hinge that already moves, straight off the printer!"
+            },
+            {
+              "kind": "ask",
+              "text": "If two parts are printed touching each other, what would happen?"
+            },
+            {
+              "kind": "do",
+              "text": "Design a simple hinge with a gap between the moving parts. Use the gap from your tolerance test."
+            },
+            {
+              "kind": "do",
+              "text": "Print a small one first. Does it move?"
+            },
+            {
+              "kind": "ask",
+              "text": "If it's stuck, what would you change: the gap, the orientation or the size?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "digital-19-osce-custom-phone-stand",
-          "title": "The Custom Phone Stand",
-          "minutes": 10,
+          "slug": "digital-19-osce-cable-organizer-kit",
+          "title": "The Cable Organizer Kit",
+          "minutes": 30,
           "xp": 25,
-          "setup": "Measure 2 different phones (or tablets). Open Tinkercad or OpenSCAD with a blank project.",
-          "scenario_prompt": "Design a parametric phone stand that fits any phone by changing two parameters (phone thickness and width). Print or prepare it for printing with a tolerance that fits.",
+          "setup": "Gather 3 cables of different thickness (phone charger, headphone, laptop). Open Tinkercad or OpenSCAD with a blank project.",
+          "scenario_prompt": "Design one parametric cable clip that snaps onto a desk edge. Make cable diameter and desk thickness parameters, then generate a set of three clips that each fit their cable with a sensible tolerance.",
           "materials": [
-            "Ruler or calipers",
-            "2 phones",
+            "Calipers or ruler",
+            "3 cables",
             "Computer with CAD",
             "3D printer (if available)"
           ],
-          "twist_question": "Your stand tips over with the bigger tablet. Which parameter would you add, and how would you calculate a safe base size?",
+          "twist_question": "Your clip snaps when it is pushed onto the desk. Which design changes (orientation, walls, fillets, thickness) would you try first, and why?",
           "rubric": [
             {
               "key": "concept",
@@ -3068,7 +3819,7 @@
               "levels": {
                 "0": "Not yet, even with a hint. Model it, then retry in a week.",
                 "1": "Partly there: gets it with one hint, or explains only part of it.",
-                "2": "Stand uses parameters correctly and fits both devices with sensible tolerance."
+                "2": "Uses parameters for both sizes and produces three fitting variants."
               }
             },
             {
@@ -3079,7 +3830,7 @@
               "levels": {
                 "0": "Not yet, even with a hint. Model it, then retry in a week.",
                 "1": "Partly there: gets it with one hint, or explains only part of it.",
-                "2": "Adds a base-depth parameter and reasons about centre of mass or tipping."
+                "2": "Chooses tolerances and print orientation for strength, and explains why."
               }
             },
             {
@@ -3090,7 +3841,7 @@
               "levels": {
                 "0": "Not yet, even with a hint. Model it, then retry in a week.",
                 "1": "Partly there: gets it with one hint, or explains only part of it.",
-                "2": "Explains design decisions, tolerance and print orientation clearly."
+                "2": "Plans a test and a version 2 change based on the failure."
               }
             }
           ]
@@ -3100,7 +3851,7 @@
     {
       "slug": "digital-20-networks-security-ai",
       "title": "Networks, Cybersecurity & AI",
-      "summary": "How the Internet Works. Passwords, Encryption & Scams. How AI Learns. AI Bias & Responsible Tech.",
+      "summary": "IP Addresses, DNS & Routers. Ciphers, Encryption & Phishing. Your Digital Footprint. Training & Testing a Model. AI Bias & Responsible Tech.",
       "big_idea": "The internet is a network of networks that sends information in packets using agreed protocols. Strong passwords, encryption and careful thinking keep us safe. AI systems learn patterns from data, so they can be helpful, biased or wrong.",
       "quarter": 4,
       "standards": [
@@ -3135,8 +3886,8 @@
       ],
       "pearls": [
         {
-          "slug": "digital-20-1-how-internet-works",
-          "title": "How the Internet Works",
+          "slug": "digital-20-1-ip-dns-routers",
+          "title": "IP Addresses, DNS & Routers",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
@@ -3151,12 +3902,14 @@
             "coding",
             "games"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "digital-2-3-internet-safety"
+          ],
           "spark": {
             "hook": "When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly?",
-            "concept": "The **internet** connects billions of devices. Data is split into **packets**, each labelled with a destination **IP address** and sequence number. **Routers** pass packets along the best path; at the end, they're reassembled in order. **Protocols** (like TCP/IP and HTTPS) are the agreed rules.",
-            "narration": "When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly? The internet connects billions of devices. Data is split into packets, each labelled with a destination IP address and sequence number. Routers pass packets along the best path; at the end, they're reassembled in order. Protocols (like TCP/IP and HTTPS) are the agreed rules.",
-            "parent_tip": "Run a 'traceroute' together on a computer to see the real hops to a website.",
+            "concept": "You already know messages travel in **packets**. Here's how they find the way. Every device online has an **IP address**, like `142.250.72.14`. People remember names, so the **DNS** works like a phone book that turns `example.com` into an IP address. **Routers** read each packet's address and pass it along the best path, maybe through 10 or more routers. **Protocols** are the agreed rules: **TCP** makes sure every packet arrives and is put back in order, and **HTTPS** locks the conversation so others can't read it.",
+            "narration": "When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly? You already know messages travel in packets. Here's how they find the way. Every device online has an IP address, like 142.250.72.14. People remember names, so the DNS works like a phone book that turns example.com into an IP address. Routers read each packet's address and pass it along the best path, maybe through 10 or more routers. Protocols are the agreed rules: TCP makes sure every packet arrives and is put back in order, and HTTPS locks the conversation so others can't read it.",
+            "parent_tip": "Run a traceroute on a computer together (or a visual traceroute website) to see the real routers a packet passes through.",
             "cpa": {
               "concrete": "Write a message on 6 numbered cards; send them via different family members; reassemble.",
               "pictorial": "Draw a network map with routers and paths.",
@@ -3177,6 +3930,18 @@
                   "Packets reassembled in order"
                 ],
                 "explain": "Packet switching."
+              },
+              {
+                "kind": "choice",
+                "prompt": "DNS is like a phone book because it",
+                "choices": [
+                  "turns a website name into an IP address",
+                  "stores your photos",
+                  "blocks viruses",
+                  "makes Wi-Fi faster"
+                ],
+                "answer": 0,
+                "explain": "Name → number."
               },
               {
                 "kind": "choice",
@@ -3221,11 +3986,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You know messages travel in packets. But how does each packet find its way?"
+            },
+            {
+              "kind": "do",
+              "text": "Write a message on 6 numbered cards. Send them through different family members to the same person, who puts them back in order."
+            },
+            {
+              "kind": "ask",
+              "text": "What did each card need written on it to reach the right person and go in the right order?"
+            },
+            {
+              "kind": "say",
+              "text": "Every device has an IP address, like a house address. DNS turns names like example.com into those numbers."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we type website names instead of IP addresses? What job do routers do?"
+            }
+          ]
         },
         {
           "slug": "digital-20-2-passwords-encryption-scams",
-          "title": "Passwords, Encryption & Scams",
+          "title": "Ciphers, Encryption & Phishing",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
@@ -3242,7 +4029,7 @@
             "coding"
           ],
           "prerequisites": [
-            "digital-20-1-how-internet-works"
+            "digital-12-1-privacy-passwords"
           ],
           "spark": {
             "hook": "Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you?",
@@ -3314,11 +4101,158 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Encryption scrambles a message so only someone with the key can read it."
+            },
+            {
+              "kind": "do",
+              "text": "Make a cipher wheel. Encode a secret message with a shift of 3 and give it to your grown-up to decode."
+            },
+            {
+              "kind": "ask",
+              "text": "If a spy knew it was a shift cipher, how many shifts would they need to try to break it?"
+            },
+            {
+              "kind": "say",
+              "text": "Real encryption uses enormous numbers, so it would take computers millions of years to guess."
+            },
+            {
+              "kind": "ask",
+              "text": "An email says 'Your account is locked! Click here and type your password.' What clues tell you it might be a trick?"
+            }
+          ]
         },
         {
-          "slug": "digital-20-3-how-ai-learns",
-          "title": "How AI Learns",
+          "slug": "digital-20-3-digital-footprint",
+          "title": "Your Digital Footprint",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "digital_citizenship",
+            "privacy",
+            "footprint",
+            "reputation"
+          ],
+          "interest_tags": [
+            "people",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-20-2-passwords-encryption-scams",
+            "digital-12-1-privacy-passwords",
+            "digital-2-4-kind-online-balance"
+          ],
+          "spark": {
+            "hook": "A photo shared at age 9 can still be found when you're 19. What trail are you leaving every time you go online?",
+            "concept": "Your **digital footprint** is the trail of information about you online: posts, photos, comments, game chats, and also data collected quietly by apps and websites (what you click, where you are). Some is **active** (you shared it), some **passive** (collected without you noticing). Things online can be **copied, saved and spread**, even after you delete them. Before posting, use the **grandparent test**: would you be happy for a grandparent, a teacher, and a future boss to see it? Check app **permissions** too: does a drawing app really need your location?",
+            "narration": "A photo shared at age 9 can still be found when you're 19. What trail are you leaving every time you go online? Your digital footprint is the trail of information about you online: posts, photos, comments, game chats, and also data collected quietly by apps and websites (what you click, where you are). Some is active (you shared it), some passive (collected without you noticing). Things online can be copied, saved and spread, even after you delete them. Before posting, use the grandparent test: would you be happy for a grandparent, a teacher, and a future boss to see it? Check app permissions too: does a drawing app really need your location?",
+            "parent_tip": "Review app permissions together and switch off any that aren't needed. Model it with your own phone first.",
+            "cpa": {
+              "concrete": "Walk across a tray of flour or sand and look at the footprints you can't fully wipe away.",
+              "pictorial": "With a grown-up, open a device's settings and list which apps can use location, camera and microphone.",
+              "abstract": "Footprint = what you share (active) + what is collected (passive)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a PASSIVE part of your digital footprint?",
+                "choices": [
+                  "An app recording your location while you play",
+                  "A comment you typed",
+                  "A photo you posted",
+                  "A video you uploaded"
+                ],
+                "answer": 0,
+                "explain": "Collected without you actively sharing it."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You delete a post after an hour. Is it definitely gone?",
+                "choices": [
+                  "No, someone may have saved or shared it",
+                  "Yes, always",
+                  "Only on Tuesdays",
+                  "Yes, if it was short"
+                ],
+                "answer": 0,
+                "explain": "Copies can spread."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A colouring app asks for your location and microphone. The best choice is",
+                "choices": [
+                  "say no, since a colouring app doesn't need them",
+                  "allow everything",
+                  "give it your address",
+                  "delete your other apps"
+                ],
+                "answer": 0,
+                "explain": "Only grant what an app needs."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the grandparent test and use it on one thing you might post.",
+                "look_for": [
+                  "Names the test",
+                  "Applies it to an example",
+                  "Makes a decision with a reason"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Your digital footprint is",
+                "choices": [
+                  "the trail of information about you online",
+                  "your shoe size",
+                  "a computer virus",
+                  "a password"
+                ],
+                "answer": 0,
+                "explain": "Everything you leave behind online."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Everything you do online leaves a trail. Let's see how hard it is to wipe away!"
+            },
+            {
+              "kind": "do",
+              "text": "Walk across a tray of flour or sand. Try to brush away your footprints. Can you get rid of every trace?"
+            },
+            {
+              "kind": "ask",
+              "text": "Online, what kinds of things leave a trail? Which do you choose to share, and which get collected without you noticing?"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, open a device's settings and check which apps can use location, camera and microphone."
+            },
+            {
+              "kind": "ask",
+              "text": "Use the grandparent test: would you be happy for a grandparent, a teacher and a future boss to see it?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-20-4-training-testing-model",
+          "title": "Training & Testing a Model",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
@@ -3334,13 +4268,13 @@
             "games"
           ],
           "prerequisites": [
-            "digital-20-2-passwords-encryption-scams"
+            "digital-12-4-how-ai-learns"
           ],
           "spark": {
             "hook": "Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn?",
-            "concept": "**Machine learning** finds patterns in **training data** instead of following hand-written rules. A classifier is trained on labelled examples, then **tested** on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. **Generative AI** (like chatbots) predicts likely next words or pixels.",
-            "narration": "Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn? Machine learning finds patterns in training data instead of following hand-written rules. A classifier is trained on labelled examples, then tested on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. Generative AI (like chatbots) predicts likely next words or pixels.",
-            "parent_tip": "Google's Teachable Machine runs in the browser and is instantly understandable.",
+            "concept": "Last year you learned that AI learns from examples. Now let's measure it. Data scientists split examples into a **training set** (to learn from) and a **test set** the model has **never seen**. **Accuracy** = correct answers ÷ test examples. A model that only memorised its training examples does badly on new ones; that's called **overfitting**. A **confidence** score tells how sure the model is, but sure is not the same as right. **Generative AI** (like chatbots) predicts likely next words, so it can sound confident and still be wrong.",
+            "narration": "Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn? Last year you learned that AI learns from examples. Now let's measure it. Data scientists split examples into a training set (to learn from) and a test set the model has never seen. Accuracy = correct answers ÷ test examples. A model that only memorised its training examples does badly on new ones; that's called overfitting. A confidence score tells how sure the model is, but sure is not the same as right. Generative AI (like chatbots) predicts likely next words, so it can sound confident and still be wrong.",
+            "parent_tip": "Use Teachable Machine: train on 20 photos, then test on 10 new ones and calculate accuracy together. Try testing on the training photos too and compare.",
             "cpa": {
               "concrete": "Train a free classifier (Teachable Machine) on two hand gestures.",
               "pictorial": "Chart accuracy before and after adding more examples.",
@@ -3362,6 +4296,26 @@
                 ],
                 "answer": 0,
                 "explain": "Patterns from data."
+              },
+              {
+                "kind": "number",
+                "prompt": "A model got 18 of 20 test pictures right. What is its accuracy in percent?",
+                "answer": 90,
+                "unit": "%",
+                "explain": "18 ÷ 20 = 0.9 = 90%."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A model scores 100% on its training photos but 55% on new photos. This is called",
+                "choices": [
+                  "overfitting",
+                  "perfect learning",
+                  "encryption",
+                  "bias-free"
+                ],
+                "answer": 0,
+                "hint": "Did it see the new photos while training?",
+                "explain": "It memorised instead of learning the pattern."
               },
               {
                 "kind": "number",
@@ -3400,10 +4354,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "AI learns from examples. But how do we know if it really learned?"
+            },
+            {
+              "kind": "do",
+              "text": "Train a free classifier (like Teachable Machine) on two hand gestures with 20 pictures each."
+            },
+            {
+              "kind": "do",
+              "text": "Test it on 10 new pictures it has never seen. Count how many it got right."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the accuracy? Correct answers ÷ total tests. Turn it into a percent."
+            },
+            {
+              "kind": "ask",
+              "text": "Why test on new pictures instead of the training ones? What does it mean if it only works on pictures it already saw?"
+            }
+          ]
         },
         {
-          "slug": "digital-20-4-ai-bias-responsible-tech",
+          "slug": "digital-20-5-ai-bias-responsible-tech",
           "title": "AI Bias & Responsible Tech",
           "difficulty": 4,
           "is_core": false,
@@ -3419,7 +4395,7 @@
             "community"
           ],
           "prerequisites": [
-            "digital-20-3-how-ai-learns"
+            "digital-20-4-training-testing-model"
           ],
           "spark": {
             "hook": "A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong?",
@@ -3483,7 +4459,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "AI is only as fair as the examples it learns from."
+            },
+            {
+              "kind": "do",
+              "text": "Train your classifier using only pictures of your own hand. Then test it on someone else's hand."
+            },
+            {
+              "kind": "ask",
+              "text": "Did it work as well? Why not?"
+            },
+            {
+              "kind": "say",
+              "text": "If training data leaves some people out, the AI works worse for them. That's called AI bias."
+            },
+            {
+              "kind": "ask",
+              "text": "What rules would you make for a company using AI to make big decisions about people?"
+            }
+          ]
         }
       ],
       "osce_stations": [

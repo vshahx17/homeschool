@@ -4,39 +4,59 @@ qtr: 4
 idea: The internet is a network of networks that sends information in packets using agreed protocols. Strong passwords, encryption and careful thinking keep us safe. AI systems learn patterns from data, so they can be helpful, biased or wrong.
 std: ['CSTA: 1B-NI-04 Model how information is broken into packets', 'CSTA: 1B-NI-05 Protect personal information', 'CSTA: 2-NI-05 (extension) Encryption and cybersecurity', 'AI4K12: Big Idea 3 Learning; Big Idea 5 Societal Impact', 'Cambridge Lower Secondary Computing: Stage 7 Networks and digital communication', 'ISTE: 2d Digital Citizen — manage personal data', 'Gifted: CyberPatriot elementary and picoCTF-style puzzles']
 p:
-- t: How the Internet Works
+- t: IP Addresses, DNS & Routers
   d: 4
   tags: [internet, packets, ip_address, protocols]
   int: [coding, games]
   hook: When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly?
-  idea: The **internet** connects billions of devices. Data is split into **packets**, each labelled with a destination **IP address** and sequence number. **Routers** pass packets along the best path; at the end, they're reassembled in order. **Protocols** (like TCP/IP and HTTPS) are the agreed rules.
+  idea: 'You already know messages travel in **packets**. Here''s how they find the way. Every device online has an **IP address**, like `142.250.72.14`. People remember names, so the **DNS** works like a phone book that turns `example.com` into an IP address. **Routers** read each packet''s address and pass it along the best path, maybe through 10 or more routers. **Protocols** are the agreed rules: **TCP** makes sure every packet arrives and is put back in order, and **HTTPS** locks the conversation so others can''t read it.'
   cpa: [Write a message on 6 numbered cards; send them via different family members; reassemble., Draw a network map with routers and paths., 'Split, address, route, reassemble.']
-  tip: Run a 'traceroute' together on a computer to see the real hops to a website.
-  q: ['> Order how a message travels | Split into packets | Each packet gets an address | Routers forward packets | Packets reassembled in order :: Packet switching.', '? An IP address is like | *a home address for a device on the internet | a password | a website name | a cable :: It identifies the destination.', '? Packets have sequence numbers so | *they can be put back in order | they go faster | they look nice | they never get lost :: Order on arrival.']
+  k: ["You know messages travel in packets. But how does each packet find its way?", "do: Write a message on 6 numbered cards. Send them through different family members to the same person, who puts them back in order.", "ask: What did each card need written on it to reach the right person and go in the right order?", "Every device has an IP address, like a house address. DNS turns names like example.com into those numbers.", "ask: Why do we type website names instead of IP addresses? What job do routers do?"]
+  tip: Run a traceroute on a computer together (or a visual traceroute website) to see the real routers a packet passes through.
+  q: ['> Order how a message travels | Split into packets | Each packet gets an address | Routers forward packets | Packets reassembled in order :: Packet switching.', '? DNS is like a phone book because it | *turns a website name into an IP address | stores your photos | blocks viruses | makes Wi-Fi faster :: Name → number.', '? An IP address is like | *a home address for a device on the internet | a password | a website name | a cable :: It identifies the destination.', '? Packets have sequence numbers so | *they can be put back in order | they go faster | they look nice | they never get lost :: Order on arrival.']
   r: ['? Devices that pass packets along the internet are | *routers | printers | monitors | keyboards :: Routing.']
-  id: how-internet-works
-- t: Passwords, Encryption & Scams
+  id: ip-dns-routers
+  pre: ['digital:internet-safety']
+- t: Ciphers, Encryption & Phishing
   d: 4
   tags: [cybersecurity, encryption, passwords, phishing]
   int: [spy, detective, coding]
   hook: Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you?
   idea: '**Encryption** scrambles a message so only someone with the **key** can read it. A **Caesar cipher** shifts letters; modern encryption uses huge numbers. **Strong passwords** are long passphrases, unique per site, with two-factor authentication. **Phishing** tricks people into giving away information; check senders and never share passwords.'
   cpa: [Make a cipher wheel and encode a secret message with shift 3., Rate 5 passwords from weak to strong and explain why., 'Long, unique, secret.']
+  k: ["Encryption scrambles a message so only someone with the key can read it.", "do: Make a cipher wheel. Encode a secret message with a shift of 3 and give it to your grown-up to decode.", "ask: If a spy knew it was a shift cipher, how many shifts would they need to try to break it?", "Real encryption uses enormous numbers, so it would take computers millions of years to guess.", "ask: An email says 'Your account is locked! Click here and type your password.' What clues tell you it might be a trick?"]
   tip: 'Have him spot the clues in a fake phishing email: urgency, odd sender, a strange link.'
   q: ['? With a Caesar shift of 3, the letter A becomes | *D | C | B | Z :: A → B → C → D.', '? The strongest password is | *purple-tiger-jumps-42-rivers | password123 | his birthday | 1234 :: Long passphrases win.', '? An email says ''Your game account will be deleted in 1 hour! Click here and enter your password.'' This is probably | *phishing | a real warning | a prize | a friend :: Urgency plus password request.']
   r: ['? Encryption makes a message readable only by someone with | *the key | the internet | a bigger screen | Wi-Fi :: Key unlocks it.']
   id: passwords-encryption-scams
-- t: How AI Learns
+  pre: ['digital:privacy-passwords']
+- t: Your Digital Footprint
+  id: digital-footprint
+  d: 4
+  m: 12
+  tags: [digital_citizenship, privacy, footprint, reputation]
+  int: [people, games]
+  hook: A photo shared at age 9 can still be found when you're 19. What trail are you leaving every time you go online?
+  idea: 'Your **digital footprint** is the trail of information about you online: posts, photos, comments, game chats, and also data collected quietly by apps and websites (what you click, where you are). Some is **active** (you shared it), some **passive** (collected without you noticing). Things online can be **copied, saved and spread**, even after you delete them. Before posting, use the **grandparent test**: would you be happy for a grandparent, a teacher, and a future boss to see it? Check app **permissions** too: does a drawing app really need your location?'
+  cpa: [Walk across a tray of flour or sand and look at the footprints you can't fully wipe away., 'With a grown-up, open a device''s settings and list which apps can use location, camera and microphone.', Footprint = what you share (active) + what is collected (passive).]
+  k: ["Everything you do online leaves a trail. Let's see how hard it is to wipe away!", "do: Walk across a tray of flour or sand. Try to brush away your footprints. Can you get rid of every trace?", "ask: Online, what kinds of things leave a trail? Which do you choose to share, and which get collected without you noticing?", "do: With your grown-up, open a device's settings and check which apps can use location, camera and microphone.", "ask: Use the grandparent test: would you be happy for a grandparent, a teacher and a future boss to see it?"]
+  tip: Review app permissions together and switch off any that aren't needed. Model it with your own phone first.
+  pre: [passwords-encryption-scams, 'digital:privacy-passwords', 'digital:kind-online-balance']
+  q: ['? Which is a PASSIVE part of your digital footprint? | *An app recording your location while you play | A comment you typed | A photo you posted | A video you uploaded :: Collected without you actively sharing it.', '? You delete a post after an hour. Is it definitely gone? | *No, someone may have saved or shared it | Yes, always | Only on Tuesdays | Yes, if it was short :: Copies can spread.', '? A colouring app asks for your location and microphone. The best choice is | *say no, since a colouring app doesn''t need them | allow everything | give it your address | delete your other apps :: Only grant what an app needs.', '@ Explain the grandparent test and use it on one thing you might post. | Names the test | Applies it to an example | Makes a decision with a reason']
+  r: ['? Your digital footprint is | *the trail of information about you online | your shoe size | a computer virus | a password :: Everything you leave behind online.']
+- t: Training & Testing a Model
   d: 4
   tags: [machine_learning, training_data, classification]
   int: [animals, coding, games]
   hook: Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn?
-  idea: '**Machine learning** finds patterns in **training data** instead of following hand-written rules. A classifier is trained on labelled examples, then **tested** on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. **Generative AI** (like chatbots) predicts likely next words or pixels.'
+  idea: Last year you learned that AI learns from examples. Now let's measure it. Data scientists split examples into a **training set** (to learn from) and a **test set** the model has **never seen**. **Accuracy** = correct answers ÷ test examples. A model that only memorised its training examples does badly on new ones; that's called **overfitting**. A **confidence** score tells how sure the model is, but sure is not the same as right. **Generative AI** (like chatbots) predicts likely next words, so it can sound confident and still be wrong.
   cpa: [Train a free classifier (Teachable Machine) on two hand gestures., Chart accuracy before and after adding more examples., Data → patterns → predictions.]
-  tip: Google's Teachable Machine runs in the browser and is instantly understandable.
-  q: ['? Machine learning systems learn mainly from | *examples in training data | magic | a single rule | the user''s mood :: Patterns from data.', '# An AI got 45 of 50 test photos right. What percent is that? = 90 :: 45 ÷ 50 = 0.9.', '? A chatbot can give a confident wrong answer because it | *predicts likely words, not checked facts | is lying on purpose | is broken | is a person :: Prediction ≠ truth.']
+  k: ["AI learns from examples. But how do we know if it really learned?", "do: Train a free classifier (like Teachable Machine) on two hand gestures with 20 pictures each.", "do: Test it on 10 new pictures it has never seen. Count how many it got right.", "ask: What's the accuracy? Correct answers ÷ total tests. Turn it into a percent.", "ask: Why test on new pictures instead of the training ones? What does it mean if it only works on pictures it already saw?"]
+  tip: 'Use Teachable Machine: train on 20 photos, then test on 10 new ones and calculate accuracy together. Try testing on the training photos too and compare.'
+  q: ['? Machine learning systems learn mainly from | *examples in training data | magic | a single rule | the user''s mood :: Patterns from data.', '# A model got 18 of 20 test pictures right. What is its accuracy in percent? = 90 % :: 18 ÷ 20 = 0.9 = 90%.', '? A model scores 100% on its training photos but 55% on new photos. This is called | *overfitting | perfect learning | encryption | bias-free :: It memorised instead of learning the pattern. ;; Did it see the new photos while training?', '# An AI got 45 of 50 test photos right. What percent is that? = 90 :: 45 ÷ 50 = 0.9.', '? A chatbot can give a confident wrong answer because it | *predicts likely words, not checked facts | is lying on purpose | is broken | is a person :: Prediction ≠ truth.']
   r: ['? Testing an AI on new examples checks whether it | *works on data it hasn''t seen | memorised the answers | is fast | is friendly :: Generalisation.']
-  id: how-ai-learns
+  id: training-testing-model
+  pre: ['digital:how-ai-learns']
 - t: AI Bias & Responsible Tech
   d: 4
   x: 1
@@ -44,6 +64,7 @@ p:
   int: [debate, community]
   hook: A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong?
   idea: '**AI bias** happens when training data doesn''t represent everyone, so the AI works worse for some groups. Responsible technologists test with diverse data, explain how systems work, protect privacy and keep humans in charge of big decisions.'
+  k: ["AI is only as fair as the examples it learns from.", "do: Train your classifier using only pictures of your own hand. Then test it on someone else's hand.", "ask: Did it work as well? Why not?", "If training data leaves some people out, the AI works worse for them. That's called AI bias.", "ask: What rules would you make for a company using AI to make big decisions about people?"]
   tip: 'Discuss: when should a human always make the decision instead of an AI?'
   q: ['? AI bias most often comes from | *training data that leaves some groups out | evil robots | slow computers | too much electricity :: Data shapes the model.', '? A fair way to test an AI is to | *check it with diverse examples | test only on one person | never test it | trust it :: Diverse testing.', '@ Should an AI decide who gets into a school? Argue your view. | Clear position | Mentions bias or fairness | A role for humans']
   r: ['? Keeping ''a human in the loop'' means | *people review important AI decisions | AI controls humans | no one checks | robots vote :: Human oversight.']

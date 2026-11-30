@@ -11,6 +11,7 @@ p:
   hook: A game says 'Too high!' or 'Too low!' or 'You got it!' How does code decide which one to say?
   idea: '**Conditionals** let code choose: `if guess > secret:` runs one block, `elif guess < secret:` another, `else:` the last. Comparisons (`>`, `<`, `==`, `!=`) are **True** or **False**. `and` / `or` combine conditions.'
   cpa: [Play a 'guess my number' game out loud with if/else rules., Draw a flowchart with diamond decision shapes., == means 'is equal to'; = means 'store'.]
+  k: ["Code can make choices, just like you do!", "do: Play guess my number out loud. Your grown-up picks a number. For each guess, they say 'too high', 'too low' or 'got it'.", "ask: That's three possible answers. How would you write that as if, elif and else?", "do: Write it in Python: if guess > secret: print('Too high'), elif guess < secret: print('Too low'), else: print('Got it!').", "ask: What's the difference between = and == in Python?"]
   tip: 'The = vs. == mix-up is the #1 beginner bug. Make it a family joke.'
   q: ['? if age >= 10 is True when age is | *10 | 9 | 5 | 0 :: >= includes equal.', '? Which checks if x equals 5? | *x == 5 | x = 5 | x => 5 | x is five :: == compares.', '? temp = 30. if temp > 25 print ''hot'', elif temp > 15 print ''warm'', else ''cold''. Output? | *hot | warm | cold | hot and warm :: The first True branch wins.']
   r: ['? if raining and cold is True only when | *both are True | either is True | neither is True | it''s Tuesday :: and needs both.']
@@ -22,21 +23,38 @@ p:
   hook: Instead of writing the house-drawing code ten times for a whole street, what if you could just say 'house' ten times?
   idea: 'A **function** is a named mini-program: `def square(size):` ... then call `square(50)`. A **parameter** (size) lets the same function do slightly different jobs. Functions make code shorter, clearer and easier to fix: **decomposition** in action.'
   cpa: [Write a 'recipe card' for making a sandwich with a filling parameter., 'Draw a function as a machine: input → process → output.', 'def name(parameter):']
+  k: ["A function is like a recipe card. Write it once, use it again and again!", "do: Write a sandwich recipe card where the filling is a blank. Make a cheese one and a jam one using the same card.", "ask: The blank on the card is like a parameter. What does a parameter let you do?", "do: In Python, write def square(size): with a turtle loop inside. Call square(50) and square(100).", "ask: How did one function make two different squares?"]
   tip: Have him build a 'street' program from house(), tree() and car() functions.
   q: ['? def greet(name): print(''Hi '' + name). What does greet(''Leo'') show? | *Hi Leo | Hi name | greet Leo | nothing :: The parameter becomes ''Leo''.', '? Why use functions? | *Reuse code and make it easier to fix | Make code longer | Make it slower | Hide bugs :: Write once, use many times.', '# def double(n): return n * 2. What is double(double(3))? = 12 :: double(3) = 6, double(6) = 12.']
   r: ['? In def tree(height):, height is a | *parameter | loop | string | bug :: Input to the function.']
   id: functions-parameters
-- t: Debugging Like a Detective
+- t: Lists Hold Many Things
+  id: python-lists
+  d: 4
+  m: 14
+  tags: [python, lists, loops, data]
+  int: [games, coding]
+  hook: Your game needs to remember 50 high scores. Would you really make 50 variables called score1, score2, score3...?
+  idea: 'A **list** stores many values in one variable: `pets = [''cat'', ''dog'', ''fish'']`. Each item has an **index** (its position), and Python starts counting at **0**, so `pets[0]` is `''cat''`. `len(pets)` tells how many items. `pets.append(''hamster'')` adds one to the end. A `for` loop can visit every item: `for p in pets: print(p)`. Lists plus loops let a few lines of code handle a thousand items.'
+  cpa: ['Line up 4 labelled cups, numbered 0 to 3, each holding a slip of paper. Fetch cup 0, then cup 2.', Draw a list as boxes in a row with the index under each box., 'pets[0] = first item; len(pets) = how many; last item = pets[len(pets) − 1].']
+  k: ["What if your game needs to remember 50 scores? A list can hold them all in one place!", "do: Line up 4 cups numbered 0, 1, 2, 3, each with a slip of paper inside. Fetch cup 0. Then cup 2.", "ask: Why do you think Python starts counting at 0 instead of 1?", "do: In Python, write pets = ['cat', 'dog', 'fish']. Print pets[0], then len(pets). Then pets.append('hamster') and print the whole list.", "ask: How could a for loop print every pet, even if the list had 1,000 pets?"]
+  tip: The zero-start index trips everyone up. Use the numbered-cups model until he says 'index 0' without thinking.
+  pre: [functions-parameters, turtle-graphics-loops]
+  q: ['? colours = [''red'', ''green'', ''blue'']. What is colours[1]? | red | *green | blue | an error :: Counting starts at 0. ;; Which item is at position 0?', '# nums = [4, 8, 15, 16, 23]. What does len(nums) give? = 5 :: Five items.', '? After pets = [''cat''] and pets.append(''dog''), pets is | *[''cat'', ''dog''] | [''dog'', ''cat''] | [''dog''] | [''catdog''] :: append adds to the end.', '# scores = [3, 5, 2]. A loop adds every score to a total that starts at 0. What is the total? = 10 :: 3 + 5 + 2.', '@ Explain why a list is better than lots of separate variables for a high-score table. | One name for many values | Loops can visit every item | Easy to add more']
+  r: ['? In Python, the first item in a list is at index | *0 | 1 | -1 | first :: Python counts from 0.']
+- t: Reading Python Error Messages
   d: 4
   tags: [debugging, testing, error_types]
   int: [detective, coding]
   hook: The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them?
-  idea: 'Bugs come in types: **syntax errors** (Python can''t read it), **runtime errors** (crashes while running, like dividing by zero) and **logic errors** (runs but gives wrong answers). Debug with a plan: **reproduce** it, **read the error**, **print** values, change **one thing**, **retest**.'
+  idea: 'Text code has three kinds of bugs. **Syntax errors**: Python can''t read it (a missing colon or bracket). **Runtime errors**: it crashes while running (dividing by zero, a variable that doesn''t exist). **Logic errors**: it runs but gives the wrong answer. Python''s **traceback** points to the problem: read the **last line first** (the error type), then the **line number**. Then use your block-coding detective plan: reproduce, **print** values, change **one thing**, retest.'
   cpa: [Fix 5 'buggy' programs with one bug each., 'Keep a bug journal: bug, clue, fix.', 'Reproduce, isolate, fix, retest.']
-  tip: Rubber-duck debugging is real. Have him explain the code line by line to a toy.
+  k: ["Python's error messages are clues from a helpful detective. Let's learn to read them!", "do: Run a program with a missing colon after an if. Look at the last line of the error first. Then find the line number.", "ask: What type of error was it? Syntax, runtime or logic?", "do: Now try print(10 / 0). Read the error type.", "A logic error is the sneakiest: the program runs but gives the wrong answer, and Python can't tell you!", "ask: How would you hunt down a logic error? (Hint: print values to see what's happening.)"]
+  tip: 'Last year he debugged block code. Now deliberately break working Python in three ways and have him read each traceback aloud: error type, then line number.'
   q: ['~ Sort the bugs | Syntax error: missing colon after if, unclosed bracket / Runtime error: dividing by zero, using an undefined variable / Logic error: average adds but forgets to divide :: Three bug types.', '> Order the debugging steps | Reproduce the bug | Read the error message | Print variable values | Change one thing | Retest :: The detective method.', '? A program for area prints width + height instead of width * height. This is a | *logic error | syntax error | runtime error | feature :: It runs but is wrong.']
   r: ['? Adding print() lines while debugging helps you | *see variable values as the program runs | speed it up | delete bugs automatically | draw :: Look inside.']
-  id: debugging-like-detective
+  id: python-error-types
+  pre: [functions-parameters, 'digital:debugging-like-detective']
 - t: Number Guessing Game
   d: 4
   x: 1
@@ -44,6 +62,7 @@ p:
   int: [games, coding]
   hook: Can you write a game that picks a secret number and tells you 'higher' or 'lower' until you win, counting your guesses?
   idea: 'A **while loop** repeats *until* a condition changes: `while guess != secret:`. `random.randint(1, 100)` picks a number. A counter variable tracks guesses. Combining loops, conditionals and variables makes a real game.'
+  k: ["Let's put it all together and build a real game!", "do: Use import random and secret = random.randint(1, 100) to pick a secret number.", "do: Write a while loop: while guess != secret: ask for a guess, then say 'too high' or 'too low'. Count the guesses.", "ask: What's the smartest guessing strategy? How many guesses should it take at most?", "ask: What happens if someone types a word instead of a number? How could you protect your game?"]
   tip: Ask him the best guessing strategy. It leads straight into the binary search Pearl.
   q: ['? A while loop keeps running | *while its condition is True | exactly 10 times | until the screen is full | once :: Condition-controlled.', '? random.randint(1, 6) acts like | *rolling a die | flipping a coin | counting to 6 | drawing a hexagon :: Random 1 to 6.', '@ Describe the best strategy to guess a number from 1 to 100 in the fewest tries. | Guess the middle | Halve the range each time | About 7 guesses']
   r: ['? while lives > 0: stops when | *lives reaches 0 | lives is 10 | the user types stop | never :: The condition becomes False.']
