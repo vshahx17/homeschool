@@ -29,6 +29,12 @@ export type AvItem =
 
 export type CpaSteps = { concrete: string; pictorial: string; abstract: string };
 
+/**
+ * One beat of Lumi's kid-level coaching, spoken to the child (not the parent).
+ * say = Lumi explains or shows; do = a hands-on step the child does now; ask = a thinking question to answer aloud.
+ */
+export type CoachStep = { kind: "say" | "do" | "ask"; text: string };
+
 export type Pearl = {
   slug: string;
   title: string;
@@ -50,6 +56,11 @@ export type Pearl = {
     cpa?: CpaSteps;
     parent_tip: string;
   };
+  /**
+   * Lumi's guided lesson in the child's own language: the "I do, we do" before the check.
+   * When absent, the lesson player builds one from the spark (hook, idea, CPA steps).
+   */
+  coach?: CoachStep[];
   /** Step 2: Interactive AV Check. Under pass_percent queues a 5-minute review in 7 days. */
   check: { type: AssessmentType; pass_percent: number; items: AvItem[] };
   /** The 5-minute review / reinforcement version. */

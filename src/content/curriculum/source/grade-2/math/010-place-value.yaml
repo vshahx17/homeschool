@@ -15,6 +15,7 @@ p:
   idea: We write numbers by counting crates (hundreds), rods (tens) and loose stones (ones). In 346 the 3 means 3 crates, the 4 means 4 rods and the 6 means 6 loose stones. Ten ones can always be traded for one ten, and one ten can be opened up into ten ones. The amount never changes, only the packaging.
   narr: 'Welcome to the cargo bay! Captain Bundle has a rule: ten loose star-stones make one rod, and ten rods make one crate. When we write a number, each spot tells us how many crates, rods and loose stones there are. Let''s pack some cargo!'
   cpa: ['Count out 34 dried beans or pasta pieces. Bundle tens into small cups or zip bags. How many full bags? How many loose?', 'Draw each ten as a tall stick and each one as a dot. Draw 34, then 43. What changed?', Write 34 = 3 tens + 4 ones = 30 + 4.]
+  k: ["Let's be Captain Bundle's helpers! Loose stones are hard to count, so we pack them into tens.", "do: Grab a big handful of beans or pasta. Count out 10 and put them in a cup. Keep making cups of 10 until you can't.", "ask: How many full cups did you make? How many beans are still loose? Say your number as 'cups' and 'loose'.", "Each cup is a ten and each loose bean is a one. So 3 cups and 4 loose beans is 34. The number tells you how it's packed!", "ask: If you tip one cup out, do you have more beans, fewer, or the same? Why?"]
   tip: Let him do the bundling with his hands before any writing. If he says '23 tens' for 230 he has the deep idea; celebrate it.
   q:
   - kind: choice
@@ -41,6 +42,7 @@ p:
   hook: A secret agent writes 507 as 500 + 7. Her partner writes it as 5 hundreds and 7 ones. Are they sending the same message?
   idea: '**Standard form** is how we usually write a number: 507. **Expanded form** splits it by place: 500 + 0 + 7, or 500 + 7. **Word-and-unit form** says 5 hundreds, 0 tens, 7 ones. All three name the same amount, like three outfits on the same person.'
   cpa: ['Build 362 with crates, rods and stones, then pull the three piles apart.', 'Draw place-value cards: a 300 card with a 60 card and a 2 card laid on top.', 362 = 300 + 60 + 2 = 3 hundreds + 6 tens + 2 ones.]
+  k: ["A number can wear different outfits and still be the same number. Let's dress one up!", "do: Write 362 on a piece of paper. Under it, write 300, then 60, then 2, each on its own little slip.", "ask: Stack the slips on top of each other so the zeros hide. What number do you see? Now spread them out. What does each slip mean?", "300 + 60 + 2 is called expanded form. It shows how much each digit is really worth."]
   tip: Place-value 'arrow cards' (300, 60, 2 stacked) are easy to make from index cards and make expanded form physical.
   q: ['# What is 400 + 30 + 9 in standard form? = 439 :: 4 hundreds, 3 tens, 9 ones.', '? Which is the expanded form of 806? | 80 + 6 | *800 + 6 | 800 + 60 | 8 + 0 + 6 :: The 8 is worth 800 and the 6 is worth 6; the zero holds the tens place.', '# 7 hundreds + 15 ones = ? = 715 :: 700 + 15 = 715. Fifteen ones is 1 ten and 5 ones.']
   r: ['? 300 + 9 is | 39 | *309 | 390 :: No tens, so a zero sits in the tens place.']
@@ -52,6 +54,7 @@ p:
   hook: A cheque says 'four hundred twelve dollars' in words and $412 in digits. Why would a bank want both?
   idea: 'We read numbers by place: hundreds first, then the tens-and-ones part as one word. 412 is **four hundred twelve**; 690 is **six hundred ninety**. Hyphens join tens and ones: 47 is **forty-seven**. Writing numbers in words makes them hard to change, which is why cheques use both.'
   cpa: [Say a number aloud while pointing at each place card., 'Match word cards (four hundred, twelve) to digit cards.', 'Words ↔ digits, both ways.']
+  k: ["Numbers have names, just like you! We say the hundreds first, then the rest.", "do: Find three numbers around your home: on a clock, a box, a book page or a door. Read each one out loud.", "ask: How do you say 412? How do you say 690? Which part of the name tells you the hundreds?", "When we write a number in words, like forty-seven, the little dash joins the tens and the ones."]
   tip: Practise with real prices and street numbers on walks. Spelling 'forty' (no u) is worth a quick note.
   q: ['# Write ''six hundred five'' in digits. = 605 :: No tens, so 6-0-5.', '? How do you write 940 in words? | nine hundred four | *nine hundred forty | ninety-four hundred | nine forty :: 9 hundreds and 4 tens.', '? Which is spelled correctly? | fourty-two | *forty-two | fortytwo | four-ty two :: Forty has no u, and a hyphen joins tens and ones.']
   r: ['# Write ''two hundred eighteen'' in digits. = 218 :: 200 + 18.']
@@ -63,6 +66,7 @@ p:
   hook: The Romans had no symbol for zero. Try writing 'three hundred and five' without one. What goes wrong?
   idea: 'Zero is a **placeholder**: it holds an empty place so the other digits stay where they belong. Without it, 305 and 35 would look the same. Zero was developed as a written number by mathematicians in **India** and spread through the Islamic world to Europe. It changed math forever.'
   cpa: [Build 305 with crates and stones and leave an empty rod tray. Point to the gap., Draw a place-value chart and write 0 in the empty column., 305 ≠ 35 because the 0 keeps the 3 in the hundreds place.]
+  k: ["Zero might look like nothing, but it has a very important job. It holds a place open!", "do: Write 3 and 5 on two cards. Put them side by side. Now slide a 0 card between them.", "ask: What number did you have before? What number do you have now? How did the 0 change the 3?", "Zero keeps the 3 in the hundreds house. Without it, 305 would shrink to 35!"]
   tip: Ask what number you'd get if the zero 'fell out' of 4,007. The answer (47) shows its job vividly.
   q: ['? In 708, the zero tells us | there is nothing | *there are no tens | there are no hundreds | the number is small :: It holds the tens place empty.', '# What number has 6 hundreds, no tens and 2 ones? = 602 :: The zero holds the tens place.', '@ Explain why 350 and 35 are different numbers, even though both use a 3 and a 5. | The zero moves the digits up a place | 3 means 300 in 350 | 3 means 30 in 35']
   r: ['? Which is greater: 503 or 530? | 503 | *530 :: Same hundreds; 3 tens beats 0 tens.']
@@ -74,6 +78,7 @@ p:
   hook: Mile markers on a highway jump by 5s. A hiking trail marks every 100 metres. How do you count to 1,000 without saying every number?
   idea: '**Skip counting** means jumping by the same amount: by 5s (5, 10, 15…), 10s (10, 20, 30…) or 100s (100, 200, 300…). You can start anywhere: from 35 by 10s goes 45, 55, 65. Skip counting is the road to multiplication.'
   cpa: ['Hop along a number line chalked on the driveway, counting by 5s.', Shade every 10th square on a hundreds chart and spot the column., 'Count by 100s from 250: 350, 450, 550…']
+  k: ["Counting every number is like walking. Skip counting is like riding a bike: you go faster with big jumps!", "do: Stand up and jump once for each number as you count by 5s: 5, 10, 15, 20… How far can you go?", "ask: Now count by 10s starting at 35. What do you notice about the ones digit?", "Skip counting is the secret road to multiplication. You'll use it again and again!"]
   tip: Count by 5s using a clock face and by 10s using dimes. Real objects make the jumps meaningful.
   q: ['> Continue the 5s highway | 65 | 70 | 75 | 80 :: Add 5 each time.', '# Count by 10s from 47. What is the fourth number after 47? = 87 :: 57, 67, 77, 87.', '? Counting by 100s from 320, which number do you say? | 330 | *720 | 750 | 1,032 :: 420, 520, 620, 720: the tens and ones stay the same.']
   r: ['# Count back by 10s from 93: 93, 83, 73, ___ = 63 :: Subtract 10 each time.']
@@ -85,6 +90,7 @@ p:
   hook: Your score is 487. You earn a 10-point bonus, then a 100-point bonus. Can you know your new score instantly, without adding?
   idea: Adding or subtracting **10** only changes the **tens digit**; adding or subtracting **100** only changes the **hundreds digit**, unless you cross a boundary. 487 + 10 = 497 and 497 + 10 = 507 (ten tens make a new hundred!).
   cpa: [Add or remove a rod or crate from a built number and read it., 'Use a hundreds chart: down one row is +10, up one row is −10.', Only the tens (or hundreds) digit moves.]
+  k: ["Here's a magic trick: you can add 10 without counting at all. Just watch one digit!", "do: Build 487 with beans in cups (or draw 4 big squares, 8 sticks and 7 dots). Add one more stick of ten.", "ask: Which digit changed? Which digits stayed the same?", "Adding 10 changes only the tens digit, unless you have 10 tens. Then they bundle into a new hundred!"]
   tip: The boundary-crossing case (497 + 10) is where the real understanding shows. Spend time there.
   q: ['# What is 100 more than 638? = 738 :: Only the hundreds digit changes.', '# What is 10 less than 402? = 392 :: Open a hundred: 40 tens − 1 ten = 39 tens, so 392.', '? 595 + 10 = | 5,105 | *605 | 695 | 596 :: Nine tens plus one ten makes a new hundred.']
   r: ['# 10 more than 290 is ___ = 300 :: 29 tens + 1 ten = 30 tens.']
@@ -98,6 +104,7 @@ p:
   idea: 'To compare numbers, start at the biggest place. More crates always wins, no matter how many rods or stones the other number has. If the crates tie, compare rods, then stones. The symbols < and > open their wide side toward the bigger number. A number line shows how far apart numbers are, not just which is bigger. Even better than asking which is bigger: ask how far apart. Jump to friendly landmarks like 100 or 250 to measure any distance quickly.'
   narr: When numbers race, the hundreds go first! Whoever has more hundreds wins. If it's a tie, we check the tens, then the ones. Let's find the biggest asteroid.
   cpa: ['Build 409 and 490 with bags of ten and loose beans (or draw crates). Which pile is bigger?', 'Draw a number line from 0 to 1,000 with marks at each hundred. Place 409, 490 and 94 on it.', Write 490 > 409 > 94 and read it aloud.]
+  k: ["To find the bigger number, look at the biggest place first. Hundreds are the boss!", "do: Write 409, 490 and 94 on three slips. Line them up from smallest to biggest.", "ask: Why is 94 the smallest even though it has a 9 at the front?", "The open mouth of < or > always faces the bigger number, like a hungry crocodile."]
   tip: Ask 'How much bigger?' as well as 'Which is bigger?'. It plants subtraction as distance.
   q: ['? Which asteroid is heavier: 409 tonnes or 490 tonnes? | 409 | *490 :: Both have 4 hundreds. 490 has 9 tens, 409 has 0 tens.', '> Put these from least to greatest. | 189 | 198 | 819 | 891 :: Compare hundreds first: 1 hundred comes before 8 hundreds. Then compare tens.', '? Which symbol makes this true?  3 hundreds and 5 ones  ___  35 | < | *> | = :: 3 hundreds and 5 ones is 305, which is greater than 35. ;; Write the first number in digits first.', '# Make the greatest 3-digit number using the digits 4, 0 and 7 once each. = 740 :: Put the biggest digit in the biggest place: 7 hundreds, 4 tens, 0 ones.', '? Which number sits exactly halfway between 70 and 130? | 90 | *100 | 105 | 110 :: The distance is 60. Half of 60 is 30, and 70 + 30 = 100. ;; How far is it from 70 to 130? Take half of that.', '? On a number line, which number is closest to 500? | 452 | 541 | *509 | 560 :: 509 is only 9 away from 500. 452 is 48 away.', '@ Why is 409 bigger than 399, even though 399 has two big nines? | Compares the hundreds place first | Says 409 has 4 hundreds and 399 has only 3 | Mentions 409 is past 400 on the number line', '? Which number sits at the exact halfway point between 70 and 130? | 90 | *100 | 105 | 110 :: The total distance from 70 to 130 is 60. Half of 60 is 30. Jump 30 steps forward from 70! ;; The total distance from 70 to 130 is 60. Half of 60 is 30. Jump 30 steps forward from 70!', '@ Tap the mic and explain: Why is 409 larger than 399, even though 399 has two big nines in it? | Mentions hundreds place | Mentions 400 | Mentions 300 | Mentions place value | Hint if stuck: Always compare the biggest place value on the left first!']
   r: ['# Make the smallest 3-digit number with the digits 3, 9 and 1. = 139 :: Smallest digit in the biggest place: 139.', '? Which is less: 671 or 617? | 671 | *617 :: Same hundreds; 1 ten is less than 7 tens.']
@@ -111,6 +118,7 @@ p:
   hook: A long-jump pit is 0 to 10 metres. Where would you mark a 4-metre jump without a ruler?
   idea: On a number line, every number has a **place**, and the distance between numbers matters. To place a number, find the halfway point and other landmarks first. 250 sits halfway between 0 and 500; 750 sits three-quarters of the way to 1,000.
   cpa: [Stretch a rope across the room labelled 0 and 100; stand where 30 would be., 'Mark 0 and 1,000 on paper, then place 500, 250 and 900.', Halfway landmarks make good estimates.]
+  k: ["Every number has its own spot on the number line. Let's find spots without a ruler!", "do: Put a sock at one end of the room for 0 and a shoe at the other end for 100. Stand where you think 50 is.", "ask: Now stand where 30 should be. Is it closer to the sock or the shoe? How did you decide?", "Finding halfway first helps you place any number. That's called a landmark."]
   tip: Ask 'how did you decide?' every time. Reasoning about halfway is the skill, not perfect accuracy.
   q: ['? On a line from 0 to 100, about where is 48? | near 0 | *just before the middle | near 100 | at the end :: 50 is the middle; 48 is just before it.', '# What number is halfway between 300 and 400? = 350 :: Half of the 100-gap is 50.', '? On a line from 0 to 1,000, a dot is about one-quarter of the way. Best estimate? | 100 | *250 | 500 | 750 :: A quarter of 1,000 is 250.']
   r: ['# What number is halfway between 0 and 600? = 300 :: Half of 600.']
@@ -122,6 +130,7 @@ p:
   hook: A toy costs $38. Your friend says 'about $40'. Another says 'about $30'. Who is closer, and how do you know?
   idea: '**Rounding** finds the nearest friendly number. To round 38 to the nearest ten, find the tens it sits between (30 and 40) and see which is closer: 38 is 2 from 40 but 8 from 30, so it rounds to **40**. A number exactly in the middle (35) rounds **up** by convention.'
   cpa: [Draw a 'rounding hill' from 30 up to the top at 35 and down to 40; roll a marble from 38., Mark 30 and 40 on a number line and place 38., 'Look at the ones digit: 0–4 round down, 5–9 round up.']
+  k: ["Rounding means finding the closest friendly ten, like finding the closest bus stop.", "do: Draw a hill. Write 30 at the bottom left, 35 at the top and 40 at the bottom right. Put your finger on 38.", "ask: If you let go, which way would 38 roll? Why?", "38 is closer to 40, so it rounds to 40. If a number sits right on top at 35, we round up."]
   tip: Teach the number-line picture before the 'look at the ones' rule, so the rule makes sense.
   q: ['# Round 63 to the nearest ten. = 60 :: 63 is 3 from 60 and 7 from 70.', '# Round 475 to the nearest ten. = 480 :: Exactly halfway, so round up.', '? Which numbers round to 50? | 44 and 56 | *46 and 54 | 40 and 59 | 55 and 45 :: Numbers from 45 up to 54 round to 50.']
   r: ['# Round 82 to the nearest ten. = 80 :: 2 ones rounds down.']
@@ -133,6 +142,7 @@ p:
   hook: 812 fans came to the school concert. The newsletter says 'about 800 fans'. Is that fair, or should it say 900?
   idea: 'To round to the nearest **hundred**, find the hundreds a number sits between and see which is closer. 812 is between 800 and 900, and much closer to **800**. Look at the **tens** digit: 0–4 round down, 5–9 round up. 650 rounds up to 700.'
   cpa: [Mark 800 and 900 on a number line with 850 in the middle; place 812 and 870., 'Compare distances: 812 − 800 = 12, 900 − 812 = 88.', Tens digit decides when rounding to hundreds.]
+  k: ["Now let's round to the closest hundred. It's the same idea with bigger jumps.", "do: Draw a line from 800 to 900 and mark 850 in the middle. Put a dot for 812.", "ask: Is 812 closer to 800 or 900? Which digit helped you decide?", "When we round to hundreds, the tens digit is the clue: 0 to 4 rolls down, 5 to 9 rolls up."]
   tip: 'Ask why rounding helps: checking answers, quick budgets, headlines. Connect it to estimating sums later.'
   q: ['# Round 349 to the nearest hundred. = 300 :: 4 tens is less than 5 tens, so round down.', '# Round 651 to the nearest hundred. = 700 :: 5 tens rounds up.', '? Rounded to the nearest hundred, which number becomes 500? | 438 | *463 | 551 | 590 :: 463 is between 400 and 500 and closer to 500.']
   r: ['# Round 128 to the nearest hundred. = 100 :: 2 tens rounds down.']
@@ -146,6 +156,7 @@ p:
   idea: 'We bundle in tens because we have ten fingers, but any number can be the bundle size. On Pentar, the places are ones, fives and twenty-fives. Pentar ''23'' means 2 fives and 3 ones, which is our 13. Beep-Bots use bundles of two (binary): each light is worth 1, 2, 4 or 8, doubling each time. Lights ''on, off, on'' with values 4, 2, 1 mean 4 + 1 = 5.'
   narr: On Planet Pentar, they count in fives! When they write two-three, they mean two fives and three ones. That's thirteen in our numbers. And the Beep-Bots count with lights. Each light is worth double the one before it. Let's decode their messages!
   cpa: ['Bundle 13 beans in groups of 5. How many bundles and loose beans? Write it Pentar-style.', 'Draw three light bulbs labelled 4, 2, 1. Shade some in and add their values.', Pentar 23 = 2 × 5 + 3 = 13. Binary 101 = 4 + 0 + 1 = 5.]
+  k: ["We bundle in tens because we have ten fingers. What if you only had five?", "do: Hold up just one hand. Count beans and make a bundle every time you reach 5.", "ask: With 13 beans, how many bundles of 5 do you make? How many are left over?", "On Planet Pentar, 13 is written 23: 2 fives and 3 ones. Same beans, different packing!"]
   tip: 'This is a stretch idea, so expect wonder, not speed. If it lands, ask: ''What would counting look like for an octopus with 8 arms?'''
   pre: [base-ten-bundling]
   q:
@@ -174,6 +185,7 @@ p:
   int: [mystery]
   hook: A mystery number has left clues all over the crime scene. Only a Digit Detective can catch it.
   idea: 'Clue puzzles combine place value with logic. Use one clue to narrow the suspects, then the next clue to narrow them again. When you are counting possibilities, be systematic: list them in order so you never miss one or count one twice.'
+  k: ["Detectives use clues one at a time to catch the suspect. Let's catch a mystery number!", "Every clue crosses out some numbers. Make a list so you don't miss any suspects.", "ask: If a number is between 20 and 30 and its digits add up to 5, who is the suspect?", "ask: How did you make sure you checked every number?"]
   narr: Detective, we have a case! A sneaky number is hiding. Read each clue and cross out the suspects that don't fit. Be systematic, and you'll catch it.
   tip: Offered only when he is accelerating. Let him struggle productively for a few minutes before offering the hint; ask 'What do you know for sure?'
   pre: [comparing-magnitudes]
@@ -188,6 +200,7 @@ p:
   int: [history, puzzles]
   hook: Clock faces, movie credits and the Super Bowl still use Roman numerals. How did Romans write 49 without a zero?
   idea: 'Romans used letters: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000**. Values add up (XVI = 16), but a smaller letter **before** a bigger one subtracts (IV = 4, XL = 40). Roman numerals have **no place value and no zero**, which made arithmetic very hard.'
+  k: ["Long ago, Romans wrote numbers with letters! I is 1, V is 5 and X is 10.", "do: Look at a clock or a book with Roman numerals, or draw a clock face with I to XII.", "ask: Why do you think IV means 4? Where is the I standing, before or after the V?", "Romans had no zero, so big sums were really hard. Our place value is a superpower they didn't have!"]
   tip: Compare it with our base-10 system. Why might place value and zero have won?
   q: ['# What number is XXVII? = 27 :: X + X + V + I + I = 10 + 10 + 5 + 1 + 1.', '? How do Romans write 9? | VIIII | *IX | XI | IIX :: One before ten means 10 − 1.', '# What number is CXLIV? = 144 :: C = 100, XL = 40, IV = 4.']
   r: ['? XL means | 60 | *40 | 15 | 90 :: X before L means 50 − 10.']

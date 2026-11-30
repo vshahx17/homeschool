@@ -19,7 +19,8 @@ Item shorthand (one string per question):
   "~ prompt | Bucket A: x, y / Bucket B: z :: explain"          sort into buckets
   "@ prompt | look for | look for"                              say it aloud
 Pearl keys: t title, d difficulty, m minutes, x stretch, tags, int, hook, idea,
-  cpa [concrete, pictorial, abstract], tip, q check items, r review items, ext.
+  cpa [concrete, pictorial, abstract], tip, q check items, r review items, ext,
+  k [Lumi's coaching, spoken to the child: "plain = Lumi says", "do: hands-on step", "ask: thinking question"].
 OSCE keys: t, set, ask, mat, tw, r [what a 2 looks like for concept, transfer, articulation], ext.
   An r entry may be a {prompt, "0", "1", "2"} map to override the question and the generic 0 and 1 levels.
 Overrides (rarely needed): pearl xp, narr (narration), pre [pearl ids; another subject as "math:arrays-scaling"], type (check type),
@@ -138,6 +139,14 @@ def quote_scalars(text):
     return "\n".join(out)
 
 
+def coach_step(k, where):
+    """Lumi's kid-level coaching: "do: ..." is a hands-on step, "ask: ..." a thinking question, else Lumi says it."""
+    if not isinstance(k, str) or not k.strip():
+        sys.exit(f"{where}: coach steps (k) must be strings")
+    m = re.match(r"^(do|ask):\s*(.+)$", k.strip(), re.S)
+    return {"kind": m.group(1), "text": m.group(2).strip()} if m else {"kind": "say", "text": k.strip()}
+
+
 def resolve_prereqs(chapters, subject, grade):
     """`pre` entries are pearl ids (the slug's tail), so they survive renumbering."""
     known = []
@@ -208,6 +217,8 @@ def compile_file(path: Path, grade: str):
             }
             if p.get("ext"):
                 out["extension"] = p["ext"]
+            if p.get("k"):
+                out["coach"] = [coach_step(k, where) for k in p["k"]]
             pearls.append(out)
             if core:
                 prev = slug

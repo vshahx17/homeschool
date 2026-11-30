@@ -43,6 +43,15 @@ export function validateCurriculum(subjects: SubjectCurriculum[], diagnostic?: D
         const outline = p.depth === "outline";
         if (p.check.items.length < (outline ? 1 : 3)) errors.push(`${pat}: AV check needs at least ${outline ? 1 : 3} items`);
         if (!outline && !p.review.items.length) errors.push(`${pat}: review needs at least 1 item`);
+        if (p.coach) {
+          // Lumi speaks these to the child, so they must be kid-facing, short, and hands-on.
+          if (p.coach.length < 3 || p.coach.length > 8) errors.push(`${pat}: coach needs 3 to 8 steps`);
+          if (!p.coach.some((k) => k.kind === "do" || k.kind === "ask")) errors.push(`${pat}: coach needs a "do" or "ask" step`);
+          for (const k of p.coach) {
+            if (k.text.length > 320) errors.push(`${pat}: coach step is too long for a child: "${k.text.slice(0, 40)}…"`);
+            if (/\b(he|him|his|your child|the child)\b/i.test(k.text)) errors.push(`${pat}: coach steps talk to the child, not about them: "${k.text.slice(0, 50)}…"`);
+          }
+        }
         if (!p.spark.hook || !p.spark.concept || !p.spark.narration) errors.push(`${pat}: spark needs hook, concept and narration`);
         for (const pre of p.prerequisites) {
           if (pre === p.slug) errors.push(`${pat}: lists itself as a prerequisite`);

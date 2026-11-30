@@ -77,6 +77,10 @@ npm test             # engine, planner, continuum and content tests
 - Each chapter ends with an OSCE station (setup, materials, scenario, twist, 3 × 0–2 rubric); later stations are alternates used for 7-day OSCE reviews.
 - The JSON files are build output: edit the YAML. `scripts/import/build_full.py` first built Grade 2 from the full Q1–Q4 plan and is kept for reference only.
 
+## Lumi (guided lessons and the AI helper)
+
+Every Pearl plays as a guided lesson spoken to the child, and an optional Claude-powered helper answers curiosity questions and gives Socratic hints. Set `ANTHROPIC_API_KEY` on the server to enable it; parents switch it on per child. Setup and the safety design: [docs/lumi.md](docs/lumi.md).
+
 ## Install on iPhone
 
 Open the deployed site in Safari, tap **Share → Add to Home Screen**. It opens full-screen with its own icon. On Mac, use Safari **File → Add to Dock** or Chrome **Install**.

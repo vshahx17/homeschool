@@ -213,7 +213,29 @@
             ]
           },
           "depth": "full",
-          "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones."
+          "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be Captain Bundle's helpers! Loose stones are hard to count, so we pack them into tens."
+            },
+            {
+              "kind": "do",
+              "text": "Grab a big handful of beans or pasta. Count out 10 and put them in a cup. Keep making cups of 10 until you can't."
+            },
+            {
+              "kind": "ask",
+              "text": "How many full cups did you make? How many beans are still loose? Say your number as 'cups' and 'loose'."
+            },
+            {
+              "kind": "say",
+              "text": "Each cup is a ten and each loose bean is a one. So 3 cups and 4 loose beans is 34. The number tells you how it's packed!"
+            },
+            {
+              "kind": "ask",
+              "text": "If you tip one cup out, do you have more beans, fewer, or the same? Why?"
+            }
+          ]
         },
         {
           "slug": "math-1-2-expanded-form",
@@ -289,7 +311,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A number can wear different outfits and still be the same number. Let's dress one up!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 362 on a piece of paper. Under it, write 300, then 60, then 2, each on its own little slip."
+            },
+            {
+              "kind": "ask",
+              "text": "Stack the slips on top of each other so the zeros hide. What number do you see? Now spread them out. What does each slip mean?"
+            },
+            {
+              "kind": "say",
+              "text": "300 + 60 + 2 is called expanded form. It shows how much each digit is really worth."
+            }
+          ]
         },
         {
           "slug": "math-1-3-number-names",
@@ -366,7 +406,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Numbers have names, just like you! We say the hundreds first, then the rest."
+            },
+            {
+              "kind": "do",
+              "text": "Find three numbers around your home: on a clock, a box, a book page or a door. Read each one out loud."
+            },
+            {
+              "kind": "ask",
+              "text": "How do you say 412? How do you say 690? Which part of the name tells you the hundreds?"
+            },
+            {
+              "kind": "say",
+              "text": "When we write a number in words, like forty-seven, the little dash joins the tens and the ones."
+            }
+          ]
         },
         {
           "slug": "math-1-4-zero-placeholder",
@@ -445,7 +503,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Zero might look like nothing, but it has a very important job. It holds a place open!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 3 and 5 on two cards. Put them side by side. Now slide a 0 card between them."
+            },
+            {
+              "kind": "ask",
+              "text": "What number did you have before? What number do you have now? How did the 0 change the 3?"
+            },
+            {
+              "kind": "say",
+              "text": "Zero keeps the 3 in the hundreds house. Without it, 305 would shrink to 35!"
+            }
+          ]
         },
         {
           "slug": "math-1-5-skip-counting",
@@ -522,7 +598,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Counting every number is like walking. Skip counting is like riding a bike: you go faster with big jumps!"
+            },
+            {
+              "kind": "do",
+              "text": "Stand up and jump once for each number as you count by 5s: 5, 10, 15, 20… How far can you go?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now count by 10s starting at 35. What do you notice about the ones digit?"
+            },
+            {
+              "kind": "say",
+              "text": "Skip counting is the secret road to multiplication. You'll use it again and again!"
+            }
+          ]
         },
         {
           "slug": "math-1-6-ten-more-less",
@@ -593,7 +687,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Here's a magic trick: you can add 10 without counting at all. Just watch one digit!"
+            },
+            {
+              "kind": "do",
+              "text": "Build 487 with beans in cups (or draw 4 big squares, 8 sticks and 7 dots). Add one more stick of ten."
+            },
+            {
+              "kind": "ask",
+              "text": "Which digit changed? Which digits stayed the same?"
+            },
+            {
+              "kind": "say",
+              "text": "Adding 10 changes only the tens digit, unless you have 10 tens. Then they bundle into a new hundred!"
+            }
+          ]
         },
         {
           "slug": "math-1-7-comparing-magnitudes",
@@ -749,7 +861,25 @@
             ]
           },
           "depth": "full",
-          "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?"
+          "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "To find the bigger number, look at the biggest place first. Hundreds are the boss!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 409, 490 and 94 on three slips. Line them up from smallest to biggest."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is 94 the smallest even though it has a 9 at the front?"
+            },
+            {
+              "kind": "say",
+              "text": "The open mouth of < or > always faces the bigger number, like a hungry crocodile."
+            }
+          ]
         },
         {
           "slug": "math-1-8-number-line-estimation",
@@ -826,7 +956,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every number has its own spot on the number line. Let's find spots without a ruler!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a sock at one end of the room for 0 and a shoe at the other end for 100. Stand where you think 50 is."
+            },
+            {
+              "kind": "ask",
+              "text": "Now stand where 30 should be. Is it closer to the sock or the shoe? How did you decide?"
+            },
+            {
+              "kind": "say",
+              "text": "Finding halfway first helps you place any number. That's called a landmark."
+            }
+          ]
         },
         {
           "slug": "math-1-9-rounding-tens",
@@ -898,7 +1046,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Rounding means finding the closest friendly ten, like finding the closest bus stop."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a hill. Write 30 at the bottom left, 35 at the top and 40 at the bottom right. Put your finger on 38."
+            },
+            {
+              "kind": "ask",
+              "text": "If you let go, which way would 38 roll? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "38 is closer to 40, so it rounds to 40. If a number sits right on top at 35, we round up."
+            }
+          ]
         },
         {
           "slug": "math-1-10-rounding-hundreds",
@@ -970,7 +1136,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Now let's round to the closest hundred. It's the same idea with bigger jumps."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a line from 800 to 900 and mark 850 in the middle. Put a dot for 812."
+            },
+            {
+              "kind": "ask",
+              "text": "Is 812 closer to 800 or 900? Which digit helped you decide?"
+            },
+            {
+              "kind": "say",
+              "text": "When we round to hundreds, the tens digit is the clue: 0 to 4 rolls down, 5 to 9 rolls up."
+            }
+          ]
         },
         {
           "slug": "math-1-11-alien-counting",
@@ -1117,7 +1301,25 @@
             ]
           },
           "depth": "full",
-          "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?"
+          "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "We bundle in tens because we have ten fingers. What if you only had five?"
+            },
+            {
+              "kind": "do",
+              "text": "Hold up just one hand. Count beans and make a bundle every time you reach 5."
+            },
+            {
+              "kind": "ask",
+              "text": "With 13 beans, how many bundles of 5 do you make? How many are left over?"
+            },
+            {
+              "kind": "say",
+              "text": "On Planet Pentar, 13 is written 23: 2 fives and 3 ones. Same beans, different packing!"
+            }
+          ]
         },
         {
           "slug": "math-1-12-digit-detective",
@@ -1190,7 +1392,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Detectives use clues one at a time to catch the suspect. Let's catch a mystery number!"
+            },
+            {
+              "kind": "say",
+              "text": "Every clue crosses out some numbers. Make a list so you don't miss any suspects."
+            },
+            {
+              "kind": "ask",
+              "text": "If a number is between 20 and 30 and its digits add up to 5, who is the suspect?"
+            },
+            {
+              "kind": "ask",
+              "text": "How did you make sure you checked every number?"
+            }
+          ]
         },
         {
           "slug": "math-1-13-roman-numerals",
@@ -1264,7 +1484,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Long ago, Romans wrote numbers with letters! I is 1, V is 5 and X is 10."
+            },
+            {
+              "kind": "do",
+              "text": "Look at a clock or a book with Roman numerals, or draw a clock face with I to XII."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think IV means 4? Where is the I standing, before or after the V?"
+            },
+            {
+              "kind": "say",
+              "text": "Romans had no zero, so big sums were really hard. Our place value is a superpower they didn't have!"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1467,7 +1705,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Doubles are numbers you already know, like 7 + 7 = 14. They can help you with new facts!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a tower of 7 blocks and a tower of 8 blocks. Stand them side by side."
+            },
+            {
+              "kind": "ask",
+              "text": "The towers are almost twins. What is double 7? So what is 7 + 8?"
+            },
+            {
+              "kind": "say",
+              "text": "Using a fact you know to find a new one is real math thinking."
+            }
+          ]
         },
         {
           "slug": "math-2-2-make-a-ten",
@@ -1539,7 +1795,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Ten is the friendliest number. Let's turn a tricky sum into a ten problem!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a ten-frame (2 rows of 5 boxes). Put 8 beans in it. Now add 5 more beans one at a time."
+            },
+            {
+              "kind": "ask",
+              "text": "How many of the 5 beans filled up the frame? How many spilled over?"
+            },
+            {
+              "kind": "say",
+              "text": "8 + 5 became 10 + 3. That's 13! You can do this with any number near a ten."
+            }
+          ]
         },
         {
           "slug": "math-2-3-mental-compensation",
@@ -1665,7 +1939,25 @@
             ]
           },
           "depth": "full",
-          "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198."
+          "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some numbers are prickly, like 48. Some are friendly, like 50. Let's make prickly numbers friendly!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a pile of 48 beans and a pile of 37. Move 2 beans from the 37 pile to the 48 pile."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the total change? Which sum is easier now, 48 + 37 or 50 + 35?"
+            },
+            {
+              "kind": "say",
+              "text": "Moving some from one number to the other keeps the total the same. Wizards call it compensation!"
+            }
+          ]
         },
         {
           "slug": "math-2-4-friendly-pairs",
@@ -1761,7 +2053,25 @@
             ]
           },
           "depth": "full",
-          "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?"
+          "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When you add lots of numbers, turn on your partner radar. Some numbers want to make a ten together!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 17, 26, 13 and 4 on four cards. Pair up the cards that make a ten or a twenty."
+            },
+            {
+              "kind": "ask",
+              "text": "Which numbers are partners? Why does 7 love 3?"
+            },
+            {
+              "kind": "say",
+              "text": "You can add in any order you want. Partners first makes it easy!"
+            }
+          ]
         },
         {
           "slug": "math-2-5-split-strategy",
@@ -1833,7 +2143,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big numbers can come apart into tens and ones, like a toy you take apart and put back together."
+            },
+            {
+              "kind": "do",
+              "text": "Build 46 and 37 with cups of 10 beans and loose beans. Push all the cups together, then all the loose beans together."
+            },
+            {
+              "kind": "ask",
+              "text": "How many tens? How many ones? Can some of the ones make another ten?"
+            },
+            {
+              "kind": "say",
+              "text": "Tens with tens, ones with ones, then put them together. 70 + 13 = 83!"
+            }
+          ]
         },
         {
           "slug": "math-2-6-jump-strategy",
@@ -1905,7 +2233,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be a kangaroo on the number line! Big jumps first, then little hops."
+            },
+            {
+              "kind": "do",
+              "text": "Make a number line with tape on the floor. Start at 57. Take 3 big jumps of 10."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did you land? Now hop 8 more. Where are you now?"
+            },
+            {
+              "kind": "say",
+              "text": "Keep the first number whole, jump the tens, then hop the ones."
+            }
+          ]
         },
         {
           "slug": "math-2-7-adding-three-numbers",
@@ -1977,7 +2323,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When you add three numbers, you get to choose the order. Pick the easiest one!"
+            },
+            {
+              "kind": "do",
+              "text": "Make three piles: 17 beans, 25 beans and 3 beans. Which two piles would you push together first?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why is 17 + 3 a good first step?"
+            },
+            {
+              "kind": "say",
+              "text": "The total stays the same in any order, so look for numbers that make friendly tens."
+            }
+          ]
         },
         {
           "slug": "math-2-8-column-addition",
@@ -2049,7 +2413,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Lining up numbers in columns keeps the ones with the ones and the tens with the tens."
+            },
+            {
+              "kind": "do",
+              "text": "On squared paper, write 324 on top and 51 under it. Make sure the 1 sits right under the 4."
+            },
+            {
+              "kind": "ask",
+              "text": "What happens if the 51 slides to the left by mistake?"
+            },
+            {
+              "kind": "say",
+              "text": "We add the ones first, then the tens, then the hundreds. Neat columns, no mix-ups!"
+            }
+          ]
         },
         {
           "slug": "math-2-9-column-addition-regrouping",
@@ -2121,7 +2503,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sometimes the ones add up to 10 or more. Then Captain Bundle's rule comes back!"
+            },
+            {
+              "kind": "do",
+              "text": "Build 58 and 27 with cups of 10 and loose beans. Push the loose beans together and count them."
+            },
+            {
+              "kind": "ask",
+              "text": "You have 15 loose beans. Can you make a new cup of 10? Where does that cup go?"
+            },
+            {
+              "kind": "say",
+              "text": "We write 5 in the ones and carry the new ten over to the tens column."
+            }
+          ]
         },
         {
           "slug": "math-2-10-adding-hundreds",
@@ -2193,7 +2593,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big numbers can be easy if you start with the biggest part."
+            },
+            {
+              "kind": "say",
+              "text": "Imagine a rocket flying 400 km, then 350 km more. Add the hundreds first: 400 + 300."
+            },
+            {
+              "kind": "ask",
+              "text": "What's 400 + 300? Now add the 50 that's left. Where is the rocket?"
+            },
+            {
+              "kind": "ask",
+              "text": "How could you add 298 + 145 by pretending 298 is 300?"
+            }
+          ]
         },
         {
           "slug": "math-2-11-estimating-sums",
@@ -2271,7 +2689,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "An estimate is a smart guess. It tells you if your answer makes sense."
+            },
+            {
+              "kind": "do",
+              "text": "Pretend to shop! Write three prices: $38, $27, $41. Round each one to the nearest ten."
+            },
+            {
+              "kind": "ask",
+              "text": "About how much is it all together? Do you have enough with $100?"
+            },
+            {
+              "kind": "say",
+              "text": "If you ever get a giant answer by mistake, your estimate will catch it!"
+            }
+          ]
         },
         {
           "slug": "math-2-12-bar-models",
@@ -2369,7 +2805,25 @@
             ]
           },
           "depth": "full",
-          "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight."
+          "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Word problems can feel tangled. A bar model is a picture that untangles them."
+            },
+            {
+              "kind": "do",
+              "text": "Cut a long paper strip for the whole. Cut two shorter strips for the parts and lay them under it."
+            },
+            {
+              "kind": "ask",
+              "text": "If you know the whole and one part, how can you find the other part?"
+            },
+            {
+              "kind": "say",
+              "text": "Draw first, then decide: add, subtract, or split. The picture tells you!"
+            }
+          ]
         },
         {
           "slug": "math-2-13-magic-squares",
@@ -2437,7 +2891,25 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A legend says a turtle had a magic grid on its shell. Every line added up to 15!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 3 by 3 grid. Put 5 in the middle square. Try placing 1 to 9 so each row adds to 15."
+            },
+            {
+              "kind": "ask",
+              "text": "Which pairs of numbers make 10 so they can sit on opposite sides of the 5?"
+            },
+            {
+              "kind": "say",
+              "text": "Checking every row, column and diagonal is how real mathematicians test their ideas."
+            }
+          ]
         }
       ],
       "osce_stations": [

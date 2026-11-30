@@ -33,7 +33,43 @@ export interface FamilyStore {
   setEntry(childId: string, subject: SubjectSlug, chapterSlug: string | null): Promise<LearningState>;
   /** Saves a finished Entry-Point Diagnostic and applies its placement. */
   completeDiagnostic(childId: string, input: DiagnosticSubmission): Promise<LearningState>;
+
+  // --- Lumi, the AI helper ---------------------------------------------------
+  getLumiSettings(childId: string): Promise<LumiSettings>;
+  saveLumiSettings(childId: string, settings: LumiSettings): Promise<void>;
+  /** Every question and answer is kept for the parent to read. */
+  logLumi(childId: string, entry: Omit<LumiLogEntry, "id" | "at" | "seen">): Promise<void>;
+  listLumiLog(childId: string, limit?: number): Promise<LumiLogEntry[]>;
+  markLumiSeen(childId: string, ids: string[]): Promise<void>;
 }
+
+export type LumiSettings = {
+  /** Off until a parent turns it on. */
+  enabled: boolean;
+  /** Ask Lumi: the curiosity chat. */
+  curious: boolean;
+  /** Hints from Lumi inside lessons. */
+  coach: boolean;
+  /** Questions per day across both modes. */
+  dailyLimit: number;
+  /** Read Lumi's words aloud on the device. */
+  readAloud: boolean;
+};
+
+export const DEFAULT_LUMI_SETTINGS: LumiSettings = { enabled: false, curious: true, coach: true, dailyLimit: 25, readAloud: true };
+
+export type LumiLogEntry = {
+  id: string;
+  at: string;
+  mode: "curious" | "coach";
+  pearl_slug?: string | null;
+  question: string;
+  answer: string;
+  category: "ok" | "sensitive" | "off_limits" | "safety_concern" | "personal_info";
+  flagged: boolean;
+  reason?: string | null;
+  seen: boolean;
+};
 
 export type DiagnosticSubmission = {
   placement: PlacementResult;

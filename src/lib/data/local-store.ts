@@ -2,7 +2,8 @@ import type { Child, ChildInput } from "@/lib/types";
 import { SUBJECT_SLUGS, type SubjectSlug } from "@/lib/curriculum/types";
 import * as engine from "@/lib/learning/engine";
 import type { LearningState, Mood, PacingMode } from "@/lib/learning/engine";
-import type { DiagnosticSubmission, FamilyStore, FeedbackInput } from "./store";
+import type { DiagnosticSubmission, FamilyStore, FeedbackInput, LumiLogEntry, LumiSettings } from "./store";
+import { DEFAULT_LUMI_SETTINGS } from "./store";
 import { PinLockedError } from "./store";
 
 const KEY = "lq:local-family:v1";
@@ -168,6 +169,48 @@ export class LocalStore implements FamilyStore {
 
   async completeDiagnostic(childId: string, input: DiagnosticSubmission) {
     return writeLearning(childId, engine.applyPlacement(readLearning(childId), input.placement));
+  }
+
+  async getLumiSettings(childId: string) {
+    return { ...DEFAULT_LUMI_SETTINGS, ...readJson<Partial<LumiSettings>>(`lq:lumi-settings:${childId}:v1`, {}) };
+  }
+
+  async saveLumiSettings(childId: string, settings: LumiSettings) {
+    writeJson(`lq:lumi-settings:${childId}:v1`, settings);
+  }
+
+  async logLumi(childId: string, entry: Omit<LumiLogEntry, "id" | "at" | "seen">) {
+    const key = `lq:lumi-log:${childId}:v1`;
+    const log = readJson<LumiLogEntry[]>(key, []);
+    log.push({ ...entry, id: uuid(), at: new Date().toISOString(), seen: false });
+    writeJson(key, log.slice(-500));
+  }
+
+  async listLumiLog(childId: string, limit = 200) {
+    return readJson<LumiLogEntry[]>(`lq:lumi-log:${childId}:v1`, []).slice(-limit).reverse();
+  }
+
+  async markLumiSeen(childId: string, ids: string[]) {
+    const key = `lq:lumi-log:${childId}:v1`;
+    const set = new Set(ids);
+    writeJson(key, readJson<LumiLogEntry[]>(key, []).map((e) => (set.has(e.id) ? { ...e, seen: true } : e)));
+  }
+}
+
+function readJson<T>(key: string, fallback: T): T {
+  try {
+    const raw = window.localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson(key: string, value: unknown) {
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* storage full or blocked */
   }
 }
 

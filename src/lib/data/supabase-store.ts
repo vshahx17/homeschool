@@ -2,7 +2,8 @@ import type { Child, ChildInput } from "@/lib/types";
 import { getSupabase } from "@/lib/supabase/client";
 import type { SubjectSlug, Tier } from "@/lib/curriculum/types";
 import { emptyLearningState, type LearningState, type Mood, type PacingMode, type PearlProgress, type Review } from "@/lib/learning/engine";
-import type { DiagnosticSubmission, FamilyStore, FeedbackInput } from "./store";
+import type { DiagnosticSubmission, FamilyStore, FeedbackInput, LumiLogEntry, LumiSettings } from "./store";
+import { DEFAULT_LUMI_SETTINGS } from "./store";
 import { PinLockedError } from "./store";
 
 const CHILD_COLUMNS = "id, name, age, grade_level, avatar_config, xp_points";
@@ -271,5 +272,62 @@ export class SupabaseStore implements FamilyStore {
     const rpc = await this.db.rpc("apply_diagnostic_placement", { p_session_id: data.id });
     if (rpc.error) throw rpc.error;
     return this.getLearning(childId);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Lumi
+  // ---------------------------------------------------------------------------
+
+  async getLumiSettings(childId: string): Promise<LumiSettings> {
+    const { data, error } = await this.db.from("children").select("lumi_settings").eq("id", childId).single();
+    if (error) throw error;
+    return { ...DEFAULT_LUMI_SETTINGS, ...((data?.lumi_settings as Partial<LumiSettings>) ?? {}) };
+  }
+
+  async saveLumiSettings(childId: string, settings: LumiSettings) {
+    const { error } = await this.db.from("children").update({ lumi_settings: settings }).eq("id", childId);
+    if (error) throw error;
+  }
+
+  async logLumi(childId: string, entry: Omit<LumiLogEntry, "id" | "at" | "seen">) {
+    const { error } = await this.db.from("lumi_messages").insert({
+      child_id: childId,
+      mode: entry.mode,
+      pearl_slug: entry.pearl_slug ?? null,
+      question: entry.question.slice(0, 2000),
+      answer: entry.answer.slice(0, 8000),
+      category: entry.category,
+      flagged: entry.flagged,
+      reason: entry.reason ?? null,
+    });
+    if (error) throw error;
+  }
+
+  async listLumiLog(childId: string, limit = 200): Promise<LumiLogEntry[]> {
+    const { data, error } = await this.db
+      .from("lumi_messages")
+      .select("id, created_at, mode, pearl_slug, question, answer, category, flagged, reason, seen_by_parent")
+      .eq("child_id", childId)
+      .order("created_at", { ascending: false })
+      .limit(limit);
+    if (error) throw error;
+    return (data ?? []).map((r) => ({
+      id: r.id,
+      at: r.created_at,
+      mode: r.mode,
+      pearl_slug: r.pearl_slug,
+      question: r.question,
+      answer: r.answer,
+      category: r.category,
+      flagged: r.flagged,
+      reason: r.reason,
+      seen: r.seen_by_parent,
+    }));
+  }
+
+  async markLumiSeen(childId: string, ids: string[]) {
+    if (!ids.length) return;
+    const { error } = await this.db.from("lumi_messages").update({ seen_by_parent: true }).eq("child_id", childId).in("id", ids);
+    if (error) throw error;
   }
 }

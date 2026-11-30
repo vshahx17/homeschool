@@ -68,7 +68,7 @@ on conflict (slug) do update set subject_id = excluded.subject_id, grade_level =
 function pearlSql(ch: Chapter, p: Pearl, order: number) {
   // The DB enum describes the dominant interaction; fall back to the first item's kind.
   const type = p.check.type ?? ASSESSMENT_FROM_KIND[p.check.items[0].kind];
-  const av = { pass_percent: p.check.pass_percent, items: p.check.items, parent_tip: p.spark.parent_tip, hook: p.spark.hook, cpa: p.spark.cpa ?? null, extension: p.extension ?? null };
+  const av = { pass_percent: p.check.pass_percent, items: p.check.items, parent_tip: p.spark.parent_tip, hook: p.spark.hook, cpa: p.spark.cpa ?? null, extension: p.extension ?? null, coach: p.coach ?? null };
   return `insert into public.pearls (slug, chapter_id, order_index, title, concept_markdown, narration_text, assessment_type, av_assessment_json,
   review_variant_json, estimated_minutes, xp_reward, difficulty, is_core, concept_tags, interest_tags, prerequisite_slugs)
 values (${q(p.slug)}, (select id from public.chapters where slug = ${q(ch.slug)}), ${order}, ${q(p.title)}, ${q(conceptMarkdown(p))}, ${q(p.spark.narration)},
