@@ -6,14 +6,18 @@ import { Island } from "@/components/kid/Island";
 import { SmileyScale } from "@/components/kid/SmileyScale";
 import { Modal } from "@/components/ui/Modal";
 import { useAppState } from "@/lib/app-state";
-import { CURRICULUM_OUTLINE } from "@/lib/curriculum-outline";
+import { currentChapterIndex } from "@/lib/learning/engine";
+import { useLearning } from "@/lib/learning/use-learning";
 import { SUBJECTS, type Subject } from "@/lib/types";
 
-const LANDMARK = { math: "peaks", ela: "reef", science: "gear", humanities: "compass" } as const;
+const LANDMARK = { math: "peaks", ela: "reef", science: "gear", humanities: "compass", digital: "chip" } as const;
 
 export default function WorldMap() {
   const { activeChild, recordFeedback } = useAppState();
   const [open, setOpen] = useState<Subject | null>(null);
+  const L = useLearning();
+  const content = open ? L.subjects.find((x) => x.subject === open.slug) : undefined;
+  const current = content ? currentChapterIndex(content, L.state) : 0;
 
   return (
     <>
@@ -66,23 +70,34 @@ export default function WorldMap() {
             <h2 className="font-display text-3xl font-semibold">{open.island}</h2>
             <p className="mt-1 text-pearl/70">{open.blurb}</p>
             <ol className="mt-5 space-y-3">
-              {CURRICULUM_OUTLINE[open.slug].map((ch, i) => (
-                <li key={ch.title} className={`rounded-2xl p-4 ring-1 ring-white/10 ${i === 0 ? "bg-white/10" : "bg-white/5 opacity-60"}`}>
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-display text-lg font-medium">
-                      {i + 1}. {ch.title}
-                    </span>
-                    {i > 0 && <span aria-label="Locked">🔒</span>}
-                  </div>
-                  <div className="mt-2 flex gap-1.5" aria-label={`${ch.pearls.length} Pearls`}>
-                    {ch.pearls.map((p) => (
-                      <span key={p} title={p} className="h-3.5 w-3.5 rounded-full bg-[radial-gradient(circle_at_35%_30%,#fffdf6,#ffe6a8_60%,#c9a35a)] opacity-80" />
-                    ))}
-                  </div>
-                </li>
-              ))}
+              {content?.chapters.map((ch, i) => {
+                const unlocked = i <= current;
+                return (
+                  <li key={ch.slug} className={`rounded-2xl p-4 ring-1 ring-white/10 ${i === current ? "bg-white/10" : unlocked ? "bg-white/5" : "bg-white/5 opacity-50"}`}>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-display text-lg font-medium">
+                        {i + 1}. {ch.title}
+                      </span>
+                      {!unlocked && <span aria-label="Locked">🔒</span>}
+                    </div>
+                    {unlocked && <p className="mt-1 text-sm text-pearl/70">{ch.big_idea}</p>}
+                    <div className="mt-2 flex flex-wrap gap-1.5" aria-label={`${ch.pearls.length} Pearls`}>
+                      {ch.pearls.map((p) => {
+                        const done = L.state.progress[p.slug]?.status === "mastered";
+                        return (
+                          <span
+                            key={p.slug}
+                            title={unlocked ? p.title : "A Pearl to discover"}
+                            className={`h-3.5 w-3.5 rounded-full ${done ? "bg-[radial-gradient(circle_at_35%_30%,#fffdf6,#ffe6a8_60%,#c9a35a)] shadow-[0_0_8px_#ffd66b]" : "bg-white/20 ring-1 ring-white/30"}`}
+                          />
+                        );
+                      })}
+                    </div>
+                  </li>
+                );
+              })}
             </ol>
-            <p className="mt-5 rounded-2xl bg-glow/10 p-3 text-center text-sm text-glow">Pearls open here soon. Ask a grown-up which one is today&apos;s!</p>
+            <p className="mt-5 rounded-2xl bg-glow/10 p-3 text-center text-sm text-glow">Glowing Pearls are ones you&apos;ve mastered. Ask a grown-up which one is today&apos;s!</p>
           </div>
         )}
       </Modal>

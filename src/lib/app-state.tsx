@@ -3,7 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import type { Session } from "@supabase/supabase-js";
 import type { Child, ChildInput } from "@/lib/types";
-import { getStore, PinLockedError, type FeedbackInput } from "@/lib/data";
+import { getStore, PinLockedError, type FamilyStore, type FeedbackInput } from "@/lib/data";
 import { getSupabase, isSupabaseConfigured } from "@/lib/supabase/client";
 
 const ACTIVE_CHILD_KEY = "lq:active-child";
@@ -17,6 +17,7 @@ type AppState = {
   status: Status;
   error: string | null;
   backend: "local" | "supabase";
+  store: FamilyStore;
   session: Session | null;
   family: { id: string; name: string } | null;
   childProfiles: Child[];
@@ -185,6 +186,7 @@ export function AppStateProvider({ children }: { children: React.ReactNode }) {
     status,
     error,
     backend: store.kind,
+    store,
     session,
     family,
     childProfiles,

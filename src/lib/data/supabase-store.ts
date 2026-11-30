@@ -151,7 +151,7 @@ export class SupabaseStore implements FamilyStore {
 
     const state = emptyLearningState();
     for (const row of pacing.data ?? []) {
-      const slug = one(row.subjects as { slug: string } | null)?.slug as SubjectSlug | undefined;
+      const slug = one(row.subjects as unknown as { slug: string } | null)?.slug as SubjectSlug | undefined;
       if (!slug) continue;
       state.pacing[slug] = {
         mode: row.mode as PacingMode,
@@ -165,7 +165,7 @@ export class SupabaseStore implements FamilyStore {
       };
     }
     for (const row of progress.data ?? []) {
-      const slug = one(row.pearls as { slug: string } | null)?.slug;
+      const slug = one(row.pearls as unknown as { slug: string } | null)?.slug;
       if (!slug || (row.status !== "mastered" && row.status !== "needs_review")) continue;
       state.progress[slug] = {
         status: row.status as PearlProgress["status"],
@@ -177,7 +177,7 @@ export class SupabaseStore implements FamilyStore {
       };
     }
     for (const row of reviews.data ?? []) {
-      const item = (one(row.pearls as Nest) ?? one(row.osce_stations as Nest)) as Nest;
+      const item = (one(row.pearls as unknown as Nest) ?? one(row.osce_stations as unknown as Nest)) as Nest;
       const subject = subjectOf(item);
       if (!item?.slug || !subject) continue;
       state.reviews.push({ id: row.id, source: row.source as Review["source"], slug: item.slug, subject, kind: row.kind as Review["kind"], due_date: row.due_date, interval_days: row.interval_days, trigger_score: Number(row.trigger_score) });
@@ -194,11 +194,11 @@ export class SupabaseStore implements FamilyStore {
       };
     }
     for (const row of attempts.data ?? []) {
-      const p = one(row.pearls as Nest);
+      const p = one(row.pearls as unknown as Nest);
       if (p?.slug) state.history.push({ at: row.attempted_at, kind: "pearl", slug: p.slug, subject: subjectOf(p), score: Number(row.score_percent) });
     }
     for (const row of osce.data ?? []) {
-      const o = one(row.osce_stations as Nest);
+      const o = one(row.osce_stations as unknown as Nest);
       if (o?.slug) state.history.push({ at: row.performed_at, kind: "osce", slug: o.slug, subject: subjectOf(o), score: row.total_score ?? 0 });
     }
     state.history.sort((a, b) => a.at.localeCompare(b.at));

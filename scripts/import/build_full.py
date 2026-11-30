@@ -213,7 +213,7 @@ def his_osce(chid, prefix):
     return {
         "slug": f"{prefix}-osce-{kebab(o['title'].replace("'s", "s"))}",
         "title": o["title"],
-        "minutes": 15,
+        "minutes": 10,
         "xp": 25,
         "setup": "Lay out: " + "; ".join(o["materials_list"]) + ". Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
         "scenario_prompt": o["scenario_prompt"],

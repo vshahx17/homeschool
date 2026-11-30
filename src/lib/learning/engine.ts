@@ -201,15 +201,18 @@ export type DiagnosticScores = Record<string, 0 | 1 | 2 | null | undefined>;
 
 export function computePlacement(diagnostic: Diagnostic, scores: DiagnosticScores, interests: string[], at = new Date()): PlacementResult {
   const domainPercent: Record<string, number> = {};
+  const domainScored: Record<string, number> = {};
   for (const day of diagnostic.days) {
     const items = day.items.filter((i) => !i.unscored);
     const scored = items.filter((i) => scores[i.key] != null);
     const got = scored.reduce((n, i) => n + (scores[i.key] ?? 0), 0);
     domainPercent[day.domain] = scored.length ? Math.round((got / (scored.length * 2)) * 100) : 0;
+    domainScored[day.domain] = scored.length;
   }
   const { thresholds, subject_domains, tracks } = diagnostic.placement;
   const tierOf = (pct: number): Tier => (pct >= thresholds.tier_3_gifted ? "tier_3_gifted" : pct >= thresholds.tier_2_accelerated ? "tier_2_accelerated" : "tier_1_solid");
-  const executiveLow = (domainPercent.executive_curiosity ?? 100) < 50;
+  // Only an observed Day 4 can lower the pace; an unscored day says nothing.
+  const executiveLow = (domainScored.executive_curiosity ?? 0) > 0 && domainPercent.executive_curiosity < 50;
   const subjects = {} as PlacementResult["subjects"];
   for (const [slug, weights] of Object.entries(subject_domains) as [SubjectSlug, Record<string, number>][]) {
     const total = Object.values(weights).reduce((a, b) => a + b, 0);

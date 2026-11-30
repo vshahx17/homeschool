@@ -1356,7 +1356,7 @@
         {
           "slug": "math-3-osce-bookstore-cashier",
           "title": "The Bookstore Cashier",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Play money ($100, $20, $10, $5, $1); Whiteboard and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "You are running a pop-up bookstore. A customer buys a $27 graphic novel and a $16 science kit, and hands you a $100 bill. Calculate the exact change using the Counting-Up method (no vertical borrowing!) and draw a comparison bar model showing how much more the novel costs than the kit.",
@@ -1725,7 +1725,7 @@
         {
           "slug": "math-4-osce-mystery-vault-lock",
           "title": "The Mystery Vault Lock",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Sealed envelope/box with a small treat or sticker; Whiteboard. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "A treasure box is locked with a 2-clue algebra riddle: Clue 1: (★ + ★) + 6 = 20. Clue 2: ★ + ▲ = 16. Solve for ★ and ▲ using a sketch of a balance scale, then check your answers by plugging them back in.",
@@ -2317,7 +2317,7 @@
         {
           "slug": "math-5-osce-junior-architect",
           "title": "The Junior Architect",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Tape measure or ruler; Graph paper or blank paper; Pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "Measure the dining table (or a rug) in inches to the nearest inch. Sketch a neat blueprint, calculate its total Perimeter, and convert the longest side into feet and leftover inches.",
@@ -2623,7 +2623,7 @@
         {
           "slug": "math-6-osce-chocolate-bar-factory",
           "title": "The Chocolate Bar Factory",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: 24 pennies, blocks, or graph paper. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "You have 24 coins (or LEGO studs) representing chocolate squares. Build ALL possible rectangular chocolate bars (e.g., 1×24, 2×12, 3×8, 4×6) and write the multiplication equation for each.",
@@ -2824,7 +2824,7 @@
         {
           "slug": "math-7-osce-codebreakers-cipher",
           "title": "The Codebreaker's Cipher",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Whiteboard and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "Solve this cryptarithm on the whiteboard:  A B + A B = 1 3 4  (where A and B are digits). Explain every logical deduction out loud—no random guessing!",
@@ -3301,7 +3301,7 @@
         {
           "slug": "math-8-osce-foster-city-cafe-capstone",
           "title": "The Foster City Café Capstone",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Menu card; Play money or real coins/bills; Paper circle + scissors. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "Run a 10-minute family café with a 4-item menu: Waffle ($4.50), Berry Bowl ($3.75), Cocoa ($2.25), Half-Sandwich ($3.50). Take a 3-item order, compute the exact total, make exact change from $20.00, and cut a paper 'pizza' into eighths to serve 3/8 to one guest.",

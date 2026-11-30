@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 
-export function Modal({ open, onClose, children, tone = "light" }: { open: boolean; onClose: () => void; children: React.ReactNode; tone?: "light" | "dark" }) {
+export function Modal({ open, onClose, children, tone = "light", wide = false }: { open: boolean; onClose: () => void; children: React.ReactNode; tone?: "light" | "dark"; wide?: boolean }) {
   return (
     <AnimatePresence>
       {open && (
@@ -16,7 +16,7 @@ export function Modal({ open, onClose, children, tone = "light" }: { open: boole
           <motion.div
             role="dialog"
             aria-modal="true"
-            className={`pb-safe max-h-[92dvh] w-full overflow-y-auto rounded-t-3xl p-6 sm:max-w-md sm:rounded-3xl ${
+            className={`pb-safe max-h-[92dvh] w-full overflow-y-auto rounded-t-3xl p-6 sm:rounded-3xl ${wide ? "sm:max-w-2xl" : "sm:max-w-md"} ${
               tone === "dark" ? "bg-night-800 text-pearl" : "bg-paper text-ink"
             }`}
             initial={{ y: 40, opacity: 0 }}

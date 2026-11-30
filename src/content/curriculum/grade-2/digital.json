@@ -1167,7 +1167,7 @@
         {
           "slug": "digital-3-osce-card-game-algorithm-designer",
           "title": "The Card-Game Algorithm Designer",
-          "minutes": 15,
+          "minutes": 10,
           "xp": 25,
           "setup": "Lay out: Deck of playing cards; Paper and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
           "scenario_prompt": "Using a standard deck of playing cards, write a 3-rule 'Robot Card Game' on paper that uses at least ONE Loop ('Repeat 5 times') and ONE Conditional ('IF heart/diamond THEN ..., ELSE ...'). Test it with me for 5 rounds!",
