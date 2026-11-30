@@ -12,6 +12,7 @@ p:
   hook: 'Three numbers live in a house: 8, 5 and 13. They can make four different number sentences. What are they?'
   idea: 'Addition and subtraction are **inverse** operations: one undoes the other. The family 5, 8, 13 gives 5 + 8 = 13, 8 + 5 = 13, 13 − 8 = 5 and 13 − 5 = 8. If you know one fact, you know the whole family.'
   cpa: ['Make 13 with two colours of cubes (5 red, 8 blue); cover one colour to show subtraction.', 'Draw a number-bond triangle: 13 at the top, 5 and 8 below.', Write all four sentences of the family.]
+  k: ["Three numbers can live together in a family house. If you know one fact, you know them all!", "do: Make 13 with cubes or beans: 5 of one colour and 8 of another.", "ask: Cover the 8. How many are left showing? Now cover the 5. What do you see?", "5 + 8, 8 + 5, 13 − 8 and 13 − 5 all live in the same house. Addition and subtraction undo each other!"]
   tip: Number-bond triangles (whole at top, parts below) make missing-number problems easy later.
   q: ['? Which belongs in the 6, 9, 15 family? | 15 + 6 = 21 | *15 − 9 = 6 | 9 − 6 = 3 | 6 + 15 = 21 :: The whole is 15; the parts are 6 and 9.', '# 14 − 6 = ? (Think: 6 + ? = 14) = 8 :: 6 + 8 = 14.', '~ Sort into the 7, 9, 16 family or not | In the family: 16 − 7 = 9, 9 + 7 = 16 / Not in the family: 9 − 7 = 2, 16 + 9 = 25 :: Only sentences using 7, 9 and 16.']
   r: ['# 17 − 8 = ? = 9 :: 8 + 9 = 17.']
@@ -23,6 +24,7 @@ p:
   hook: You have 760 game coins and spend 300, then 40. Can you track your coins without paper?
   idea: 'Taking away **tens** changes only the tens digit, and taking away **hundreds** changes only the hundreds digit, unless you cross a boundary. 760 − 300 = 460, and 460 − 40 = **420**. For 503 − 10, open a hundred: 50 tens − 1 ten = 49 tens, so **493**.'
   cpa: [Remove crates and rods from a built number., Count back on a number line by 100s and 10s., 'Only the hundreds (or tens) digit changes, unless you cross.']
+  k: ["Taking away tens only changes the tens digit. Let's watch it happen.", "do: Build 760 with drawings: 7 big squares, 6 sticks. Cross out 3 big squares.", "ask: What number is left? Which digit changed?", "ask: Now take away 4 sticks. What's left? How did only one digit change each time?"]
   tip: Practise crossing a hundred (305 − 10) until it's easy. It prepares column subtraction.
   q: ['# 850 − 400 = ? = 450 :: 8 hundreds − 4 hundreds.', '# 372 − 50 = ? = 322 :: 7 tens − 5 tens = 2 tens.', '# 406 − 20 = ? = 386 :: Open a hundred: 40 tens − 2 tens = 38 tens.']
   r: ['# 930 − 200 = ? = 730 :: Hundreds digit drops by 2.']
@@ -34,6 +36,7 @@ p:
   idea: Subtraction is really just **measuring the gap** between two numbers. Instead of borrowing across zeros in `100 - 67`, hop UP from 67 to 70 (+3) and from 70 to 100 (+30). Total gap = `33`!
   narr: Never fear subtracting across zeros again! Let's hop up the number line like a master shopkeeper. Subtraction is really just measuring the gap between two numbers. Instead of borrowing across zeros in 100 - 67, hop UP from 67 to 70 (+3) and from 70 to 100 (+30). Total gap = 33!
   cpa: ['Use coins: price 67¢, pay $1. Count up with 3 pennies and 3 dimes.', 'Draw an open number line: 67 → 70 → 100, label the hops.', 100 − 67 = 3 + 30 = 33.]
+  k: ["Shopkeepers don't take away. They count up from the price to the money you gave!", "do: Put a toy price of 67¢ on a sticky note. Pretend you paid one dollar.", "ask: Count up: 67 to 70 is how much? 70 to 100 is how much? Add the jumps.", "Subtraction is just finding the gap between two numbers. Counting up finds it fast!"]
   tip: Play shop with real coins. Make him count change up from the price instead of subtracting.
   q: ['? Use the Counting-Up trick to find the gap for 200 - 158. | *42 | 52 | 38 | 48 :: Hop from 158 to 160 (+2), then from 160 to 200 (+40). 2 + 40 = 42! ;; Hop from 158 to 160 (+2), then from 160 to 200 (+40). 2 + 40 = 42!', '? Which subtraction problem has the exact same answer as 83 - 29? | *84 - 30 | 82 - 30 | 83 - 30 | 84 - 28 :: Constant Difference! Shift BOTH numbers up by +1 on the number line so the distance stays identical. ;; Constant Difference! Shift BOTH numbers up by +1 on the number line so the distance stays identical.', '# Count up to find 100 − 58. = 42 :: 58 → 60 is 2, 60 → 100 is 40. Total 42. ;; Hop to 60 first.', '@ Explain why counting up from 67 to 100 gives the same answer as 100 − 67. | Subtraction finds the gap or distance | Counting up measures the same gap | Uses friendly landmarks like 70']
   r: ['# Count up: 300 − 275 = ? = 25 :: 275 → 300 is 25.']
@@ -43,6 +46,7 @@ p:
   int: []
   hook: 94 − 38 looks scary. Chop the 38 into friendly chunks and it falls apart.
   idea: 'When subtracting `94 - 38`, break 38 into easy chunks: subtract 30 (`64`), subtract 4 (`60`), then subtract the last 4 (`56`). Or subtract 40 (`54`) and give back the 2 you overshot (`56`)!'
+  k: ["Scary numbers fall apart when you chop them into friendly chunks.", "do: Draw a number line. Start at 94 and jump back 30. Where do you land?", "ask: Now jump back 8 more. Can you do it in two hops, 4 and 4, using the friendly 60?", "Chop the number you're taking away into tens and ones, then take them away one chunk at a time."]
   narr: 'Slice tough subtraction problems into bite-sized friendly chunks! When subtracting 94 - 38, break 38 into easy chunks: subtract 30 (64), subtract 4 (60), then subtract the last 4 (56). Or subtract 40 (54) and give back the 2 you overshot (56)!'
   tip: Ask for two different ways every time. Flexibility is the goal, not one 'right' method.
   q: ['? To solve 125 - 49 mentally, Maya does 125 - 50 = 75. What must she do next? | *Add 1 to get 76 | Subtract 1 to get 74 | Add 10 to get 85 | Nothing, 75 is final :: She subtracted 50 instead of 49—that''s 1 too many! Give that 1 back. ;; She subtracted 50 instead of 49—that''s 1 too many! Give that 1 back.', '# Take away in chunks: 94 − 38 = ? = 56 :: 94 − 30 = 64, 64 − 8 = 56.', '# Overshoot and give back: 152 − 99 = ? = 53 :: 152 − 100 = 52, plus 1 = 53. ;; Take away 100, then give 1 back.', '? Which chunks work for 73 − 26? | *73 − 20 − 6 | 73 − 20 + 6 | 73 − 2 − 6 :: 26 is 20 and 6, and both are taken away.']
@@ -55,6 +59,7 @@ p:
   hook: Mum is 31 years older than you. In 5 years, how much older will she be? Still 31! Can that trick make subtraction easier?
   idea: 'The **difference** between two numbers stays the same if you add (or subtract) the same amount to **both**. So 83 − 29 = 84 − 30 = **54**. Shift both numbers so the second one is friendly. It''s like two people walking together: the gap never changes.'
   cpa: [Two cube towers of 8 and 3; add 2 to each and compare the gap., Show both numbers sliding along a number line together., 83 − 29 = 84 − 30.]
+  k: ["Here's a sneaky trick: if two numbers both move the same amount, the gap between them stays the same!", "do: Make a tower of 8 blocks and a tower of 3. Count the difference. Now add 2 blocks to each tower.", "ask: Is the difference still the same? Why?", "So 83 − 29 is the same as 84 − 30. Move both numbers to make the second one friendly!"]
   tip: The age example is the best explanation. Keep coming back to it.
   q: ['# 62 − 19 = 63 − 20 = ? = 43 :: Add 1 to both.', '? Which is the same as 300 − 198? | 300 − 200 | *302 − 200 | 298 − 200 | 300 − 2 :: Add 2 to both numbers.', '# 105 − 97 = ? = 8 :: 108 − 100 = 8.']
   r: ['# 71 − 48 = ? = 23 :: 73 − 50.']
@@ -65,6 +70,7 @@ p:
   int: [games]
   hook: '''Ben has 19 more than Aria.'' Many kids add 64 + 19 straight away. Draw the bars and the trick disappears.'
   idea: When a problem compares two people—like 'Aria has 18 fewer stickers than Ben'—stack **two bars** one above the other. The overhanging piece is the difference. Never let the word 'more' trick you into adding blindly!
+  k: ["When we compare two amounts, we draw two bars, one on top of the other.", "do: Cut a long strip for Ben's stickers and a shorter one for Aria's. Line them up on the left.", "ask: The extra bit on Ben's strip is the difference. If Ben has 64 and Aria has 46, how long is the extra bit?", "Draw the bars first. Then you'll know whether to add or subtract!"]
   narr: Stack two bars to expose the hidden trick in comparison word problems! When a problem compares two people—like 'Aria has 18 fewer stickers than Ben'—stack two bars one above the other. The overhanging piece is the difference. Never let the word 'more' trick you into adding blindly!
   tip: Have him point to the longer bar before calculating. Who has more? That decides add or subtract.
   q: ['? Ben has 64 marbles. Ben has 19 MORE marbles than Aria. How many marbles does Aria have? | *45 | 83 | 55 | 35 :: Ben''s bar is the LONGER bar (64). Aria''s bar is shorter by 19, so subtract: 64 - 19! ;; Ben''s bar is the LONGER bar (64). Aria''s bar is shorter by 19, so subtract: 64 - 19!', '# Aria has 18 fewer stickers than Ben. Ben has 50. How many does Aria have? = 32 :: Aria''s bar is shorter by 18: 50 − 18 = 32.', '# Leo read 38 pages on Saturday and 25 more on Sunday than Saturday. How many pages on Sunday? = 63 :: 38 + 25 = 63.', '? ''Mia has 12 more cards than Sam. Together they have 40.'' What''s the first step? | *Take the extra 12 away, then split the rest equally | Add 40 and 12 | Split 40 in half :: 40 − 12 = 28, half is 14. Sam 14, Mia 26.']
@@ -77,6 +83,7 @@ p:
   hook: Big subtractions like 785 − 342 look scary. What if you only ever had to subtract one column at a time?
   idea: 'In **column subtraction**, line up places and subtract each column, **starting with the ones**: 785 − 342 → 5 − 2 = 3 ones, 8 − 4 = 4 tens, 7 − 3 = 4 hundreds, so **443**. The top number is the whole; you''re taking a part away from each place.'
   cpa: ['Build 785 with crates, rods and stones; remove 342 place by place.', 'Write both numbers on squared paper under H, T, O.', 'Subtract ones, then tens, then hundreds.']
+  k: ["Big subtractions get easy when you take away one column at a time.", "do: Write 785 on top and 342 underneath, lined up. Draw a line under them.", "ask: Start with the ones: 5 take away 2. Then the tens. Then the hundreds. What's the answer?", "Always start with the ones. That gets you ready for regrouping next time!"]
   tip: 'Before any calculation, have him estimate: about 800 − 300 = 500.'
   q: ['# 896 − 254 = ? = 642 :: 6 − 4, 9 − 5, 8 − 2.', '# 579 − 46 = ? = 533 :: Line up the ones: 9 − 6, 7 − 4, 5 hundreds.', '? In column subtraction you start with the | hundreds | *ones | biggest digit | top left :: Ones first, so regrouping can flow left later.']
   r: ['# 648 − 135 = ? = 513 :: No regrouping needed.']
@@ -88,6 +95,7 @@ p:
   hook: In 52 − 27, you can't take 7 ones from 2 ones. Captain Bundle has a solution in the cargo bay. What is it?
   idea: 'When the top digit is too small, **regroup**: open one ten into 10 ones. 52 − 27: 5 tens 2 ones becomes 4 tens 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. Answer **25**. The number hasn''t changed, only how it''s packaged.'
   cpa: [Build 52 with rods and stones; open a rod into 10 stones before subtracting., 'Cross out the 5, write 4, and write 12 in the ones.', 52 = 40 + 12.]
+  k: ["Sometimes the top digit is too small to take away from. Captain Bundle opens a ten!", "do: Build 52 with 5 cups of 10 and 2 loose beans. Try to take away 7 loose beans.", "ask: You can't! What if you tip one cup out? How many loose beans now?", "Opening a ten gives you 12 ones. The number didn't change, just its packaging. Now 12 − 7 works!"]
   tip: 'The common error is ''smaller from bigger'' (7 − 2 = 5). Ask: are we taking away 7 or 2?'
   q: ['# 63 − 28 = ? = 35 :: Regroup: 5 tens 13 ones. 13 − 8 = 5; 5 − 2 = 3.', '# 524 − 167 = ? = 357 :: Regroup in the ones and the tens.', '? A student writes 74 − 38 = 44. What mistake did they make? | Added instead | *Subtracted 4 from 8 instead of regrouping | Forgot the tens | Nothing :: 8 − 4 is the wrong way round; regroup to 14 − 8 = 6. The answer is 36.']
   r: ['# 81 − 46 = ? = 35 :: 7 tens 11 ones minus 4 tens 6 ones.']
@@ -99,6 +107,7 @@ p:
   hook: You worked out 403 − 178 = 225. How could you prove it's right without doing it again?
   idea: 'Because addition undoes subtraction, you can **check** any subtraction by adding: if 403 − 178 = 225, then 225 + 178 must equal **403**. If it doesn''t, find the mistake. Checking with the inverse is what careful mathematicians do.'
   cpa: ['Take 178 beans from a pile of 403 (or a smaller example), then put them back.', 'Draw a bar: whole 403, parts 178 and 225.', Difference + part = whole.]
+  k: ["Here's how to prove your subtraction is right without doing it again.", "do: Take 8 beans away from 13. Count what's left. Now put the 8 back.", "ask: Did you get 13 again? So if 13 − 8 = 5, what must 5 + 8 equal?", "Adding undoes taking away. Check every subtraction by adding back!"]
   tip: Make checking routine on every regrouping problem for a week.
   q: ['? To check 92 − 37 = 55, you should calculate | 92 + 37 | *55 + 37 | 55 − 37 | 92 − 55 :: The answer plus the part taken away gives the whole.', '? Maya says 300 − 126 = 184. Check it: 184 + 126 = | 300 | *310, so she''s wrong | 284 | 174 :: 300 − 126 is 174.', '# Check by adding: 518 − 249 = ? = 269 :: 269 + 249 = 518.']
   r: ['? If 71 − 26 = 45, then which is true? | 45 − 26 = 71 | *45 + 26 = 71 | 71 + 45 = 26 :: Inverse check.']
@@ -110,6 +119,7 @@ p:
   hook: A zoo had 85 penguins. 24 moved to a new zoo, then 17 chicks hatched. How many penguins now? Two things happened, so there are two steps.
   idea: 'Some stories need **two steps**. Draw a bar model, decide what to find first, then use that answer in step 2: 85 − 24 = 61, then 61 + 17 = **78**. Always ask: does my answer make sense in the story?'
   cpa: [Act it out with toy animals or beans., Draw one bar for step 1 and extend it for step 2., Write two number sentences.]
+  k: ["Some stories have two things happening. So we need two steps!", "do: Line up 10 toy animals. Move 4 away, then bring 3 new ones in.", "ask: What happened first? What happened second? How many now?", "Solve step 1, then use that answer for step 2. Ask: does my answer make sense?"]
   tip: Ask him to underline what the question is actually asking. Many errors come from answering the wrong question.
   q: ['# A library had 120 books, lent out 45, then got 30 back. How many books are in the library? = 105 :: 120 − 45 = 75, 75 + 30 = 105.', '# Ana has 50 stickers. Ben has 18 fewer. How many do they have together? = 82 :: Ben has 32; 50 + 32 = 82.', '> Order the steps for ''Leo had $40, earned $15, then spent $22'' | Find 40 + 15 = 55 | Find 55 − 22 = 33 | Check: does $33 make sense? :: Step 1, step 2, check.']
   r: ['# 64 children; 29 go home, then 12 arrive. How many now? = 47 :: 35 + 12.']
@@ -121,6 +131,7 @@ p:
   hook: A plane flew 912 km and a train went 388 km. About how much further did the plane go?
   idea: 'Round each number to a friendly hundred (or ten), then subtract: 912 − 388 → 900 − 400 = **500**. The exact answer (524) should be close. Estimating first helps you spot answers that are way off.'
   cpa: [Place both numbers on a number line marked in hundreds., Write estimate and exact answer side by side., 'Round, subtract, compare.']
+  k: ["Before you subtract, make a smart guess. It catches mistakes!", "do: Round 912 to the nearest hundred. Round 388 too. Subtract the friendly numbers.", "ask: Is the real answer going to be close to 500? Why?", "If your exact answer is far from your estimate, check your work!"]
   tip: Ask whether the estimate is likely too big or too small, and why. That's sophisticated reasoning.
   q: ['# Estimate 793 − 412 by rounding to hundreds. = 400 :: 800 − 400.', '? Tom calculated 602 − 298 = 104. Is that sensible? | Yes | *No, about 600 − 300 = 300 | No, about 900 | Can''t tell :: The real answer is 304.', '# Estimate 87 − 39 by rounding to tens. = 50 :: 90 − 40.']
   r: ['# Estimate 510 − 190 to the nearest hundred. = 300 :: 500 − 200.']
@@ -132,6 +143,7 @@ p:
   int: [puzzles, science_magic]
   hook: Pick a two-digit number, reverse its digits, and subtract the smaller from the bigger. 72 − 27 = 45. 91 − 19 = 72. Notice anything magic?
   idea: Reversing a two-digit number and subtracting always gives a **multiple of 9** (9, 18, 27, 36…). Why? 72 is 7 tens + 2, and 27 is 2 tens + 7; their difference is 5 tens − 5 ones = 5 × 9. Patterns like this are a mathematician's favourite clues.
+  k: ["Let's find some number magic!", "do: Pick a two-digit number like 72. Flip it to 27. Subtract the smaller from the bigger.", "do: Try it with three more numbers. Write down each answer.", "ask: What do all your answers have in common? Are they all in the 9 times table?"]
   tip: Let him try ten numbers before telling him the pattern. Then ask him to explain why it works.
   q: ['# 83 − 38 = ? = 45 :: 5 × 9.', '? Reversing and subtracting always gives a multiple of | 2 | 5 | *9 | 10 :: 9, 18, 27, 36, 45…', '@ Explain why 61 − 16 must be a multiple of 9. | Uses tens and ones | Difference of digits is 5 | 5 tens minus 5 ones is 5 nines']
   r: ['# 94 − 49 = ? = 45 :: Another multiple of 9.']

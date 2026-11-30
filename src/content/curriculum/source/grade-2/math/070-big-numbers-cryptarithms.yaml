@@ -2,41 +2,58 @@ t: Big Numbers, Algorithms & Cryptarithms
 id: big-numbers-cryptarithms
 qtr: 4
 idea: The same place-value rules work from ones to millions, which is why stacking algorithms work.
-std: ['Beast Academy: 2D Ch.10-11', 'Singapore Dimensions: 2B', 'CCSS: 2.NBT.A.1 Hundreds, tens and ones', 'CCSS: 2.NBT.B.7 Add and subtract within 1,000', 'Cambridge Primary Mathematics: Stage 3 Number — place value', 'Gifted: MOEMS-style logic puzzles']
+std: ['CCSS: 2.NBT.A.1 Hundreds, tens and ones', 'CCSS: 2.NBT.B.7 Add and subtract within 1,000 using models and place value', 'CCSS: 2.NBT.B.9 Explain why addition and subtraction strategies work', 'CCSS: 4.NBT.A.2 Read and compare multi-digit numbers (stretch)', 'Beast Academy: 2D Ch.10-11', 'Singapore Dimensions: 2B', 'Cambridge Primary Mathematics: Stage 3 Number — place value', 'Gifted: MOEMS-style logic puzzles']
 p:
 - t: Thousands to Millions (Magnitude Sense)
   id: thousands-millions
   d: 4
-  tags: [thousands_millions]
-  int: []
-  hook: Blast off into the Thousands and Millions!
-  idea: Each comma jumps by a factor of **1,000**! 1,000 seconds is ~16 minutes; **1,000,000 seconds** is ~11.5 days! Understanding place-value commas lets you read and compare massive numbers like `4,080,502` effortlessly.
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? In the number 354,820, what is the value of the digit 5? | *50,000 | 5,000 | 500 | 500,000 :: Count the places from the right: ones, tens, hundreds, thousands, TEN-THOUSANDS! ;; Count the places from the right: ones, tens, hundreds, thousands, TEN-THOUSANDS!']
-  r: []
-  depth: outline
+  x: 1
+  tags: [place_value, large_numbers, magnitude]
+  int: [space, science_magic]
+  hook: If you counted one number every second, day and night, how long would it take to reach a million? Guess first!
+  idea: 'Ten hundreds make **1,000**. A thousand thousands make **1,000,000** (one million). The **commas** split big numbers into groups of three, so you can read them: 4,080,502 is **four million, eighty thousand, five hundred two**. 1,000 seconds is about **17 minutes**, but 1,000,000 seconds is about **11 and a half days**!'
+  cpa: ['Stack 10 hundred-squares (paper) to make 1,000. Imagine 1,000 of those stacks.', Write big numbers in a place-value chart with commas between groups., '1,000 × 1,000 = 1,000,000.']
+  k: ['Numbers keep growing past 1,000! Let''s feel how big a million really is.', 'ask: Guess: how long would it take to count to a million, one number each second?', 'It would take about 11 and a half days, with no sleeping! A thousand only takes about 17 minutes.', 'do: Write 4080502. Put commas every three digits from the right. Now read it out loud!']
+  tip: The seconds comparison is the hook that sticks. Let the guess be wild first.
+  q: ['# How many hundreds make one thousand? = 10 :: Ten hundreds.', '? Which is ''two million, three hundred thousand''? | 2,030,000 | *2,300,000 | 230,000 :: Millions, then thousands.', '? Which is bigger: 99,999 or 100,000? | 99,999 | *100,000 :: 100,000 has more digits.']
+  r: ['# How many thousands make a million? = 1000 :: A thousand thousands.']
 - t: Why Stacking Algorithms Work (Regrouping)
   id: why-stacking-algorithms-work
-  d: 4
-  tags: [why_stacking_algorithms]
-  int: []
-  hook: Unlock the secret behind carrying and borrowing in giant multi-digit problems!
-  idea: Now that you master mental math, the vertical stacking algorithm is super fast for giant numbers! When you 'carry a 1' from the ones to the tens, you're simply trading **10 ones for 1 ten**.
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? Solve 4,678 + 2,545. | *7,223 | 6,113 | 7,123 | 7,213 :: Ones: 8+5=13 (carry 1 ten). Tens: 7+4+1=12 (carry 1 hundred). Hundreds: 6+5+1=12 (carry 1 thousand)! ;; Ones: 8+5=13 (carry 1 ten). Tens: 7+4+1=12 (carry 1 hundred). Hundreds: 6+5+1=12 (carry 1 thousand)!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [regrouping, algorithms, place_value, reasoning]
+  int: [building, detective]
+  hook: When you 'carry the 1', what is the 1 really? A ten? A one? Something else? Let's open up the algorithm and look inside.
+  idea: 'Every step of column addition is a **trade**. In 368 + 275, 8 + 5 = 13 ones = **1 ten and 3 ones**, so the carried 1 is a **ten**. Then 6 + 7 + 1 = 14 tens = **1 hundred and 4 tens**, so that carried 1 is a **hundred**. Subtraction ''borrowing'' is the same trade backwards: open 1 ten into 10 ones.'
+  cpa: ['Solve 368 + 275 with paper crates, rods and stones, trading as you go. Then write the column version side by side.', Draw the place-value mat next to the written algorithm and draw an arrow for each trade., 368 + 275 = 643; each carry is one trade.]
+  k: [Let's open up the column trick and see the secret inside!, 'do: Build 368 and 275 with cups of 10 beans, bags of 100 (or drawings). Push the loose beans together.', 'ask: You have 13 loose beans. What trade can you make? So what does the little carried 1 really mean?', 'Every carry is a trade: 10 ones for a ten, or 10 tens for a hundred. The algorithm just writes down the trades!']
+  tip: Ask 'what is that 1 worth?' each time a carry happens. If the child says 'ten', the algorithm is understood, not memorised.
+  q: ['? In 368 + 275, the 1 carried from the ones column is worth | 1 | *10 | 100 :: 13 ones = 1 ten + 3 ones.', '# 368 + 275 = ? = 643 :: Two trades: ones and tens.', '? In 403 − 158, to subtract the ones you must first | *open a hundred into tens, then a ten into ones | add 10 | swap the digits :: There are no tens to open, so start with the hundred.', '@ Explain what ''carrying'' really does. | Ten ones become one ten | Ten tens become one hundred | The amount doesn''t change']
+  r: ['# 457 + 386 = ? = 843 :: Trade in the ones and tens.']
+- t: Which Strategy Is Smartest?
+  id: choosing-strategies
+  d: 3
+  tags: [mental_math, strategies, reasoning]
+  int: [puzzles, games]
+  hook: 'Three kids solve 399 + 248. One stacks columns. One splits hundreds, tens and ones. One says: "399 is almost 400!" Who finishes first?'
+  idea: Good mathematicians **choose** a strategy by looking at the numbers first. Numbers near a hundred → **compensation** (399 + 248 = 400 + 248 − 1). Lots of regrouping → **columns**. Friendly tens → **split** or **jump**. Then **explain why** the strategy works.
+  cpa: ['Race a grown-up: they must use columns while you pick any strategy.', Write one problem solved three ways side by side., 'Look first, then choose.']
+  k: [You know lots of strategies now! The trick is picking the best one for each problem., 'ask: Look at 399 + 248. What do you notice about 399?', 'do: Solve it the ''almost 400'' way. Then solve it with columns. Which felt easier?', 'ask: When would columns be the better choice? Can you find a problem where they are?']
+  tip: Ask 'why did you choose that way?' more than 'what's the answer?'
+  q: ['? Best strategy for 499 + 136? | columns | *think 500 + 136, then take 1 | count on by ones :: 499 is almost 500.', '# Use compensation: 298 + 457 = ? = 755 :: 300 + 457 = 757, take back 2.', '# Use counting up: 700 − 685 = ? = 15 :: 685 → 690 → 700.']
+  r: ['# 601 − 299 = ? = 302 :: Constant difference: 602 − 300.']
 - t: Cryptarithms (Code-Breaking Addition Puzzles)
   id: cryptarithms
-  d: 4
-  tags: [cryptarithms]
-  int: []
-  hook: Crack the secret code! Use place-value logic to solve Beast Academy cryptarithms.
-  idea: In a **cryptarithm**, letters hide digits (0–9), and different letters mean different digits. Always hunt for **carry clues**—for example, if `A + A = 1B`, the carried `1` in the tens place is a massive giveaway!
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? In the puzzle A7 + 2B = 82 (where A and B are single digits), what is B? | *5 | 2 | 7 | 3 :: Look at the ones column: 7 + B ends in 2! So 7 + B = 12, which means B = 5 (and carry 1 to the tens!). ;; Look at the ones column: 7 + B ends in 2! So 7 + B = 12, which means B = 5 (and carry 1 to the tens!).']
-  r: []
-  depth: outline
+  d: 5
+  x: 1
+  tags: [logic, place_value, puzzles, regrouping]
+  int: [spy, puzzles]
+  hook: A spy's message reads A + A = 1B, and different letters hide different digits. Can you crack the code?
+  idea: 'In a **cryptarithm**, each letter hides a digit (0–9), and **different letters mean different digits**. Hunt for **carry clues**: when two one-digit numbers make a two-digit answer, the tens digit **must be 1**, because the biggest possible sum is 9 + 9 = 18. Try a case, check every column, and cross out what can''t work.'
+  cpa: [Write digit cards 0–9 and slide them under the letters to test cases., 'Make a table of tries: A, B, works or not.', A + A = 1B → A is at least 5.]
+  k: [Spies hide digits behind letters. Let's crack a code!, 'ask: In A + A = 1B, the answer has two digits. Why must A be 5 or more?', 'do: Try A = 6. What is 6 + 6? Then what is B? Does every letter hide a different digit?', Carry clues are the spy's mistake. A two-digit answer from one-digit numbers always starts with 1!]
+  tip: Expect trial and error. The goal is organised trying, not instant insight.
+  q: ['? If A + A = 1B and A = 7, then B is | 7 | *4 | 1 :: 7 + 7 = 14.', '? In AB + AB = 66, what is A? | *3 | 6 | 2 :: 33 + 33 = 66.', '? Why must the 1 in 1B be a 1 and never a 2? | *The biggest sum of two digits is 18 | it looks nicer | 2 is even :: 9 + 9 = 18.']
+  r: ['? If X + X = 1Y and X = 9, Y = | *8 | 9 | 1 :: 9 + 9 = 18.']
 o:
 - t: The Codebreaker's Cipher
   id: codebreakers-cipher

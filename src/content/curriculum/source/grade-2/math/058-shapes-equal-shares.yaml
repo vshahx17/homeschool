@@ -1,0 +1,129 @@
+t: Shapes, Solids & Equal Shares
+id: shapes-equal-shares
+qtr: 3
+idea: Shapes are defined by their parts (sides, corners, faces), not by how they're turned, and a whole can be split into equal shares many different ways.
+std: ['CCSS: 2.G.A.1 Recognize and draw shapes with specified attributes', 'CCSS: 2.G.A.2 Partition a rectangle into rows and columns of same-size squares', 'CCSS: 2.G.A.3 Partition circles and rectangles into halves, thirds, fourths; equal shares need not have the same shape', 'CCSS: 3.G.A.1 Categories of quadrilaterals (stretch)', 'Singapore Dimensions: 2B Shapes and patterns', 'Cambridge Primary: Stage 3 Geometry: 2D and 3D shapes, symmetry', 'Beast Academy (approach): 2C Shapes puzzles and dissections']
+sum: Name shapes by their properties, build 3D solids, sort the quadrilateral family, find lines of symmetry, compose shapes from tangram pieces, and cut wholes into equal shares.
+p:
+- t: Solid Shapes: Faces, Edges & Vertices
+  id: solid-shapes
+  d: 2
+  tags: [geometry, 3d_shapes]
+  int: [building, food]
+  hook: A cereal box, a ball, a can and an ice-cream cone. Which one can roll, which can stack, and which can do both?
+  idea: "**Solid (3D) shapes** have **faces** (flat surfaces), **edges** (where faces meet) and **vertices** (corners). A **cube** has 6 square faces, 12 edges and 8 vertices. **Cylinders** and **cones** have curved surfaces, so they roll. **Prisms** and **pyramids** have only flat faces."
+  cpa: ["Hunt the kitchen for a cube, a cylinder, a cone, a sphere and a rectangular prism.", "Build a cube from straws and play dough; count edges and corners.", "Cube: 6 faces, 12 edges, 8 vertices."]
+  k: ["Let's go on a shape hunt in the kitchen!", "do: Find a box, a can and a ball. Try to roll each one, then try to stack each one.", "ask: Why does the can roll one way but stack too?", "do: Count the flat faces on the box. Then count its corners. Did you get 6 and 8?"]
+  tip: Straw-and-play-dough models make edges and vertices countable without confusion.
+  q:
+    - "# How many faces does a cube have? = 6 :: Top, bottom and four sides."
+    - "? Which shape can roll AND stack? | cube | sphere | *cylinder :: Flat ends stack; the curved side rolls."
+    - "# How many vertices does a cube have? = 8 :: Four on top, four on the bottom."
+  r:
+    - "? A shape with one flat circle and one point is a | cylinder | *cone | sphere :: Like an ice-cream cone."
+- t: Drawing Shapes from Clues
+  id: shapes-by-attributes
+  d: 2
+  tags: [geometry, attributes, polygons]
+  int: [puzzles]
+  hook: "'I have 4 sides but none of my corners are square.' Can you draw me?"
+  idea: "Shapes are named by their **attributes**: the number of **sides**, the number of **corners** (angles), and whether corners are **square**. Turning a shape or making it bigger **doesn't change its name**. A triangle upside down is still a triangle."
+  cpa: ["Make shapes with craft sticks from clues a grown-up reads.", "Draw a shape for each clue card.", "Name by sides and corners, not by position."]
+  k: ["Shapes have clues inside them: sides and corners. Let's be shape detectives!", "do: Use 4 straws or sticks to make a shape with 4 sides but no square corners.", "ask: Is your shape a square? Why not?", "Now turn it upside down. Did its name change? Nope! Turning never changes a shape."]
+  tip: Show the same triangle tilted many ways. Kids often think a 'real' triangle must sit flat.
+  q:
+    - "? A shape with 3 sides is always a | square | *triangle | pentagon :: Any 3 straight sides."
+    - "? A square turned on its corner (like a diamond) is | *still a square | a new shape | a triangle :: Turning doesn't change it."
+    - "? '5 sides, 5 corners' names a | hexagon | *pentagon | quadrilateral :: Penta = 5."
+  r:
+    - "# How many corners does a hexagon have? = 6 :: Same as its sides."
+- t: Lines of Symmetry
+  id: symmetry-lines
+  d: 2
+  tags: [geometry, symmetry, reflection]
+  int: [art, nature, animals]
+  hook: Fold a butterfly picture down the middle and the two halves match perfectly. What other things fold like that?
+  idea: "A **line of symmetry** splits a shape into two halves that are **mirror images**: fold on the line and they match exactly. A square has 4 lines of symmetry, a rectangle has 2, and some shapes have none."
+  cpa: ["Fold paper shapes to find every line where the halves match.", "Paint on half a folded paper and press to print a symmetric butterfly.", "Fold test: halves match = symmetry line."]
+  k: ["Let's make a magic butterfly!", "do: Fold a paper in half. Open it, drop blobs of paint on one side, fold and press. Open it up!", "ask: What do you notice about the two sides?", "do: Fold a square paper as many ways as you can so the halves match. How many ways did you find?"]
+  tip: The paint-blot butterfly is messy and unforgettable. Worth it.
+  q:
+    - "# How many lines of symmetry does a square have? = 4 :: Across, down and both diagonals."
+    - "# How many lines of symmetry does a non-square rectangle have? = 2 :: Folding corner to corner doesn't match."
+    - "? Which letter has a line of symmetry? | F | *A | G :: A folds down the middle."
+  r:
+    - "? Does a circle have lines of symmetry? | No | *Yes, lots :: Any line through the centre."
+- t: Tangram Builders
+  id: composing-shapes
+  d: 3
+  tags: [geometry, composing, spatial_reasoning]
+  int: [puzzles, history]
+  hook: An old Chinese puzzle cuts one square into 7 pieces. Those same 7 pieces can make a cat, a boat and a running person!
+  idea: "Shapes can be **put together** (composed) to make new shapes, and **taken apart** (decomposed). Two triangles can make a square; two squares make a rectangle. Seeing shapes inside shapes helps with area, fractions and building."
+  cpa: ["Cut a square into tangram pieces (a grown-up can help) and make a cat.", "Trace how two triangles form a square.", "Triangle + triangle = square."]
+  k: ["One square can turn into a cat, a boat or a rocket. Let's find out how!", "do: Cut a paper square corner to corner. What two shapes do you get?", "ask: Can you put them back together a different way to make a new shape?", "do: Use all 7 tangram pieces (or cut your own) to make an animal."]
+  tip: Free play first. The structure comes from asking 'what shapes did you use?'
+  q:
+    - "? Two identical right triangles can make a | *square | circle | pentagon :: Join their long sides."
+    - "# How many small squares make a 2 by 3 rectangle? = 6 :: 2 rows of 3."
+    - "? Cutting a rectangle corner to corner gives | two squares | *two triangles | a circle :: The diagonal makes triangles."
+  r:
+    - "? Two squares side by side make a | *rectangle | triangle | hexagon :: Longer than it is tall."
+- t: Rows and Columns of Squares
+  id: partition-rows-columns
+  d: 2
+  tags: [geometry, area, arrays]
+  int: [food]
+  hook: A chocolate bar has little squares. How can you count them all without counting one by one?
+  idea: "A rectangle can be split into **rows** (across) and **columns** (down) of **same-size squares**. Count the squares in one row, then count by that number for each row: 3 rows of 5 is 5, 10, 15. This is the bridge between area and multiplication."
+  cpa: ["Count squares in a chocolate bar or waffle by rows.", "Draw a rectangle on grid paper and split it into rows and columns.", "rows × in each row."]
+  k: ["Chocolate bars are secretly math! Let's count one without counting every piece.", "do: Draw a rectangle on squared paper, 3 squares tall and 5 squares wide.", "ask: How many squares in one row? How many rows? Can you skip count to find them all?", "Rows and columns help you count fast. This is how area and multiplication work!"]
+  tip: A real waffle or chocolate bar is the best manipulative here.
+  q:
+    - "# A rectangle has 4 rows of 3 squares. How many squares? = 12 :: 3, 6, 9, 12."
+    - "# A tray has 2 rows of 6 muffins. How many muffins? = 12 :: 6, 12."
+    - "? A rectangle split into 3 rows and 4 columns has how many squares? | 7 | *12 | 34 :: 3 rows of 4."
+  r:
+    - "# 5 rows of 2 squares? = 10 :: 2, 4, 6, 8, 10."
+- t: Halves, Thirds & Fourths
+  id: equal-shares
+  d: 2
+  tags: [fractions, equal_shares, geometry]
+  int: [food, family]
+  hook: Three friends share one pizza. One friend cuts it so the pieces are different sizes. Is that fair?
+  idea: "**Equal shares** are pieces that are exactly the **same size**. Two equal shares are **halves**, three are **thirds**, four are **fourths** (quarters). The **more shares**, the **smaller** each one. A whole is 2 halves, 3 thirds or 4 fourths."
+  cpa: ["Fold paper circles and rectangles into halves, thirds and fourths.", "Draw and shade one half, one third and one fourth.", "More shares → smaller pieces."]
+  k: ["Fair sharing means everyone gets the same size piece. Let's test it!", "do: Fold a paper square in half. Open it. Are the two pieces the same size?", "do: Now fold another square into 4 equal pieces. Colour one piece.", "ask: Which is bigger: one half or one fourth? Why does cutting more pieces make them smaller?"]
+  tip: Use the word 'fourths' and 'quarters' both. Connect quarters to quarter past on a clock.
+  q:
+    - "? Four equal shares are called | halves | thirds | *fourths :: Four pieces = fourths."
+    - "? Which piece is bigger? | *one half | one fourth :: Fewer shares, bigger pieces."
+    - "# How many thirds make a whole? = 3 :: 3 thirds."
+  r:
+    - "? A pizza cut into 2 unequal pieces is cut into halves. | True | *False :: Halves must be equal."
+- t: Equal but Different Shapes
+  id: equal-shares-different-shapes
+  d: 3
+  x: 1
+  tags: [fractions, equal_shares, area]
+  int: [puzzles, food]
+  hook: Two kids cut the same square sandwich in half. One cut makes two rectangles, the other makes two triangles. Did they both make halves?
+  idea: "Equal shares must have the **same amount**, but they **don't need the same shape**. A square cut down the middle or corner to corner gives halves either way. To check, ask: could one piece be cut and moved to cover the other exactly?"
+  cpa: ["Cut two paper squares in half different ways. Cut and rearrange to compare.", "On grid paper, shade half of a 4 by 4 square in three different ways.", "Same amount, any shape."]
+  k: ["Here's a puzzle: can halves look different and still be halves?", "do: Cut one paper square straight down the middle, and another from corner to corner.", "ask: Is a rectangle half the same amount of paper as a triangle half? How could you prove it?", "do: Try cutting the triangle and moving the pieces to cover the rectangle!"]
+  tip: This is 2.G.A.3's hardest idea and a genuine conceptual leap. Give it time.
+  q:
+    - "? A square cut corner to corner makes two triangles. Are they halves? | *Yes | No :: Same amount each."
+    - "# A 4 by 4 grid has 16 squares. How many squares are in one half? = 8 :: 16 split into 2 equal shares."
+    - "@ Explain how two halves can be different shapes. | Each has the same amount | You can cut and move pieces to match | Shape doesn't matter, size does"
+  r:
+    - "? Equal shares must be the same | shape | *size (amount) | colour :: Amount matters."
+o:
+- t: The Fair Share Bakery
+  id: fair-share-bakery
+  m: 15
+  set: Two paper squares, two paper circles, scissors, crayons, a ruler. Read the task aloud; let the child work before helping.
+  ask: You run a bakery. Cut a square 'cake' into fourths two different ways and a round 'pie' into thirds. Show me how you know every share is fair, then name each share.
+  mat: [Paper squares and circles, Scissors, Crayons, Ruler]
+  tw: A customer says your triangle fourths are bigger than the rectangle fourths from the other cake. Prove whether they're right.
+  r: ['Makes equal shares and names them as fourths and thirds.', 'Proves different-shaped shares are equal by cutting and rearranging or counting squares.', 'Explains that equal means same amount, not same shape.']

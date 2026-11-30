@@ -1003,7 +1003,7 @@
           ],
           "prerequisites": [
             "digital-3-1-sprites-events",
-            "math-7-3-arrays-scaling"
+            "math-9-6-arrays-scaling"
           ],
           "spark": {
             "hook": "How does a game know exactly where your spaceship is? Every spot on the screen has an address made of two numbers.",
@@ -1670,7 +1670,7 @@
             "games"
           ],
           "prerequisites": [
-            "math-6-2-polygons-angles"
+            "math-6-9-polygons-angles"
           ],
           "spark": {
             "hook": "A drawing on paper is flat. A toy in your hand is not. 3D designers need one more direction than artists do.",

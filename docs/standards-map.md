@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 104 of 109 |
-| IB PYP / MYP | 68 of 109 |
-| Common Core (CCSS) | 52 of 109 |
-| Gifted programs | 45 of 109 |
-| Singapore (Dimensions, MOE syllabi) | 42 of 109 |
-| NGSS | 27 of 109 |
-| C3 Social Studies | 22 of 109 |
-| ISTE | 21 of 109 |
-| California HSS | 21 of 109 |
-| CSTA Computer Science | 18 of 109 |
-| Teaching approach notes | 17 of 109 |
-| Cross-curricular | 2 of 109 |
-| Common Sense Media | 2 of 109 |
-| AI4K12 | 2 of 109 |
-| William & Mary | 1 of 109 |
-| Digital literacy | 1 of 109 |
-| Jump$tart Financial Literacy | 1 of 109 |
+| Cambridge Primary / Lower Secondary | 108 of 112 |
+| IB PYP / MYP | 68 of 112 |
+| Common Core (CCSS) | 55 of 112 |
+| Gifted programs | 45 of 112 |
+| Singapore (Dimensions, MOE syllabi) | 45 of 112 |
+| NGSS | 27 of 112 |
+| C3 Social Studies | 22 of 112 |
+| ISTE | 21 of 112 |
+| California HSS | 21 of 112 |
+| Teaching approach notes | 20 of 112 |
+| CSTA Computer Science | 18 of 112 |
+| Cross-curricular | 2 of 112 |
+| Common Sense Media | 2 of 112 |
+| AI4K12 | 2 of 112 |
+| William & Mary | 1 of 112 |
+| Digital literacy | 1 of 112 |
+| Jump$tart Financial Literacy | 1 of 112 |
 
 ## Math
 
@@ -67,44 +67,86 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 2A Word problems with bar models
 - **Cambridge Primary Mathematics**: Stage 3 Algebra — finding unknowns
 
-### Grade 2 · Measurement, Conversions & Perimeter (`math-5-measurement-geometry`)
+### Grade 2 · Time & the Calendar (`math-5-time`)
 
+- **CCSS**: 2.MD.C.7 Tell and write time to the nearest five minutes, a.m. and p.m.
+- **CCSS**: 3.MD.A.1 (stretch) Time to the minute and elapsed time on a number line
+- **Singapore Dimensions**: 2B Time; 3B Time (stretch)
+- **Cambridge Primary Mathematics**: Stage 3 Measure — time, digital and analogue clocks, calendars
+- **IB PYP**: Where We Are in Place and Time
+
+### Grade 2 · Measurement, Shapes, Perimeter & Area (`math-6-measurement-geometry`)
+
+- **CCSS**: 2.MD.A.1 Measure length with appropriate tools
+- **CCSS**: 2.MD.A.2 Measure with two different units
+- **CCSS**: 2.MD.A.3 Estimate lengths
+- **CCSS**: 2.MD.A.4 Compare lengths
+- **CCSS**: 2.MD.B.5 Length word problems
+- **CCSS**: 2.MD.B.6 Whole numbers as lengths on a number line
 - **CCSS**: 2.G.A.1 Recognize and draw shapes with specified attributes
 - **CCSS**: 2.G.A.2 Partition a rectangle into rows and columns of squares
+- **CCSS**: 3.MD.A.2 Mass and liquid volume (stretch)
 - **CCSS**: 3.MD.C.5–7 Area by tiling (stretch)
 - **CCSS**: 3.MD.D.8 Perimeter, including same area with different perimeters (stretch)
 - **Beast Academy (approach)**: Polyominoes, symmetry and perimeter puzzles
 - **Beast Academy**: 2C Ch.7
-- **Singapore Dimensions**: 2A Ch.4
+- **Singapore Dimensions**: 2A Ch.4 Length; 2B Mass and volume
+- **Cambridge Primary**: Stage 3 Measure: length, mass, capacity
 - **Cambridge**: Stage 3 Ml
 
-### Grade 2 · Odds, Evens & Multiplication Arrays (`math-6-parity-arrays`)
+### Grade 2 · Data, Tallies & Graphs (`math-7-data-graphs`)
 
+- **CCSS**: 2.MD.D.9 Line plots of measurement data
+- **CCSS**: 2.MD.D.10 Picture graphs and bar graphs with up to four categories
+- **CCSS**: 3.MD.B.3 Scaled picture and bar graphs (stretch)
+- **Singapore Dimensions**: 2B Picture graphs
+- **Cambridge Primary**: Stage 3 Statistics: tally charts, pictograms, bar charts, Carroll and Venn diagrams
+- **Cambridge Primary**: Stage 3 Statistical enquiry cycle
+- **NCTM GAISE (approach)**: Formulate a question, collect, analyse, interpret
+
+### Grade 2 · Shapes, Solids & Equal Shares (`math-8-shapes-equal-shares`)
+
+- **CCSS**: 2.G.A.1 Recognize and draw shapes with specified attributes
+- **CCSS**: 2.G.A.2 Partition a rectangle into rows and columns of same-size squares
+- **CCSS**: 2.G.A.3 Partition circles and rectangles into halves, thirds, fourths; equal shares need not have the same shape
+- **CCSS**: 3.G.A.1 Categories of quadrilaterals (stretch)
+- **Singapore Dimensions**: 2B Shapes and patterns
+- **Cambridge Primary**: Stage 3 Geometry: 2D and 3D shapes, symmetry
+- **Beast Academy (approach)**: 2C Shapes puzzles and dissections
+
+### Grade 2 · Odds, Evens & Equal Groups (`math-9-parity-arrays`)
+
+- **CCSS**: 2.OA.C.3 Determine whether a group of objects has an odd or even number of members
+- **CCSS**: 2.OA.C.4 Rectangular arrays and repeated addition
+- **CCSS**: 2.NBT.A.2 Skip-count by 5s, 10s and 100s
+- **Beast Academy (approach)**: 2C Ch.9 parity proofs and checkerboard puzzles
 - **Beast Academy**: 2C Ch.9
-- **Singapore Dimensions**: 2A Ch.6-7
-- **CCSS**: 2.OA.C.3 Odd or even
-- **CCSS**: 2.OA.C.4 Rectangular arrays
-- **Cambridge Primary Mathematics**: Stage 2 Number — odd and even, arrays
+- **Singapore Dimensions**: 2A Ch.6-7 Multiplication and division (2, 5, 10)
+- **Cambridge Primary Mathematics**: Stage 2 Number: odd and even, arrays
+- **Cambridge Primary**: Stage 3 Number: multiplication as repeated addition
 
-### Grade 2 · Big Numbers, Algorithms & Cryptarithms (`math-7-big-numbers-cryptarithms`)
+### Grade 2 · Big Numbers, Algorithms & Cryptarithms (`math-10-big-numbers-cryptarithms`)
 
+- **CCSS**: 2.NBT.A.1 Hundreds, tens and ones
+- **CCSS**: 2.NBT.B.7 Add and subtract within 1,000 using models and place value
+- **CCSS**: 2.NBT.B.9 Explain why addition and subtraction strategies work
+- **CCSS**: 4.NBT.A.2 Read and compare multi-digit numbers (stretch)
 - **Beast Academy**: 2D Ch.10-11
 - **Singapore Dimensions**: 2B
-- **CCSS**: 2.NBT.A.1 Hundreds, tens and ones
-- **CCSS**: 2.NBT.B.7 Add and subtract within 1,000
 - **Cambridge Primary Mathematics**: Stage 3 Number — place value
 - **Gifted**: MOEMS-style logic puzzles
 
-### Grade 2 · Fractions, Money & Strategic Problem Solving (`math-8-fractions-money-logic`)
+### Grade 2 · Fractions, Money & Strategic Problem Solving (`math-11-fractions-money-logic`)
 
-- **CCSS**: 2.OA.C.4 Arrays: total of objects in rows and columns
-- **CCSS**: 3.OA.A.1 Interpret products as equal groups (stretch)
-- **Beast Academy (approach)**: Venn diagrams, systematic counting and knights-and-knaves logic
-- **IB PYP**: How we organize ourselves: classifying and reasoning
-- **Singapore Dimensions**: 2B Ch.10-12
-- **Beast Academy**: 2D Ch.12
+- **CCSS**: 2.MD.C.8 Solve word problems with dollars, quarters, dimes, nickels and pennies
+- **CCSS**: 2.G.A.3 Halves, thirds, fourths
+- **CCSS**: 3.NF.A.1 Unit fractions (stretch)
+- **Beast Academy (approach)**: 2D counting and logic
+- **Singapore Dimensions**: 2B Money
+- **Cambridge Primary**: Stage 3 Number: fractions; Stage 3 Measure: money
+- **Gifted**: MOEMS-style logic puzzles
 
-### Grade 3 · Multiplication as Structure (`math-9-multiplication-structure`)
+### Grade 3 · Multiplication as Structure (`math-12-multiplication-structure`)
 
 - **CCSS**: 3.OA.A.1 Interpret products as equal groups
 - **CCSS**: 3.OA.B.5 Properties of operations
@@ -114,7 +156,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 3–4 Number — multiplication
 - **CCSS**: 3.OA.C.7 Fluently multiply within 100
 
-### Grade 3 · Division & Fact Families (`math-10-division`)
+### Grade 3 · Division & Fact Families (`math-13-division`)
 
 - **CCSS**: 3.OA.A.2 Interpret quotients
 - **CCSS**: 3.OA.B.6 Division as an unknown-factor problem
@@ -122,7 +164,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 3–4 Number — division
 - **Singapore Dimensions**: 3A Division
 
-### Grade 3 · Numbers to 10,000 & Estimation (`math-11-big-numbers`)
+### Grade 3 · Numbers to 10,000 & Estimation (`math-14-big-numbers`)
 
 - **CCSS**: 3.NBT.A.1 Round to the nearest 10 or 100
 - **CCSS**: 4.NBT.A.2 Read and compare multi-digit numbers
@@ -130,7 +172,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 4 Number — place value to 10,000
 - **Singapore Dimensions**: 3A Numbers to 10,000
 
-### Grade 3 · Multi-Digit Operations (`math-12-multi-digit`)
+### Grade 3 · Multi-Digit Operations (`math-15-multi-digit`)
 
 - **CCSS**: 3.NBT.A.2 Add and subtract within 1,000
 - **CCSS**: 4.NBT.B.5 Multiply up to four digits by one digit
@@ -138,7 +180,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 4 Calculation
 - **Singapore Dimensions**: 3A Addition and subtraction
 
-### Grade 3 · Fractions as Numbers (`math-13-fractions`)
+### Grade 3 · Fractions as Numbers (`math-16-fractions`)
 
 - **CCSS**: 3.NF.A.1 Unit fractions
 - **CCSS**: 3.NF.A.2 Fractions on a number line
@@ -146,7 +188,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions (approach)**: Fraction bars
 - **Cambridge Primary Mathematics**: Stage 4 Fractions
 
-### Grade 3 · Measurement, Area & Perimeter (`math-14-measurement`)
+### Grade 3 · Measurement, Area & Perimeter (`math-17-measurement`)
 
 - **CCSS**: 3.MD.A.1 Time to the minute and elapsed time
 - **CCSS**: 3.MD.A.2 Mass and liquid volume
@@ -155,7 +197,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 4 Measure — area, perimeter and time
 - **Singapore Dimensions**: 3B Area and perimeter
 
-### Grade 3 · Data & Shapes (`math-15-data-shapes`)
+### Grade 3 · Data & Shapes (`math-18-data-shapes`)
 
 - **CCSS**: 3.MD.B.3 Scaled picture and bar graphs
 - **CCSS**: 3.G.A.1 Quadrilateral categories
@@ -163,7 +205,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 3B Graphs and geometry
 - **IB PYP**: Mathematics — data handling
 
-### Grade 3 · Problem-Solving Strategies (`math-16-problem-solving`)
+### Grade 3 · Problem-Solving Strategies (`math-19-problem-solving`)
 
 - **CCSS**: 3.OA.D.8 Two-step word problems
 - **CCSS**: 3.OA.D.9 Arithmetic patterns
@@ -172,7 +214,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Mathematics**: Stage 4 Thinking and Working Mathematically
 - **Gifted**: MOEMS Division E
 
-### Grade 4 · Multiplying Big Numbers (`math-17-multi-digit-multiplication`)
+### Grade 4 · Multiplying Big Numbers (`math-20-multi-digit-multiplication`)
 
 - **CCSS**: 4.NBT.B.5 Multiply 4-digit by 1-digit and 2-digit by 2-digit
 - **CCSS**: 5.NBT.B.5 (extension) Fluent standard algorithm
@@ -180,7 +222,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Number — multiplication
 - **Beast Academy**: 4A Multiplication
 
-### Grade 4 · Factors, Multiples & Primes (`math-18-number-theory`)
+### Grade 4 · Factors, Multiples & Primes (`math-21-number-theory`)
 
 - **CCSS**: 4.OA.B.4 Factors, multiples, prime and composite
 - **CCSS**: 6.NS.B.4 (extension) GCF and LCM
@@ -188,7 +230,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Number properties
 - **Beast Academy**: 4B Factors
 
-### Grade 4 · Division with Big Numbers (`math-19-long-division`)
+### Grade 4 · Division with Big Numbers (`math-22-long-division`)
 
 - **CCSS**: 4.NBT.B.6 Divide up to 4-digit by 1-digit
 - **CCSS**: 5.NBT.B.6 (extension) Divide by 2-digit divisors
@@ -196,7 +238,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4A Division
 - **Cambridge Primary**: Stage 5 Division
 
-### Grade 4 · Fraction Operations (`math-20-fraction-operations`)
+### Grade 4 · Fraction Operations (`math-23-fraction-operations`)
 
 - **CCSS**: 4.NF.A.1-2 Equivalence and comparison
 - **CCSS**: 4.NF.B.3 Add and subtract with like denominators
@@ -205,7 +247,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Fractions
 - **Cambridge Primary**: Stage 5 Fractions
 
-### Grade 4 · Decimals & Money (`math-21-decimals`)
+### Grade 4 · Decimals & Money (`math-24-decimals`)
 
 - **CCSS**: 4.NF.C.5-7 Decimal notation and comparison
 - **CCSS**: 5.NBT.A.3 (extension) Thousandths
@@ -213,7 +255,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Decimals
 - **Cambridge Primary**: Stage 5 Decimals
 
-### Grade 4 · Angles & Geometry (`math-22-angles`)
+### Grade 4 · Angles & Geometry (`math-25-angles`)
 
 - **CCSS**: 4.MD.C.5-7 Angle concepts and measurement
 - **CCSS**: 4.G.A.1-3 Lines, angles, symmetry
@@ -221,7 +263,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary**: Stage 5 Geometry
 - **Beast Academy**: 4C Geometry
 
-### Grade 4 · Measurement & Data (`math-23-measurement-data`)
+### Grade 4 · Measurement & Data (`math-26-measurement-data`)
 
 - **CCSS**: 4.MD.A.1-2 Conversions and word problems
 - **CCSS**: 4.MD.A.3 Area and perimeter formulas
@@ -229,7 +271,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore Dimensions**: 4B Measurement
 - **Cambridge Primary**: Stage 5 Measure and Statistics
 
-### Grade 4 · Algebraic Thinking & Counting (`math-24-algebra-counting`)
+### Grade 4 · Algebraic Thinking & Counting (`math-27-algebra-counting`)
 
 - **CCSS**: 4.OA.A.3 Multistep problems with a letter for the unknown
 - **CCSS**: 4.OA.C.5 Generate and analyse patterns

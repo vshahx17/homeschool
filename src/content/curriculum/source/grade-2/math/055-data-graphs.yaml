@@ -1,0 +1,112 @@
+t: Data, Tallies & Graphs
+id: data-graphs
+qtr: 3
+idea: Data answers questions. Collect it fairly, organise it, show it in a graph, then read what it tells you.
+std: ['CCSS: 2.MD.D.9 Line plots of measurement data', 'CCSS: 2.MD.D.10 Picture graphs and bar graphs with up to four categories', 'CCSS: 3.MD.B.3 Scaled picture and bar graphs (stretch)', 'Singapore Dimensions: 2B Picture graphs', 'Cambridge Primary: Stage 3 Statistics: tally charts, pictograms, bar charts, Carroll and Venn diagrams', 'Cambridge Primary: Stage 3 Statistical enquiry cycle', 'NCTM GAISE (approach): Formulate a question, collect, analyse, interpret']
+sum: Ask a question, collect data with tallies, show it in picture graphs, bar graphs and line plots, read scales, and spot graphs that mislead.
+p:
+- t: Asking a Data Question
+  id: data-questions
+  d: 1
+  tags: [data, statistics, questions]
+  int: [animals, family]
+  hook: "'What's the best pet?' Can data answer that? What about 'Which pet do most kids in our family want?'"
+  idea: "Data starts with a **question you can count**. 'What's the best pet?' is an opinion. 'Which pet do most people in our family want?' can be answered by **asking everyone and counting**. A good data question names **who** you will ask and **what** you will count."
+  cpa: ["Write a question and ask 5 family members or friends. Write each answer down.", "Sort the answers into groups.", "Question → collect → organise → answer."]
+  k: ["Scientists don't just guess. They ask questions and collect answers. Let's be data scientists!", "ask: Which of these can you answer by counting: 'Is blue the best colour?' or 'What colour do most people in my family like best?'", "do: Pick a question like 'Cats, dogs or fish?' Ask everyone at home and write down each answer.", "Now you have data! Next we'll learn to organise it."]
+  tip: Let the child choose the question. Ownership makes the rest of the chapter stick.
+  q:
+    - "? Which question can data answer? | Is pizza the best food? | *Which food do most kids in my class like best? | Why do I like pizza? :: You can ask and count."
+    - "? To find the favourite fruit of your family, you should | ask one person | *ask everyone in the family | guess :: Everyone counts."
+    - "> Put the data steps in order | Ask a question | Collect answers | Organise the data | Answer the question :: Question first, answer last."
+  r:
+    - "? 'How many pets does each family on our street have?' Can data answer it? | *Yes | No :: You can count pets."
+- t: Tally Marks
+  id: tally-marks
+  d: 1
+  tags: [data, tally, counting]
+  int: [cars]
+  hook: Count the red, blue and white cars driving past your window. They zoom by fast! How do you keep up?
+  idea: "**Tally marks** are quick counting marks. Draw one line for each thing, and every **fifth** line goes **across** the first four, making a bundle of 5. Then count by 5s and add the leftovers: two bundles and 3 lines is **13**."
+  cpa: ["Watch cars (or birds) for 5 minutes and tally the colours.", "Draw tally bundles for 7, 12 and 20.", "|||| crossed = 5."]
+  k: ["Tally marks are like quick beans on paper. Every five make a bundle!", "do: Draw 4 lines, then draw the 5th line across them. That's a bundle of 5.", "do: Look out a window for 3 minutes. Tally every car you see by colour.", "ask: How do bundles of 5 help you count faster?"]
+  tip: Connect bundles of 5 to skip counting. It's the same idea as bundling tens.
+  q:
+    - "# Three bundles of 5 and 2 more lines. How many? = 17 :: 5, 10, 15, then 16, 17."
+    - "? How do you draw 6 with tallies? | six straight lines | *a bundle of 5 and 1 line | a bundle of 6 :: Every 5th line crosses."
+    - "# A tally chart shows red 12, blue 8. How many more red? = 4 :: 12 − 8."
+  r:
+    - "# Two bundles and 4 lines? = 14 :: 10 + 4."
+- t: Picture Graphs
+  id: picture-graphs
+  d: 2
+  tags: [data, picture_graph, pictograph]
+  int: [animals]
+  hook: A farmer draws one sheep picture for every sheep in each field. Without counting real sheep, can you tell which field has the most?
+  idea: "A **picture graph** uses a picture for each thing counted. Each row (or column) is a **category**. Pictures must be **the same size and lined up**, so longer rows really mean more. Every graph needs a **title** and **labels**."
+  cpa: ["Make a picture graph of your family's favourite fruits with stickers or drawings.", "Draw one with a title and labels.", "Longest row = most."]
+  k: ["A picture graph turns your data into a picture you can read in one look.", "do: Take your pet question answers. Draw one small picture for each answer in a row for each pet.", "ask: Which row is longest? What does that tell you?", "Make sure every picture is the same size. Otherwise the graph tells fibs!"]
+  tip: Ask 'how many more' and 'how many in all' questions, not just 'which is most'.
+  q:
+    - "? Why must the pictures be the same size? | It looks nicer | *So a longer row really means more | So it's faster :: Uneven pictures trick the eye."
+    - "# Dogs: 6 pictures. Cats: 4 pictures. Fish: 2 pictures. How many pets in all? = 12 :: 6 + 4 + 2."
+    - "# In the same graph, how many more dogs than fish? = 4 :: 6 − 2."
+  r:
+    - "? Every graph needs | *a title and labels | colours | a picture of a dog :: So readers know what it shows."
+- t: Bar Graphs
+  id: bar-graphs
+  d: 2
+  tags: [data, bar_graph]
+  int: [sports]
+  hook: Picture graphs take ages to draw if you have 30 votes. Is there a faster way?
+  idea: "A **bar graph** uses bars instead of pictures. The **scale** on the side shows the numbers. Read a bar by looking across from its top to the scale. Bar graphs make it easy to **compare**: how many more, how many fewer, and how many in all."
+  cpa: ["Build bars with LEGO towers for each vote count.", "Draw a bar graph on grid paper, one square per vote.", "Read across from the top of the bar."]
+  k: ["A bar graph is like LEGO towers lying in a row. Taller towers mean more!", "do: Build one LEGO tower for each answer to your question. One brick per vote.", "ask: Which tower is tallest? How many more bricks is it than the shortest?", "do: Now draw your towers as bars on squared paper, with numbers up the side."]
+  tip: Start with towers of real blocks, then paper. The bar graph should feel like a picture of the towers.
+  q:
+    - "# Soccer 9, swimming 5, tennis 3. How many more chose soccer than tennis? = 6 :: 9 − 3."
+    - "# Total votes? = 17 :: 9 + 5 + 3."
+    - "? A bar reaches halfway between 6 and 8. What number is it? | 6 | *7 | 8 :: Halfway between 6 and 8."
+  r:
+    - "# Apples 8, pears 3. How many fewer pears? = 5 :: 8 − 3."
+- t: Line Plots of Lengths
+  id: line-plots
+  d: 3
+  tags: [data, line_plot, measurement]
+  int: [nature]
+  hook: Collect ten leaves and measure each one. How can you show all ten lengths at once and see which length is most common?
+  idea: "A **line plot** is a number line with an **X** above it for each measurement. Stacks of X's show which lengths happen most. It's perfect for **measurement data**, because the number line keeps lengths in order."
+  cpa: ["Measure 10 leaves (or crayons, or pasta) to the nearest centimetre.", "Draw a number line and put an X above each length.", "Tallest stack = most common."]
+  k: ["Let's measure some real things and make a line plot!", "do: Find 8 crayons or leaves. Measure each one to the nearest centimetre and write it down.", "do: Draw a number line covering your lengths. Put an X above the number for each one.", "ask: Which length has the tallest stack of X's? What's the shortest and the longest?"]
+  tip: Real measuring makes this Pearl. Don't skip the leaves.
+  q:
+    - "? On a line plot, each X stands for | a number line | *one measurement | ten things :: One X per thing measured."
+    - "# Lengths: 5, 6, 6, 7, 6, 8 cm. Which length is most common? = 6 cm :: Three of them."
+    - "# Same data: longest minus shortest? = 3 cm :: 8 − 5."
+  r:
+    - "# Xs above 4: two, above 5: three. How many measured? = 5 :: 2 + 3."
+- t: Can a Graph Fib?
+  id: misleading-graphs
+  d: 4
+  x: 1
+  tags: [data, critical_thinking]
+  int: [games, detective]
+  hook: An ad shows a giant bar for Brand A and a tiny bar for Brand B. But Brand A has 52 votes and Brand B has 48. How did the graph trick you?
+  idea: "Graphs can **mislead** if the scale doesn't start at 0, if pictures are different sizes, or if bars are drawn unevenly. A detective always checks: **Where does the scale start? Are the steps even? Are pictures the same size?** Then reads the real numbers."
+  tip: Find a real misleading chart (adverts, news). Kids love catching grown-ups out.
+  q:
+    - "? A bar graph's scale starts at 45 instead of 0. What happens? | *Small differences look huge | Nothing | The bars disappear :: Cutting the scale stretches the difference."
+    - "? In a picture graph, cats are drawn bigger than dogs. What's wrong? | *Bigger pictures make cats look like more | Nothing | It should be smaller :: Pictures must be the same size."
+    - "@ Explain how to check if a graph is fair. | Look where the scale starts | Check the steps are even | Read the actual numbers"
+  k: ["Some graphs tell the truth. Some graphs try to trick you! Let's be graph detectives.", "do: Draw two bars for 52 and 48, starting at 0. Then draw them again starting at 45.", "ask: Which drawing makes the difference look bigger? Is the difference really big?", "Always check where the scale starts. That's how detectives catch tricky graphs!"]
+  r:
+    - "? First thing to check on a bar graph? | the colours | *the scale | the title font :: The scale tells the truth."
+o:
+- t: The Family Survey
+  id: family-survey
+  m: 15
+  set: Paper, pencil, a ruler and squared paper. Let the child choose a question about family members (favourite snack, pets, bedtime). Read the task aloud and step back.
+  ask: Ask a question that data can answer, collect answers from at least 6 people (call grandparents!), make a tally chart and a bar graph with a title, labels and a scale, then tell me two things the graph shows.
+  mat: [Squared paper, Pencil and ruler, A list of people to ask]
+  tw: If one bar is drawn starting from the 2 line instead of 0, what would someone looking at it wrongly think?
+  r: ['Countable question; tallies match answers; bar graph has title, labels and an even scale.', 'Spots that a cut-off scale exaggerates differences and explains it.', 'States two accurate findings, including a comparison (how many more or fewer).']

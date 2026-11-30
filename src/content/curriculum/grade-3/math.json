@@ -5,7 +5,7 @@
   "approach": "Year 2 of the path (advanced Grade 3–4 scope). Multiplication and division as structure (arrays, area, equal groups), fractions as numbers on a line, and measurement that connects to the real world. Concrete → Pictorial → Abstract every time, with puzzle-first problems in the spirit of Beast Academy and bar models in the Singapore style.",
   "chapters": [
     {
-      "slug": "math-10-multiplication-structure",
+      "slug": "math-12-multiplication-structure",
       "title": "Multiplication as Structure",
       "summary": "Equal Groups & Arrays. The Distributive Breakup. Patterns in the Times Table. Multiplying by 10s and 100s.",
       "big_idea": "Multiplication counts equal groups. Arrays show why the order doesn't matter and why big facts break into easy ones.",
@@ -42,7 +42,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-10-1-equal-groups-arrays",
+          "slug": "math-12-1-equal-groups-arrays",
           "title": "Equal Groups & Arrays",
           "difficulty": 2,
           "is_core": true,
@@ -117,7 +117,7 @@
           "extension": "Find every array that holds exactly 24 dots. How many different rectangles are there?"
         },
         {
-          "slug": "math-10-2-distributive-breakup",
+          "slug": "math-12-2-distributive-breakup",
           "title": "The Distributive Breakup",
           "difficulty": 3,
           "is_core": true,
@@ -130,7 +130,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-10-1-equal-groups-arrays"
+            "math-12-1-equal-groups-arrays"
           ],
           "spark": {
             "hook": "Nobody remembers 7 × 8 forever. But everybody knows 7 × 5 and 7 × 3. Can two easy facts build a hard one?",
@@ -187,7 +187,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-10-3-patterns-times-table",
+          "slug": "math-12-3-patterns-times-table",
           "title": "Patterns in the Times Table",
           "difficulty": 3,
           "is_core": true,
@@ -202,7 +202,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-10-2-distributive-breakup"
+            "math-12-2-distributive-breakup"
           ],
           "spark": {
             "hook": "The times table hides secret patterns. Some columns are always even. One column's digits always add to 9. Detectives, find them!",
@@ -271,7 +271,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-10-4-multiplying-by-10s-100s",
+          "slug": "math-12-4-multiplying-by-10s-100s",
           "title": "Multiplying by 10s and 100s",
           "difficulty": 4,
           "is_core": false,
@@ -284,7 +284,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-10-3-patterns-times-table"
+            "math-12-3-patterns-times-table"
           ],
           "spark": {
             "hook": "If 3 × 4 = 12, what is 30 × 4? What about 300 × 4? Every place-value bundle gets multiplied too.",
@@ -343,7 +343,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-10-osce-muffin-factory-floor",
+          "slug": "math-12-osce-muffin-factory-floor",
           "title": "The Muffin Factory Floor",
           "minutes": 10,
           "xp": 25,
@@ -393,7 +393,7 @@
       ]
     },
     {
-      "slug": "math-11-division",
+      "slug": "math-13-division",
       "title": "Division & Fact Families",
       "summary": "Sharing vs. Grouping. Fact Families & the Missing Factor. Remainders That Matter. Division Riddles.",
       "big_idea": "Division undoes multiplication. Sharing and grouping are two ways to see the same question.",
@@ -422,7 +422,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-11-1-sharing-grouping",
+          "slug": "math-13-1-sharing-grouping",
           "title": "Sharing vs. Grouping",
           "difficulty": 2,
           "is_core": true,
@@ -492,7 +492,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-11-2-fact-families-missing-factor",
+          "slug": "math-13-2-fact-families-missing-factor",
           "title": "Fact Families & the Missing Factor",
           "difficulty": 3,
           "is_core": true,
@@ -505,7 +505,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-11-1-sharing-grouping"
+            "math-13-1-sharing-grouping"
           ],
           "spark": {
             "hook": "7, 8 and 56 are a family. They always travel together: two multiplication facts and two division facts.",
@@ -562,7 +562,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-11-3-remainders-that-matter",
+          "slug": "math-13-3-remainders-that-matter",
           "title": "Remainders That Matter",
           "difficulty": 3,
           "is_core": true,
@@ -578,7 +578,7 @@
             "travel"
           ],
           "prerequisites": [
-            "math-11-2-fact-families-missing-factor"
+            "math-13-2-fact-families-missing-factor"
           ],
           "spark": {
             "hook": "23 kids go on a trip and each car holds 4. Five cars carry 20 kids... but 3 kids are still on the sidewalk!",
@@ -636,7 +636,7 @@
           "extension": "A number divided by 3 leaves 2, and divided by 4 leaves 3. What's the smallest it could be?"
         },
         {
-          "slug": "math-11-4-division-riddles",
+          "slug": "math-13-4-division-riddles",
           "title": "Division Riddles",
           "difficulty": 4,
           "is_core": false,
@@ -651,7 +651,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-11-3-remainders-that-matter"
+            "math-13-3-remainders-that-matter"
           ],
           "spark": {
             "hook": "I'm a number less than 50. Divide me by 5 and you get a remainder of 4. Divide me by 7 and there's no remainder. Who am I?",
@@ -702,7 +702,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-11-osce-field-trip-planner",
+          "slug": "math-13-osce-field-trip-planner",
           "title": "The Field Trip Planner",
           "minutes": 10,
           "xp": 25,
@@ -753,7 +753,7 @@
       ]
     },
     {
-      "slug": "math-12-big-numbers",
+      "slug": "math-14-big-numbers",
       "title": "Numbers to 10,000 & Estimation",
       "summary": "Thousands Make the World. Rounding to Landmarks. Estimate, Then Check.",
       "big_idea": "Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.",
@@ -782,7 +782,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-12-1-thousands-make-world",
+          "slug": "math-14-1-thousands-make-world",
           "title": "Thousands Make the World",
           "difficulty": 2,
           "is_core": true,
@@ -858,7 +858,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-12-2-rounding-landmarks",
+          "slug": "math-14-2-rounding-landmarks",
           "title": "Rounding to Landmarks",
           "difficulty": 3,
           "is_core": true,
@@ -871,7 +871,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-12-1-thousands-make-world"
+            "math-14-1-thousands-make-world"
           ],
           "spark": {
             "hook": "Is 347 closer to 300 or 400? Picture it on a number line and the answer jumps out.",
@@ -928,7 +928,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-12-3-estimate-then-check",
+          "slug": "math-14-3-estimate-then-check",
           "title": "Estimate, Then Check",
           "difficulty": 3,
           "is_core": true,
@@ -944,7 +944,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-12-2-rounding-landmarks"
+            "math-14-2-rounding-landmarks"
           ],
           "spark": {
             "hook": "The grocery bill says $412, but you bought things costing $98, $203 and $47. Without a calculator, does $412 look right?",
@@ -1013,7 +1013,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-12-osce-mountain-ranking-board",
+          "slug": "math-14-osce-mountain-ranking-board",
           "title": "The Mountain Ranking Board",
           "minutes": 10,
           "xp": 25,
@@ -1063,7 +1063,7 @@
       ]
     },
     {
-      "slug": "math-13-multi-digit",
+      "slug": "math-15-multi-digit",
       "title": "Multi-Digit Operations",
       "summary": "Regrouping Across Zeros. The Area Model. From Area Model to Algorithm.",
       "big_idea": "Algorithms are shortcuts for place value. The area model shows why multiplication by a one-digit number works.",
@@ -1092,7 +1092,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-13-1-regrouping-across-zeros",
+          "slug": "math-15-1-regrouping-across-zeros",
           "title": "Regrouping Across Zeros",
           "difficulty": 3,
           "is_core": true,
@@ -1160,7 +1160,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-13-2-area-model",
+          "slug": "math-15-2-area-model",
           "title": "The Area Model",
           "difficulty": 3,
           "is_core": true,
@@ -1173,7 +1173,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-13-1-regrouping-across-zeros"
+            "math-15-1-regrouping-across-zeros"
           ],
           "spark": {
             "hook": "How big is a 7-by-23 rug? Cut it into a 7-by-20 piece and a 7-by-3 piece and the problem shrinks.",
@@ -1230,7 +1230,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-13-3-from-area-model-algorithm",
+          "slug": "math-15-3-from-area-model-algorithm",
           "title": "From Area Model to Algorithm",
           "difficulty": 4,
           "is_core": true,
@@ -1243,7 +1243,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-13-2-area-model"
+            "math-15-2-area-model"
           ],
           "spark": {
             "hook": "The short multiplication algorithm looks like magic. It's really the area model, written in a tiny space.",
@@ -1300,7 +1300,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-13-osce-garden-center-order",
+          "slug": "math-15-osce-garden-center-order",
           "title": "The Garden Center Order",
           "minutes": 10,
           "xp": 25,
@@ -1350,7 +1350,7 @@
       ]
     },
     {
-      "slug": "math-14-fractions",
+      "slug": "math-16-fractions",
       "title": "Fractions as Numbers",
       "summary": "Unit Fractions & Fair Shares. Fractions on the Number Line. Equivalent Fractions. Comparing Fractions Cleverly.",
       "big_idea": "A fraction is a number. It lives on the number line between whole numbers, made by cutting one whole into equal parts.",
@@ -1379,7 +1379,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-14-1-unit-fractions-fair-shares",
+          "slug": "math-16-1-unit-fractions-fair-shares",
           "title": "Unit Fractions & Fair Shares",
           "difficulty": 2,
           "is_core": true,
@@ -1461,7 +1461,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-14-2-fractions-number-line",
+          "slug": "math-16-2-fractions-number-line",
           "title": "Fractions on the Number Line",
           "difficulty": 3,
           "is_core": true,
@@ -1473,7 +1473,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-14-1-unit-fractions-fair-shares"
+            "math-16-1-unit-fractions-fair-shares"
           ],
           "spark": {
             "hook": "Between 0 and 1 there's a whole hidden world of numbers. Let's map it.",
@@ -1536,7 +1536,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-14-3-equivalent-fractions",
+          "slug": "math-16-3-equivalent-fractions",
           "title": "Equivalent Fractions",
           "difficulty": 3,
           "is_core": true,
@@ -1548,7 +1548,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-14-2-fractions-number-line"
+            "math-16-2-fractions-number-line"
           ],
           "spark": {
             "hook": "Cut a cake in half, then cut each half in half again. You still have the same amount of cake, just more slices.",
@@ -1611,7 +1611,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-14-4-comparing-fractions-cleverly",
+          "slug": "math-16-4-comparing-fractions-cleverly",
           "title": "Comparing Fractions Cleverly",
           "difficulty": 4,
           "is_core": false,
@@ -1624,7 +1624,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-14-3-equivalent-fractions"
+            "math-16-3-equivalent-fractions"
           ],
           "spark": {
             "hook": "Which is bigger, 5/6 or 7/8? Both are one piece short of a whole. Which missing piece is smaller?",
@@ -1696,7 +1696,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-14-osce-fair-pizza-judge",
+          "slug": "math-16-osce-fair-pizza-judge",
           "title": "The Fair Pizza Judge",
           "minutes": 10,
           "xp": 25,
@@ -1747,7 +1747,7 @@
       ]
     },
     {
-      "slug": "math-15-measurement",
+      "slug": "math-17-measurement",
       "title": "Measurement, Area & Perimeter",
       "summary": "Elapsed Time on a Timeline. Area Is Rows Times Columns. Same Perimeter, Different Area. Grams, Kilograms & Liters.",
       "big_idea": "Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.",
@@ -1780,7 +1780,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-15-1-elapsed-time-timeline",
+          "slug": "math-17-1-elapsed-time-timeline",
           "title": "Elapsed Time on a Timeline",
           "difficulty": 3,
           "is_core": true,
@@ -1851,7 +1851,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-15-2-area-is-rows-times",
+          "slug": "math-17-2-area-is-rows-times",
           "title": "Area Is Rows Times Columns",
           "difficulty": 2,
           "is_core": true,
@@ -1864,7 +1864,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-15-1-elapsed-time-timeline"
+            "math-17-1-elapsed-time-timeline"
           ],
           "spark": {
             "hook": "How many floor tiles cover a 6-by-8 room? You could count all of them... or be clever.",
@@ -1915,7 +1915,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-15-3-same-perimeter-different-area",
+          "slug": "math-17-3-same-perimeter-different-area",
           "title": "Same Perimeter, Different Area",
           "difficulty": 4,
           "is_core": true,
@@ -1931,7 +1931,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-15-2-area-is-rows-times"
+            "math-17-2-area-is-rows-times"
           ],
           "spark": {
             "hook": "You have 20 m of fence for a rabbit pen. Which rectangle gives the rabbit the most room?",
@@ -1995,7 +1995,7 @@
           "extension": "With 24 m of fence and a wall on one side (no fence needed), what's the largest pen?"
         },
         {
-          "slug": "math-15-4-grams-kilograms-liters",
+          "slug": "math-17-4-grams-kilograms-liters",
           "title": "Grams, Kilograms & Liters",
           "difficulty": 2,
           "is_core": true,
@@ -2012,7 +2012,7 @@
             "cooking"
           ],
           "prerequisites": [
-            "math-15-3-same-perimeter-different-area"
+            "math-17-3-same-perimeter-different-area"
           ],
           "spark": {
             "hook": "A paperclip weighs about 1 gram. A big bottle of water is about 1 kilogram. How heavy is a watermelon?",
@@ -2077,7 +2077,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-15-osce-backyard-planner",
+          "slug": "math-17-osce-backyard-planner",
           "title": "The Backyard Planner",
           "minutes": 10,
           "xp": 25,
@@ -2128,7 +2128,7 @@
       ]
     },
     {
-      "slug": "math-16-data-shapes",
+      "slug": "math-18-data-shapes",
       "title": "Data & Shapes",
       "summary": "Scaled Bar Graphs. Quadrilateral Family Tree. Line Plots & Measuring Data.",
       "big_idea": "Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.",
@@ -2157,7 +2157,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-16-1-scaled-bar-graphs",
+          "slug": "math-18-1-scaled-bar-graphs",
           "title": "Scaled Bar Graphs",
           "difficulty": 3,
           "is_core": true,
@@ -2228,7 +2228,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-16-2-quadrilateral-family-tree",
+          "slug": "math-18-2-quadrilateral-family-tree",
           "title": "Quadrilateral Family Tree",
           "difficulty": 3,
           "is_core": true,
@@ -2244,7 +2244,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-16-1-scaled-bar-graphs"
+            "math-18-1-scaled-bar-graphs"
           ],
           "spark": {
             "hook": "Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.",
@@ -2329,7 +2329,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-16-3-line-plots-measuring-data",
+          "slug": "math-18-3-line-plots-measuring-data",
           "title": "Line Plots & Measuring Data",
           "difficulty": 3,
           "is_core": false,
@@ -2344,7 +2344,7 @@
             "nature"
           ],
           "prerequisites": [
-            "math-16-2-quadrilateral-family-tree"
+            "math-18-2-quadrilateral-family-tree"
           ],
           "spark": {
             "hook": "Measure 10 leaves from the backyard to the nearest half inch. What size is most common?",
@@ -2395,7 +2395,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-16-osce-backyard-bird-survey",
+          "slug": "math-18-osce-backyard-bird-survey",
           "title": "The Backyard Bird Survey",
           "minutes": 10,
           "xp": 25,
@@ -2446,7 +2446,7 @@
       ]
     },
     {
-      "slug": "math-17-problem-solving",
+      "slug": "math-19-problem-solving",
       "title": "Problem-Solving Strategies",
       "summary": "Two-Step Problems with Bar Models. Patterns & Function Machines. Work Backwards. Logic Grids.",
       "big_idea": "Good problem solvers have a toolkit — draw it, make a table, work backwards, look for a pattern — and they choose the right tool.",
@@ -2479,7 +2479,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-17-1-two-step-problems-bar",
+          "slug": "math-19-1-two-step-problems-bar",
           "title": "Two-Step Problems with Bar Models",
           "difficulty": 3,
           "is_core": true,
@@ -2550,7 +2550,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-2-patterns-function-machines",
+          "slug": "math-19-2-patterns-function-machines",
           "title": "Patterns & Function Machines",
           "difficulty": 3,
           "is_core": true,
@@ -2566,7 +2566,7 @@
             "robots"
           ],
           "prerequisites": [
-            "math-17-1-two-step-problems-bar"
+            "math-19-1-two-step-problems-bar"
           ],
           "spark": {
             "hook": "A robot takes in 3 and spits out 10. It takes in 5 and spits out 16. What is the robot doing?",
@@ -2623,7 +2623,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-3-work-backwards",
+          "slug": "math-19-3-work-backwards",
           "title": "Work Backwards",
           "difficulty": 4,
           "is_core": true,
@@ -2638,7 +2638,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-17-2-patterns-function-machines"
+            "math-19-2-patterns-function-machines"
           ],
           "spark": {
             "hook": "I'm thinking of a number. I doubled it, added 6, and got 20. What was my number? Rewind the tape!",
@@ -2692,7 +2692,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-4-logic-grids",
+          "slug": "math-19-4-logic-grids",
           "title": "Logic Grids",
           "difficulty": 4,
           "is_core": false,
@@ -2708,7 +2708,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "math-17-3-work-backwards"
+            "math-19-3-work-backwards"
           ],
           "spark": {
             "hook": "Three friends, three pets, three clues. Who owns the parrot? A grid will crack the case.",
@@ -2777,7 +2777,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-17-osce-treasure-map-code",
+          "slug": "math-19-osce-treasure-map-code",
           "title": "The Treasure Map Code",
           "minutes": 10,
           "xp": 25,

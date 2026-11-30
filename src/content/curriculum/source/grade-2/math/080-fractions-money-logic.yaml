@@ -2,30 +2,57 @@ t: Fractions, Money & Strategic Problem Solving
 id: fractions-money-logic
 qtr: 4
 idea: Fractions are fair shares, money is place value, and a systematic list never misses a case.
-std: ['CCSS: 2.OA.C.4 Arrays: total of objects in rows and columns', 'CCSS: 3.OA.A.1 Interpret products as equal groups (stretch)', 'Beast Academy (approach): Venn diagrams, systematic counting and knights-and-knaves logic', 'IB PYP: How we organize ourselves: classifying and reasoning', 'Singapore Dimensions: 2B Ch.10-12', 'Beast Academy: 2D Ch.12']
+std: ['CCSS: 2.MD.C.8 Solve word problems with dollars, quarters, dimes, nickels and pennies', 'CCSS: 2.G.A.3 Halves, thirds, fourths', 'CCSS: 3.NF.A.1 Unit fractions (stretch)', 'Beast Academy (approach): 2D counting and logic', 'Singapore Dimensions: 2B Money', 'Cambridge Primary: Stage 3 Number: fractions; Stage 3 Measure: money', 'Gifted: MOEMS-style logic puzzles']
 p:
+- t: Counting Coins
+  id: counting-coins
+  d: 2
+  tags: [money, coins, skip_counting]
+  int: [shopping, games]
+  hook: A nickel is bigger than a dime, but a dime is worth more. How can a smaller coin be worth more?
+  idea: 'Coins are worth different amounts, no matter their size: **penny 1¢, nickel 5¢, dime 10¢, quarter 25¢**. To count a pile, **sort** the coins, start with the **biggest value**, and skip count: 2 quarters, 1 dime and 3 pennies is 25, 50, 60, 61, 62, **63¢**.'
+  cpa: ['Sort a handful of real coins by type, then count from the biggest.', Draw coins with their values and count a drawn purse., 'Biggest first, then skip count.']
+  k: ['Coins are tricky: size doesn''t tell you their value! Let''s learn their secret numbers.', 'do: Get some real coins. Sort them into piles: quarters, dimes, nickels, pennies.', 'ask: Which coin is biggest? Which is worth the most? Are they the same coin?', 'do: Count your pile starting with the quarters: 25, 50… then the dimes, then nickels, then pennies.']
+  tip: Use real coins and a toy shop. Counting starting from the biggest coin is the key habit.
+  q: ['# 3 dimes and 2 nickels are worth how many cents? = 40 :: 10, 20, 30, 35, 40.', '# 2 quarters, 1 dime and 4 pennies? = 64 :: 25, 50, 60, 61, 62, 63, 64.', '? Which is worth more? | *one dime | one nickel :: 10¢ beats 5¢, even though the nickel is bigger.']
+  r: ['# 4 quarters? = 100 :: 25, 50, 75, 100 cents = $1.']
+- t: Dollars and Cents
+  id: dollars-and-cents
+  d: 2
+  tags: [money, decimals, place_value]
+  int: [shopping]
+  hook: A price tag says $3.45. What does the little dot mean, and why are there two numbers after it?
+  idea: '**100 cents = 1 dollar.** In $3.45, the number before the dot is **dollars** and the two digits after are **cents**: 3 dollars and 45 cents. A quarter is **one fourth of a dollar** (25¢) and a dime is **one tenth** (10¢). Write $0.75 for 75 cents.'
+  cpa: [Make $1.00 four ways with real coins., Write prices from a shop flyer in dollars and cents., $3.45 = 3 dollars + 45 cents.]
+  k: [The dot in a price is like a fence between dollars and cents., 'do: Make one dollar using only quarters. Then make it using only dimes.', 'ask: How many quarters make a dollar? How many dimes? Why are they different?', So $3.45 means 3 whole dollars and 45 extra cents.]
+  tip: Connect quarters to 'quarter past' and to fourths. It's the same idea in three places.
+  q: ['? $2.50 means | 250 dollars | *2 dollars and 50 cents | 25 cents :: Dollars before the dot.', '# How many cents are in $1.35? = 135 :: 100 + 35.', '# How many dimes make $1? = 10 :: 10 × 10¢ = 100¢.']
+  r: ['? 85 cents is written | $85 | *$0.85 | $8.5 :: Less than a dollar.']
 - t: Unit Fractions & Comparing Slices
   id: unit-fractions-comparing-slices
   d: 4
-  tags: [unit_fractions_comparing]
-  int: []
-  hook: Don't get fooled by big denominators! Let's slice pizzas like a fraction master.
-  idea: A fraction's bottom number (**denominator**) tells how many equal slices cut the whole pizza. The BIGGER the denominator, the SMALLER each slice—so `1/3` is bigger than `1/8`!
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? Would you rather have 1/4 of a giant pizza or 1/6 of the exact same pizza (if you''re super hungry)? | *1/4 | 1/6 | They are equal | Impossible to tell :: Sharing with 4 people gives bigger slices than sharing with 6! ;; Sharing with 4 people gives bigger slices than sharing with 6!']
-  r: []
-  depth: outline
+  x: 1
+  tags: [fractions, unit_fractions, comparing]
+  int: [food]
+  hook: Would you rather have 1/4 of a giant pizza or 1/8 of the same pizza? 8 is bigger than 4, so 1/8 must be more… right?
+  idea: 'A **unit fraction** is one equal share: **1/2, 1/3, 1/4, 1/8**. The bottom number (the **denominator**) tells how many equal shares the whole is cut into. The **bigger the denominator, the smaller each share**, so **1/3 is bigger than 1/8**. Only compare fractions of the **same-size whole**.'
+  cpa: ['Fold identical paper strips into 2, 3, 4 and 8 equal parts; line up one part of each.', 'Draw 1/2, 1/4 and 1/8 of the same rectangle.', 1/2 > 1/4 > 1/8.]
+  k: [Here's a fraction trick question. Bigger number on the bottom means... smaller pieces!, 'do: Take two same-size paper strips. Fold one into 4 equal parts and one into 8.', 'ask: Which piece is bigger, one fourth or one eighth? Why?', More shares means each share is smaller. So 1/4 beats 1/8!]
+  tip: The 'bigger denominator, smaller piece' idea is counter-intuitive. Folded strips make it visible.
+  q: ['? Super hungry: 1/4 or 1/6 of the same pizza? | *1/4 | 1/6 | equal :: 4 shares are bigger than 6 shares.', '? Which is the smallest? | 1/2 | 1/3 | *1/10 :: Most pieces, smallest each.', '# How many 1/8s make a whole? = 8 :: 8 equal shares.']
+  r: ['? 1/3 or 1/5: which is bigger? | *1/3 | 1/5 :: Fewer shares.']
 - t: Dollars, Cents & Making Exact Change
   id: dollars-cents-making-exact
-  d: 4
-  tags: [dollars_cents_making]
-  int: []
-  hook: Connect fractions and mental math at the cash register!
-  idea: Money is real-world Base-100 fractions! `$1.00 = 100 cents`, a quarter is `1/4` of a dollar (`25¢`), and a dime is `1/10` (`10¢`). Count up to the next dollar first when making change.
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? A smoothie costs $4.65. You pay with a $10.00 bill. How much change should you get back? | *$5.35 | $5.45 | $6.35 | $4.35 :: Hop from $4.65 to $5.00 (+35¢), then from $5.00 to $10.00 (+$5.00)! ;; Hop from $4.65 to $5.00 (+35¢), then from $5.00 to $10.00 (+$5.00)!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [money, subtraction, counting_up]
+  int: [shopping, games]
+  hook: A smoothie costs $4.65 and you pay with a $10 bill. The shopkeeper hands back change without writing anything down. How?
+  idea: 'To find **change**, **count up** from the price to what you paid, using friendly stops. $4.65 → $4.70 (+5¢) → $5.00 (+30¢) → $10.00 (+$5). Add the jumps: **$5.35**. This is the shopkeeper''s trick from the subtraction chapter, with money.'
+  cpa: ['Play shop: one person buys, the other counts up the change with real coins.', Draw a number line from the price to the amount paid with jumps labelled., 'Count up: price → friendly stops → paid.']
+  k: [Let's run a shop! Shopkeepers count UP to give change., 'do: Price a toy at 65¢. Pay with a dollar. Count up with coins: 65… 70 (a nickel), 75 (another nickel), then quarters to 100.', 'ask: How much change did you give? Can you check by adding it to 65¢?', 'Counting up to a friendly number first makes change easy, even for big prices!']
+  tip: Let the child be the shopkeeper. Counting real coins into a hand builds the counting-up habit.
+  q: ['? A smoothie costs $4.65. You pay $10.00. Your change? | *$5.35 | $5.45 | $6.35 | $4.35 :: $4.65 → $5.00 is 35¢, then $5 more.', '# A pencil costs 38¢. You pay with 50¢. Change in cents? = 12 :: 38 → 40 → 50.', '# You buy a 45¢ apple and a 30¢ banana with $1. Change in cents? = 25 :: 75¢ spent; 100 − 75.']
+  r: ['# Price 72¢, pay $1. Change? = 28 :: 72 → 80 → 100.']
 - t: The Outfit Tree
   id: systematic-counting
   m: 14
@@ -36,6 +63,7 @@ p:
   idea: 'A tree diagram branches for each choice. Each shirt grows 2 pants-branches, so 3 shirts make 3 × 2 = 6 outfits. When order matters, like friends standing in a line, the first spot has 3 choices, the next 2, the last 1: 3 × 2 × 1 = 6 orders.'
   narr: Let's grow a tree! Each shirt grows a branch for every pair of pants. Count the leaves at the end, and that's how many outfits.
   cpa: [Lay out 3 real shirts and 2 pants; build each outfit., 'Draw the tree: 3 branches, each splitting into 2.', 3 × 2 = 6.]
+  k: ["How many outfits can you make? Let's grow a tree to find out!", "do: Lay out 3 shirts and 2 pants (real ones or drawings). Build every outfit you can.", "ask: How many did you find? Could you have missed one?", "Draw a tree: each shirt grows a branch for every pair of pants. Count the leaves!"]
   tip: Encourage him to predict before drawing, then check with the tree.
   pre: []
   q: ['# 3 shirts and 2 pairs of pants. How many different outfits? = 6 :: Each shirt goes with 2 pants: 3 × 2 = 6.', '# An ice cream shop has 4 flavours and 2 kinds of cone. How many different single-scoop choices? = 8 :: 4 × 2 = 8.', '# How many 2-digit numbers can you make from the digits 1, 2 and 3 without repeating a digit? = 6 :: 12, 13, 21, 23, 31, 32.', '# In how many different orders can 3 friends stand in a line? = 6 :: 3 choices for first, 2 for second, 1 for last: 6.', '? How many different ways can you make 30¢ using ONLY dimes (10¢) and nickels (5¢)? | *4 ways | 3 ways | 5 ways | 2 ways :: List by number of dimes: 3 dimes (0n), 2 dimes (2n), 1 dime (4n), 0 dimes (6n) -> 4 ways! ;; List by number of dimes: 3 dimes (0n), 2 dimes (2n), 1 dime (4n), 0 dimes (6n) -> 4 ways!']
@@ -53,6 +81,7 @@ p:
   idea: 'A Venn diagram uses circles for groups. Things in both groups go in the overlap. Things in neither go outside the circles. When counting, the overlap is easy to count twice by accident: 12 like pizza and 9 like tacos, with 4 who like both, means only 17 different kids, not 21.'
   narr: Two circles, overlapping in the middle. If something belongs to both groups, it lives in the middle. If it belongs to neither, it lives outside. Let's sort some animals!
   cpa: [Make two yarn loops on the floor that overlap. Sort toy animals into 'lives in water' and 'has legs'., Draw two circles and write names in each region., Pizza only = 12 − 4 = 8. Total = 8 + 4 + 5 = 17.]
+  k: ["Some things belong to two groups at once. Overlapping circles show it!", "do: Make two loops of string on the floor that overlap. Label them 'lives in water' and 'has legs'.", "ask: Where does a frog go? A fish? A dog? A rock?", "The overlap is for both. Outside is for neither. Be careful not to count the overlap twice!"]
   tip: Survey the family about real preferences. Real data makes the overlap meaningful.
   pre: []
   q: ['~ Sort the animals into the Venn diagram. | Lives in water only: Fish, Jellyfish / Has legs only: Dog, Eagle / Both: Frog, Crab :: Frogs and crabs live in water and have legs.', '# 12 kids like pizza, 9 like tacos and 4 like both. How many like pizza only? = 8 :: 12 − 4 = 8.', '# Same kids: how many like at least one of the two foods? = 17 :: 8 pizza only + 4 both + 5 tacos only = 17. ;; Don''t count the 4 twice.', '? The circles are ''Even'' and ''More than 10''. Where does 7 go? | Even only | More than 10 only | Both | *Outside both circles :: 7 is odd and less than 10.']
@@ -65,6 +94,7 @@ p:
   int: [castles, mystery]
   hook: On a strange island, knights always tell the truth and knaves always lie. You meet two islanders. Who is who?
   idea: 'Logic puzzles are solved by trying a case and checking for a contradiction. Suppose someone is a knight: is everything they say true? If that leads to nonsense, they must be a knave. Some statements are impossible for anyone: nobody on the island can say ''I am a knave''.'
+  k: ["On a strange island, knights always tell the truth and knaves always lie. Can you tell who's who?", "Try a guess: pretend someone is a knight. Is everything they say true?", "ask: If pretending leads to nonsense, what must they be instead?", "Trying a case and looking for nonsense is how real logic detectives think."]
   narr: 'Knights always tell the truth. Knaves always lie. Here''s the detective trick: pretend someone is a knight and see if everything still makes sense. If it breaks, they must be a knave!'
   tip: Act it out with two stuffed animals. Ask 'What if Ben is a knight? Then what must be true?'
   pre: [venn-diagrams]

@@ -1,29 +1,71 @@
-t: Odds, Evens & Multiplication Arrays
+t: Odds, Evens & Equal Groups
 id: parity-arrays
 qtr: 3
 idea: Even and odd follow rules you can prove, and multiplication is just rows of equal groups.
-std: ['Beast Academy: 2C Ch.9', 'Singapore Dimensions: 2A Ch.6-7', 'CCSS: 2.OA.C.3 Odd or even', 'CCSS: 2.OA.C.4 Rectangular arrays', 'Cambridge Primary Mathematics: Stage 2 Number — odd and even, arrays']
+std: ['CCSS: 2.OA.C.3 Determine whether a group of objects has an odd or even number of members', 'CCSS: 2.OA.C.4 Rectangular arrays and repeated addition', 'CCSS: 2.NBT.A.2 Skip-count by 5s, 10s and 100s', 'Beast Academy (approach): 2C Ch.9 parity proofs and checkerboard puzzles', 'Beast Academy: 2C Ch.9', 'Singapore Dimensions: 2A Ch.6-7 Multiplication and division (2, 5, 10)', 'Cambridge Primary Mathematics: Stage 2 Number: odd and even, arrays', 'Cambridge Primary: Stage 3 Number: multiplication as repeated addition']
+sum: Test odd and even with pairs, prove parity rules for any numbers, use stepping-stone parity in puzzles, then count equal groups by repeated addition and arrays.
 p:
+- t: Odd or Even? The Pairs Test
+  id: odd-even-pairs
+  d: 1
+  tags: [parity, odd_even, counting]
+  int: [animals, family]
+  hook: Everyone at the party needs a dance partner. With 9 kids, will someone be left out? How can you tell without trying?
+  idea: 'A number is **even** if you can split it into **pairs** with none left over, or into **two equal groups**. It''s **odd** if there''s always **1 left over**. Even numbers end in **0, 2, 4, 6 or 8**; odd numbers end in **1, 3, 5, 7 or 9**. An even number is a **double**: 8 = 4 + 4.'
+  cpa: ['Count out socks or beans and pair them up. Is anyone left alone?', 'Draw dots in two rows. Is there a lonely dot at the end?', 'Even = double; ends in 0, 2, 4, 6, 8.']
+  k: [Let's find out which numbers can all find a partner!, 'do: Count out 9 beans. Put them in pairs, two by two.', 'ask: Is one bean left all alone? Then 9 is odd. Now try 10 beans!', Even numbers make perfect pairs. Odd numbers always have one lonely leftover.]
+  tip: Socks from the laundry are the perfect manipulative for this.
+  q: ['? Is 14 odd or even? | *Even | Odd :: 7 pairs, nothing left.', '~ Sort the numbers | Even: 6, 20, 38 / Odd: 9, 15, 41 :: Look at the last digit.', '? 12 kids pair up for a game. Will anyone be left out? | Yes | *No :: 12 is even: 6 pairs.']
+  r: ['? Is 27 odd or even? | Even | *Odd :: It ends in 7.']
 - t: Parity Proofs (Odd/Even Superpowers)
   id: parity-proofs
-  tags: [parity_proofs]
-  int: []
-  hook: Prove math truths for giant numbers without even adding them!
-  idea: Even numbers are made of neat pairs; odd numbers always have **1 lonely leftover**. When you add two odd numbers, their two lonely leftovers hold hands and form a new pair—so `Odd + Odd = Even` ALWAYS, even for million-digit numbers!
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? Without adding, will 473 + 219 + 805 be ODD or EVEN? | *Odd | Even | Impossible to tell | Zero :: Three odd numbers! Two odds pair up to make Even, then Even + the third Odd = Odd! ;; Three odd numbers! Two odds pair up to make Even, then Even + the third Odd = Odd!']
-  r: []
-  depth: outline
+  d: 3
+  tags: [parity, proof, reasoning]
+  int: [puzzles, science_magic]
+  hook: Is 4,817,293 + 1,555,555 odd or even? You can know in two seconds, without adding a single digit!
+  idea: Every **even** number is made of pairs. Every **odd** number is pairs plus **1 lonely leftover**. Add two odds and the two leftovers pair up, so **odd + odd = even**. Even + even = even (all pairs). Even + odd = odd (one leftover remains). These rules work for **every** number, even giant ones. That's a **proof**.
+  cpa: [Build odd numbers as pair-towers with one extra cube on top. Push two of them together., Draw two odd 'pairs + 1' pictures and circle the new pair the leftovers make., odd + odd = even; even + odd = odd; even + even = even.]
+  k: ['Here''s a math superpower: knowing odd or even for numbers too big to add!', 'do: Make 5 with cubes as two pairs and one extra. Make 7 the same way. Push them together.', 'ask: What happened to the two lonely extras? Is the total odd or even?', 'Two lonely leftovers always make a new pair. So odd plus odd is always even, for any numbers. That''s a proof!']
+  tip: Ask 'Will it ALWAYS work? Why?' The why is the proof, and it's the point of the Pearl.
+  q: ['? Without adding, is 473 + 219 + 805 odd or even? | *Odd | Even | Impossible to tell :: Two odds make even; even + the third odd = odd.', '? Even + odd is always | even | *odd | can''t tell :: The one leftover stays.', '? Sam adds two odd numbers and gets 51. Is he right? | Yes | *No, odd + odd must be even :: 51 is odd, so there''s a mistake.', '@ Explain why odd + odd is always even. | Each odd has one leftover | The two leftovers make a pair | So nothing is left over']
+  r: ['? 1,001 + 3,003 is | odd | *even :: Odd + odd.']
 - t: Checkerboard & Stepping-Stone Parity
   id: checkerboard-stepping-stone-parity
-  tags: [checkerboard_stepping_stone]
-  int: []
-  hook: Use checkerboard parity to solve impossible-looking logic puzzles in 5 seconds!
-  idea: On a checkerboard, every step moves you from a **black square to a white square** (or white to black). That means after an EVEN number of steps you land on your starting color; after an ODD number of steps you land on the opposite color!
-  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
-  q: ['? A frog starts on Lily Pad A and hops back and forth between Pad A and Pad B. After 99 hops, which pad is the frog sitting on? | *Pad B | Pad A | In the water | Halfway between :: Hop 1 = Pad B (odd), Hop 2 = Pad A (even). 99 is odd, so Pad B! ;; Hop 1 = Pad B (odd), Hop 2 = Pad A (even). 99 is odd, so Pad B!']
-  r: []
-  depth: outline
+  d: 4
+  x: 1
+  tags: [parity, logic, puzzles]
+  int: [games, animals]
+  hook: A frog hops back and forth between two lily pads, 99 times. Which pad is it on? You don't need to count all 99 hops!
+  idea: When something switches back and forth between two places, **parity** tells you where it ends. On a checkerboard every step goes **black → white** or **white → black**. After an **even** number of steps you're back on your **starting colour**; after an **odd** number you're on the **other colour**.
+  cpa: ['Hop between two cushions while counting. Where are you after 1, 2, 3, 4 hops?', Colour a strip of squares black and white; trace 7 steps., Odd steps → other side; even steps → start.]
+  k: [Let's be a hopping frog between two cushions!, 'do: Put two cushions on the floor. Start on cushion A. Hop to B, then A, then B, counting each hop.', 'ask: After 1 hop, where are you? After 2? After 3? Do you see a pattern?', 'ask: So after 99 hops, where will you be? You didn''t even need to hop them all!']
+  tip: Act it out physically first. The pattern becomes obvious through the body.
+  q: ['? A frog starts on Pad A and hops between Pad A and Pad B. After 99 hops, where is it? | *Pad B | Pad A :: Odd hops land on the other pad.', '? A rook starts on a white square and moves 1 square at a time. After 10 moves, what colour? | *White | Black :: Even moves → start colour.', '? A light switch starts off. It''s flipped 6 times. Is it on or off? | on | *off :: Even flips → back to the start.']
+  r: ['? A door starts closed and is swung 7 times. Open or closed? | *Open | Closed :: Odd swings → the other way.']
+- t: Equal Groups & Repeated Addition
+  id: equal-groups
+  d: 2
+  tags: [multiplication, equal_groups, repeated_addition]
+  int: [food, animals]
+  hook: There are 4 nests with 3 eggs in each. A hungry fox wants to know how many eggs. Can it count faster than 1, 2, 3…?
+  idea: '**Equal groups** have the same number in each group. 4 nests of 3 eggs is **3 + 3 + 3 + 3 = 12**. Adding the same number again and again is called **repeated addition**, and it''s the start of **multiplication**: ''4 groups of 3'' is written **4 × 3**.'
+  cpa: [Put 3 beans in each of 4 cups. Count by 3s., Draw 4 circles with 3 dots each., 4 groups of 3 = 3 + 3 + 3 + 3 = 12.]
+  k: ['When groups are all the same size, there''s a shortcut for counting them!', 'do: Get 4 cups and put 3 beans in each one.', 'ask: How many cups? How many beans in each? Can you count by 3s to find them all?', 'We just did 3 + 3 + 3 + 3. Mathematicians write it 4 × 3, four groups of three!']
+  tip: 'Always say both numbers: ''how many groups, how many in each.'' It prevents mix-ups later.'
+  q: ['# 5 bags with 2 apples each. How many apples? = 10 :: 2 + 2 + 2 + 2 + 2.', '? Which shows 3 groups of 4? | 3 + 4 | *4 + 4 + 4 | 3 + 3 :: Three 4s.', '# 4 spiders, each with 8 legs. How many legs? = 32 :: 8 + 8 + 8 + 8.']
+  r: ['# 3 groups of 5? = 15 :: 5, 10, 15.']
+- t: Counting Groups of 2, 5 and 10
+  id: groups-of-2-5-10
+  d: 2
+  tags: [multiplication, skip_counting]
+  int: [money, animals]
+  hook: You have 7 nickels. Each is worth 5 cents. How much money is that? Your skip-counting highway is about to pay off!
+  idea: Groups of **2**, **5** and **10** are easy to count because you already skip count by them. 7 nickels is 5, 10, 15, 20, 25, 30, **35** cents. 6 pairs of socks is **12** socks. 8 dimes is **80** cents. Use your fingers to keep track of how many groups.
+  cpa: [Count real nickels and dimes by 5s and 10s., Draw hands (5 fingers each) and count by 5s., Groups × size by skip counting.]
+  k: [Your skip counting is a super shortcut for groups!, 'do: Hold up your hands. Count all the fingers by 5s: one hand, two hands.', 'ask: How many fingers on 4 hands? Keep a finger up for each hand you count.', 'Counting groups by 2s, 5s or 10s is the first step to the times tables.']
+  tip: Real coins make this concrete and useful. Keep a jar for practice.
+  q: ['# 6 nickels are worth how many cents? = 30 :: 5, 10, 15, 20, 25, 30.', '# 9 pairs of shoes is how many shoes? = 18 :: Count by 2s nine times.', '# 7 dimes are worth how many cents? = 70 :: 10, 20, ... 70.']
+  r: ['# 4 hands, how many fingers? = 20 :: 5, 10, 15, 20.']
 - t: Arrays & Giant Machines
   id: arrays-scaling
   m: 14
@@ -34,6 +76,7 @@ p:
   idea: 'Multiplication counts equal groups. An array of 4 rows with 6 in each row is 4 × 6 = 24. Turn the array sideways and it''s 6 rows of 4: the same 24, so 4 × 6 = 6 × 4. Scaling means making something a number of times as big: 3 times as tall as 7 cm is 3 × 7 = 21 cm.'
   narr: An array is a neat rectangle of things, in rows and columns. Count the rows, count how many in each row, and multiply. Turn it on its side and the total stays the same!
   cpa: ['Arrange 24 coins in rows. How many different rectangles can you make?', Draw a 4 by 6 dot array; circle the rows., 4 × 6 = 6 × 4 = 24.]
+  k: ["An array is rows of equal groups. Turn it sideways and the total stays the same!", "do: Arrange 24 coins or beans in rows that are all the same length.", "ask: How many different rectangles can you make with 24? Is 4 rows of 6 the same total as 6 rows of 4?", "Multiplication counts equal rows. Turning the array doesn't change the total."]
   tip: 'Connect back to area: an array is a rectangle of tiles.'
   pre: [area-tiling]
   q: ['# An array has 4 rows of 6 stars. How many stars? = 24 :: 4 × 6 = 24.', '? Which is the same as 3 × 5? | *5 × 3 | 3 + 5 | 5 + 5 :: Turn a 3 by 5 array sideways and it is 5 by 3.', '# A robot is 3 times as tall as a 7 cm toy. How tall is the robot? = 21 cm :: 3 × 7 = 21.', '# A garden has 5 rows of 8 carrots. Rabbits eat one whole row. How many carrots are left? = 32 :: 4 rows of 8 remain: 32.', '? If you know 5 × 6 = 30, how can you quickly find 7 × 6? | *Add two more 6s (30 + 12 = 42) | Add 2 (30 + 2 = 32) | Add 7 (30 + 7 = 37) | Double 30 to get 60 :: 7 groups of 6 is just 5 groups of 6 PLUS 2 more groups of 6! ;; 7 groups of 6 is just 5 groups of 6 PLUS 2 more groups of 6!']
