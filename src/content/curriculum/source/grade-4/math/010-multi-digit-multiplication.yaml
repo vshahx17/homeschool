@@ -24,17 +24,31 @@ p:
   hook: A stadium section has 23 rows of 47 seats. Count every seat? No — draw a rectangle and cut it into four friendly pieces.
   idea: 'Split both factors by place value: `23 × 47 = (20 + 3) × (40 + 7)`. The area model has **four partial products**: 800 + 140 + 120 + 21 = **981**.'
   cpa: [Build 23 × 47 on grid paper and cut it into four rectangles., Draw the 2 × 2 box and fill each partial product., 23 × 47 = 800 + 140 + 120 + 21 = 981.]
-  k: ["Big multiplication is just four small ones hiding in a rectangle!", "do: Draw a rectangle for 23 × 47. Split 23 into 20 and 3, and 47 into 40 and 7.", "ask: How many small rectangles do you have? What's the area of each one?", "do: Find all four: 20 × 40, 20 × 7, 3 × 40 and 3 × 7. Add them up.", "ask: Does 981 make sense? Estimate: about 20 × 50."]
+  k: [Big multiplication is just four small ones hiding in a rectangle!, 'do: Draw a rectangle for 23 × 47. Split 23 into 20 and 3, and 47 into 40 and 7.', 'ask: How many small rectangles do you have? What''s the area of each one?', 'do: Find all four: 20 × 40, 20 × 7, 3 × 40 and 3 × 7. Add them up.', 'ask: Does 981 make sense? Estimate: about 20 × 50.']
   tip: Insist on labelling each box with its own multiplication. Mistakes hide in unlabelled boxes.
   q: ['# 34 × 26 = ? = 884 :: 600 + 120 + 180 + 24.', '? The partial products of 52 × 18 are | 50, 2, 10, 8 | *500, 400, 20, 16 | 520, 18 | 52, 18, 10, 8 :: 50×10, 50×8, 2×10, 2×8.', '# 45 × 45 = ? = 2025 :: 1600 + 200 + 200 + 25.']
   r: ['# 21 × 32 = ? = 672 :: 600 + 40 + 30 + 2.']
   id: two-digit-by-two
+- t: Four Digits by One Digit
+  id: four-digit-by-one
+  d: 4
+  m: 13
+  tags: [multiplication, algorithm, estimation, area_model]
+  int: [money, sports]
+  hook: A stadium has 4,875 seats and holds 7 home games. How many tickets could it sell in a season?
+  idea: 'Multiplying a 4-digit number by a 1-digit number uses the same partial products as smaller numbers, just with one more place: 7 × 4,875 = 7 × 4,000 + 7 × 800 + 7 × 70 + 7 × 5 = 28,000 + 5,600 + 490 + 35 = **34,125**. The **standard algorithm** does those steps from right to left, regrouping as it goes. **Estimate** first (7 × 5,000 = 35,000) so you know your answer should be a bit under 35,000.'
+  cpa: [Show 3 × 1, 234 with place-value discs and regroup., Draw a 4-part area model for 7 × 4, 875.0, Estimate → partial products or algorithm → compare.]
+  k: [You can multiply 3 digits by 1 digit. One more digit is no problem!, 'ask: Estimate first: about how much is 7 × 4,875?', 'do: Draw an area model split into 4,000, 800, 70 and 5. Multiply each by 7.', 'do: Add the four partial products.', 'do: Now try the standard algorithm, right to left. Do you get the same answer?', 'ask: Was your answer close to your estimate? Why is that a good sign?']
+  tip: Ask him to point to where each partial product 'lives' inside the algorithm's carries.
+  pre: [two-digit-by-two, powers-of-ten-shifts]
+  q: ['# 7 × 4,875 = ? = 34125 :: 28,000 + 5,600 + 490 + 35.', '# 6 × 2,048 = ? = 12288 :: 12,000 + 0 + 240 + 48.', '? Estimate 9 × 3,107. | about 2,700 | *about 27,000 | about 270,000 | about 3,100 :: 9 × 3,000 = 27,000.', '# A school orders 8 boxes of 1,250 sheets of paper. How many sheets? = 10000 :: 8 × 1,250.', '@ Explain how the area model and the standard algorithm show the same steps. | Partial products by place | Regrouping in the algorithm | Same total']
+  r: ['# 4 × 1,503 = ? = 6012 :: 4,000 + 2,000 + 0 + 12.']
 - t: The Standard Algorithm, Explained
   d: 4
   tags: [multiplication, algorithm, regrouping]
   hook: The algorithm squeezes four boxes into two lines. Can you see the boxes hiding inside?
   idea: 'In `47 × 23`, line 1 is `47 × 3 = 141`; line 2 is `47 × 20 = 940` (that''s why we write a 0 placeholder). Add: **1,081**. Each line is a row of the area model.'
-  k: ["The standard method is the area model in disguise!", "do: Do 47 × 23 with an area model first.", "do: Now write it the standard way: first 47 × 3, then 47 × 20 on the next line.", "ask: Why do we write a 0 at the start of the second line?", "The 0 is there because we're really multiplying by 20, not 2!", "ask: Where are your two lines hiding in the area model?"]
+  k: [The standard method is the area model in disguise!, 'do: Do 47 × 23 with an area model first.', 'do: Now write it the standard way: first 47 × 3, then 47 × 20 on the next line.', 'ask: Why do we write a 0 at the start of the second line?', 'The 0 is there because we''re really multiplying by 20, not 2!', 'ask: Where are your two lines hiding in the area model?']
   tip: Have him write the area model beside the algorithm and colour-match the pieces.
   q: ['# 68 × 35 = ? = 2380 :: 68 × 5 = 340; 68 × 30 = 2,040; total 2,380.', '? Why is there a 0 at the start of the second line in 47 × 23? | It''s a mistake | *We''re multiplying by 20, not 2 | for neatness | to make it longer :: Tens place.', '# 312 × 24 = ? = 7488 :: 1,248 + 6,240.']
   r: ['# 56 × 14 = ? = 784 :: 224 + 560.']
@@ -45,7 +59,7 @@ p:
   int: [markets]
   hook: A calculator says 49 × 51 = 24,990. Your brain should shout 'impossible!' within two seconds. Why?
   idea: 'Round to **compatible numbers** first: `49 × 51 ≈ 50 × 50 = 2,500`. If the exact answer is wildly off, recheck. The last digit also checks: 9 × 1 ends in 9, so the answer must end in 9 (2,499).'
-  k: ["Estimating first keeps big answers honest!", "ask: 49 × 51. What friendly numbers are close to these?", "do: Estimate with 50 × 50. Then work out the exact answer.", "ask: Is your exact answer close to 2,500? What would you do if it were 25,000?", "do: Check the last digit: 9 × 1 ends in 9. Does your answer end in 9?"]
+  k: [Estimating first keeps big answers honest!, 'ask: 49 × 51. What friendly numbers are close to these?', 'do: Estimate with 50 × 50. Then work out the exact answer.', 'ask: Is your exact answer close to 2,500? What would you do if it were 25,000?', 'do: Check the last digit: 9 × 1 ends in 9. Does your answer end in 9?']
   tip: Make 'estimate first' automatic — it prevents most careless errors.
   q: ['? 38 × 62 is about | 180 | *2,400 | 24,000 | 240 :: 40 × 60 = 2,400.', '? Which could be 27 × 33? | 8,910 | *891 | 900 | 89 :: About 30 × 30 = 900; last digit 7×3 = 21 → ends in 1.', '@ How can the last digit catch a wrong answer? | Multiply the ones digits | Compare to the answer''s ones digit | Quick check']
   r: ['? 19 × 21 is about | 40 | *400 | 4,000 | 200 :: 20 × 20.']
@@ -57,7 +71,7 @@ p:
   int: [puzzles]
   hook: 'Some people multiply 25 × 48 in their heads instantly. Their secret: 25 × 4 = 100.'
   idea: 'Use structure: **halve and double** (`25 × 48 = 50 × 24 = 100 × 12 = 1,200`), **near squares** (`19 × 21 = 20² − 1 = 399`), and ×11 (`43 × 11 = 473`).'
-  k: ["Clever mathematicians use tricks to multiply in their heads!", "do: Try halve and double: 25 × 48. Double 25 and halve 48. Keep going!", "ask: Why does the answer stay the same when you halve one number and double the other?", "do: Try 43 × 11: add the digits 4 + 3 and put the sum in the middle.", "ask: Does the 11 trick always work? Try 87 × 11. What changes?"]
+  k: [Clever mathematicians use tricks to multiply in their heads!, 'do: Try halve and double: 25 × 48. Double 25 and halve 48. Keep going!', 'ask: Why does the answer stay the same when you halve one number and double the other?', 'do: Try 43 × 11: add the digits 4 + 3 and put the sum in the middle.', 'ask: Does the 11 trick always work? Try 87 × 11. What changes?']
   tip: Learn one trick per week and use it at the grocery store.
   q: ['# 25 × 36 = ? = 900 :: 100 × 9.', '# 29 × 31 = ? = 899 :: 30² − 1.', '# 52 × 11 = ? = 572 :: 5, 5+2, 2.']
   r: ['# 50 × 64 = ? = 3200 :: 100 × 32.']

@@ -6131,14 +6131,14 @@
                 "kind": "number",
                 "prompt": "$12.75 + $2.50 = $?",
                 "answer": 15.25,
-                "unit": "$",
+                "unit": "dollars",
                 "explain": "12 + 2 = 14 dollars, 75 + 50 = 125 cents = 1.25."
               },
               {
                 "kind": "number",
                 "prompt": "You pay $20.00 for something that costs $15.25. How much change?",
                 "answer": 4.75,
-                "unit": "$",
+                "unit": "dollars",
                 "explain": "Count up: 75¢ + $4."
               },
               {
@@ -6184,7 +6184,7 @@
                 "kind": "number",
                 "prompt": "$5.00 − $1.35 = $?",
                 "answer": 3.65,
-                "unit": "$",
+                "unit": "dollars",
                 "explain": "Count up: 65¢ + $3."
               }
             ]

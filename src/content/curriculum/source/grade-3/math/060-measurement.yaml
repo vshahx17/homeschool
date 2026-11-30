@@ -194,8 +194,8 @@ p:
   k: [Let's be shopkeepers! Shopkeepers need to be quick with change., 'do: Set up a shop with three things. Give each a price tag, like $12.75 and $2.50.', 'ask: Can you buy both with $20? Add the prices to find out.', 'do: Count up to find the change: from the total to the next dollar, then up to $20.', 'ask: Why do we line up the decimal points when we add money?', 'do: Plan a budget: spend no more than $10 on three things for a picnic.']
   tip: Use real coins and notes. Counting up is how cashiers make change, and it builds mental math.
   pre: ['math:dollars-cents-making-exact', column-subtraction-10000]
-  q: ['# $12.75 + $2.50 = $? = 15.25 $ :: 12 + 2 = 14 dollars, 75 + 50 = 125 cents = 1.25.', '# You pay $20.00 for something that costs $15.25. How much change? = 4.75 $ :: Count up: 75¢ + $4.', '? Which is the same as $3.05? | 3 dollars 50 cents | *3 dollars 5 cents | 30 dollars 5 cents | 305 dollars :: The 0 holds the tens-of-cents place. ;; How many cents are after the decimal point?', '? You have $10. Which set can you afford? | $6.50 + $4.00 | *$5.25 + $4.50 | $7.99 + $2.50 | $3.60 + $6.60 :: $9.75 is under $10.', '@ Explain how a cashier counts up to give change from $20 for a $13.40 item. | Counts up to the next dollar | Then to $20 | Total $6.60']
-  r: ['# $5.00 − $1.35 = $? = 3.65 $ :: Count up: 65¢ + $3.']
+  q: ['# $12.75 + $2.50 = $? = 15.25 dollars :: 12 + 2 = 14 dollars, 75 + 50 = 125 cents = 1.25.', '# You pay $20.00 for something that costs $15.25. How much change? = 4.75 dollars :: Count up: 75¢ + $4.', '? Which is the same as $3.05? | 3 dollars 50 cents | *3 dollars 5 cents | 30 dollars 5 cents | 305 dollars :: The 0 holds the tens-of-cents place. ;; How many cents are after the decimal point?', '? You have $10. Which set can you afford? | $6.50 + $4.00 | *$5.25 + $4.50 | $7.99 + $2.50 | $3.60 + $6.60 :: $9.75 is under $10.', '@ Explain how a cashier counts up to give change from $20 for a $13.40 item. | Counts up to the next dollar | Then to $20 | Total $6.60']
+  r: ['# $5.00 − $1.35 = $? = 3.65 dollars :: Count up: 65¢ + $3.']
 - t: Measurement Word Problems
   id: measurement-word-problems
   d: 3

@@ -250,7 +250,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 - **CCSS**: 4.OA.B.4 Factors, multiples, prime and composite
 - **CCSS**: 6.NS.B.4 (extension) GCF and LCM
-- **Singapore Dimensions**: 4A Factors and multiples
+- **Singapore Dimensions**: 4A Factors, multiples and divisibility
 - **Cambridge Primary**: Stage 5 Number properties
 - **Beast Academy**: 4B Factors
 
@@ -259,6 +259,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: 4.NBT.B.6 Divide up to 4-digit by 1-digit
 - **CCSS**: 5.NBT.B.6 (extension) Divide by 2-digit divisors
 - **CCSS**: 4.OA.A.3 Interpret remainders
+- **Cambridge Primary**: Stage 5 Statistics — mean, median and mode
 - **Singapore Dimensions**: 4A Division
 - **Cambridge Primary**: Stage 5 Division
 
@@ -283,7 +284,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 - **CCSS**: 4.MD.C.5-7 Angle concepts and measurement
 - **CCSS**: 4.G.A.1-3 Lines, angles, symmetry
-- **Singapore Dimensions**: 4B Geometry
+- **Singapore Dimensions**: 4B Geometry, angle facts and tessellations
 - **Cambridge Primary**: Stage 5 Geometry
 - **Beast Academy**: 4C Geometry
 
@@ -292,12 +293,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: 4.MD.A.1-2 Conversions and word problems
 - **CCSS**: 4.MD.A.3 Area and perimeter formulas
 - **CCSS**: 4.MD.B.4 Line plots with fractions
+- **CCSS**: 5.MD.C.3–5 (extension) Volume
+- **Singapore Dimensions**: 4A Tables and line graphs; composite area
 - **Singapore Dimensions**: 4B Measurement
 - **Cambridge Primary**: Stage 5 Measure and Statistics
 
 ### Grade 4 · Algebraic Thinking & Counting (`math-29-algebra-counting`)
 
 - **CCSS**: 4.OA.A.3 Multistep problems with a letter for the unknown
+- **CCSS**: 5.G.A.1 (extension) Coordinate plane
+- **Cambridge Primary**: Stage 5 Probability and position
 - **CCSS**: 4.OA.C.5 Generate and analyse patterns
 - **CCSS**: 6.EE.A.2 (extension) Expressions with variables
 - **Beast Academy**: 4D Counting

@@ -2,7 +2,7 @@ t: Factors, Multiples & Primes
 id: number-theory
 qtr: 1
 idea: Every whole number is built from primes in exactly one way. Factors and multiples reveal how numbers fit together.
-std: ['CCSS: 4.OA.B.4 Factors, multiples, prime and composite', 'CCSS: 6.NS.B.4 (extension) GCF and LCM', 'Singapore Dimensions: 4A Factors and multiples', 'Cambridge Primary: Stage 5 Number properties', 'Beast Academy: 4B Factors']
+std: ['CCSS: 4.OA.B.4 Factors, multiples, prime and composite', 'CCSS: 6.NS.B.4 (extension) GCF and LCM', 'Singapore Dimensions: 4A Factors, multiples and divisibility', 'Cambridge Primary: Stage 5 Number properties', 'Beast Academy: 4B Factors']
 p:
 - t: Factor Pairs & Rectangles
   d: 3
@@ -10,11 +10,25 @@ p:
   hook: How many different rectangles can you make with exactly 24 square tiles? Each one reveals a factor pair.
   idea: '**Factors** divide a number evenly. Find them in **pairs**: 24 = 1×24, 2×12, 3×8, 4×6. Stop when the pairs meet (around the square root).'
   cpa: [Build every rectangle of 24 tiles., List factor pairs in a 'rainbow' (connect pairs with arcs)., 'Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.']
-  k: ["Factors are the numbers that build a number in rectangles!", "do: Take 24 tiles. Make every rectangle you can with all 24.", "ask: How many different rectangles did you make? Write each as a pair, like 4 × 6.", "do: Try 13 tiles. How many rectangles can you make?", "ask: When can you stop looking for factor pairs? What happens when the pairs meet?"]
+  k: [Factors are the numbers that build a number in rectangles!, 'do: Take 24 tiles. Make every rectangle you can with all 24.', 'ask: How many different rectangles did you make? Write each as a pair, like 4 × 6.', 'do: Try 13 tiles. How many rectangles can you make?', 'ask: When can you stop looking for factor pairs? What happens when the pairs meet?']
   tip: The rainbow method makes it easy to see you haven't missed a pair.
   q: ['# How many factors does 36 have? = 9 :: 1, 2, 3, 4, 6, 9, 12, 18, 36.', '? Which is NOT a factor of 48? | 6 | 8 | 16 | *18 :: 48 ÷ 18 isn''t whole.', '@ Why does a square number have an odd number of factors? | One pair repeats | e.g. 6 × 6 | The middle factor counts once']
   r: ['# How many factors does 20 have? = 6 :: 1, 2, 4, 5, 10, 20.']
   id: factor-pairs-rectangles
+- t: Divisibility Rules
+  id: divisibility-rules
+  d: 4
+  m: 13
+  tags: [number_theory, divisibility, factors, reasoning]
+  int: [puzzles, codes]
+  hook: Is 7,452 divisible by 3? You could do the long division... or add its digits and know in 3 seconds. How can that possibly work?
+  idea: 'A number is **divisible** by another if it divides with **no remainder**. Shortcuts: by **2** if the last digit is even; by **5** if it ends in 0 or 5; by **10** if it ends in 0; by **3** if the **sum of its digits** is divisible by 3 (7 + 4 + 5 + 2 = 18, so yes); by **9** if the digit sum is divisible by 9; by **4** if the last two digits make a multiple of 4; by **6** if it passes both the 2 and 3 tests. These rules come from place value: 10, 100 and 1,000 are each one more than a multiple of 9.'
+  cpa: ['Test 10 numbers with a calculator, then check whether the digit-sum rule predicted correctly each time.', Make a rules card with an example for each divisor from 2 to 10., 'Digit sum ÷ 3 → whole number? Then the number ÷ 3 is too.']
+  k: [Here's a secret mathematicians use to test big numbers fast!, 'do: Add the digits of 7,452. Is the total divisible by 3?', 'do: Now check with a calculator: 7,452 ÷ 3. Any remainder?', 'ask: Try 7,453. What does the digit-sum rule predict? Check it!', 'do: Make a card of rules for 2, 3, 4, 5, 6, 9 and 10 with an example of each.', 'ask: Why do you think a number divisible by both 2 and 3 must be divisible by 6?']
+  tip: For a challenge, ask why the 9-rule works (100 = 99 + 1, 10 = 9 + 1). Singapore 4A, MathCounts staple.
+  pre: [factor-pairs-rectangles]
+  q: ['? Is 7,452 divisible by 3? | *Yes, its digit sum is 18 | No, it''s even | No, it ends in 2 | Only by 2 :: 18 ÷ 3 = 6.', '? Which number is divisible by 9? | 3,456 | *4,365 | 2,005 | 1,111 :: 4 + 3 + 6 + 5 = 18. ;; Add the digits of each.', '? 9,316 is divisible by 4 because | *16 is a multiple of 4 | it is even | its digits add to 19 | it ends in 6 :: Check the last two digits.', '# What is the smallest digit that makes 52_ divisible by 6? = 2 :: 522: even, and 5 + 2 + 2 = 9.', '@ Explain how to check if 2,310 is divisible by 2, 3, 5 and 10. | Uses each rule | Yes to all four | Shows the digit sum']
+  r: ['? Which is divisible by 5? | 1,234 | *1,235 | 1,237 | 1,239 :: Ends in 5.']
 - t: Primes, Composites & the Sieve
   d: 3
   tags: [primes, composites, sieve]
@@ -22,18 +36,32 @@ p:
   hook: Some numbers can't be broken into smaller factors at all. They're the atoms of arithmetic.
   idea: 'A **prime** has exactly two factors (1 and itself): 2, 3, 5, 7, 11, 13… A **composite** has more. 1 is neither. The **Sieve of Eratosthenes** finds primes by crossing out multiples.'
   cpa: [Run the sieve on a 1–100 chart with coloured pencils., 'Circle primes, cross out multiples of 2, 3, 5, 7.', There are 25 primes below 100.]
-  k: ["Some numbers can only make one rectangle. They're called primes!", "do: Write the numbers 1 to 50 in a grid.", "do: Cross out 1. Circle 2, then cross out every multiple of 2. Do the same for 3, 5 and 7.", "ask: The circled numbers left over are primes. Why are they left?", "ask: Is 1 prime? Why or why not?"]
+  k: [Some numbers can only make one rectangle. They're called primes!, 'do: Write the numbers 1 to 50 in a grid.', 'do: Cross out 1. Circle 2, then cross out every multiple of 2. Do the same for 3, 5 and 7.', 'ask: The circled numbers left over are primes. Why are they left?', 'ask: Is 1 prime? Why or why not?']
   tip: The sieve is a 20-minute activity he'll remember for years.
   q: ['? Which is prime? | 21 | 27 | *29 | 33 :: 29 has only 1 and 29.', '? Why is 2 the only even prime? | *Every other even number has 2 as a factor | it''s small | it''s odd | it isn''t :: Even numbers divide by 2.', '? Is 1 prime? | Yes | *No — it has only one factor | Sometimes | Only on Tuesdays :: Primes need exactly two.']
   r: ['? Which is composite? | 13 | 17 | *51 | 19 :: 51 = 3 × 17.']
   id: primes-composites-sieve
+- t: Square & Triangular Numbers
+  id: square-triangular-numbers
+  d: 4
+  m: 12
+  tags: [number_theory, patterns, square_numbers, triangular_numbers]
+  int: [puzzles, building, art]
+  hook: Bowling pins are set up in a triangle of 10. A checkerboard has 64 squares in a square. Why do some numbers make perfect shapes?
+  idea: '**Square numbers** make a perfect square array: 1, 4, 9, 16, 25… (n × n). **Triangular numbers** make a triangle of dots: 1, 3, 6, 10, 15… (each adds the next counting number). Two **back-to-back** triangular numbers always make a square: 6 + 10 = 16. Square numbers have an **odd** number of factors because one factor pairs with itself (6 × 6 = 36). Spotting these shapes helps solve counting and pattern problems.'
+  cpa: [Build the first 5 square numbers and triangular numbers with counters., Draw dot patterns and write each total under it; colour two triangles that join to make a square., 'Square: n × n. Triangular: 1 + 2 + … + n.']
+  k: [Some numbers make perfect shapes! Let's build them., 'do: Use counters to build squares: 1 by 1, 2 by 2, 3 by 3, 4 by 4. Write how many counters each time.', 'do: Now build triangles: 1 on top, then a row of 2, then 3, then 4. Write the totals.', 'ask: What pattern do you see in how each list grows?', 'do: Put the triangle of 6 next to the triangle of 10 so they make a square. What square number did you make?', 'ask: Bowling has 10 pins. Which kind of number is 10?']
+  tip: Link to handshakes in the algebra chapter (handshakes among n people is a triangular number).
+  pre: [primes-composites-sieve, 'math:zero-one-squares']
+  q: ['# What is the 7th square number? = 49 :: 7 × 7.', '# What is the 5th triangular number? = 15 :: 1 + 2 + 3 + 4 + 5.', '? Which number is BOTH square and triangular? | 9 | 16 | *36 | 25 :: 36 = 6 × 6 = 1 + 2 + … + 8. ;; List the triangular numbers up to 40.', '? A square number always has | *an odd number of factors | an even number of factors | exactly 2 factors | no factors :: One factor pairs with itself.', '@ Show with dots why 10 + 15 makes a square number. | Draws two triangles | Fits them into a square | 25 = 5 × 5']
+  r: ['# 1, 3, 6, 10, 15, ? = 21 :: Add 6.']
 - t: Prime Factorization Trees
   d: 4
   tags: [prime_factorization, factor_trees]
   hook: Every number has a unique 'prime fingerprint'. 60 is always 2 × 2 × 3 × 5, no matter how you start.
   idea: 'Break a number into factors until every branch is prime: `60 → 6 × 10 → 2 × 3 × 2 × 5`. Write it as `2² × 3 × 5`. This is the **Fundamental Theorem of Arithmetic**.'
   cpa: [Build factor trees with sticky notes., Start 60 two different ways and compare the leaves., 60 = 2 × 2 × 3 × 5.]
-  k: ["Every number can be broken down into prime building blocks!", "do: Start with 60. Split it into any two factors, like 6 × 10.", "do: Keep splitting each branch until every number at the end is prime.", "ask: What primes are at the bottom of your tree?", "do: Start again with a different split, like 4 × 15. Do you get the same primes?", "Every number has exactly one set of prime building blocks. Amazing!"]
+  k: [Every number can be broken down into prime building blocks!, 'do: Start with 60. Split it into any two factors, like 6 × 10.', 'do: Keep splitting each branch until every number at the end is prime.', 'ask: What primes are at the bottom of your tree?', 'do: Start again with a different split, like 4 × 15. Do you get the same primes?', Every number has exactly one set of prime building blocks. Amazing!]
   tip: Let him start trees differently and discover the same primes appear — that's a theorem!
   q: ['? Prime factorization of 36 | 6 × 6 | 4 × 9 | *2 × 2 × 3 × 3 | 2 × 18 :: All primes.', '# 2 × 2 × 2 × 5 = ? = 40 :: 8 × 5.', '? 84 = 2 × 2 × 3 × ? | 5 | *7 | 11 | 9 :: 84 ÷ 12 = 7.']
   r: ['? Prime factorization of 18 | *2 × 3 × 3 | 2 × 9 | 3 × 6 | 1 × 18 :: Primes only.']
@@ -45,7 +73,7 @@ p:
   int: [space, music]
   hook: One lighthouse flashes every 6 seconds, another every 8. They just flashed together. When will they next flash together?
   idea: 'The **least common multiple** (LCM) is the first number in both skip-count lists: 6, 12, 18, **24**; 8, 16, **24**. The **greatest common factor** (GCF) is the biggest shared factor. Cycles, gears and schedules use LCM.'
-  k: ["When do two repeating things line up again? Let's find out!", "do: Skip count by 6 and by 8. Write both lists.", "ask: What's the first number in both lists? That's the least common multiple!", "ask: A bus comes every 6 minutes and a train every 8. Both just arrived. When will they arrive together again?", "do: Find the biggest number that divides both 12 and 18. That's the greatest common factor!"]
+  k: ['When do two repeating things line up again? Let''s find out!', 'do: Skip count by 6 and by 8. Write both lists.', 'ask: What''s the first number in both lists? That''s the least common multiple!', 'ask: A bus comes every 6 minutes and a train every 8. Both just arrived. When will they arrive together again?', 'do: Find the biggest number that divides both 12 and 18. That''s the greatest common factor!']
   tip: Clap rhythms in 2s and 3s together to hear the LCM of 6.
   q: ['# LCM of 4 and 6? = 12 :: 4, 8, 12; 6, 12.', '# GCF of 18 and 24? = 6 :: Biggest shared factor.', '# Buses leave every 10 and 15 minutes, both at 8:00. Minutes until they leave together again? = 30 :: LCM(10, 15).']
   r: ['# LCM of 3 and 5? = 15 :: No smaller common multiple.']
