@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 124 of 129 |
-| IB PYP / MYP | 73 of 129 |
-| Common Core (CCSS) | 68 of 129 |
-| Singapore (Dimensions, MOE syllabi) | 54 of 129 |
-| Gifted programs | 43 of 129 |
-| Teaching approach notes | 28 of 129 |
-| NGSS | 28 of 129 |
-| C3 Social Studies | 25 of 129 |
-| California HSS | 24 of 129 |
-| ISTE | 21 of 129 |
-| CSTA Computer Science | 18 of 129 |
-| Cross-curricular | 2 of 129 |
-| Common Sense Media | 2 of 129 |
-| AI4K12 | 2 of 129 |
-| William & Mary | 1 of 129 |
-| Digital literacy | 1 of 129 |
-| Jump$tart Financial Literacy | 1 of 129 |
+| Cambridge Primary / Lower Secondary | 125 of 130 |
+| IB PYP / MYP | 74 of 130 |
+| Common Core (CCSS) | 68 of 130 |
+| Singapore (Dimensions, MOE syllabi) | 54 of 130 |
+| Gifted programs | 43 of 130 |
+| Teaching approach notes | 28 of 130 |
+| NGSS | 28 of 130 |
+| C3 Social Studies | 26 of 130 |
+| California HSS | 25 of 130 |
+| ISTE | 21 of 130 |
+| CSTA Computer Science | 18 of 130 |
+| Cross-curricular | 2 of 130 |
+| Common Sense Media | 2 of 130 |
+| AI4K12 | 2 of 130 |
+| William & Mary | 1 of 130 |
+| Digital literacy | 1 of 130 |
+| Jump$tart Financial Literacy | 1 of 130 |
 
 ## Math
 
@@ -999,7 +999,17 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Migration
 - **IB PYP**: Where We Are in Place and Time
 
-### Grade 4 · Revolution & a New Nation (`humanities-22-american-revolution`)
+### Grade 4 · California Grows Up (`humanities-22-modern-california`)
+
+- **CA HSS**: 4.4.5 Effects of the Great Depression, Dust Bowl and World War II on California
+- **CA HSS**: 4.4.6 Development and location of new industries (aerospace, electronics)
+- **CA HSS**: 4.4.7 Development of California's water and transportation systems
+- **C3**: D2.His.2.3-5 Change and continuity over time
+- **C3**: D2.His.14.3-5 Causes and effects
+- **Cambridge Primary Global Perspectives**: Stage 5 Migration and innovation
+- **IB PYP**: Where We Are in Place and Time
+
+### Grade 4 · Revolution & a New Nation (`humanities-23-american-revolution`)
 
 - **CA HSS**: 5.4 Colonial life
 - **CA HSS**: 5.5 Causes of the American Revolution
@@ -1010,7 +1020,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: National History Day research process
 
-### Grade 4 · How the Constitution Works (`humanities-23-constitution`)
+### Grade 4 · How the Constitution Works (`humanities-24-constitution`)
 
 - **CA HSS**: 5.7 The US Constitution and Bill of Rights
 - **C3**: D2.Civ.3.3-5 Purposes of rules and laws
@@ -1020,9 +1030,10 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: Model UN and mock trial skills
 
-### Grade 4 · Markets, Money & Entrepreneurs (`humanities-24-markets-money`)
+### Grade 4 · Markets, Money & Entrepreneurs (`humanities-25-markets-money`)
 
 - **C3**: D2.Eco.1.3-5 Choices and opportunity costs
+- **C3**: D2.Eco.3.3-5 Scarcity, resources and incentives
 - **C3**: D2.Eco.4.3-5 Markets and prices
 - **C3**: D2.Eco.5.3-5 Role of banks
 - **C3**: D2.Eco.7.3-5 Entrepreneurs and innovation
@@ -1031,7 +1042,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 6 Trade and economics
 - **IB PYP**: How We Organise Ourselves
 
-### Grade 4 · People, Places & the Environment (`humanities-25-human-environment`)
+### Grade 4 · People, Places & the Environment (`humanities-26-human-environment`)
 
 - **C3**: D2.Geo.2.3-5 Maps and spatial patterns
 - **C3**: D2.Geo.5.3-5 Human-environment interaction

@@ -2,19 +2,22 @@ t: Markets, Money & Entrepreneurs
 id: markets-money
 qtr: 4
 idea: Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.
-std: ['C3: D2.Eco.1.3-5 Choices and opportunity costs', 'C3: D2.Eco.4.3-5 Markets and prices', 'C3: D2.Eco.5.3-5 Role of banks', 'C3: D2.Eco.7.3-5 Entrepreneurs and innovation', 'CA HSS: 4.4.6 (enriched) California''s economy', 'Jump$tart National Standards: Grade 4 spending, saving and credit', 'Cambridge Primary Global Perspectives: Stage 6 Trade and economics', 'IB PYP: How We Organise Ourselves']
+std: ['C3: D2.Eco.1.3-5 Choices and opportunity costs', 'C3: D2.Eco.3.3-5 Scarcity, resources and incentives', 'C3: D2.Eco.4.3-5 Markets and prices', 'C3: D2.Eco.5.3-5 Role of banks', 'C3: D2.Eco.7.3-5 Entrepreneurs and innovation', 'CA HSS: 4.4.6 (enriched) California''s economy', 'Jump$tart National Standards: Grade 4 spending, saving and credit', 'Cambridge Primary Global Perspectives: Stage 6 Trade and economics', 'IB PYP: How We Organise Ourselves']
 p:
-- t: Supply & Demand
+- t: Scarcity, Choices & Incentives
+  id: scarcity-incentives
   d: 4
-  tags: [supply_demand, prices, markets]
-  int: [money, games]
-  hook: Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices?
-  idea: '**Demand** is how much people want something; **supply** is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A **market** is anywhere buyers and sellers meet.'
-  cpa: ['Run a family auction for 3 cookies with 5 bidders, then with 10 cookies.', 'Draw arrows: demand up → price up; supply up → price down.', Price depends on supply and demand.]
-  tip: Connect it back to the Gold Rush shovel price. Same idea!
-  q: ['? A hot new toy sells out everywhere. Its price will probably | *go up | go down | stay the same | become free :: High demand, low supply.', '? After Halloween, pumpkin prices drop because | *demand falls | supply runs out | pumpkins get bigger | people want more :: Fewer buyers.', '@ Explain why concert tickets for a famous band cost so much. | High demand | Limited seats | Uses ''supply'' and ''demand''']
-  r: ['? If many farmers grow extra strawberries, the price will likely | *fall | rise | double | stay fixed :: More supply.']
-  id: supply-demand
+  m: 14
+  tags: [scarcity, opportunity_cost, incentives, prices, markets]
+  int: [money, games, history]
+  hook: In 1849 an egg in a gold town could cost a dollar, about what a worker back East earned for a whole day. Why would anyone pay that, and why did so many people rush to sell eggs?
+  idea: '**Scarcity** means there is not enough of something for everyone who wants it, so people must **choose**. What you give up is the **opportunity cost**: spending an afternoon panning for gold means not spending it farming. Prices act like **signals**: a high price tells buyers to use less and tells sellers there is money to be made, which is an **incentive** to bring more. When new sellers arrive, **competition** pushes prices back down. That is exactly what happened in gold towns.'
+  cpa: ['Run a family market: sell 3 snacks to 5 bidders, then add a second seller with more snacks and watch the price.', Draw a cause-and-effect chain from 'eggs are scarce' to 'egg prices fall again'., Choice = what you get; opportunity cost = the best thing you gave up.]
+  k: ["There's never enough of everything for everyone. That's called scarcity, and it means we have to choose.", "ask: If you pick the park after school, what do you give up? That's your opportunity cost.", "do: Run a family market: sell 3 snacks to 5 bidders. Then add a second seller with more snacks. Watch the price.", "ask: Why did the price change when the second seller showed up?", "High prices tell sellers 'there's money here!', so more come. Then competition brings prices down."]
+  tip: 'Second grade covered that more demand or less supply raises prices. Here the goal is the why behind it: scarcity, trade-offs and incentives. Use his real choices (screen time versus park time) to name opportunity costs.'
+  pre: ['humanities:supply-demand', gold]
+  q: ['? Your opportunity cost is | *the best thing you gave up when you chose | the price on the tag | money you saved | a free gift :: It is what you missed out on. ;; If you pick the park, what did you not get to do?', '? Egg prices were very high in a gold town. What did that encourage? | *More people bringing eggs to sell | Everyone stopping eating | Lower wages | Fewer stores :: High prices are an incentive for sellers.', '? A second shovel store opens next to the first. Prices will most likely | *fall | rise | stay exactly the same | become free :: Competition.', '> Put the gold-town egg story in order | Many miners want eggs but few are for sale | Egg prices shoot up | Farmers hear they can earn a lot and bring eggs | More eggs for sale and prices fall', '@ Tell about a choice you made this week and its opportunity cost. | Names the choice | Names what was given up | Explains why it was worth it']
+  r: ['? Scarcity means | *there is not enough for everyone who wants it | something is scary | prices are low | there is too much :: Not enough to go around.']
 - t: Banks, Saving & Interest
   d: 4
   tags: [banks, interest, saving, compound_interest]
@@ -22,6 +25,7 @@ p:
   hook: A bank will pay you to keep your money there. Why would a bank give you free money?
   idea: Banks keep savings safe and **lend** money to others. Borrowers pay **interest** (a fee for borrowing); the bank shares some with savers. **Compound interest** means you earn interest on your interest, so money grows faster over time. Borrowing on a credit card works the same way, but against you.
   cpa: [Keep a 'family bank' ledger for his savings with 10% monthly interest for 3 months., Make a table showing $100 growing at 10% a year for 5 years., Interest on interest = compounding.]
+  k: ["A bank will pay you to keep your money there. Why would it do that?", "Banks lend your savings to other people, who pay interest. The bank shares some of that with you.", "do: Start a family bank ledger. Put in $10 and earn 10% each month. Write the new total each time.", "ask: In month two, did you earn interest on your interest? How fast did it grow?", "ask: Credit cards charge interest too. Why can borrowing get expensive?"]
   tip: A real family bank with generous interest is one of the best financial lessons a child can get.
   q: ['# You save $100 at 10% interest per year. How much interest do you earn in the first year? = 10 :: 10% of 100.', '# With compound interest, $100 becomes $110 after year one. What do you have after year two at 10%? = 121 :: 110 + 11.', '? Banks can pay savers interest because they | *lend money to borrowers who pay more interest | print money | keep it in a vault | get gifts :: The interest gap.']
   r: ['? Interest you pay when you borrow is | *a cost of borrowing | free money | a type of tax | a refund :: Borrowing costs money.']
@@ -33,6 +37,7 @@ p:
   hook: Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?
   idea: 'An **entrepreneur** spots a need and takes a **risk** to meet it. **Revenue** is money coming in; **costs** are money going out; **profit** = revenue − costs. A simple business plan answers: Who is the customer? What''s the problem? What will it cost? What''s the price?'
   cpa: ['Plan a lemonade stand: list every cost.', 'Make a profit table for selling 10, 20 and 30 cups.', Profit = revenue − costs.]
+  k: ["An entrepreneur spots a need and takes a risk to fix it. Let's plan a business!", "do: Plan a lemonade stand. List every cost: lemons, sugar, cups, signs.", "ask: What price will you charge? How many cups must you sell to make a profit?", "Profit = revenue (money in) − costs (money out).", "ask: Who are your customers? What problem does your business solve for them?"]
   tip: Actually run the stand or bake sale. Real money teaches profit faster than any worksheet.
   q: ['# Lemonade costs $6 to make 20 cups. Each cup sells for $1. What is the profit if all sell? = 14 :: 20 − 6.', '? An entrepreneur is someone who | *starts a business and takes a risk | works for the government | only saves money | never fails :: Risk and innovation.', '@ Pitch a business idea for kids in your neighbourhood. | A clear customer and need | Costs and price | How you''d make a profit']
   r: ['? Profit is | *revenue minus costs | costs plus revenue | price only | money borrowed :: What''s left over.']
@@ -44,6 +49,7 @@ p:
   int: [maps, money]
   hook: Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?
   idea: 'Countries **specialise** in what they produce best, then **trade**. This makes goods cheaper and creates **interdependence**: a problem in one country (a storm, a blocked canal) can cause shortages everywhere. **Exports** leave a country; **imports** come in.'
+  k: ["Your phone may have parts from a dozen countries. Why not make it in one place?", "do: Check the labels on 5 things at home. Write down where each was made and find them on a map.", "ask: Why do countries trade instead of making everything themselves?", "Countries specialise in what they do best, then trade. That makes things cheaper, but it means everyone depends on each other.", "ask: If a ship got stuck in a canal, how could that empty a store shelf far away?"]
   tip: Check labels on 10 household items and plot where they were made on a world map.
   q: ['? Specialisation means a country | *focuses on producing what it does best | makes everything itself | stops trading | only imports :: Focus, then trade.', '? Goods sold to another country are | *exports | imports | taxes | loans :: Exit = export.', '@ What happened when the Suez Canal was blocked in 2021, and what does it show about trade? | A delay in shipping | Shortages elsewhere | Interdependence']
   r: ['? California exports a lot of | *almonds and technology | penguins | glaciers | ice :: Agriculture and tech.']

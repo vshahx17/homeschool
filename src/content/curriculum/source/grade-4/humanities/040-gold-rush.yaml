@@ -4,6 +4,20 @@ qtr: 2
 idea: Spain built missions and presidios in California, changing Indigenous life profoundly. Mexico's rancho era followed, then the 1848 Gold Rush brought people from around the world and led quickly to statehood in 1850.
 std: ['CA HSS: 4.2.4–4.2.8 Missions, presidios, pueblos and the Mexican rancho era', 'CA HSS: 4.3 Gold Rush and statehood', 'CA HSS: 4.4 Growth of California (railroad, immigration)', 'C3: D2.His.3.3-5 Significant people and events', 'C3: D2.Eco.3.3-5 Resources and production', 'Cambridge Primary Global Perspectives: Stage 5 Migration', 'IB PYP: Where We Are in Place and Time']
 p:
+- t: Sails on the Horizon
+  id: spanish-arrival-california
+  d: 4
+  m: 13
+  tags: [exploration, spain, california, perspectives]
+  int: [adventure, ships, maps]
+  hook: In 1542 the Kumeyaay people of San Diego Bay watched strange ships with huge white sails arrive. What do you think they thought was happening?
+  idea: '**Juan Rodríguez Cabrillo** sailed for **Spain** to San Diego Bay in **1542**, looking for riches and a sea route to Asia. Then Spain mostly ignored California for over 200 years: it was far away and hard to reach by ship against the winds. In **1769**, worried Russia and Britain would claim the coast, Spain sent **Gaspar de Portolá** by land and **Father Junípero Serra** to build presidios and missions. The land already had a name for every hill and creek, given by the people who lived there.'
+  cpa: [Trace Cabrillo's route on a map of the Pacific coast with a string and mark each landing., 'Make a timeline: 1542 Cabrillo, 1602 Vizcaíno, 1769 Portolá and Serra, 1776 San Francisco presidio.', Push (reason to leave) + pull (reason to come) = why explorers sailed.]
+  k: ["In 1542, people on the shore of San Diego Bay saw ships with huge sails. Let's imagine that day.", "do: Trace Cabrillo's route up the coast on a map with a piece of string.", "ask: Why did Spain wait more than 200 years before sending settlers?", "In 1769, Spain worried Russia and Britain would grab the coast, so it sent Portolá and Father Serra.", "do: Tell the 1542 landing as a Kumeyaay kid watching from the shore. What did you see? What did you wonder?"]
+  tip: Pair it with the Explorer's Pitch from Age of Exploration. Ask him to retell the 1542 landing from a Kumeyaay viewpoint.
+  pre: [why-explore, peoples-land]
+  q: ['? Cabrillo sailed into San Diego Bay in 1542 for | *Spain | England | Russia | Mexico :: Spain sent him.', '? Why did Spain send settlers to California in 1769? | *To claim it before Russia and Britain could | Because gold had been found | Because California asked | To build railroads :: Fear of rivals.', '> Put these in order | Cabrillo reaches San Diego Bay | Spain mostly ignores California for 200 years | Portolá and Serra arrive | The San Francisco presidio is built', '# Cabrillo arrived in 1542 and Portolá in 1769. How many years apart? = 227 :: 1769 − 1542.', '@ Describe the 1542 landing from the point of view of a Kumeyaay child on the shore. | Uses details of the ships | Shows curiosity or worry | Knows it was already their home']
+  r: ['? Who led Spain''s 1769 land expedition to California? | *Gaspar de Portolá | Christopher Columbus | James Marshall | Levi Strauss :: Portolá, with Father Serra.']
 - t: Missions & Their Impact
   d: 4
   tags: [missions, colonization, perspectives]
@@ -11,6 +25,7 @@ p:
   hook: Twenty-one Spanish missions stretch along El Camino Real, about a day's walk apart. What were they for, and who built them?
   idea: From **1769**, Spain founded **21 missions**, plus **presidios** (forts) and **pueblos** (towns). Missions aimed to convert Indigenous people to Christianity and make them Spanish subjects. Many Indigenous people were forced to labour and live there, and disease and harsh conditions caused enormous loss of life and culture.
   cpa: [Map the 21 missions along El Camino Real., Make a chart of mission goals vs. effects on Indigenous people., 'Mission, presidio, pueblo.']
+  k: ["Spain built 21 missions along the coast, about a day's walk apart. Let's look at who built them and what happened.", "do: Mark the 21 missions on a map of El Camino Real.", "ask: Why do you think they were about a day's walk apart?", "Missions tried to make Native people Christian and Spanish. Many were forced to work there, and disease and hard rules caused huge loss of life and culture.", "ask: Why is it important to tell the mission story from the Native people's side too?"]
   tip: The old 'build a sugar-cube mission' project skips the hard history. Focus on perspectives instead.
   q: ['? A presidio was a | *military fort | church | farm | ship :: Soldiers protected Spain''s claim.', '? Spain built missions mainly to | *spread Christianity and claim the land | find gold | start schools for Spaniards | trade with China :: Religion and empire.', '@ Describe the missions from two perspectives: a Spanish priest and an Ohlone person. | Priest''s goals | Ohlone experience | Shows the difference']
   r: ['# The first mission was founded in 1769. How many years before 1850 statehood? = 81 years :: 1850 − 1769.']
@@ -22,6 +37,7 @@ p:
   hook: In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money?
   idea: Mexico won independence from Spain in **1821**, and California became part of Mexico. The missions were closed and land was given out as huge **ranchos** for raising cattle. Hides and tallow were traded with ships. After the **Mexican-American War** (1846–1848), California became US territory.
   cpa: [Make a flow chart of the hide-and-tallow trade., 'Timeline: Spanish, Mexican, then American California.', Three flags over California.]
+  k: ["In 1821 Mexico became independent, and California became part of Mexico. Big changes came fast!", "ask: If the missions closed, who do you think got the land?", "Huge ranchos raised cattle, and cowhides were traded with ships. People called them 'California banknotes'.", "do: Draw a flow chart: cattle → hides and tallow → ships → goods like cloth and tools back to the ranchos.", "ask: How can leather be like money?"]
   tip: Ask which flag flew over your city in 1800, 1830 and 1860.
   q: ['> Order who governed California | Indigenous nations | Spain | Mexico | United States :: Change over time.', '? Ranchos mainly raised | *cattle for hides and tallow | rice | gold | fish :: Cowhides were traded.', '? California became part of the US after the | *Mexican-American War | Civil War | Revolutionary War | Gold Rush :: Treaty of Guadalupe Hidalgo, 1848.']
   r: ['? Mexico gained independence from Spain in | *1821 | 1492 | 1776 | 1850 :: Early 1800s.']
@@ -33,6 +49,7 @@ p:
   hook: In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened?
   idea: '**James Marshall** found gold at **Sutter''s Mill** in **1848**. By **1849**, ''forty-niners'' arrived from across the US, Latin America, China and Europe. Few got rich from mining; many merchants (like **Levi Strauss**) did, by selling supplies. Prices soared, towns boomed, and Native Californians suffered violence and loss of land.'
   cpa: [Pan for 'gold' (painted gravel) in a tub of sand., 'Graph San Francisco''s population, 1848–1852.', 'Supply and demand: few shovels, many miners → high prices.']
+  k: ["In 1848 a worker spotted shiny flakes at Sutter's Mill, and the whole world came running!", "do: Pan for 'gold' in a tub of sand and gravel. Time how long it takes to find 5 pieces.", "ask: Was it easy? Do you think most miners got rich?", "The people who often got rich were the sellers of shovels, jeans and food. Prices went sky-high.", "ask: Native Californians lost land and lives during the Gold Rush. Why must we tell that part of the story too?"]
   tip: Compare a miner's earnings with a shopkeeper's using simple numbers. It's a great economics lesson.
   q: ['? ''Forty-niners'' were | *people who came to California for gold in 1849 | a football team | 49 soldiers | farmers :: Named for the year.', '? Who was most likely to get rich in the Gold Rush? | *Merchants selling supplies to miners | Every miner | No one | Only children :: Selling shovels and jeans.', '# A shovel cost $1 back East and $36 in a gold town. How many times more expensive was it? = 36 :: Huge demand, little supply.']
   r: ['? Gold was discovered at Sutter''s Mill in | *1848 | 1776 | 1906 | 1621 :: Just before the rush.']
@@ -44,6 +61,7 @@ p:
   int: [trains, history]
   hook: In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it?
   idea: California became the **31st state** in **1850**, as a free state. The **Transcontinental Railroad** (completed 1869) was built largely by **Chinese immigrants** in the Sierra Nevada, doing the most dangerous work for less pay. Later, the **Chinese Exclusion Act** (1882) unfairly banned Chinese immigration.
+  k: ["California became a state in 1850, and soon a railroad would connect it to the rest of the country.", "ask: A trip that took 6 months became about a week. How would that change people's lives?", "Chinese workers did much of the most dangerous railroad work in the Sierra Nevada mountains, for less pay.", "do: Draw a T-chart: 'Gains from the railroad' and 'Unfair treatment'. Fill in each side.", "ask: In 1882 a law banned Chinese immigration. Why do you think that was unfair?"]
   tip: Visit or look up the California State Railroad Museum in Sacramento. Connect it to fairness and civil rights.
   q: ['? California became a state in | *1850 | 1776 | 1900 | 1848 :: Two years after gold was found.', '? Most workers who blasted the railroad through the Sierra Nevada were | *Chinese immigrants | Spanish soldiers | British sailors | robots :: About 15,000 Chinese workers.', '@ Was the Chinese Exclusion Act fair? Use evidence. | Clear position | Railroad contribution as evidence | Fairness reasoning']
   r: ['? The Transcontinental Railroad was completed in | *1869 | 1492 | 1950 | 1812 :: The golden spike.']

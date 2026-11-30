@@ -124,7 +124,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Around 1400, people in Italy got excited about old ideas and new ways of seeing. It was called the Renaissance, which means rebirth."
+            },
+            {
+              "kind": "do",
+              "text": "Look at a medieval painting and a Renaissance painting side by side (your grown-up can find them). Point at the people's faces and the backgrounds."
+            },
+            {
+              "kind": "ask",
+              "text": "Which people look more real? What did the Renaissance painter do differently?"
+            },
+            {
+              "kind": "say",
+              "text": "Rich families like the Medici paid artists and thinkers, and scholars in the Islamic world had saved many old Greek books."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would money from rich families help new ideas grow?"
+            }
+          ]
         },
         {
           "slug": "humanities-18-2-leonardo-michelangelo-perspective",
@@ -212,7 +234,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Leonardo da Vinci didn't think art and science were different. He studied muscles and bones so he could draw people better!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a road going far away. Put one dot on the horizon, the vanishing point. Make both edges of the road meet at that dot."
+            },
+            {
+              "kind": "ask",
+              "text": "Does your road look like it goes into the distance? Why do things look smaller when they're far away?"
+            },
+            {
+              "kind": "say",
+              "text": "That trick is called linear perspective. Renaissance painters used it to make flat walls look deep."
+            },
+            {
+              "kind": "do",
+              "text": "Add trees or houses along your road that get smaller as they get closer to the dot."
+            }
+          ]
         },
         {
           "slug": "humanities-18-3-gutenberg-changes-everything",
@@ -297,7 +341,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Before 1450 in Europe, every book was copied by hand. One book could take a whole year!"
+            },
+            {
+              "kind": "do",
+              "text": "With a grown-up, carve a letter into half a potato. Dip it in paint and stamp it on paper."
+            },
+            {
+              "kind": "ask",
+              "text": "Did your letter come out backwards? Why? How would a printer have to carve the letters?"
+            },
+            {
+              "kind": "say",
+              "text": "Gutenberg made metal letters he could move around and reuse. Printing in China and Korea had come even earlier."
+            },
+            {
+              "kind": "ask",
+              "text": "If books suddenly cost much less, who could start reading them? What would happen to new ideas?"
+            }
+          ]
         },
         {
           "slug": "humanities-18-4-science-revolution-begins",
@@ -380,7 +446,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "For a long time people believed the Sun went around the Earth. Then some scientists looked closer."
+            },
+            {
+              "kind": "ask",
+              "text": "How do you know the Earth goes around the Sun? Did you see it, or did someone tell you?"
+            },
+            {
+              "kind": "say",
+              "text": "Galileo pointed a telescope at Jupiter and saw tiny moons going around it, not around Earth. That was evidence!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw what Galileo saw: Jupiter with four dots beside it. Then draw them a different night, moved to new spots."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do scientists trust observations and experiments more than 'that's what everyone says'?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -566,7 +654,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Once, pepper was so precious people paid with it like money. Sailors risked their lives for spices!"
+            },
+            {
+              "kind": "do",
+              "text": "Smell cinnamon, pepper, cloves or nutmeg. Find on a map where each one grows."
+            },
+            {
+              "kind": "ask",
+              "text": "Those places are very far from Europe. Why would traders want a faster sea route?"
+            },
+            {
+              "kind": "say",
+              "text": "Explorers had three big reasons, sometimes called God, gold and glory: spreading religion, getting rich and becoming famous."
+            },
+            {
+              "kind": "ask",
+              "text": "Which reason do you think mattered most to the kings and queens who paid for the trips? Why?"
+            }
+          ]
         },
         {
           "slug": "humanities-19-2-voyages-that-connected-world",
@@ -657,7 +767,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's follow four famous voyages and see how the world got connected."
+            },
+            {
+              "kind": "do",
+              "text": "On a world map, trace Zheng He's route to Africa, da Gama's around Africa to India, Columbus's to the Caribbean, and Magellan's around the world. Use a different colour for each."
+            },
+            {
+              "kind": "ask",
+              "text": "Which voyage was longest? Which went all the way around?"
+            },
+            {
+              "kind": "say",
+              "text": "Columbus died still thinking he had reached Asia. Maps in his time didn't show the Americas at all."
+            },
+            {
+              "kind": "ask",
+              "text": "Why was it so hard for sailors to know exactly where they were?"
+            }
+          ]
         },
         {
           "slug": "humanities-19-3-columbian-exchange",
@@ -758,7 +890,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "After 1492, plants, animals, people and germs started crossing the ocean both ways. Lots of foods you love are part of this story!"
+            },
+            {
+              "kind": "do",
+              "text": "Make cards for potato, tomato, corn, chocolate, horse, cow, wheat and coffee. Sort them: first from the Americas, or first from Europe, Africa and Asia."
+            },
+            {
+              "kind": "ask",
+              "text": "Were any surprises? What would pizza be like without tomatoes?"
+            },
+            {
+              "kind": "say",
+              "text": "Not everything that crossed was good. Diseases like smallpox killed most Indigenous people, and millions of Africans were enslaved and forced across the ocean."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do historians say the exchange brought both gifts and great harm?"
+            }
+          ]
         },
         {
           "slug": "humanities-19-4-perspectives-encounter",
@@ -841,7 +995,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The same day can be told as a 'discovery' or as an 'invasion'. It depends on who is telling it."
+            },
+            {
+              "kind": "do",
+              "text": "Tell your grown-up about a time you and someone else saw the same thing differently, like an argument over a game."
+            },
+            {
+              "kind": "ask",
+              "text": "Who was right? Could you both be partly right?"
+            },
+            {
+              "kind": "say",
+              "text": "Historians read accounts from different sides, like Spanish soldiers' letters and Aztec writings about the fall of their city."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would reading only one side give you an unfair picture?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -900,7 +1076,7 @@
     {
       "slug": "humanities-20-native-california",
       "title": "Native California",
-      "summary": "California's Regions. Peoples of the Land. Trade, Baskets & Knowledge.",
+      "summary": "California's Regions. Peoples of the Land. Trade, Baskets & Knowledge. California Indians Today.",
       "big_idea": "California's first peoples formed over a hundred distinct nations, speaking dozens of languages, each adapted to its region, from coast to desert to mountains. They built rich cultures through trade, skilled crafts and careful use of the land, and their communities continue today.",
       "quarter": 2,
       "standards": [
@@ -1040,7 +1216,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In one day in California, you could surf, cross a desert and throw snowballs. Let's see how!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a salt-dough map of California. Build up the Sierra Nevada, flatten the Central Valley, and mark the coast and the deserts."
+            },
+            {
+              "kind": "ask",
+              "text": "Where would you find the most rain? The most farms? The most sand?"
+            },
+            {
+              "kind": "say",
+              "text": "Each region has its own climate, landforms and resources, which shaped how people lived there."
+            },
+            {
+              "kind": "ask",
+              "text": "Which region do you live in? What clues around you tell you that?"
+            }
+          ]
         },
         {
           "slug": "humanities-20-2-peoples-land",
@@ -1128,7 +1326,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Long before any ships arrived, California was home to many nations, each fitting their way of life to their land."
+            },
+            {
+              "kind": "do",
+              "text": "Look at a map of California Native nations. Find the nation whose land you live on."
+            },
+            {
+              "kind": "ask",
+              "text": "The Chumash lived by the ocean and the Yurok by salmon rivers. What do you think each one ate and built?"
+            },
+            {
+              "kind": "say",
+              "text": "Acorns were a key food, but they're bitter! People soaked and rinsed the flour many times to make them safe."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would a desert nation like the Mojave live very differently from a coast nation like the Chumash?"
+            }
+          ]
         },
         {
           "slug": "humanities-20-3-trade-baskets-knowledge",
@@ -1219,7 +1439,180 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "California nations traded across long distances and made some of the finest baskets in the world."
+            },
+            {
+              "kind": "do",
+              "text": "Weave a small basket from paper strips or yarn. Try to make it tight."
+            },
+            {
+              "kind": "ask",
+              "text": "How long did it take? What would it take to weave one tight enough to hold water?"
+            },
+            {
+              "kind": "say",
+              "text": "Shell beads were used like money, and people traded obsidian, salt and shells far and wide."
+            },
+            {
+              "kind": "say",
+              "text": "Native people also used small, careful fires to keep land healthy. Fire crews learn from them today."
+            },
+            {
+              "kind": "ask",
+              "text": "What does a basket tell you about the people who made it?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-20-4-california-indians-today",
+          "title": "California Indians Today",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "native_california",
+            "sovereignty",
+            "continuity",
+            "culture"
+          ],
+          "interest_tags": [
+            "people",
+            "stories",
+            "nature"
+          ],
+          "prerequisites": [
+            "humanities-20-2-peoples-land",
+            "humanities-16-1-ohlone-first-people"
+          ],
+          "spark": {
+            "hook": "Many books talk about California Indians only in the past tense. But more Native people live in California today than in any other state. What does that change about how we tell the story?",
+            "concept": "California Indian nations are **still here**. California has more than **100 federally recognised tribes**, and each is a **sovereign nation**: it has its own government, laws and leaders, like a country inside the country. Many tribes are **reviving** languages that almost disappeared, using old recordings and elders' memories. Others lead **cultural burning** with fire crews to keep forests healthy, and care for land such as the Ohlone-led sites around the Bay. History is a story of both **change** and **continuity**: what changed, and what people kept.",
+            "narration": "Many books talk about California Indians only in the past tense. But more Native people live in California today than in any other state. What does that change about how we tell the story? California Indian nations are still here. California has more than 100 federally recognised tribes, and each is a sovereign nation: it has its own government, laws and leaders, like a country inside the country. Many tribes are reviving languages that almost disappeared, using old recordings and elders' memories. Others lead cultural burning with fire crews to keep forests healthy, and care for land such as the Ohlone-led sites around the Bay. History is a story of both change and continuity: what changed, and what people kept.",
+            "parent_tip": "Choose sources made by tribes themselves (tribal websites, Native-led museums). Watch for books that say 'the Ohlone were'; ask him to fix the tense.",
+            "cpa": {
+              "concrete": "Visit a tribe's own website or museum page with a grown-up and list 3 things they are doing today.",
+              "pictorial": "Make a two-column chart: 'Long ago' and 'Today' for food, homes, language and leaders.",
+              "abstract": "Change + continuity = the whole story."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A sovereign tribal nation",
+                "choices": [
+                  "has its own government and makes its own laws",
+                  "is only in history books",
+                  "must ask a city for every decision",
+                  "has no leaders"
+                ],
+                "answer": 0,
+                "explain": "Sovereign means self-governing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which sentence tells the story more accurately?",
+                "choices": [
+                  "The Ohlone have lived in the Bay Area for thousands of years and still do.",
+                  "The Ohlone lived here long ago.",
+                  "The Ohlone disappeared.",
+                  "No one lived here before 1769."
+                ],
+                "answer": 0,
+                "hint": "Are Ohlone people alive today?",
+                "explain": "Use present tense for living peoples."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Cultural burning is",
+                "choices": [
+                  "small, careful fires that keep land healthy, led by Native knowledge",
+                  "an accident",
+                  "a type of cooking",
+                  "against all laws"
+                ],
+                "answer": 0,
+                "explain": "Traditional land care used today."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the examples",
+                "buckets": [
+                  {
+                    "label": "Continuity",
+                    "items": [
+                      "weaving baskets with traditional patterns",
+                      "speaking the tribe's language"
+                    ]
+                  },
+                  {
+                    "label": "Change",
+                    "items": [
+                      "tribal websites and apps",
+                      "working with state fire crews"
+                    ]
+                  }
+                ],
+                "explain": "Old ways carried on, and new tools adopted."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why it matters to talk about California Indians in the present tense.",
+                "look_for": [
+                  "They live here today",
+                  "Their nations govern themselves",
+                  "Accuracy and respect"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "About how many federally recognised tribes are in California?",
+                "choices": [
+                  "3",
+                  "12",
+                  "more than 100",
+                  "none"
+                ],
+                "answer": 2,
+                "explain": "More than 100."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "California Indian nations aren't only history. They are here today, with their own governments!"
+            },
+            {
+              "kind": "ask",
+              "text": "When people say 'the Ohlone were', what's wrong with that sentence?"
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, visit a tribe's own website. Write 3 things the tribe is doing right now."
+            },
+            {
+              "kind": "say",
+              "text": "Many tribes are bringing back languages using old recordings and elders' memories, and leading cultural burning to protect forests."
+            },
+            {
+              "kind": "ask",
+              "text": "What has changed for California tribes, and what has continued? Name one of each."
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1278,7 +1671,7 @@
     {
       "slug": "humanities-21-gold-rush",
       "title": "Missions, Ranchos & the Gold Rush",
-      "summary": "Missions & Their Impact. Mexican California & Ranchos. Gold!. Statehood, Railroads & Immigrants.",
+      "summary": "Sails on the Horizon. Missions & Their Impact. Mexican California & Ranchos. Gold!. Statehood, Railroads & Immigrants.",
       "big_idea": "Spain built missions and presidios in California, changing Indigenous life profoundly. Mexico's rancho era followed, then the 1848 Gold Rush brought people from around the world and led quickly to statehood in 1850.",
       "quarter": 2,
       "standards": [
@@ -1313,7 +1706,137 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-21-1-missions-their-impact",
+          "slug": "humanities-21-1-spanish-arrival-california",
+          "title": "Sails on the Horizon",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "exploration",
+            "spain",
+            "california",
+            "perspectives"
+          ],
+          "interest_tags": [
+            "adventure",
+            "ships",
+            "maps"
+          ],
+          "prerequisites": [
+            "humanities-19-1-why-explore",
+            "humanities-20-2-peoples-land"
+          ],
+          "spark": {
+            "hook": "In 1542 the Kumeyaay people of San Diego Bay watched strange ships with huge white sails arrive. What do you think they thought was happening?",
+            "concept": "**Juan Rodríguez Cabrillo** sailed for **Spain** to San Diego Bay in **1542**, looking for riches and a sea route to Asia. Then Spain mostly ignored California for over 200 years: it was far away and hard to reach by ship against the winds. In **1769**, worried Russia and Britain would claim the coast, Spain sent **Gaspar de Portolá** by land and **Father Junípero Serra** to build presidios and missions. The land already had a name for every hill and creek, given by the people who lived there.",
+            "narration": "In 1542 the Kumeyaay people of San Diego Bay watched strange ships with huge white sails arrive. What do you think they thought was happening? Juan Rodríguez Cabrillo sailed for Spain to San Diego Bay in 1542, looking for riches and a sea route to Asia. Then Spain mostly ignored California for over 200 years: it was far away and hard to reach by ship against the winds. In 1769, worried Russia and Britain would claim the coast, Spain sent Gaspar de Portolá by land and Father Junípero Serra to build presidios and missions. The land already had a name for every hill and creek, given by the people who lived there.",
+            "parent_tip": "Pair it with the Explorer's Pitch from Age of Exploration. Ask him to retell the 1542 landing from a Kumeyaay viewpoint.",
+            "cpa": {
+              "concrete": "Trace Cabrillo's route on a map of the Pacific coast with a string and mark each landing.",
+              "pictorial": "Make a timeline: 1542 Cabrillo, 1602 Vizcaíno, 1769 Portolá and Serra, 1776 San Francisco presidio.",
+              "abstract": "Push (reason to leave) + pull (reason to come) = why explorers sailed."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Cabrillo sailed into San Diego Bay in 1542 for",
+                "choices": [
+                  "Spain",
+                  "England",
+                  "Russia",
+                  "Mexico"
+                ],
+                "answer": 0,
+                "explain": "Spain sent him."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did Spain send settlers to California in 1769?",
+                "choices": [
+                  "To claim it before Russia and Britain could",
+                  "Because gold had been found",
+                  "Because California asked",
+                  "To build railroads"
+                ],
+                "answer": 0,
+                "explain": "Fear of rivals."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put these in order",
+                "items": [
+                  "Cabrillo reaches San Diego Bay",
+                  "Spain mostly ignores California for 200 years",
+                  "Portolá and Serra arrive",
+                  "The San Francisco presidio is built"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "number",
+                "prompt": "Cabrillo arrived in 1542 and Portolá in 1769. How many years apart?",
+                "answer": 227,
+                "explain": "1769 − 1542."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe the 1542 landing from the point of view of a Kumeyaay child on the shore.",
+                "look_for": [
+                  "Uses details of the ships",
+                  "Shows curiosity or worry",
+                  "Knows it was already their home"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Who led Spain's 1769 land expedition to California?",
+                "choices": [
+                  "Gaspar de Portolá",
+                  "Christopher Columbus",
+                  "James Marshall",
+                  "Levi Strauss"
+                ],
+                "answer": 0,
+                "explain": "Portolá, with Father Serra."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In 1542, people on the shore of San Diego Bay saw ships with huge sails. Let's imagine that day."
+            },
+            {
+              "kind": "do",
+              "text": "Trace Cabrillo's route up the coast on a map with a piece of string."
+            },
+            {
+              "kind": "ask",
+              "text": "Why did Spain wait more than 200 years before sending settlers?"
+            },
+            {
+              "kind": "say",
+              "text": "In 1769, Spain worried Russia and Britain would grab the coast, so it sent Portolá and Father Serra."
+            },
+            {
+              "kind": "do",
+              "text": "Tell the 1542 landing as a Kumeyaay kid watching from the shore. What did you see? What did you wonder?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-21-2-missions-their-impact",
           "title": "Missions & Their Impact",
           "difficulty": 4,
           "is_core": true,
@@ -1328,7 +1851,9 @@
             "history",
             "buildings"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "humanities-21-1-spanish-arrival-california"
+          ],
           "spark": {
             "hook": "Twenty-one Spanish missions stretch along El Camino Real, about a day's walk apart. What were they for, and who built them?",
             "concept": "From **1769**, Spain founded **21 missions**, plus **presidios** (forts) and **pueblos** (towns). Missions aimed to convert Indigenous people to Christianity and make them Spanish subjects. Many Indigenous people were forced to labour and live there, and disease and harsh conditions caused enormous loss of life and culture.",
@@ -1391,10 +1916,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Spain built 21 missions along the coast, about a day's walk apart. Let's look at who built them and what happened."
+            },
+            {
+              "kind": "do",
+              "text": "Mark the 21 missions on a map of El Camino Real."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think they were about a day's walk apart?"
+            },
+            {
+              "kind": "say",
+              "text": "Missions tried to make Native people Christian and Spanish. Many were forced to work there, and disease and hard rules caused huge loss of life and culture."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it important to tell the mission story from the Native people's side too?"
+            }
+          ]
         },
         {
-          "slug": "humanities-21-2-mexican-california-ranchos",
+          "slug": "humanities-21-3-mexican-california-ranchos",
           "title": "Mexican California & Ranchos",
           "difficulty": 3,
           "is_core": true,
@@ -1410,7 +1957,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-21-1-missions-their-impact"
+            "humanities-21-2-missions-their-impact"
           ],
           "spark": {
             "hook": "In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money?",
@@ -1481,10 +2028,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In 1821 Mexico became independent, and California became part of Mexico. Big changes came fast!"
+            },
+            {
+              "kind": "ask",
+              "text": "If the missions closed, who do you think got the land?"
+            },
+            {
+              "kind": "say",
+              "text": "Huge ranchos raised cattle, and cowhides were traded with ships. People called them 'California banknotes'."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a flow chart: cattle → hides and tallow → ships → goods like cloth and tools back to the ranchos."
+            },
+            {
+              "kind": "ask",
+              "text": "How can leather be like money?"
+            }
+          ]
         },
         {
-          "slug": "humanities-21-3-gold",
+          "slug": "humanities-21-4-gold",
           "title": "Gold!",
           "difficulty": 3,
           "is_core": true,
@@ -1500,7 +2069,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-21-2-mexican-california-ranchos"
+            "humanities-21-3-mexican-california-ranchos"
           ],
           "spark": {
             "hook": "In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened?",
@@ -1566,10 +2135,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In 1848 a worker spotted shiny flakes at Sutter's Mill, and the whole world came running!"
+            },
+            {
+              "kind": "do",
+              "text": "Pan for 'gold' in a tub of sand and gravel. Time how long it takes to find 5 pieces."
+            },
+            {
+              "kind": "ask",
+              "text": "Was it easy? Do you think most miners got rich?"
+            },
+            {
+              "kind": "say",
+              "text": "The people who often got rich were the sellers of shovels, jeans and food. Prices went sky-high."
+            },
+            {
+              "kind": "ask",
+              "text": "Native Californians lost land and lives during the Gold Rush. Why must we tell that part of the story too?"
+            }
+          ]
         },
         {
-          "slug": "humanities-21-4-statehood-railroads-immigrants",
+          "slug": "humanities-21-5-statehood-railroads-immigrants",
           "title": "Statehood, Railroads & Immigrants",
           "difficulty": 4,
           "is_core": false,
@@ -1585,7 +2176,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-21-3-gold"
+            "humanities-21-4-gold"
           ],
           "spark": {
             "hook": "In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it?",
@@ -1649,7 +2240,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "California became a state in 1850, and soon a railroad would connect it to the rest of the country."
+            },
+            {
+              "kind": "ask",
+              "text": "A trip that took 6 months became about a week. How would that change people's lives?"
+            },
+            {
+              "kind": "say",
+              "text": "Chinese workers did much of the most dangerous railroad work in the Sierra Nevada mountains, for less pay."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a T-chart: 'Gains from the railroad' and 'Unfair treatment'. Fill in each side."
+            },
+            {
+              "kind": "ask",
+              "text": "In 1882 a law banned Chinese immigration. Why do you think that was unfair?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1706,7 +2319,493 @@
       ]
     },
     {
-      "slug": "humanities-22-american-revolution",
+      "slug": "humanities-22-modern-california",
+      "title": "California Grows Up",
+      "summary": "Dust Bowl Dreams. California in World War II. From Orchards to Silicon Valley.",
+      "big_idea": "After statehood, California kept changing as new waves of people arrived. Drought refugees, wartime factories, hard injustices and bold inventors turned it into one of the world's biggest economies, and each change has winners, losers and lessons.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "4.4.5 Effects of the Great Depression, Dust Bowl and World War II on California"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.4.6 Development and location of new industries (aerospace, electronics)"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.4.7 Development of California's water and transportation systems"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.2.3-5 Change and continuity over time"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.14.3-5 Causes and effects"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 5 Migration and innovation"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-22-1-dust-bowl-migrants",
+          "title": "Dust Bowl Dreams",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "dust_bowl",
+            "great_depression",
+            "migration",
+            "primary_sources"
+          ],
+          "interest_tags": [
+            "stories",
+            "people",
+            "farming"
+          ],
+          "prerequisites": [
+            "humanities-21-5-statehood-railroads-immigrants",
+            "humanities-1-2-artifacts-primary-sources"
+          ],
+          "spark": {
+            "hook": "In the 1930s, giant dust storms turned day into night across Oklahoma. Families tied everything they owned onto old cars and drove west. What were they hoping to find?",
+            "concept": "In the **Great Depression** (the 1930s), many people lost their jobs and savings. At the same time, a long **drought** and poor farming turned the Great Plains into the **Dust Bowl**. About **300,000** people moved to California, many to pick crops in the **Central Valley**. Life there was hard: low pay, tent camps, and some Californians treated newcomers unkindly. Photographers like **Dorothea Lange** took pictures that made the country pay attention. Push factors (dust, no work) and pull factors (jobs, sunshine) explain why people migrate.",
+            "narration": "In the 1930s, giant dust storms turned day into night across Oklahoma. Families tied everything they owned onto old cars and drove west. What were they hoping to find? In the Great Depression (the 1930s), many people lost their jobs and savings. At the same time, a long drought and poor farming turned the Great Plains into the Dust Bowl. About 300,000 people moved to California, many to pick crops in the Central Valley. Life there was hard: low pay, tent camps, and some Californians treated newcomers unkindly. Photographers like Dorothea Lange took pictures that made the country pay attention. Push factors (dust, no work) and pull factors (jobs, sunshine) explain why people migrate.",
+            "parent_tip": "Use the See-Think-Wonder routine with a primary-source photo. Link to the Gold Rush and to his own family's moves to make push and pull concrete.",
+            "cpa": {
+              "concrete": "Look closely at Dorothea Lange's photo 'Migrant Mother' with a grown-up and list everything you notice before you guess anything.",
+              "pictorial": "Make a push-and-pull chart for Dust Bowl families.",
+              "abstract": "Push (why leave) + pull (why come) = migration."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Dust Bowl was caused by",
+                "choices": [
+                  "a long drought and farming that left soil bare",
+                  "a volcano",
+                  "the Gold Rush",
+                  "a flood"
+                ],
+                "answer": 0,
+                "explain": "Dry years plus bare fields."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the reasons",
+                "buckets": [
+                  {
+                    "label": "Push (leave Oklahoma)",
+                    "items": [
+                      "dust storms",
+                      "lost farms"
+                    ]
+                  },
+                  {
+                    "label": "Pull (come to California)",
+                    "items": [
+                      "farm jobs",
+                      "mild weather"
+                    ]
+                  }
+                ],
+                "explain": "Push sends you away, pull draws you in."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Dorothea Lange's photographs mattered because",
+                "choices": [
+                  "they showed the country how hard life was for migrant families",
+                  "they were the first colour photos",
+                  "they sold for gold",
+                  "they were cartoons"
+                ],
+                "answer": 0,
+                "explain": "Primary sources that changed minds."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Look at a Dust Bowl photo and tell what you see, what you think, and what you wonder.",
+                "look_for": [
+                  "Describes details",
+                  "Makes an inference from evidence",
+                  "Asks a question"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "About how many people moved to California because of the Dust Bowl?",
+                "choices": [
+                  "300",
+                  "3,000",
+                  "about 300,000",
+                  "3 billion"
+                ],
+                "answer": 2,
+                "explain": "Hundreds of thousands."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In the 1930s, giant dust storms swept the Great Plains. Many families packed up and drove to California."
+            },
+            {
+              "kind": "do",
+              "text": "Look closely at the photo 'Migrant Mother' with your grown-up. Say only what you see first: people, faces, clothes, objects."
+            },
+            {
+              "kind": "ask",
+              "text": "Now what do you think is happening? What do you wonder?"
+            },
+            {
+              "kind": "say",
+              "text": "That's how historians read a photo: see, then think, then wonder."
+            },
+            {
+              "kind": "do",
+              "text": "Make a push-and-pull chart: what pushed families out of Oklahoma, and what pulled them to California?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-22-2-wartime-california",
+          "title": "California in World War II",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "world_war_two",
+            "industry",
+            "civil_rights",
+            "perspectives"
+          ],
+          "interest_tags": [
+            "ships",
+            "planes",
+            "people"
+          ],
+          "prerequisites": [
+            "humanities-24-3-bill-rights",
+            "humanities-22-1-dust-bowl-migrants"
+          ],
+          "spark": {
+            "hook": "In 1942 a shipyard in Richmond, near San Francisco, built a whole cargo ship in under five days. Who built it so fast?",
+            "concept": "During **World War II** (1941–1945), California built ships and planes for the war. Factories hired workers they had often turned away before: **women** ('Rosie the Riveter'), **African American** workers who moved west, and **Mexican American** workers. California's population and cities grew fast. The war also brought a deep **injustice**: the government forced about **120,000 Japanese Americans**, most of them **US citizens**, to leave their homes and live in guarded camps, only because of their family background. In **1988** the United States formally **apologised** and paid survivors. Historians study both the proud parts and the wrong parts.",
+            "narration": "In 1942 a shipyard in Richmond, near San Francisco, built a whole cargo ship in under five days. Who built it so fast? During World War II (1941–1945), California built ships and planes for the war. Factories hired workers they had often turned away before: women ('Rosie the Riveter'), African American workers who moved west, and Mexican American workers. California's population and cities grew fast. The war also brought a deep injustice: the government forced about 120,000 Japanese Americans, most of them US citizens, to leave their homes and live in guarded camps, only because of their family background. In 1988 the United States formally apologised and paid survivors. Historians study both the proud parts and the wrong parts.",
+            "parent_tip": "Keep the camps part calm and factual. Fred Korematsu, who challenged the order in court, is a good example of standing up for rights. Ask how the Bill of Rights should have protected people.",
+            "cpa": {
+              "concrete": "Visit or look up the Rosie the Riveter park in Richmond and read one worker's story.",
+              "pictorial": "Make a T-chart: 'What changed for the better' and 'What was unfair'.",
+              "abstract": "Same event, many perspectives: worker, soldier, family sent to a camp."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why did California's factories hire many women during the war?",
+                "choices": [
+                  "Many men were away fighting and factories needed workers",
+                  "Women were not allowed to work before",
+                  "It was a law to hire only women",
+                  "Factories closed"
+                ],
+                "answer": 0,
+                "explain": "A worker shortage opened doors."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What happened to about 120,000 Japanese Americans?",
+                "choices": [
+                  "They were forced from their homes into camps",
+                  "They all became soldiers",
+                  "They moved to Japan by choice",
+                  "Nothing changed"
+                ],
+                "answer": 0,
+                "hint": "Were most of them US citizens?",
+                "explain": "A serious injustice."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 1988, the US government",
+                "choices": [
+                  "apologised and paid survivors of the camps",
+                  "built more camps",
+                  "ended World War II",
+                  "made California a state"
+                ],
+                "answer": 0,
+                "explain": "Admitting a wrong."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain one way the war changed California for the better and one way it was unfair.",
+                "look_for": [
+                  "Names a gain (jobs, new workers, growth)",
+                  "Names the camps or another unfairness",
+                  "Uses evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Rosie the Riveter' stands for",
+                "choices": [
+                  "women who worked in wartime factories",
+                  "a famous ship",
+                  "a general",
+                  "a camp"
+                ],
+                "answer": 0,
+                "explain": "Women building ships and planes."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "During World War II, California built ships and planes faster than ever. A new team of workers made it happen."
+            },
+            {
+              "kind": "ask",
+              "text": "If many men were away fighting, who do you think built the ships?"
+            },
+            {
+              "kind": "say",
+              "text": "Women, African American and Mexican American workers filled the factories. California grew fast."
+            },
+            {
+              "kind": "say",
+              "text": "There was also something very unfair. About 120,000 Japanese Americans, most of them citizens, were forced into camps because of their family background."
+            },
+            {
+              "kind": "ask",
+              "text": "In 1988 the country apologised. Why does saying sorry for history matter?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-22-3-silicon-valley-innovation",
+          "title": "From Orchards to Silicon Valley",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "innovation",
+            "technology",
+            "economy",
+            "change_over_time"
+          ],
+          "interest_tags": [
+            "computers",
+            "inventing",
+            "money"
+          ],
+          "prerequisites": [
+            "humanities-22-2-wartime-california",
+            "humanities-25-3-entrepreneurs-business-plans",
+            "digital-2-1-inside-a-computer"
+          ],
+          "spark": {
+            "hook": "Seventy years ago the land around San José was covered in fruit orchards and called the 'Valley of Heart's Delight'. Today it's called Silicon Valley. What happened?",
+            "concept": "After the war, California built **aerospace** (planes and rockets) and then **electronics**. Computer chips are made from **silicon**, so the area south of San Francisco became **Silicon Valley**. Universities, engineers, money from investors and people from all over the world created companies that made **computers, the internet and phones**. This changed land use (orchards became offices), brought jobs and wealth, but also **high housing costs** and long commutes. Every big change has **trade-offs**.",
+            "narration": "Seventy years ago the land around San José was covered in fruit orchards and called the 'Valley of Heart's Delight'. Today it's called Silicon Valley. What happened? After the war, California built aerospace (planes and rockets) and then electronics. Computer chips are made from silicon, so the area south of San Francisco became Silicon Valley. Universities, engineers, money from investors and people from all over the world created companies that made computers, the internet and phones. This changed land use (orchards became offices), brought jobs and wealth, but also high housing costs and long commutes. Every big change has trade-offs.",
+            "parent_tip": "Connect to the digital subject (how chips and computers work). If you live nearby, find an old orchard that still stands among buildings.",
+            "cpa": {
+              "concrete": "Look at a computer chip or an old circuit board through a magnifying glass.",
+              "pictorial": "Compare two maps or photos of Santa Clara Valley: 1950 and today. List three changes.",
+              "abstract": "Innovation → new jobs + new problems = trade-offs."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Silicon Valley got its name from",
+                "choices": [
+                  "silicon, the material used to make computer chips",
+                  "a silicon river",
+                  "a famous person named Silicon",
+                  "sand dunes"
+                ],
+                "answer": 0,
+                "explain": "Chips are made from silicon."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Before Silicon Valley, the land around San José was mostly",
+                "choices": [
+                  "fruit orchards",
+                  "gold mines",
+                  "oil fields",
+                  "ice fields"
+                ],
+                "answer": 0,
+                "explain": "The Valley of Heart's Delight."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the effects of Silicon Valley",
+                "buckets": [
+                  {
+                    "label": "Benefits",
+                    "items": [
+                      "new jobs",
+                      "new inventions"
+                    ]
+                  },
+                  {
+                    "label": "Costs",
+                    "items": [
+                      "expensive homes",
+                      "lost orchards and farmland"
+                    ]
+                  }
+                ],
+                "explain": "Trade-offs."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Would you rather the valley still had orchards, or have the technology? Give two reasons.",
+                "look_for": [
+                  "States a position",
+                  "Gives reasons",
+                  "Mentions a trade-off"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which came first in California's growth after WWII?",
+                "choices": [
+                  "Aerospace and electronics factories",
+                  "Smartphones",
+                  "Social media",
+                  "Electric cars"
+                ],
+                "answer": 0,
+                "explain": "Planes and electronics led to computers."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Not long ago, the valley near San José was full of fruit trees. Now it's full of tech companies!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a computer chip or circuit board through a magnifying glass. What do you see?"
+            },
+            {
+              "kind": "say",
+              "text": "Chips are made from silicon, so the area got the name Silicon Valley."
+            },
+            {
+              "kind": "ask",
+              "text": "What good things came from the new companies? What problems came too?"
+            },
+            {
+              "kind": "do",
+              "text": "Compare two photos of the valley, one old and one new. List 3 changes."
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-22-osce-california-time-capsule",
+          "title": "The California Time Capsule",
+          "minutes": 25,
+          "xp": 25,
+          "setup": "Print three primary sources, one each from the Dust Bowl, World War II and early Silicon Valley (photos, a short letter or a poster). Prepare a shoebox as the 'capsule'.",
+          "scenario_prompt": "A museum wants a time capsule that shows how California changed from 1930 to today. Pick one object or source from each era, write a label that says what it shows and why it matters, and present the capsule in 2 minutes.",
+          "materials": [
+            "Three printed primary sources",
+            "Shoebox",
+            "Index cards for labels",
+            "Markers"
+          ],
+          "twist_question": "A visitor says, 'California's story is all success!' Use one item from your capsule to give a fairer answer.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Labels identify the era and explain the source accurately."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Connects causes and effects across at least two eras."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Includes multiple perspectives and the camps injustice or another hard truth."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-23-american-revolution",
       "title": "Revolution & a New Nation",
       "summary": "Thirteen Colonies. No Taxation Without Representation. The Declaration of Independence. Winning the War.",
       "big_idea": "Thirteen British colonies protested taxation without representation, declared independence in 1776 with a statement of universal rights, and won a revolutionary war. The ideals were bold, though they did not yet apply to everyone.",
@@ -1747,7 +2846,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-22-1-thirteen-colonies",
+          "slug": "humanities-23-1-thirteen-colonies",
           "title": "Thirteen Colonies",
           "difficulty": 3,
           "is_core": true,
@@ -1843,10 +2942,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The thirteen colonies were all British, but life was very different from north to south."
+            },
+            {
+              "kind": "do",
+              "text": "Colour a map of the colonies in three regions: New England, Middle and Southern."
+            },
+            {
+              "kind": "ask",
+              "text": "Which region had rocky soil and lots of fishing? Which had big farms with warm weather?"
+            },
+            {
+              "kind": "say",
+              "text": "In the South, plantations grew tobacco and rice using enslaved Africans, which was deeply wrong."
+            },
+            {
+              "kind": "ask",
+              "text": "How did land and weather shape what each region did for work?"
+            }
+          ]
         },
         {
-          "slug": "humanities-22-2-no-taxation-without-representation",
+          "slug": "humanities-23-2-no-taxation-without-representation",
           "title": "No Taxation Without Representation",
           "difficulty": 4,
           "is_core": true,
@@ -1862,7 +2983,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-22-1-thirteen-colonies"
+            "humanities-23-1-thirteen-colonies"
           ],
           "spark": {
             "hook": "Colonists dumped 342 chests of tea into Boston Harbor. They weren't against tea. What were they really protesting?",
@@ -1933,10 +3054,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Imagine paying a tax on your snacks that you never got to vote on. Would that feel fair?"
+            },
+            {
+              "kind": "do",
+              "text": "Play it out: your grown-up announces a 'snack tax' without asking you. Say how you feel."
+            },
+            {
+              "kind": "ask",
+              "text": "What would make the tax feel fairer? Having a say?"
+            },
+            {
+              "kind": "say",
+              "text": "That's what the colonists said: 'No taxation without representation!' They had no one speaking for them in Parliament."
+            },
+            {
+              "kind": "ask",
+              "text": "The Boston Tea Party dumped tea in the harbour. Were they against tea, or against something else?"
+            }
+          ]
         },
         {
-          "slug": "humanities-22-3-declaration-independence",
+          "slug": "humanities-23-3-declaration-independence",
           "title": "The Declaration of Independence",
           "difficulty": 4,
           "is_core": true,
@@ -1952,7 +3095,7 @@
             "reading"
           ],
           "prerequisites": [
-            "humanities-22-2-no-taxation-without-representation"
+            "humanities-23-2-no-taxation-without-representation"
           ],
           "spark": {
             "hook": "'All men are created equal.' When Thomas Jefferson wrote those words in 1776, he enslaved more than 600 people over his lifetime. How do we make sense of that?",
@@ -2021,10 +3164,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "On July 4, 1776, the colonies said they were free from Britain. They wrote down why."
+            },
+            {
+              "kind": "do",
+              "text": "Read aloud: 'All men are created equal, endowed with unalienable rights: life, liberty and the pursuit of happiness.' Rewrite it in your own words."
+            },
+            {
+              "kind": "ask",
+              "text": "Jefferson wrote 'all men are equal' but enslaved people. How do you make sense of that?"
+            },
+            {
+              "kind": "say",
+              "text": "Later, people fighting slavery and for women's rights used these same words to demand fairness."
+            },
+            {
+              "kind": "ask",
+              "text": "Why are powerful words useful even when the people who wrote them didn't live up to them?"
+            }
+          ]
         },
         {
-          "slug": "humanities-22-4-winning-war",
+          "slug": "humanities-23-4-winning-war",
           "title": "Winning the War",
           "difficulty": 4,
           "is_core": false,
@@ -2040,7 +3205,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-22-3-declaration-independence"
+            "humanities-23-3-declaration-independence"
           ],
           "spark": {
             "hook": "Britain had the world's strongest navy and army. How did a group of colonies with a brand-new army win?",
@@ -2106,12 +3271,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Britain had the strongest army and navy. How did a brand-new army win?"
+            },
+            {
+              "kind": "ask",
+              "text": "What advantages might you have fighting at home instead of far away?"
+            },
+            {
+              "kind": "say",
+              "text": "Washington's army survived a terrible winter at Valley Forge. Then a win at Saratoga brought France in as a friend."
+            },
+            {
+              "kind": "do",
+              "text": "Make a timeline with 1775, Valley Forge 1777–78, Saratoga 1777, Yorktown 1781 and the Treaty of Paris 1783."
+            },
+            {
+              "kind": "ask",
+              "text": "Why was getting France to help such a big deal?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-22-osce-town-meeting-1774",
+          "slug": "humanities-23-osce-town-meeting-1774",
           "title": "The Town Meeting of 1774",
           "minutes": 10,
           "xp": 25,
@@ -2163,9 +3350,9 @@
       ]
     },
     {
-      "slug": "humanities-23-constitution",
+      "slug": "humanities-24-constitution",
       "title": "How the Constitution Works",
-      "summary": "Three Branches. Checks & Balances. The Bill of Rights. Federalism & Your Government.",
+      "summary": "Three Branches. Checks & Balances. The Bill of Rights. Federalism & Your Government. California's Government.",
       "big_idea": "The Constitution created a government that gets its power from the people and splits that power into three branches that check each other. The Bill of Rights protects individual freedoms, and amendments let the system change.",
       "quarter": 3,
       "standards": [
@@ -2200,7 +3387,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-23-1-three-branches",
+          "slug": "humanities-24-1-three-branches",
           "title": "Three Branches",
           "difficulty": 3,
           "is_core": true,
@@ -2294,10 +3481,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "What if one person could make the rules, enforce them and also be the judge? Could anything go wrong?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a family government for a bedtime rule. One person makes the rule, one makes sure it's followed, one decides if it was broken."
+            },
+            {
+              "kind": "ask",
+              "text": "How did splitting the jobs change things?"
+            },
+            {
+              "kind": "say",
+              "text": "The Constitution split power into three branches: Congress makes laws, the President carries them out, and courts decide what they mean."
+            },
+            {
+              "kind": "ask",
+              "text": "Which branch would you want to work in? Why?"
+            }
+          ]
         },
         {
-          "slug": "humanities-23-2-checks-balances",
+          "slug": "humanities-24-2-checks-balances",
           "title": "Checks & Balances",
           "difficulty": 4,
           "is_core": true,
@@ -2313,7 +3522,7 @@
             "strategy"
           ],
           "prerequisites": [
-            "humanities-23-1-three-branches"
+            "humanities-24-1-three-branches"
           ],
           "spark": {
             "hook": "The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself?",
@@ -2376,10 +3585,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In rock-paper-scissors, each one can beat another one. Nobody always wins!"
+            },
+            {
+              "kind": "do",
+              "text": "Play a few rounds. Then say which beats which."
+            },
+            {
+              "kind": "ask",
+              "text": "How is that like the three branches?"
+            },
+            {
+              "kind": "say",
+              "text": "The President can veto a law. Congress can override the veto with a two-thirds vote. Courts can strike down laws that break the Constitution."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would the founders build a government that argues with itself?"
+            }
+          ]
         },
         {
-          "slug": "humanities-23-3-bill-rights",
+          "slug": "humanities-24-3-bill-rights",
           "title": "The Bill of Rights",
           "difficulty": 3,
           "is_core": true,
@@ -2395,7 +3626,7 @@
             "reading"
           ],
           "prerequisites": [
-            "humanities-23-2-checks-balances"
+            "humanities-24-2-checks-balances"
           ],
           "spark": {
             "hook": "Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down?",
@@ -2461,10 +3692,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some states wouldn't agree to the Constitution until it listed people's freedoms. That list is the Bill of Rights."
+            },
+            {
+              "kind": "ask",
+              "text": "If you could protect only one freedom, which would you choose?"
+            },
+            {
+              "kind": "say",
+              "text": "The First Amendment protects speech, religion, the press, gathering together and asking the government to change things."
+            },
+            {
+              "kind": "do",
+              "text": "Sort cards: free speech, fair trial, religion, no unfair searches, press. Which ones are First Amendment?"
+            },
+            {
+              "kind": "ask",
+              "text": "Later amendments ended slavery and let more people vote. Why is it good that the Constitution can change?"
+            }
+          ]
         },
         {
-          "slug": "humanities-23-4-federalism-your-government",
+          "slug": "humanities-24-4-federalism-your-government",
           "title": "Federalism & Your Government",
           "difficulty": 3,
           "is_core": false,
@@ -2480,7 +3733,7 @@
             "debate"
           ],
           "prerequisites": [
-            "humanities-23-3-bill-rights"
+            "humanities-24-3-bill-rights"
           ],
           "spark": {
             "hook": "Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs?",
@@ -2560,12 +3813,184 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your passport comes from the nation, your driver's licence from the state, and stop signs from the city. Different governments, different jobs!"
+            },
+            {
+              "kind": "do",
+              "text": "Make three columns: national, state, local. Put these jobs in the right one: army, schools, fixing potholes, money, state parks, libraries."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would a city do a better job than the nation at fixing your street?"
+            },
+            {
+              "kind": "say",
+              "text": "Citizens take part by voting, writing to leaders, serving on juries and speaking at meetings."
+            },
+            {
+              "kind": "ask",
+              "text": "Which of those could you do now as a kid?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-24-5-california-government",
+          "title": "California's Government",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "state_government",
+            "constitution",
+            "voting"
+          ],
+          "interest_tags": [
+            "people",
+            "rules",
+            "games"
+          ],
+          "prerequisites": [
+            "humanities-24-1-three-branches",
+            "humanities-6-5-levels-of-government",
+            "humanities-6-1-direct-democracy-republic"
+          ],
+          "spark": {
+            "hook": "California has its own constitution, its own governor and its own laws. And Californians can write a law themselves and vote on it. Can people do that in every country?",
+            "concept": "California's government copies the national plan: a **constitution** and **three branches**. The **Legislature** (Assembly and Senate) makes state laws, the **Governor** carries them out, and **state courts** decide what laws mean. The capital is **Sacramento**. California adds something special: through a **ballot proposition**, citizens can collect signatures to put a law on the ballot and **vote on it directly**. That mixes a **republic** (choosing leaders) with a bit of **direct democracy**. Counties and cities run local things like parks, libraries and police.",
+            "narration": "California has its own constitution, its own governor and its own laws. And Californians can write a law themselves and vote on it. Can people do that in every country? California's government copies the national plan: a constitution and three branches. The Legislature (Assembly and Senate) makes state laws, the Governor carries them out, and state courts decide what laws mean. The capital is Sacramento. California adds something special: through a ballot proposition, citizens can collect signatures to put a law on the ballot and vote on it directly. That mixes a republic (choosing leaders) with a bit of direct democracy. Counties and cities run local things like parks, libraries and police.",
+            "parent_tip": "Look up a real current proposition on the state's voter guide and read the arguments for and against together. Grade 2 introduced levels of government; this is how one state actually works.",
+            "cpa": {
+              "concrete": "Draft a family 'proposition' (new chore rule)",
+              "pictorial": "collect signatures from everyone",
+              "abstract": "and hold a vote."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "California's capital is",
+                "choices": [
+                  "Sacramento",
+                  "Los Angeles",
+                  "San Francisco",
+                  "San Diego"
+                ],
+                "answer": 0,
+                "explain": "The Legislature meets in Sacramento."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Who leads California's executive branch?",
+                "choices": [
+                  "The Governor",
+                  "The President",
+                  "The Mayor",
+                  "The Chief Justice"
+                ],
+                "answer": 0,
+                "explain": "The Governor carries out state laws."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A ballot proposition lets",
+                "choices": [
+                  "citizens vote directly on a law",
+                  "the President choose state laws",
+                  "only judges make laws",
+                  "cities leave the state"
+                ],
+                "answer": 0,
+                "hint": "Who gets to vote on a proposition?",
+                "explain": "Direct democracy in action."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the jobs",
+                "buckets": [
+                  {
+                    "label": "State government",
+                    "items": [
+                      "driver's licences",
+                      "state parks",
+                      "state highways"
+                    ]
+                  },
+                  {
+                    "label": "City or county",
+                    "items": [
+                      "neighbourhood library",
+                      "local parks",
+                      "street lights"
+                    ]
+                  }
+                ],
+                "explain": "Different levels, different jobs."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain one way California's government is like the national government and one way it is different.",
+                "look_for": [
+                  "Three branches",
+                  "Ballot propositions",
+                  "Names Sacramento or the Governor"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The part of state government that makes laws is the",
+                "choices": [
+                  "Legislature",
+                  "Governor",
+                  "Supreme Court",
+                  "City Council"
+                ],
+                "answer": 0,
+                "explain": "Assembly and Senate."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "California has its own constitution, its own governor and its own laws. And people can vote on laws directly!"
+            },
+            {
+              "kind": "do",
+              "text": "Write a family 'proposition', like a new chore rule. Collect signatures and hold a vote."
+            },
+            {
+              "kind": "ask",
+              "text": "Did it pass? How did it feel to vote on the rule yourself?"
+            },
+            {
+              "kind": "say",
+              "text": "California's Legislature makes laws, the Governor carries them out, and courts decide what they mean, all in Sacramento."
+            },
+            {
+              "kind": "ask",
+              "text": "How is California's government like the national one? What makes it different?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-23-osce-constitution-convention",
+          "slug": "humanities-24-osce-constitution-convention",
           "title": "The Constitution Convention",
           "minutes": 10,
           "xp": 25,
@@ -2617,15 +4042,19 @@
       ]
     },
     {
-      "slug": "humanities-24-markets-money",
+      "slug": "humanities-25-markets-money",
       "title": "Markets, Money & Entrepreneurs",
-      "summary": "Supply & Demand. Banks, Saving & Interest. Entrepreneurs & Business Plans. Trade & the Global Economy.",
+      "summary": "Scarcity, Choices & Incentives. Banks, Saving & Interest. Entrepreneurs & Business Plans. Trade & the Global Economy.",
       "big_idea": "Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.",
       "quarter": 4,
       "standards": [
         {
           "framework": "C3",
           "ref": "D2.Eco.1.3-5 Choices and opportunity costs"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.3.3-5 Scarcity, resources and incentives"
         },
         {
           "framework": "C3",
@@ -2658,31 +4087,37 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-24-1-supply-demand",
-          "title": "Supply & Demand",
+          "slug": "humanities-25-1-scarcity-incentives",
+          "title": "Scarcity, Choices & Incentives",
           "difficulty": 4,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 14,
           "xp": 10,
           "concept_tags": [
-            "supply_demand",
+            "scarcity",
+            "opportunity_cost",
+            "incentives",
             "prices",
             "markets"
           ],
           "interest_tags": [
             "money",
-            "games"
+            "games",
+            "history"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "humanities-8-3-supply-demand",
+            "humanities-21-4-gold"
+          ],
           "spark": {
-            "hook": "Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices?",
-            "concept": "**Demand** is how much people want something; **supply** is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A **market** is anywhere buyers and sellers meet.",
-            "narration": "Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices? Demand is how much people want something; supply is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A market is anywhere buyers and sellers meet.",
-            "parent_tip": "Connect it back to the Gold Rush shovel price. Same idea!",
+            "hook": "In 1849 an egg in a gold town could cost a dollar, about what a worker back East earned for a whole day. Why would anyone pay that, and why did so many people rush to sell eggs?",
+            "concept": "**Scarcity** means there is not enough of something for everyone who wants it, so people must **choose**. What you give up is the **opportunity cost**: spending an afternoon panning for gold means not spending it farming. Prices act like **signals**: a high price tells buyers to use less and tells sellers there is money to be made, which is an **incentive** to bring more. When new sellers arrive, **competition** pushes prices back down. That is exactly what happened in gold towns.",
+            "narration": "In 1849 an egg in a gold town could cost a dollar, about what a worker back East earned for a whole day. Why would anyone pay that, and why did so many people rush to sell eggs? Scarcity means there is not enough of something for everyone who wants it, so people must choose. What you give up is the opportunity cost: spending an afternoon panning for gold means not spending it farming. Prices act like signals: a high price tells buyers to use less and tells sellers there is money to be made, which is an incentive to bring more. When new sellers arrive, competition pushes prices back down. That is exactly what happened in gold towns.",
+            "parent_tip": "Second grade covered that more demand or less supply raises prices. Here the goal is the why behind it: scarcity, trade-offs and incentives. Use his real choices (screen time versus park time) to name opportunity costs.",
             "cpa": {
-              "concrete": "Run a family auction for 3 cookies with 5 bidders, then with 10 cookies.",
-              "pictorial": "Draw arrows: demand up → price up; supply up → price down.",
-              "abstract": "Price depends on supply and demand."
+              "concrete": "Run a family market: sell 3 snacks to 5 bidders, then add a second seller with more snacks and watch the price.",
+              "pictorial": "Draw a cause-and-effect chain from 'eggs are scarce' to 'egg prices fall again'.",
+              "abstract": "Choice = what you get; opportunity cost = the best thing you gave up."
             }
           },
           "check": {
@@ -2691,35 +4126,59 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "A hot new toy sells out everywhere. Its price will probably",
+                "prompt": "Your opportunity cost is",
                 "choices": [
-                  "go up",
-                  "go down",
-                  "stay the same",
-                  "become free"
+                  "the best thing you gave up when you chose",
+                  "the price on the tag",
+                  "money you saved",
+                  "a free gift"
                 ],
                 "answer": 0,
-                "explain": "High demand, low supply."
+                "hint": "If you pick the park, what did you not get to do?",
+                "explain": "It is what you missed out on."
               },
               {
                 "kind": "choice",
-                "prompt": "After Halloween, pumpkin prices drop because",
+                "prompt": "Egg prices were very high in a gold town. What did that encourage?",
                 "choices": [
-                  "demand falls",
-                  "supply runs out",
-                  "pumpkins get bigger",
-                  "people want more"
+                  "More people bringing eggs to sell",
+                  "Everyone stopping eating",
+                  "Lower wages",
+                  "Fewer stores"
                 ],
                 "answer": 0,
-                "explain": "Fewer buyers."
+                "explain": "High prices are an incentive for sellers."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A second shovel store opens next to the first. Prices will most likely",
+                "choices": [
+                  "fall",
+                  "rise",
+                  "stay exactly the same",
+                  "become free"
+                ],
+                "answer": 0,
+                "explain": "Competition."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the gold-town egg story in order",
+                "items": [
+                  "Many miners want eggs but few are for sale",
+                  "Egg prices shoot up",
+                  "Farmers hear they can earn a lot and bring eggs",
+                  "More eggs for sale and prices fall"
+                ],
+                "explain": "Talk through why together."
               },
               {
                 "kind": "voice",
-                "prompt": "Explain why concert tickets for a famous band cost so much.",
+                "prompt": "Tell about a choice you made this week and its opportunity cost.",
                 "look_for": [
-                  "High demand",
-                  "Limited seats",
-                  "Uses 'supply' and 'demand'"
+                  "Names the choice",
+                  "Names what was given up",
+                  "Explains why it was worth it"
                 ]
               }
             ]
@@ -2729,22 +4188,44 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "If many farmers grow extra strawberries, the price will likely",
+                "prompt": "Scarcity means",
                 "choices": [
-                  "fall",
-                  "rise",
-                  "double",
-                  "stay fixed"
+                  "there is not enough for everyone who wants it",
+                  "something is scary",
+                  "prices are low",
+                  "there is too much"
                 ],
                 "answer": 0,
-                "explain": "More supply."
+                "explain": "Not enough to go around."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "There's never enough of everything for everyone. That's called scarcity, and it means we have to choose."
+            },
+            {
+              "kind": "ask",
+              "text": "If you pick the park after school, what do you give up? That's your opportunity cost."
+            },
+            {
+              "kind": "do",
+              "text": "Run a family market: sell 3 snacks to 5 bidders. Then add a second seller with more snacks. Watch the price."
+            },
+            {
+              "kind": "ask",
+              "text": "Why did the price change when the second seller showed up?"
+            },
+            {
+              "kind": "say",
+              "text": "High prices tell sellers 'there's money here!', so more come. Then competition brings prices down."
+            }
+          ]
         },
         {
-          "slug": "humanities-24-2-banks-saving-interest",
+          "slug": "humanities-25-2-banks-saving-interest",
           "title": "Banks, Saving & Interest",
           "difficulty": 4,
           "is_core": true,
@@ -2761,7 +4242,7 @@
             "math"
           ],
           "prerequisites": [
-            "humanities-24-1-supply-demand"
+            "humanities-25-1-scarcity-incentives"
           ],
           "spark": {
             "hook": "A bank will pay you to keep your money there. Why would a bank give you free money?",
@@ -2821,10 +4302,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A bank will pay you to keep your money there. Why would it do that?"
+            },
+            {
+              "kind": "say",
+              "text": "Banks lend your savings to other people, who pay interest. The bank shares some of that with you."
+            },
+            {
+              "kind": "do",
+              "text": "Start a family bank ledger. Put in $10 and earn 10% each month. Write the new total each time."
+            },
+            {
+              "kind": "ask",
+              "text": "In month two, did you earn interest on your interest? How fast did it grow?"
+            },
+            {
+              "kind": "ask",
+              "text": "Credit cards charge interest too. Why can borrowing get expensive?"
+            }
+          ]
         },
         {
-          "slug": "humanities-24-3-entrepreneurs-business-plans",
+          "slug": "humanities-25-3-entrepreneurs-business-plans",
           "title": "Entrepreneurs & Business Plans",
           "difficulty": 4,
           "is_core": true,
@@ -2840,7 +4343,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-24-2-banks-saving-interest"
+            "humanities-25-2-banks-saving-interest"
           ],
           "spark": {
             "hook": "Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?",
@@ -2903,10 +4406,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "An entrepreneur spots a need and takes a risk to fix it. Let's plan a business!"
+            },
+            {
+              "kind": "do",
+              "text": "Plan a lemonade stand. List every cost: lemons, sugar, cups, signs."
+            },
+            {
+              "kind": "ask",
+              "text": "What price will you charge? How many cups must you sell to make a profit?"
+            },
+            {
+              "kind": "say",
+              "text": "Profit = revenue (money in) − costs (money out)."
+            },
+            {
+              "kind": "ask",
+              "text": "Who are your customers? What problem does your business solve for them?"
+            }
+          ]
         },
         {
-          "slug": "humanities-24-4-trade-global-economy",
+          "slug": "humanities-25-4-trade-global-economy",
           "title": "Trade & the Global Economy",
           "difficulty": 4,
           "is_core": false,
@@ -2922,7 +4447,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-24-3-entrepreneurs-business-plans"
+            "humanities-25-3-entrepreneurs-business-plans"
           ],
           "spark": {
             "hook": "Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?",
@@ -2986,12 +4511,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your phone may have parts from a dozen countries. Why not make it in one place?"
+            },
+            {
+              "kind": "do",
+              "text": "Check the labels on 5 things at home. Write down where each was made and find them on a map."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do countries trade instead of making everything themselves?"
+            },
+            {
+              "kind": "say",
+              "text": "Countries specialise in what they do best, then trade. That makes things cheaper, but it means everyone depends on each other."
+            },
+            {
+              "kind": "ask",
+              "text": "If a ship got stuck in a canal, how could that empty a store shelf far away?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-24-osce-market-day-simulation",
+          "slug": "humanities-25-osce-market-day-simulation",
           "title": "The Market Day Simulation",
           "minutes": 10,
           "xp": 25,
@@ -3044,9 +4591,9 @@
       ]
     },
     {
-      "slug": "humanities-25-human-environment",
+      "slug": "humanities-26-human-environment",
       "title": "People, Places & the Environment",
-      "summary": "Latitude, Longitude & Map Projections. California's Water Story. Changing the Land. Global Goals Project.",
+      "summary": "Coordinates & Time Zones. California's Water Story. Changing the Land. Global Goals Project.",
       "big_idea": "Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.",
       "quarter": 4,
       "standards": [
@@ -3081,31 +4628,36 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-25-1-latitude-longitude-map-projections",
-          "title": "Latitude, Longitude & Map Projections",
+          "slug": "humanities-26-1-coordinates-time-zones",
+          "title": "Coordinates & Time Zones",
           "difficulty": 4,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 14,
           "xp": 10,
           "concept_tags": [
             "latitude_longitude",
-            "projections",
+            "coordinates",
+            "time_zones",
             "map_skills"
           ],
           "interest_tags": [
             "maps",
-            "space"
+            "space",
+            "travel"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "humanities-2-4-latitude-longitude",
+            "humanities-15-3-map-projections-lie"
+          ],
           "spark": {
-            "hook": "On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying?",
-            "concept": "**Latitude** lines run east-west and measure north or south of the **Equator** (0° to 90°). **Longitude** lines run north-south and measure east or west of the **Prime Meridian**. Together they give an exact address on Earth. Flattening a globe always **distorts** something; the Mercator map stretches lands near the poles.",
-            "narration": "On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying? Latitude lines run east-west and measure north or south of the Equator (0° to 90°). Longitude lines run north-south and measure east or west of the Prime Meridian. Together they give an exact address on Earth. Flattening a globe always distorts something; the Mercator map stretches lands near the poles.",
-            "parent_tip": "Play 'coordinates treasure hunt': give him coordinates, and he finds the place on a globe.",
+            "hook": "When it's 8 in the morning in San Francisco, it's already 4 in the afternoon in London. How can it be two different times at the same moment?",
+            "concept": "A place's **coordinates** are its latitude then its longitude, each with a direction: San Francisco is about **38° N, 122° W**. Read latitude first (north or south of the **Equator**), then longitude (east or west of the **Prime Meridian**). Earth turns 360° in 24 hours, so it turns **15° every hour**. That is why the world is split into about 24 **time zones**: travel 15° west and clocks go back about 1 hour. California runs from about 32° N to 42° N, so its north and south ends get noticeably different sunlight through the year.",
+            "narration": "When it's 8 in the morning in San Francisco, it's already 4 in the afternoon in London. How can it be two different times at the same moment? A place's coordinates are its latitude then its longitude, each with a direction: San Francisco is about 38° N, 122° W. Read latitude first (north or south of the Equator), then longitude (east or west of the Prime Meridian). Earth turns 360° in 24 hours, so it turns 15° every hour. That is why the world is split into about 24 time zones: travel 15° west and clocks go back about 1 hour. California runs from about 32° N to 42° N, so its north and south ends get noticeably different sunlight through the year.",
+            "parent_tip": "Last year covered what the grid is and why flat maps distort. This lesson is about using it: reading exact coordinates and connecting longitude to time. Call a relative in another time zone and predict their clock first.",
             "cpa": {
-              "concrete": "Peel an orange and try to flatten the skin.",
-              "pictorial": "Find your home's latitude and longitude on a map app.",
-              "abstract": "Lat = flat (east-west lines); long = long (pole to pole)."
+              "concrete": "Stick a paper dot on a globe at your home and turn the globe slowly under a lamp to watch sunrise sweep west.",
+              "pictorial": "Use a world time-zone map: count zones from London to California and write each clock time.",
+              "abstract": "Hours apart ≈ degrees of longitude apart ÷ 15."
             }
           },
           "check": {
@@ -3114,33 +4666,49 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Lines of latitude measure distance",
+                "prompt": "Coordinates are written",
                 "choices": [
-                  "north or south of the Equator",
-                  "east or west of London",
-                  "above sea level",
-                  "in kilometres"
+                  "latitude first, then longitude",
+                  "longitude first, then latitude",
+                  "in any order",
+                  "only in kilometres"
                 ],
                 "answer": 0,
-                "explain": "The Equator is 0°."
+                "explain": "Latitude always comes first."
               },
               {
                 "kind": "choice",
-                "prompt": "Greenland looks huge on a Mercator map because",
+                "prompt": "A city is at 34° N, 118° W. It is",
                 "choices": [
-                  "the map stretches areas near the poles",
-                  "Greenland is huge",
-                  "it's closer",
-                  "ice is big"
+                  "north of the Equator and west of the Prime Meridian",
+                  "south of the Equator",
+                  "on the Prime Meridian",
+                  "at the North Pole"
                 ],
                 "answer": 0,
-                "explain": "Distortion."
+                "hint": "Which letters tell the direction?",
+                "explain": "N and W tell the directions."
               },
               {
                 "kind": "number",
-                "prompt": "The Equator is 0° and the North Pole is 90° N. About halfway, in degrees?",
-                "answer": 45,
-                "explain": "Midway."
+                "prompt": "Earth turns 360° in 24 hours. How many degrees does it turn in 1 hour?",
+                "answer": 15,
+                "explain": "360 ÷ 24."
+              },
+              {
+                "kind": "number",
+                "prompt": "Two cities are 45° of longitude apart. About how many hours apart are their clocks?",
+                "answer": 3,
+                "explain": "45 ÷ 15."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why it can be morning in California and evening in London at the same moment.",
+                "look_for": [
+                  "Earth turns toward the Sun",
+                  "Places at different longitudes face the Sun at different times",
+                  "Mentions time zones"
+                ]
               }
             ]
           },
@@ -3148,23 +4716,39 @@
             "minutes": 5,
             "items": [
               {
-                "kind": "choice",
-                "prompt": "The Prime Meridian is at",
-                "choices": [
-                  "0° longitude",
-                  "0° latitude",
-                  "90° N",
-                  "180°"
-                ],
-                "answer": 0,
-                "explain": "Passes through Greenwich."
+                "kind": "number",
+                "prompt": "It is noon in a city. Another city is 30° of longitude to the west. About what hour is it there (on a 12-hour clock)?",
+                "answer": 10,
+                "explain": "30 ÷ 15 = 2 hours earlier."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When it's breakfast in San Francisco, it's already afternoon in London. How can that be?"
+            },
+            {
+              "kind": "do",
+              "text": "Stick a paper dot on a globe at your home. Turn the globe slowly under a lamp and watch sunrise sweep across."
+            },
+            {
+              "kind": "ask",
+              "text": "Which places get sunrise before you? East or west?"
+            },
+            {
+              "kind": "say",
+              "text": "Earth turns 15° every hour, so every 15° of longitude is about one hour of time difference."
+            },
+            {
+              "kind": "do",
+              "text": "Find your home's coordinates on a map app. Read latitude first, then longitude, with N, S, E or W."
+            }
+          ]
         },
         {
-          "slug": "humanities-25-2-californias-water-story",
+          "slug": "humanities-26-2-californias-water-story",
           "title": "California's Water Story",
           "difficulty": 4,
           "is_core": true,
@@ -3180,7 +4764,7 @@
             "engineering"
           ],
           "prerequisites": [
-            "humanities-25-1-latitude-longitude-map-projections"
+            "humanities-26-1-coordinates-time-zones"
           ],
           "spark": {
             "hook": "Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?",
@@ -3249,10 +4833,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Most of California's rain and snow falls in the north, but most people live in the south. How does water travel?"
+            },
+            {
+              "kind": "do",
+              "text": "Trace water from the Sierra snowpack, through dams and aqueducts, to your tap on a map."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do people call the snowpack a frozen reservoir?"
+            },
+            {
+              "kind": "say",
+              "text": "Moving water helps cities and farms but has dried up places like Owens Lake."
+            },
+            {
+              "kind": "ask",
+              "text": "In a drought, who should get water first: farms, cities or fish? Why is that a hard choice?"
+            }
+          ]
         },
         {
-          "slug": "humanities-25-3-changing-land",
+          "slug": "humanities-26-3-changing-land",
           "title": "Changing the Land",
           "difficulty": 3,
           "is_core": true,
@@ -3268,7 +4874,7 @@
             "cities"
           ],
           "prerequisites": [
-            "humanities-25-2-californias-water-story"
+            "humanities-26-2-californias-water-story"
           ],
           "spark": {
             "hook": "Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?",
@@ -3356,10 +4962,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "People change the land with farms, cities, roads and dams. Some changes help, some hurt."
+            },
+            {
+              "kind": "do",
+              "text": "Compare an old and a new satellite picture of your town (your grown-up can help). Find 3 changes."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the plants and animals where buildings went up?"
+            },
+            {
+              "kind": "say",
+              "text": "People can also restore land, like bringing back wetlands and building wildlife bridges."
+            },
+            {
+              "kind": "ask",
+              "text": "Why are cities often hotter than the countryside around them?"
+            }
+          ]
         },
         {
-          "slug": "humanities-25-4-global-goals-project",
+          "slug": "humanities-26-4-global-goals-project",
           "title": "Global Goals Project",
           "difficulty": 4,
           "is_core": false,
@@ -3376,7 +5004,7 @@
             "community"
           ],
           "prerequisites": [
-            "humanities-25-3-changing-land"
+            "humanities-26-3-changing-land"
           ],
           "spark": {
             "hook": "World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?",
@@ -3440,12 +5068,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "World leaders agreed on 17 Global Goals, like clean water for everyone. Kids can help too!"
+            },
+            {
+              "kind": "do",
+              "text": "Read the 17 goals with your grown-up. Pick the one you care about most."
+            },
+            {
+              "kind": "ask",
+              "text": "What's one problem near you connected to that goal?"
+            },
+            {
+              "kind": "say",
+              "text": "Good projects are specific: you measure the problem, take action and share the results."
+            },
+            {
+              "kind": "do",
+              "text": "Plan one small action you could do this month, and decide how you'll measure if it worked."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-25-osce-town-planners-map",
+          "slug": "humanities-26-osce-town-planners-map",
           "title": "The Town Planner's Map",
           "minutes": 10,
           "xp": 25,
