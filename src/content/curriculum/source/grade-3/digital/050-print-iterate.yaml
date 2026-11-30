@@ -9,18 +9,32 @@ p:
   tags: [3d_printing, slicing, settings]
   hook: The same model can print in 20 minutes or 3 hours. The difference is the slicer settings.
   idea: A **slicer** turns a 3D model into printer instructions. **Layer height** (thin = smooth but slow), **infill** (inside fill %, more = stronger and heavier), and **supports** (for overhangs) change time, strength and look.
-  k: ["A slicer turns your 3D model into instructions the printer can follow!", "do: Open a model in a slicer program. Change the layer height from 0.2 mm to 0.1 mm.", "ask: What happened to the print time? Why?", "do: Change infill from 10% to 50%. Look at the preview inside the part.", "ask: When would you want strong, heavy infill? When would light infill be better?"]
+  k: [A slicer turns your 3D model into instructions the printer can follow!, 'do: Open a model in a slicer program. Change the layer height from 0.2 mm to 0.1 mm.', 'ask: What happened to the print time? Why?', 'do: Change infill from 10% to 50%. Look at the preview inside the part.', 'ask: When would you want strong, heavy infill? When would light infill be better?']
   tip: Print two test cubes with 10% and 50% infill and squeeze them. Data beats explanation.
   q: ['? Higher infill makes a part | *stronger and slower to print | weaker | invisible | faster :: More material.', '? Thinner layers make a print | rougher | *smoother but slower | faster | stronger only :: More layers.', '? A slicer | *turns a model into layer-by-layer instructions | melts plastic | designs models | paints prints :: Toolpaths.']
   r: ['? Supports are needed for | *overhangs | flat bottoms | small holes only | colour :: Unsupported parts sag.']
   id: slicing-settings
+- t: Did It Print the Right Size?
+  id: print-accuracy
+  d: 3
+  m: 12
+  tags: [3d_printing, measurement, accuracy, calipers]
+  int: [building, gadgets]
+  hook: You designed a 20 mm cube. The printer made something. Is it really 20 mm? How close is close enough?
+  idea: 'Printers aren''t perfect, so engineers **measure** prints and compare them with the **design**. Use a ruler or **calipers** to measure to a tenth of a millimetre. The **error** is the difference: a 20 mm cube that measures 20.3 mm is **0.3 mm** too big. Measure **several** prints or several sides and look for a pattern. Small, consistent errors can be **corrected** in the design (make a hole a bit bigger) or the slicer. This is how the **tolerance** idea in Grade 4 starts.'
+  cpa: [Print or borrow a 20 mm calibration cube; measure all three sides with calipers., Record design vs. measured sizes in a table and find each error., Error = measured − designed.]
+  k: [Engineers check their work with careful measurements. Let's check a print!, 'do: Measure a printed calibration cube (or any print with a known size) on all three sides. Use calipers if you have them.', 'do: Make a table: designed size, measured size, difference.', 'ask: Was it bigger or smaller than designed? Was the error the same on every side?', 'ask: If a hole always prints 0.3 mm too small, what should you change in your design?', 'ask: How small does an error need to be to not matter? Does it depend on what you''re making?']
+  tip: Decimal measurement practice (tenths of a mm). Calipers are inexpensive and a great tool to own.
+  pre: [slicing-settings, 'digital:measuring-like-engineer']
+  q: ['# A 20 mm cube measures 20.4 mm. How many tenths of a millimetre too big is it? = 4 :: 0.4 mm = 4 tenths.', '? Error is | *the difference between measured and designed sizes | the colour of the print | the print time | a broken printer :: Measured − designed.', '? A hole always prints 0.3 mm too small. You should | *design the hole 0.3 mm bigger | give up | print it bigger overall | ignore it :: Compensate. ;; Which way do you adjust?', '@ Explain why engineers measure several prints instead of just one. | Look for a pattern | One could be a fluke | Consistent errors can be corrected']
+  r: ['? Calipers are used to | *measure small lengths precisely | slice models | glue parts | heat plastic :: Precision measuring.']
 - t: Print Failures as Clues
   d: 3
   tags: [3d_printing, troubleshooting, iteration]
   int: [mystery]
   hook: The print looks like spaghetti. Or it peeled off the bed. Or the top has holes. Each failure is a clue.
   idea: 'Common failures: **poor bed adhesion** (warping, detaching), **stringing** (fine hairs), **spaghetti** (part came loose), **under-extrusion** (gaps). Each has a cause and a fix: level the bed, clean it, adjust temperature, add a brim.'
-  k: ["Failed prints are clues. Let's solve the mystery!", "do: Look at a failed print, or pictures of common failures: warping, stringing, spaghetti and gaps.", "ask: What do you think caused each one?", "Every failure has a cause and a fix: level the bed, clean it, change the temperature, or add a brim.", "do: Make a \"failure detective\" card: picture, cause, fix."]
+  k: [Failed prints are clues. Let's solve the mystery!, 'do: Look at a failed print, or pictures of common failures: warping, stringing, spaghetti and gaps.', 'ask: What do you think caused each one?', 'Every failure has a cause and a fix: level the bed, clean it, change the temperature, or add a brim.', 'do: Make a "failure detective" card: picture, cause, fix.']
   tip: Keep a 'failure museum' shelf with labels. Failures become teaching tools.
   q: ['? A print peels off the bed mid-print. Try | *cleaning and levelling the bed, or adding a brim | more infill | thinner walls | painting it :: Adhesion.', '? Thin hairs between parts are | warping | *stringing | supports | infill :: Oozing filament.', '@ Describe a failure and how you''d test a fix. | Names the failure | Possible cause | One change, then reprint']
   r: ['? A brim helps | *the first layer stick to the bed | the top look smooth | speed | colour :: Bigger footprint.']
@@ -32,7 +46,7 @@ p:
   int: [inventing]
   hook: Version 1 of every product is a draft. Version 2 is where the real design happens.
   idea: '**Iterative design**: test V1 against criteria, record problems with **evidence** (measurements, photos), change the design, print V2, and compare. Keep a **design log** so you remember what changed and why.'
-  k: ["Version 1 teaches you how to make Version 2!", "do: Test your first print against your criteria. Measure it and take a photo.", "ask: What worked? What didn't? What evidence do you have?", "do: Change one thing in your design. Write it in your design log with the reason.", "ask: After printing Version 2, did it improve? How do you know?"]
+  k: [Version 1 teaches you how to make Version 2!, 'do: Test your first print against your criteria. Measure it and take a photo.', 'ask: What worked? What didn''t? What evidence do you have?', 'do: Change one thing in your design. Write it in your design log with the reason.', 'ask: After printing Version 2, did it improve? How do you know?']
   tip: The design log matters more than the print. Photo every version.
   q: ['? A design log records | *each version, test results and changes | only the final photo | the printer price | nothing :: Evidence of iteration.', '? V1 of a phone stand tips over. Best change: | *widen the base | make it taller | change the colour | print faster :: Fix the failure point.', '@ What would you write in a design log after a failed test? | What failed | Measurement or photo | Planned change']
   r: ['? Iterative design means | *improving through repeated testing | one perfect try | copying | guessing :: Loops.']

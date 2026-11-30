@@ -1189,6 +1189,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Programs with Memory (`digital-7-variables-logic`)
 
+- **CSTA**: 1B-AP-08 Compare and refine algorithms (flowcharts, pseudocode)
+- **CSTA**: 1B-AP-09 Lists
 - **CSTA**: 1B-AP-09 Variables to store and modify data
 - **CSTA**: 1B-AP-10 Programs with sequences, events, loops and conditionals
 - **Cambridge Primary Computing**: Stage 4 Programming
@@ -1196,6 +1198,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Data, Spreadsheets & Graphs (`digital-8-data-literacy`)
 
+- **CSTA**: 1B-DA-06 Collect data with surveys; sort and filter
 - **CSTA**: 1B-DA-06 Organise and present data
 - **CSTA**: 1B-DA-07 Use data to highlight cause and effect
 - **Cambridge Primary Computing**: Stage 4 Managing data
@@ -1203,6 +1206,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Electronics & Sensors (`digital-9-sensors-microbit`)
 
+- **CSTA**: 1B-CS-02 Accelerometer and speaker as input and output
 - **CSTA**: 1B-CS-02 Hardware and software model
 - **CSTA**: 1B-CS-03 Troubleshoot hardware and software
 - **NGSS**: 4-PS3-4 Energy conversion device
@@ -1210,6 +1214,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Measured 3D Design (`digital-10-measured-cad`)
 
+- **Cambridge Primary Mathematics**: Stage 4 Geometry — 2D views of 3D shapes, rotation and reflection
 - **ISTE**: 4a Innovative Designer — design process
 - **Cambridge Primary Computing**: Stage 4 Design
 - **CCSS**: 3.MD.B.4 Measure lengths (applied)
@@ -1225,6 +1230,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Digital Citizenship & AI (`digital-12-citizenship-ai`)
 
+- **Common Sense Media**: Cyberbullying and Media Balance, Grade 3
 - **ISTE**: 2 Digital Citizen
 - **CSTA**: 1B-NI-05 Protect personal information
 - **CSTA**: 1B-IC-18 Computing's effects on society

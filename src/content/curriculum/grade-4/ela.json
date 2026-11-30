@@ -5129,7 +5129,7 @@
             "technology"
           ],
           "prerequisites": [
-            "digital-12-2-fact-checking-online"
+            "digital-12-3-fact-checking-online"
           ],
           "spark": {
             "hook": "You search \"Do sharks sleep?\" and get a museum website, a random blog, a video by a kid and an ad for shark toys. Which ones can you trust?",
