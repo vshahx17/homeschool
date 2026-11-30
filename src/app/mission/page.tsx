@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Card, PageTitle } from "@/components/parent/Card";
-import { Chip, LogOsceForm, LogPearlForm, OsceDetail, PearlDetail } from "@/components/parent/ContentDetail";
+import { AvItemView, Chip, LogOsceForm, LogPearlForm, OsceDetail, PearlDetail } from "@/components/parent/ContentDetail";
 import { Modal } from "@/components/ui/Modal";
 import { osceIndex, pearlIndex, type SubjectSlug } from "@/lib/curriculum";
 import { addDays, defaultPacing, effectiveMode, isoDate, planDay, type PacingMode, type PlanItem } from "@/lib/learning/engine";
@@ -12,7 +12,7 @@ import { SUBJECTS } from "@/lib/types";
 
 const MODE_LABEL: Record<PacingMode, string> = { accelerate: "Accelerating", steady: "Steady", consolidate: "Consolidating" };
 const MODE_TONE: Record<PacingMode, "teal" | "plain" | "coral"> = { accelerate: "teal", steady: "plain", consolidate: "coral" };
-const ITEM_ICON: Record<PlanItem["kind"], string> = { spark: "✨", pearl: "🫧", review: "🔁", osce: "🎯", av_check: "🎧", practice: "🧱", checkin: "🙂" };
+const ITEM_ICON: Record<PlanItem["kind"], string> = { spark: "✨", pearl: "🫧", review: "🔁", osce: "🎯", av_check: "🎧", practice: "🧱", mixed: "🔀", checkin: "🙂" };
 
 export default function Today() {
   const L = useLearning();
@@ -74,7 +74,7 @@ export default function Today() {
                 </div>
                 <ul className="mt-2 space-y-1.5 pl-8">
                   {b.items.map((it, j) => {
-                    const clickable = it.kind === "pearl" || it.kind === "review" || it.kind === "osce" || it.kind === "practice";
+                    const clickable = it.kind === "pearl" || it.kind === "review" || it.kind === "osce" || it.kind === "practice" || it.kind === "mixed";
                     const body = (
                       <>
                         <span aria-hidden>{ITEM_ICON[it.kind]}</span>
@@ -205,6 +205,28 @@ function ItemSheet({ item, grade, learning, onDone }: { item: PlanItem; grade: s
             onDone();
           }}
         />
+      </div>
+    );
+  }
+  if (item.kind === "mixed") {
+    const refs = item.slugs.map((s) => pearls.get(s)).filter((r) => r != null);
+    return (
+      <div className="space-y-4">
+        <Header kicker="Mixed practice" title="One question from each" sub="Ask them in this order, out loud or on paper. No re-teaching unless he's stuck." />
+        <ol className="space-y-3">
+          {refs.map((r, k) => {
+            const q = r.pearl.review.items[0] ?? r.pearl.check.items[0];
+            return (
+              <li key={r.pearl.slug}>
+                <p className="mb-1 text-sm font-medium">
+                  {r.pearl.title} <span className="text-ink-soft">· {r.chapter.title}</span>
+                </p>
+                <ul>{q && <AvItemView item={q} n={k + 1} />}</ul>
+              </li>
+            );
+          })}
+        </ol>
+        <p className="text-sm text-ink-soft">If he misses one, open that Pearl from the roadmap and log a review; it will come back in 7 days.</p>
       </div>
     );
   }

@@ -280,6 +280,7 @@ export type PlanItem =
   | { kind: "osce"; minutes: number; subject: SubjectSlug; slug: string; title: string; reason: string }
   | { kind: "av_check"; minutes: number; title: string; detail: string; slugs: string[] }
   | { kind: "practice"; minutes: number; subject: SubjectSlug; slug: string; title: string; detail: string }
+  | { kind: "mixed"; minutes: number; subject: SubjectSlug; slugs: string[]; title: string; detail: string }
   | { kind: "checkin"; minutes: number; title: string; detail: string };
 
 export type PlanBlock = { label: string; subject?: SubjectSlug; items: PlanItem[]; minutes: number };
@@ -366,12 +367,13 @@ export function pickPearls(ctx: Ctx, subjectSlug: SubjectSlug, budget: number): 
   const current = currentChapterIndex(subject, ctx.state);
   const start = entryIndex(subject, ctx.state);
   const today = new Set<string>();
-  // Same-day prerequisites count when the pace allows two Pearls (bundling, then comparing).
+  // Same-day prerequisites count when the pace allows two Pearls (accelerating only).
   const openNow = () =>
     pearlsInOrder(subject).filter(
       ({ p, ci }) => ci >= start && ci <= current && ctx.state.progress[p.slug] == null && !ctx.used.has(p.slug) && prereqsMet(p, subject, ctx.state, mode === "consolidate" ? undefined : today),
     );
-  const newPearlCap = mode === "consolidate" ? 1 : 2;
+  // One new idea per block keeps the load right; a second only when he's accelerating.
+  const newPearlCap = mode === "accelerate" ? 2 : 1;
   let added = 0;
   let lastFull: Pearl | null = null;
 
@@ -400,11 +402,6 @@ export function pickPearls(ctx: Ctx, subjectSlug: SubjectSlug, budget: number): 
     lastFull = p;
     left -= p.minutes;
     added++;
-    // Steady pace: a second new Pearl only if it's no harder than his level.
-    if (mode === "steady" && added === 1) {
-      const next = openNow().find(({ p: n }) => n.is_core)?.p;
-      if (!next || next.difficulty > target || next.minutes > left) break;
-    }
   }
   const open = openNow();
 
@@ -434,12 +431,57 @@ export function pickPearls(ctx: Ctx, subjectSlug: SubjectSlug, budget: number): 
     }
   }
 
-  // Use leftover time for hands-on practice with today's Pearl, not more drill.
-  if (lastFull && left >= 5) {
+  // The rest of the block is spaced, interleaved practice from earlier Pearls in this subject.
+  const mixed = left >= 5 ? mixedPractice(ctx, subject, left) : null;
+  if (mixed) {
+    items.push(mixed);
+    left -= mixed.minutes;
+  }
+  // Nothing learned yet to mix in: hands-on practice with today's Pearl, not more drill.
+  if (!mixed && lastFull && left >= 5) {
     const detail = mode === "accelerate" && lastFull.extension ? `Go further: ${lastFull.extension}` : lastFull.spark.cpa ? `Hands-on: ${lastFull.spark.cpa.concrete}` : lastFull.extension ? `Challenge: ${lastFull.extension}` : "Talk it through: have him teach the idea back to you in his own words.";
     items.push({ kind: "practice", minutes: Math.min(left, 10), subject: subjectSlug, slug: lastFull.slug, title: `Practice: ${lastFull.title}`, detail });
   }
   return items;
+}
+
+/** Spacing targets in days: something from yesterday-ish, last week, last month and long ago. */
+const SPACING = [2, 7, 21, 60];
+
+/**
+ * Mixed practice: one question each from up to 3 Pearls he has already learned in this subject,
+ * spread across time (spacing) and across chapters (interleaving). Today's new Pearls are excluded.
+ */
+export function mixedPractice(ctx: Ctx, subject: SubjectCurriculum, budget: number): PlanItem | null {
+  const lastSeen = new Map<string, string>();
+  for (const h of ctx.state.history) if (h.kind === "pearl" && h.slug && h.at.slice(0, 10) < ctx.today && (lastSeen.get(h.slug) ?? "") < h.at) lastSeen.set(h.slug, h.at.slice(0, 10));
+  const pool = pearlsInOrder(subject)
+    .filter(({ p }) => !ctx.used.has(p.slug) && lastSeen.has(p.slug) && ctx.state.progress[p.slug] && ctx.state.progress[p.slug]!.status !== "needs_review")
+    .map(({ p, ci }) => ({ p, ci, age: daysBetween(lastSeen.get(p.slug)!, ctx.today) }));
+  if (!pool.length) return null;
+  const count = Math.min(3, Math.floor(budget / 3), pool.length);
+  const picked: typeof pool = [];
+  for (const target of SPACING) {
+    if (picked.length >= count) break;
+    const best = pool
+      .filter((x) => !picked.includes(x))
+      // Prefer the closest age to the target, then a chapter we haven't picked yet.
+      .sort((a, b) => Math.abs(a.age - target) - Math.abs(b.age - target) + (picked.some((x) => x.ci === a.ci) ? 3 : 0) - (picked.some((x) => x.ci === b.ci) ? 3 : 0))[0];
+    if (best) picked.push(best);
+  }
+  const minutes = Math.min(budget, Math.max(5, picked.length * 3 + 1));
+  return {
+    kind: "mixed",
+    minutes,
+    subject: subject.subject,
+    slugs: picked.map((x) => x.p.slug),
+    title: "Mixed practice",
+    detail: `One question each from ${picked.map((x) => x.p.title).join(", ")}. Mixing older ideas (spaced ${picked.map((x) => `${x.age}d`).join(" / ")}) builds lasting memory without re-teaching.`,
+  };
+}
+
+function daysBetween(a: string, b: string) {
+  return Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
 }
 
 /** First OSCE station of the earliest chapter whose core Pearls are all mastered and whose station isn't passed yet. */

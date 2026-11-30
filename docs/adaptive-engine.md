@@ -51,9 +51,9 @@ The engine is mirrored in TypeScript so the planner runs on the device. Weekdays
 Inside a subject block:
 
 - **Consolidate**: one new Pearl plus a confidence review of something mastered.
-- **Steady**: the next Pearl; a second one only if its difficulty is at or below the target.
-- **Accelerate**: Pearls well below the target (≤ target − 1.5) shrink to 3-minute quick checks, and a stretch Pearl is added, ranked by the child's interests. This is how a child who keeps overperforming meets new ideas sooner instead of redoing easy ones.
-- Pearls come from the current chapter (the first with an untried core Pearl). Leftover time becomes hands-on practice (the CPA concrete step or the extension).
+- **Steady**: exactly one new Pearl. One new idea per block is the default load.
+- **Accelerate**: up to two new Pearls. Pearls well below the target (≤ target − 1.5) shrink to 3-minute quick checks, and a stretch Pearl is added, ranked by the child's interests. This is how a child who keeps overperforming meets new ideas sooner instead of redoing easy ones.
+- Pearls come from the current chapter (the first with an untried core Pearl). The rest of the block is **mixed practice**: one question each from up to 3 Pearls he has already learned in that subject, chosen to be spaced (closest to 2, 7, 21 and 60 days since last seen) and interleaved (different chapters). Before anything has been learned, it falls back to hands-on practice (the CPA concrete step or the extension). One new Pearl a day is why a full year needs about 150 math, 70 ELA and 36 Pearls in each other subject.
 - Due remediation reviews come first in their subject's block.
 
 ## Placement (`computePlacement`)

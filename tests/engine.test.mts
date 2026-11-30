@@ -136,3 +136,23 @@ test("finishing a grade carries straight on into the next one", () => {
   for (const c of sci.chapters.slice(0, lastG2 + 1)) for (const p of c.pearls) st = recordPearlResult(st, { slug: p.slug, subject: "science", score: 100, at: monday });
   assert.equal(sci.chapters[currentChapterIndex(sci, st)].grade, "3");
 });
+
+test("one new Pearl per block, then spaced mixed practice from earlier Pearls", () => {
+  const math = subjects.find((s) => s.subject === "math")!;
+  const firsts = math.chapters.slice(0, 4).flatMap((c) => c.pearls.filter((p) => p.is_core)).slice(0, 8);
+  let st: LearningState = emptyLearningState();
+  // Learned on spread-out days: 60, 21, 7 and 2 days before Monday, two Pearls each.
+  [60, 60, 21, 21, 7, 7, 2, 2].forEach((ago, k) => {
+    const at = new Date(monday); at.setDate(at.getDate() - ago);
+    st = recordPearlResult(st, { slug: firsts[k].slug, subject: "math", score: 95, mood: 4, at });
+  });
+  st = { ...st, reviews: [] }; // isolate from reinforcement warm-ups
+  const block = planDay(subjects, st, monday).blocks.find((b) => b.subject === "math")!;
+  const fresh = block.items.filter((i) => i.kind === "pearl");
+  assert.equal(fresh.length, 1, JSON.stringify(block.items));
+  const mixed = block.items.find((i) => i.kind === "mixed");
+  assert.ok(mixed && mixed.kind === "mixed" && mixed.slugs.length === 3, JSON.stringify(block.items));
+  // Spaced: the three come from different learning days.
+  const days = new Set(mixed.slugs.map((s) => firsts.findIndex((p) => p.slug === s) >> 1));
+  assert.equal(days.size, 3);
+});
