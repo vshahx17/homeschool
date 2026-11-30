@@ -11,7 +11,7 @@ p:
   hook: A pizza cut into 8 slices. Your brother says his slice is bigger because it's one of 4 pieces from the other pizza. Is he right?
   idea: 'A **unit fraction** is one equal part: `1/8` means one of 8 equal pieces. More pieces → smaller pieces, so `1/4 > 1/8`. The parts must be **equal** for it to be a fraction.'
   cpa: ['Fold paper strips into halves, quarters and eighths and compare.', Draw two same-size bars split into 4 and 8., 1/4 > 1/8 because the whole is cut into fewer pieces.]
-  k: ["A fraction is one equal part. Let's fold some!", "do: Fold one paper strip in half, another in quarters, and another in eighths.", "ask: Which is bigger: 1/4 or 1/8? Why do more pieces make each piece smaller?", "do: Now cut a sandwich into 4 pieces that are NOT equal.", "ask: Is each piece a quarter? Why must the parts be equal?"]
+  k: [A fraction is one equal part. Let's fold some!, 'do: Fold one paper strip in half, another in quarters, and another in eighths.', 'ask: Which is bigger: 1/4 or 1/8? Why do more pieces make each piece smaller?', 'do: Now cut a sandwich into 4 pieces that are NOT equal.', 'ask: Is each piece a quarter? Why must the parts be equal?']
   tip: Always use the same-size whole when comparing. Different-size pizzas break the rule.
   q: ['? Which is bigger? | 1/6 | *1/3 | 1/10 | They''re equal :: Fewer pieces → bigger pieces.', '? A shape is cut into 4 pieces of different sizes. Is one piece 1/4? | Yes | *No, parts must be equal | Only the biggest | Only the smallest :: Fractions need equal parts.', '# How many 1/5s make one whole? = 5 :: Five fifths make one.']
   r: ['? Order from smallest: 1/2, 1/8, 1/4 | 1/2, 1/4, 1/8 | *1/8, 1/4, 1/2 | 1/4, 1/8, 1/2 | 1/8, 1/2, 1/4 :: More pieces, smaller pieces.']
@@ -22,7 +22,7 @@ p:
   hook: Between 0 and 1 there's a whole hidden world of numbers. Let's map it.
   idea: 'Split the space from 0 to 1 into equal jumps. With 4 jumps, each is `1/4`, and the marks are 1/4, 2/4, 3/4, 4/4 = 1. Fractions can be **bigger than 1** too: 5/4 is one jump past 1.'
   cpa: [Tape a 0-to-2 line on the floor and hop in quarter-steps., Draw the line and label every 1/3., '4/4 = 1, 6/3 = 2.']
-  k: ["Fractions are numbers, so they live on the number line!", "do: Tape a line on the floor from 0 to 1. Split it into 4 equal hops.", "ask: What's the name of each hop? Where do 2/4 and 3/4 land?", "4/4 lands right on 1!", "do: Keep hopping past 1. What would you call the next hop?"]
+  k: ['Fractions are numbers, so they live on the number line!', 'do: Tape a line on the floor from 0 to 1. Split it into 4 equal hops.', 'ask: What''s the name of each hop? Where do 2/4 and 3/4 land?', 4/4 lands right on 1!, 'do: Keep hopping past 1. What would you call the next hop?']
   tip: The floor number line is worth the tape. Jumping makes improper fractions obvious.
   q: ['? Where is 3/4? | Between 0 and 1/4 | *Between 1/2 and 1 | Past 1 | At 1 :: 3/4 is one quarter short of 1.', '# How many thirds equal 2? = 6 :: Each whole is 3 thirds.', '? Which is greater than 1? | 3/4 | 4/4 | *5/4 | 2/4 :: 5/4 is one quarter past 1.']
   r: ['# 8/8 = ? = 1 :: Eight eighths is one whole.']
@@ -36,7 +36,7 @@ p:
   hook: Is 4/4 a fraction or a whole number? What about 6/3? And can a fraction be bigger than 1?
   idea: 'When the top and bottom numbers match, you have **one whole**: `4/4 = 1`, `8/8 = 1`. Any whole number can be written as a fraction: `3 = 3/1` (3 wholes, each cut into 1 piece), and `2 = 6/3` (2 wholes each cut into thirds is 6 thirds). Fractions can be **greater than 1**: `5/4` is 4 quarters (one whole) plus 1 more quarter. On a number line, keep counting the same-sized jumps past 1: 1/4, 2/4, 3/4, **4/4**, 5/4, 6/4…'
   cpa: ['Cut two paper strips into quarters; count 1/4, 2/4… up to 8/4.', 'Draw a number line from 0 to 2 in quarters, labelling 4/4 = 1 and 8/4 = 2.', 4/4 = 1; 6/3 = 2; 5/4 = 1 and 1/4.]
-  k: ["Can a fraction be bigger than 1? Let's find out!", "do: Cut two paper strips into quarters. Count them: 1/4, 2/4, 3/4, 4/4...", "ask: When you reach 4/4, how much do you have? What comes next?", "5/4 is one whole and one more quarter. Fractions can be greater than 1!", "ask: How many thirds make 2 wholes? How would you write 3 as a fraction?"]
+  k: ['Can a fraction be bigger than 1? Let''s find out!', 'do: Cut two paper strips into quarters. Count them: 1/4, 2/4, 3/4, 4/4...', 'ask: When you reach 4/4, how much do you have? What comes next?', 5/4 is one whole and one more quarter. Fractions can be greater than 1!, 'ask: How many thirds make 2 wholes? How would you write 3 as a fraction?']
   tip: Keep the language 'five quarters' alongside '5/4'. Saying units out loud makes fractions bigger than 1 feel natural. CCSS 3.NF.A.3c.
   pre: [fractions-number-line]
   q: ['? Which fraction equals 1 whole? | 3/4 | *6/6 | 1/6 :: Top and bottom match.', '? 3 as a fraction is… | 1/3 | *3/1 | 3/3 :: 3 wholes, each 1 piece.', '# How many thirds make 2 wholes? = 6 :: 3 thirds per whole × 2.', '? Where is 5/4 on the number line? | Between 0 and 1 | *Between 1 and 2 | Past 2 :: 4/4 is 1; one more quarter. ;; Where is 4/4?', '? Which is greater than 1? | 3/4 | 4/4 | *7/4 :: 7 quarters is more than 4 quarters.', '@ Explain why 8/4 equals 2. | 4 quarters make 1 whole | 8 quarters make 2 wholes | Shows a strip or number line']
@@ -47,7 +47,7 @@ p:
   hook: Cut a cake in half, then cut each half in half again. You still have the same amount of cake, just more slices.
   idea: '**Equivalent fractions** name the same point on the number line: `1/2 = 2/4 = 4/8`. Multiply top and bottom by the same number and the size doesn''t change.'
   cpa: ['Fold a strip in half, then in quarters, and line up the creases.', 'Stack fraction bars for 1/2, 2/4, 3/6, 4/8.', 1/2 = 2/4 because 1×2 / 2×2.]
-  k: ["Different fractions can name the same amount!", "do: Fold a strip in half. Then fold it again into quarters. Then eighths.", "ask: Line up the folds. Which fractions land on the same crease as 1/2?", "1/2 = 2/4 = 4/8. Same size, different names!", "ask: If you multiply the top and bottom of 1/3 by 2, what do you get? Is it the same size?"]
+  k: [Different fractions can name the same amount!, 'do: Fold a strip in half. Then fold it again into quarters. Then eighths.', 'ask: Line up the folds. Which fractions land on the same crease as 1/2?', '1/2 = 2/4 = 4/8. Same size, different names!', 'ask: If you multiply the top and bottom of 1/3 by 2, what do you get? Is it the same size?']
   tip: Fraction bars stacked vertically make equivalence visual. Let him discover the pattern before you name it.
   q: ['? Which equals 1/3? | 2/3 | *2/6 | 3/6 | 1/6 :: 1/3 = 2/6 (both × 2).', '# 3/4 = ?/8 = 6 :: Multiply top and bottom by 2.', '? Which pair is NOT equivalent? | 1/2 and 3/6 | 2/3 and 4/6 | *2/5 and 4/5 | 1/4 and 2/8 :: 4/5 is twice as much as 2/5.']
   r: ['# 1/2 = ?/10 = 5 :: × 5 top and bottom.']
@@ -58,11 +58,39 @@ p:
   tags: [fractions, comparison, reasoning]
   hook: Which is bigger, 5/6 or 7/8? Both are one piece short of a whole. Which missing piece is smaller?
   idea: 'Strategies beyond common denominators: **same numerator** (fewer pieces wins), **benchmark 1/2**, and **distance from 1** (the smaller gap is bigger). 7/8 > 5/6 because 1/8 < 1/6.'
-  k: ["You don't always need to draw to compare fractions. Here are three tricks!", "ask: 3/5 and 3/8 have the same top number. Which pieces are bigger?", "Trick 2: compare with 1/2. Is 5/8 more or less than a half? Is 2/5?", "ask: 7/8 and 5/6 are both one piece away from 1. Which missing piece is smaller?", "1/8 is smaller than 1/6, so 7/8 is closer to 1. It's bigger!", "do: Make up two fractions and challenge your grown-up to compare them using a trick."]
+  k: [You don't always need to draw to compare fractions. Here are three tricks!, 'ask: 3/5 and 3/8 have the same top number. Which pieces are bigger?', 'Trick 2: compare with 1/2. Is 5/8 more or less than a half? Is 2/5?', 'ask: 7/8 and 5/6 are both one piece away from 1. Which missing piece is smaller?', '1/8 is smaller than 1/6, so 7/8 is closer to 1. It''s bigger!', 'do: Make up two fractions and challenge your grown-up to compare them using a trick.']
   tip: Ask 'which strategy did you use?' Naming strategies is as important as the answer.
   q: ['? Bigger: 3/7 or 3/5? | 3/7 | *3/5 | Equal | Can''t tell :: Same numerator: fifths are bigger than sevenths.', '? Bigger: 4/9 or 5/8? | 4/9 | *5/8 | Equal | Can''t tell :: 4/9 is less than 1/2, 5/8 is more than 1/2.', '? Bigger: 9/10 or 11/12? | 9/10 | *11/12 | Equal | Can''t tell :: 1/12 is a smaller gap than 1/10.']
   r: ['? Bigger: 2/3 or 2/7? | *2/3 | 2/7 | Equal | Can''t tell :: Thirds are bigger than sevenths.']
   id: comparing-fractions-cleverly
+- t: Adding & Subtracting Like Fractions
+  id: add-subtract-like-fractions
+  d: 4
+  m: 13
+  tags: [fractions, addition, subtraction, unit_fractions]
+  int: [food, cooking]
+  hook: You ate 2/8 of a pizza and your sister ate 3/8. How much of the pizza is gone? Is it 5/16? Let's find out why not!
+  idea: 'When fractions have the **same denominator** (the same size pieces), add or subtract the **numerators** and keep the denominator: `2/8 + 3/8 = 5/8`. The denominator names the **size** of the pieces, and that doesn''t change when you put pieces together. Two eighths plus three eighths is five eighths, just like 2 apples + 3 apples = 5 apples. `7/8 − 3/8 = 4/8`, which is also `1/2`. Adding the bottoms (5/16) would mean the pieces got smaller, which makes no sense.'
+  cpa: [Cut a paper pizza into 8 slices; colour 2 for you and 3 for your sister and count., Show 2/8 + 3/8 as jumps on a number line split into eighths., a/n + b/n = (a + b)/n; the denominator is the unit.]
+  k: ['What happens when we put fraction pieces together?', 'do: Cut a paper circle into 8 equal slices. Colour 2 slices one colour and 3 slices another colour.', 'ask: How many slices are coloured? What fraction of the pizza is that?', 'ask: Did the slices change size when you put them together? So should the bottom number change?', 'That''s the rule: add the tops, keep the bottom, because the piece size stays the same.', 'do: Try 7/8 − 3/8 by taking slices away. Can you name your answer another way?']
+  tip: The 5/16 error is very common. Have him explain why it can't be right using the pizza.
+  pre: [equivalent-fractions, fractions-number-line]
+  q: ['# 2/8 + 3/8 = ?/8. What is the missing numerator? = 5 :: Add the numerators.', '? 3/5 + 1/5 = | *4/5 | 4/10 | 3/5 | 2/5 :: Same-size pieces: 3 fifths + 1 fifth. ;; Do the pieces change size?', '# 7/10 − 4/10 = ?/10. What is the missing numerator? = 3 :: 7 − 4.', '? 1/4 + 3/4 equals | 4/8 | *1 whole | 3/16 | 2/4 :: 4/4 = 1.', '@ Your friend says 2/8 + 3/8 = 5/16. Explain the mistake. | Piece size stays the same | Only add numerators | Uses a drawing or example']
+  r: ['# 5/6 − 2/6 = ?/6. What is the missing numerator? = 3 :: 5 − 2.']
+- t: Measuring to Halves & Quarters
+  id: measuring-halves-quarters
+  d: 3
+  m: 13
+  tags: [fractions, measurement, line_plot, ruler]
+  int: [nature, building]
+  hook: Your pencil is longer than 5 inches but shorter than 6. How can you say exactly how long it is?
+  idea: 'An inch ruler is a **number line** split into fractions. The long marks are whole inches; the middle mark is **1/2**; the shorter marks between are **1/4** and **3/4**. To measure, line up the end with **0**, then read the nearest mark: 5 and 3/4 inches, written **5 3/4 in**. Measuring many objects to the nearest quarter inch gives data you can show on a **line plot** with fraction labels.'
+  cpa: [Measure 8 leaves or crayons to the nearest quarter inch and write each length., Draw a ruler from 0 to 3 inches and label every half and quarter mark., 'Each inch = 4 quarters: 1/4, 2/4 (= 1/2), 3/4, 4/4 (= 1).']
+  k: [Rulers have fractions hiding on them. Let's find them!, 'do: Look at an inch ruler between 0 and 1. Find the longest mark in the middle. What fraction is it?', 'ask: How many smaller spaces make one inch? What is each space called?', 'do: Measure your pencil. Start at 0! Find the nearest quarter mark.', 'do: Measure 5 more things and make a line plot with marks at each half and quarter.', 'ask: Which length came up most? What''s the difference between the longest and shortest?']
+  tip: Kids often start at 1 instead of 0, or count marks instead of spaces. Watch for both. CCSS 3.MD.B.4.
+  pre: [line-plots-measuring-data, fractions-number-line]
+  q: ['? The mark halfway between 2 and 3 inches is | *2 1/2 in | 2 1/4 in | 3 1/2 in | 2 3/4 in :: The middle mark is 1/2.', '? A crayon ends at the third quarter mark after 4 inches. Its length is | 4 1/4 in | 4 1/2 in | *4 3/4 in | 3 3/4 in :: Three quarters past 4. ;; Count the quarter spaces after 4.', '# How many quarter inches are in 2 inches? = 8 :: 4 quarters in each inch.', '? On a line plot, lengths 3 1/2, 3 1/2, 4 and 3 1/4. Which is most common? | *3 1/2 in | 4 in | 3 1/4 in | 3 in :: It appears twice.', '@ Explain how you measure something to the nearest quarter inch. | Start at 0 | Find the nearest quarter mark | Writes whole number and fraction']
+  r: ['# How many quarter inches make 1 inch? = 4 :: 4/4 = 1.']
 - t: Fractions of a Group
   id: fractions-of-a-group
   d: 4
@@ -73,7 +101,7 @@ p:
   hook: A bag has 12 marbles and 1/3 of them are blue. How many blue marbles? You don't need to cut any marbles!
   idea: 'A fraction can describe part of a **group**, not just part of one shape. To find `1/3 of 12`, split the 12 into **3 equal groups** and take **one** group: 12 ÷ 3 = **4**. To find `2/3 of 12`, take **two** of those groups: 4 × 2 = **8**. The bottom number says how many equal groups to make; the top says how many groups you take. This links fractions to **division** and **multiplication**.'
   cpa: ['Share 12 counters into 3 equal groups; take 1 group, then 2 groups.', Draw a bar of 12 split into thirds; shade 2 parts., 2/3 of 12 = (12 ÷ 3) × 2 = 8.]
-  k: ["A fraction can be part of a group, not just part of one shape!", "do: Put 12 counters out. Split them into 3 equal groups.", "ask: How many in one group? That's 1/3 of 12!", "ask: How many in two groups? That's 2/3 of 12.", "The bottom number tells you how many groups. The top tells you how many to take!", "do: Find 3/4 of 20 with counters."]
+  k: ['A fraction can be part of a group, not just part of one shape!', 'do: Put 12 counters out. Split them into 3 equal groups.', 'ask: How many in one group? That''s 1/3 of 12!', 'ask: How many in two groups? That''s 2/3 of 12.', The bottom number tells you how many groups. The top tells you how many to take!, 'do: Find 3/4 of 20 with counters.']
   tip: This is enrichment toward Grade 4 (4.NF.B.4). Always find the unit fraction first (1/3), then scale up.
   pre: [unit-fractions-fair-shares, sharing-grouping]
   q: ['# What is 1/4 of 20? = 5 :: 20 ÷ 4 = 5.', '# What is 3/4 of 20? = 15 :: One quarter is 5; three quarters is 15.', '# A class of 24 children: 1/2 like football. How many is that? = 12 :: 24 ÷ 2.', '? To find 2/5 of 15, first… | *Split 15 into 5 equal groups | Split 15 into 2 groups | Add 2 and 5 :: The bottom number makes the groups. ;; How many equal groups does fifths mean?', '@ Show how to find 2/3 of 18 with counters or a bar. | Makes 3 equal groups of 6 | Takes 2 groups | Gets 12']

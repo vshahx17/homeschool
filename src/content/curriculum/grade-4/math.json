@@ -181,7 +181,7 @@
           ],
           "prerequisites": [
             "math-21-1-place-value-ten-times",
-            "math-15-2-rounding-landmarks"
+            "math-15-5-rounding-landmarks"
           ],
           "spark": {
             "hook": "A stadium holds 68,349 fans. A news headline says \"about 70,000\". Another says \"about 68,000\". Are they both right?",
@@ -302,7 +302,7 @@
           ],
           "prerequisites": [
             "math-21-2-rounding-any-place",
-            "math-16-1-regrouping-across-zeros"
+            "math-16-3-regrouping-across-zeros"
           ],
           "spark": {
             "hook": "The Moon is about 384,400 km away. A spacecraft has flown 197,850 km so far. How much farther? Let's estimate first, then solve exactly.",

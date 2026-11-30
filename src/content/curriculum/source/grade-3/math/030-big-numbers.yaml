@@ -11,18 +11,60 @@ p:
   hook: Mount Tamalpais is 2,574 feet tall. What does each digit tell you about how tall it is?
   idea: 'Ten hundreds make a **thousand**. In 2,574: 2 thousands, 5 hundreds, 7 tens, 4 ones. Expanded form: `2,000 + 500 + 70 + 4`. The comma separates thousands so big numbers are easy to read.'
   cpa: [Stack 10 hundred-flats into a thousand-cube (or draw it)., 'Draw place-value columns for 2,574.', '2,574 = 2,000 + 500 + 70 + 4.']
-  k: ["Ten hundreds make a thousand. Let's build one!", "do: Draw or stack 10 hundred-squares. How many little squares altogether?", "ask: In 2,574, what does the 2 stand for? What does the 5 stand for?", "do: Write 2,574 in expanded form: 2,000 + 500 + 70 + 4.", "ask: Why do we put a comma in big numbers?"]
+  k: [Ten hundreds make a thousand. Let's build one!, 'do: Draw or stack 10 hundred-squares. How many little squares altogether?', 'ask: In 2,574, what does the 2 stand for? What does the 5 stand for?', 'do: Write 2,574 in expanded form: 2,000 + 500 + 70 + 4.', 'ask: Why do we put a comma in big numbers?']
   tip: Read numbers from the real world (house prices, distances, heights) and ask him to say each place.
   q: ['? What is the value of 6 in 3,642? | 6 | 60 | *600 | 6,000 :: It''s in the hundreds place.', '# Write 4,000 + 300 + 9 as a number. = 4309 :: No tens, so a 0 holds the tens place.', '? Which is greatest? | 3,999 | 3,909 | *4,001 | 3,990 :: Compare thousands first: 4 > 3.']
   r: ['# How many hundreds are in 2,500? = 25 :: 2 thousands = 20 hundreds, plus 5 hundreds.']
   id: thousands-make-world
+- t: Renaming Big Numbers
+  id: renaming-big-numbers
+  d: 3
+  m: 13
+  tags: [place_value, regrouping, renaming, thousands]
+  int: [money, building]
+  hook: A bank teller has 3,450 dollars in 100-dollar bills and 10-dollar bills only. How many 100-dollar bills could that be? There's more than one right answer!
+  idea: 'A number can be **renamed** in many ways without changing its value. 3,450 is 3 thousands 4 hundreds 5 tens, but it is also **34 hundreds 5 tens**, or **345 tens**. Every place is worth **10 times** the place to its right, so 1 thousand = 10 hundreds = 100 tens. Renaming is what you secretly do when you regroup in adding and subtracting. Read the **digit** and its **value** carefully: in 3,450 the digit 4 has a value of 400.'
+  cpa: ['Build 2,300 with place-value discs, then trade the 2 thousands for 20 hundreds. Count the hundreds.', 'Draw a place-value chart and show 1,250 three ways (thousands, hundreds, tens).', '1 thousand = 10 hundreds = 100 tens = 1,000 ones.']
+  k: [The same number can wear different outfits. Let's rename some!, 'do: Build 2,300 with place-value discs or paper squares. Now trade each thousand for 10 hundreds.', 'ask: How many hundreds do you have now? Did the number change?', 'So 2,300 is 23 hundreds. Same amount, new name!', 'ask: How many tens are in 2,300? Hint: how many tens in one hundred?', 'do: Write 4,560 as tens only.']
+  tip: Use real money if you can (play $100 and $10 notes). Ask him to pay 1,200 using only $10 notes.
+  pre: [thousands-make-world, 'math:base-ten-bundling']
+  q: ['# 3,450 is how many hundreds and 5 tens? = 34 :: 3 thousands = 30 hundreds, plus 4 more.', '# How many tens are in 2,300? = 230 :: 1 hundred = 10 tens, so 23 hundreds = 230 tens.', '? In 7,684, what is the value of the 6? | 6 | 60 | *600 | 6,000 :: It is in the hundreds place.', '? Which is NOT another name for 1,500? | 15 hundreds | 150 tens | *15 tens | 1 thousand 5 hundreds :: 15 tens is 150.', '@ Explain why 34 hundreds and 3 thousands 4 hundreds are the same number. | 10 hundreds make a thousand | Same value, different grouping | Shows with numbers']
+  r: ['# How many hundreds are in 6,000? = 60 :: 6 × 10.']
+- t: Comparing & Ordering to 10,000
+  id: comparing-ordering-10000
+  d: 3
+  m: 12
+  tags: [place_value, compare, order, number_line]
+  int: [space, sports, nature]
+  hook: Mount Whitney is 4,421 m tall and Mount Shasta is 4,322 m. They look almost the same written down. Which is taller, and how can you tell in two seconds?
+  idea: 'To **compare**, line up the places and start at the **biggest place**. The first place where digits differ decides: 4,421 vs 4,322 have the same thousands, but 4 hundreds > 3 hundreds, so **4,421 > 4,322**. A number with more digits is bigger (no leading zeros). To **order** a list, compare in pairs or place them on a **number line** from 0 to 10,000: further right means bigger. Use **>**, **<** and **=**.'
+  cpa: [Write 4 mountain heights on cards and line them up from shortest to tallest on a floor number line taped with thousands marks., Draw a number line from 4, 000 to 5, 000 and place 4, 421 and 4, 322.0, Compare from the left; the first different digit wins.]
+  k: [Big numbers can look alike. Let's find the trick to compare them fast!, 'do: Write 4,421 and 4,322 one above the other so the places line up.', 'ask: Start from the left. Where is the first place the digits are different? Which is bigger there?', The first different digit decides. You don't even need to look at the rest!, 'do: Put these in order from smallest to largest: 5,089, 5,809, 5,098, 5,890.', 'ask: Why is 999 smaller than 1,000 even though it has more nines?']
+  tip: Use real data he cares about (mountain heights, stadium sizes, distances to cities).
+  pre: [thousands-make-world, 'math:comparing-magnitudes']
+  q: ['? Which is greater? | *6,203 | 6,032 :: Same thousands; 2 hundreds > 0 hundreds.', '> Order from least to greatest | 3,099 | 3,909 | 3,990 | 9,003', '? Which symbol makes 7,450 __ 7,405 true? | *> | < | = :: 5 tens > 0 tens. ;; Which place is the first to differ?', '# What number is halfway between 4,000 and 5,000? = 4500 :: The middle of the thousand.', '@ Explain how you know 8,001 is greater than 7,999. | Compares thousands first | 8 thousands > 7 thousands | Rest of the digits don''t matter']
+  r: ['? Which is smallest? | 2,301 | *2,103 | 2,310 | 2,130 :: 1 hundred is the smallest hundreds digit.']
+- t: Patterns with Big Numbers
+  id: big-number-patterns
+  d: 3
+  m: 12
+  tags: [patterns, place_value, mental_math, algebraic_thinking]
+  int: [puzzles, codes]
+  hook: 'A secret code: 2,475 → 2,575 → 2,675 → ? → 2,875. What is the missing number, and what rule is hiding?'
+  idea: 'In a number **pattern**, find the **rule** by checking what changes from one number to the next. Adding 100 changes only the **hundreds** digit, unless it goes past 9: 2,975 + 100 = **3,075** (the hundreds roll over into a new thousand). Patterns can go up or down, and can count by 1s, 10s, 100s or 1,000s. Writing the rule as "+100" or "−1,000" lets you predict any term.'
+  cpa: ['Use a calculator: type 2,475, then press +100 = again and again. Watch which digit changes.', Fill in a 100 chart that counts by hundreds from 5, 0.0, 'Rule: start, then + or − the same amount each step.']
+  k: [Big numbers hide patterns. Let's crack the code!, 'do: Look at 2,475, 2,575, 2,675. Circle the digit that changes each time.', 'ask: Which place changes? What''s the rule?', 'do: Keep going: what comes after 2,875? And after 2,975?', 'ask: What happened when the hundreds digit went past 9? Why did the thousands digit change?', 'do: Make your own pattern counting down by 1,000 and test your grown-up.']
+  tip: Calculator 'constant' patterns are a great way to explore. Ask him to predict before each press.
+  pre: [renaming-big-numbers, 'math:ten-more-less']
+  q: ['# What comes next? 2,475 → 2,575 → 2,675 → 2,775 → ? = 2875 :: Rule: + 100.', '# What comes next? 6,980 → 6,990 → 7,000 → ? = 7010 :: Rule: + 10.', '? The rule is −1,000. Starting at 9,450, the third number is | 8,450 | *7,450 | 6,450 | 9,350 :: 9,450 → 8,450 → 7,450.', '# 3,950 + 100 = ? = 4050 :: The hundreds roll over into the next thousand.', '@ Explain what happens to the digits when you add 100 to 4,950. | Hundreds digit goes past 9 | Thousands goes up by 1 | Answer 5,050']
+  r: ['# Rule +1,000. 1,234 → 2,234 → ? = 3234 :: Only the thousands change.']
 - t: Rounding to Landmarks
   d: 3
   tags: [rounding, estimation, number_line]
   hook: Is 347 closer to 300 or 400? Picture it on a number line and the answer jumps out.
   idea: '**Rounding** finds the nearest landmark number. Put the number on a line between two landmarks and see which is closer. Halfway (350) rounds up by convention.'
   cpa: [Tape a 300–400 number line on the floor and stand at 347., 'Draw the line, mark 350 as halfway, place 347.', '347 → 300 (nearest hundred), 350 (nearest ten).']
-  k: ["Rounding finds the nearest landmark number!", "do: Draw a number line from 300 to 400. Mark 347 on it.", "ask: Is 347 closer to 300 or to 400? How do you know?", "ask: Where is the halfway point? What do we do with a number exactly halfway?", "Halfway numbers round up. So 350 rounds to 400!", "do: Round 347 to the nearest ten. Which two tens is it between?"]
+  k: [Rounding finds the nearest landmark number!, 'do: Draw a number line from 300 to 400. Mark 347 on it.', 'ask: Is 347 closer to 300 or to 400? How do you know?', 'ask: Where is the halfway point? What do we do with a number exactly halfway?', Halfway numbers round up. So 350 rounds to 400!, 'do: Round 347 to the nearest ten. Which two tens is it between?']
   tip: Rounding is a picture, not a rule. Ask 'which landmark are you closer to?'
   q: ['# Round 682 to the nearest hundred. = 700 :: 682 is past 650, so closer to 700.', '# Round 4,449 to the nearest hundred. = 4400 :: 4,449 is below 4,450.', '? Which number rounds to 500 (nearest hundred)? | 449 | *463 | 551 | 405 :: 463 is between 450 and 550.']
   r: ['# Round 2,375 to the nearest ten. = 2380 :: 5 in the ones rounds up.']
@@ -33,7 +75,7 @@ p:
   int: [food, markets]
   hook: The grocery bill says $412, but you bought things costing $98, $203 and $47. Without a calculator, does $412 look right?
   idea: 'Estimate first: `100 + 200 + 50 = 350`. If the real answer is far from the estimate, something went wrong. **Estimation** is a mistake detector.'
-  k: ["Estimating first is your mistake detector!", "ask: 98 + 203 + 47. Before you add exactly, about how much is it?", "Round to friendly numbers: 100 + 200 + 50 is about 350.", "do: Now add exactly. Is your answer close to your estimate?", "ask: If you got 3,480, how would your estimate tell you something went wrong?"]
+  k: [Estimating first is your mistake detector!, 'ask: 98 + 203 + 47. Before you add exactly, about how much is it?', 'Round to friendly numbers: 100 + 200 + 50 is about 350.', 'do: Now add exactly. Is your answer close to your estimate?', 'ask: If you got 3,480, how would your estimate tell you something went wrong?']
   tip: Make 'estimate first' a habit for every word problem. It's a lifelong skill.
   q: ['? 298 + 512 is about | 700 | *800 | 900 | 1,000 :: 300 + 500 = 800.', '? Someone says 703 − 298 = 505. Is it reasonable? | Yes | *No, it should be about 400 | No, it should be about 1,000 | Can''t tell :: 700 − 300 = 400, so 505 is suspicious (real: 405).', '@ Why estimate before calculating? | Catches mistakes | Quick check | Knows roughly what to expect']
   r: ['? 51 + 49 + 98 is about | *200 | 150 | 250 | 300 :: 50 + 50 + 100.']

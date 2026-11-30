@@ -2,7 +2,7 @@ t: Measurement, Area & Perimeter
 id: measurement
 qtr: 3
 idea: Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.
-std: ['CCSS: 3.MD.A.1 Time to the minute and elapsed time', 'CCSS: 3.MD.A.2 Mass and liquid volume', 'CCSS: 3.MD.C.7 Area by multiplying', 'CCSS: 3.MD.D.8 Perimeter', 'Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time', 'Singapore Dimensions: 3B Area and perimeter']
+std: ['CCSS: 3.MD.A.1 Time to the minute and elapsed time', 'CCSS: 3.MD.A.2 Mass and liquid volume', 'CCSS: 3.MD.C.7 Area by multiplying', 'CCSS: 3.MD.D.8 Perimeter', 'CCSS: 2.MD.C.8 / 4.MD.A.2 Money and measurement word problems', 'Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time', 'Singapore Dimensions: 3A Length, mass and volume; 3B Money, time, area and perimeter']
 p:
 - t: Time to the Minute
   id: time-to-the-minute
@@ -13,7 +13,7 @@ p:
   hook: Your train leaves at 3:47. If you can only read clocks to 5 minutes, you might miss it!
   idea: 'Each number on a clock face marks **5 minutes**, and the small marks between them are **single minutes**. To read `3:47`: the hour hand is just before the 4, so it''s **3 o''clock-something**. The minute hand is 2 marks past the 9: 9 × 5 = 45, plus 2 = **47 minutes**. **Digital** clocks show the same time as numbers. Minutes before the hour can be said as "**13 minutes to 4**", because 60 − 47 = 13.'
   cpa: ['Set a geared clock to times like 3:47 and 8:12; skip-count by 5s and then count on by 1s.', Draw clock faces and the matching digital time., Minutes = (number × 5) + extra marks.]
-  k: ["Let's read the clock to the exact minute!", "do: Set a toy clock to 3:47. Skip count by 5s along the numbers to the 9.", "ask: 9 numbers is 45 minutes. How many little marks more to reach the minute hand?", "45 + 2 = 47. It's 3:47!", "ask: How many minutes until 4:00? You could also say it's 13 minutes to 4.", "do: Set the clock to a time and ask your grown-up to read it."]
+  k: [Let's read the clock to the exact minute!, 'do: Set a toy clock to 3:47. Skip count by 5s along the numbers to the 9.', 'ask: 9 numbers is 45 minutes. How many little marks more to reach the minute hand?', '45 + 2 = 47. It''s 3:47!', 'ask: How many minutes until 4:00? You could also say it''s 13 minutes to 4.', 'do: Set the clock to a time and ask your grown-up to read it.']
   tip: Skip-count by 5s to the last number, then count on by 1s. Builds on Grade 2 time to 5 minutes. CCSS 3.MD.A.1.
   pre: ['math:five-minute-jumps']
   q: ['? The minute hand points 3 marks after the 7. How many minutes past the hour? | 37 | *38 | 73 :: 7 × 5 = 35, plus 3 = 38. ;; Skip-count by 5s to the 7.', '# The minute hand is 1 mark before the 12. How many minutes past the hour? = 59 :: 60 − 1.', '? 6:52 can also be said as… | *8 minutes to 7 | 8 minutes to 6 | 52 minutes to 7 :: 60 − 52 = 8, and the next hour is 7.', '? The hour hand is just past the 2 and the minute hand is on the 1st mark after the 4. What time is it? | *2:21 | 4:12 | 2:41 :: 4 × 5 = 20, plus 1.', '@ Explain how you read a clock to the exact minute. | Hour hand first | Skip-counts by 5s | Counts on single minute marks']
@@ -25,18 +25,32 @@ p:
   hook: Soccer practice starts at 3:45 and ends at 5:20. How long is it? The clock makes it confusing, but a timeline makes it easy.
   idea: 'Draw an **open timeline** and hop to friendly times: 3:45 → 4:00 (15 min) → 5:00 (1 h) → 5:20 (20 min). Total: **1 h 35 min**.'
   cpa: ['Use a toy clock to move from 3:45 to 5:20.', Draw the timeline with labelled hops., 15 + 60 + 20 = 95 min = 1 h 35 min.]
-  k: ["How long did it take? A timeline makes it easy!", "do: Draw a line. Write 3:45 at the start and 5:20 at the end.", "ask: What's the first friendly time after 3:45? How many minutes to get there?", "do: Hop 3:45 to 4:00, then 4:00 to 5:00, then 5:00 to 5:20. Write each jump.", "ask: Add up your jumps. How long was it altogether?"]
+  k: ['How long did it take? A timeline makes it easy!', 'do: Draw a line. Write 3:45 at the start and 5:20 at the end.', 'ask: What''s the first friendly time after 3:45? How many minutes to get there?', 'do: Hop 3:45 to 4:00, then 4:00 to 5:00, then 5:00 to 5:20. Write each jump.', 'ask: Add up your jumps. How long was it altogether?']
   tip: Use real family schedules (bedtime, swim lessons). Elapsed time sticks when it matters.
   q: ['# A movie starts at 2:30 and ends at 4:10. How many minutes long? = 100 :: 2:30 → 3:00 (30), → 4:00 (60), → 4:10 (10).', '? A 45-minute class starts at 10:25. When does it end? | 10:70 | *11:10 | 11:25 | 10:65 :: 10:25 + 35 = 11:00, + 10 = 11:10.', '# How many minutes from 7:50 to 8:15? = 25 :: 10 + 15.']
   r: ['# How many minutes from 1:40 to 2:05? = 25 :: 20 + 5.']
   id: elapsed-time-timeline
+- t: The 24-Hour Clock
+  id: twenty-four-hour-clock
+  d: 3
+  m: 12
+  tags: [time, clocks, schedules]
+  int: [travel, trains, space]
+  hook: Your train ticket says it leaves at 15:40. There's no 15 on a clock face! What time is it really?
+  idea: 'The **24-hour clock** counts hours from 0 to 23 so there''s no mix-up between morning and evening. Morning times look almost the same: 7:30 a.m. = **07:30**. For afternoon and evening, **add 12**: 3:40 p.m. = **15:40**. To go back, **subtract 12**: 21:15 = 9:15 p.m. Midnight is **00:00**. Timetables for trains, planes and hospitals use it. Elapsed time works the same way on a timeline.'
+  cpa: [Make a paper clock with a second ring of numbers 13 to 24 outside the 1 to 12., Make a timetable of your day in 24-hour time., p.m. hour + 12 = 24-hour time.]
+  k: ['Trains, planes and astronauts use a clock that goes up to 23!', 'do: Make a paper clock. Write 13 next to the 1, 14 next to the 2, and keep going to 24 next to the 12.', 'ask: If it''s 3 in the afternoon, which number on the outside ring is it?', 'For afternoon times, add 12. For morning times, keep the number, but use two digits like 07:30.', 'do: Write your day''s timetable in 24-hour time: wake up, lunch, dinner, bedtime.', 'ask: A train leaves at 15:40 and arrives at 17:10. How long is the trip?']
+  tip: Cambridge Stage 4 expects 12- and 24-hour conversion. Real timetables (train or flight boards) make it stick.
+  pre: [time-to-the-minute, elapsed-time-timeline]
+  q: ['? 15:40 is | 5:40 a.m. | *3:40 p.m. | 5:40 p.m. | 1:54 p.m. :: 15 − 12 = 3, afternoon.', '? 8:15 p.m. in 24-hour time is | 08:15 | 18:15 | *20:15 | 28:15 :: 8 + 12 = 20.', '# A flight leaves at 09:45 and lands at 13:15. How many minutes is the flight? = 210 :: 3 hours 30 minutes.', '? Which is the latest time? | 11:59 | *21:05 | 09:30 | 12:45 :: 21:05 is 9:05 p.m. ;; Turn each into a.m. or p.m.', '@ Explain why trains and hospitals use the 24-hour clock. | No a.m./p.m. mix-ups | Each time is unique | Example']
+  r: ['? 00:00 means | *midnight | noon | 12 p.m. | 24 o''clock in the afternoon :: The day starts at 00:00.']
 - t: Area Is Rows Times Columns
   d: 2
   tags: [area, multiplication, arrays]
   hook: How many floor tiles cover a 6-by-8 room? You could count all of them... or be clever.
   idea: '**Area** is how many unit squares cover a shape. A rectangle is an array of squares, so area = rows × columns: `6 × 8 = 48` square units.'
   cpa: [Cover a rectangle with sticky notes and count rows and columns., Draw a grid rectangle and label length and width., Area = 6 × 8 = 48 sq units.]
-  k: ["Area is how many squares cover a shape!", "do: Cover a rectangle (like a book) with sticky notes. Count the rows and columns.", "ask: Do you need to count every single note? What faster way could you use?", "Area is rows × columns. It's an array of squares!", "do: Measure a rectangle on grid paper and find its area by multiplying."]
+  k: [Area is how many squares cover a shape!, 'do: Cover a rectangle (like a book) with sticky notes. Count the rows and columns.', 'ask: Do you need to count every single note? What faster way could you use?', Area is rows × columns. It's an array of squares!, 'do: Measure a rectangle on grid paper and find its area by multiplying.']
   tip: Say 'square units' every time; it separates area from perimeter.
   q: ['# A rug is 5 ft by 9 ft. What is its area in square feet? = 45 :: 5 × 9.', '# A square has sides of 7 cm. Area in sq cm? = 49 :: 7 × 7.', '# A rectangle has area 36 and length 9. What is its width? = 4 :: 9 × 4 = 36.']
   r: ['# Area of a 3 m by 12 m patio? = 36 :: 3 × 12.']
@@ -50,7 +64,7 @@ p:
   hook: Your bedroom is shaped like an L. How do you find how much carpet you need when it isn't a rectangle?
   idea: 'An **L-shape** (or any shape made of rectangles, called **rectilinear**) can be **cut into rectangles**. Find each rectangle''s area (rows × columns), then **add** them. There''s often more than one way to cut, and every correct cut gives the **same total**. Another trick: find the area of the **big rectangle around it** and **subtract** the missing corner. Remember to find missing side lengths first using the sides you know.'
   cpa: [Cut an L-shape from grid paper; slice it into two rectangles two different ways., 'Draw the L-shape, mark the cut, and label each rectangle with its dimensions.', Area = (6 × 4) + (3 × 2) = 24 + 6 = 30 square units.]
-  k: ["Some rooms are L-shaped. Let's find their area!", "do: Cut an L-shape from grid paper. Draw a line to cut it into two rectangles.", "ask: What's the area of each rectangle? What's the total?", "do: Now cut a fresh L-shape a different way. Find the area again.", "ask: Did you get the same total? Why does that make sense?", "Trick: you can also find the big rectangle around it and subtract the missing corner!"]
+  k: [Some rooms are L-shaped. Let's find their area!, 'do: Cut an L-shape from grid paper. Draw a line to cut it into two rectangles.', 'ask: What''s the area of each rectangle? What''s the total?', 'do: Now cut a fresh L-shape a different way. Find the area again.', 'ask: Did you get the same total? Why does that make sense?', 'Trick: you can also find the big rectangle around it and subtract the missing corner!']
   tip: Ask him to cut it a second way to check. Getting the same answer twice is the proof. CCSS 3.MD.C.7d.
   pre: [area-is-rows-times, distributive-breakup]
   q: ['# An L-shape is cut into a 5 × 3 rectangle and a 2 × 4 rectangle. What is the total area in square units? = 23 :: 15 + 8 = 23.', '# A 6 × 5 rectangle has a 2 × 2 corner cut away. What area is left? = 26 :: 30 − 4 = 26.', '? If you cut an L-shape a different way, the total area… | *Stays the same | Gets bigger | Gets smaller :: Same floor, same area. ;; Does cutting add or remove floor?', '# A room is an 8 m by 3 m rectangle joined to a 4 m by 2 m rectangle. How many square metres of carpet? = 32 :: 24 + 8 = 32.', '@ Explain two ways to find the area of an L-shaped garden. | Cut into two rectangles and add | Big rectangle minus missing corner | Both give the same answer']
@@ -62,7 +76,7 @@ p:
   hook: You have 20 m of fence for a rabbit pen. Which rectangle gives the rabbit the most room?
   idea: '**Perimeter** is the distance around; **area** is the space inside. Shapes with the same perimeter can have very different areas. With 20 m: 1×9 = 9, 3×7 = 21, 5×5 = 25. The square wins.'
   cpa: [Use a 20-unit string loop on grid paper and try different rectangles., 'Make a table: length, width, perimeter, area.', 'For a fixed perimeter, the closer to a square, the bigger the area.']
-  k: ["Same fence, different gardens. Which is biggest?", "do: Make a loop of string 20 squares long. Lay it on grid paper as different rectangles.", "ask: Try 1 × 9, 3 × 7 and 5 × 5. Count the squares inside each.", "ask: All have the same fence. Which one holds the most squares?", "Perimeter is the distance around. Area is the space inside. They aren't the same!"]
+  k: ['Same fence, different gardens. Which is biggest?', 'do: Make a loop of string 20 squares long. Lay it on grid paper as different rectangles.', 'ask: Try 1 × 9, 3 × 7 and 5 × 5. Count the squares inside each.', 'ask: All have the same fence. Which one holds the most squares?', Perimeter is the distance around. Area is the space inside. They aren't the same!]
   tip: The table is the key. Let him find the 'squarer is bigger' rule from his own data.
   q: ['# A rectangle is 3 by 7. Perimeter? = 20 :: 3 + 7 + 3 + 7.', '? Perimeter 16. Which has the biggest area? | 1 × 7 | 2 × 6 | 3 × 5 | *4 × 4 :: 16 square units, the biggest.', '? Two rectangles have area 12. Which has the longer perimeter? | 3 × 4 | *1 × 12 | They''re the same | 2 × 6 :: 1 × 12 has perimeter 26; 3 × 4 has 14.']
   r: ['# Perimeter of a 6 × 2 rectangle? = 16 :: 6 + 2 + 6 + 2.']
@@ -77,7 +91,7 @@ p:
   hook: A fence goes all the way around a garden, but one side's measurement got smudged. Can you still find how long it is?
   idea: '**Perimeter** is the distance **all the way around** a shape: add every side. If you know the perimeter but **one side is missing**, add the sides you know and **subtract** from the perimeter. In a **rectangle**, opposite sides are equal, so `perimeter = 2 × (length + width)`. For an **L-shape**, the missing sides can be found from opposite sides: the total going right must equal the total going left, and the total up must equal the total down.'
   cpa: [Make a rectangle from string; measure and add all four sides., 'Draw a shape with one unknown side marked ?, and write the equation.', Missing side = perimeter − sum of known sides.]
-  k: ["A side's measurement got smudged! Can we still find it?", "do: Draw a rectangle 7 cm by 3 cm. Add all four sides.", "ask: The perimeter is 20 cm. Do rectangles have matching opposite sides?", "do: Now a triangle has a perimeter of 24 cm, with sides of 8 cm and 9 cm. Find the third side.", "ask: Did you add or subtract? Why?", "Ask yourself: are we walking around it (perimeter) or covering it (area)?"]
+  k: ['A side''s measurement got smudged! Can we still find it?', 'do: Draw a rectangle 7 cm by 3 cm. Add all four sides.', 'ask: The perimeter is 20 cm. Do rectangles have matching opposite sides?', 'do: Now a triangle has a perimeter of 24 cm, with sides of 8 cm and 9 cm. Find the third side.', 'ask: Did you add or subtract? Why?', 'Ask yourself: are we walking around it (perimeter) or covering it (area)?']
   tip: Kids often mix area and perimeter. Ask 'Are we covering it (area) or walking around it (perimeter)?' CCSS 3.MD.D.8.
   pre: [same-perimeter-different-area]
   q: ['# A rectangle is 7 cm long and 3 cm wide. What is its perimeter in cm? = 20 :: 7 + 3 + 7 + 3 = 20.', '# A triangle has a perimeter of 24 cm. Two sides are 8 cm and 9 cm. How long is the third side in cm? = 7 :: 24 − 17 = 7.', '# A square has a perimeter of 36 m. How long is each side in m? = 9 :: 36 ÷ 4.', '? A rectangle has a perimeter of 18 cm and a length of 6 cm. What is its width? | *3 cm | 12 cm | 6 cm :: 6 + 6 = 12; 18 − 12 = 6 for both widths; 6 ÷ 2 = 3. ;; Two lengths and two widths.', '@ Explain the difference between area and perimeter with an example. | Perimeter is distance around | Area is space covered | Gives correct units for each']
@@ -89,11 +103,43 @@ p:
   hook: A paperclip weighs about 1 gram. A big bottle of water is about 1 kilogram. How heavy is a watermelon?
   idea: '**Mass** is measured in grams (g) and kilograms (kg): 1 kg = 1,000 g. **Liquid volume** is milliliters (mL) and liters (L): 1 L = 1,000 mL. Benchmarks help you estimate.'
   cpa: [Weigh fruit on a kitchen scale; fill a 1-liter jug with cups., 'Draw a benchmark chart: paperclip, apple, bag of flour.', '2 kg = 2,000 g; 3 L = 3,000 mL.']
-  k: ["Let's measure how heavy things are and how much they hold!", "do: Use a kitchen scale. Weigh an apple, then a bag of flour.", "ask: Which one is in grams? Which is closer to a kilogram?", "1 kilogram is 1,000 grams. 1 litre is 1,000 millilitres.", "do: Fill a 1-litre jug using a cup. How many cups did it take?"]
+  k: [Let's measure how heavy things are and how much they hold!, 'do: Use a kitchen scale. Weigh an apple, then a bag of flour.', 'ask: Which one is in grams? Which is closer to a kilogram?', '1 kilogram is 1,000 grams. 1 litre is 1,000 millilitres.', 'do: Fill a 1-litre jug using a cup. How many cups did it take?']
   tip: Cooking together is the best measurement lesson. Let him read the scale.
   q: ['? About how heavy is an apple? | 2 g | *200 g | 2 kg | 20 kg :: About 150–250 grams.', '# 4 L = ? mL = 4000 :: 1 L = 1,000 mL.', '# A bag of 3 kg of rice and a 500 g bag of beans. Total grams? = 3500 :: 3,000 + 500.']
   r: ['? Best unit for a bathtub of water? | mL | *L | g | kg :: Liters measure larger volumes.']
   id: grams-kilograms-liters
+- t: Metres, Centimetres & Kilometres
+  id: metric-length-conversion
+  d: 3
+  m: 13
+  tags: [measurement, length, metric, conversion]
+  int: [sports, travel, nature]
+  hook: Usain Bolt ran 100 metres in under 10 seconds. A marathon is 42 kilometres. How many 100-metre races fit in a marathon?
+  idea: 'Metric length units are built on tens, like place value. **1 metre (m) = 100 centimetres (cm)** and **1 kilometre (km) = 1,000 m**. To change a bigger unit into a smaller one, **multiply**: 3 m = 300 cm. To change a smaller unit into a bigger one, **divide** or group: 450 cm = 4 m 50 cm. Choose sensible units: a pencil in cm, a room in m, a city trip in km. Measure from 0 and record the unit every time.'
+  cpa:
+  - Measure the length of a room with a metre stick and a tape in both m and cm.
+  - {Draw a conversion ladder: km ×1}
+  - 000 → m ×100 → cm.
+  - 1 km = 1,000 m; 1 m = 100 cm.
+  k: ['Let''s measure like scientists, with units that work like place value!', 'do: Hold a metre stick. Count how many centimetres are on it.', 'ask: If 1 metre is 100 cm, how many cm is 3 metres?', 'do: Measure the length of your room. Write it two ways, like 4 m 25 cm and 425 cm.', 'ask: Would you measure a trip to Grandma''s house in cm, m or km? Why?', 'ask: A marathon is 42 km. How many metres is that?']
+  tip: Pace a 100 m stretch outside so he has a body sense of 100 metres; 10 of those make a kilometre.
+  pre: [grams-kilograms-liters, 'math:choosing-units']
+  q: ['# How many centimetres are in 4 m? = 400 cm :: 4 × 100.', '# 3 km = ? m = 3000 m :: 3 × 1,000.', '? 450 cm is the same as | 45 m | *4 m 50 cm | 4 km 50 m | 450 m :: 400 cm = 4 m, plus 50 cm.', '? Which unit is best for the distance between two cities? | cm | m | *km | g :: Long distances use km.', '# A race is 1 km. You''ve run 650 m. How many metres are left? = 350 m :: 1,000 − 650.', '@ Explain how metric units are like place value. | Units go up by 10, 100 or 1,000 | Multiply to convert to smaller | Example']
+  r: ['# 2 m 35 cm = ? cm = 235 cm :: 200 + 35.']
+- t: Money, Change & Budgets
+  id: money-change-budgets
+  d: 3
+  m: 13
+  tags: [money, decimals, addition, subtraction, budget]
+  int: [money, shopping]
+  hook: You have a $20 bill and want a book for $12.75 and a bookmark for $2.50. Can you afford both, and how much change will you get?
+  idea: 'Money is written with a **decimal point** between dollars and cents: $12.75 means 12 dollars and 75 cents, and 100 cents = 1 dollar. To add or subtract money, **line up the decimal points** and work like whole numbers, regrouping 100 cents into a dollar. **Change** is what you get back: $20.00 − $15.25 = **$4.75**. A smart shopper **counts up** from the cost to the money paid: $15.25 → $16 (75¢) → $20 ($4), so $4.75. A **budget** is a plan for spending that doesn''t go over what you have.'
+  cpa: [Run a pretend shop with price tags; pay with play money and count up to give change., 'Write prices in columns with the decimal points lined up, then add and subtract.', Change = money paid − total cost.]
+  k: [Let's be shopkeepers! Shopkeepers need to be quick with change., 'do: Set up a shop with three things. Give each a price tag, like $12.75 and $2.50.', 'ask: Can you buy both with $20? Add the prices to find out.', 'do: Count up to find the change: from the total to the next dollar, then up to $20.', 'ask: Why do we line up the decimal points when we add money?', 'do: Plan a budget: spend no more than $10 on three things for a picnic.']
+  tip: Use real coins and notes. Counting up is how cashiers make change, and it builds mental math.
+  pre: ['math:dollars-cents-making-exact', column-subtraction-10000]
+  q: ['# $12.75 + $2.50 = $? = 15.25 $ :: 12 + 2 = 14 dollars, 75 + 50 = 125 cents = 1.25.', '# You pay $20.00 for something that costs $15.25. How much change? = 4.75 $ :: Count up: 75¢ + $4.', '? Which is the same as $3.05? | 3 dollars 50 cents | *3 dollars 5 cents | 30 dollars 5 cents | 305 dollars :: The 0 holds the tens-of-cents place. ;; How many cents are after the decimal point?', '? You have $10. Which set can you afford? | $6.50 + $4.00 | *$5.25 + $4.50 | $7.99 + $2.50 | $3.60 + $6.60 :: $9.75 is under $10.', '@ Explain how a cashier counts up to give change from $20 for a $13.40 item. | Counts up to the next dollar | Then to $20 | Total $6.60']
+  r: ['# $5.00 − $1.35 = $? = 3.65 $ :: Count up: 65¢ + $3.']
 - t: Measurement Word Problems
   id: measurement-word-problems
   d: 3
@@ -103,7 +149,7 @@ p:
   hook: A recipe needs 3 bags of flour that weigh 2 kg each, and you have 5 kg. Do you have enough?
   idea: 'Measurement problems use the same thinking as other word problems, but the numbers have **units** (g, kg, mL, L, cm, m). Steps: (1) **Read** and underline the units. (2) **Draw** a bar model or a scale. (3) Choose **add, subtract, multiply or divide**. (4) **Answer with units** and check it makes sense. Keep units the same before you calculate: don''t add kilograms to grams without converting (`1 kg = 1,000 g`, `1 L = 1,000 mL`).'
   cpa: ['Weigh and pour real things: three apples on a kitchen scale, three cups of water in a jug.', Draw a bar model with units labelled on each part., Answer = number + unit.]
-  k: ["Measurement problems are word problems with units!", "ask: 3 bags of flour weigh 2 kg each. Which operation do you need?", "do: Draw a bar model for the problem. Label each part with kg.", "ask: A pumpkin is 4 kg and a melon is 900 g. What must you do before you add them?", "Change to the same unit first! 4 kg = 4,000 g.", "Always give your answer with a unit, and check it makes sense."]
+  k: [Measurement problems are word problems with units!, 'ask: 3 bags of flour weigh 2 kg each. Which operation do you need?', 'do: Draw a bar model for the problem. Label each part with kg.', 'ask: A pumpkin is 4 kg and a melon is 900 g. What must you do before you add them?', 'Change to the same unit first! 4 kg = 4,000 g.', 'Always give your answer with a unit, and check it makes sense.']
   tip: A kitchen scale and measuring jug make this real. CCSS 3.MD.A.2 asks for all four operations with mass and volume.
   pre: [grams-kilograms-liters, equal-groups-word-problems]
   q: ['# 3 bags of flour weigh 2 kg each. How many kg altogether? = 6 kg :: 3 × 2 = 6 kg.', '# A jug holds 8 L. You pour out 3 L. How many litres are left? = 5 L :: 8 − 3.', '# 20 L of juice is poured equally into 4 bottles. How many litres in each? = 5 L :: 20 ÷ 4.', '? A pumpkin weighs 4 kg and a melon weighs 900 g. Before adding, you should… | *Change them to the same unit | Just add 4 + 900 | Ignore the units :: 4 kg = 4,000 g. ;; Are kilograms and grams the same size?', '# A dog weighs 12 kg. A cat weighs 4 kg. How much heavier is the dog in kg? = 8 kg :: 12 − 4.', '@ Make up a word problem using litres or kilograms and solve it. | Uses a unit | Correct operation | Answer includes the unit']

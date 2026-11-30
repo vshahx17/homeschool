@@ -185,6 +185,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 - **CCSS**: 3.NBT.A.2 Add and subtract within 1,000
 - **CCSS**: 4.NBT.B.5 Multiply up to four digits by one digit
+- **CCSS**: 4.NBT.B.6 (enriched) Divide by one digit using place value
 - **Singapore Dimensions (approach)**: Regrouping with place-value discs
 - **Cambridge Primary Mathematics**: Stage 4 Calculation
 - **Singapore Dimensions**: 3A Addition and subtraction
@@ -203,15 +204,18 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: 3.MD.A.2 Mass and liquid volume
 - **CCSS**: 3.MD.C.7 Area by multiplying
 - **CCSS**: 3.MD.D.8 Perimeter
+- **CCSS**: 2.MD.C.8 / 4.MD.A.2 Money and measurement word problems
 - **Cambridge Primary Mathematics**: Stage 4 Measure — area, perimeter and time
-- **Singapore Dimensions**: 3B Area and perimeter
+- **Singapore Dimensions**: 3A Length, mass and volume; 3B Money, time, area and perimeter
 
 ### Grade 3 · Data & Shapes (`math-19-data-shapes`)
 
 - **CCSS**: 3.MD.B.3 Scaled picture and bar graphs
 - **CCSS**: 3.G.A.1 Quadrilateral categories
+- **CCSS**: 3.G.A.2 Partition shapes into equal areas
+- **CCSS**: 3.MD.B.4 Measure to halves and quarters of an inch
 - **Cambridge Primary**: Stage 4 Statistics
-- **Singapore Dimensions**: 3B Graphs and geometry
+- **Singapore Dimensions**: 3B Graphs, angles, perpendicular and parallel lines
 - **IB PYP**: Mathematics — data handling
 
 ### Grade 3 · Problem-Solving Strategies (`math-20-problem-solving`)

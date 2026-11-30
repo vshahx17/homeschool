@@ -11,11 +11,25 @@ p:
   hook: Ava had $50. She bought 3 books at $8 each. How much is left? Two steps hide in one story.
   idea: 'Draw a **bar model**: one long bar for $50, three small bars for the books, and a mystery bar for what''s left. Step 1: `3 × 8 = 24`. Step 2: `50 − 24 = 26`.'
   cpa: [Act it out with play money., Draw the bar model and label every part., 50 − 3 × 8 = 26.]
-  k: ["Some problems have two steps. A bar model shows both!", "ask: You have $50 and buy 3 books for $8 each. What do you need to find first?", "do: Draw a bar for $50. Draw 3 small bars for the books, and a mystery bar for what's left.", "ask: Step 1: how much did the books cost? Step 2: how much is left?", "Estimate to check: about $25 for books, so about $25 left. Does your answer match?"]
+  k: [Some problems have two steps. A bar model shows both!, 'ask: You have $50 and buy 3 books for $8 each. What do you need to find first?', 'do: Draw a bar for $50. Draw 3 small bars for the books, and a mystery bar for what''s left.', 'ask: Step 1: how much did the books cost? Step 2: how much is left?', 'Estimate to check: about $25 for books, so about $25 left. Does your answer match?']
   tip: Insist on the drawing even when he can do it in his head. Harder problems will need it.
   q: ['# 4 packs of 6 juice boxes. 9 were drunk. How many left? = 15 :: 24 − 9.', '# Leo has 3 times as many marbles as Mia. Together they have 48. How many does Mia have? = 12 :: 4 equal units = 48, 1 unit = 12.', '? Which bar model fits ''Sam has 5 more than Kai, together 25''? | *Two bars, Sam''s longer by 5 | One bar of 25 | Two equal bars | Five bars :: Comparison model: remove the 5 and share 20.']
   r: ['# Tickets cost $7. A family buys 4 and pays with $50. Change? = 22 :: 50 − 28.']
   id: two-step-problems-bar
+- t: Guess, Check & Improve
+  id: guess-check-improve
+  d: 4
+  m: 13
+  tags: [problem_solving, reasoning, tables, strategy]
+  int: [puzzles, animals]
+  hook: A farmer counts 10 heads and 28 legs in a pen of chickens and goats. How many of each? Wild guessing takes ages. Smart guessing takes three tries.
+  idea: '**Guess, check and improve** is a real strategy, not random guessing. Make a sensible first guess, **check** it against every clue, then use what went wrong to make a **better** guess. Keep a **table** so you can see the pattern: with 5 chickens and 5 goats there are 30 legs, too many, so swap a goat for a chicken (2 fewer legs each time). 6 chickens and 4 goats give 28 legs. ✓ Each change teaches you something.'
+  cpa: [Use 10 counters for heads; give each 2 or 4 'legs' with toothpicks and adjust until there are 28., 'Make a table with columns: chickens, goats, legs, too many or too few?', Change one thing at a time and watch the total move.]
+  k: [Smart guessing is a real strategy. Each guess makes the next one better!, 'ask: 10 heads, 28 legs, chickens and goats. What''s a good first guess?', 'do: Make a table: chickens, goats, total legs. Check your first guess.', 'ask: Too many legs or too few? Which animal should you swap to fix it?', 'do: Swap one animal at a time and fill in the table until you get 28.', 'ask: How many legs changed each time you swapped one goat for one chicken? Could you have jumped straight to the answer?']
+  tip: Push for the table. The jump from guessing to noticing '2 legs per swap' is early algebra.
+  pre: [two-step-problems-bar]
+  q: ['# 10 heads and 28 legs, chickens and goats. How many goats? = 4 :: 6 chickens (12 legs) + 4 goats (16 legs).', '# Two numbers add to 20 and one is 6 more than the other. What is the smaller number? = 7 :: 7 + 13 = 20.', '? You guessed 5 chickens and 5 goats and got 30 legs, but you need 26. You should | *swap goats for chickens | swap chickens for goats | add more animals | start over randomly :: Fewer legs means fewer goats.', '# Pens cost $3 and notebooks cost $5. You spent $21 on 5 items. How many notebooks? = 3 :: 2 pens ($6) + 3 notebooks ($15).', '@ Explain why guess, check and improve is smarter than random guessing. | Uses each check to improve | Keeps a table | Notices a pattern']
+  r: ['# Two numbers add to 15 and differ by 3. What is the bigger number? = 9 :: 9 + 6 = 15, 9 − 6 = 3.']
 - t: Patterns & Function Machines
   d: 3
   tags: [patterns, functions, algebraic_thinking]
@@ -23,7 +37,7 @@ p:
   hook: A robot takes in 3 and spits out 10. It takes in 5 and spits out 16. What is the robot doing?
   idea: 'A **function machine** follows a rule. Make a table of inputs and outputs and test guesses. Here: × 3 + 1. Patterns that grow by the same amount each time are **linear**.'
   cpa: [Play 'guess my rule' with a cardboard box machine., Make an In/Out table and look at the differences., 'Rule: out = 3 × in + 1.']
-  k: ["A function machine has a secret rule. Can you crack it?", "do: Your grown-up is the machine. Give it a number, and it gives one back using a secret rule.", "ask: Write the ins and outs in a table. What pattern do you see?", "do: Test your guess with a new number before you say the rule.", "ask: Now you be the machine. Can your grown-up crack your rule?"]
+  k: ['A function machine has a secret rule. Can you crack it?', 'do: Your grown-up is the machine. Give it a number, and it gives one back using a secret rule.', 'ask: Write the ins and outs in a table. What pattern do you see?', 'do: Test your guess with a new number before you say the rule.', 'ask: Now you be the machine. Can your grown-up crack your rule?']
   tip: Take turns being the machine. Making up rules is as valuable as guessing them.
   q: ['# In 2 → out 7, in 4 → out 13, in 6 → out 19. In 10 → out ? = 31 :: Rule: × 3 + 1.', '# 5, 9, 13, 17, ... What is the 10th number? = 41 :: Start at 5 and add 4 nine times.', '? A pattern: 2, 6, 18, 54. The rule is | + 4 | *× 3 | + 12 | × 2 + 2 :: Each term is 3 times the last.']
   r: ['# In 1 → 5, in 2 → 7, in 3 → 9. In 8 → ? = 19 :: × 2 + 3.']
@@ -35,7 +49,7 @@ p:
   hook: I'm thinking of a number. I doubled it, added 6, and got 20. What was my number? Rewind the tape!
   idea: 'When you know the end, **undo** each step in reverse order: 20 − 6 = 14, then 14 ÷ 2 = **7**. Every operation has an inverse.'
   cpa: ['Act out steps with counters forward, then rewind.', 'Draw arrows with operations, then reverse each arrow.', x × 2 + 6 = 20 → x = (20 − 6) ÷ 2 = 7.]
-  k: ["When you know the ending, you can rewind to the start!", "\"I think of a number, double it, then add 6. I get 20.\" What was my number?", "ask: What's the last thing that happened? How do you undo adding 6?", "do: Go backwards: 20 − 6 = 14. Now undo doubling.", "ask: What's the opposite of doubling? So what was the start number?", "Every operation has an undo button, called its inverse!"]
+  k: ['When you know the ending, you can rewind to the start!', '"I think of a number, double it, then add 6. I get 20." What was my number?', 'ask: What''s the last thing that happened? How do you undo adding 6?', 'do: Go backwards: 20 − 6 = 14. Now undo doubling.', 'ask: What''s the opposite of doubling? So what was the start number?', 'Every operation has an undo button, called its inverse!']
   tip: Arrows that reverse are the whole trick. Have him draw them.
   q: ['# I multiply by 4, subtract 3, and get 25. My number? = 7 :: 25 + 3 = 28, 28 ÷ 4 = 7.', '# After spending $12 and then half of what was left, Zoe has $9. How much did she start with? = 30 :: 9 × 2 = 18, 18 + 12 = 30.', '@ Why do you undo the last step first? | Steps happened in order | Reverse order to rewind | Like taking off socks after shoes']
   r: ['# I add 5, then triple, and get 30. Number? = 5 :: 30 ÷ 3 = 10, 10 − 5 = 5.']
@@ -47,11 +61,25 @@ p:
   int: [puzzles, mystery]
   hook: Three friends, three pets, three clues. Who owns the parrot? A grid will crack the case.
   idea: A **logic grid** marks ✗ for impossible and ✓ for certain. Each ✓ wipes out the rest of its row and column. Keep going until every person has exactly one match.
-  k: ["Logic grids help you solve tricky who-has-what puzzles!", "do: Draw a 3 × 3 grid with three names down the side and three pets across the top.", "Clue: \"Ava doesn't have the cat.\" Put an X where Ava meets cat.", "ask: When you put a tick in a box, what can you do with the rest of that row and column?", "do: Keep using the clues until each person has exactly one pet."]
+  k: [Logic grids help you solve tricky who-has-what puzzles!, 'do: Draw a 3 × 3 grid with three names down the side and three pets across the top.', 'Clue: "Ava doesn''t have the cat." Put an X where Ava meets cat.', 'ask: When you put a tick in a box, what can you do with the rest of that row and column?', 'do: Keep using the clues until each person has exactly one pet.']
   tip: Print a small 3×3 grid. Talk through each ✗ out loud.
   q: ['? Ana, Ben, Cy own a cat, a dog, a fish. Ana is allergic to fur. Ben''s pet barks. Who has the cat? | Ana | Ben | *Cy | Can''t tell :: Ana has the fish, Ben the dog, so Cy the cat.', '? Red, blue, green houses. Pat isn''t in red. Jo is in green. Where is Pat? | Red | *Blue | Green | Can''t tell :: Jo has green, Pat isn''t red.', '@ How does one ✓ help you fill in other boxes? | Rest of row is ✗ | Rest of column is ✗ | One match each']
   r: ['? A is taller than B, B taller than C. Who is shortest? | A | B | *C | Can''t tell :: A > B > C.']
   id: logic-grids
+- t: Draw It to Solve It
+  id: draw-diagram-solve
+  d: 4
+  m: 13
+  tags: [problem_solving, diagrams, reasoning, patterns]
+  int: [puzzles, building, sports]
+  hook: A snail climbs 3 metres up a 10-metre well every day but slides down 2 metres every night. On which day does it reach the top? Most people get this wrong without a picture!
+  idea: 'Some problems are tricky in words but simple in a **picture**. Draw a **diagram**, a **number line** or a **model** to see what''s really happening. The snail gains 1 metre each full day, but on the day it climbs from 7 m to 10 m it reaches the top **before** sliding back, so it gets out on **day 8**, not day 10. Fence-post problems work the same way: 5 posts make only **4** gaps. Drawing slows you down just enough to catch the trap.'
+  cpa: [Use a ruler as the well and a paper clip as the snail; move it up 3 and down 2 each day., Draw the well as a number line from 0 to 10 and mark each day and night., Gaps between posts = posts − 1 (in a straight line).]
+  k: [Some problems have traps. A drawing helps you spot them!, 'ask: The snail climbs 3 m each day and slides 2 m each night. How far does it get each full day? So how many days for 10 m?', 'do: Draw the well as a number line from 0 to 10. Mark where the snail is each morning and each night.', 'ask: What happens on the day it starts at 7 m? Does it slide back down?', 'do: Try a fence problem: a 20 m fence has posts every 5 m, including both ends. Draw it and count the posts.', 'ask: Why did the drawing help more than just doing the maths in your head?']
+  tip: These are classic gifted-programme problems. Let him get it wrong first, then draw. The 'aha' is the point.
+  pre: [guess-check-improve, patterns-function-machines, work-backwards]
+  q: ['# A snail climbs 3 m each day and slides 2 m each night in a 10 m well. On which day does it get out? = 8 :: It reaches 10 m during day 8.', '# A straight fence 20 m long has posts every 5 m, including both ends. How many posts? = 5 :: 0, 5, 10, 15, 20.', '# A log is cut into 4 pieces. How many cuts? = 3 :: Cuts = pieces − 1.', '? In a line of children, Maya is 4th from the front and 6th from the back. How many children are in line? | 10 | *9 | 11 | 8 :: Draw it: 3 in front, Maya, 5 behind. ;; Is Maya counted twice?', '@ Explain how drawing a picture helped you solve a tricky problem. | Names the problem | Describes the drawing | Spots the trap']
+  r: ['# A ribbon is cut into 6 pieces. How many cuts? = 5 :: Pieces − 1.']
 o:
 - t: The Treasure Map Code
   set: Write a 4-step treasure clue on a card — 'Start at the gate. Double your steps, then walk 6 more, then halve it. You end at 15 steps.'
