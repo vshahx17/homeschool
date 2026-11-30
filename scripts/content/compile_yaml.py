@@ -22,7 +22,7 @@ Pearl keys: t title, d difficulty, m minutes, x stretch, tags, int, hook, idea,
   cpa [concrete, pictorial, abstract], tip, q check items, r review items, ext.
 OSCE keys: t, set, ask, mat, tw, r [what a 2 looks like for concept, transfer, articulation], ext.
   An r entry may be a {prompt, "0", "1", "2"} map to override the question and the generic 0 and 1 levels.
-Overrides (rarely needed): pearl xp, narr (narration), pre [pearl ids], type (check type),
+Overrides (rarely needed): pearl xp, narr (narration), pre [pearl ids; another subject as "math:arrays-scaling"], type (check type),
   depth: outline; OSCE m, xp; chapter sum. An item may be a full JSON object instead of shorthand.
 """
 import json, re, sys, unicodedata
@@ -153,8 +153,8 @@ def resolve_prereqs(chapters, subject, grade):
         for p in c["pearls"]:
             fixed = []
             for pre in p["prerequisites"]:
-                # Another subject's Pearl is named by its full slug (checked by the validator).
-                slug = pre if (pre in known or re.match(r"^[a-z]+-\d+-\d+-", pre)) else tails.get(pre)
+                # Another subject's Pearl is named "subject:id" and resolved after every file compiles.
+                slug = pre if (":" in pre or pre in known or re.match(r"^[a-z]+-\d+-\d+-", pre)) else tails.get(pre)
                 if not slug:
                     sys.exit(f"{p['slug']}: unknown prerequisite {pre!r}")
                 fixed.append(slug)
@@ -257,6 +257,31 @@ def main():
         grade = gdir.name[6:]
         for f in sorted([*gdir.glob("*.yaml"), *(d for d in gdir.iterdir() if d.is_dir())]):
             compile_file(f, grade)
+    link_cross_subject()
+
+
+def link_cross_subject():
+    """Resolve "math:arrays-scaling" style prerequisites now that every subject is compiled."""
+    files = sorted(CUR.glob("grade-*/*.json"))
+    docs = {f: json.loads(f.read_text()) for f in files}
+    tails = {}
+    for d in docs.values():
+        for c in d["chapters"]:
+            for p in c["pearls"]:
+                tails.setdefault((d["subject"], re.sub(r"^[a-z]+-\d+-\d+-", "", p["slug"])), p["slug"])
+    for f, d in docs.items():
+        changed = False
+        for c in d["chapters"]:
+            for p in c["pearls"]:
+                for i, pre in enumerate(p["prerequisites"]):
+                    if ":" in pre:
+                        subj, pid = pre.split(":", 1)
+                        if (subj, pid) not in tails:
+                            sys.exit(f"{p['slug']}: unknown prerequisite {pre!r}")
+                        p["prerequisites"][i] = tails[(subj, pid)]
+                        changed = True
+        if changed:
+            f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
 
 
 if __name__ == "__main__":

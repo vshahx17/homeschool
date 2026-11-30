@@ -5,7 +5,7 @@
   "approach": "Year 3 of the path (advanced Grade 4–5 scope). Multi-digit multiplication and division understood through place value, number theory (factors, primes, divisibility), fractions and decimals as one number system, angle geometry, and early algebra and counting. Benchmarked to Common Core 4 with Grade 5 extensions, Singapore Dimensions 4, Cambridge Primary Stage 5 and gifted programs (Beast Academy 4, MathCounts-style problem solving).",
   "chapters": [
     {
-      "slug": "math-17-multi-digit-multiplication",
+      "slug": "math-18-multi-digit-multiplication",
       "title": "Multiplying Big Numbers",
       "summary": "Two-Digit by Two-Digit Area Models. The Standard Algorithm, Explained. Estimate and Check Products. Mental Multiplication Tricks.",
       "big_idea": "Every multi-digit product is a sum of place-value pieces. The area model and the standard algorithm are the same idea written two ways.",
@@ -34,7 +34,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-17-1-two-digit-by-two",
+          "slug": "math-18-1-two-digit-by-two",
           "title": "Two-Digit by Two-Digit Area Models",
           "difficulty": 3,
           "is_core": true,
@@ -102,7 +102,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-2-standard-algorithm-explained",
+          "slug": "math-18-2-standard-algorithm-explained",
           "title": "The Standard Algorithm, Explained",
           "difficulty": 4,
           "is_core": true,
@@ -115,7 +115,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-17-1-two-digit-by-two"
+            "math-18-1-two-digit-by-two"
           ],
           "spark": {
             "hook": "The algorithm squeezes four boxes into two lines. Can you see the boxes hiding inside?",
@@ -167,7 +167,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-3-estimate-check-products",
+          "slug": "math-18-3-estimate-check-products",
           "title": "Estimate and Check Products",
           "difficulty": 3,
           "is_core": true,
@@ -182,7 +182,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-17-2-standard-algorithm-explained"
+            "math-18-2-standard-algorithm-explained"
           ],
           "spark": {
             "hook": "A calculator says 49 × 51 = 24,990. Your brain should shout 'impossible!' within two seconds. Why?",
@@ -249,7 +249,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-17-4-mental-multiplication-tricks",
+          "slug": "math-18-4-mental-multiplication-tricks",
           "title": "Mental Multiplication Tricks",
           "difficulty": 4,
           "is_core": false,
@@ -264,7 +264,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-17-3-estimate-check-products"
+            "math-18-3-estimate-check-products"
           ],
           "spark": {
             "hook": "Some people multiply 25 × 48 in their heads instantly. Their secret: 25 × 4 = 100.",
@@ -312,7 +312,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-17-osce-stadium-seating-consultant",
+          "slug": "math-18-osce-stadium-seating-consultant",
           "title": "The Stadium Seating Consultant",
           "minutes": 10,
           "xp": 25,
@@ -363,7 +363,7 @@
       ]
     },
     {
-      "slug": "math-18-number-theory",
+      "slug": "math-19-number-theory",
       "title": "Factors, Multiples & Primes",
       "summary": "Factor Pairs & Rectangles. Primes, Composites & the Sieve. Prime Factorization Trees. Common Multiples & Cycles.",
       "big_idea": "Every whole number is built from primes in exactly one way. Factors and multiples reveal how numbers fit together.",
@@ -392,7 +392,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-18-1-factor-pairs-rectangles",
+          "slug": "math-19-1-factor-pairs-rectangles",
           "title": "Factor Pairs & Rectangles",
           "difficulty": 3,
           "is_core": true,
@@ -463,7 +463,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-18-2-primes-composites-sieve",
+          "slug": "math-19-2-primes-composites-sieve",
           "title": "Primes, Composites & the Sieve",
           "difficulty": 3,
           "is_core": true,
@@ -479,7 +479,7 @@
             "codes"
           ],
           "prerequisites": [
-            "math-18-1-factor-pairs-rectangles"
+            "math-19-1-factor-pairs-rectangles"
           ],
           "spark": {
             "hook": "Some numbers can't be broken into smaller factors at all. They're the atoms of arithmetic.",
@@ -554,7 +554,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-18-3-prime-factorization-trees",
+          "slug": "math-19-3-prime-factorization-trees",
           "title": "Prime Factorization Trees",
           "difficulty": 4,
           "is_core": true,
@@ -566,7 +566,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-18-2-primes-composites-sieve"
+            "math-19-2-primes-composites-sieve"
           ],
           "spark": {
             "hook": "Every number has a unique 'prime fingerprint'. 60 is always 2 × 2 × 3 × 5, no matter how you start.",
@@ -635,7 +635,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-18-4-common-multiples-cycles",
+          "slug": "math-19-4-common-multiples-cycles",
           "title": "Common Multiples & Cycles",
           "difficulty": 4,
           "is_core": false,
@@ -652,7 +652,7 @@
             "music"
           ],
           "prerequisites": [
-            "math-18-3-prime-factorization-trees"
+            "math-19-3-prime-factorization-trees"
           ],
           "spark": {
             "hook": "One lighthouse flashes every 6 seconds, another every 8. They just flashed together. When will they next flash together?",
@@ -700,7 +700,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-18-osce-gear-train-engineer",
+          "slug": "math-19-osce-gear-train-engineer",
           "title": "The Gear Train Engineer",
           "minutes": 10,
           "xp": 25,
@@ -750,7 +750,7 @@
       ]
     },
     {
-      "slug": "math-19-long-division",
+      "slug": "math-20-long-division",
       "title": "Division with Big Numbers",
       "summary": "Partial Quotients. The Long Division Algorithm. Remainders in Real Problems.",
       "big_idea": "Division asks how many groups fit. Partial quotients take away big friendly chunks; the long-division algorithm is the same process, tidied up.",
@@ -779,7 +779,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-19-1-partial-quotients",
+          "slug": "math-20-1-partial-quotients",
           "title": "Partial Quotients",
           "difficulty": 3,
           "is_core": true,
@@ -847,7 +847,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-19-2-long-division-algorithm",
+          "slug": "math-20-2-long-division-algorithm",
           "title": "The Long Division Algorithm",
           "difficulty": 4,
           "is_core": true,
@@ -860,7 +860,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-19-1-partial-quotients"
+            "math-20-1-partial-quotients"
           ],
           "spark": {
             "hook": "\"Divide, multiply, subtract, bring down.\" Here's why those four steps actually work.",
@@ -912,7 +912,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-19-3-remainders-real-problems",
+          "slug": "math-20-3-remainders-real-problems",
           "title": "Remainders in Real Problems",
           "difficulty": 4,
           "is_core": true,
@@ -928,7 +928,7 @@
             "food"
           ],
           "prerequisites": [
-            "math-19-2-long-division-algorithm"
+            "math-20-2-long-division-algorithm"
           ],
           "spark": {
             "hook": "The same calculation — 100 ÷ 8 = 12 R4 — can mean 12, 13, 12½ or \"4 left over\". The story decides.",
@@ -982,7 +982,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-19-osce-food-bank-logistics-manager",
+          "slug": "math-20-osce-food-bank-logistics-manager",
           "title": "The Food Bank Logistics Manager",
           "minutes": 10,
           "xp": 25,
@@ -1032,7 +1032,7 @@
       ]
     },
     {
-      "slug": "math-20-fraction-operations",
+      "slug": "math-21-fraction-operations",
       "title": "Fraction Operations",
       "summary": "Adding Fractions with Like Units. Mixed Numbers. Fraction × Whole Number. Unlike Denominators (Common Units).",
       "big_idea": "Fractions with the same unit add like apples. Equivalent fractions let you change units, and multiplying a fraction by a whole number is repeated addition.",
@@ -1065,7 +1065,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-20-1-adding-fractions-like-units",
+          "slug": "math-21-1-adding-fractions-like-units",
           "title": "Adding Fractions with Like Units",
           "difficulty": 3,
           "is_core": true,
@@ -1153,7 +1153,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-20-2-mixed-numbers",
+          "slug": "math-21-2-mixed-numbers",
           "title": "Mixed Numbers",
           "difficulty": 3,
           "is_core": true,
@@ -1166,7 +1166,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-20-1-adding-fractions-like-units"
+            "math-21-1-adding-fractions-like-units"
           ],
           "spark": {
             "hook": "A recipe needs 1 3/4 cups of flour, and you only have a 1/4 cup scoop. How many scoops?",
@@ -1229,7 +1229,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-20-3-fraction-whole-number",
+          "slug": "math-21-3-fraction-whole-number",
           "title": "Fraction × Whole Number",
           "difficulty": 3,
           "is_core": true,
@@ -1243,7 +1243,7 @@
             "food"
           ],
           "prerequisites": [
-            "math-20-2-mixed-numbers"
+            "math-21-2-mixed-numbers"
           ],
           "spark": {
             "hook": "Each kid drinks 2/3 of a cup of juice. Six kids. How many cups?",
@@ -1306,7 +1306,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-20-4-unlike-denominators",
+          "slug": "math-21-4-unlike-denominators",
           "title": "Unlike Denominators (Common Units)",
           "difficulty": 5,
           "is_core": false,
@@ -1318,7 +1318,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-20-3-fraction-whole-number"
+            "math-21-3-fraction-whole-number"
           ],
           "spark": {
             "hook": "1/2 + 1/3 — you can't add halves and thirds directly. But you can turn them both into sixths.",
@@ -1390,7 +1390,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-20-osce-recipe-scaler",
+          "slug": "math-21-osce-recipe-scaler",
           "title": "The Recipe Scaler",
           "minutes": 10,
           "xp": 25,
@@ -1440,7 +1440,7 @@
       ]
     },
     {
-      "slug": "math-21-decimals",
+      "slug": "math-22-decimals",
       "title": "Decimals & Money",
       "summary": "Tenths & Hundredths. Comparing & Ordering Decimals. Adding & Subtracting Decimals.",
       "big_idea": "Decimals are fractions with tenths and hundredths units, written in place-value columns to the right of the ones.",
@@ -1469,7 +1469,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-21-1-tenths-hundredths",
+          "slug": "math-22-1-tenths-hundredths",
           "title": "Tenths & Hundredths",
           "difficulty": 3,
           "is_core": true,
@@ -1557,7 +1557,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-21-2-comparing-ordering-decimals",
+          "slug": "math-22-2-comparing-ordering-decimals",
           "title": "Comparing & Ordering Decimals",
           "difficulty": 3,
           "is_core": true,
@@ -1570,7 +1570,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-21-1-tenths-hundredths"
+            "math-22-1-tenths-hundredths"
           ],
           "spark": {
             "hook": "Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.",
@@ -1639,7 +1639,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-21-3-adding-subtracting-decimals",
+          "slug": "math-22-3-adding-subtracting-decimals",
           "title": "Adding & Subtracting Decimals",
           "difficulty": 4,
           "is_core": true,
@@ -1655,7 +1655,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-21-2-comparing-ordering-decimals"
+            "math-22-2-comparing-ordering-decimals"
           ],
           "spark": {
             "hook": "Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?",
@@ -1709,7 +1709,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-21-osce-corner-store-cashier",
+          "slug": "math-22-osce-corner-store-cashier",
           "title": "The Corner Store Cashier",
           "minutes": 10,
           "xp": 25,
@@ -1759,7 +1759,7 @@
       ]
     },
     {
-      "slug": "math-22-angles",
+      "slug": "math-23-angles",
       "title": "Angles & Geometry",
       "summary": "Angles Measure Turn. Angle Arithmetic. Lines, Symmetry & Classifying Triangles.",
       "big_idea": "An angle measures turn. Angles add, lines have relationships, and shapes are classified by their angles and sides.",
@@ -1788,7 +1788,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-22-1-angles-measure-turn",
+          "slug": "math-23-1-angles-measure-turn",
           "title": "Angles Measure Turn",
           "difficulty": 3,
           "is_core": true,
@@ -1865,7 +1865,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-22-2-angle-arithmetic",
+          "slug": "math-23-2-angle-arithmetic",
           "title": "Angle Arithmetic",
           "difficulty": 4,
           "is_core": true,
@@ -1880,7 +1880,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-22-1-angles-measure-turn"
+            "math-23-1-angles-measure-turn"
           ],
           "spark": {
             "hook": "Two angles sit side by side on a straight line. One is 65°. You can find the other without a protractor.",
@@ -1931,7 +1931,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-22-3-lines-symmetry-classifying-triangles",
+          "slug": "math-23-3-lines-symmetry-classifying-triangles",
           "title": "Lines, Symmetry & Classifying Triangles",
           "difficulty": 3,
           "is_core": true,
@@ -1948,7 +1948,7 @@
             "art"
           ],
           "prerequisites": [
-            "math-22-2-angle-arithmetic"
+            "math-23-2-angle-arithmetic"
           ],
           "spark": {
             "hook": "Railway tracks never meet. A plus sign makes perfect corners. A butterfly is the same on both sides. Geometry is everywhere.",
@@ -2014,7 +2014,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-22-osce-skate-park-ramp-designer",
+          "slug": "math-23-osce-skate-park-ramp-designer",
           "title": "The Skate Park Ramp Designer",
           "minutes": 10,
           "xp": 25,
@@ -2065,7 +2065,7 @@
       ]
     },
     {
-      "slug": "math-23-measurement-data",
+      "slug": "math-24-measurement-data",
       "title": "Measurement & Data",
       "summary": "Converting Units. Area & Perimeter Formulas. Line Plots with Fractions.",
       "big_idea": "Converting units is multiplying or dividing by the conversion factor. Data with fractions can be plotted and analysed to answer real questions.",
@@ -2094,7 +2094,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-23-1-converting-units",
+          "slug": "math-24-1-converting-units",
           "title": "Converting Units",
           "difficulty": 3,
           "is_core": true,
@@ -2154,7 +2154,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-23-2-area-perimeter-formulas",
+          "slug": "math-24-2-area-perimeter-formulas",
           "title": "Area & Perimeter Formulas",
           "difficulty": 3,
           "is_core": true,
@@ -2167,7 +2167,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-23-1-converting-units"
+            "math-24-1-converting-units"
           ],
           "spark": {
             "hook": "A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.",
@@ -2213,7 +2213,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-23-3-line-plots-fractions",
+          "slug": "math-24-3-line-plots-fractions",
           "title": "Line Plots with Fractions",
           "difficulty": 4,
           "is_core": true,
@@ -2229,7 +2229,7 @@
             "science"
           ],
           "prerequisites": [
-            "math-23-2-area-perimeter-formulas"
+            "math-24-2-area-perimeter-formulas"
           ],
           "spark": {
             "hook": "You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?",
@@ -2301,7 +2301,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-23-osce-garden-bed-contractor",
+          "slug": "math-24-osce-garden-bed-contractor",
           "title": "The Garden Bed Contractor",
           "minutes": 10,
           "xp": 25,
@@ -2351,7 +2351,7 @@
       ]
     },
     {
-      "slug": "math-24-algebra-counting",
+      "slug": "math-25-algebra-counting",
       "title": "Algebraic Thinking & Counting",
       "summary": "Variables & Expressions. Solving Equations as Balances. The Counting Principle. Handshakes & Hidden Patterns.",
       "big_idea": "Letters stand for unknown numbers, equations are balances, and organised counting reveals how many possibilities exist.",
@@ -2384,7 +2384,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-24-1-variables-expressions",
+          "slug": "math-25-1-variables-expressions",
           "title": "Variables & Expressions",
           "difficulty": 3,
           "is_core": true,
@@ -2449,7 +2449,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-24-2-solving-equations-as-balances",
+          "slug": "math-25-2-solving-equations-as-balances",
           "title": "Solving Equations as Balances",
           "difficulty": 4,
           "is_core": true,
@@ -2462,7 +2462,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-24-1-variables-expressions"
+            "math-25-1-variables-expressions"
           ],
           "spark": {
             "hook": "3 mystery bags and 4 marbles balance 19 marbles. How many marbles are in each bag?",
@@ -2513,7 +2513,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-24-3-counting-principle",
+          "slug": "math-25-3-counting-principle",
           "title": "The Counting Principle",
           "difficulty": 4,
           "is_core": true,
@@ -2529,7 +2529,7 @@
             "games"
           ],
           "prerequisites": [
-            "math-24-2-solving-equations-as-balances"
+            "math-25-2-solving-equations-as-balances"
           ],
           "spark": {
             "hook": "An ice cream shop has 5 flavours, 3 cones and 4 toppings. How many different single-scoop orders are possible?",
@@ -2580,7 +2580,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-24-4-handshakes-hidden-patterns",
+          "slug": "math-25-4-handshakes-hidden-patterns",
           "title": "Handshakes & Hidden Patterns",
           "difficulty": 5,
           "is_core": false,
@@ -2595,7 +2595,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-24-3-counting-principle"
+            "math-25-3-counting-principle"
           ],
           "spark": {
             "hook": "At a party of 10 people, everyone shakes hands with everyone once. How many handshakes?",
@@ -2646,7 +2646,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "math-24-osce-pizza-shop-menu-mathematician",
+          "slug": "math-25-osce-pizza-shop-menu-mathematician",
           "title": "The Pizza Shop Menu Mathematician",
           "minutes": 10,
           "xp": 25,

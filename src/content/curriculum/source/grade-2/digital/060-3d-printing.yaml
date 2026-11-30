@@ -29,7 +29,7 @@ p:
   idea: 'Each layer must sit on something below it. Parts that stick out over nothing are overhangs. Gentle slopes (less than about 45°) print fine because each layer overlaps the one below; steep overhangs droop. Solutions: add temporary supports that you snap off afterwards, or rotate (orient) the model so it prints flat. A T laid flat on its back prints perfectly.'
   narr: Every layer needs something underneath it. If part of your design sticks out over thin air, it will droop! We can add supports, or lie the model down flat.
   tip: 'Stack Lego bricks to show it: you can step each layer out a little, but not a lot.'
-  pre: [layer-by-layer, science-2-2-gravity-friction]
+  pre: [layer-by-layer, "science:gravity-friction"]
   q: ['? Why does a steep overhang droop when printing? | *The new layer has nothing underneath to sit on | The plastic is too cold :: Gravity pulls soft plastic down.', '? Best way to print a letter T? | *Lie it flat on its back | Stand it upright with no supports :: Flat means no overhangs.', '? Supports are… | *Temporary pieces you snap off afterwards | Part of the final design :: Scaffolding for printing.', '? Which slope usually prints without supports? | *A gentle 30° slope | A flat shelf sticking straight out :: Gentle slopes overlap each layer.']
   r: ['? An ''overhang'' is… | *A part sticking out over nothing | The bottom layer :: It hangs over empty space.']
 - t: Print, Test, Improve

@@ -27,7 +27,7 @@ p:
   idea: 'A conductor lets electricity flow through it easily: most metals (copper, aluminium foil, a steel spoon) and even the graphite in a pencil. An insulator blocks it: plastic, rubber, wood, paper, glass. That''s why wires are metal inside and plastic outside. Make a tester: leave a gap in your circuit and bridge it with different objects.'
   narr: Conductors let electricity zoom through. Insulators block it. Let's build a tester and try everything in the kitchen drawer!
   tip: Draw a thick pencil line on paper and use it to bridge the gap. A dim glow is a great discovery.
-  pre: [closed-circuits, science-1-1-fair-test]
+  pre: [closed-circuits, "science:fair-test"]
   q: ['~ Conductor or insulator? | Conductor: Aluminium foil, Steel spoon, Copper tape / Insulator: Plastic ruler, Rubber band, Wooden block :: Metals conduct; plastic, rubber and wood insulate.', '? Why are wires covered in plastic? | *Plastic is an insulator that keeps electricity in the wire | To make them colourful :: Insulation keeps us safe.', '? A thick pencil line makes the LED glow dimly. What does that tell you? | *Graphite is a (weak) conductor | Pencils are batteries :: Graphite conducts a little.']
   r: ['? Which is a conductor? | *A metal paperclip | A rubber eraser :: Metals conduct.']
 - t: Switches, Series and Parallel

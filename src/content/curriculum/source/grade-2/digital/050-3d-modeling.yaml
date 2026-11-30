@@ -15,7 +15,7 @@ p:
   idea: 'Flat shapes have length and width. 3D objects add height. CAD tools show three axes, often labelled x, y and z. Designers look at an object from different views: top, front and side. 3D designs are measured in millimetres (mm): 10 mm is 1 cm, about the width of a fingertip. Basic 3D shapes: cube, cylinder, sphere, cone, pyramid.'
   narr: Flat shapes have length and width. 3D shapes add height! Designers look from the top, the front and the side, and they measure in tiny millimetres.
   tip: Build a small Lego shape and have him sketch its top, front and side views before going on screen.
-  pre: [math-5-2-polygons-angles]
+  pre: ["math:polygons-angles"]
   q: ['? A can of soup is shaped like a… | *Cylinder | Cube | Cone :: Circles on top and bottom, round sides.', '# How many millimetres are in 3 centimetres? = 30 mm :: 10 mm in each cm.', '? Looking straight down at a cylinder (top view), you see a… | *Circle | Rectangle | Triangle :: From above, it''s round.', '? Looking at a cylinder from the front, you see a… | *Rectangle | Circle :: From the side it looks like a rectangle.']
   r: ['? Which shape has 6 square faces? | *Cube | Pyramid :: A cube.']
 - t: Add Shapes, Cut Holes

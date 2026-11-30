@@ -28,7 +28,7 @@ p:
   idea: 'Scratch''s stage is a grid. x tells how far left or right (bigger x is further right), and y tells how far up or down (bigger y is higher). The center is (0, 0). Left of center, x is negative, like a number line that keeps going below zero. ''go to x: 100 y: 50'' jumps there; ''change x by 10'' inside a ''repeat'' loop glides the sprite smoothly.'
   narr: The stage is a giant grid. X says left or right. Y says up or down. The very middle is zero, zero. Let's send your sprite on a mission!
   tip: This connects to the number line and to Humanities' latitude and longitude. Mention it!
-  pre: [sprites-events, math-6-3-arrays-scaling]
+  pre: [sprites-events, "math:arrays-scaling"]
   q: ['? In Scratch, the center of the stage is… | *x: 0, y: 0 | x: 100, y: 100 :: The origin.', '? To move a sprite UP, which number gets bigger? | *y | x :: y is up and down.', '# A sprite is at x: 20. It runs ''repeat 5: change x by 10''. What is x now? = 70 :: 20 + 5 × 10 = 70.', '? A sprite at x: −50 is… | *Left of the center | Right of the center :: Negative x is left.']
   r: ['# x is 0. Run ''change x by −10'' three times. What is x? = -30 :: 0 − 30 = −30.']
 - t: 'Variables: Make a Game That Keeps Score'

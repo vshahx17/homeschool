@@ -107,22 +107,25 @@ test("each subject is one continuum numbered across grades", () => {
 
 test("grade sets the entry point; earlier chapters are before the start", () => {
   const math = subjects.find((s) => s.subject === "math")!;
+  const g2count = math.chapters.filter((c) => c.grade === "2").length;
+  const first3 = `math-${g2count + 1}-`;
   const g3 = withGradeEntries(emptyLearningState(), subjects, "3");
   assert.equal(g3.entry.math, gradeEntrySlug(math, "3"));
-  assert.ok(g3.entry.math!.startsWith("math-9-"));
-  assert.equal(currentChapterIndex(math, g3), 8);
+  assert.ok(g3.entry.math!.startsWith(first3));
+  assert.equal(currentChapterIndex(math, g3), g2count);
   assert.equal(pearlStatus(math.chapters[0].pearls[0], 0, math, g3), "before_start");
   const items = planDay(subjects, g3, monday).blocks.flatMap((b) => b.items);
   const mathPearls = items.filter((i) => i.kind === "pearl" && i.subject === "math");
-  assert.ok(mathPearls.length && mathPearls.every((i) => i.slug.startsWith("math-9-")), JSON.stringify(mathPearls));
+  assert.ok(mathPearls.length && mathPearls.every((i) => i.slug.startsWith(first3)), JSON.stringify(mathPearls));
 });
 
 test("a parent can move one subject's start without touching the others", () => {
   const math = subjects.find((s) => s.subject === "math")!;
   let s = withGradeEntries(emptyLearningState(), subjects, "2");
-  s = setEntry(s, "math", math.chapters[16].slug); // jump math to Grade 4
+  const g4 = math.chapters.findIndex((c) => c.grade === "4");
+  s = setEntry(s, "math", math.chapters[g4].slug); // jump math to Grade 4
   s = withGradeEntries(s, subjects, "2");
-  assert.equal(currentChapterIndex(math, s), 16);
+  assert.equal(currentChapterIndex(math, s), g4);
   assert.ok(s.entry.ela!.startsWith("ela-1-"));
   // Clearing the override falls back to the grade default.
   s = withGradeEntries(setEntry(s, "math", null), subjects, "2");
