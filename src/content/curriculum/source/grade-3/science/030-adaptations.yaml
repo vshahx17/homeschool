@@ -10,16 +10,32 @@ p:
   int: [animals, nature]
   hook: A polar bear in the desert, a camel in the Arctic. Both would struggle. Why?
   idea: 'An **adaptation** is a trait that helps an organism survive in its habitat: thick fur (cold), wide feet (sand), camouflage (hiding), sharp beaks (cracking seeds). Variation means some individuals survive better than others.'
+  k: ["Animals have built-in tools that help them survive where they live!", "do: Hide a few coloured paper \"bugs\" on a patterned carpet or in the grass. Ask your grown-up to find them.", "ask: Which colours were hardest to find? Why?", "That's camouflage: an adaptation for hiding!", "ask: Why do camels have wide feet and polar bears have thick fur?", "do: Invent an animal for a very windy, icy mountain. Draw three adaptations it needs."]
   tip: Visit a zoo or aquarium and play 'name the adaptation' for each animal.
   q: ['? A cactus''s spines help it | *keep animals away and lose less water | grow faster | attract bees | swim :: Protection and water saving.', '? A white rabbit in snow survives better because of | speed | *camouflage | size | diet :: Hides from predators.', '@ Invent an animal for a swamp and explain two adaptations. | Two adaptations | Linked to swamp conditions | Explains survival']
   r: ['? Webbed feet are an adaptation for | climbing | *swimming | digging | flying :: Paddles in water.']
   id: adaptations-survival
+- t: 'Why Some Survive: Variation Gives an Edge'
+  id: variation-advantage
+  d: 4
+  m: 15
+  tags: [natural_selection, variation, survival, camouflage, simulation]
+  int: [animals, games]
+  hook: Moths that rest on dark tree bark come in light and dark colours. A hungry bird flies by. Which moth do you think gets eaten first?
+  idea: 'Because individuals vary, some have traits that give them an **advantage**: a better chance to **survive**, find **mates** and have **offspring**. A darker moth on dark bark is harder for birds to spot. It survives more often, and its offspring inherit its dark colour. Over **many generations**, more of the population ends up dark. The environment doesn''t change the moth on purpose: it''s that **helpful traits get passed on** more often. This is how populations change over very long times.'
+  cpa: [Paper-moth hunt on newspaper; count survivors of each colour., Bar graph of survivors by colour over three 'generations'., Variation → advantage → more offspring → trait becomes common.]
+  k: ["Let's play a game to see why some animals survive better than others!", "do: Cut 20 small paper squares: 10 the colour of newspaper print, 10 bright red. Scatter them on a sheet of newspaper.", "do: You're the hungry bird! Pick up as many \"moths\" as you can in 10 seconds.", "ask: Which colour did you catch more of? Which colour survived better?", "Survivors have babies with the same colour. Over many generations, the hidden colour becomes common!"]
+  tip: Run three rounds and let survivors 'double' each round. Avoid saying animals 'try' to change; it's survival of the helpful traits. NGSS 3-LS4-2.
+  pre: [adaptations-survival, variation-in-species]
+  q: ['? On dark bark, which moths are more likely to survive? | Light moths | *Dark moths | Both the same :: Camouflage hides them. ;; Which is harder for a bird to spot?', '? Why does a helpful trait become more common over generations? | Animals decide to change | *Survivors have more offspring that inherit it | The weather paints them :: Inheritance plus survival.', '? Which trait could help a rabbit survive in snowy places? | *White fur | Bright orange fur | Loud squeaking :: Blends into snow.', '> Order how a population changes. | Individuals vary | Some traits help survival | Survivors have offspring | Offspring inherit the helpful trait :: Variation, survival, reproduction, inheritance.', '@ Explain why giraffes with longer necks might survive better when food is high up. | Longer necks reach more food | They survive and have offspring | Offspring inherit long necks']
+  r: ['? An advantage helps an animal… | *Survive and reproduce | Become a different animal overnight :: Better chances.']
 - t: Living in Groups
   d: 3
   tags: [behaviour, groups, cooperation]
   int: [animals]
   hook: Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo?
   idea: 'Many animals form **groups** to survive: protection (herds), finding food (packs), raising young (elephants), sharing work (ants and bees). Groups have costs too — competition for food and spreading disease.'
+  k: ["Lots of animals live in groups. Let's find out why!", "ask: Why might a zebra be safer in a big herd than alone?", "do: Make a chart: Animal, Group name, How the group helps. Try wolves, bees, elephants and fish.", "ask: What problems might living in a group cause? Think about food and germs.", "Groups help with safety, finding food and raising babies, but they have costs too!"]
   tip: Ask 'what would happen if this animal lived alone?' for each example.
   q: ['? Fish swim in schools mainly to | *confuse predators | get warm | find light | sleep :: Safety in numbers.', '? A cost of living in a group is | protection | *competition for food | shared work | warmth :: Groups compete too.', '@ Why do honeybees divide jobs? | Different jobs | Colony survives better | Efficiency']
   r: ['? Meerkats post a guard to | eat | *warn of predators | sleep | play :: Lookouts protect the group.']
@@ -31,6 +47,7 @@ p:
   hook: Scientists found sea shell fossils on top of a mountain. How did shells get up there?
   idea: '**Fossils** are traces of ancient life preserved in rock. They show what lived long ago and what the **environment was like**: shells on a mountain mean it was once under the sea. Rock layers act like a timeline — deeper is older.'
   cpa: [Press a shell into clay to make a mold fossil., 'Draw rock layers with fossils, oldest at the bottom.', 'Fossil + layer = what lived where, and when.']
+  k: ["Fossils are clues from millions of years ago!", "do: Press a shell or leaf into play dough, then lift it out. You made a mold fossil!", "ask: What can your fossil tell someone about the shell, even without the shell?", "Fossils of sea shells have been found on mountain tops.", "ask: What does that tell us about where the mountain used to be?", "do: Stack layers of different coloured play dough. Which layer was put down first? Which is the oldest?"]
   tip: A clay fossil and a stack of coloured play-dough layers make deep time tangible.
   q: ['? Fish fossils in a desert show the area | was always a desert | *was once underwater | had no animals | is new :: Fossils reveal past environments.', '? In undisturbed rock layers, the oldest are | on top | *at the bottom | in the middle | random :: Layers stack over time.', '? A fern fossil in Antarctica suggests | *Antarctica was once warmer | ferns live on ice | it''s a mistake | penguins planted it :: Climate changed.']
   r: ['? Fossils are usually found in | lava | *sedimentary rock | air | metal :: Sediment buries remains.']
@@ -42,6 +59,7 @@ p:
   int: [nature]
   hook: When a pond dries up, the frogs can't stay. What are their choices?
   idea: When an environment changes (drought, flooding, new species, human building), organisms may **adapt**, **move**, or **die out**. Extinction happens when no individuals survive. People can help with habitat protection.
+  k: ["When a habitat changes, animals must adapt, move or disappear.", "ask: What could happen to frogs if their pond dried up?", "do: Draw a habitat. Then draw it again after a change, like a drought, a flood or a new road.", "ask: Which animals might move away? Which might adapt? Which might not survive?", "People can help too, by protecting habitats and building wildlife crossings!"]
   tip: Connect to local news (Bay wetlands restoration).
   q: ['? A new road splits a forest. A likely effect is | *animals struggle to find mates and food | animals all get faster | nothing | more trees :: Habitat fragmentation.', '? Which helps a species survive change? | *Variation in the population | Everyone identical | Fewer babies | Staying put always :: Variation gives options.', '@ Suggest one way to help animals after a wetland is built over. | Protect or restore habitat | Wildlife corridors | Explains why']
   r: ['? Extinction means | *no members of a species remain | animals moved | animals sleep | animals grew :: Gone forever.']

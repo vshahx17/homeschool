@@ -10,10 +10,25 @@ p:
   int: [travel]
   hook: '"It''s snowing in Alaska today" and "Alaska is cold" — one is weather and one is climate. Which is which?'
   idea: '**Weather** is the conditions now (temperature, rain, wind). **Climate** is the average pattern over many years. You pack for the climate; you dress for the weather.'
+  k: ["Weather is today. Climate is the usual pattern over many years!", "ask: What's the weather like right now? What's the weather usually like here in summer?", "You dress for the weather, but you pack for the climate!", "do: Pack an imaginary suitcase for a trip to a hot desert and one for a snowy mountain.", "ask: Can one rainy day change a place's climate? Why not?"]
   tip: Compare Foster City's climate with a place relatives live.
   q: ['? ''It''s 72°F and sunny right now'' describes | *weather | climate | both | neither :: Right now = weather.', '? ''The Sahara gets little rain each year'' describes | weather | *climate | both | neither :: Long-term pattern.', '@ Describe your home''s climate in one sentence. | Long-term pattern | Temperature or rain | Not just today']
   r: ['? Climate is measured over | one day | one week | *many years | one hour :: Long-term.']
   id: weather-climate
+- t: Build a Backyard Weather Station
+  id: weather-station
+  d: 3
+  m: 15
+  tags: [weather, measurement, instruments, data_collection]
+  int: [nature, building]
+  hook: Meteorologists use instruments to measure the weather. You can build three of them with a jar, a straw and a paper cup.
+  idea: Weather is measured with **instruments**. A **thermometer** measures **temperature** (°C or °F). A **rain gauge** measures **rainfall** in millimetres. A **wind vane** shows wind **direction** (named by where the wind comes **from**), and an **anemometer** measures wind **speed**. For fair data, measure at the **same time and place every day**, read instruments carefully at eye level, and record numbers **with units** in a table.
+  cpa: ['Build a rain gauge, wind vane and simple anemometer.', 'Daily weather table: date, time, temperature, rainfall, wind direction.', 'Same time, same place, numbers with units.']
+  k: ["Let's turn your backyard into a weather station!", "do: Make a rain gauge: a straight-sided jar with a ruler taped to the outside, starting at 0 at the bottom.", "do: Make a wind vane: a straw with a paper arrow tip and tail, pinned to a pencil eraser so it spins.", "ask: Which way does your wind vane point? Is that where the wind comes from or where it's going?", "ask: Why should you measure at the same time and place every day?"]
+  tip: Keep the station going for at least two weeks; the data feeds 'Reading Weather Data'. NGSS 3-ESS2-1.
+  pre: [weather-climate]
+  q: ['? Which instrument measures rainfall? | Thermometer | *Rain gauge | Wind vane :: Collects and measures rain.', '? A wind vane points west. The wind is coming from… | *The west | The east :: Vanes point into the wind. ;; Which end catches the wind?', '? Why measure at the same time every day? | *So the data is fair and comparable | Because it''s a rule | It doesn''t matter :: Control the time.', '# Your rain gauge showed 12 mm on Monday and 7 mm on Tuesday. How many mm altogether? = 19 mm :: 12 + 7.', '@ Explain how you would collect a week of weather data. | Names instruments | Same time and place | Records numbers with units in a table']
+  r: ['? A thermometer measures… | *Temperature | Wind speed :: Hot or cold.']
 - t: Reading Weather Data
   d: 3
   tags: [weather, data, graphs]
@@ -21,16 +36,32 @@ p:
   hook: A weather station records temperature every day. Can its graph tell you the best month for a beach trip?
   idea: 'Scientists record **data** in tables and graphs: line graphs for temperature over time, bar graphs for rainfall per month. Patterns help predict: July is usually warmest, February wettest (in the Bay Area).'
   cpa: [Record the temperature at the same time daily for 2 weeks., Plot a line graph of your data., 'Describe the trend: rising, falling, steady.']
+  k: ["Scientists turn weather numbers into graphs to find patterns!", "do: Record the temperature at the same time every day for two weeks.", "do: Make a line graph: days along the bottom, temperature up the side.", "ask: Which day was warmest? Is the line going up, down or staying flat?", "ask: Could you use your graph to predict tomorrow's temperature? How sure would you be?"]
   tip: A cheap outdoor thermometer and a fridge-door chart make this a running project.
   q: ['? Best graph for temperature over a month | pie chart | *line graph | pictograph | Venn diagram :: Line graphs show change over time.', '# Rainfall: Jan 4 in, Feb 5 in, Mar 3 in. Total? = 12 :: 4 + 5 + 3.', '? A line graph slopes upward all spring. Temperatures are | *rising | falling | steady | random :: Upward means increasing.']
   r: ['? A bar graph is good for | *comparing rainfall by month | showing parts of a whole | nothing | sound :: Compare categories.']
   id: reading-weather-data
+- t: Climates Around the World
+  id: climates-around-world
+  d: 3
+  m: 14
+  tags: [climate, world_geography, climate_zones, data]
+  int: [travel, animals]
+  hook: On the same day in January, kids in Australia are at the beach and kids in Canada are building snowmen. How can that be?
+  idea: 'Earth has **climate zones**. Near the **equator** it''s **tropical**: hot all year, often very rainy (rainforests). **Deserts** get very little rain. **Temperate** places (like the San Francisco Bay Area) have milder seasons. Near the **poles** it''s **polar**: cold all year. Climate depends on **distance from the equator**, **height** (mountains are colder), and nearness to the **ocean** (oceans keep coasts milder). In the **Southern Hemisphere**, seasons are **opposite**: January is summer in Australia.'
+  cpa: [Colour a world map by climate zone; place animal pictures in each zone., Bar graph comparing monthly temperatures of two cities., Equator → tropical; middle → temperate; poles → polar.]
+  k: ["Let's travel the world and compare climates!", "do: On a globe or map, find the equator, then find where you live, then the North Pole.", "ask: Which place do you think is hottest all year? Coldest? Why?", "do: Look up the average temperature for your city and one city in another climate zone. Compare them in a bar graph.", "ask: Why is it summer in Australia when it's winter here?"]
+  tip: Connect to Humanities latitude lessons. NGSS 3-ESS2-2 asks students to combine information to describe climates in different regions.
+  pre: [weather-climate, 'humanities:latitude-longitude']
+  q: ['? Where is it hot all year? | Near the poles | *Near the equator | On tall mountains :: The tropics.', '? Why is a mountain top colder than the valley below? | *Higher places are colder | Mountains are made of ice | The sun can''t reach mountains :: Height affects climate.', '? It''s July. What season is it in Australia? | Summer | *Winter :: Southern Hemisphere seasons are opposite. ;; Which half of the world is Australia in?', '~ Match the climate. | Tropical: Rainforest in Brazil / Desert: The Sahara / Polar: Antarctica / Temperate: San Francisco :: Climate zones.', '@ Compare the climate where you live with one other place. | Names both places | Compares temperature or rain | Gives a reason (equator, ocean, height)']
+  r: ['? Climate is… | *The usual weather over many years | Today''s weather :: Long-term pattern.']
 - t: Preparing for Weather Hazards
   d: 3
   tags: [hazards, engineering, safety]
   int: [building]
   hook: California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.
   idea: '**Weather hazards** include floods, storms, droughts and heat waves. Engineers reduce damage with levees, storm shutters, lightning rods and drainage. Each solution has trade-offs: cost, looks, upkeep.'
+  k: ["Engineers help keep people safe from storms, floods and heat!", "ask: What weather hazards could happen where you live?", "do: Build a little house from card on a tray. Pour water around it to make a \"flood\".", "do: Now design a way to protect it: a wall, stilts or a drain. Test it again.", "ask: Did your solution work? What would it cost, and what are the trade-offs?"]
   tip: Make a family emergency kit together and discuss local hazards.
   q: ['? A levee protects against | *floods | earthquakes | heat waves | wind only :: Walls hold back water.', '? A trade-off of storm shutters is | they protect windows | *they cost money and must be closed in time | they stop rain | they are invisible :: Every solution has costs.', '@ Design one way to protect a house from flooding. | A clear solution | How it works | One trade-off']
   r: ['? Lightning rods work by | *giving lightning a safe path to the ground | stopping storms | attracting rain | blocking wind :: Safe path.']

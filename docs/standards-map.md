@@ -702,7 +702,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 ### Grade 3 · Light, Sound & Waves (`science-12-light-sound`)
 
 - **NGSS**: 1-PS4-1 Sound and vibration
-- **NGSS**: 4-PS4-1 Wave patterns
+- **NGSS**: 1-PS4-3 Materials let light through or block it
 - **NGSS**: 4-PS4-2 Light reflects into the eye
 - **Cambridge Primary**: Stage 4 Light and Sound
 - **Singapore Primary Science**: Energy — light

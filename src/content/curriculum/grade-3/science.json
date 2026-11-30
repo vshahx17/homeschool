@@ -7,7 +7,7 @@
     {
       "slug": "science-8-forces-magnets",
       "title": "Forces, Magnets & Motion",
-      "summary": "Push, Pull & Net Force. Magnets & Fields. Patterns of Motion. Design a Magnetic Latch.",
+      "summary": "Observe or Infer? A Scientist's Notebook. Push, Pull & Net Force. Magnets & Fields. Static Electricity: Invisible Pushes and Pulls. Patterns of Motion. Design a Magnetic Latch.",
       "big_idea": "Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.",
       "quarter": 1,
       "standards": [
@@ -42,7 +42,146 @@
       ],
       "pearls": [
         {
-          "slug": "science-8-1-push-pull-net-force",
+          "slug": "science-8-1-observe-infer",
+          "title": "Observe or Infer? A Scientist's Notebook",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "science_practices",
+            "observation",
+            "inference",
+            "notebook",
+            "evidence"
+          ],
+          "interest_tags": [
+            "mystery",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You find wet footprints on the kitchen floor and an empty cookie jar. You SEE footprints. Do you SEE who took the cookies?",
+            "concept": "An **observation** is what you notice directly with your senses or a tool: \"The footprints are wet and small.\" An **inference** is an **explanation** you build from observations: \"Someone small came in from the rain and took the cookies.\" Inferences can be **wrong**, so scientists keep them separate and look for **more evidence**. A **science notebook** records date, question, observations (with drawings, numbers and units), and inferences, clearly labelled.",
+            "narration": "You find wet footprints on the kitchen floor and an empty cookie jar. You SEE footprints. Do you SEE who took the cookies? An observation is what you notice directly with your senses or a tool: \"The footprints are wet and small.\" An inference is an explanation you build from observations: \"Someone small came in from the rain and took the cookies.\" Inferences can be wrong, so scientists keep them separate and look for more evidence. A science notebook records date, question, observations (with drawings, numbers and units), and inferences, clearly labelled.",
+            "parent_tip": "Use this two-column notebook format all year. NGSS science practices: asking questions and constructing explanations.",
+            "cpa": {
+              "concrete": "Mystery bag: describe an object by touch, then infer what it is.",
+              "pictorial": "Two-column notebook page: I observe | I infer.",
+              "abstract": "Observation → inference → test with more evidence."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is an observation?",
+                "choices": [
+                  "The dog is hungry.",
+                  "The dog's bowl is empty.",
+                  "The dog ate too fast."
+                ],
+                "answer": 1,
+                "hint": "Which one can you see directly?",
+                "explain": "You can see the empty bowl."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is an inference?",
+                "choices": [
+                  "The grass is wet.",
+                  "It rained last night.",
+                  "The sky is grey."
+                ],
+                "answer": 1,
+                "explain": "An explanation from clues."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Observe or infer?",
+                "buckets": [
+                  {
+                    "label": "Observe",
+                    "items": [
+                      "The leaf has holes",
+                      "The rock is 8 cm long"
+                    ]
+                  },
+                  {
+                    "label": "Infer",
+                    "items": [
+                      "A caterpillar ate the leaf",
+                      "The rock came from a river"
+                    ]
+                  }
+                ],
+                "explain": "Seen or explained?"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why should scientists keep observations and inferences separate?",
+                "choices": [
+                  "Inferences can be wrong and need testing",
+                  "Observations are boring",
+                  "They are the same thing"
+                ],
+                "answer": 0,
+                "explain": "Test your explanations."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Observe an object for one minute. Give three observations and one inference.",
+                "look_for": [
+                  "Three sense-based observations",
+                  "One labelled inference",
+                  "Suggests how to check it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "\"The ice melted because the room is warm\" is…",
+                "choices": [
+                  "An inference",
+                  "An observation"
+                ],
+                "answer": 0,
+                "explain": "It explains."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scientists have two kinds of thinking: what they SEE, and what they THINK it means. Let's practise both!"
+            },
+            {
+              "kind": "do",
+              "text": "Look closely at a leaf, rock or fruit. Write five things you observe: colour, size, texture, smell, marks."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you write anything you can't actually see or touch? That might be an inference!"
+            },
+            {
+              "kind": "do",
+              "text": "Now write one inference: what do you think happened to it, or where did it come from?"
+            },
+            {
+              "kind": "ask",
+              "text": "What extra evidence could prove your inference right or wrong?"
+            }
+          ]
+        },
+        {
+          "slug": "science-8-2-push-pull-net-force",
           "title": "Push, Pull & Net Force",
           "difficulty": 2,
           "is_core": true,
@@ -56,7 +195,9 @@
           "interest_tags": [
             "sports"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "science-8-1-observe-infer"
+          ],
           "spark": {
             "hook": "In tug-of-war, both teams pull as hard as they can and the rope doesn't move. Are no forces acting?",
             "concept": "Forces have a **size** and a **direction**. When forces are **balanced**, motion doesn't change. When they're **unbalanced**, the object speeds up, slows down or turns, in the direction of the stronger force.",
@@ -121,10 +262,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Forces are pushes and pulls, and they can team up or fight!"
+            },
+            {
+              "kind": "do",
+              "text": "Play gentle tug-of-war with a towel. Both pull equally hard."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the towel move? Why not?"
+            },
+            {
+              "kind": "do",
+              "text": "Now one person pulls harder. Which way does the towel go?"
+            },
+            {
+              "kind": "say",
+              "text": "When forces are balanced, nothing changes. When one is stronger, things move toward the stronger force!"
+            },
+            {
+              "kind": "ask",
+              "text": "Two kids push a box from the same side. What happens to the total push?"
+            }
+          ]
         },
         {
-          "slug": "science-8-2-magnets-fields",
+          "slug": "science-8-3-magnets-fields",
           "title": "Magnets & Fields",
           "difficulty": 3,
           "is_core": true,
@@ -140,7 +307,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-8-1-push-pull-net-force"
+            "science-8-2-push-pull-net-force"
           ],
           "spark": {
             "hook": "A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through?",
@@ -220,10 +387,167 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Magnets have invisible superpowers. Let's explore them!"
+            },
+            {
+              "kind": "do",
+              "text": "Test 10 objects around the house with a magnet. Sort them: sticks or doesn't stick."
+            },
+            {
+              "kind": "ask",
+              "text": "Do all metals stick? Which ones surprised you?"
+            },
+            {
+              "kind": "do",
+              "text": "Push two magnets together end to end. Then flip one around."
+            },
+            {
+              "kind": "ask",
+              "text": "When do they pull together? When do they push apart?"
+            },
+            {
+              "kind": "do",
+              "text": "Put a paper over a magnet and sprinkle a few paper clips or iron filings on top. What pattern do you see?"
+            }
+          ]
         },
         {
-          "slug": "science-8-3-patterns-motion",
+          "slug": "science-8-4-static-electricity",
+          "title": "Static Electricity: Invisible Pushes and Pulls",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "static_electricity",
+            "electric_force",
+            "attraction",
+            "repulsion",
+            "forces"
+          ],
+          "interest_tags": [
+            "weather",
+            "mystery"
+          ],
+          "prerequisites": [
+            "science-8-3-magnets-fields"
+          ],
+          "spark": {
+            "hook": "Rub a balloon on your hair and it sticks to the wall like magic. No glue, no magnet. What invisible force is holding it?",
+            "concept": "Everything is made of tiny particles, and some carry an **electric charge**. Rubbing two materials together can move charge from one to the other. Then objects have **static electricity**. Like magnets, **opposite charges attract** and **like charges repel**, and the force acts **without touching** and gets **weaker with distance**. A charged balloon can pick up paper bits, bend a thin stream of water, or make your hair stand up. **Lightning** is a giant static spark between clouds and the ground.",
+            "narration": "Rub a balloon on your hair and it sticks to the wall like magic. No glue, no magnet. What invisible force is holding it? Everything is made of tiny particles, and some carry an electric charge. Rubbing two materials together can move charge from one to the other. Then objects have static electricity. Like magnets, opposite charges attract and like charges repel, and the force acts without touching and gets weaker with distance. A charged balloon can pick up paper bits, bend a thin stream of water, or make your hair stand up. Lightning is a giant static spark between clouds and the ground.",
+            "parent_tip": "Works best on dry days. Pairs with 'Magnets & Fields': both are forces that act at a distance. NGSS 3-PS2-3.",
+            "cpa": {
+              "concrete": "Balloon tests: paper bits, two hanging balloons, a stream of water.",
+              "pictorial": "Draw the balloons with + and − signs and arrows for push or pull.",
+              "abstract": "Opposite charges attract; like charges repel; force weakens with distance."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Two balloons both rubbed on hair are hung side by side. What happens?",
+                "choices": [
+                  "They pull together",
+                  "They push apart",
+                  "Nothing"
+                ],
+                "answer": 1,
+                "explain": "Like charges repel."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A charged balloon picks up paper bits without touching them. This shows the force…",
+                "choices": [
+                  "Acts at a distance",
+                  "Needs glue",
+                  "Only works on metal"
+                ],
+                "answer": 0,
+                "hint": "Did it touch the paper?",
+                "explain": "Non-contact force."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What happens to the static force as the balloon moves farther away?",
+                "choices": [
+                  "Gets stronger",
+                  "Gets weaker",
+                  "Stays the same"
+                ],
+                "answer": 1,
+                "explain": "Distance weakens it."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Lightning is…",
+                "choices": [
+                  "A giant static electricity spark",
+                  "A kind of magnet",
+                  "Sunlight bouncing"
+                ],
+                "answer": 0,
+                "explain": "Charge builds up in clouds."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Plan a test to find which material (wool, cotton, plastic) charges a balloon best.",
+                "look_for": [
+                  "Changes only the material",
+                  "Keeps rubbing time the same",
+                  "Measures how many paper bits it lifts"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Opposite charges…",
+                "choices": [
+                  "Attract",
+                  "Repel"
+                ],
+                "answer": 0,
+                "explain": "Like magnets' opposite poles."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's make an invisible force with just a balloon!"
+            },
+            {
+              "kind": "do",
+              "text": "Rub a balloon on your hair or a wool jumper for 10 seconds. Hold it near tiny bits of paper."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the paper? Did the balloon have to touch it?"
+            },
+            {
+              "kind": "do",
+              "text": "Rub two balloons on your hair. Hang them on strings next to each other."
+            },
+            {
+              "kind": "ask",
+              "text": "Do they pull together or push apart? How is that like magnets?"
+            }
+          ]
+        },
+        {
+          "slug": "science-8-5-patterns-motion",
           "title": "Patterns of Motion",
           "difficulty": 3,
           "is_core": true,
@@ -239,7 +563,7 @@
             "amusement_parks"
           ],
           "prerequisites": [
-            "science-8-2-magnets-fields"
+            "science-8-4-static-electricity"
           ],
           "spark": {
             "hook": "A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds?",
@@ -308,10 +632,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some things move in repeating patterns. Let's predict them!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a pendulum: tie a washer to a string and hang it from a table edge."
+            },
+            {
+              "kind": "do",
+              "text": "Count how many swings it makes in 15 seconds. Do it three times."
+            },
+            {
+              "kind": "ask",
+              "text": "Is the number about the same each time? That's a pattern!"
+            },
+            {
+              "kind": "do",
+              "text": "Make the string shorter and count again. Then add a second washer instead."
+            },
+            {
+              "kind": "ask",
+              "text": "Which change made the swings faster: shorter string or more weight?"
+            }
+          ]
         },
         {
-          "slug": "science-8-4-design-magnetic-latch",
+          "slug": "science-8-6-design-magnetic-latch",
           "title": "Design a Magnetic Latch",
           "difficulty": 4,
           "is_core": false,
@@ -327,7 +677,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-8-3-patterns-motion"
+            "science-8-5-patterns-motion"
           ],
           "spark": {
             "hook": "Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door?",
@@ -391,7 +741,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's design a door latch that uses magnets!"
+            },
+            {
+              "kind": "ask",
+              "text": "What should a good latch do? What are your limits on materials and time?"
+            },
+            {
+              "kind": "do",
+              "text": "Sketch two different latch ideas for a cupboard or a box lid."
+            },
+            {
+              "kind": "do",
+              "text": "Build your best idea with magnets, card and tape. Test it 10 times."
+            },
+            {
+              "kind": "ask",
+              "text": "Did it hold well and open easily? What will you change in Version 2?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -450,7 +822,7 @@
     {
       "slug": "science-9-life-cycles",
       "title": "Life Cycles & Inheritance",
-      "summary": "Life Cycles Compared. Traits from Parents. Nature and Nurture.",
+      "summary": "Life Cycles Compared. Traits from Parents. No Two Alike: Variation in a Species. Nature and Nurture.",
       "big_idea": "Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.",
       "quarter": 1,
       "standards": [
@@ -566,7 +938,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every living thing has a life story: born, grow, reproduce, die!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a frog's life cycle in a circle: egg, tadpole, froglet, frog."
+            },
+            {
+              "kind": "do",
+              "text": "Now draw a human or dog life cycle. How many stages?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which animal changes shape completely? Which just grows bigger?"
+            },
+            {
+              "kind": "say",
+              "text": "Big shape changes are called metamorphosis, like a caterpillar becoming a butterfly!"
+            },
+            {
+              "kind": "ask",
+              "text": "Is a plant's life cycle a circle too? What starts it again?"
+            }
+          ]
         },
         {
           "slug": "science-9-2-traits-from-parents",
@@ -659,10 +1057,165 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Why do you look a bit like your family? Let's find out!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at family photos. Find one trait you share with a parent or grandparent."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you learn that trait, or were you born with it?"
+            },
+            {
+              "kind": "say",
+              "text": "Traits you're born with are inherited. Skills like riding a bike are learned!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a two-column list: inherited traits and learned skills."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might brothers and sisters look different even with the same parents?"
+            }
+          ]
         },
         {
-          "slug": "science-9-3-nature-nurture",
+          "slug": "science-9-3-variation-in-species",
+          "title": "No Two Alike: Variation in a Species",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "variation",
+            "inheritance",
+            "traits",
+            "data",
+            "measurement"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature",
+            "food"
+          ],
+          "prerequisites": [
+            "science-9-2-traits-from-parents",
+            "math-19-4-line-plots-measuring-data"
+          ],
+          "spark": {
+            "hook": "All the peas in a pod came from the same parents. Are they all exactly the same size? Let's measure and find out.",
+            "concept": "Living things of the **same kind** (a species) share many traits, but they're **not identical**. That difference is called **variation**. Siblings get different mixes of their parents' traits, so kittens in one litter can have different fur. Scientists study variation by **measuring many individuals** and making a **graph**. Usually most are near the middle, with a few very small and a few very large. Variation matters because some differences can help an individual survive.",
+            "narration": "All the peas in a pod came from the same parents. Are they all exactly the same size? Let's measure and find out. Living things of the same kind (a species) share many traits, but they're not identical. That difference is called variation. Siblings get different mixes of their parents' traits, so kittens in one litter can have different fur. Scientists study variation by measuring many individuals and making a graph. Usually most are near the middle, with a few very small and a few very large. Variation matters because some differences can help an individual survive.",
+            "parent_tip": "Reuse Grade 3 math line plots. NGSS 3-LS3-1 asks students to use data to show offspring vary.",
+            "cpa": {
+              "concrete": "Measure 15 leaves or seeds and plot them.",
+              "pictorial": "Line plot showing most in the middle, a few at each end.",
+              "abstract": "Same species, different traits = variation."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What is variation?",
+                "choices": [
+                  "Differences between living things of the same kind",
+                  "Animals moving to a new place",
+                  "A type of fossil"
+                ],
+                "answer": 0,
+                "explain": "Same kind, small differences."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do kittens in the same litter look different?",
+                "choices": [
+                  "Each gets a different mix of traits from the parents",
+                  "Some are not related",
+                  "They chose their colours"
+                ],
+                "answer": 0,
+                "hint": "Where do traits come from?",
+                "explain": "Mixing of parents' traits."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a line plot of 30 bean lengths, where are most beans usually found?",
+                "choices": [
+                  "Near the middle",
+                  "At the very ends",
+                  "Spread perfectly evenly"
+                ],
+                "answer": 0,
+                "explain": "Most are average."
+              },
+              {
+                "kind": "number",
+                "prompt": "Leaves measured 4, 6, 5, 5, 7 and 5 cm. What length appears most often?",
+                "answer": 5,
+                "unit": "cm",
+                "explain": "Three leaves are 5 cm."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you would show that seeds from one plant vary.",
+                "look_for": [
+                  "Measure many seeds",
+                  "Record in a table or line plot",
+                  "Describe the spread"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Siblings are…",
+                "choices": [
+                  "Similar but not identical",
+                  "Exactly the same"
+                ],
+                "answer": 0,
+                "explain": "Variation."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Even things from the same family aren't exactly alike. Let's prove it with data!"
+            },
+            {
+              "kind": "do",
+              "text": "Measure 15 beans, peas or leaves from the same plant to the nearest millimetre or centimetre."
+            },
+            {
+              "kind": "do",
+              "text": "Make a line plot: put an X above each length."
+            },
+            {
+              "kind": "ask",
+              "text": "Are they all the same? Where are most of them? Are there any very small or very big ones?"
+            },
+            {
+              "kind": "say",
+              "text": "That difference is called variation. Every living kind has it!"
+            }
+          ]
+        },
+        {
+          "slug": "science-9-4-nature-nurture",
           "title": "Nature and Nurture",
           "difficulty": 3,
           "is_core": true,
@@ -678,7 +1231,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-9-2-traits-from-parents"
+            "science-9-3-variation-in-species"
           ],
           "spark": {
             "hook": "Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different!",
@@ -747,7 +1300,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your genes set the starting point, but your surroundings matter too!"
+            },
+            {
+              "kind": "do",
+              "text": "Plant two bean seeds. Put one in the sun and one in a shady spot. Water them the same."
+            },
+            {
+              "kind": "ask",
+              "text": "Make a prediction: will they grow the same?"
+            },
+            {
+              "kind": "do",
+              "text": "Measure both every few days and record it."
+            },
+            {
+              "kind": "ask",
+              "text": "Flamingos are pink because of the shrimp they eat. Is pink colour inherited or from the environment?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -804,7 +1379,7 @@
     {
       "slug": "science-10-adaptations",
       "title": "Ecosystems, Adaptations & Fossils",
-      "summary": "Adaptations for Survival. Living in Groups. Fossils Tell Stories. When Environments Change.",
+      "summary": "Adaptations for Survival. Why Some Survive: Variation Gives an Edge. Living in Groups. Fossils Tell Stories. When Environments Change.",
       "big_idea": "Organisms survive where their traits fit the environment. When environments change, some survive, some move, and some go extinct — fossils tell the story.",
       "quarter": 2,
       "standards": [
@@ -917,10 +1492,168 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Animals have built-in tools that help them survive where they live!"
+            },
+            {
+              "kind": "do",
+              "text": "Hide a few coloured paper \"bugs\" on a patterned carpet or in the grass. Ask your grown-up to find them."
+            },
+            {
+              "kind": "ask",
+              "text": "Which colours were hardest to find? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "That's camouflage: an adaptation for hiding!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do camels have wide feet and polar bears have thick fur?"
+            },
+            {
+              "kind": "do",
+              "text": "Invent an animal for a very windy, icy mountain. Draw three adaptations it needs."
+            }
+          ]
         },
         {
-          "slug": "science-10-2-living-groups",
+          "slug": "science-10-2-variation-advantage",
+          "title": "Why Some Survive: Variation Gives an Edge",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "natural_selection",
+            "variation",
+            "survival",
+            "camouflage",
+            "simulation"
+          ],
+          "interest_tags": [
+            "animals",
+            "games"
+          ],
+          "prerequisites": [
+            "science-10-1-adaptations-survival",
+            "science-9-3-variation-in-species"
+          ],
+          "spark": {
+            "hook": "Moths that rest on dark tree bark come in light and dark colours. A hungry bird flies by. Which moth do you think gets eaten first?",
+            "concept": "Because individuals vary, some have traits that give them an **advantage**: a better chance to **survive**, find **mates** and have **offspring**. A darker moth on dark bark is harder for birds to spot. It survives more often, and its offspring inherit its dark colour. Over **many generations**, more of the population ends up dark. The environment doesn't change the moth on purpose: it's that **helpful traits get passed on** more often. This is how populations change over very long times.",
+            "narration": "Moths that rest on dark tree bark come in light and dark colours. A hungry bird flies by. Which moth do you think gets eaten first? Because individuals vary, some have traits that give them an advantage: a better chance to survive, find mates and have offspring. A darker moth on dark bark is harder for birds to spot. It survives more often, and its offspring inherit its dark colour. Over many generations, more of the population ends up dark. The environment doesn't change the moth on purpose: it's that helpful traits get passed on more often. This is how populations change over very long times.",
+            "parent_tip": "Run three rounds and let survivors 'double' each round. Avoid saying animals 'try' to change; it's survival of the helpful traits. NGSS 3-LS4-2.",
+            "cpa": {
+              "concrete": "Paper-moth hunt on newspaper; count survivors of each colour.",
+              "pictorial": "Bar graph of survivors by colour over three 'generations'.",
+              "abstract": "Variation → advantage → more offspring → trait becomes common."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On dark bark, which moths are more likely to survive?",
+                "choices": [
+                  "Light moths",
+                  "Dark moths",
+                  "Both the same"
+                ],
+                "answer": 1,
+                "hint": "Which is harder for a bird to spot?",
+                "explain": "Camouflage hides them."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does a helpful trait become more common over generations?",
+                "choices": [
+                  "Animals decide to change",
+                  "Survivors have more offspring that inherit it",
+                  "The weather paints them"
+                ],
+                "answer": 1,
+                "explain": "Inheritance plus survival."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which trait could help a rabbit survive in snowy places?",
+                "choices": [
+                  "White fur",
+                  "Bright orange fur",
+                  "Loud squeaking"
+                ],
+                "answer": 0,
+                "explain": "Blends into snow."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order how a population changes.",
+                "items": [
+                  "Individuals vary",
+                  "Some traits help survival",
+                  "Survivors have offspring",
+                  "Offspring inherit the helpful trait"
+                ],
+                "explain": "Variation, survival, reproduction, inheritance."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why giraffes with longer necks might survive better when food is high up.",
+                "look_for": [
+                  "Longer necks reach more food",
+                  "They survive and have offspring",
+                  "Offspring inherit long necks"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An advantage helps an animal…",
+                "choices": [
+                  "Survive and reproduce",
+                  "Become a different animal overnight"
+                ],
+                "answer": 0,
+                "explain": "Better chances."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's play a game to see why some animals survive better than others!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut 20 small paper squares: 10 the colour of newspaper print, 10 bright red. Scatter them on a sheet of newspaper."
+            },
+            {
+              "kind": "do",
+              "text": "You're the hungry bird! Pick up as many \"moths\" as you can in 10 seconds."
+            },
+            {
+              "kind": "ask",
+              "text": "Which colour did you catch more of? Which colour survived better?"
+            },
+            {
+              "kind": "say",
+              "text": "Survivors have babies with the same colour. Over many generations, the hidden colour becomes common!"
+            }
+          ]
+        },
+        {
+          "slug": "science-10-3-living-groups",
           "title": "Living in Groups",
           "difficulty": 3,
           "is_core": true,
@@ -935,7 +1668,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-10-1-adaptations-survival"
+            "science-10-2-variation-advantage"
           ],
           "spark": {
             "hook": "Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo?",
@@ -999,10 +1732,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Lots of animals live in groups. Let's find out why!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why might a zebra be safer in a big herd than alone?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a chart: Animal, Group name, How the group helps. Try wolves, bees, elephants and fish."
+            },
+            {
+              "kind": "ask",
+              "text": "What problems might living in a group cause? Think about food and germs."
+            },
+            {
+              "kind": "say",
+              "text": "Groups help with safety, finding food and raising babies, but they have costs too!"
+            }
+          ]
         },
         {
-          "slug": "science-10-3-fossils-tell-stories",
+          "slug": "science-10-4-fossils-tell-stories",
           "title": "Fossils Tell Stories",
           "difficulty": 3,
           "is_core": true,
@@ -1018,7 +1773,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-10-2-living-groups"
+            "science-10-3-living-groups"
           ],
           "spark": {
             "hook": "Scientists found sea shell fossils on top of a mountain. How did shells get up there?",
@@ -1090,10 +1845,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Fossils are clues from millions of years ago!"
+            },
+            {
+              "kind": "do",
+              "text": "Press a shell or leaf into play dough, then lift it out. You made a mold fossil!"
+            },
+            {
+              "kind": "ask",
+              "text": "What can your fossil tell someone about the shell, even without the shell?"
+            },
+            {
+              "kind": "say",
+              "text": "Fossils of sea shells have been found on mountain tops."
+            },
+            {
+              "kind": "ask",
+              "text": "What does that tell us about where the mountain used to be?"
+            },
+            {
+              "kind": "do",
+              "text": "Stack layers of different coloured play dough. Which layer was put down first? Which is the oldest?"
+            }
+          ]
         },
         {
-          "slug": "science-10-4-when-environments-change",
+          "slug": "science-10-5-when-environments-change",
           "title": "When Environments Change",
           "difficulty": 4,
           "is_core": false,
@@ -1108,7 +1889,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-10-3-fossils-tell-stories"
+            "science-10-4-fossils-tell-stories"
           ],
           "spark": {
             "hook": "When a pond dries up, the frogs can't stay. What are their choices?",
@@ -1172,7 +1953,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When a habitat changes, animals must adapt, move or disappear."
+            },
+            {
+              "kind": "ask",
+              "text": "What could happen to frogs if their pond dried up?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a habitat. Then draw it again after a change, like a drought, a flood or a new road."
+            },
+            {
+              "kind": "ask",
+              "text": "Which animals might move away? Which might adapt? Which might not survive?"
+            },
+            {
+              "kind": "say",
+              "text": "People can help too, by protecting habitats and building wildlife crossings!"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1229,7 +2032,7 @@
     {
       "slug": "science-11-weather-climate",
       "title": "Weather & Climate",
-      "summary": "Weather vs. Climate. Reading Weather Data. Preparing for Weather Hazards.",
+      "summary": "Weather vs. Climate. Build a Backyard Weather Station. Reading Weather Data. Climates Around the World. Preparing for Weather Hazards.",
       "big_idea": "Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.",
       "quarter": 2,
       "standards": [
@@ -1337,10 +2140,157 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Weather is today. Climate is the usual pattern over many years!"
+            },
+            {
+              "kind": "ask",
+              "text": "What's the weather like right now? What's the weather usually like here in summer?"
+            },
+            {
+              "kind": "say",
+              "text": "You dress for the weather, but you pack for the climate!"
+            },
+            {
+              "kind": "do",
+              "text": "Pack an imaginary suitcase for a trip to a hot desert and one for a snowy mountain."
+            },
+            {
+              "kind": "ask",
+              "text": "Can one rainy day change a place's climate? Why not?"
+            }
+          ]
         },
         {
-          "slug": "science-11-2-reading-weather-data",
+          "slug": "science-11-2-weather-station",
+          "title": "Build a Backyard Weather Station",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "weather",
+            "measurement",
+            "instruments",
+            "data_collection"
+          ],
+          "interest_tags": [
+            "nature",
+            "building"
+          ],
+          "prerequisites": [
+            "science-11-1-weather-climate"
+          ],
+          "spark": {
+            "hook": "Meteorologists use instruments to measure the weather. You can build three of them with a jar, a straw and a paper cup.",
+            "concept": "Weather is measured with **instruments**. A **thermometer** measures **temperature** (°C or °F). A **rain gauge** measures **rainfall** in millimetres. A **wind vane** shows wind **direction** (named by where the wind comes **from**), and an **anemometer** measures wind **speed**. For fair data, measure at the **same time and place every day**, read instruments carefully at eye level, and record numbers **with units** in a table.",
+            "narration": "Meteorologists use instruments to measure the weather. You can build three of them with a jar, a straw and a paper cup. Weather is measured with instruments. A thermometer measures temperature (°C or °F). A rain gauge measures rainfall in millimetres. A wind vane shows wind direction (named by where the wind comes from), and an anemometer measures wind speed. For fair data, measure at the same time and place every day, read instruments carefully at eye level, and record numbers with units in a table.",
+            "parent_tip": "Keep the station going for at least two weeks; the data feeds 'Reading Weather Data'. NGSS 3-ESS2-1.",
+            "cpa": {
+              "concrete": "Build a rain gauge, wind vane and simple anemometer.",
+              "pictorial": "Daily weather table: date, time, temperature, rainfall, wind direction.",
+              "abstract": "Same time, same place, numbers with units."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which instrument measures rainfall?",
+                "choices": [
+                  "Thermometer",
+                  "Rain gauge",
+                  "Wind vane"
+                ],
+                "answer": 1,
+                "explain": "Collects and measures rain."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A wind vane points west. The wind is coming from…",
+                "choices": [
+                  "The west",
+                  "The east"
+                ],
+                "answer": 0,
+                "hint": "Which end catches the wind?",
+                "explain": "Vanes point into the wind."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why measure at the same time every day?",
+                "choices": [
+                  "So the data is fair and comparable",
+                  "Because it's a rule",
+                  "It doesn't matter"
+                ],
+                "answer": 0,
+                "explain": "Control the time."
+              },
+              {
+                "kind": "number",
+                "prompt": "Your rain gauge showed 12 mm on Monday and 7 mm on Tuesday. How many mm altogether?",
+                "answer": 19,
+                "unit": "mm",
+                "explain": "12 + 7."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you would collect a week of weather data.",
+                "look_for": [
+                  "Names instruments",
+                  "Same time and place",
+                  "Records numbers with units in a table"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A thermometer measures…",
+                "choices": [
+                  "Temperature",
+                  "Wind speed"
+                ],
+                "answer": 0,
+                "explain": "Hot or cold."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's turn your backyard into a weather station!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a rain gauge: a straight-sided jar with a ruler taped to the outside, starting at 0 at the bottom."
+            },
+            {
+              "kind": "do",
+              "text": "Make a wind vane: a straw with a paper arrow tip and tail, pinned to a pencil eraser so it spins."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way does your wind vane point? Is that where the wind comes from or where it's going?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why should you measure at the same time and place every day?"
+            }
+          ]
+        },
+        {
+          "slug": "science-11-3-reading-weather-data",
           "title": "Reading Weather Data",
           "difficulty": 3,
           "is_core": true,
@@ -1355,7 +2305,7 @@
             "data"
           ],
           "prerequisites": [
-            "science-11-1-weather-climate"
+            "science-11-2-weather-station"
           ],
           "spark": {
             "hook": "A weather station records temperature every day. Can its graph tell you the best month for a beach trip?",
@@ -1421,10 +2371,182 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scientists turn weather numbers into graphs to find patterns!"
+            },
+            {
+              "kind": "do",
+              "text": "Record the temperature at the same time every day for two weeks."
+            },
+            {
+              "kind": "do",
+              "text": "Make a line graph: days along the bottom, temperature up the side."
+            },
+            {
+              "kind": "ask",
+              "text": "Which day was warmest? Is the line going up, down or staying flat?"
+            },
+            {
+              "kind": "ask",
+              "text": "Could you use your graph to predict tomorrow's temperature? How sure would you be?"
+            }
+          ]
         },
         {
-          "slug": "science-11-3-preparing-weather-hazards",
+          "slug": "science-11-4-climates-around-world",
+          "title": "Climates Around the World",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "climate",
+            "world_geography",
+            "climate_zones",
+            "data"
+          ],
+          "interest_tags": [
+            "travel",
+            "animals"
+          ],
+          "prerequisites": [
+            "science-11-1-weather-climate",
+            "humanities-2-4-latitude-longitude"
+          ],
+          "spark": {
+            "hook": "On the same day in January, kids in Australia are at the beach and kids in Canada are building snowmen. How can that be?",
+            "concept": "Earth has **climate zones**. Near the **equator** it's **tropical**: hot all year, often very rainy (rainforests). **Deserts** get very little rain. **Temperate** places (like the San Francisco Bay Area) have milder seasons. Near the **poles** it's **polar**: cold all year. Climate depends on **distance from the equator**, **height** (mountains are colder), and nearness to the **ocean** (oceans keep coasts milder). In the **Southern Hemisphere**, seasons are **opposite**: January is summer in Australia.",
+            "narration": "On the same day in January, kids in Australia are at the beach and kids in Canada are building snowmen. How can that be? Earth has climate zones. Near the equator it's tropical: hot all year, often very rainy (rainforests). Deserts get very little rain. Temperate places (like the San Francisco Bay Area) have milder seasons. Near the poles it's polar: cold all year. Climate depends on distance from the equator, height (mountains are colder), and nearness to the ocean (oceans keep coasts milder). In the Southern Hemisphere, seasons are opposite: January is summer in Australia.",
+            "parent_tip": "Connect to Humanities latitude lessons. NGSS 3-ESS2-2 asks students to combine information to describe climates in different regions.",
+            "cpa": {
+              "concrete": "Colour a world map by climate zone; place animal pictures in each zone.",
+              "pictorial": "Bar graph comparing monthly temperatures of two cities.",
+              "abstract": "Equator → tropical; middle → temperate; poles → polar."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Where is it hot all year?",
+                "choices": [
+                  "Near the poles",
+                  "Near the equator",
+                  "On tall mountains"
+                ],
+                "answer": 1,
+                "explain": "The tropics."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is a mountain top colder than the valley below?",
+                "choices": [
+                  "Higher places are colder",
+                  "Mountains are made of ice",
+                  "The sun can't reach mountains"
+                ],
+                "answer": 0,
+                "explain": "Height affects climate."
+              },
+              {
+                "kind": "choice",
+                "prompt": "It's July. What season is it in Australia?",
+                "choices": [
+                  "Summer",
+                  "Winter"
+                ],
+                "answer": 1,
+                "hint": "Which half of the world is Australia in?",
+                "explain": "Southern Hemisphere seasons are opposite."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Match the climate.",
+                "buckets": [
+                  {
+                    "label": "Tropical",
+                    "items": [
+                      "Rainforest in Brazil"
+                    ]
+                  },
+                  {
+                    "label": "Desert",
+                    "items": [
+                      "The Sahara"
+                    ]
+                  },
+                  {
+                    "label": "Polar",
+                    "items": [
+                      "Antarctica"
+                    ]
+                  },
+                  {
+                    "label": "Temperate",
+                    "items": [
+                      "San Francisco"
+                    ]
+                  }
+                ],
+                "explain": "Climate zones."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Compare the climate where you live with one other place.",
+                "look_for": [
+                  "Names both places",
+                  "Compares temperature or rain",
+                  "Gives a reason (equator, ocean, height)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Climate is…",
+                "choices": [
+                  "The usual weather over many years",
+                  "Today's weather"
+                ],
+                "answer": 0,
+                "explain": "Long-term pattern."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's travel the world and compare climates!"
+            },
+            {
+              "kind": "do",
+              "text": "On a globe or map, find the equator, then find where you live, then the North Pole."
+            },
+            {
+              "kind": "ask",
+              "text": "Which place do you think is hottest all year? Coldest? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Look up the average temperature for your city and one city in another climate zone. Compare them in a bar graph."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it summer in Australia when it's winter here?"
+            }
+          ]
+        },
+        {
+          "slug": "science-11-5-preparing-weather-hazards",
           "title": "Preparing for Weather Hazards",
           "difficulty": 3,
           "is_core": true,
@@ -1439,7 +2561,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-11-2-reading-weather-data"
+            "science-11-4-climates-around-world"
           ],
           "spark": {
             "hook": "California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.",
@@ -1503,7 +2625,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Engineers help keep people safe from storms, floods and heat!"
+            },
+            {
+              "kind": "ask",
+              "text": "What weather hazards could happen where you live?"
+            },
+            {
+              "kind": "do",
+              "text": "Build a little house from card on a tray. Pour water around it to make a \"flood\"."
+            },
+            {
+              "kind": "do",
+              "text": "Now design a way to protect it: a wall, stilts or a drain. Test it again."
+            },
+            {
+              "kind": "ask",
+              "text": "Did your solution work? What would it cost, and what are the trade-offs?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1561,7 +2705,7 @@
     {
       "slug": "science-12-light-sound",
       "title": "Light, Sound & Waves",
-      "summary": "Sound Is Vibration. How Light Travels & Bounces. Waves Carry Energy & Messages.",
+      "summary": "Sound Is Vibration. How Light Travels & Bounces. Echoes & How Sound Travels.",
       "big_idea": "Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.",
       "quarter": 3,
       "standards": [
@@ -1571,7 +2715,7 @@
         },
         {
           "framework": "NGSS",
-          "ref": "4-PS4-1 Wave patterns"
+          "ref": "1-PS4-3 Materials let light through or block it"
         },
         {
           "framework": "NGSS",
@@ -1677,7 +2821,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every sound starts with something shaking!"
+            },
+            {
+              "kind": "do",
+              "text": "Stretch rubber bands of different thickness over an open box. Pluck each one."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you see them vibrate? Which one makes the highest sound?"
+            },
+            {
+              "kind": "do",
+              "text": "Pluck one gently, then harder."
+            },
+            {
+              "kind": "ask",
+              "text": "What changed: the pitch or the loudness?"
+            },
+            {
+              "kind": "say",
+              "text": "Faster vibrations make higher pitch. Bigger vibrations make louder sounds!"
+            }
+          ]
         },
         {
           "slug": "science-12-2-how-light-travels-bounces",
@@ -1781,32 +2951,65 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Light zooms in straight lines and bounces off things!"
+            },
+            {
+              "kind": "do",
+              "text": "In a dim room, shine a flashlight at a mirror. Try to bounce the beam onto a target on the wall."
+            },
+            {
+              "kind": "ask",
+              "text": "How did you have to tilt the mirror? What do you notice about the angles?"
+            },
+            {
+              "kind": "do",
+              "text": "Shine the flashlight through clear plastic, wax paper and cardboard."
+            },
+            {
+              "kind": "ask",
+              "text": "Which lets all light through, some light, or no light?"
+            },
+            {
+              "kind": "say",
+              "text": "We see things because light bounces off them into our eyes!"
+            }
+          ]
         },
         {
-          "slug": "science-12-3-waves-carry-energy-messages",
-          "title": "Waves Carry Energy & Messages",
-          "difficulty": 4,
-          "is_core": false,
-          "minutes": 15,
-          "xp": 15,
+          "slug": "science-12-3-echoes-sound-travel",
+          "title": "Echoes & How Sound Travels",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
           "concept_tags": [
-            "waves",
-            "energy",
-            "communication"
+            "sound",
+            "echoes",
+            "materials",
+            "animals",
+            "sonar"
           ],
           "interest_tags": [
-            "inventing",
-            "robots"
+            "animals",
+            "ocean"
           ],
           "prerequisites": [
-            "science-12-2-how-light-travels-bounces"
+            "science-12-1-sound-is-vibration"
           ],
           "spark": {
-            "hook": "Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves.",
-            "concept": "Waves carry **energy** without carrying the water or air along. Waves have **amplitude** (height) and **wavelength** (distance between peaks). Patterns of waves (like Morse code) can **encode information**.",
-            "narration": "Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves. Waves carry energy without carrying the water or air along. Waves have amplitude (height) and wavelength (distance between peaks). Patterns of waves (like Morse code) can encode information.",
-            "parent_tip": "Tap Morse code messages on the table to each other."
+            "hook": "Bats fly in total darkness and never hit a wall. Dolphins find fish in murky water. They're using sound to see!",
+            "concept": "Sound travels through **materials**: through air, but even better through **water** and **solids** (put your ear on a table while someone taps it). When sound hits a hard surface, it **bounces back**: an **echo**. Soft materials like curtains and carpets **absorb** sound, which is why empty rooms echo. **Bats** and **dolphins** use **echolocation**: they send out clicks and listen for echoes to find objects. Ships use the same idea, called **sonar**, to map the sea floor.",
+            "narration": "Bats fly in total darkness and never hit a wall. Dolphins find fish in murky water. They're using sound to see! Sound travels through materials: through air, but even better through water and solids (put your ear on a table while someone taps it). When sound hits a hard surface, it bounces back: an echo. Soft materials like curtains and carpets absorb sound, which is why empty rooms echo. Bats and dolphins use echolocation: they send out clicks and listen for echoes to find objects. Ships use the same idea, called sonar, to map the sea floor.",
+            "parent_tip": "The string-and-cup telephone shows sound travelling through a solid. Builds on 'Sound Is Vibration'; Grade 4 goes deeper into amplitude and wavelength.",
+            "cpa": {
+              "concrete": "Table-tap test; clap tests in an echoey room and a soft room; a string-and-cup phone.",
+              "pictorial": "Draw sound waves bouncing off a wall and back to a bat.",
+              "abstract": "Sound → hits a hard surface → echo returns."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1814,35 +3017,56 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "A cork bobbing on a wave mostly",
+                "prompt": "Sound travels best through…",
                 "choices": [
-                  "travels to shore",
-                  "moves up and down in place",
-                  "sinks",
-                  "spins"
+                  "Empty space",
+                  "Air",
+                  "Solids like a table"
                 ],
-                "answer": 1,
-                "explain": "Waves move energy, not water."
+                "answer": 2,
+                "hint": "Where did the tap sound loudest?",
+                "explain": "Particles are packed close."
               },
               {
                 "kind": "choice",
-                "prompt": "Bigger amplitude in a sound wave means",
+                "prompt": "What is an echo?",
                 "choices": [
-                  "higher pitch",
-                  "louder sound",
-                  "slower sound",
-                  "no sound"
+                  "Sound bouncing back off a hard surface",
+                  "A very quiet sound",
+                  "Light reflecting"
+                ],
+                "answer": 0,
+                "explain": "Bounce-back."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do empty rooms echo more than furnished ones?",
+                "choices": [
+                  "Soft things absorb sound",
+                  "Furniture makes noise",
+                  "Empty rooms are bigger"
+                ],
+                "answer": 0,
+                "explain": "Absorption."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How do bats find insects in the dark?",
+                "choices": [
+                  "They glow",
+                  "They send out clicks and listen for echoes",
+                  "They smell them only"
                 ],
                 "answer": 1,
-                "explain": "Amplitude = loudness."
+                "explain": "Echolocation."
               },
               {
                 "kind": "voice",
-                "prompt": "Invent a code using light flashes to send 'YES' and 'NO'.",
+                "prompt": "Explain how a string-and-cup telephone works.",
                 "look_for": [
-                  "Distinct patterns",
-                  "Reliable to read",
-                  "Explains the code"
+                  "Voice makes vibrations",
+                  "Vibrations travel along the tight string",
+                  "Other cup vibrates and makes sound"
                 ]
               }
             ]
@@ -1852,19 +3076,39 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Morse code sends messages with",
+                "prompt": "Ships use echoes to map the sea floor. This is called…",
                 "choices": [
-                  "colours",
-                  "patterns of short and long signals",
-                  "smells",
-                  "magnets"
+                  "Sonar",
+                  "Radar"
                 ],
-                "answer": 1,
-                "explain": "Encoded patterns."
+                "answer": 0,
+                "explain": "Sound navigation."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sound can travel through air, water and even tables! Let's test it."
+            },
+            {
+              "kind": "do",
+              "text": "Put your ear on a table. Have your grown-up tap the far end gently. Then lift your head and listen again."
+            },
+            {
+              "kind": "ask",
+              "text": "Was the tap louder through the table or through the air?"
+            },
+            {
+              "kind": "do",
+              "text": "Clap in an empty hallway or bathroom, then in a room full of cushions and curtains."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did you hear an echo? Why do soft things stop echoes?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -2034,7 +3278,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Before engineers build, they decide what success looks like!"
+            },
+            {
+              "kind": "ask",
+              "text": "You need to build a tower that holds a book. What would make it a success?"
+            },
+            {
+              "kind": "say",
+              "text": "Criteria say what success looks like. Constraints are your limits."
+            },
+            {
+              "kind": "do",
+              "text": "Write your criteria and constraints: how high, how much weight, which materials, how much time."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is writing these down first a smart idea?"
+            }
+          ]
         },
         {
           "slug": "science-13-2-comparing-solutions-decision-matrix",
@@ -2118,7 +3384,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "How do you pick the best design? Let's score them fairly!"
+            },
+            {
+              "kind": "do",
+              "text": "Sketch three ideas for a pencil holder made from a cereal box."
+            },
+            {
+              "kind": "do",
+              "text": "Make a table. Score each idea 1 to 3 for: holds pencils, easy to build, looks good."
+            },
+            {
+              "kind": "ask",
+              "text": "Which idea scored highest? Do you agree with the result?"
+            },
+            {
+              "kind": "ask",
+              "text": "If \"holds pencils\" matters most, how could you count it double?"
+            }
+          ]
         },
         {
           "slug": "science-13-3-failure-points-iteration",
@@ -2198,7 +3486,33 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When a design breaks, it's telling you something!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a bridge from paper between two books. Add coins until it fails."
+            },
+            {
+              "kind": "ask",
+              "text": "Where exactly did it break? Why there?"
+            },
+            {
+              "kind": "do",
+              "text": "Strengthen just that weak part and test again."
+            },
+            {
+              "kind": "ask",
+              "text": "Did it hold more? What did you learn from the failure?"
+            },
+            {
+              "kind": "say",
+              "text": "Each loop of test, fix, test again is called an iteration!"
+            }
+          ]
         }
       ],
       "osce_stations": [

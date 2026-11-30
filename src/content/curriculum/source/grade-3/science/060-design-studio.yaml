@@ -10,6 +10,7 @@ p:
   int: [building]
   hook: '"Build a bridge" is not a problem engineers can solve. "Hold 500 g across a 30 cm gap using 20 straws" is!'
   idea: '**Criteria** say what success looks like (holds 500 g). **Constraints** are limits (20 straws, 30 minutes). Writing both down before building saves time and arguments.'
+  k: ["Before engineers build, they decide what success looks like!", "ask: You need to build a tower that holds a book. What would make it a success?", "Criteria say what success looks like. Constraints are your limits.", "do: Write your criteria and constraints: how high, how much weight, which materials, how much time.", "ask: Why is writing these down first a smart idea?"]
   tip: Have him write criteria and constraints before every build — even LEGO.
   q: ['? Which is a constraint? | holds 1 kg | *uses only 10 sticks | looks cool | is fast :: A limit.', '? Which is a criterion? | *the boat must stay afloat with 20 pennies | you have 10 minutes | only foil | no glue :: Success measure.', '@ Write a criterion and a constraint for building a paper airplane contest. | One criterion | One constraint | Measurable']
   r: ['? Criteria describe | *what success looks like | the limits | the materials | the price :: Goals.']
@@ -21,6 +22,7 @@ p:
   hook: Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly?
   idea: A **decision matrix** scores each design on each criterion (1–3) and adds them up. You can **weight** important criteria. It turns opinions into evidence.
   cpa: [Score three cereal-box designs for a pencil holder., 'Make a table: designs × criteria.', Highest total wins (unless a must-have fails).]
+  k: ["How do you pick the best design? Let's score them fairly!", "do: Sketch three ideas for a pencil holder made from a cereal box.", "do: Make a table. Score each idea 1 to 3 for: holds pencils, easy to build, looks good.", "ask: Which idea scored highest? Do you agree with the result?", "ask: If \"holds pencils\" matters most, how could you count it double?"]
   tip: Let siblings or parents vote too, then compare with the matrix.
   q: ['# Design A scores strength 3, cost 1, looks 2. Total? = 6 :: 3 + 1 + 2.', '? A design scores highest but fails a must-have criterion. You should | choose it anyway | *reject or fix it | ignore the criterion | flip a coin :: Must-haves are required.', '? Weighting a criterion means | *it counts more in the total | it''s ignored | it''s heavier | it''s last :: Important criteria count more.']
   r: ['? A decision matrix helps | *compare designs fairly | build faster | cost less | look nice :: Evidence-based choice.']
@@ -30,6 +32,7 @@ p:
   tags: [engineering, testing, iteration]
   hook: The first iPhone prototype broke constantly. Every break told engineers exactly what to fix.
   idea: Testing finds the **failure point** — where and why a design breaks. Fix the weakest part, test again, and record results. Each loop is an **iteration**. Failure is data.
+  k: ["When a design breaks, it's telling you something!", "do: Build a bridge from paper between two books. Add coins until it fails.", "ask: Where exactly did it break? Why there?", "do: Strengthen just that weak part and test again.", "ask: Did it hold more? What did you learn from the failure?", "Each loop of test, fix, test again is called an iteration!"]
   tip: Celebrate the first collapse. Ask 'what did it teach us?'
   q: ['? A tower keeps falling at its base. You should | *widen or strengthen the base | make it taller | paint it | start over completely :: Fix the failure point.', '? Why test the same way each time? | *To compare results fairly | It''s faster | To win | No reason :: Fair comparison.', '@ Tell about something you built that failed and how you improved it. | Names the failure | Explains the fix | What was learned']
   r: ['? An iteration is | *one loop of test and improve | the final product | a material | a mistake to hide :: Design cycle loop.']

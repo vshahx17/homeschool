@@ -2,7 +2,7 @@ t: Light, Sound & Waves
 id: light-sound
 qtr: 3
 idea: Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.
-std: ['NGSS: 1-PS4-1 Sound and vibration', 'NGSS: 4-PS4-1 Wave patterns', 'NGSS: 4-PS4-2 Light reflects into the eye', 'Cambridge Primary: Stage 4 Light and Sound', 'Singapore Primary Science: Energy — light', 'IB PYP: How We Express Ourselves']
+std: ['NGSS: 1-PS4-1 Sound and vibration', 'NGSS: 1-PS4-3 Materials let light through or block it', 'NGSS: 4-PS4-2 Light reflects into the eye', 'Cambridge Primary: Stage 4 Light and Sound', 'Singapore Primary Science: Energy — light', 'IB PYP: How We Express Ourselves']
 p:
 - t: Sound Is Vibration
   d: 2
@@ -11,6 +11,7 @@ p:
   hook: Put your hand on your throat and hum. Feel that buzz? That's sound being made.
   idea: Sound is made by **vibrations** that travel as **waves** through solids, liquids and gases — but not through empty space. Faster vibrations make **higher pitch**; bigger vibrations make **louder** sounds.
   cpa: [Stretch rubber bands over a box and pluck short vs. long sections., 'Draw waves: close together (high pitch) vs. spread out (low).', Pitch = how fast; volume = how big.]
+  k: ["Every sound starts with something shaking!", "do: Stretch rubber bands of different thickness over an open box. Pluck each one.", "ask: Can you see them vibrate? Which one makes the highest sound?", "do: Pluck one gently, then harder.", "ask: What changed: the pitch or the loudness?", "Faster vibrations make higher pitch. Bigger vibrations make louder sounds!"]
   tip: A shoebox guitar takes 10 minutes and teaches pitch better than any diagram.
   q: ['? A shorter, tighter guitar string makes a | lower pitch | *higher pitch | quieter sound | no sound :: Faster vibration.', '? Sound can''t travel through | water | steel | air | *empty space :: It needs matter to vibrate.', '? Plucking a string harder makes the sound | higher | *louder | lower | shorter :: Bigger vibration = louder.']
   r: ['? Sound is caused by | light | *vibrations | heat | magnets :: Vibration.']
@@ -21,21 +22,25 @@ p:
   hook: You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?
   idea: Light travels in **straight lines**. We see objects when light **reflects** off them into our eyes. Mirrors reflect light at the same angle it hits. Objects can be **transparent**, **translucent**, or **opaque**.
   cpa: [Bounce a flashlight beam off a mirror to hit a target., 'Draw ray diagrams: lamp → object → eye.', Angle in = angle out on a mirror.]
+  k: ["Light zooms in straight lines and bounces off things!", "do: In a dim room, shine a flashlight at a mirror. Try to bounce the beam onto a target on the wall.", "ask: How did you have to tilt the mirror? What do you notice about the angles?", "do: Shine the flashlight through clear plastic, wax paper and cardboard.", "ask: Which lets all light through, some light, or no light?", "We see things because light bounces off them into our eyes!"]
   tip: The flashlight-and-mirror target game is a favourite. Add a second mirror for a challenge.
   q: ['? We see a red apple because | it makes light | *light reflects off it into our eyes | our eyes shine on it | it''s hot :: Reflected light enters the eye.', '~ Sort materials | Transparent: clear glass, water / Translucent: wax paper, frosted glass / Opaque: wood, cardboard :: How much light passes.', '? A shadow forms because light | bends around | *travels in straight lines and is blocked | is absorbed by air | reflects :: Straight lines blocked.']
   r: ['? A mirror reflects light | randomly | *at the same angle it arrives | straight back always | not at all :: Equal angles.']
   id: how-light-travels-bounces
-- t: Waves Carry Energy & Messages
-  d: 4
-  x: 1
-  tags: [waves, energy, communication]
-  int: [inventing, robots]
-  hook: Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves.
-  idea: Waves carry **energy** without carrying the water or air along. Waves have **amplitude** (height) and **wavelength** (distance between peaks). Patterns of waves (like Morse code) can **encode information**.
-  tip: Tap Morse code messages on the table to each other.
-  q: ['? A cork bobbing on a wave mostly | travels to shore | *moves up and down in place | sinks | spins :: Waves move energy, not water.', '? Bigger amplitude in a sound wave means | higher pitch | *louder sound | slower sound | no sound :: Amplitude = loudness.', '@ Invent a code using light flashes to send ''YES'' and ''NO''. | Distinct patterns | Reliable to read | Explains the code']
-  r: ['? Morse code sends messages with | colours | *patterns of short and long signals | smells | magnets :: Encoded patterns.']
-  id: waves-carry-energy-messages
+- t: Echoes & How Sound Travels
+  id: echoes-sound-travel
+  d: 3
+  m: 14
+  tags: [sound, echoes, materials, animals, sonar]
+  int: [animals, ocean]
+  hook: Bats fly in total darkness and never hit a wall. Dolphins find fish in murky water. They're using sound to see!
+  idea: 'Sound travels through **materials**: through air, but even better through **water** and **solids** (put your ear on a table while someone taps it). When sound hits a hard surface, it **bounces back**: an **echo**. Soft materials like curtains and carpets **absorb** sound, which is why empty rooms echo. **Bats** and **dolphins** use **echolocation**: they send out clicks and listen for echoes to find objects. Ships use the same idea, called **sonar**, to map the sea floor.'
+  cpa: [Table-tap test; clap tests in an echoey room and a soft room; a string-and-cup phone., Draw sound waves bouncing off a wall and back to a bat., Sound → hits a hard surface → echo returns.]
+  k: ["Sound can travel through air, water and even tables! Let's test it.", "do: Put your ear on a table. Have your grown-up tap the far end gently. Then lift your head and listen again.", "ask: Was the tap louder through the table or through the air?", "do: Clap in an empty hallway or bathroom, then in a room full of cushions and curtains.", "ask: Where did you hear an echo? Why do soft things stop echoes?"]
+  tip: The string-and-cup telephone shows sound travelling through a solid. Builds on 'Sound Is Vibration'; Grade 4 goes deeper into amplitude and wavelength.
+  pre: [sound-is-vibration]
+  q: ['? Sound travels best through… | Empty space | Air | *Solids like a table :: Particles are packed close. ;; Where did the tap sound loudest?', '? What is an echo? | *Sound bouncing back off a hard surface | A very quiet sound | Light reflecting :: Bounce-back.', '? Why do empty rooms echo more than furnished ones? | *Soft things absorb sound | Furniture makes noise | Empty rooms are bigger :: Absorption.', '? How do bats find insects in the dark? | They glow | *They send out clicks and listen for echoes | They smell them only :: Echolocation.', '@ Explain how a string-and-cup telephone works. | Voice makes vibrations | Vibrations travel along the tight string | Other cup vibrates and makes sound']
+  r: ['? Ships use echoes to map the sea floor. This is called… | *Sonar | Radar :: Sound navigation.']
 o:
 - t: The Spy Signal Challenge
   set: Provide a flashlight, a mirror, and a hallway or room corner.
