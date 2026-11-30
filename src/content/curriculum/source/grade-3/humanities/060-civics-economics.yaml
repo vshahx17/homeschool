@@ -1,0 +1,42 @@
+t: Community, Government & Money
+id: civics-economics
+qtr: 4
+idea: Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.
+std: ['CA HSS: 3.4 Citizenship and government', 'CA HSS: 3.5 Local economy', 'C3: D2.Eco.1.3-5 Choices and opportunity cost', 'C3: D2.Civ.10.3-5 Civic virtues', 'IB PYP: How We Organise Ourselves']
+p:
+- t: Who Runs the City?
+  d: 2
+  tags: [civics, local_government, services]
+  hook: Who fixes potholes, runs the library and decides where the new park goes? Not the President!
+  idea: Cities have a **city council** and **mayor** who make local laws and budgets. Services — police, fire, parks, libraries, roads, water — are paid for by **taxes**. Citizens influence decisions by voting, attending meetings and writing letters.
+  tip: Look up the Foster City council agenda together. Real local issues make civics concrete.
+  q: ['? Who usually decides where a new city park goes? | the President | *the city council | the school principal | a random person :: Local government.', '~ Sort services | Paid by city taxes: library, parks, fire department / Private businesses: grocery store, toy shop, movie theater :: Public vs. private.', '@ Name a change you''d ask the city council for and how you''d ask. | A local issue | A method (letter, meeting) | A reason']
+  r: ['? Taxes pay for | *public services like roads and schools | toys | private houses | vacations :: Shared services.']
+  id: who-runs-city
+- t: Producers, Consumers & Profit
+  d: 3
+  tags: [economics, production, profit]
+  int: [food, markets]
+  hook: A lemonade stand sells 40 cups at $1 each. Is that $40 profit? Not so fast!
+  idea: '**Producers** make goods or services; **consumers** buy them. **Revenue** is money in; **costs** are money out (lemons, sugar, cups). **Profit = revenue − costs.** Businesses decide what to make, how, and at what price.'
+  cpa: [Run a real or pretend lemonade stand with play money., 'Make a table: costs, sales, profit.', Profit = $40 − $15 = $25.]
+  tip: A real stand on a sunny day is the best economics lesson there is.
+  q: ['# Revenue $60, costs $22. Profit? = 38 :: 60 − 22.', '? A baker selling bread is a | consumer | *producer | tax | voter :: Makes goods.', '? To increase profit, a business could | *lower costs or sell more | give everything away | raise costs | close :: Revenue up or costs down.']
+  r: ['# Sold 25 cookies at $2. Ingredients cost $15. Profit? = 35 :: 50 − 15.']
+  id: producers-consumers-profit
+- t: Being a Responsible Citizen
+  d: 3
+  tags: [civics, rights, responsibilities]
+  hook: You have the right to use the park. Do you also have a responsibility to it?
+  idea: '**Rights** are freedoms (speech, safety, education). **Responsibilities** are duties (follow laws, respect others, care for shared spaces, stay informed). Communities work when people do both. Heroes like Cesar Chavez organised peacefully to change unfair rules.'
+  tip: Do a family service project (park cleanup) and talk about responsibility afterwards.
+  q: ['~ Sort | Rights: speaking freely, going to school / Responsibilities: following laws, picking up litter :: Freedoms vs. duties.', '? Cesar Chavez worked to | *improve farmworkers'' lives peacefully | build roads | invent computers | lead an army :: Labour rights.', '@ Describe a responsibility that comes with one of your rights. | Names a right | Matching responsibility | Example']
+  r: ['? Voting is both a right and a | punishment | *responsibility | tax | law :: Civic duty.']
+  id: being-responsible-citizen
+o:
+- t: The Pop-Up Market Business Plan
+  set: Provide play money and a price sheet for supplies (cups $0.10, lemons $0.25 each, sugar $2/bag).
+  ask: Plan a lemonade stand for the city's weekend market. Decide your price, estimate costs and sales, and calculate expected profit. The city charges a $5 permit fee — include it.
+  mat: [Price sheet, Play money, Paper]
+  tw: It rains on Saturday and you only sell half. Do you still make a profit? What would you change next time?
+  r: ['Correct costs, revenue and profit including the permit.', Recalculates for the rain scenario and adapts., Explains producer decisions and the role of the city fee.]

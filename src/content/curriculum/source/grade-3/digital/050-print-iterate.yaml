@@ -1,0 +1,43 @@
+t: Printing, Testing & Improving
+id: print-iterate
+qtr: 4
+idea: A 3D printer turns a design into an object layer by layer. Testing printed parts reveals problems that only appear in the real world.
+std: ['ISTE: 4c Develop, test and refine prototypes', 'CSTA: 1B-AP-13 Iterative development with user feedback', 'NGSS: 3-5-ETS1-3 Fair tests and failure points', 'Cambridge Primary Computing: Stage 4 Design and iteration', 'IB PYP: Design cycle']
+p:
+- t: Slicing Settings
+  d: 3
+  tags: [3d_printing, slicing, settings]
+  hook: The same model can print in 20 minutes or 3 hours. The difference is the slicer settings.
+  idea: A **slicer** turns a 3D model into printer instructions. **Layer height** (thin = smooth but slow), **infill** (inside fill %, more = stronger and heavier), and **supports** (for overhangs) change time, strength and look.
+  tip: Print two test cubes with 10% and 50% infill and squeeze them. Data beats explanation.
+  q: ['? Higher infill makes a part | *stronger and slower to print | weaker | invisible | faster :: More material.', '? Thinner layers make a print | rougher | *smoother but slower | faster | stronger only :: More layers.', '? A slicer | *turns a model into layer-by-layer instructions | melts plastic | designs models | paints prints :: Toolpaths.']
+  r: ['? Supports are needed for | *overhangs | flat bottoms | small holes only | colour :: Unsupported parts sag.']
+  id: slicing-settings
+- t: Print Failures as Clues
+  d: 3
+  tags: [3d_printing, troubleshooting, iteration]
+  int: [mystery]
+  hook: The print looks like spaghetti. Or it peeled off the bed. Or the top has holes. Each failure is a clue.
+  idea: 'Common failures: **poor bed adhesion** (warping, detaching), **stringing** (fine hairs), **spaghetti** (part came loose), **under-extrusion** (gaps). Each has a cause and a fix: level the bed, clean it, adjust temperature, add a brim.'
+  tip: Keep a 'failure museum' shelf with labels. Failures become teaching tools.
+  q: ['? A print peels off the bed mid-print. Try | *cleaning and levelling the bed, or adding a brim | more infill | thinner walls | painting it :: Adhesion.', '? Thin hairs between parts are | warping | *stringing | supports | infill :: Oozing filament.', '@ Describe a failure and how you''d test a fix. | Names the failure | Possible cause | One change, then reprint']
+  r: ['? A brim helps | *the first layer stick to the bed | the top look smooth | speed | colour :: Bigger footprint.']
+  id: print-failures-as-clues
+- t: Version 2 Is Better
+  d: 4
+  x: 1
+  tags: [iteration, testing, design]
+  int: [inventing]
+  hook: Version 1 of every product is a draft. Version 2 is where the real design happens.
+  idea: '**Iterative design**: test V1 against criteria, record problems with **evidence** (measurements, photos), change the design, print V2, and compare. Keep a **design log** so you remember what changed and why.'
+  tip: The design log matters more than the print. Photo every version.
+  q: ['? A design log records | *each version, test results and changes | only the final photo | the printer price | nothing :: Evidence of iteration.', '? V1 of a phone stand tips over. Best change: | *widen the base | make it taller | change the colour | print faster :: Fix the failure point.', '@ What would you write in a design log after a failed test? | What failed | Measurement or photo | Planned change']
+  r: ['? Iterative design means | *improving through repeated testing | one perfect try | copying | guessing :: Loops.']
+  id: version-2-is-better
+o:
+- t: The Toy Designer Pitch
+  set: Prepare a small budget (e.g., 30 g of filament, 2 hours of printing).
+  ask: Design a small toy or puzzle for a younger child, print (or simulate print time in the slicer), test it with your 'user', and pitch V1 and V2 with your design log.
+  mat: [Tinkercad, Slicer software, 3D printer (optional), Design log]
+  tw: The parent says small parts are a choking hazard for under-3s. What design changes make it safe?
+  r: [V1 → V2 improvement supported by test evidence., 'Applies a safety criterion (size, edges) in the redesign.', Clear pitch with slicer settings and trade-offs.]

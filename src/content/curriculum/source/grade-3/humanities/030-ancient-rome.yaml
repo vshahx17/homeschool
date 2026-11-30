@@ -1,0 +1,42 @@
+t: Ancient Rome
+id: ancient-rome
+qtr: 2
+idea: Rome grew from a small republic into a vast empire held together by roads, laws and engineering — and its ideas still shape governments today.
+std: ['CA HSS: 6.7 (enriched) Ancient Rome', 'C3: D2.Civ.3.3-5 Purposes of rules and laws', 'IB PYP: How We Organise Ourselves', 'Cambridge Primary: Global Perspectives Stage 4 Governance']
+p:
+- t: Republic to Empire
+  d: 3
+  tags: [rome, republic, empire, government]
+  hook: Romans hated kings so much they threw theirs out. 500 years later they had an emperor with even more power. How did that happen?
+  idea: The **Roman Republic** elected senators and consuls to represent citizens — a **representative** system. Civil wars and powerful generals (Julius Caesar) ended it; **Augustus** became the first emperor, ruling a huge empire.
+  tip: Compare Rome's Senate with today's US Senate. Same name, similar ideas.
+  q: ['? In a republic, citizens | *elect representatives | obey a king | all vote on every law | have no say :: Representation.', '? The first Roman emperor was | Julius Caesar | *Augustus | Romulus | Nero :: Augustus, 27 BCE.', '@ Why might a republic be harder to keep than a monarchy? | Needs cooperation | Power struggles | Citizens must participate']
+  r: ['? The US government borrowed the idea of a Senate from | Egypt | *Rome | China | Sparta :: The Roman Senate.']
+  id: republic-empire
+- t: Roads, Aqueducts & Arches
+  d: 3
+  tags: [rome, engineering, technology]
+  int: [building, engineering]
+  hook: Some Roman roads and bridges are still used after 2,000 years. What did Romans know about building that made things last?
+  idea: Romans mastered the **arch** (spreads weight sideways), **concrete**, and **aqueducts** that carried water downhill for miles using a gentle slope. 80,000 km of roads moved armies, traders and ideas.
+  cpa: [Build an arch from sugar cubes or foam blocks with a keystone., Draw an aqueduct's slope from hills to city., 'Arch: weight pushes outward and down into the pillars.']
+  tip: The sugar-cube arch only stands when the keystone goes in — a great 'aha' moment.
+  q: ['? Aqueducts moved water using | pumps | *gravity on a gentle slope | horses | magic :: Slight downhill slope.', '? The keystone of an arch | *locks the arch so weight spreads to the sides | is decoration | is the lightest stone | is at the bottom :: It holds the arch together.', '? Roman roads helped the empire by | *moving armies and trade quickly | blocking enemies | growing food | collecting rain :: Connection.']
+  r: ['? Romans invented a strong building material called | steel | *concrete | plastic | glass :: Roman concrete.']
+  id: roads-aqueducts-arches
+- t: Laws for Everyone
+  d: 4
+  tags: [rome, law, civics]
+  hook: In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.
+  idea: The **Twelve Tables** (450 BCE) put Roman law in public view. Ideas like **innocent until proven guilty** and the right to present evidence began in Roman law and live on in courts today.
+  tip: Discuss a family rule that should be 'written down' so it's fair to everyone.
+  q: ['? Why did ordinary Romans want written laws? | *So rules couldn''t be secretly changed | to decorate walls | to learn to read | for fun :: Fairness and transparency.', '? ''Innocent until proven guilty'' means | *the accused is treated as innocent unless evidence proves otherwise | everyone is guilty | judges decide alone | no trials :: Burden of proof.', '@ Write one fair rule for your house and explain why it should be public. | A clear rule | Applies to everyone | Why public matters']
+  r: ['? The Twelve Tables were | *Rome''s first written laws | dining tables | temples | maps :: 450 BCE.']
+  id: laws-everyone
+o:
+- t: The Aqueduct Engineers' Guild
+  set: Provide paper towel tubes cut in half, tape, books to make a hill, a cup of water and a bowl 'city'.
+  ask: The city of Roma Nova needs water from the hills 1 metre away. Build an aqueduct that delivers water without spilling, and explain how the slope works.
+  mat: [Paper tubes or foil channels, Tape, Books, Cup of water, Bowl]
+  tw: Your slope is too steep and water splashes out at the city. What do you change, and why did the Romans use such gentle slopes?
+  r: [Delivers water using a continuous downward slope., Adjusts the gradient and explains erosion/overflow., Connects the model to Roman engineering.]

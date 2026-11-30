@@ -1,0 +1,42 @@
+t: Digital Citizenship & AI
+id: citizenship-ai
+qtr: 4
+idea: Being online is like being in a city — there are kind people, tricksters and rules. Smart citizens protect privacy, check facts and understand how AI works.
+std: ['ISTE: 2 Digital Citizen', 'CSTA: 1B-NI-05 Protect personal information', 'CSTA: 1B-IC-18 Computing''s effects on society', 'Common Sense Media: Digital Citizenship Grade 3–4', 'AI4K12: Big Idea 3 Learning', 'Cambridge Primary Computing: Stage 4 Connected world', 'IB PYP: Who We Are']
+p:
+- t: Privacy & Passwords
+  d: 2
+  tags: [privacy, security, passwords]
+  hook: Would you tell a stranger your address and when your family is on vacation? Online, people do it by accident every day.
+  idea: '**Personal information** (full name, address, school, birthday, photos with location) should stay private. Strong **passwords** are long passphrases (`purple-tiger-eats-37-tacos`) and never shared except with parents.'
+  tip: Make a family rule list together and post it near the computer.
+  q: ['? Which is the strongest password? | 1234 | password | *blue-river-jumps-82-moons | his name :: Long and unusual.', '~ Sort | Private: home address, school name, password / OK to share: favourite colour, a drawing without your name :: Protect identifying info.', '? A game asks for your home address to win a prize. You | *ask a parent first | type it in | share a friend''s | ignore all rules :: Check with an adult.']
+  r: ['? You may share your password with | your best friend | *a parent | anyone nice | a game :: Parents only.']
+  id: privacy-passwords
+- t: Fact-Checking Online
+  d: 3
+  tags: [media_literacy, fact_checking, sources]
+  hook: '"Scientists discover a dog that can speak French!" The website looks real. How can you tell if it''s true?'
+  idea: 'Check: **Who** made it? **When**? Do other **reliable sources** say the same (lateral reading)? Is it trying to make you feel strongly or **sell** something? Photos can be edited or AI-generated.'
+  tip: Play 'real or fake headline' with a mix of true weird news and invented ones.
+  q: ['? Lateral reading means | reading sideways | *checking what other sources say about a claim | reading only the headline | reading fast :: Open new tabs to verify.', '? A red flag for a fake story is | it has sources | *it makes you angry or shocked and has no author | it''s from a museum | it''s old :: Emotional, anonymous.', '@ How would you check if a viral animal photo is real? | Search other sources | Check the creator | Look for editing or AI signs']
+  r: ['? Reliable sources usually show | *an author, a date and evidence | only pictures | no names | ads :: Transparency.']
+  id: fact-checking-online
+- t: How AI Learns
+  d: 4
+  tags: [ai, machine_learning, bias]
+  int: [robots]
+  hook: An AI can recognise cats in photos without anyone writing 'cat rules'. How did it learn?
+  idea: '**Machine learning** finds patterns in lots of **examples** (training data). If the examples are limited or **biased**, the AI makes mistakes. AI predicts; it doesn''t ''know'' things like people do, so we should check its answers.'
+  cpa: [Sort 20 picture cards into 'cat' and 'not cat' and write the rule you used., Draw training data → model → prediction., Biased data → biased predictions.]
+  tip: Try Teachable Machine (free, in the browser) to train a model on hand gestures.
+  q: ['? An AI trained only on photos of orange cats might | *fail to recognise black cats | recognise every cat | become a cat | refuse to work :: Limited training data.', '? Training data is | *the examples an AI learns from | the computer''s battery | the screen | a password :: Examples.', '@ Why should you double-check an AI''s answer? | It can be wrong | It predicts from patterns | Data may be biased']
+  r: ['? Bias in AI often comes from | *unbalanced training data | the keyboard | colours | electricity :: Data shapes predictions.']
+  id: how-ai-learns
+o:
+- t: The AI Ethics Panel
+  set: Prepare a scenario card — 'A school wants an AI camera to check who is paying attention in class.'
+  ask: You're on the ethics panel. Explain how the AI might be trained, two ways it could be wrong or unfair, and your recommendation.
+  mat: [Scenario card, Paper for notes]
+  tw: The company says the AI is '99% accurate'. In a school of 500, how many students could it wrongly flag each day, and does that change your view?
+  r: [Explains training data and two specific failure risks., Calculates 5 wrongly flagged students and weighs the impact., 'Gives a reasoned, respectful recommendation.']

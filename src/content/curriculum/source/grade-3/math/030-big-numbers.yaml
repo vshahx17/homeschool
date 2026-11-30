@@ -1,0 +1,44 @@
+t: Numbers to 10,000 & Estimation
+id: big-numbers
+qtr: 2
+idea: Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.
+std: ['CCSS: 3.NBT.A.1 Round to the nearest 10 or 100', 'CCSS: 4.NBT.A.2 Read and compare multi-digit numbers', 'Singapore Dimensions (approach): Numbers to 10,000', 'Cambridge Primary Mathematics: Stage 4 Number — place value to 10,000', 'Singapore Dimensions: 3A Numbers to 10,000']
+p:
+- t: Thousands Make the World
+  d: 2
+  tags: [place_value, thousands]
+  int: [space, nature]
+  hook: Mount Tamalpais is 2,574 feet tall. What does each digit tell you about how tall it is?
+  idea: 'Ten hundreds make a **thousand**. In 2,574: 2 thousands, 5 hundreds, 7 tens, 4 ones. Expanded form: `2,000 + 500 + 70 + 4`. The comma separates thousands so big numbers are easy to read.'
+  cpa: [Stack 10 hundred-flats into a thousand-cube (or draw it)., 'Draw place-value columns for 2,574.', '2,574 = 2,000 + 500 + 70 + 4.']
+  tip: Read numbers from the real world (house prices, distances, heights) and ask him to say each place.
+  q: ['? What is the value of 6 in 3,642? | 6 | 60 | *600 | 6,000 :: It''s in the hundreds place.', '# Write 4,000 + 300 + 9 as a number. = 4309 :: No tens, so a 0 holds the tens place.', '? Which is greatest? | 3,999 | 3,909 | *4,001 | 3,990 :: Compare thousands first: 4 > 3.']
+  r: ['# How many hundreds are in 2,500? = 25 :: 2 thousands = 20 hundreds, plus 5 hundreds.']
+  id: thousands-make-world
+- t: Rounding to Landmarks
+  d: 3
+  tags: [rounding, estimation, number_line]
+  hook: Is 347 closer to 300 or 400? Picture it on a number line and the answer jumps out.
+  idea: '**Rounding** finds the nearest landmark number. Put the number on a line between two landmarks and see which is closer. Halfway (350) rounds up by convention.'
+  cpa: [Tape a 300–400 number line on the floor and stand at 347., 'Draw the line, mark 350 as halfway, place 347.', '347 → 300 (nearest hundred), 350 (nearest ten).']
+  tip: Rounding is a picture, not a rule. Ask 'which landmark are you closer to?'
+  q: ['# Round 682 to the nearest hundred. = 700 :: 682 is past 650, so closer to 700.', '# Round 4,449 to the nearest hundred. = 4400 :: 4,449 is below 4,450.', '? Which number rounds to 500 (nearest hundred)? | 449 | *463 | 551 | 405 :: 463 is between 450 and 550.']
+  r: ['# Round 2,375 to the nearest ten. = 2380 :: 5 in the ones rounds up.']
+  id: rounding-landmarks
+- t: Estimate, Then Check
+  d: 3
+  tags: [estimation, addition, subtraction]
+  int: [food, markets]
+  hook: The grocery bill says $412, but you bought things costing $98, $203 and $47. Without a calculator, does $412 look right?
+  idea: 'Estimate first: `100 + 200 + 50 = 350`. If the real answer is far from the estimate, something went wrong. **Estimation** is a mistake detector.'
+  tip: Make 'estimate first' a habit for every word problem. It's a lifelong skill.
+  q: ['? 298 + 512 is about | 700 | *800 | 900 | 1,000 :: 300 + 500 = 800.', '? Someone says 703 − 298 = 505. Is it reasonable? | Yes | *No, it should be about 400 | No, it should be about 1,000 | Can''t tell :: 700 − 300 = 400, so 505 is suspicious (real: 405).', '@ Why estimate before calculating? | Catches mistakes | Quick check | Knows roughly what to expect']
+  r: ['? 51 + 49 + 98 is about | *200 | 150 | 250 | 300 :: 50 + 50 + 100.']
+  id: estimate-then-check
+o:
+- t: The Mountain Ranking Board
+  set: Write these heights on cards — Mt. Diablo 3,849 ft, Mt. Tam 2,574 ft, Mt. Hamilton 4,265 ft, Mission Peak 2,517 ft.
+  ask: You're the park ranger. Order the mountains from tallest to shortest, round each to the nearest hundred for the brochure, and tell me roughly how much taller the tallest is than the shortest.
+  mat: [4 index cards with heights, Pencil]
+  tw: The brochure printer rounds to the nearest thousand instead. Now two mountains look the same height. Which ones, and is that a problem?
+  r: ['Orders correctly and rounds to 3,800 / 2,600 / 4,300 / 2,500.', 'Sees Mt. Tam and Mission Peak both become 3,000 and discusses lost detail.', Explains rounding with landmarks or a number line.]

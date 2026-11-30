@@ -1,0 +1,57 @@
+t: Matter & Its Changes
+id: matter-changes
+qtr: 4
+idea: All matter is made of particles too small to see. Matter has measurable properties, and its total weight is conserved in any change. Some changes are reversible (melting, dissolving) and some make new substances (rusting, baking).
+std: ['NGSS: 5-PS1-1 Matter is made of particles too small to be seen', 'NGSS: 5-PS1-2 Weight is conserved in changes', 'NGSS: 5-PS1-3 Identify materials by properties', 'NGSS: 5-PS1-4 Mixing substances can form new substances', 'Cambridge Primary Science: Stage 5–6 Chemistry — states of matter, reversible and irreversible changes, solutions', 'Singapore Primary Science: Diversity of materials; Cycles — changes of state', 'IB PYP: How the world works — materials and change']
+p:
+- t: Particles & States of Matter
+  d: 3
+  tags: [particles, states_of_matter, solids_liquids_gases]
+  int: [cooking, science_magic]
+  hook: You can smell cookies baking from another room. How did the smell travel to your nose?
+  idea: All matter is made of tiny **particles** always moving. In a **solid** they're packed and vibrate in place; in a **liquid** they slide past each other; in a **gas** they zoom apart and spread out. Heating makes particles move faster, causing melting and evaporating.
+  cpa: [Put food colouring in hot and cold water; compare how fast it spreads., 'Draw particle diagrams for ice, water and steam.', Heat → faster particles → change of state.]
+  tip: 'Play ''be the particles'': stand close and wiggle (solid), shuffle around (liquid), run around the room (gas).'
+  q: ['? Food colouring spreads faster in hot water because the particles | *move faster | are bigger | stop moving | sink :: Heat speeds particles.', '> Order from most tightly packed to most spread out | Solid | Liquid | Gas :: Particle spacing.', '? You smell cookies from far away because | *gas particles spread through the air | smells are light waves | your nose is strong | air is solid :: Gas spreads.']
+  r: ['? Water boiling into steam is a change from | *liquid to gas | solid to liquid | gas to liquid | liquid to solid :: Evaporating or boiling.']
+  id: particles-states-matter
+- t: Properties & Identifying Materials
+  d: 3
+  tags: [properties, density, solubility, materials]
+  int: [detective, cooking]
+  hook: Salt and sugar both look like white crystals. Without tasting, how could a scientist tell them apart?
+  idea: 'Materials can be identified by **properties**: colour, hardness, **magnetism**, **conductivity**, **solubility** (does it dissolve?), how it reacts, and **density** (does it float or sink?). Scientists measure properties instead of guessing.'
+  cpa: ['Test 5 white powders (salt, sugar, baking soda, flour, cornstarch) with water, vinegar and iodine.', Build a properties table with tick marks., Properties are clues; tests are evidence.]
+  tip: Turn it into a 'mystery powder' case. He gets a sample and the evidence table, and must name it.
+  q: ['? Baking soda fizzes in vinegar but flour doesn''t. This is a | *property that helps identify it | coincidence | colour property | magnetic property :: Reactions are properties.', '~ Sort by test result | Dissolves in water: salt, sugar / Does not dissolve: sand, flour :: Solubility.', '? An ice cube floats in water because ice is | *less dense than water | heavier | magnetic | hot :: Less dense floats.']
+  r: ['? Which property would separate iron filings from sand? | *Magnetism | Colour | Smell | Taste :: A magnet pulls iron.']
+  id: properties-identifying-materials
+- t: Conservation of Mass
+  d: 4
+  tags: [conservation_of_mass, measurement, chemical_change]
+  int: [cooking, science_magic]
+  hook: When sugar dissolves in tea, it seems to vanish. Did the sugar's weight disappear too?
+  idea: 'In any change, **mass is conserved**: the total weight before equals the total weight after, as long as nothing escapes. Dissolved sugar is still there, spread as particles. If a gas escapes (fizzing), the open container weighs less, but a sealed one doesn''t.'
+  cpa: ['Weigh water and salt separately, then mixed.', Seal baking soda and vinegar in a bottle with a balloon; weigh before and after., Mass before = mass after.]
+  tip: The sealed vs. open fizz test is a powerful 'aha'. Use a kitchen scale in grams.
+  q: ['# 200 g of water and 30 g of salt are mixed. What is the total mass? = 230 g :: Mass is conserved.', '? An open cup of fizzing baking soda and vinegar weighs less afterward because | *gas escaped into the air | mass was destroyed | it got colder | the scale broke :: Seal it and the mass stays.', '@ Explain where the sugar ''went'' when it dissolved. | Still there as tiny particles | Mass is the same | Evidence such as taste or weight']
+  r: ['? In a sealed container, a reaction''s total mass | *stays the same | increases | decreases | vanishes :: Conservation of mass.']
+  id: conservation-mass
+- t: Chemical vs. Physical Changes
+  d: 4
+  tags: [chemical_change, physical_change, reactions]
+  int: [cooking, science_magic]
+  hook: You can melt chocolate and let it go solid again, but you can never un-bake a cake. What's the difference?
+  idea: 'In a **physical change**, the substance stays the same (melting, freezing, cutting, dissolving) and can often be reversed. In a **chemical change**, **new substances** form (burning, rusting, baking, fizzing). Clues: gas bubbles, colour change, light or heat, a new smell.'
+  cpa: [Compare melting butter with toasting bread., Make a two-column chart of clues for each change., Physical = same stuff; chemical = new stuff.]
+  tip: The kitchen is the best chemistry lab. Point out chemical changes while cooking dinner.
+  q: ['~ Sort the changes | Physical: ice melting, tearing paper, dissolving salt / Chemical: iron rusting, wood burning, baking a cake :: New substance or not.', '? Which is a clue for a chemical change? | Shape change | *New gas bubbles forming | Melting | Cutting :: New substances often make gas.', '? Rust forming on a bike is a chemical change because | *a new substance (iron oxide) forms | it''s red | it''s slow | it''s outdoors :: New substance.']
+  r: ['? Freezing juice into an ice pop is | *physical | chemical | both | neither :: Same substance, new state.']
+  id: chemical-physical-changes
+o:
+- t: The Mystery Powder Case
+  set: Label 3 cups A, B and C with salt, baking soda and cornstarch (unknown to the student). Provide water, vinegar, a dropper, magnifying glass and a properties chart.
+  ask: Identify the three mystery powders using tests, not taste. Record the evidence and explain each conclusion.
+  mat: [3 labelled cups of white powders, Water, Vinegar, Droppers, Magnifying glass, Properties chart]
+  tw: A new powder D fizzes in vinegar and dissolves in water. Your chart says that's baking soda, but a friend thinks it's a mixture of two powders. How would you test that?
+  r: [Correctly identifies all three with a recorded test for each., 'Designs a test that separates mixtures, such as adding water first then vinegar.', 'Explains with properties, physical vs. chemical, and evidence.']

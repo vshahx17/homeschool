@@ -1,0 +1,46 @@
+t: Native California
+id: native-california
+qtr: 2
+idea: California's first peoples formed over a hundred distinct nations, speaking dozens of languages, each adapted to its region, from coast to desert to mountains. They built rich cultures through trade, skilled crafts and careful use of the land, and their communities continue today.
+std: ['CA HSS: 4.1 Physical and human geography of California', 'CA HSS: 4.2.1 Major nations of California Indians and their use of resources', 'C3: D2.Geo.4.3-5 Environment shapes culture', 'C3: D2.His.2.3-5 Change and continuity', 'Cambridge Primary Global Perspectives: Stage 5 Culture and diversity', 'IB PYP: Sharing the Planet']
+p:
+- t: California's Regions
+  d: 3
+  tags: [california_geography, regions, physical_maps]
+  int: [maps, nature]
+  hook: In one day in California you can surf in the ocean, drive through desert, and throw snowballs in the mountains. How does one state hold so many worlds?
+  idea: 'California has four main regions: the **coast**, the **mountains** (Sierra Nevada, Cascades), the **Central Valley** and the **deserts** (Mojave, Colorado). Each has different **climate, landforms and resources**, which shaped how people lived there.'
+  cpa: [Make a salt-dough relief map of California., Colour-code the four regions on an outline map., Region → climate → resources → way of life.]
+  tip: If you've visited any of these places, pull out the photos and place them on the map.
+  q: ['~ Sort features by region | Coast: beaches, redwoods / Mountains: Sierra Nevada, Lake Tahoe / Desert: Mojave, Death Valley / Central Valley: farmland, Sacramento River :: Four regions.', '? Most of California''s fruit and vegetables are grown in the | *Central Valley | Mojave Desert | Sierra Nevada | ocean :: Flat, fertile land with river water.', '? Death Valley is famous for being | *extremely hot and dry | snowy | full of redwoods | under the ocean :: Desert region.']
+  r: ['? The Sierra Nevada is a | *mountain range | desert | valley | river :: Mountains on the east side.']
+  id: californias-regions
+- t: Peoples of the Land
+  d: 3
+  tags: [california_indians, culture, adaptation]
+  int: [nature, history]
+  hook: The Chumash built plank canoes for the ocean, while the Miwok gathered acorns in the foothills. How did the land decide what people built?
+  idea: California's Indigenous nations include the **Chumash** (coast, plank canoes called *tomols*), **Ohlone** (Bay Area), **Miwok** and **Maidu** (foothills), **Yurok** and **Hupa** (redwood rivers, salmon), and **Mojave** (desert, Colorado River farming). **Acorns** were a key food, carefully leached to remove bitter tannins.
+  cpa: [Look at a map of California nations; find the one where you live., 'Make a chart: nation, region, homes, food, tools.', Adapt to the environment.]
+  tip: Many nations have websites or cultural centres today. Visit one or read their own descriptions of their history.
+  q: ['? The Chumash used plank canoes because they lived | *on the coast and islands | in the desert | on mountains | far from water :: Ocean resources.', '? Acorns had to be soaked or leached before eating to | *remove bitter tannins | make them sweet like candy | grow them | dye them :: A sophisticated food technology.', '@ Choose one California nation and explain how its environment shaped its way of life. | Names the nation and region | Food or homes | Cause-and-effect link']
+  r: ['? California Indian nations | *still exist and keep their cultures today | all disappeared | lived only in the desert | spoke one language :: Living communities.']
+  id: peoples-land
+- t: Trade, Baskets & Knowledge
+  d: 3
+  tags: [trade, craft, land_management]
+  int: [art, nature]
+  hook: Pomo baskets are woven so tightly they can hold water, and some are smaller than a fingernail. What does that tell you about the people who made them?
+  idea: California nations **traded** shells, obsidian, salt and acorns across long distances; shell beads served as money. They made world-famous **baskets** and managed the land with **controlled burns** to clear brush and help plants grow. Today, fire agencies learn from these practices.
+  cpa: [Weave a small paper or yarn basket., Draw a trade-route map with goods moving between regions., Traditional knowledge = science from long observation.]
+  tip: Look up the connection between cultural burning and modern wildfire prevention. It's a powerful real-world link.
+  q: ['? Shell beads in Native California were often used as | *money for trade | decorations only | tools for fishing | roof tiles :: A currency.', '? Controlled burns helped by | *clearing brush and encouraging new plant growth | destroying villages | making smoke signals | cooling the land :: Careful land management.', '? A coastal nation might trade shells for | *obsidian from the mountains | ocean water | sand | seaweed only :: Different regions, different resources.']
+  r: ['? Obsidian is a volcanic glass used to make | *sharp tools and arrowheads | baskets | food | canoes :: Igneous rock again!']
+  id: trade-baskets-knowledge
+o:
+- t: The Living Map
+  set: Provide an outline map of California, regional resource cards (acorns, salmon, shells, obsidian, tule reeds, mesquite) and a list of 6 nations.
+  ask: Place each nation and its key resources on the map, then explain how two nations from different regions might have traded and why.
+  mat: [Outline map of California, Resource cards, Nation list, Markers]
+  tw: A textbook from the 1950s describes California Indians only in the past tense. What's wrong with that, and how would you rewrite it?
+  r: [Places nations and resources in correct regions., Explains living cultures today and the problem with past-tense-only accounts., Clear trade explanation using resources and geography.]

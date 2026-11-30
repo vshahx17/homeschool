@@ -1,0 +1,46 @@
+t: Data & Shapes
+id: data-shapes
+qtr: 4
+idea: Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.
+std: ['CCSS: 3.MD.B.3 Scaled picture and bar graphs', 'CCSS: 3.G.A.1 Quadrilateral categories', 'Cambridge Primary: Stage 4 Statistics', 'Singapore Dimensions: 3B Graphs and geometry', 'IB PYP: Mathematics — data handling']
+p:
+- t: Scaled Bar Graphs
+  d: 3
+  tags: [data, graphs, scale]
+  int: [animals, sports]
+  hook: A graph shows 3 dog icons for 'beagles', but each icon means 5 dogs. How many beagles really came to the park?
+  idea: On a **scaled graph**, each mark stands for more than one. Read the **key** first. With 1 icon = 5, three icons = 15. Half an icon = 2 or 3? Look for half-icons meaning half the scale.
+  cpa: [Survey the family's favourite fruits and make a pictograph with stickers., Redraw it as a bar graph with a scale of 2., 'Compare: ''how many more'' = subtract bar heights.']
+  tip: Collect real data (cars by colour on a walk). Your own data is always more interesting.
+  q: ['# Each ★ = 4 votes. Pizza got ★★★★★. How many votes? = 20 :: 5 × 4.', '# A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer? = 15 :: 35 − 20.', '? A graph has a scale of 10 and a bar halfway between 30 and 40. What''s its value? | 30 | *35 | 40 | 3.5 :: Halfway between 30 and 40.']
+  r: ['# Each 🍎 = 2. Row has 7 apples. How many? = 14 :: 7 × 2.']
+  id: scaled-bar-graphs
+- t: Quadrilateral Family Tree
+  d: 3
+  tags: [geometry, quadrilaterals, classification]
+  int: [puzzles, building]
+  hook: Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.
+  idea: A **quadrilateral** has 4 sides. A **parallelogram** has 2 pairs of parallel sides. A **rectangle** is a parallelogram with 4 right angles. A **rhombus** has 4 equal sides. A **square** is both a rectangle and a rhombus!
+  cpa: [Build shapes with straws and pipe-cleaner joints; squish a square into a rhombus., Draw a family tree (Venn diagram) of quadrilaterals., Square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral.]
+  tip: The straw model is magic. Pushing a square into a rhombus shows what stays (sides) and what changes (angles).
+  q: ['? Is every square a rectangle? | *Yes, it has 4 right angles | No, its sides are equal | Only big squares | No, squares aren''t parallelograms :: Squares meet every rectangle rule.', '? Which shape is ALWAYS a rhombus? | Rectangle | *Square | Trapezoid | Parallelogram :: Squares always have 4 equal sides.', '~ Sort by right angles | 4 right angles: square, rectangle / Not always: rhombus, parallelogram, trapezoid :: Only squares and rectangles must have 4 right angles.']
+  r: ['? A rectangle with 4 equal sides is a | rhombus only | *square | trapezoid | kite :: Equal sides + right angles = square.']
+  id: quadrilateral-family-tree
+- t: Line Plots & Measuring Data
+  d: 3
+  x: 1
+  tags: [data, line_plot, fractions]
+  int: [nature]
+  hook: Measure 10 leaves from the backyard to the nearest half inch. What size is most common?
+  idea: A **line plot** puts an X above a number line for each measurement. It shows the **most common** value, the **range** (biggest − smallest), and clusters.
+  tip: Real measuring of real objects. The data will be messy, and that's the point.
+  q: ['# Lengths 3, 4, 4, 5, 4, 6 in. Which length is most common? = 4 :: 4 appears 3 times.', '# Same data. What is the range? = 3 :: 6 − 3.', '@ What does a cluster of Xs on a line plot tell you? | Many values are close | Typical size | Fewer outliers']
+  r: ['# Data 2, 2, 3, 7. Range? = 5 :: 7 − 2.']
+  id: line-plots-measuring-data
+o:
+- t: The Backyard Bird Survey
+  set: Prepare a tally sheet with 5 bird types (or use a printed photo set of 30 birds).
+  ask: You're a junior ornithologist. Tally the birds, make a bar graph with a sensible scale, and write two true sentences comparing the birds.
+  mat: [Tally sheet or bird photos, Grid paper, Ruler]
+  tw: The park manager wants the graph to fit on a small sign with only 6 squares of height. What scale will you use now, and what detail do you lose?
+  r: [Accurate tallies and bars with a labelled scale., Chooses a larger scale and notes half-marks or rounding., Comparison sentences use 'more than / fewer than' with numbers.]

@@ -1,0 +1,57 @@
+t: Measurement, Area & Perimeter
+id: measurement
+qtr: 3
+idea: Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.
+std: ['CCSS: 3.MD.A.1 Time to the minute and elapsed time', 'CCSS: 3.MD.A.2 Mass and liquid volume', 'CCSS: 3.MD.C.7 Area by multiplying', 'CCSS: 3.MD.D.8 Perimeter', 'Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time', 'Singapore Dimensions: 3B Area and perimeter']
+p:
+- t: Elapsed Time on a Timeline
+  d: 3
+  tags: [time, elapsed_time, number_line]
+  int: [sports, travel]
+  hook: Soccer practice starts at 3:45 and ends at 5:20. How long is it? The clock makes it confusing, but a timeline makes it easy.
+  idea: 'Draw an **open timeline** and hop to friendly times: 3:45 → 4:00 (15 min) → 5:00 (1 h) → 5:20 (20 min). Total: **1 h 35 min**.'
+  cpa: ['Use a toy clock to move from 3:45 to 5:20.', Draw the timeline with labelled hops., 15 + 60 + 20 = 95 min = 1 h 35 min.]
+  tip: Use real family schedules (bedtime, swim lessons). Elapsed time sticks when it matters.
+  q: ['# A movie starts at 2:30 and ends at 4:10. How many minutes long? = 100 :: 2:30 → 3:00 (30), → 4:00 (60), → 4:10 (10).', '? A 45-minute class starts at 10:25. When does it end? | 10:70 | *11:10 | 11:25 | 10:65 :: 10:25 + 35 = 11:00, + 10 = 11:10.', '# How many minutes from 7:50 to 8:15? = 25 :: 10 + 15.']
+  r: ['# How many minutes from 1:40 to 2:05? = 25 :: 20 + 5.']
+  id: elapsed-time-timeline
+- t: Area Is Rows Times Columns
+  d: 2
+  tags: [area, multiplication, arrays]
+  hook: How many floor tiles cover a 6-by-8 room? You could count all of them... or be clever.
+  idea: '**Area** is how many unit squares cover a shape. A rectangle is an array of squares, so area = rows × columns: `6 × 8 = 48` square units.'
+  cpa: [Cover a rectangle with sticky notes and count rows and columns., Draw a grid rectangle and label length and width., Area = 6 × 8 = 48 sq units.]
+  tip: Say 'square units' every time; it separates area from perimeter.
+  q: ['# A rug is 5 ft by 9 ft. What is its area in square feet? = 45 :: 5 × 9.', '# A square has sides of 7 cm. Area in sq cm? = 49 :: 7 × 7.', '# A rectangle has area 36 and length 9. What is its width? = 4 :: 9 × 4 = 36.']
+  r: ['# Area of a 3 m by 12 m patio? = 36 :: 3 × 12.']
+  id: area-is-rows-times
+- t: Same Perimeter, Different Area
+  d: 4
+  tags: [area, perimeter, reasoning]
+  int: [animals, building]
+  hook: You have 20 m of fence for a rabbit pen. Which rectangle gives the rabbit the most room?
+  idea: '**Perimeter** is the distance around; **area** is the space inside. Shapes with the same perimeter can have very different areas. With 20 m: 1×9 = 9, 3×7 = 21, 5×5 = 25. The square wins.'
+  cpa: [Use a 20-unit string loop on grid paper and try different rectangles., 'Make a table: length, width, perimeter, area.', 'For a fixed perimeter, the closer to a square, the bigger the area.']
+  tip: The table is the key. Let him find the 'squarer is bigger' rule from his own data.
+  q: ['# A rectangle is 3 by 7. Perimeter? = 20 :: 3 + 7 + 3 + 7.', '? Perimeter 16. Which has the biggest area? | 1 × 7 | 2 × 6 | 3 × 5 | *4 × 4 :: 16 square units, the biggest.', '? Two rectangles have area 12. Which has the longer perimeter? | 3 × 4 | *1 × 12 | They''re the same | 2 × 6 :: 1 × 12 has perimeter 26; 3 × 4 has 14.']
+  r: ['# Perimeter of a 6 × 2 rectangle? = 16 :: 6 + 2 + 6 + 2.']
+  ext: With 24 m of fence and a wall on one side (no fence needed), what's the largest pen?
+  id: same-perimeter-different-area
+- t: Grams, Kilograms & Liters
+  d: 2
+  tags: [measurement, mass, volume, metric]
+  int: [food, cooking]
+  hook: A paperclip weighs about 1 gram. A big bottle of water is about 1 kilogram. How heavy is a watermelon?
+  idea: '**Mass** is measured in grams (g) and kilograms (kg): 1 kg = 1,000 g. **Liquid volume** is milliliters (mL) and liters (L): 1 L = 1,000 mL. Benchmarks help you estimate.'
+  cpa: [Weigh fruit on a kitchen scale; fill a 1-liter jug with cups., 'Draw a benchmark chart: paperclip, apple, bag of flour.', '2 kg = 2,000 g; 3 L = 3,000 mL.']
+  tip: Cooking together is the best measurement lesson. Let him read the scale.
+  q: ['? About how heavy is an apple? | 2 g | *200 g | 2 kg | 20 kg :: About 150–250 grams.', '# 4 L = ? mL = 4000 :: 1 L = 1,000 mL.', '# A bag of 3 kg of rice and a 500 g bag of beans. Total grams? = 3500 :: 3,000 + 500.']
+  r: ['? Best unit for a bathtub of water? | mL | *L | g | kg :: Liters measure larger volumes.']
+  id: grams-kilograms-liters
+o:
+- t: The Backyard Planner
+  set: Give him grid paper and say each square is 1 square meter.
+  ask: Design a backyard with a vegetable patch of exactly 24 square meters and a rabbit run. You have 22 meters of fencing for the rabbit run. Draw both, label sizes, and tell me the area and perimeter of each.
+  mat: [Grid paper, Ruler, Coloured pencils]
+  tw: The rabbit run must also touch the patch along one side so they share a fence. Does that let you make the run bigger?
+  r: [Patch is a valid 24 m² rectangle; run has perimeter 22., Sees a shared side saves fence and enlarges the run., Uses 'area' and 'perimeter' correctly with units.]

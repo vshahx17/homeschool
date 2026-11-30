@@ -1,0 +1,54 @@
+t: The Medieval World
+id: medieval-world
+qtr: 3
+idea: After Rome fell, different regions built very different worlds — feudal Europe, the Islamic Golden Age, and Tang/Song China — connected by trade and faith.
+std: ['CA HSS: 7.1–7.6 (enriched) Medieval civilisations', 'C3: D2.His.1.3-5 Context of events', 'IB PYP: Where We Are in Place and Time', 'Cambridge Primary: Global Perspectives Stage 4 Trade']
+p:
+- t: Castles & the Feudal Pyramid
+  d: 2
+  tags: [medieval, feudalism, europe]
+  int: [knights, building]
+  hook: In medieval Europe, a farmer gave crops to a knight, the knight served a lord, and the lord served the king. Why would anyone agree to that?
+  idea: '**Feudalism** traded land for loyalty and protection: king → lords → knights → peasants. Castles were defensive homes, built with moats, thick walls and towers when raids were common.'
+  cpa: [Build a feudal pyramid with blocks (fewest at the top)., Draw a castle and label its defences., Land ↔ loyalty ↔ protection.]
+  tip: Ask what each level gives and gets. Feudalism is a big trade agreement.
+  q: ['> Order the feudal pyramid from top | King | Lords | Knights | Peasants :: Fewest at the top.', '? Peasants worked the land in exchange for | gold | *protection and a place to live | votes | education :: Protection.', '? A moat helped a castle by | *making it hard to reach the walls | providing fish only | looking nice | cooling it :: Defence.']
+  r: ['? A knight received land from a lord in exchange for | *military service | taxes | crops only | nothing :: Loyalty and service.']
+  id: castles-feudal-pyramid
+- t: The House of Wisdom
+  d: 3
+  tags: [islamic_golden_age, science, mathematics]
+  int: [space, inventing]
+  hook: The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?
+  idea: During the **Islamic Golden Age** (around 800–1250 CE), scholars in Baghdad's **House of Wisdom** translated Greek and Indian books, and advanced **algebra** (al-Khwarizmi), optics (Ibn al-Haytham), astronomy and medicine. They spread Hindu–Arabic numerals.
+  tip: Show how Roman numerals make multiplication hard, then try it with Hindu–Arabic numerals.
+  q: ['? ''Algorithm'' comes from the name of | *al-Khwarizmi | Aristotle | Euclid | Caesar :: The mathematician of Baghdad.', '? The House of Wisdom was in | Rome | *Baghdad | London | Beijing :: Abbasid caliphate.', '? Hindu–Arabic numerals are easier than Roman numerals because | *they use place value and zero | they''re longer | they use letters | they''re older :: Place value.']
+  r: ['? Ibn al-Haytham studied | *light and vision | castles | farming | music only :: Optics.']
+  id: house-wisdom
+- t: Inventions of Tang & Song China
+  d: 3
+  tags: [china, inventions, technology]
+  int: [inventing]
+  hook: Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.
+  idea: Under the **Tang and Song dynasties**, China invented **movable-type printing**, the **compass** for navigation, **gunpowder**, and **paper money**. Civil service **exams** chose officials by merit, not birth.
+  tip: Make a simple compass with a magnetised needle on a floating cork — and link back to science magnets.
+  q: ['? The compass helped sailors because | *it shows direction using Earth''s magnetism | it measures speed | it makes wind | it counts stars :: Navigation.', '? China''s civil service exams chose officials by | birth | *merit | lottery | strength :: Tested knowledge.', '@ Which Chinese invention changed the world most? Give a reason. | Picks one | Reason with effect | Uses an example']
+  r: ['? Movable type made it easier to | *print many books | build walls | sail | fight :: Printing.']
+  id: inventions-tang-song-china
+- t: The Black Death & Change
+  d: 4
+  x: 1
+  tags: [medieval, disease, change]
+  hook: In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?
+  idea: The **Black Death** spread along trade routes. With fewer workers, survivors could demand **higher wages**, weakening feudalism. Historians study how disasters cause long-term **change**.
+  tip: 'Keep it age-appropriate: focus on cause and effect rather than grim details.'
+  q: ['? The plague spread fast along | mountains | *trade routes | deserts only | rivers only :: Ships and caravans.', '? After the plague, workers could ask for more pay because | *workers were scarce | they were richer | kings asked them | they had robots :: Supply and demand.', '@ How can a bad event cause a good change later? | A cause | An effect | Explains the link']
+  r: ['? The Black Death weakened | *feudalism | trade forever | the Roman Empire | China''s exams :: Labour changes.']
+  id: black-death-change
+o:
+- t: The Silk Road Caravan Council
+  set: Make three 'city' cards — Baghdad, Chang'an (Xi'an), Venice — each listing two goods and one idea it can share.
+  ask: You lead a caravan. Plan a route connecting all three cities, decide what to trade at each stop, and explain one idea (not a thing) your journey spreads.
+  mat: [City cards, World map, String for the route]
+  tw: News arrives of plague in one city. Do you change your route? Explain the trade-off.
+  r: [Sensible route and trades by region., Weighs risk vs. profit when plague appears., Explains how ideas travel along trade.]

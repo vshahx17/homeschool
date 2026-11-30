@@ -1,0 +1,41 @@
+t: The Argument Essay
+id: argument-essay
+qtr: 4
+idea: An argument essay organises a claim, reasons, evidence and counterclaims into paragraphs that lead the reader to a conclusion.
+std: ['CCSS: W.4.1 Opinion with logically ordered reasons', 'CCSS: W.5.1 (extension) Reasons supported by facts and details', 'CCSS: W.4.9 Draw evidence from texts', 'Cambridge Primary English: Stage 5 Persuasive writing', 'IB PYP: Communication skills — writing', 'Gifted: Junior Great Books evaluative writing']
+p:
+- t: Thesis & Outline
+  d: 3
+  tags: [writing, thesis, outline]
+  hook: A building needs blueprints. An essay needs an outline.
+  idea: 'A **thesis** states your claim and previews reasons: `Schools should start later because students sleep better, learn more and are safer.` The **outline**: intro + thesis, one body paragraph per reason, counterclaim paragraph, conclusion.'
+  tip: Use a graphic organiser — a 'hamburger' or five boxes — before drafting.
+  q: ['? A strong thesis | *makes a clear claim and previews reasons | asks a question | states a fact everyone agrees with | is the title :: Claim + roadmap.', '> Order the essay | Introduction with thesis | Reason 1 paragraph | Reason 2 paragraph | Counterclaim and rebuttal | Conclusion :: Five-paragraph argument.', '@ Write a thesis for ''Should kids have homework?'' | Clear position | Two or three reasons | One sentence']
+  r: ['? Each body paragraph should focus on | *one reason with evidence | every reason | the conclusion | a story only :: One idea per paragraph.']
+  id: thesis-outline
+- t: Evidence from Sources
+  d: 4
+  tags: [writing, evidence, citation, quotation]
+  hook: '"Scientists say kids need 9–12 hours of sleep." Which scientists? Where? Evidence is only strong if readers can trust it.'
+  idea: 'Use **quotations** (exact words in quotes) and **paraphrases**, then **explain** how the evidence supports your reason (the ''reasoning bridge''). **Cite** the source: `According to the American Academy of Pediatrics, …`'
+  tip: For every piece of evidence, he must write a 'This shows that…' sentence.
+  q: ['? Which introduces evidence best? | I think | *According to NASA, | Everyone knows | Maybe :: Attribution.', '? After a quotation, you should | move on | *explain how it supports your reason | add another quote | end the essay :: Reasoning bridge.', '? Paraphrasing means | copying exactly | *restating in your own words and crediting the source | ignoring sources | inventing facts :: Own words + credit.']
+  r: ['? ''This shows that...'' is a | *reasoning bridge | thesis | title | counterclaim :: Explains evidence.']
+  id: evidence-from-sources
+- t: Revising for Logic & Flow
+  d: 4
+  x: 1
+  tags: [writing, revision, transitions]
+  hook: A first draft is getting it down. A great essay is made in revision.
+  idea: 'Revise for **logic** (does each reason support the thesis?), **flow** (transitions: furthermore, in contrast, consequently), **precision** (strong verbs, specific nouns), then **edit** for spelling and punctuation.'
+  tip: Read the essay aloud. Ears catch what eyes miss.
+  q: ['? Which transition adds a similar point? | *Furthermore | However | Although | Instead :: Addition.', '? Revising is mainly about | spelling only | *improving ideas, organisation and clarity | font | length :: Content first.', '@ Improve: ''Recess is good. It is good because it is fun.'' | Specific reason | Stronger words | Better flow']
+  r: ['? ''In contrast'' signals | *a difference | an example | a conclusion | a sequence :: Contrast.']
+  id: revising-logic-flow
+o:
+- t: The Op-Ed Desk
+  set: Provide two short sources with facts on one issue (e.g., later school start times).
+  ask: Write a 5-paragraph op-ed for the school newspaper with a thesis, two evidence-backed reasons citing the sources, a counterclaim with rebuttal, and a conclusion.
+  mat: [Two sources, Graphic organiser, Paper or word processor]
+  tw: The editor has space for only 150 words. Cut it down without losing the argument. What stays, what goes?
+  r: [Complete structure with cited evidence and reasoning., 'Condenses while keeping thesis, best evidence and rebuttal.', Clear transitions and precise language.]

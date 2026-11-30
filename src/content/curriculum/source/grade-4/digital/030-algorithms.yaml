@@ -1,0 +1,57 @@
+t: 'Algorithms: Search & Sort'
+id: algorithms
+qtr: 2
+idea: Different algorithms can solve the same problem at very different speeds. Computer scientists compare algorithms by counting steps, and smart strategies like binary search make huge problems small.
+std: ['CSTA: 1B-AP-08 Compare and refine algorithms', 'CSTA: 2-AP-10 (extension) Flowcharts and pseudocode for complex problems', 'Cambridge Lower Secondary Computing: Stage 7–8 Searching and sorting algorithms', 'CCSS: 4.OA.C.5 Generate and analyse patterns (applied)', 'ISTE: 5b Computational Thinker — collect and analyse data', 'Gifted: USACO Bronze and CS Unplugged']
+p:
+- t: Linear vs. Binary Search
+  d: 3
+  tags: [linear_search, binary_search, efficiency]
+  int: [games, detective]
+  hook: Finding a word in a dictionary by reading every page would take hours. How do you find it in under a minute?
+  idea: '**Linear search** checks items one by one: simple but slow. **Binary search** works on **sorted** lists: check the middle, throw away the wrong half, repeat. For 1,000 items, linear could take 1,000 checks; binary takes at most **10**.'
+  cpa: [Hide a number behind one of 16 sorted cards; find it by halving., 'Draw a halving tree: 16 → 8 → 4 → 2 → 1.', Each step halves the problem.]
+  tip: The 'guess my number' game from last chapter is binary search. Make the connection explicit.
+  q: ['# With binary search on 32 sorted items, what is the most number of checks needed? = 6 :: Halving 32 down to 1 takes 5 steps, plus one last check: 6.', '? Binary search only works if the list is | *sorted | short | numbers only | random :: You need order to throw away half.', '? Searching an unsorted pile of 50 photos for one picture, you''d use | *linear search | binary search | no search | bubble sort :: No order means check each.']
+  r: ['? Binary search first checks | *the middle item | the first item | the last item | a random item :: Middle, then halve.']
+  id: linear-binary-search
+- t: Sorting Algorithms
+  d: 4
+  tags: [sorting, bubble_sort, selection_sort, algorithms]
+  int: [games, sports]
+  hook: Line up 8 friends by height using only one rule at a time. How many swaps does it take?
+  idea: '**Bubble sort** compares neighbours and swaps if they''re out of order, repeating until sorted. **Selection sort** finds the smallest, moves it to the front, then repeats. Both are slow for big lists; **merge sort** (split, sort halves, merge) is much faster.'
+  cpa: ['Sort 8 playing cards with bubble sort, counting swaps.', Record each pass in a table., Compare step counts for each method.]
+  tip: Search for 'sorting algorithms visualised' and watch them race. Kids love the merge sort finish.
+  q: ['? Bubble sort works by | *swapping neighbouring items that are out of order | picking random items | splitting in half | not moving items :: Biggest items bubble to the end.', '? Selection sort repeatedly | *finds the smallest remaining item and moves it to the front | swaps neighbours | merges lists | deletes items :: Select the minimum.', '> Sort these numbers smallest to largest | 3 | 8 | 15 | 27 | 42 :: Result of any sort.']
+  r: ['? Which is fastest for a huge list? | *Merge sort | Bubble sort | Selection sort | Random shuffle :: Divide and conquer.']
+  id: sorting-algorithms
+- t: Counting Steps
+  d: 4
+  tags: [algorithm_efficiency, growth, patterns]
+  int: [math, coding]
+  hook: Two programs both work. One takes 1 second, the other takes 3 years for the same big list. How can we tell before running them?
+  idea: Computer scientists count **steps** as the input grows. If doubling the list doubles the steps, the algorithm is **linear**. If doubling it adds just one step, it's **logarithmic** (like binary search). If doubling it **quadruples** the steps, it's **quadratic** (like bubble sort). Small differences become huge at scale.
+  cpa: ['Time yourself bubble-sorting 4, 8 and 16 cards.', 'Make a table and graph: list size vs. steps.', Pattern in the table → growth type.]
+  tip: The graph is the lesson. Plot both curves on the same axes.
+  q: ['# A linear search takes 10 steps for 10 items. About how many steps for 1,000 items? = 1000 :: Steps grow with size.', '? If doubling the input adds only one more step, the algorithm grows | *very slowly, like binary search | very fast | not at all | randomly :: Logarithmic.', '@ Explain why a faster algorithm matters more for big lists than small ones. | Small lists are fast either way | Differences grow with size | An example with numbers']
+  r: ['? Bubble sort on a list twice as long takes about | *4 times as many steps | 2 times | the same | half :: Quadratic.']
+  id: counting-steps
+- t: Sorting Networks & Parallel Thinking
+  d: 5
+  x: 1
+  tags: [sorting_networks, parallel_computing, unplugged]
+  int: [games, sports]
+  hook: Six people can sort themselves by birthday in just a few rounds by following chalk lines on the ground, with many swaps happening at once. How?
+  idea: A **sorting network** uses fixed comparisons that happen **in parallel** (at the same time). Modern computers have many processor cores working in parallel, so splitting work cleverly makes things faster.
+  tip: Draw a 6-person sorting network in chalk on the driveway (search 'CS Unplugged sorting network').
+  q: ['? ''Parallel'' computing means | *many steps happen at the same time | one step at a time | steps go backwards | computers side by side only :: Work shared at once.', '? A sorting network compares | *fixed pairs at each stage | random pairs | only the first two | nothing :: The wiring is fixed.', '@ Explain why 4 people can sort a deck of cards faster than 1 person. | Split the work | Each sorts a pile | Merge at the end']
+  r: ['? Multi-core processors are an example of | *parallel computing | linear search | binary | syntax :: Many cores, at once.']
+  id: sorting-networks-parallel-thinking
+o:
+- t: The Algorithm Race
+  set: Provide two shuffled decks of 16 numbered cards, a stopwatch, a swap tally sheet and graph paper.
+  ask: Sort one deck with bubble sort and one with selection sort, counting comparisons and swaps. Graph the results and recommend which to use and why.
+  mat: [2 sets of 16 numbered cards, Stopwatch, Tally sheet, Graph paper]
+  tw: Your decks are already almost sorted. Which algorithm now wins, and why does the starting order matter?
+  r: [Executes both sorts correctly with accurate counts., Explains bubble sort finishes early on nearly sorted data., Recommends with evidence from the graph and step counts.]

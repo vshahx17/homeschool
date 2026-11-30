@@ -1,0 +1,44 @@
+t: Weather & Climate
+id: weather-climate
+qtr: 2
+idea: Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.
+std: ['NGSS: 3-ESS2-1 Weather data', 'NGSS: 3-ESS2-2 Climate around the world', 'NGSS: 3-ESS3-1 Reduce weather hazards', 'Cambridge Primary Science: Stage 4 Earth and Space — weather and climate', 'Singapore Primary Science: Cycles — water cycle', 'IB PYP: Sharing the Planet']
+p:
+- t: Weather vs. Climate
+  d: 2
+  tags: [weather, climate, data]
+  int: [travel]
+  hook: '"It''s snowing in Alaska today" and "Alaska is cold" — one is weather and one is climate. Which is which?'
+  idea: '**Weather** is the conditions now (temperature, rain, wind). **Climate** is the average pattern over many years. You pack for the climate; you dress for the weather.'
+  tip: Compare Foster City's climate with a place relatives live.
+  q: ['? ''It''s 72°F and sunny right now'' describes | *weather | climate | both | neither :: Right now = weather.', '? ''The Sahara gets little rain each year'' describes | weather | *climate | both | neither :: Long-term pattern.', '@ Describe your home''s climate in one sentence. | Long-term pattern | Temperature or rain | Not just today']
+  r: ['? Climate is measured over | one day | one week | *many years | one hour :: Long-term.']
+  id: weather-climate
+- t: Reading Weather Data
+  d: 3
+  tags: [weather, data, graphs]
+  int: [data]
+  hook: A weather station records temperature every day. Can its graph tell you the best month for a beach trip?
+  idea: 'Scientists record **data** in tables and graphs: line graphs for temperature over time, bar graphs for rainfall per month. Patterns help predict: July is usually warmest, February wettest (in the Bay Area).'
+  cpa: [Record the temperature at the same time daily for 2 weeks., Plot a line graph of your data., 'Describe the trend: rising, falling, steady.']
+  tip: A cheap outdoor thermometer and a fridge-door chart make this a running project.
+  q: ['? Best graph for temperature over a month | pie chart | *line graph | pictograph | Venn diagram :: Line graphs show change over time.', '# Rainfall: Jan 4 in, Feb 5 in, Mar 3 in. Total? = 12 :: 4 + 5 + 3.', '? A line graph slopes upward all spring. Temperatures are | *rising | falling | steady | random :: Upward means increasing.']
+  r: ['? A bar graph is good for | *comparing rainfall by month | showing parts of a whole | nothing | sound :: Compare categories.']
+  id: reading-weather-data
+- t: Preparing for Weather Hazards
+  d: 3
+  tags: [hazards, engineering, safety]
+  int: [building]
+  hook: California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.
+  idea: '**Weather hazards** include floods, storms, droughts and heat waves. Engineers reduce damage with levees, storm shutters, lightning rods and drainage. Each solution has trade-offs: cost, looks, upkeep.'
+  tip: Make a family emergency kit together and discuss local hazards.
+  q: ['? A levee protects against | *floods | earthquakes | heat waves | wind only :: Walls hold back water.', '? A trade-off of storm shutters is | they protect windows | *they cost money and must be closed in time | they stop rain | they are invisible :: Every solution has costs.', '@ Design one way to protect a house from flooding. | A clear solution | How it works | One trade-off']
+  r: ['? Lightning rods work by | *giving lightning a safe path to the ground | stopping storms | attracting rain | blocking wind :: Safe path.']
+  id: preparing-weather-hazards
+o:
+- t: The Junior Meteorologist Forecast
+  set: Prepare a 7-day table of made-up temperature, rain and wind data with a storm arriving day 6.
+  ask: You're on TV. Present a forecast for the week, point out the hazard coming, and tell families how to prepare.
+  mat: [Data table, Paper 'map', Marker]
+  tw: The data says 80% chance of rain on Saturday — the day of the town picnic. The mayor asks, should we cancel? Give advice using the data.
+  r: [Reads trends and spots the hazard correctly., Gives a reasoned recommendation using probability., 'Clear, confident delivery with safety advice.']

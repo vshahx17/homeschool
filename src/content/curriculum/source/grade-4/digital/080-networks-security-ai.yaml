@@ -1,0 +1,57 @@
+t: Networks, Cybersecurity & AI
+id: networks-security-ai
+qtr: 4
+idea: The internet is a network of networks that sends information in packets using agreed protocols. Strong passwords, encryption and careful thinking keep us safe. AI systems learn patterns from data, so they can be helpful, biased or wrong.
+std: ['CSTA: 1B-NI-04 Model how information is broken into packets', 'CSTA: 1B-NI-05 Protect personal information', 'CSTA: 2-NI-05 (extension) Encryption and cybersecurity', 'AI4K12: Big Idea 3 Learning; Big Idea 5 Societal Impact', 'Cambridge Lower Secondary Computing: Stage 7 Networks and digital communication', 'ISTE: 2d Digital Citizen — manage personal data', 'Gifted: CyberPatriot elementary and picoCTF-style puzzles']
+p:
+- t: How the Internet Works
+  d: 4
+  tags: [internet, packets, ip_address, protocols]
+  int: [coding, games]
+  hook: When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly?
+  idea: The **internet** connects billions of devices. Data is split into **packets**, each labelled with a destination **IP address** and sequence number. **Routers** pass packets along the best path; at the end, they're reassembled in order. **Protocols** (like TCP/IP and HTTPS) are the agreed rules.
+  cpa: [Write a message on 6 numbered cards; send them via different family members; reassemble., Draw a network map with routers and paths., 'Split, address, route, reassemble.']
+  tip: Run a 'traceroute' together on a computer to see the real hops to a website.
+  q: ['> Order how a message travels | Split into packets | Each packet gets an address | Routers forward packets | Packets reassembled in order :: Packet switching.', '? An IP address is like | *a home address for a device on the internet | a password | a website name | a cable :: It identifies the destination.', '? Packets have sequence numbers so | *they can be put back in order | they go faster | they look nice | they never get lost :: Order on arrival.']
+  r: ['? Devices that pass packets along the internet are | *routers | printers | monitors | keyboards :: Routing.']
+  id: how-internet-works
+- t: Passwords, Encryption & Scams
+  d: 4
+  tags: [cybersecurity, encryption, passwords, phishing]
+  int: [spy, detective, coding]
+  hook: Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you?
+  idea: '**Encryption** scrambles a message so only someone with the **key** can read it. A **Caesar cipher** shifts letters; modern encryption uses huge numbers. **Strong passwords** are long passphrases, unique per site, with two-factor authentication. **Phishing** tricks people into giving away information; check senders and never share passwords.'
+  cpa: [Make a cipher wheel and encode a secret message with shift 3., Rate 5 passwords from weak to strong and explain why., 'Long, unique, secret.']
+  tip: 'Have him spot the clues in a fake phishing email: urgency, odd sender, a strange link.'
+  q: ['? With a Caesar shift of 3, the letter A becomes | *D | C | B | Z :: A → B → C → D.', '? The strongest password is | *purple-tiger-jumps-42-rivers | password123 | his birthday | 1234 :: Long passphrases win.', '? An email says ''Your game account will be deleted in 1 hour! Click here and enter your password.'' This is probably | *phishing | a real warning | a prize | a friend :: Urgency plus password request.']
+  r: ['? Encryption makes a message readable only by someone with | *the key | the internet | a bigger screen | Wi-Fi :: Key unlocks it.']
+  id: passwords-encryption-scams
+- t: How AI Learns
+  d: 4
+  tags: [machine_learning, training_data, classification]
+  int: [animals, coding, games]
+  hook: Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn?
+  idea: '**Machine learning** finds patterns in **training data** instead of following hand-written rules. A classifier is trained on labelled examples, then **tested** on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. **Generative AI** (like chatbots) predicts likely next words or pixels.'
+  cpa: [Train a free classifier (Teachable Machine) on two hand gestures., Chart accuracy before and after adding more examples., Data → patterns → predictions.]
+  tip: Google's Teachable Machine runs in the browser and is instantly understandable.
+  q: ['? Machine learning systems learn mainly from | *examples in training data | magic | a single rule | the user''s mood :: Patterns from data.', '# An AI got 45 of 50 test photos right. What percent is that? = 90 :: 45 ÷ 50 = 0.9.', '? A chatbot can give a confident wrong answer because it | *predicts likely words, not checked facts | is lying on purpose | is broken | is a person :: Prediction ≠ truth.']
+  r: ['? Testing an AI on new examples checks whether it | *works on data it hasn''t seen | memorised the answers | is fast | is friendly :: Generalisation.']
+  id: how-ai-learns
+- t: AI Bias & Responsible Tech
+  d: 4
+  x: 1
+  tags: [ai_ethics, bias, digital_citizenship]
+  int: [debate, community]
+  hook: A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong?
+  idea: '**AI bias** happens when training data doesn''t represent everyone, so the AI works worse for some groups. Responsible technologists test with diverse data, explain how systems work, protect privacy and keep humans in charge of big decisions.'
+  tip: 'Discuss: when should a human always make the decision instead of an AI?'
+  q: ['? AI bias most often comes from | *training data that leaves some groups out | evil robots | slow computers | too much electricity :: Data shapes the model.', '? A fair way to test an AI is to | *check it with diverse examples | test only on one person | never test it | trust it :: Diverse testing.', '@ Should an AI decide who gets into a school? Argue your view. | Clear position | Mentions bias or fairness | A role for humans']
+  r: ['? Keeping ''a human in the loop'' means | *people review important AI decisions | AI controls humans | no one checks | robots vote :: Human oversight.']
+  id: ai-bias-responsible-tech
+o:
+- t: The Teachable Machine Fairness Test
+  set: Open Google Teachable Machine (image project) on a computer with a webcam. Prepare 3 objects or gestures to classify.
+  ask: Train a model to recognise your 3 classes. Test it on 10 new examples and report its accuracy. Then improve it and test again.
+  mat: [Computer with webcam, Teachable Machine (browser), 3 objects or gestures, Results table]
+  tw: Your model fails when your brother tries it, or under different lighting. What does that teach you about AI bias, and how would you fix it?
+  r: [Trains a working model and calculates accuracy correctly., Explains narrow training data as the cause and adds diverse examples., 'Communicates how ML learns from data, its limits and responsible use.']

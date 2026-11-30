@@ -1,0 +1,42 @@
+t: Reading the Past Like a Historian
+id: historian-skills
+qtr: 1
+idea: History is built from evidence. Primary sources are clues from the time; historians ask who made them, when, and why.
+std: ['C3: D2.His.9.3-5 Summarise primary and secondary sources', 'C3: D2.His.10.3-5 Compare information from sources', 'CA HSS: Historical and Social Sciences Analysis Skills 3–5', 'IB PYP: Where We Are in Place and Time', 'Cambridge Primary: Global Perspectives Stage 3 Research']
+p:
+- t: Primary vs. Secondary Sources
+  d: 2
+  tags: [history, sources, evidence]
+  int: [mystery]
+  hook: A knight's diary from 1350 and a textbook chapter about knights. Which one was actually there?
+  idea: A **primary source** was made at the time by someone involved (letters, photos, tools, diaries). A **secondary source** is made later by someone studying it (textbooks, documentaries). Both are useful; primary sources are the raw evidence.
+  tip: Find a primary source at home — an old photo, a grandparent's letter — and interview it like a detective.
+  q: ['~ Sort sources | Primary: a Roman coin, a 1906 earthquake photo, a pilgrim''s diary / Secondary: an encyclopedia article, a museum guidebook, a documentary :: Made at the time vs. made later.', '? Why might a primary source be biased? | *It shows one person''s view | It''s too old | It''s printed | It''s long :: One perspective.', '@ Name a primary source from your own life someone could study in 100 years. | A real object or document | Made by you now | What it would reveal']
+  r: ['? A textbook about Egypt is | primary | *secondary :: Written later.']
+  id: primary-secondary-sources
+- t: Timelines & Eras
+  d: 2
+  tags: [history, timelines, chronology]
+  hook: The pyramids were already 2,000 years old when Julius Caesar visited Egypt. How do we picture such enormous spans of time?
+  idea: '**Timelines** place events in order with even spacing. **BCE** years count down to year 1; **CE** years count up. A **century** is 100 years; the 1400s are the **15th century**.'
+  cpa: ['Make a toilet-paper timeline: 1 square = 100 years.', Draw a timeline from 3000 BCE to 2000 CE with 5 events., 'Years between 500 BCE and 500 CE = 1,000 (no year 0).']
+  tip: The toilet-paper timeline across the hallway is unforgettable. Mark his birth year at the very end.
+  q: ['? Which came first? | 200 CE | *200 BCE | They''re the same | Can''t tell :: BCE years are earlier.', '? The 1700s are the | 17th century | *18th century | 7th century | 70th century :: Add one to the hundreds.', '# How many years from 500 BCE to 100 BCE? = 400 :: BCE counts down: 500 − 100 = 400.']
+  r: ['? 1066 is in the | 10th century | *11th century | 12th century | 106th century :: 1000s = 11th century.']
+  id: timelines-eras
+- t: Whose Story Is It?
+  d: 3
+  tags: [history, perspective, bias]
+  hook: The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth?
+  idea: Every source has a **perspective** shaped by who wrote it and why. Historians compare several sources, look for **corroboration** (agreement), and ask what voices are missing (women, workers, children, the defeated).
+  tip: Retell a family event from two people's points of view. It makes perspective personal.
+  q: ['? Two sources disagree. A historian should | pick the older one | *compare them and look for more evidence | ignore both | pick the longer one :: Corroborate.', '? Whose voices are often missing from old records? | kings | *ordinary people like farmers and children | generals | scribes :: Few wrote.', '@ Why would a king''s official historian describe him kindly? | Worked for the king | Wanted to please him | Fear or reward']
+  r: ['? Corroboration means | *sources agree on something | one source only | a guess | bias :: Agreement increases confidence.']
+  id: whose-story-is-it
+o:
+- t: The Mystery Artifact Lab
+  set: Choose an unusual household object your child hasn't seen (an old key, a film camera, a rotary phone photo).
+  ask: Archaeologists found this object 500 years in the future. Examine it and write a museum label — what it is, who used it, when, and what it tells us about life now. Mark what's evidence and what's a guess.
+  mat: [A mystery object or photo, Index card for the label]
+  tw: A second 'source' — a note from its owner — contradicts one of your guesses. How do you update the label?
+  r: [Separates observation from inference., Revises the label using the new source., Explains how historians use evidence.]

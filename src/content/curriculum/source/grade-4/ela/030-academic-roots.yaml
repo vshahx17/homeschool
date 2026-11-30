@@ -1,0 +1,41 @@
+t: Academic Roots & Allusions
+id: academic-roots
+qtr: 2
+idea: Academic words are built from Greek and Latin parts, and many everyday expressions allude to myths and literature.
+std: ['CCSS: L.4.4.B Greek and Latin affixes and roots', 'CCSS: L.4.5.B Idioms, adages and proverbs', 'CCSS: RL.4.4 Allusions to mythology', 'MCT (approach): Caesar''s English II', 'Cambridge Primary English: Stage 5 Vocabulary — word origins and figurative language', 'IB PYP: Language — word study']
+p:
+- t: Roots of Thinking & Speaking
+  d: 3
+  tags: [etymology, roots, academic_vocabulary]
+  hook: Dictate, predict, contradict, verdict — what do they share? They all 'say' something.
+  idea: '**dict** (say), **cred** (believe), **spec/spect** (look), **ject** (throw), **rupt** (break), **vers/vert** (turn), **mit/miss** (send), **duc/duct** (lead). `Inspect` = look into; `interrupt` = break between; `incredible` = not believable.'
+  tip: Build a 'root wall' and add every new word he meets.
+  q: ['? ''Spectator'' means someone who | *watches | throws | believes | breaks :: Spect = look.', '? ''Eject'' means to | lead out | *throw out | break out | look out :: Ject = throw.', '? ''Credible'' means | *believable | breakable | visible | talkative :: Cred = believe.']
+  r: ['? ''Rupture'' means a | *break | look | turn | send :: Rupt = break.']
+  id: roots-thinking-speaking
+- t: Allusions to Myth
+  d: 3
+  tags: [allusion, mythology, figurative_language]
+  int: [mythology]
+  hook: '"That homework was my Achilles'' heel." "Opening that box was a Pandora''s box." What do these mean — and where do they come from?'
+  idea: 'An **allusion** refers to a famous story to make a point quickly: `Achilles'' heel` (a weakness), `Herculean task` (enormous effort), `Midas touch` (everything succeeds), `Trojan horse` (a hidden trick).'
+  tip: Read the original myths, then hunt for allusions in news headlines and brand names (Nike!).
+  q: ['? A ''Herculean task'' is | *extremely difficult | tiny | magical | quick :: Hercules'' twelve labours.', '? Someone with ''the Midas touch'' | *succeeds at everything | ruins things | is greedy only | is gold :: King Midas.', '? A computer virus called a ''Trojan horse'' | *hides inside something harmless | is very fast | is a game | is wooden :: The hidden soldiers.']
+  r: ['? ''Opening Pandora''s box'' means | *starting many unexpected troubles | getting a gift | cleaning | finding hope only :: Unleashing problems.']
+  id: allusions-myth
+- t: Idioms, Adages & Proverbs
+  d: 2
+  tags: [idioms, proverbs, figurative_language]
+  hook: '"It''s raining cats and dogs." Nobody has ever seen a falling poodle. So why do we say it?'
+  idea: '**Idioms** mean something different from their words (`break the ice`). **Adages** and **proverbs** are short sayings of wisdom (`The early bird catches the worm`). They often come from history and vary by culture.'
+  tip: Collect proverbs from your family's languages and compare their meanings.
+  q: ['? ''Break the ice'' means | *start a conversation in an awkward situation | smash ice | be cold | leave :: Easing tension.', '? ''Don''t count your chickens before they hatch'' advises | *don''t assume success too early | buy eggs | count carefully | farm :: Patience.', '@ Explain a proverb from your family''s culture. | States the proverb | Explains meaning | Gives an example']
+  r: ['? ''Piece of cake'' means | *very easy | dessert | sharing | hungry :: Idiom for easy.']
+  id: idioms-adages-proverbs
+o:
+- t: The Myth Museum Curator
+  set: Gather 4 objects or pictures (a heel bandage, a gold coin, a toy horse, a box).
+  ask: Curate a mini-exhibit — label each object with the allusion it represents, the myth behind it, and a modern sentence using the allusion correctly.
+  mat: [4 objects or pictures, Label cards]
+  tw: A visitor uses 'Achilles' heel' to mean 'a strong point'. Correct them kindly using the myth.
+  r: [Accurate myth summaries and allusion meanings., Corrects the misuse with story evidence., Modern sentences use each allusion naturally.]

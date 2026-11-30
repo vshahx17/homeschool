@@ -1,0 +1,57 @@
+t: Markets, Money & Entrepreneurs
+id: markets-money
+qtr: 4
+idea: Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.
+std: ['C3: D2.Eco.1.3-5 Choices and opportunity costs', 'C3: D2.Eco.4.3-5 Markets and prices', 'C3: D2.Eco.5.3-5 Role of banks', 'C3: D2.Eco.7.3-5 Entrepreneurs and innovation', 'CA HSS: 4.4.6 (enriched) California''s economy', 'Jump$tart National Standards: Grade 4 spending, saving and credit', 'Cambridge Primary Global Perspectives: Stage 6 Trade and economics', 'IB PYP: How We Organise Ourselves']
+p:
+- t: Supply & Demand
+  d: 4
+  tags: [supply_demand, prices, markets]
+  int: [money, games]
+  hook: Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices?
+  idea: '**Demand** is how much people want something; **supply** is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A **market** is anywhere buyers and sellers meet.'
+  cpa: ['Run a family auction for 3 cookies with 5 bidders, then with 10 cookies.', 'Draw arrows: demand up → price up; supply up → price down.', Price depends on supply and demand.]
+  tip: Connect it back to the Gold Rush shovel price. Same idea!
+  q: ['? A hot new toy sells out everywhere. Its price will probably | *go up | go down | stay the same | become free :: High demand, low supply.', '? After Halloween, pumpkin prices drop because | *demand falls | supply runs out | pumpkins get bigger | people want more :: Fewer buyers.', '@ Explain why concert tickets for a famous band cost so much. | High demand | Limited seats | Uses ''supply'' and ''demand''']
+  r: ['? If many farmers grow extra strawberries, the price will likely | *fall | rise | double | stay fixed :: More supply.']
+  id: supply-demand
+- t: Banks, Saving & Interest
+  d: 4
+  tags: [banks, interest, saving, compound_interest]
+  int: [money, math]
+  hook: A bank will pay you to keep your money there. Why would a bank give you free money?
+  idea: Banks keep savings safe and **lend** money to others. Borrowers pay **interest** (a fee for borrowing); the bank shares some with savers. **Compound interest** means you earn interest on your interest, so money grows faster over time. Borrowing on a credit card works the same way, but against you.
+  cpa: [Keep a 'family bank' ledger for his savings with 10% monthly interest for 3 months., Make a table showing $100 growing at 10% a year for 5 years., Interest on interest = compounding.]
+  tip: A real family bank with generous interest is one of the best financial lessons a child can get.
+  q: ['# You save $100 at 10% interest per year. How much interest do you earn in the first year? = 10 :: 10% of 100.', '# With compound interest, $100 becomes $110 after year one. What do you have after year two at 10%? = 121 :: 110 + 11.', '? Banks can pay savers interest because they | *lend money to borrowers who pay more interest | print money | keep it in a vault | get gifts :: The interest gap.']
+  r: ['? Interest you pay when you borrow is | *a cost of borrowing | free money | a type of tax | a refund :: Borrowing costs money.']
+  id: banks-saving-interest
+- t: Entrepreneurs & Business Plans
+  d: 4
+  tags: [entrepreneurship, profit, business_plan]
+  int: [money, inventing]
+  hook: Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?
+  idea: 'An **entrepreneur** spots a need and takes a **risk** to meet it. **Revenue** is money coming in; **costs** are money going out; **profit** = revenue − costs. A simple business plan answers: Who is the customer? What''s the problem? What will it cost? What''s the price?'
+  cpa: ['Plan a lemonade stand: list every cost.', 'Make a profit table for selling 10, 20 and 30 cups.', Profit = revenue − costs.]
+  tip: Actually run the stand or bake sale. Real money teaches profit faster than any worksheet.
+  q: ['# Lemonade costs $6 to make 20 cups. Each cup sells for $1. What is the profit if all sell? = 14 :: 20 − 6.', '? An entrepreneur is someone who | *starts a business and takes a risk | works for the government | only saves money | never fails :: Risk and innovation.', '@ Pitch a business idea for kids in your neighbourhood. | A clear customer and need | Costs and price | How you''d make a profit']
+  r: ['? Profit is | *revenue minus costs | costs plus revenue | price only | money borrowed :: What''s left over.']
+  id: entrepreneurs-business-plans
+- t: Trade & the Global Economy
+  d: 4
+  x: 1
+  tags: [global_trade, specialization, interdependence]
+  int: [maps, money]
+  hook: Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?
+  idea: 'Countries **specialise** in what they produce best, then **trade**. This makes goods cheaper and creates **interdependence**: a problem in one country (a storm, a blocked canal) can cause shortages everywhere. **Exports** leave a country; **imports** come in.'
+  tip: Check labels on 10 household items and plot where they were made on a world map.
+  q: ['? Specialisation means a country | *focuses on producing what it does best | makes everything itself | stops trading | only imports :: Focus, then trade.', '? Goods sold to another country are | *exports | imports | taxes | loans :: Exit = export.', '@ What happened when the Suez Canal was blocked in 2021, and what does it show about trade? | A delay in shipping | Shortages elsewhere | Interdependence']
+  r: ['? California exports a lot of | *almonds and technology | penguins | glaciers | ice :: Agriculture and tech.']
+  id: trade-global-economy
+o:
+- t: The Market Day Simulation
+  set: Give the student $20 play money, a list of 3 product ideas, supply costs, and a 'customer survey' showing demand at different prices.
+  ask: Choose a product, set a price using the survey, calculate your expected profit, and present a one-minute pitch to an 'investor' (parent).
+  mat: [Play money, Product idea cards, Cost sheet, Customer demand survey, Calculator]
+  tw: A competitor opens next to you and sells the same product for $1 less. What three options do you have, and which would you choose?
+  r: ['Calculates costs, revenue and profit correctly at a chosen price.', 'Reasons about competition: lower price, differentiate, or improve quality.', 'Clear, persuasive pitch using supply, demand and profit vocabulary.']

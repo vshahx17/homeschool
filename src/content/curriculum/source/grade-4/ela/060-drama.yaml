@@ -1,0 +1,42 @@
+t: Drama & Shakespeare for Young Readers
+id: drama
+qtr: 3
+idea: Plays tell stories through dialogue and stage directions. Shakespeare's stories and phrases still shape how we speak.
+std: ['CCSS: RL.4.5 Structural elements of drama', 'CCSS: RL.5.7 (extension) Visual and multimedia elements', 'Cambridge Primary English: Stage 5 Plays', 'IB PYP: Arts — drama']
+p:
+- t: How a Script Works
+  d: 2
+  tags: [drama, scripts, stage_directions]
+  int: [performing]
+  hook: A novel describes everything. A script only gives you the words and a few hints. Actors and directors fill in the rest.
+  idea: A **script** has a **cast of characters**, **dialogue** (character name + lines), **stage directions** in italics or brackets (how to move or speak), and is divided into **acts** and **scenes**.
+  tip: Read a short script aloud with the family, each taking a role.
+  q: ['? Stage directions tell actors | *how to move or speak | what to eat | the audience''s names | the price :: Performance instructions.', '? A play is divided into | chapters | *acts and scenes | stanzas | paragraphs :: Drama structure.', '? ''[whispering] Don''t move.'' The bracket part is | dialogue | *a stage direction | a scene | a title :: How to say it.']
+  r: ['? The cast list shows | *the characters | the setting | the ending | the author''s life :: Who''s in it.']
+  id: how-script-works
+- t: Shakespeare's Stories
+  d: 4
+  tags: [shakespeare, drama, theme]
+  hook: A shipwrecked duke with a magic staff, a fairy king who meddles with lovers, a king who divides his kingdom foolishly — Shakespeare wrote them 400 years ago.
+  idea: 'Shakespeare wrote **comedies** (mix-ups, happy endings: *A Midsummer Night''s Dream*), **tragedies** (a hero''s flaw leads to downfall: *Macbeth*), and **histories**. His plays explore ambition, love, jealousy and forgiveness.'
+  tip: Use a kids' retelling (Lamb's Tales or a graphic novel), then read one famous scene in the original together.
+  q: ['? A tragedy usually ends | happily | *with the hero''s downfall | with a wedding | with a joke :: Tragic flaw.', '? In Macbeth, ambition leads to | *disaster | friendship | wealth | a party :: Tragic flaw.', '@ What is a ''tragic flaw'' in your own words, with an example? | Character weakness | Leads to downfall | Example']
+  r: ['? A Midsummer Night''s Dream is a | tragedy | *comedy | history | poem only :: Mix-ups and a happy ending.']
+  id: shakespeares-stories
+- t: Words Shakespeare Gave Us
+  d: 3
+  x: 1
+  tags: [etymology, shakespeare, language_history]
+  hook: '"Break the ice," "wild-goose chase," "fair play," "in a pickle" — all from Shakespeare. You quote him without knowing it!'
+  idea: Shakespeare coined or popularised hundreds of **words** (bedroom, lonely, eyeball, swagger) and **phrases**. Language grows when writers invent and people adopt.
+  tip: Challenge him to invent a word this week and use it until the family adopts it.
+  q: ['? Which phrase came from Shakespeare? | *a wild-goose chase | cool beans | LOL | rock and roll :: Romeo and Juliet.', '? Languages grow when | *people invent and adopt new words | dictionaries ban words | nobody writes | words never change :: Living language.', '@ Invent a new word, define it and use it in a sentence. | New word | Clear meaning | Used correctly']
+  r: ['? ''In a pickle'' means | *in trouble | hungry | sour | at lunch :: The Tempest.']
+  id: words-shakespeare-gave-us
+o:
+- t: The Director's Chair
+  set: Choose a short scene (an adapted Shakespeare scene or a family-friendly script), 1–2 pages.
+  ask: Direct the scene — mark stage directions for tone and movement, cast family members, rehearse once, and explain the scene's conflict and how your choices show it.
+  mat: [Short script, Pencil for annotations, Simple props]
+  tw: An actor says the line 'I am not what I am' makes no sense. Explain what it reveals about the character.
+  r: [Annotations reflect conflict and character., Interprets the line as hidden identity/deception., Confident direction and clear explanation.]

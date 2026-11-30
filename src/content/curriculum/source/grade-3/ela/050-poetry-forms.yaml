@@ -1,0 +1,41 @@
+t: Poetry Forms & Dialogue
+id: poetry-forms
+qtr: 3
+idea: Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.
+std: ['CCSS: RL.3.5 Refer to parts of poems (stanza)', 'CCSS: L.3.2.C Commas and quotation marks in dialogue', 'MCT (approach): Music of poetry', 'Cambridge Primary English: Stage 4 Reading — poetry', 'IB PYP: How We Express Ourselves']
+p:
+- t: Haiku & Syllables
+  d: 2
+  tags: [poetry, haiku, syllables]
+  int: [nature]
+  hook: A whole moment captured in just 17 syllables. Japanese poets have done it for centuries.
+  idea: 'A **haiku** has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: `fog-horn` = 2.'
+  tip: Go outside and write a haiku together about something you can see right now.
+  q: ['# How many syllables in ''butterfly''? = 3 :: but-ter-fly.', '? A haiku''s syllable pattern is | 7-5-7 | *5-7-5 | 5-5-5 | 3-5-3 :: Five, seven, five.', '@ Say a 5-syllable line about the weather. | Exactly 5 syllables | About weather | A clear image']
+  r: ['# Syllables in ''elephant''? = 3 :: el-e-phant.']
+  id: haiku-syllables
+- t: Limericks & Rhyme Schemes
+  d: 3
+  tags: [poetry, limerick, rhyme_scheme]
+  hook: There once was a cat from Peru... Limericks are poems built for giggles.
+  idea: 'A **limerick** has 5 lines with rhyme scheme **AABBA**: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending.'
+  tip: Laugh! Write a limerick about a family member (kindly).
+  q: ['? A limerick''s rhyme scheme is | ABAB | *AABBA | AABB | ABCD :: Lines 1, 2, 5 rhyme; 3 and 4 rhyme.', '? Which word rhymes with ''Peru'' for line 2? | cat | *shoe | hat | dog :: Peru / shoe.', '@ Make up the first two lines of a limerick. | Two lines rhyme | Bouncy rhythm | Sets up a character']
+  r: ['? How many lines in a limerick? | 3 | 4 | *5 | 14 :: Five lines.']
+  id: limericks-rhyme-schemes
+- t: Punctuating Dialogue
+  d: 3
+  tags: [writing, punctuation, dialogue]
+  hook: '"Help" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.'
+  idea: 'Quotation marks go around the **exact words** spoken. Punctuation goes **inside**: `"Help!" shouted the knight.` Use a comma before a tag: `The knight said, "Run."` Start a new paragraph for each new speaker.'
+  tip: Have him write a 4-line conversation between two toys. New speaker, new line.
+  q: ['? Which is correct? | "Run", said Mom. | *"Run," said Mom. | "Run" said Mom. | Run, "said Mom." :: The comma goes inside the quotes.', '? Where do quotation marks go? | Around the whole sentence | *Around the exact words spoken | Around the speaker''s name | Nowhere :: Only the spoken words.', '? When does a new paragraph start in dialogue? | Every sentence | *When the speaker changes | Never | After 5 lines :: New speaker, new paragraph.']
+  r: ['? Correct: | She said "hi." | *She said, "Hi." | She said, hi. | "She said hi." :: Comma, quotes, capital.']
+  id: punctuating-dialogue
+o:
+- t: The Poetry Slam
+  set: Clear a 'stage' and set a 3-minute timer.
+  ask: Perform a three-poem set — a haiku, a limerick and a short free-verse poem — about one theme you choose (e.g., the ocean). Introduce each form to the audience before you read it.
+  mat: [Paper, Timer, Optional microphone toy]
+  tw: An audience member says free verse is 'not a real poem because it doesn't rhyme.' Respond like a poet.
+  r: [Three poems follow their forms., 'Defends free verse using imagery, rhythm or line breaks.', Performs with expression and explains each form.]

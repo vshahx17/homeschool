@@ -1,0 +1,44 @@
+t: Electronics & Sensors
+id: sensors-microbit
+qtr: 2
+idea: Computers sense the world through inputs (buttons, light, temperature, motion) and act through outputs (lights, sounds, motors).
+std: ['CSTA: 1B-CS-02 Hardware and software model', 'CSTA: 1B-CS-03 Troubleshoot hardware and software', 'NGSS: 4-PS3-4 Energy conversion device', 'Cambridge Primary Computing: Stage 4 Physical computing']
+p:
+- t: Input, Process, Output
+  d: 2
+  tags: [hardware, input_output, systems]
+  int: [robots]
+  hook: When you press a doorbell, it rings. When a phone gets dark, its screen dims. What do these have in common?
+  idea: Every computer system follows **input → process → output**. Inputs sense (button, microphone, light sensor). The processor follows the program. Outputs act (LED, speaker, motor, screen).
+  tip: Walk around the house finding inputs and outputs on appliances.
+  q: ['~ Sort | Input: keyboard, light sensor, microphone / Output: speaker, LED, motor :: Sense vs. act.', '? A thermostat turns on heat when cold. The temperature sensor is the | output | *input | processor | battery :: It senses.', '@ Describe a smart device''s input, process and output. | Input named | Process rule | Output named']
+  r: ['? A screen is an | input | *output | process | sensor :: It shows information.']
+  id: input-process-output
+- t: Meet the micro:bit
+  d: 3
+  tags: [microbit, physical_computing, coding]
+  int: [robots, inventing]
+  hook: A computer smaller than a credit card with buttons, lights, a compass and a motion sensor. What would you make it do?
+  idea: 'The **micro:bit** has 25 LEDs, two buttons, light, temperature and motion sensors. Program it in MakeCode blocks: `on button A pressed → show icon heart`. Download to the board and it runs on its own.'
+  cpa: ['Use the MakeCode simulator, then a real board.', Sketch the LED grid for a custom icon., 'Code: on shake → show random number 1–6 (a dice!).']
+  tip: The simulator works free in a browser. A real board (~$20) makes it real.
+  q: ['? ''on shake'' uses which sensor? | light | *accelerometer (motion) | button | compass :: Motion sensing.', '# The micro:bit LED grid is 5 × 5. How many LEDs? = 25 :: 5 × 5.', '@ Invent a micro:bit gadget for your room. | Named input | What it does | Output']
+  r: ['? To make an electronic dice, use | *on shake → show random number 1 to 6 | on button → show 7 | forever show heart | nothing :: Random on shake.']
+  id: meet-micro-bit
+- t: Sensors Make Decisions
+  d: 4
+  tags: [sensors, conditionals, physical_computing]
+  int: [nature, inventing]
+  hook: A plant can't tell you it's thirsty. A sensor and a few lines of code can.
+  idea: 'Programs read sensor **values** and decide: `if light level < 50 then show moon`. Choosing a **threshold** (the cut-off value) takes testing in real conditions.'
+  tip: Test thresholds in a dark closet and a sunny window and record values.
+  q: ['? A night light should turn on when the light level is | above 200 | *below a chosen threshold | exactly 100 | never :: Dark = low level.', '? To pick a good threshold you should | guess | *measure the sensor in real conditions | use 0 | use the biggest number :: Data-driven.', '@ Design a plant-watering alert with a sensor. | Sensor named | Threshold idea | Output alert']
+  r: ['? A threshold is | *the cut-off value for a decision | a sensor | an LED | a battery :: Decision boundary.']
+  id: sensors-make-decisions
+o:
+- t: The Smart Room Gadget
+  set: Use a micro:bit (real or simulator).
+  ask: Build a gadget that uses at least one sensor and one button to help in your room — e.g., a night light, a 'do not disturb' sign, or a temperature alarm. Demo it and explain input, process and output.
+  mat: ['micro:bit or MakeCode simulator', Battery pack (if real)]
+  tw: It triggers at the wrong time (sunlight from a window). How do you find a better threshold?
+  r: [Working gadget with sensor-based logic., Re-tests and adjusts threshold with data., Explains IPO and the decision rule.]

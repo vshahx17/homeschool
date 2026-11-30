@@ -1,0 +1,42 @@
+t: Text Structures in Nonfiction
+id: text-structures
+qtr: 3
+idea: Informational writers organise ideas in patterns — chronology, cause and effect, compare and contrast, problem and solution. Spotting the pattern unlocks the text.
+std: ['CCSS: RI.4.5 Text structure', 'CCSS: RI.4.3 Explain events and ideas', 'CCSS: RI.5.3 (extension) Relationships between ideas', 'Cambridge Primary English: Stage 5 Non-fiction', 'Singapore EL Syllabus: Primary 4 Reading — text types and features', 'IB PYP: Research skills']
+p:
+- t: Five Text Structures
+  d: 3
+  tags: [reading, text_structure, informational]
+  hook: Articles have hidden skeletons. Find the skeleton and the whole article makes sense.
+  idea: 'Five common **structures**: description, **sequence/chronology** (first, then), **cause–effect** (because, as a result), **compare–contrast** (however, similarly), **problem–solution** (one answer is). Signal words give them away.'
+  tip: Highlight signal words in a news article with different colours.
+  q: ['? ''As a result, the river flooded'' signals | sequence | *cause and effect | compare | description :: As a result.', '? An article explaining how frogs and toads differ is | *compare and contrast | sequence | problem–solution | cause–effect :: Differences and similarities.', '~ Sort signal words | Sequence: first, next, finally / Cause–effect: because, therefore, so / Compare: however, similarly, both :: Clue words.']
+  r: ['? ''The town lacked water. Engineers built a reservoir.'' is | *problem–solution | description | compare | sequence :: Problem then fix.']
+  id: five-text-structures
+- t: Main Idea with Multiple Details
+  d: 3
+  tags: [reading, main_idea, summarizing]
+  hook: A paragraph has 6 facts about bees. What's the one sentence that holds them all together?
+  idea: The **main idea** is what the whole text is mostly about; **key details** support it. Texts can have **more than one** main idea. A **summary** states the main ideas briefly, in your own words, without opinions.
+  tip: The 'tweet test' — summarise a page in 25 words or fewer.
+  q: ['? A main idea is | a small fact | *what the text is mostly about | the title only | an opinion :: The big point.', '? A good summary | *is brief, accurate and in your own words | includes every detail | adds opinions | copies sentences :: Concise.', '@ Summarise a news story you heard this week in two sentences. | Main idea | Key detail | No opinion']
+  r: ['? Which is a detail, not a main idea? | Bees help plants grow. | *A bee visits about 50 flowers per trip. | Pollinators matter. | Insects are important. :: Specific fact.']
+  id: main-idea-multiple-details
+- t: Reading Diagrams, Maps & Timelines
+  d: 3
+  x: 1
+  tags: [reading, visual_information, text_features]
+  int: [science, maps]
+  hook: Sometimes one diagram explains more than a page of words. Can you read pictures like text?
+  idea: '**Visual information** — diagrams, charts, timelines, maps — adds or clarifies information. Read titles, labels, keys and captions. Ask: what does this show that the words don''t?'
+  tip: Choose a diagram from a science book and have him explain it to you as the teacher.
+  q: ['? First thing to read on a chart | the smallest label | *the title and key | the colours only | nothing :: Orientation.', '? A timeline best shows | *the order of events | parts of a whole | a location | a recipe :: Chronology.', '@ Explain what a labelled diagram of the water cycle adds to the text. | Shows process visually | Labels steps | Makes it clearer']
+  r: ['? A map key | *explains symbols | is a password | shows time | is the title :: Legend.']
+  id: reading-diagrams-maps-timelines
+o:
+- t: The Science Magazine Editor
+  set: Choose a short kid-friendly science article (e.g., about coral reefs).
+  ask: As editor, identify the text structure, write a 3-sentence summary, and design one diagram or timeline that would help readers understand it better.
+  mat: [Short article, Paper for the diagram]
+  tw: The writer wants to change the article into a problem–solution structure. Rearrange its main ideas to fit.
+  r: [Correct structure and accurate summary., Reorganises ideas into problem–solution logically., Diagram clarifies a key idea.]

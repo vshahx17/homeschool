@@ -1,0 +1,57 @@
+t: How Computers Think in Binary
+id: binary-computers
+qtr: 2
+idea: Computers store everything, from numbers to text, pictures and sound, as patterns of 1s and 0s. Bits are grouped into bytes, and logic gates combine bits to make decisions.
+std: ['CSTA: 1B-DA-05 (extension) Data storage and representation', 'CSTA: 2-DA-07 Represent data using multiple encoding schemes', 'CSTA: 1B-CS-02 Hardware and software model', 'Cambridge Lower Secondary Computing: Stage 7 Data representation — binary', 'CCSS: 4.NBT.A.1 Place value (applied to base 2)', 'ISTE: 1c Empowered Learner', 'Gifted: CS Unplugged binary activities']
+p:
+- t: Counting in Binary
+  d: 4
+  tags: [binary, place_value, bits]
+  int: [math, coding, spy]
+  hook: You count with 10 digits because you have 10 fingers. Computers only have 'on' and 'off'. How can they count to a million?
+  idea: '**Binary** uses only **0** and **1**. Each place is worth **double** the one to its right: 1, 2, 4, 8, 16, 32, 64, 128. So 1011 = 8 + 0 + 2 + 1 = **11**. Each 0 or 1 is a **bit**; 8 bits make a **byte**, which can count from 0 to 255.'
+  cpa: ['Make 5 dot cards (1, 2, 4, 8, 16) and flip them face up or down to make numbers.', Write binary place value charts like base-10 charts., Double each place; add the 1s.]
+  tip: The CS Unplugged binary cards are the best way in. Connect to place value from math.
+  q: ['# What is binary 101 in ordinary numbers? = 5 :: 4 + 0 + 1.', '# What is binary 11010 in ordinary numbers? = 26 :: 16 + 8 + 0 + 2 + 0.', '? How many bits are in a byte? | *8 | 2 | 10 | 16 :: A byte is 8 bits.']
+  r: ['# What is the largest number 4 bits can show (1111)? = 15 :: 8 + 4 + 2 + 1.']
+  id: counting-binary
+- t: Text, Pixels & Sound as Numbers
+  d: 4
+  tags: [data_representation, ascii, pixels, rgb]
+  int: [art, music, coding]
+  hook: Every emoji, photo and song on your tablet is secretly just numbers. How can a picture be a number?
+  idea: '**Text**: each character has a code (A = 65 in ASCII; Unicode covers emojis). **Images**: a grid of **pixels**, each with **red, green and blue** values from 0 to 255. **Sound**: thousands of measurements of a wave every second. More bits = more detail = bigger files.'
+  cpa: [Colour a 8×8 grid from a list of 1s and 0s to reveal a picture., Mix RGB values in a colour picker; find pure yellow., Everything digital = numbers.]
+  tip: Open a photo in an editor and zoom all the way in until the pixels show.
+  q: ['? In RGB, (255, 0, 0) is | *pure red | pure blue | black | white :: Full red, no green or blue.', '? A higher-resolution photo has | *more pixels and a bigger file | fewer pixels | no colours | the same size :: More detail = more data.', '# An image is 10 pixels wide and 10 pixels tall. How many pixels in total? = 100 :: 10 × 10.']
+  r: ['? RGB (0, 0, 0) shows | *black | white | red | green :: No light.']
+  id: text-pixels-sound-as
+- t: Logic Gates
+  d: 4
+  tags: [logic_gates, boolean_logic, hardware]
+  int: [inventing, coding]
+  hook: Inside every chip are billions of tiny switches. How can switches 'decide' anything?
+  idea: A **logic gate** takes bits in and gives a bit out. **AND** outputs 1 only if both inputs are 1. **OR** outputs 1 if either is 1. **NOT** flips the input. Combining billions of gates lets computers add, compare and decide.
+  cpa: [Build AND and OR circuits with two switches and a bulb (series vs. parallel!)., 'Fill in truth tables for AND, OR and NOT.', AND = both; OR = either; NOT = flip.]
+  tip: 'Connect to the series and parallel circuits in Science: AND is series, OR is parallel.'
+  q: ['? An AND gate with inputs 1 and 0 outputs | *0 | 1 | 2 | 10 :: Both must be 1.', '? An OR gate with inputs 0 and 1 outputs | *1 | 0 | 2 | nothing :: Either one.', '? Two switches in series that both must be on to light a bulb act like a(n) | *AND gate | OR gate | NOT gate | battery :: Series = AND.']
+  r: ['? A NOT gate given 1 outputs | *0 | 1 | 2 | 11 :: NOT flips it.']
+  id: logic-gates
+- t: Inside the Computer
+  d: 3
+  x: 1
+  tags: [hardware, cpu, memory, storage]
+  int: [inventing, building]
+  hook: If you opened up a computer, what would you find, and what does each part do?
+  idea: The **CPU** follows instructions (the brain). **RAM** is short-term memory, wiped when power is off. **Storage** (SSD) keeps files long-term. **Input** devices (keyboard, mic) and **output** devices (screen, speaker) connect us to the computer. The **operating system** manages it all.
+  tip: An old computer or a Raspberry Pi is great to take apart or build. Label each part with sticky notes.
+  q: ['~ Sort the parts | Input: keyboard, microphone, mouse / Output: screen, speaker, printer / Processing and memory: CPU, RAM :: Input, output, inside.', '? RAM is different from storage because RAM | *is cleared when power turns off | is permanent | is slower | is a screen :: Short-term memory.', '@ Explain what happens inside the computer when you type a letter and it appears on screen. | Keyboard input | CPU processes | Screen output']
+  r: ['? The part of the computer that follows instructions is the | *CPU | monitor | keyboard | mouse :: Central Processing Unit.']
+  id: inside-computer
+o:
+- t: The Binary Bracelet Code
+  set: Provide pony beads in two colours, string, and an ASCII chart of capital letters with 8-bit binary codes.
+  ask: Encode your initials in binary as a bracelet (one colour = 0, the other = 1). Then decode a mystery bracelet a parent made.
+  mat: [Pony beads in 2 colours, String, ASCII binary chart, Mystery bracelet]
+  tw: Your bracelet uses 8 beads per letter. How many letters could you code with only 5 beads each, and why might that be enough for the alphabet?
+  r: [Encodes and decodes letters correctly., 'Reasons 5 bits give 32 codes, enough for 26 letters.', 'Explains bits, bytes and encoding clearly.']

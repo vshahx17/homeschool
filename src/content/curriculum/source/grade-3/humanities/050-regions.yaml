@@ -1,0 +1,43 @@
+t: Maps, Regions & Climate Zones
+id: regions
+qtr: 3
+idea: Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.
+std: ['C3: D2.Geo.2.3-5 Use maps to explain relationships', 'C3: D2.Geo.4.3-5 Environmental characteristics and culture', 'CA HSS: 3.1 Physical and human geography', 'Cambridge Primary: Geography Stage 4']
+p:
+- t: Climate Zones of the World
+  d: 2
+  tags: [geography, climate_zones, latitude]
+  int: [travel, nature]
+  hook: Why is Brazil hot all year while Norway has months of darkness? It's about where they sit on the globe.
+  idea: '**Climate zones** follow latitude: **tropical** near the equator, **temperate** in the middle, **polar** near the poles. Mountains, oceans and deserts add twists (high mountains are cold even at the equator).'
+  tip: Shine a flashlight on a ball at an angle. The spread-out light near the poles is weaker.
+  q: ['? The tropics are near the | poles | *equator | Arctic | Antarctic :: Low latitudes.', '? Mount Kilimanjaro has snow despite being near the equator because | *high altitude is cold | it''s in the Arctic | it''s windy | magic :: Temperature drops with height.', '? Foster City is in which zone? | tropical | *temperate | polar | desert only :: Mid-latitudes.']
+  r: ['? Polar regions are cold because sunlight | *hits at a low angle and spreads out | never reaches them | is blocked by snow | is stronger :: Angle of sunlight.']
+  id: climate-zones-world
+- t: Why People Live Where They Live
+  d: 3
+  tags: [geography, settlement, population]
+  int: [maps]
+  hook: A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern?
+  idea: People settle near **water**, **flat fertile land**, **mild climates**, **resources** and **trade routes**. Population density maps show crowded cities and empty regions. Technology (irrigation, AC) changes where people can live.
+  tip: Look at a night-lights map of Earth together and explain the bright and dark spots.
+  q: ['? Most big cities grew near | *coasts and rivers | deserts | ice caps | mountain tops :: Water and trade.', '? Population density means | *how many people live in an area | how tall people are | the number of cities | land size :: People per area.', '@ Why do so many people live in the Bay Area? | Mild climate | Jobs and trade | Coast and bay']
+  r: ['? A desert usually has | high density | *low population density | many rivers | snow :: Few people.']
+  id: why-people-live-where
+- t: Map Projections Lie (A Little)
+  d: 4
+  x: 1
+  tags: [geography, maps, projections]
+  hook: On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!
+  idea: Flattening a round Earth always **distorts** something. The **Mercator** projection keeps directions for sailors but stretches land near the poles. Equal-area maps keep sizes but warp shapes. Globes are most accurate.
+  tip: Try peeling an orange and flattening the peel. It tears — that's the projection problem.
+  q: ['? On a Mercator map, Greenland looks | *much bigger than it is | smaller than it is | correct | invisible :: Stretched near poles.', '? Mercator maps were designed for | *navigation by sea | measuring area | weather | space :: Constant compass bearings.', '@ Why can''t a flat map be perfect? | Earth is a sphere | Flattening stretches or tears | Trade-offs']
+  r: ['? The most accurate model of Earth is | *a globe | a Mercator map | a street map | a photo :: Round like Earth.']
+  id: map-projections-lie
+o:
+- t: The New Colony Site Selector
+  set: Draw or print a fictional island map with mountains, a river, a desert, a coastline, a forest and a swamp.
+  ask: You're choosing where 500 settlers should build their first town. Pick a site, defend it with three geographic reasons, and mark two risks.
+  mat: [Fictional island map, Coloured pencils]
+  tw: A drought dries up the river in year 3. What do the settlers do, and does your site still work?
+  r: ['Picks a site justified by water, land and access.', Plans an adaptation for drought., Uses geographic vocabulary accurately.]

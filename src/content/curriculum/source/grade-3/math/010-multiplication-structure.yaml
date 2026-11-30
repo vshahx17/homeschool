@@ -1,0 +1,57 @@
+t: Multiplication as Structure
+id: multiplication-structure
+qtr: 1
+idea: Multiplication counts equal groups. Arrays show why the order doesn't matter and why big facts break into easy ones.
+std: ['CCSS: 3.OA.A.1 Interpret products as equal groups', 'CCSS: 3.OA.B.5 Properties of operations', 'Singapore Dimensions (approach): Multiplication with arrays and bar models', 'Beast Academy (approach): Skip-counting puzzles and array dissection', 'Singapore Dimensions: 3A Multiplication and division', 'Cambridge Primary Mathematics: Stage 3–4 Number — multiplication', 'CCSS: 3.OA.C.7 Fluently multiply within 100']
+p:
+- t: Equal Groups & Arrays
+  d: 2
+  tags: [multiplication, arrays, equal_groups]
+  int: [food, building]
+  hook: A baker packs muffins in trays of 6. Four trays are on the counter. Counting one by one is slow. Is there a faster way?
+  idea: '**Multiplication** counts equal groups. `4 × 6` means 4 groups of 6. An **array** lines the groups up in rows, so you can see the total at a glance: 4 rows of 6 = 24.'
+  cpa: [Build 4 rows of 6 with LEGO studs or coins., Draw the array as dots in a grid and circle each row., Write 4 × 6 = 6 + 6 + 6 + 6 = 24.]
+  tip: Ask 'How many groups? How many in each group?' before he multiplies. Saying both numbers out loud prevents mix-ups later.
+  q: ['? Which picture shows 3 × 5? | 3 rows of 5 dots | *3 rows of 5 dots, or 5 rows of 3 dots | 3 dots and 5 dots | 8 dots :: Both arrays hold 15 dots; turning an array doesn''t change it.', '# A garden has 7 rows with 4 carrots in each row. How many carrots? = 28 :: 7 groups of 4 is 28.', '@ Explain why 6 × 3 and 3 × 6 have the same answer. | Turns the array sideways | Same number of dots | Rows and columns swap']
+  r: ['# 5 boxes hold 8 crayons each. How many crayons? = 40 :: 5 × 8 = 40.']
+  ext: Find every array that holds exactly 24 dots. How many different rectangles are there?
+  id: equal-groups-arrays
+- t: The Distributive Breakup
+  d: 3
+  tags: [multiplication, distributive_property, mental_math]
+  hook: Nobody remembers 7 × 8 forever. But everybody knows 7 × 5 and 7 × 3. Can two easy facts build a hard one?
+  idea: Cut an array into two smaller arrays. `7 × 8 = 7 × 5 + 7 × 3 = 35 + 21 = 56`. This is the **distributive property**, and it's the secret engine behind all big multiplication.
+  cpa: [Make a 7 × 8 array of square tiles and slide a ruler between columns 5 and 6., Draw the rectangle split into 7 × 5 and 7 × 3 and label each part., 7 × 8 = (7 × 5) + (7 × 3) = 56.]
+  tip: Let him choose where to cut. There are many right splits; asking 'Why did you cut there?' builds number sense.
+  q: ['? Which split equals 6 × 9? | 6 × 4 + 6 × 4 | *6 × 5 + 6 × 4 | 6 × 9 + 6 × 1 | 5 × 9 + 1 × 4 :: 5 + 4 = 9, so 6 × 5 + 6 × 4 covers all 9 columns.', '# Use 8 × 10 to find 8 × 9. = 72 :: 8 × 10 = 80, take away one group of 8: 72.', '# 4 × 13 = 4 × 10 + 4 × 3 = ? = 52 :: 40 + 12 = 52.']
+  r: ['# Split 7 × 6 into 7 × 5 + 7 × 1. What is it? = 42 :: 35 + 7 = 42.']
+  id: distributive-breakup
+- t: Patterns in the Times Table
+  d: 3
+  tags: [multiplication, patterns, even_odd]
+  int: [puzzles]
+  hook: The times table hides secret patterns. Some columns are always even. One column's digits always add to 9. Detectives, find them!
+  idea: A multiplication table is full of **patterns**. Even × anything is even. The 9s digits add to 9 (18, 27, 36). The 5s end in 0 or 5. Patterns let you check answers without recalculating.
+  cpa: ['Colour a 10 × 10 times table: even products one colour, odd another.', Shade the 9s row and write the digit sums underneath., 'Rule: odd × odd = odd; anything with an even factor is even.']
+  tip: Print a blank 10 × 10 grid. Filling it while hunting patterns is more memorable than flashcards.
+  q: ['? Which product must be odd? | 4 × 7 | 6 × 5 | *7 × 9 | 8 × 3 :: Only odd × odd gives an odd product.', '? Is 6 × 7 = 43 possible? | Yes | *No, it must be even | No, it must end in 5 | Only sometimes :: 6 is even, so 6 × 7 must be even. 43 is odd.', '# The digits of 9 × 7 add up to what? = 9 :: 63 → 6 + 3 = 9.']
+  r: ['? Which is a 9s fact? | 46 | *54 | 56 | 64 :: 5 + 4 = 9, and 54 = 9 × 6.']
+  id: patterns-times-table
+- t: Multiplying by 10s and 100s
+  d: 4
+  x: 1
+  tags: [multiplication, place_value, powers_of_ten]
+  hook: If 3 × 4 = 12, what is 30 × 4? What about 300 × 4? Every place-value bundle gets multiplied too.
+  idea: '`30 × 4` is 3 tens × 4 = 12 tens = **120**. Multiplying by tens shifts every digit one place left. It''s not ''adding a zero''; it''s bundles getting bigger.'
+  cpa: ['Use 10-rods: 4 groups of 3 rods = 12 rods = 120.', Draw place-value columns and slide 12 into the tens., 30 × 4 = 3 × 4 × 10 = 120.]
+  tip: Avoid 'just add a zero'. It breaks with decimals later. Say 'twelve tens' instead.
+  q: ['# 60 × 7 = ? = 420 :: 6 × 7 = 42, so 6 tens × 7 = 42 tens = 420.', '# 200 × 5 = ? = 1000 :: 2 hundreds × 5 = 10 hundreds = 1,000.', '? 40 × 50 = ? | 200 | *2,000 | 20,000 | 90 :: 4 × 5 = 20; tens × tens = hundreds, so 20 hundreds.']
+  r: ['# 80 × 3 = ? = 240 :: 8 tens × 3 = 24 tens.']
+  id: multiplying-by-10s-100s
+o:
+- t: The Muffin Factory Floor
+  set: Use 30–40 small objects (beans, LEGO) and a sheet of paper as the factory floor.
+  ask: You run a muffin factory. You have 36 muffins and need to pack them in trays so every tray is full and the same size. Show every tray plan that works, and tell me which plan you'd pick for a picnic and why.
+  mat: [36 small objects, Paper and pencil]
+  tw: A customer drops in and buys 1 muffin. Now there are 35. Which tray plans still work, and why did so many stop working?
+  r: ['Finds the factor pairs of 36 (1×36, 2×18, 3×12, 4×9, 6×6) as arrays.', Sees 35 only splits as 5×7 or 1×35 and links it to fewer factors., 'Explains using rows and columns, not just guessing.']

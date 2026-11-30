@@ -1,0 +1,41 @@
+t: Narrative Craft
+id: narrative-craft
+qtr: 2
+idea: Great stories show instead of tell, use dialogue to reveal character, and control pacing so readers feel each moment.
+std: ['CCSS: W.4.3 Narratives with technique and description', 'CCSS: W.5.3.B (extension) Dialogue and pacing', 'Cambridge Primary English: Stage 5 Writing — narrative', 'IB PYP: Communication — writing']
+p:
+- t: Show, Don't Tell
+  d: 3
+  tags: [writing, show_dont_tell, description]
+  hook: '"Mia was nervous." vs. "Mia''s hands shook as she smoothed her paper for the third time." Which one lets you feel it?'
+  idea: '**Showing** uses actions, senses, dialogue and thoughts so readers infer the feeling. **Telling** names it. Strong writers mostly show, and tell only to move quickly.'
+  tip: Play 'charades writing' — he writes an emotion without naming it; you guess.
+  q: ['? Which shows anger? | He was angry. | *He slammed the door so hard the pictures rattled. | He felt mad. | Anger happened. :: Action reveals the feeling.', '? Showing makes writing | *more vivid and engaging | shorter always | less clear | boring :: Reader experiences it.', '@ Show ''the room was spooky'' without the word spooky. | Sensory details | No ''spooky'' | Creates mood']
+  r: ['? ''Her eyes sparkled as she tore open the gift'' shows | anger | *excitement | boredom | fear :: Actions and details.']
+  id: show-don-t-tell
+- t: Dialogue That Reveals Character
+  d: 3
+  tags: [writing, dialogue, characterization]
+  hook: '"Whatever," muttered Jake. One word, and you already know a lot about Jake.'
+  idea: 'Good **dialogue** sounds natural, moves the plot, and reveals **personality** through word choice and tags (whispered, snapped). Use **action beats** instead of ''said'' every time: `"Fine." Jake crossed his arms.`'
+  tip: Eavesdrop (politely) on real conversations and notice how people really talk.
+  q: ['? Which dialogue shows a shy character? | "Get out of my way!" | *"Um... sorry, is this seat taken?" | "I''m the best!" | "Hurry up!" :: Hesitation and politeness.', '? An action beat is | *an action next to dialogue that shows who''s speaking and how | a drum | a new chapter | a comma :: Replaces tags.', '@ Write two lines of dialogue between a brave knight and a nervous squire. | Distinct voices | Correct punctuation | Reveals character']
+  r: ['? ''said'' can be replaced to show emotion with | *whispered or snapped | went | is | the :: Precise verbs.']
+  id: dialogue-that-reveals-character
+- t: Pacing & Story Arcs
+  d: 4
+  x: 1
+  tags: [writing, pacing, structure]
+  hook: In a great action scene, time seems to slow down. In a boring part, writers skip ahead. How do they control time?
+  idea: '**Slow down** important moments with detail, short sentences and senses. **Speed up** transitions with summary (`Three days later…`). Build tension toward the **climax**, then resolve.'
+  tip: Have him slow down a 1-second moment (catching a ball) into a full paragraph.
+  q: ['? To slow down a dramatic moment, writers | *add sensory detail and short sentences | skip it | summarise | end the chapter :: Stretch time.', '? ''Three weeks passed'' is a way to | slow down | *speed up | add dialogue | describe :: Summary.', '@ Slow down the moment of opening a mysterious letter in 3–4 sentences. | Sensory detail | Short punchy sentences | Builds suspense']
+  r: ['? The climax should be | *the most intense moment | the first page | skipped | summarised :: Peak tension.']
+  id: pacing-story-arcs
+o:
+- t: The Short Story Studio
+  set: Provide a story prompt card — 'A kid finds a door in the school library that wasn't there yesterday.'
+  ask: Write a one-page story with a clear arc, at least one slowed-down moment, dialogue that reveals character, and a satisfying resolution. Read it aloud.
+  mat: [Prompt card, Paper or word processor]
+  tw: An editor says the opening is slow. Rewrite only the first two sentences to hook the reader.
+  r: [Complete arc with showing and dialogue., Stronger hook in the revision., Expressive reading and can name the techniques used.]

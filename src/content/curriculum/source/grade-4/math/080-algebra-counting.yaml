@@ -1,0 +1,55 @@
+t: Algebraic Thinking & Counting
+id: algebra-counting
+qtr: 4
+idea: Letters stand for unknown numbers, equations are balances, and organised counting reveals how many possibilities exist.
+std: ['CCSS: 4.OA.A.3 Multistep problems with a letter for the unknown', 'CCSS: 4.OA.C.5 Generate and analyse patterns', 'CCSS: 6.EE.A.2 (extension) Expressions with variables', 'Beast Academy: 4D Counting', 'Gifted: MathCounts counting principle', 'Cambridge Primary Mathematics: Stage 5–6 Algebra — sequences and expressions']
+p:
+- t: Variables & Expressions
+  d: 3
+  tags: [algebra, variables, expressions]
+  int: [games]
+  hook: A video game gives 5 points per coin plus a 20-point bonus. Write one rule that works for any number of coins.
+  idea: 'A **variable** (like n) stands for a number that can change. An **expression** combines numbers and variables: `5n + 20`. **Evaluate** it by substituting: n = 7 → 5 × 7 + 20 = 55.'
+  tip: Write expressions for real family situations (allowance + chores).
+  q: ['# Evaluate 5n + 20 when n = 7. = 55 :: 35 + 20.', '? ''Three more than twice a number'' is | 3n + 2 | *2n + 3 | 2(n + 3) | n + 5 :: Twice the number, then add 3.', '# Evaluate 4(x − 2) when x = 10. = 32 :: 4 × 8.']
+  r: ['# Evaluate 3k − 1 when k = 6. = 17 :: 18 − 1.']
+  id: variables-expressions
+- t: Solving Equations as Balances
+  d: 4
+  tags: [algebra, equations, balance]
+  hook: 3 mystery bags and 4 marbles balance 19 marbles. How many marbles are in each bag?
+  idea: 'An **equation** is a balance: `3b + 4 = 19`. Do the same to both sides: subtract 4 → `3b = 15`; divide by 3 → `b = 5`. **Check** by substituting back.'
+  cpa: [Use paper bags and marbles on a real or drawn balance., Draw the balance and cross out equal items from both sides., 3b + 4 = 19 → b = 5.]
+  tip: Always check by substituting. Make it a habit, not an afterthought.
+  q: ['# 3b + 4 = 19. b = ? = 5 :: Subtract 4, divide by 3.', '# 2x − 7 = 15. x = ? = 11 :: Add 7, divide by 2.', '# 5(y + 1) = 40. y = ? = 7 :: Divide by 5, then subtract 1.']
+  r: ['# 4m + 2 = 30. m = ? = 7 :: 28 ÷ 4.']
+  id: solving-equations-as-balances
+- t: The Counting Principle
+  d: 4
+  tags: [combinatorics, counting_principle, tree_diagrams]
+  int: [food, games]
+  hook: An ice cream shop has 5 flavours, 3 cones and 4 toppings. How many different single-scoop orders are possible?
+  idea: If one choice has **a** options and the next has **b**, together there are **a × b**. A **tree diagram** shows why. 5 × 3 × 4 = **60** orders.
+  cpa: [List outfits from 3 shirts and 2 pants with real clothes., Draw the tree diagram., Total = 3 × 2 = 6.]
+  tip: Draw the tree for small cases until the multiplication rule feels obvious.
+  q: ['# 4 shirts, 3 pants, 2 hats. Outfits? = 24 :: 4 × 3 × 2.', '# How many 3-digit codes use digits 1–5 if digits may repeat? = 125 :: 5 × 5 × 5.', '# How many ways can 4 runners finish 1st, 2nd and 3rd? = 24 :: 4 × 3 × 2.']
+  r: ['# 3 breads, 4 fillings. Sandwiches? = 12 :: 3 × 4.']
+  id: counting-principle
+- t: Handshakes & Hidden Patterns
+  d: 5
+  x: 1
+  tags: [combinatorics, patterns, triangular_numbers]
+  int: [puzzles]
+  hook: At a party of 10 people, everyone shakes hands with everyone once. How many handshakes?
+  idea: 'Each of 10 people shakes 9 hands → 90, but each handshake is counted twice → **45**. The handshake numbers (1, 3, 6, 10, 15…) are **triangular numbers**: n(n − 1) ÷ 2.'
+  tip: Act it out with 3, 4 and 5 people (or toys) and record the pattern.
+  q: ['# Handshakes among 6 people? = 15 :: 6 × 5 ÷ 2.', '# A round-robin chess tournament has 8 players. Games? = 28 :: 8 × 7 ÷ 2.', '@ Why do we divide by 2 in the handshake problem? | Each shake counted twice | A–B same as B–A | Avoid double counting']
+  r: ['# Handshakes among 4 people? = 6 :: 4 × 3 ÷ 2.']
+  id: handshakes-hidden-patterns
+o:
+- t: The Pizza Shop Menu Mathematician
+  set: Menu card — 3 crusts, 4 sauces, 6 toppings (choose any 1 topping).
+  ask: The owner claims the shop offers 'over 100 different pizzas'. Check the claim, show your counting method, and write an expression for the total if she adds t more toppings.
+  mat: [Menu card, Paper]
+  tw: Customers can now choose two different toppings (order doesn't matter). How many pizzas now?
+  r: ['3 × 4 × 6 = 72, claim false; expression 12(6 + t).', 'Two toppings: 15 pairs → 3 × 4 × 15 = 180.', Explains the counting principle and avoiding double counting.]

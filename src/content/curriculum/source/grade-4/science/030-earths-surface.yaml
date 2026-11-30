@@ -1,0 +1,57 @@
+t: Earth's Changing Surface
+id: earths-surface
+qtr: 2
+idea: Earth's surface is shaped by slow forces (weathering, erosion, deposition) and fast ones (earthquakes, volcanoes, floods). Rock layers and fossils record its history.
+std: ['NGSS: 4-ESS1-1 Rock layers and fossils show change over time', 'NGSS: 4-ESS2-1 Weathering and erosion', 'NGSS: 4-ESS2-2 Patterns in Earth features using maps', 'NGSS: 4-ESS3-2 Reduce impacts of natural hazards', 'Cambridge Primary Science: Stage 4–5 Earth and Space — rocks and soils, planet Earth', 'Singapore Primary Science: Cycles — rock and water', 'IB PYP: Sharing the planet — natural hazards']
+p:
+- t: Rocks & the Rock Cycle
+  d: 3
+  tags: [rocks, rock_cycle]
+  int: [nature, collecting]
+  hook: The rock in your garden may once have been melted lava, or the bottom of an ancient sea. How can a rock change from one kind to another?
+  idea: There are three rock families. **Igneous** rocks form from cooled melted rock (granite, basalt). **Sedimentary** rocks form from layers of pressed sediment (sandstone, limestone). **Metamorphic** rocks form when heat and pressure change rocks (marble). The **rock cycle** turns each into the others over millions of years.
+  cpa: ['Make ''sedimentary'' layers with sand, gravel and soil in a jar.', 'Draw the rock cycle as a loop with arrows labelled melt, cool, erode, press, heat.', 'Igneous, sedimentary, metamorphic.']
+  tip: A rock-collecting walk plus a cheap streak plate makes this tangible.
+  q: ['? Rock formed from cooled lava is | *igneous | sedimentary | metamorphic | fossil :: Fire-formed.', '~ Sort the rocks | Igneous: granite, basalt / Sedimentary: sandstone, limestone / Metamorphic: marble, slate :: Three rock families.', '? Fossils are most often found in | *sedimentary rock | igneous rock | lava | metamorphic rock only :: Layers bury and preserve them.']
+  r: ['? Heat and pressure turn limestone into | *marble | granite | sand | lava :: Metamorphic change.']
+  id: rocks-rock-cycle
+- t: Weathering, Erosion & Deposition
+  d: 3
+  tags: [weathering, erosion, deposition]
+  int: [nature, ocean]
+  hook: The Grand Canyon is over a kilometre deep. A river carved it. How can water cut through solid rock?
+  idea: '**Weathering** breaks rock into pieces (ice, roots, rain, wind). **Erosion** carries the pieces away (water, wind, ice, gravity). **Deposition** drops them somewhere new, building deltas, beaches and sand dunes. Slow processes over long time make huge changes.'
+  cpa: [Build a sand hill on a tray and pour water from a cup; watch channels form., Sketch before/after and label where sand was removed and dropped., Weather → erode → deposit.]
+  tip: Do the tray twice, once with plants (moss or grass) holding the sand. Ask what changed.
+  q: ['> Order what happens to a mountain rock | Weathering breaks it | Erosion carries it | Deposition drops it | It becomes layers of sediment :: The sequence.', '? Plant roots holding soil on a hill help prevent | *erosion | weathering of air | earthquakes | deposition in space :: Roots hold soil.', '? A river delta forms by | *deposition of sediment | erosion only | volcanoes | earthquakes :: The river drops its load.']
+  r: ['? Wind carrying sand away is an example of | *erosion | deposition | igneous rock | weathering only :: Carrying away = erosion.']
+  id: weathering-erosion-deposition
+- t: Reading Rock Layers
+  d: 4
+  tags: [rock_layers, fossils, superposition, deep_time]
+  int: [dinosaurs, detective]
+  hook: Scientists found seashell fossils near the top of a mountain. How did sea creatures get up there?
+  idea: 'In undisturbed rock, **lower layers are older** (superposition). **Fossils** tell what lived there: shells mean an ancient sea, ferns mean a forest. Layers show the land **changed** over time, sometimes rising from the sea floor to become mountains.'
+  cpa: [Stack coloured clay layers with a toy 'fossil' in each; cut a slice to read it., Draw a rock column and label oldest and youngest layers., Bottom = oldest (unless layers were flipped).]
+  tip: Treat this as a detective story. Every layer is a clue about a past environment.
+  q: ['? In a rock column, the oldest layer is usually | *at the bottom | at the top | in the middle | anywhere :: Superposition.', '? Fish fossils in a desert rock layer suggest | *the area was once underwater | fish lived in sand | fossils move | it rained fish :: Environments change.', '@ Explain how seashells could end up on a mountaintop. | Ancient sea floor | Layers lifted up over time | Uses fossil evidence']
+  r: ['? A layer with fern fossils above a layer with shell fossils shows | *sea became land with plants | land became sea | nothing changed | shells grew ferns :: Read bottom to top.']
+  id: reading-rock-layers
+- t: Earthquakes, Volcanoes & Maps
+  d: 4
+  x: 1
+  tags: [plate_tectonics, natural_hazards, maps]
+  int: [maps, disasters, ocean]
+  hook: On a world map, earthquakes and volcanoes line up along the edges of the Pacific Ocean, the 'Ring of Fire'. Why there?
+  idea: Earth's crust is broken into huge **plates** that slowly move. Most **earthquakes** and **volcanoes** happen where plates meet. Maps of these patterns help engineers design safer buildings and warning systems.
+  tip: Plot recent earthquakes from a free USGS map together. Seeing the pattern emerge is the lesson.
+  q: ['? Most volcanoes are found | *along plate boundaries | in the middle of plates | only in hot places | randomly :: Plates meet at edges.', '? Which helps reduce earthquake damage? | *Buildings that sway and flex | Taller brick walls | Building on sand | Nothing works :: Flexible designs absorb shaking.', '@ Describe one way people can prepare for a natural hazard where you live. | Names the hazard | A specific plan or design | Why it helps']
+  r: ['? The ''Ring of Fire'' surrounds the | *Pacific Ocean | Atlantic Ocean | Sahara | Arctic :: Pacific plate edges.']
+  id: earthquakes-volcanoes-maps
+o:
+- t: The Erosion Engineer
+  set: Prepare a tray with a sloped sand-and-soil hill and a cup of water with holes in the bottom (rain maker). Provide craft sticks, gravel, moss or grass clippings, and foil.
+  ask: A town sits at the bottom of this hill. Design a way to protect it from erosion during a storm. Test your design and compare it to a hill with no protection.
+  mat: [Tray with sand-and-soil hill, Cup with holes, Craft sticks, Gravel, Grass or moss, Ruler]
+  tw: Your design stopped erosion completely, but now the water pools and floods the town. What trade-off did you make, and how would you fix it?
+  r: [Builds a barrier or plants that measurably reduce erosion vs. the control., Recognises the trade-off and redirects water rather than just blocking it., 'Explains with weathering, erosion and deposition vocabulary and the data.']

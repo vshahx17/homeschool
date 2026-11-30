@@ -1,0 +1,45 @@
+t: Light, Sound & Waves
+id: light-sound
+qtr: 3
+idea: Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.
+std: ['NGSS: 1-PS4-1 Sound and vibration', 'NGSS: 4-PS4-1 Wave patterns', 'NGSS: 4-PS4-2 Light reflects into the eye', 'Cambridge Primary: Stage 4 Light and Sound', 'Singapore Primary Science: Energy — light', 'IB PYP: How We Express Ourselves']
+p:
+- t: Sound Is Vibration
+  d: 2
+  tags: [sound, vibration, waves]
+  int: [music]
+  hook: Put your hand on your throat and hum. Feel that buzz? That's sound being made.
+  idea: Sound is made by **vibrations** that travel as **waves** through solids, liquids and gases — but not through empty space. Faster vibrations make **higher pitch**; bigger vibrations make **louder** sounds.
+  cpa: [Stretch rubber bands over a box and pluck short vs. long sections., 'Draw waves: close together (high pitch) vs. spread out (low).', Pitch = how fast; volume = how big.]
+  tip: A shoebox guitar takes 10 minutes and teaches pitch better than any diagram.
+  q: ['? A shorter, tighter guitar string makes a | lower pitch | *higher pitch | quieter sound | no sound :: Faster vibration.', '? Sound can''t travel through | water | steel | air | *empty space :: It needs matter to vibrate.', '? Plucking a string harder makes the sound | higher | *louder | lower | shorter :: Bigger vibration = louder.']
+  r: ['? Sound is caused by | light | *vibrations | heat | magnets :: Vibration.']
+  id: sound-is-vibration
+- t: How Light Travels & Bounces
+  d: 3
+  tags: [light, reflection, vision]
+  hook: You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?
+  idea: Light travels in **straight lines**. We see objects when light **reflects** off them into our eyes. Mirrors reflect light at the same angle it hits. Objects can be **transparent**, **translucent**, or **opaque**.
+  cpa: [Bounce a flashlight beam off a mirror to hit a target., 'Draw ray diagrams: lamp → object → eye.', Angle in = angle out on a mirror.]
+  tip: The flashlight-and-mirror target game is a favourite. Add a second mirror for a challenge.
+  q: ['? We see a red apple because | it makes light | *light reflects off it into our eyes | our eyes shine on it | it''s hot :: Reflected light enters the eye.', '~ Sort materials | Transparent: clear glass, water / Translucent: wax paper, frosted glass / Opaque: wood, cardboard :: How much light passes.', '? A shadow forms because light | bends around | *travels in straight lines and is blocked | is absorbed by air | reflects :: Straight lines blocked.']
+  r: ['? A mirror reflects light | randomly | *at the same angle it arrives | straight back always | not at all :: Equal angles.']
+  id: how-light-travels-bounces
+- t: Waves Carry Energy & Messages
+  d: 4
+  x: 1
+  tags: [waves, energy, communication]
+  int: [inventing, robots]
+  hook: Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves.
+  idea: Waves carry **energy** without carrying the water or air along. Waves have **amplitude** (height) and **wavelength** (distance between peaks). Patterns of waves (like Morse code) can **encode information**.
+  tip: Tap Morse code messages on the table to each other.
+  q: ['? A cork bobbing on a wave mostly | travels to shore | *moves up and down in place | sinks | spins :: Waves move energy, not water.', '? Bigger amplitude in a sound wave means | higher pitch | *louder sound | slower sound | no sound :: Amplitude = loudness.', '@ Invent a code using light flashes to send ''YES'' and ''NO''. | Distinct patterns | Reliable to read | Explains the code']
+  r: ['? Morse code sends messages with | colours | *patterns of short and long signals | smells | magnets :: Encoded patterns.']
+  id: waves-carry-energy-messages
+o:
+- t: The Spy Signal Challenge
+  set: Provide a flashlight, a mirror, and a hallway or room corner.
+  ask: You're a spy who must send a secret message around a corner to a partner using only light. Design the system, send a 3-letter word, and explain how the light gets there.
+  mat: [Flashlight, 1–2 mirrors, Code sheet]
+  tw: A curtain partly blocks the path. How do you change your design?
+  r: [Uses reflection angles to route light around the corner., Adapts the mirror path for the obstacle., Explains straight-line travel and reflection.]

@@ -1,0 +1,57 @@
+t: How the Constitution Works
+id: constitution
+qtr: 3
+idea: The Constitution created a government that gets its power from the people and splits that power into three branches that check each other. The Bill of Rights protects individual freedoms, and amendments let the system change.
+std: ['CA HSS: 5.7 The US Constitution and Bill of Rights', 'C3: D2.Civ.3.3-5 Purposes of rules and laws', 'C3: D2.Civ.4.3-5 How groups make decisions', 'C3: D2.Civ.5.3-5 Origins, functions and structure of government', 'Cambridge Primary Global Perspectives: Stage 6 Governance', 'IB PYP: How We Organise Ourselves', 'Gifted: Model UN and mock trial skills']
+p:
+- t: Three Branches
+  d: 3
+  tags: [three_branches, government_structure]
+  int: [debate, games]
+  hook: If one person could make laws, enforce them and judge them, what could go wrong?
+  idea: 'The **Constitution** (1787) set up three **branches**. The **legislative** branch (Congress: Senate and House) **makes** laws. The **executive** branch (the President) **carries out** laws. The **judicial** branch (the Supreme Court) **interprets** laws. Splitting power is called **separation of powers**.'
+  cpa: [Make a family 'government' with three jobs for a bedtime rule., 'Draw a three-pillar diagram labelled make, carry out, interpret.', 'Legislative, executive, judicial.']
+  tip: 'A song or mnemonic helps: ''Congress Creates, President Performs, Court Checks.'''
+  q: ['~ Sort by branch | Legislative: Senate, House of Representatives / Executive: President, Vice President / Judicial: Supreme Court :: Three branches.', '? The branch that makes laws is the | *legislative | executive | judicial | military :: Congress.', '# The House has 435 members and the Senate has 100. How many members of Congress in total? = 535 :: 435 + 100.']
+  r: ['? The Supreme Court belongs to the | *judicial branch | executive branch | legislative branch | states only :: Interprets laws.']
+  id: three-branches
+- t: Checks & Balances
+  d: 4
+  tags: [checks_and_balances, veto, systems_thinking]
+  int: [games, strategy]
+  hook: The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself?
+  idea: '**Checks and balances** let each branch limit the others. The President can **veto** a bill; Congress can **override** with a two-thirds vote. The Senate confirms judges; courts can strike down unconstitutional laws. The goal is that no branch becomes too powerful.'
+  cpa: [Play rock-paper-scissors and discuss how each beats one and loses to another., Draw arrows between the three branches labelled with each check., Every branch can be checked.]
+  tip: Make a 'how a bill becomes a law' board game with chance cards for veto and override.
+  q: ['? A veto is when | *the President rejects a bill | Congress writes a law | a judge retires | citizens vote :: The executive check.', '# Congress overrides a veto with two-thirds of 100 senators. At least how many senators must agree (round up)? = 67 :: Two-thirds of 100 is 66.67.', '@ Explain why checks and balances protect people''s freedom. | No branch has all power | An example of a check | Connects to the Revolution']
+  r: ['? A court declaring a law unconstitutional is a check on | *Congress | the moon | the Supreme Court itself | citizens :: Judicial review.']
+  id: checks-balances
+- t: The Bill of Rights
+  d: 3
+  tags: [bill_of_rights, amendments, civil_rights]
+  int: [debate, reading]
+  hook: Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down?
+  idea: The first **10 amendments** are the **Bill of Rights** (1791). The **First Amendment** protects freedom of **speech, religion, press, assembly** and **petition**. Others protect fair trials and against unreasonable searches. Later amendments ended slavery (13th) and expanded voting (15th, 19th, 26th).
+  cpa: [Sort rights cards into 'First Amendment' or 'other'., Write a 'class bill of rights' for your homeschool., Rights protect people from government overreach.]
+  tip: Discuss a real case kids care about, like Tinker v. Des Moines (students' armbands protest).
+  q: ['? The First Amendment protects | *freedom of speech, religion and press | the right to drive | free candy | the President''s power :: Five freedoms.', '# How many amendments are in the Bill of Rights? = 10 :: The first ten.', '? The 19th Amendment (1920) gave | *women the right to vote | 18-year-olds the vote | freedom of religion | free speech :: Women''s suffrage.']
+  r: ['? An amendment is | *a change or addition to the Constitution | a law about food | a court | a president :: Amend = change.']
+  id: bill-rights
+- t: Federalism & Your Government
+  d: 3
+  x: 1
+  tags: [federalism, local_government, civic_participation]
+  int: [community, debate]
+  hook: Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs?
+  idea: '**Federalism** shares power between the **national**, **state** and **local** governments. California has its own constitution, governor and legislature in **Sacramento**. Citizens participate by voting, contacting representatives, serving on juries and speaking at meetings.'
+  tip: Look up your actual representatives together and write one a polite letter on an issue he cares about.
+  q: ['~ Sort by level | National: printing money, passports / State: driver''s licences, state parks / Local: stop signs, libraries :: Three levels.', '? California''s capital city is | *Sacramento | Los Angeles | San Francisco | San Diego :: The state government meets there.', '@ Name an issue in your community and the level of government that should handle it. | A real issue | Correct level | Why that level']
+  r: ['? Sharing power between national and state governments is called | *federalism | monarchy | tax | veto :: Shared levels.']
+  id: federalism-your-government
+o:
+- t: The Constitution Convention
+  set: Provide a scenario card describing a fictional island nation with three towns of very different sizes, plus blank 'constitution' paper.
+  ask: Write a short constitution for the island. Include branches of government, one check and balance, and three rights. Explain how you balanced the big town against the small ones.
+  mat: [Scenario card, Constitution template, Pencil, US Constitution summary card]
+  tw: The biggest town wants votes by population; the smallest towns want equal votes. Find a compromise like the 1787 Great Compromise.
+  r: ['Constitution has branches, a working check and three relevant rights.', Proposes a two-house compromise and explains why both sides accept it., Explains choices clearly using separation of powers and rights vocabulary.]

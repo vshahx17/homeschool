@@ -1,0 +1,42 @@
+t: Opinion Writing & Speeches
+id: opinion
+qtr: 4
+idea: A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.
+std: ['CCSS: W.3.1 Opinion pieces with reasons', 'CCSS: SL.3.4 Report with appropriate facts and clear speech', 'IB PYP: Communication skills', 'Cambridge Primary English: Stage 4 Speaking and listening — persuasive talk', 'Gifted: National Speech & Debate elementary habits']
+p:
+- t: Claims, Reasons & Evidence
+  d: 3
+  tags: [writing, opinion, cer]
+  hook: '"Our school should have a garden." Good start. But why should anyone agree?'
+  idea: An opinion needs a **claim** (what you believe), **reasons** (why), and **evidence** (facts, examples, numbers). Linking words — *because, for example, also, therefore* — connect them.
+  tip: Pick real family debates (bedtime, pets). He'll argue harder for things he cares about.
+  q: ['? Which is evidence? | I think it''s great | *Students in garden programs eat more vegetables, studies show | Gardens are nice | Everyone agrees :: Evidence is a fact or example.', '? Best linking word: ''Recess should be longer ___ kids focus better afterwards.'' | *because | but | although | unless :: Because gives a reason.', '@ Give a claim and two reasons about a rule you''d change. | Clear claim | Two distinct reasons | Uses linking words']
+  r: ['? A claim is | *what you believe and want to prove | a fact anyone checks | a question | a title :: The position.']
+  id: claims-reasons-evidence
+- t: Answering the Other Side
+  d: 4
+  tags: [writing, counterargument, persuasion]
+  hook: The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.
+  idea: 'A **counterargument** shows you''ve thought about objections. Name it fairly, then **rebut** it: `Some say gardens cost too much. However, parents offered to donate seeds and tools.`'
+  tip: Play devil's advocate gently, then let him rebut you.
+  q: ['? Which is a good rebuttal? | You''re wrong | *However, the plan costs less than one field trip | Whatever | I don''t care :: It answers with a reason.', '? Why include a counterargument? | *It shows fairness and strengthens your case | It''s required to lose | It confuses readers | It makes it shorter :: Anticipating objections.', '@ Someone says ''Homework helps you learn.'' Rebut it politely. | Acknowledges the view | Gives a reason or evidence | Polite tone']
+  r: ['? ''However'' often starts a | claim | *rebuttal | title | fact list :: It turns the argument.']
+  id: answering-other-side
+- t: Speaking to Persuade
+  d: 3
+  x: 1
+  tags: [speaking, rhetoric, persuasion]
+  int: [performing]
+  hook: The same speech can bore people or fire them up. The difference is how it's delivered.
+  idea: Persuasive speakers use **eye contact**, **pace**, **pauses** before key points, and **rhetorical questions** (`Wouldn't you want fresh tomatoes at lunch?`). End with a clear **call to action**.
+  tip: Record him on your phone and watch together. Celebrate one strength before one improvement.
+  q: ['? A rhetorical question is | *asked for effect, not an answer | a quiz question | rude | always funny :: It makes the listener think.', '? A call to action | *tells the audience what to do | introduces the speaker | lists facts | repeats the title :: e.g. ''Sign the petition today!''', '@ Give a 20-second pitch with a pause and a call to action. | Clear claim | Deliberate pause | Call to action']
+  r: ['? Where should a pause go? | *Before an important point | In every word | Never | At random :: Pauses build attention.']
+  id: speaking-persuade
+o:
+- t: The Kids' Council Speech
+  set: Set up chairs as the 'council'. Give a 2-minute timer.
+  ask: Give a speech to the Kids' Council arguing for one change at home or school. Include a claim, two reasons with evidence, one counterargument and a call to action.
+  mat: [Timer, Note card]
+  tw: A council member asks, 'What will it cost and who will do the work?' Answer on the spot.
+  r: [Complete claim–reasons–evidence structure., Handles the question with a practical plan., 'Delivers with eye contact, pace and a call to action.']

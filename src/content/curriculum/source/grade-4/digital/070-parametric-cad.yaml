@@ -1,0 +1,57 @@
+t: Parametric CAD & Engineered Prints
+id: parametric-cad
+qtr: 4
+idea: Parametric design uses dimensions and variables so a model can be resized or changed by editing numbers. Engineers design for printing with tolerances, wall thickness and orientation, then test parts that move and fit together.
+std: ['ISTE: 4b Innovative Designer — design process with constraints', 'ISTE: 4c Develop, test and refine prototypes', 'CSTA: 2-AP-13 (extension) Decompose into parts', 'CCSS: 5.MD.C.5 Volume of rectangular prisms (applied)', 'CCSS: 4.MD.C.5 Angles (applied)', 'Cambridge Lower Secondary Computing: Stage 8 Design and modelling', 'IB MYP Design: Design cycle criteria A–D']
+p:
+- t: Parametric Thinking
+  d: 4
+  tags: [parametric_design, variables, cad]
+  int: [building, coding, inventing]
+  hook: You designed a phone stand. Your friend's phone is wider. Do you start over, or can you change one number?
+  idea: 'In **parametric CAD** (Tinkercad Codeblocks, Onshape, OpenSCAD) shapes are defined by **parameters**: named numbers like `width = 70`. Change the parameter and the whole model updates. This connects coding variables with 3D design.'
+  cpa: ['Build a box in Tinkercad Codeblocks with width, depth and height variables.', Sketch the design with dimension labels., Change the parameter → the model updates.]
+  tip: OpenSCAD is free and literally code. Tinkercad Codeblocks is the friendlier on-ramp.
+  q: ['? A parameter in CAD is | *a named number that controls part of the design | a colour | a printer | a file name :: A design variable.', '# A box has width = 40, depth = 30 and height = 10 mm. What is its volume in cubic millimetres? = 12000 mm³ :: 40 × 30 × 10.', '? Why are parametric models useful? | *You can resize them by changing a number | They print faster | They''re always red | They can''t change :: Flexible designs.']
+  r: ['? In OpenSCAD, cube([20, 20, 20]) makes a cube with sides of | *20 mm | 60 mm | 8 mm | 20 cm :: Dimensions in mm.']
+  id: parametric-thinking
+- t: Tolerances & Fit
+  d: 4
+  tags: [tolerance, fit, precision, measurement]
+  int: [building, inventing]
+  hook: You print a peg exactly 10 mm wide and a hole exactly 10 mm wide. The peg won't go in. Why not?
+  idea: 'Printers aren''t perfect: plastic spreads slightly. **Tolerance** is the extra gap you design so parts fit. A **clearance fit** (about 0.3–0.5 mm gap) slides; a **press fit** (about 0.1 mm) holds tight. Engineers print a **test piece** to find the right gap.'
+  cpa: ['Print a tolerance test: pegs with 0.1, 0.2, 0.3, 0.4 and 0.5 mm gaps.', 'Record which fit slides, holds or won''t go.', Gap = hole − peg.]
+  tip: A tolerance test print is a rite of passage for makers. Keep it as a reference.
+  q: ['# A hole is 10.4 mm and a peg is 10 mm. What is the gap in mm? = 0.4 mm :: 10.4 − 10.', '? For a lid that slides off easily, you need a | *clearance fit | press fit | zero gap | glue :: Bigger gap.', '? Why print a tolerance test first? | *Every printer is slightly different | It''s pretty | To waste plastic | Rules say so :: Measure your machine.']
+  r: ['? Tolerance is | *the allowed difference so parts fit | the print colour | the speed | the nozzle :: Designed-in gap.']
+  id: tolerances-fit
+- t: Print Settings & Strength
+  d: 4
+  tags: [3d_printing, infill, orientation, slicing]
+  int: [building, inventing]
+  hook: Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside?
+  idea: 'A **slicer** turns a model into layers. **Infill** (10–100%) is the inside pattern: more is stronger but slower. **Orientation** matters: prints are weakest **between layers**, so lay parts so force doesn''t pull layers apart. **Supports** hold up overhangs steeper than about 45°.'
+  cpa: ['Print two hooks, one standing and one lying flat; test with weights.', Sketch layer lines and show where the force pulls., 'Strong along layers, weak between.']
+  tip: Break test parts on purpose. Look closely at where they snapped.
+  q: ['? 3D prints are usually weakest | *between layers | along each layer | in the middle | never :: Layer adhesion is the weak spot.', '? An overhang at 70° from vertical will probably need | *supports | more infill | a hotter bed | nothing :: Past about 45° needs support.', '# A part prints in 2 hours at 20% infill. If 40% infill takes 50% longer, how many minutes? = 180 minutes :: 120 + 60.']
+  r: ['? Infill is | *the pattern inside a print | the outside colour | the nozzle | the file type :: Internal structure.']
+  id: print-settings-strength
+- t: Print-in-Place Mechanisms
+  d: 5
+  x: 1
+  tags: [mechanisms, hinges, print_in_place]
+  int: [inventing, building, games]
+  hook: Some 3D printers can make a hinge, a chain or a moving toy that comes off the printer already assembled. How?
+  idea: '**Print-in-place** designs leave a clearance gap between moving parts so they never fuse. Hinges, gears and articulated toys combine **tolerance**, **orientation** and **parametric** design. Test small first, then scale.'
+  tip: Download a print-in-place articulated dragon or a flexi fish, then try designing his own simple hinge.
+  q: ['? Print-in-place parts move because | *a gap was designed between them | they''re glued | the printer is magic | they''re metal :: Clearance between parts.', '? If a print-in-place hinge fuses solid, you should | *increase the clearance gap | add infill | print faster | use more glue :: More gap.', '@ Describe a print-in-place toy you''d design and the moving parts it would need. | A clear design | Moving joints | Tolerance planning']
+  r: ['? A hinge needs | *a clearance gap so it can rotate | zero gap | supports inside | 100% infill :: Gap lets it move.']
+  id: print-place-mechanisms
+o:
+- t: The Custom Phone Stand
+  set: Measure 2 different phones (or tablets). Open Tinkercad or OpenSCAD with a blank project.
+  ask: Design a parametric phone stand that fits any phone by changing two parameters (phone thickness and width). Print or prepare it for printing with a tolerance that fits.
+  mat: [Ruler or calipers, 2 phones, Computer with CAD, 3D printer (if available)]
+  tw: Your stand tips over with the bigger tablet. Which parameter would you add, and how would you calculate a safe base size?
+  r: [Stand uses parameters correctly and fits both devices with sensible tolerance., Adds a base-depth parameter and reasons about centre of mass or tipping., 'Explains design decisions, tolerance and print orientation clearly.']

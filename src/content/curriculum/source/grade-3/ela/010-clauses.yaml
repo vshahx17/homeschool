@@ -1,0 +1,40 @@
+t: Clauses & Sentence Types
+id: clauses
+qtr: 1
+idea: A clause is a subject plus a predicate. Joining clauses in different ways makes simple, compound and complex sentences.
+std: ['CCSS: L.3.1.H Coordinating and subordinating conjunctions', 'CCSS: L.3.1.I Simple, compound and complex sentences', 'MCT (approach): Grammar Town clauses', 'Cambridge Primary English: Stage 4 Grammar — complex sentences', 'IB PYP: Language — written language conventions']
+p:
+- t: What Makes a Clause
+  d: 2
+  tags: [grammar, clauses, subject_predicate]
+  hook: '"The dragon roared." That''s a complete thought. "When the dragon roared" leaves you hanging. What''s missing?'
+  idea: A **clause** has a subject and a predicate. An **independent clause** stands alone (`The dragon roared.`). A **dependent clause** starts with a word like *when, because, if* and can't stand alone (`when the dragon roared`).
+  tip: Read dependent clauses with a dramatic pause and ask 'and then what?' He'll hear the incompleteness.
+  q: ['? Which is an independent clause? | because it rained | *the river flooded | after lunch | when we arrived :: It has a subject and predicate and stands alone.', '? Which word usually starts a dependent clause? | the | *because | and | dog :: Subordinating conjunctions like because make a clause dependent.', '~ Sort the clauses | Independent: Mia laughed, the bell rang / Dependent: if you hurry, since it was late :: Dependent clauses need more to finish the thought.']
+  r: ['? ''Although the storm was loud'' is | independent | *dependent | not a clause | a question :: Although makes it dependent.']
+  id: what-makes-clause
+- t: Compound Sentences with FANBOYS
+  d: 2
+  tags: [grammar, compound_sentences, conjunctions]
+  hook: Seven little words can glue two whole sentences together. Their initials spell a silly word, FANBOYS.
+  idea: '**Coordinating conjunctions** (for, and, nor, but, or, yet, so) join two independent clauses into a **compound sentence**. Put a comma before the conjunction: `I was hungry, so I made toast.`'
+  tip: Make a FANBOYS card. Have him join two of his own sentences each day.
+  q: ['? Which is a correctly punctuated compound sentence? | I ran fast but I lost. | *I ran fast, but I lost. | I ran, fast but I lost. | I ran fast but, I lost. :: Comma before the conjunction joining two clauses.', '? Best conjunction: ''It was raining, ___ we stayed inside.'' | but | or | *so | nor :: So shows the result.', '? Which is NOT a coordinating conjunction? | yet | for | *because | or :: Because is subordinating.']
+  r: ['? Join: ''I like cats. My sister likes dogs.'' | *I like cats, but my sister likes dogs. | I like cats because my sister likes dogs. | I like cats my sister likes dogs. | I like cats, my sister likes dogs. :: Comma + but.']
+  id: compound-sentences-fanboys
+- t: Complex Sentences
+  d: 3
+  tags: [grammar, complex_sentences, subordinating_conjunctions]
+  hook: '"Because the bridge collapsed, the knights swam the moat." One clause is the boss, and one is the helper explaining why.'
+  idea: 'A **complex sentence** joins an independent clause with a dependent clause. If the dependent clause comes first, add a comma: `When the bell rang, we ran.` If it comes second, usually no comma: `We ran when the bell rang.`'
+  tip: Flip sentences both ways and discuss which sounds better. Style is a choice.
+  q: ['? Which is complex? | I sang and I danced. | *I sang while my brother danced. | I sang. | Sing loudly! :: While joins a dependent clause.', '? Where does the comma go? ''If it snows we''ll build a fort.'' | after we''ll | *after snows | after If | no comma :: Dependent clause first, then a comma.', '@ Turn ''The game ended. It got dark.'' into a complex sentence. | Uses when, because or after | One clause depends on the other | Correct comma if needed']
+  r: ['? ''Since I was tired, I slept early.'' The dependent clause is | I slept early | *Since I was tired | I was tired, I | early :: Since starts it.']
+  id: complex-sentences
+o:
+- t: The Sentence Architect
+  set: Write 6 short simple sentences on strips (e.g., 'The volcano rumbled.' 'The villagers fled.').
+  ask: You're a sentence architect. Combine the strips into at least one compound and two complex sentences, and read your mini-story aloud.
+  mat: [6 sentence strips, 'Conjunction cards (FANBOYS + because, when, although, if)', Tape]
+  tw: Rewrite your best complex sentence so the dependent clause moves to the other end. What happens to the comma?
+  r: [Builds correct compound and complex sentences., Moves the clause and fixes the comma rule., Explains independent vs. dependent in his own words.]

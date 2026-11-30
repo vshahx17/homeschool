@@ -1,0 +1,57 @@
+t: Division & Fact Families
+id: division
+qtr: 1
+idea: Division undoes multiplication. Sharing and grouping are two ways to see the same question.
+std: ['CCSS: 3.OA.A.2 Interpret quotients', 'CCSS: 3.OA.B.6 Division as an unknown-factor problem', 'Singapore Dimensions (approach): Sharing and grouping with bar models', 'Cambridge Primary Mathematics: Stage 3–4 Number — division', 'Singapore Dimensions: 3A Division']
+p:
+- t: Sharing vs. Grouping
+  d: 2
+  tags: [division, sharing, grouping]
+  int: [food]
+  hook: 'Two ways to split 12 cookies: share them fairly among 3 friends, or put them in bags of 3. Both are 12 ÷ 3, but the question is different!'
+  idea: '**Division** asks either ''how many in each group?'' (sharing) or ''how many groups?'' (grouping). `12 ÷ 3 = 4` answers both, but the 4 means something different each time.'
+  cpa: ['Deal 12 cards to 3 people, then repack 12 cards into piles of 3.', 'Draw a bar of 12 split into 3 parts, and a bar of 12 chopped into 3s.', 12 ÷ 3 = 4 because 3 × 4 = 12.]
+  tip: After each answer ask 'Four what?' (four cookies each, or four bags). Units keep the meaning clear.
+  q: ['? 20 stickers go in rows of 5. What does 20 ÷ 5 tell you? | Stickers in each row | *How many rows | Stickers left over | The total :: Grouping: we know the group size (5) and find how many groups.', '# 24 pencils shared equally by 6 kids. How many each? = 4 :: 6 × 4 = 24.', '# 18 ÷ 3 = ? = 6 :: 3 × 6 = 18.']
+  r: ['# 30 apples in bags of 10. How many bags? = 3 :: 10 × 3 = 30.']
+  id: sharing-grouping
+- t: Fact Families & the Missing Factor
+  d: 3
+  tags: [division, fact_families, unknown_factor]
+  hook: '7, 8 and 56 are a family. They always travel together: two multiplication facts and two division facts.'
+  idea: 'A **fact family** links ×and ÷: `7 × 8 = 56`, `8 × 7 = 56`, `56 ÷ 7 = 8`, `56 ÷ 8 = 7`. To divide, ask ''what times 7 makes 56?'' — division is a multiplication with a missing piece.'
+  cpa: [Make a 7 × 8 array and cover one side to hide a factor., Draw a fact triangle with 56 on top and 7 and 8 at the corners., '56 ÷ 8 = ? → 8 × ? = 56 → 7.']
+  tip: Fact triangles (cover one corner) beat drills. Two minutes a day, mixed families.
+  q: ['? Which is NOT in the family of 6, 9, 54? | 54 ÷ 6 = 9 | 9 × 6 = 54 | *6 + 9 = 15 | 54 ÷ 9 = 6 :: Fact families are multiplication and division only.', '# 9 × ? = 63 = 7 :: 9 × 7 = 63.', '# 48 ÷ 8 = ? = 6 :: 8 × 6 = 48.']
+  r: ['# ? × 4 = 36 = 9 :: 4 × 9 = 36.']
+  id: fact-families-missing-factor
+- t: Remainders That Matter
+  d: 3
+  tags: [division, remainders, word_problems]
+  int: [sports, travel]
+  hook: 23 kids go on a trip and each car holds 4. Five cars carry 20 kids... but 3 kids are still on the sidewalk!
+  idea: 'When groups don''t come out even, there''s a **remainder**. `23 ÷ 4 = 5 R3`. The story decides what to do with it: round up (another car), drop it (leftover cookies), or share it.'
+  cpa: [Group 23 counters into 4s and see what's left., Draw 5 full cars and one car with 3 kids., '23 = 4 × 5 + 3, so 23 ÷ 4 = 5 R3.']
+  tip: Always finish with 'So what's the answer to the story?' The remainder question is the real thinking.
+  q: ['# 23 kids, cars hold 4. How many cars are needed? = 6 :: 5 cars carry 20; the other 3 still need a car.', '# 17 cookies shared by 5 kids, whole cookies only. How many each? = 3 :: 5 × 3 = 15, 2 left over.', '? 29 ÷ 6 = ? | 4 R3 | *4 R5 | 5 R1 | 3 R11 :: 6 × 4 = 24, 29 − 24 = 5.']
+  r: ['# 14 socks, how many complete pairs? = 7 :: 14 ÷ 2 = 7, no remainder.']
+  ext: A number divided by 3 leaves 2, and divided by 4 leaves 3. What's the smallest it could be?
+  id: remainders-that-matter
+- t: Division Riddles
+  d: 4
+  x: 1
+  tags: [division, logic, puzzles]
+  int: [puzzles]
+  hook: I'm a number less than 50. Divide me by 5 and you get a remainder of 4. Divide me by 7 and there's no remainder. Who am I?
+  idea: Riddles combine conditions. List the candidates for one clue, then test them against the next. **Organised lists** beat guessing.
+  tip: Let him write the candidate list. Crossing out numbers is half the fun.
+  q: ['# Under 50, divisible by 7, and leaves remainder 4 when divided by 5. What is it? = 14 :: Multiples of 7: 7, 14, 21... 14 ÷ 5 = 2 R4.', '# The smallest number that leaves remainder 1 when divided by 2, 3 and 4. (Not 1.) = 13 :: 12 is divisible by all three, so 13 leaves 1.', '@ How did you make sure you didn''t miss a number? | Listed in order | Checked each clue | Crossed out failures']
+  r: ['# Two-digit, divisible by 9, digits add to 9, and less than 20. = 18 :: 18 = 9 × 2, 1 + 8 = 9.']
+  id: division-riddles
+o:
+- t: The Field Trip Planner
+  set: Lay out paper 'buses' (index cards) and counters for students.
+  ask: The school is going to the Exploratorium. 46 students and 5 teachers are going. Each van holds 8 people. Plan the vans so everyone fits, and tell me how many empty seats there are.
+  mat: [Index cards as vans, 50+ counters, Paper and pencil]
+  tw: The van company also has 12-seat minibuses. Is it cheaper to use vans at $40 each or minibuses at $55 each?
+  r: ['51 ÷ 8 = 6 R3 → 7 vans, 5 empty seats.', Compares 7 vans ($280) with 5 minibuses ($275) and picks a plan., Explains why the remainder forces rounding up.]

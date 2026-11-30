@@ -1,0 +1,42 @@
+t: Myths, Fables & Folktales
+id: world-tales
+qtr: 2
+idea: Cultures tell stories to explain the world and teach lessons. Comparing versions shows what people everywhere share.
+std: ['CCSS: RL.3.2 Recount fables, folktales and myths', 'CCSS: RL.3.9 Compare themes of stories', 'IB PYP: Who We Are', 'Cambridge Primary English: Stage 4 Reading — traditional tales from different cultures', 'Gifted: Junior Great Books folktale series']
+p:
+- t: Why Stories — Myths That Explain
+  d: 2
+  tags: [reading, myths, culture]
+  int: [space, nature]
+  hook: Long before science, people wondered why the sun moves across the sky. Greek myths said Helios drove a golden chariot. What would you have imagined?
+  idea: '**Myths** explain nature or customs with gods and heroes (Greek, Norse, Hindu, Ojibwe…). **Fables** teach a moral with animals. **Folktales** are passed down orally and change as they travel.'
+  tip: Read one myth per week from a different culture. Ask 'what was this story trying to explain?'
+  q: ['? A story where animals teach a lesson is a | myth | *fable | biography | report :: Fables end with a moral.', '? A story explaining thunder with a god''s hammer is a | fable | *myth | folktale about tricks | poem :: Myths explain nature.', '@ Invent a mini-myth explaining why the moon changes shape. | Explains the moon''s phases | Has a character or god | Has a beginning and end']
+  r: ['? Folktales are usually | *passed down by telling | written by scientists | true news | only from one country :: Oral tradition.']
+  id: why-stories-myths-that
+- t: Tricksters Around the World
+  d: 3
+  tags: [reading, folktales, character, compare]
+  int: [animals]
+  hook: Anansi the spider, Coyote, Br'er Rabbit and the Monkey King are all tricksters. Why does every culture love a clever troublemaker?
+  idea: '**Tricksters** are small or weak but outsmart the strong. Their stories teach that brains beat brawn, and sometimes that tricks backfire. Comparing tricksters shows shared human values.'
+  tip: Make a compare chart — trickster, culture, trick, lesson.
+  q: ['? A trickster usually wins by | *being clever | being biggest | being rich | being royal :: Wit over strength.', '? Anansi stories come from | *West Africa and the Caribbean | Norway | Japan | Greece :: Akan traditions spread to the Caribbean.', '@ Why might powerless people love trickster stories? | Small can beat big | Hope and humour | Clever thinking matters']
+  r: ['? Tricksters sometimes teach that | *tricks can backfire | strength always wins | lying is always good | nothing matters :: Many end with the trickster tricked.']
+  id: tricksters-around-world
+- t: Same Tale, Different Cultures
+  d: 3
+  tags: [reading, compare_contrast, theme]
+  hook: There are hundreds of Cinderella stories — from China (Yeh-Shen), Egypt (Rhodopis) and Native America (the Rough-Face Girl). What changes and what stays?
+  idea: 'To **compare** versions, use a chart: character, helper, magic object, ending, lesson. The details change with the culture, but the **theme** (goodness is rewarded) often stays.'
+  tip: A Venn diagram of two versions is a great 15-minute activity.
+  q: ['? In most Cinderella tales, what stays the same? | the shoe is glass | *a kind, mistreated girl is rewarded | there''s a pumpkin | it''s set in France :: The core theme.', '? Comparing versions shows | *how cultures share and change stories | which one is correct | who wrote the first | nothing :: Variation reveals culture.', '@ Pick two versions of a story you know. Name one difference and one similarity. | One difference | One similarity | Connects to culture or theme']
+  r: ['? A Venn diagram''s middle holds | differences | *similarities | titles | authors :: Shared parts overlap.']
+  id: same-tale-different-cultures
+o:
+- t: The Folktale Festival Storyteller
+  set: Choose two versions of the same tale (e.g., Little Red Riding Hood and Lon Po Po).
+  ask: You're the storyteller at a festival. Retell one version in under two minutes, then tell the audience how the other culture's version differs and why that might be.
+  mat: [Two versions of a folktale, Timer]
+  tw: An audience member says, 'The other version is wrong because it's different.' How do you answer?
+  r: ['Clear, sequenced retelling.', 'Explains that versions reflect culture, not right vs. wrong.', Expressive delivery with a clear comparison.]

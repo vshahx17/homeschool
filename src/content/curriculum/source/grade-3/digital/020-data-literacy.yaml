@@ -1,0 +1,42 @@
+t: Data, Spreadsheets & Graphs
+id: data-literacy
+qtr: 1
+idea: Computers store and organise data in tables. Spreadsheets calculate automatically and turn data into charts that answer questions.
+std: ['CSTA: 1B-DA-06 Organise and present data', 'CSTA: 1B-DA-07 Use data to highlight cause and effect', 'Cambridge Primary Computing: Stage 4 Managing data', 'ISTE: 3 Knowledge Constructor']
+p:
+- t: Rows, Columns & Cells
+  d: 2
+  tags: [data, spreadsheets, tables]
+  int: [sports, animals]
+  hook: A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way?
+  idea: A **spreadsheet** is a grid of **cells** named by column letter and row number (B3). Each **row** is a record (one player); each **column** is a field (name, goals, games). Sorting and filtering find answers fast.
+  tip: Make a spreadsheet of something he cares about — Pokémon stats, LEGO sets, books read.
+  q: ['? Cell C4 is in | row C, column 4 | *column C, row 4 | the 4th sheet | nowhere :: Letter = column, number = row.', '? In a table of pets, each row is | *one pet | one fact type | the title | a chart :: A record.', '? Sorting by ''goals'' largest first shows | *the top scorer at the top | the alphabet | nothing | the oldest player :: Sort order.']
+  r: ['? A column holds | *one type of information for every record | one person | a chart | a formula only :: A field.']
+  id: rows-columns-cells
+- t: Formulas Do the Math
+  d: 3
+  tags: [data, formulas, spreadsheets]
+  hook: Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules.
+  idea: 'A **formula** starts with `=`: `=B2+C2`, `=SUM(B2:B10)`, `=AVERAGE(B2:B10)`. Formulas refer to **cells**, so when data changes, results update automatically.'
+  tip: Have him change a number and watch the total change. That's the 'aha'.
+  q: ['? Which adds cells A1 to A5? | SUM A1 A5 | *=SUM(A1:A5) | A1+A5 | =A1-A5 :: Range with SUM.', '# A1 = 4, A2 = 6, A3 = 8. =AVERAGE(A1:A3) gives? = 6 :: (4 + 6 + 8) ÷ 3.', '? Why use cell references instead of typing numbers? | *Results update when data changes | it''s prettier | it''s slower | no reason :: Live calculations.']
+  r: ['# =B1*3 when B1 = 7 gives? = 21 :: 7 × 3.']
+  id: formulas-do-math
+- t: Charts That Tell the Truth
+  d: 3
+  tags: [data, charts, misleading_graphs]
+  int: [data]
+  hook: Two charts show the same data. One makes sales look like a rocket; the other looks flat. How?
+  idea: 'Choose the right chart: **bar** to compare, **line** for change over time, **pie** for parts of a whole. Watch for tricks: a **y-axis not starting at zero** exaggerates differences.'
+  tip: Find a misleading chart in an advert and discuss it together.
+  q: ['? Best chart for daily temperature over a month | pie | *line | bar of names | none :: Change over time.', '? A bar chart''s y-axis starts at 90 instead of 0. Differences look | *bigger than they are | smaller | correct | invisible :: Truncated axis.', '@ Why should charts be honest? | Readers make decisions | Trust | Fair comparisons']
+  r: ['? A pie chart shows | *parts of a whole | change over time | a map | a code :: Fractions of 100%.']
+  id: charts-that-tell-truth
+o:
+- t: The Family Data Detective
+  set: Open a spreadsheet app. Collect a week of data — minutes of reading per family member per day.
+  ask: Build a spreadsheet of the reading data, use formulas to find each person's total and average, make a chart, and answer — who read most, and on which day did the family read least?
+  mat: [Spreadsheet app, One week of reading minutes]
+  tw: Dad's Sunday entry was typed as 300 instead of 30. How does this change the chart, and how could you spot errors like it?
+  r: [Correct SUM/AVERAGE formulas and a suitable chart., Detects the outlier and explains its effect., Answers the questions with evidence from the data.]

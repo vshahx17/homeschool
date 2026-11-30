@@ -1,0 +1,57 @@
+t: Typing Real Code in Python
+id: python-basics
+qtr: 1
+idea: Text languages like Python give exact instructions with precise syntax. Programs use variables, input and output, and the turtle module turns code into drawings he can see.
+std: ['CSTA: 1B-AP-09 Variables', 'CSTA: 1B-AP-10 Sequences, events, loops and conditionals', 'CSTA: 2-AP-11 (extension) Clearly named variables of different data types', 'Cambridge Lower Secondary Computing: Stage 7 Programming — text-based languages', 'ISTE: 5d Computational Thinker — automation', 'Gifted: Bebras computational thinking challenge']
+p:
+- t: From Blocks to Text
+  d: 3
+  tags: [python, syntax, print, sequence]
+  int: [coding, games]
+  hook: In Scratch you snap blocks together. Professional programmers type code. What changes when a single typo can stop the whole program?
+  idea: '**Python** is a text language used by scientists, game makers and NASA. Each line is an instruction, run top to bottom. `print(''Hello'')` shows text. **Syntax** is the grammar: quotes, brackets and spelling must be exact. Error messages are clues, not failures.'
+  cpa: [Write the same program in Scratch and in Python side by side., 'Circle the syntax parts in a printed program: brackets, quotes, colons.', 'Exact text, top-to-bottom order.']
+  tip: Use a kid-friendly editor (trinket.io, Thonny or Code with Mu). Make a deliberate typo and read the error together.
+  q: ['? What does print(''Hi'') do? | *Shows Hi on the screen | Prints on paper | Saves a file | Deletes Hi :: print shows output.', '? print(''Hello) causes an error because | *the closing quote is missing | Hello is a bad word | print is misspelled | Python can''t print :: Quotes come in pairs.', '> Put the program in order to greet, then count | print(''Hi!'') | print(''Let us count'') | print(1) | print(2) :: Lines run top to bottom.']
+  r: ['? Python programs run | *line by line from top to bottom | randomly | bottom to top | all at once :: Sequence.']
+  id: from-blocks-text
+- t: Variables & Input
+  d: 3
+  tags: [variables, input, data_types]
+  int: [coding, games]
+  hook: A game remembers your name and score. Where does a program keep things it needs to remember?
+  idea: 'A **variable** is a named box holding a value: `score = 0`. You can change it: `score = score + 10`. `input()` asks the user a question. Values have **types**: text (strings like ''Ava''), whole numbers (integers like 7) and decimals (floats like 3.5).'
+  cpa: [Label paper cups as variables and put number cards inside; 'run' the code by swapping cards., Trace a table showing each variable's value after each line., name = value.]
+  tip: The trace table habit is gold. Professionals still do it when debugging.
+  q: ['# After these lines run, what is score? score = 5, then score = score + 3, then score = score * 2 = 16 :: (5 + 3) × 2.', '~ Sort by data type | String: ''Hello'', ''Ava'' / Integer: 7, 42 / Float: 3.5, 0.25 :: Text, whole, decimal.', '? name = input(''Your name? '') stores | *whatever the user types | the word name | nothing | a number always :: input returns the typed text.']
+  r: ['? In score = 10, score is | *a variable | a function | an error | a loop :: A named box.']
+  id: variables-input
+- t: Turtle Graphics & Loops
+  d: 3
+  tags: [turtle, loops, geometry]
+  int: [art, coding]
+  hook: With just four lines of code, a turtle can draw a perfect square. With five, it can draw a star. How?
+  idea: 'The **turtle** module moves a pen: `forward(100)`, `left(90)`. A **for loop** repeats: `for i in range(4):` runs the indented lines 4 times. To draw any regular polygon, turn **360 ÷ sides** degrees each time. **Indentation** shows what''s inside the loop.'
+  cpa: [Walk a square on the floor following turtle commands., Sketch the shape before running the code; compare., Turn angle = 360 ÷ number of sides.]
+  tip: Connects to G4 math angles. Challenge him to predict the shape before running.
+  q: ['# To draw a regular hexagon, how many degrees should the turtle turn each time? = 60 degrees :: 360 ÷ 6.', '? for i in range(5): forward(50) then left(72) draws a | *pentagon | square | circle | triangle :: 5 sides, 72° each.', '? Indented lines under a for loop | *repeat each time the loop runs | run once | are ignored | run first :: Indentation = inside the loop.']
+  r: ['? range(4) makes a loop run | *4 times | 3 times | 5 times | forever :: Counting 0, 1, 2, 3.']
+  id: turtle-graphics-loops
+- t: Spirograph Art
+  d: 4
+  x: 1
+  tags: [nested_loops, turtle, generative_art]
+  int: [art, coding]
+  hook: Spin a square a little after drawing it, again and again, and a beautiful flower appears. Can loops make art?
+  idea: A **nested loop** is a loop inside a loop. The inner loop draws a shape; the outer loop rotates and repeats. Changing one number changes the whole pattern. This is **generative art**.
+  tip: Print his best spirograph and frame it. Ask him to explain the code to a grandparent.
+  q: ['# An outer loop runs 36 times and the inner loop draws a 4-sided square. How many lines are drawn? = 144 :: 36 × 4.', '? To make a full circle of 36 repeated shapes, rotate each time by | *10 degrees | 36 degrees | 90 degrees | 1 degree :: 360 ÷ 36.', '@ Explain how your spirograph code works. | Inner loop draws a shape | Outer loop rotates and repeats | How a number change affects it']
+  r: ['? A loop inside another loop is a | *nested loop | variable | function | bug :: Nested.']
+  id: spirograph-art
+o:
+- t: The Polygon Machine
+  set: Open a Python turtle editor (trinket.io or Thonny). Have a blank program ready.
+  ask: Write a program that asks the user how many sides they want and draws that regular polygon. Test it with 3, 5 and 8 sides.
+  mat: [Computer with a Python turtle editor, Scratch paper for planning, Protractor (optional)]
+  tw: A user types 'five' instead of 5 and the program crashes. Explain why, and how you'd make the program handle it or warn them.
+  r: ['Program uses input, int(), a loop and 360 ÷ sides to draw correct polygons.', Explains string vs. integer types and proposes a check or friendly message., Explains each line of the code in their own words.]

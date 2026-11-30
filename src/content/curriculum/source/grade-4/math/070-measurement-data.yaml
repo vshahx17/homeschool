@@ -1,0 +1,42 @@
+t: Measurement & Data
+id: measurement-data
+qtr: 4
+idea: Converting units is multiplying or dividing by the conversion factor. Data with fractions can be plotted and analysed to answer real questions.
+std: ['CCSS: 4.MD.A.1-2 Conversions and word problems', 'CCSS: 4.MD.A.3 Area and perimeter formulas', 'CCSS: 4.MD.B.4 Line plots with fractions', 'Singapore Dimensions: 4B Measurement', 'Cambridge Primary: Stage 5 Measure and Statistics']
+p:
+- t: Converting Units
+  d: 3
+  tags: [measurement, conversion, ratios]
+  int: [sports, travel]
+  hook: A marathon is about 42 kilometres. How many metres is that? How many football fields?
+  idea: 'Bigger unit → smaller unit: **multiply** (1 km = 1,000 m, so 42 km = 42,000 m). Smaller → bigger: **divide**. Make a **conversion table**: 1 ft = 12 in, 1 yd = 3 ft, 1 hr = 60 min, 1 kg = 1,000 g.'
+  tip: 'Use real contexts: his height in cm and mm, trip distances in km and m.'
+  q: ['# 5 ft = ? in = 60 :: 5 × 12.', '# 3,500 m = ? km (decimal) = 3.5 :: 3,500 ÷ 1,000.', '# 2 h 15 min = ? min = 135 :: 120 + 15.']
+  r: ['# 4 kg = ? g = 4000 :: × 1,000.']
+  id: converting-units
+- t: Area & Perimeter Formulas
+  d: 3
+  tags: [area, perimeter, formulas]
+  hook: A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.
+  idea: 'Rectangles: **A = l × w**, **P = 2l + 2w** (or 2 × (l + w)). Use them backwards to find a missing side, and split composite shapes into rectangles.'
+  q: ['# Area 48, length 8. Perimeter? = 28 :: w = 6, P = 2(8 + 6).', '# A square has perimeter 36. Its area? = 81 :: Side 9.', '# An L-shape: 10 × 4 rectangle plus a 3 × 3 square attached. Total area? = 49 :: 40 + 9.']
+  tip: Have him sketch every problem, even when the picture seems obvious.
+  r: ['# Rectangle 7 × 5. Perimeter? = 24 :: 2 × 12.']
+  id: area-perimeter-formulas
+- t: Line Plots with Fractions
+  d: 4
+  tags: [data, line_plot, fractions]
+  int: [nature, science]
+  hook: You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?
+  idea: '**Line plots** with fraction scales (0, 1/4, 1/2, 3/4, 1…) show measurement data. Use fraction operations to find totals, differences and the **range**.'
+  tip: Real measuring (leaf lengths, pencil stubs) gives authentic messy data.
+  q: ['? Data: 1/4, 1/2, 1/2, 3/4, 1/2. Most common? | 1/4 | *1/2 | 3/4 | 1 :: Three times.', '? Range of 1/4 to 1 1/4 | 1/4 | *1 | 1 1/2 | 5/4 only :: 1 1/4 − 1/4.', '? Total of 1/2, 1/2, 3/4, 1/4 | 1 | 1 1/2 | *2 | 2 1/4 :: 2/4 + 2/4 + 3/4 + 1/4 = 8/4.']
+  r: ['? Difference between longest 1 and shortest 1/4 | *3/4 | 1/2 | 1 1/4 | 1/4 :: 1 − 1/4.']
+  id: line-plots-fractions
+o:
+- t: The Garden Bed Contractor
+  set: Grid paper. A client brief — 'Two raised beds, total area 60 sq ft, using at most 40 ft of edging boards.'
+  ask: Design two rectangular beds that meet the brief. Show the formulas, check both constraints, and convert the edging length to inches for the lumber store.
+  mat: [Grid paper, Ruler]
+  tw: The lumber store sells edging only in 8-foot boards. How many boards do you buy, and how much is wasted?
+  r: [Beds meet both constraints with correct A and P., Divides and rounds up boards; computes waste., Explains formulas and unit conversion.]

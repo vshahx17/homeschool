@@ -1,0 +1,42 @@
+t: How Stories Work
+id: story-elements
+qtr: 1
+idea: Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.
+std: ['CCSS: RL.3.3 Describe characters and their actions', 'CCSS: RL.3.2 Central message', 'CCSS: RL.3.5 Parts of a story', 'Cambridge Primary English: Stage 4 Reading — fiction structure and character', 'Singapore EL Syllabus: Primary 3 Reading — narrative texts', 'Gifted: Junior Great Books shared inquiry']
+p:
+- t: The Story Mountain
+  d: 2
+  tags: [reading, plot, story_structure]
+  int: [adventure]
+  hook: Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going.
+  idea: '**Plot** climbs a mountain: exposition (meet the characters), rising action (problems grow), **climax** (the biggest moment), falling action, resolution. The **conflict** is the force pushing against the character.'
+  cpa: [Act out a favourite story in five scenes., Draw the mountain and stick a sticky note at each stage., Name the climax in one sentence.]
+  tip: Use a story he loves. Ask 'Where's the top of the mountain?'
+  q: ['> Put the plot in order | Exposition | Rising action | Climax | Falling action | Resolution :: The story mountain.', '? In Jack and the Beanstalk, the climax is | Jack trading the cow | *the giant chasing Jack down the beanstalk | Jack''s mother being angry | planting beans :: The highest tension.', '? A story''s conflict is | the setting | *the problem the character struggles against | the title | the ending :: Conflict drives the plot.']
+  r: ['? The resolution is | *how the problem is settled | the first page | the setting | the main character :: The end of the mountain.']
+  id: story-mountain
+- t: Character Change
+  d: 3
+  tags: [reading, character, inference]
+  hook: At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?
+  idea: 'Strong stories show **character change**. Compare the beginning and end: how does the character think, feel and act differently? What event caused the change? Use **evidence** from the text.'
+  tip: Ask 'What would the beginning version of the character do now?' It reveals the change.
+  q: ['? A greedy king gives away his gold at the end after his daughter turns to gold. He learned | gold is heavy | *love matters more than riches | to hide gold | to count faster :: His actions change after a loss.', '? Best evidence that a character became braver: | She liked blue | *She stepped onto the stage alone | She went home | She ate lunch :: Actions show change.', '@ Think of a book character who changed. What caused it? | Names the character | Describes before and after | Names the event that caused it']
+  r: ['? Character change is shown by | the title | *different actions and thoughts by the end | the setting | the author''s name :: Compare start and end.']
+  id: character-change
+- t: Finding the Theme
+  d: 3
+  tags: [reading, theme, central_message]
+  hook: The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?
+  idea: 'The **theme** is the big life lesson, written as a sentence about people: `Slow and steady effort beats careless talent.` The **topic** is one word (racing); the theme is a message.'
+  tip: A theme is a full sentence, not a word. 'Friendship' is a topic; 'True friends help even when it's hard' is a theme.
+  q: ['? Which is a theme, not a topic? | Honesty | *Telling the truth builds trust | A boy and a wolf | Sheep :: A theme is a full message.', '? A girl shares her lunch with a new student who later helps her on a test. Theme? | Lunch is good | *Kindness comes back to you | Tests are hard | School is big :: The lesson about people.', '@ What''s the theme of a story you know, as a full sentence? | A full sentence | About people or life | Supported by an event']
+  r: ['? Theme or topic: ''courage''? | Theme | *Topic | Both | Neither :: One word is a topic.']
+  id: finding-theme
+o:
+- t: The Story Doctor
+  set: Read aloud a short original fable (or a favourite picture book) together.
+  ask: 'You''re a story doctor. Diagnose the story: draw its mountain, name the conflict, describe how the main character changes, and state the theme in one sentence.'
+  mat: [A short story, Paper, Sticky notes]
+  tw: Change one event so the character does NOT change. What happens to the theme?
+  r: [Accurate mountain and conflict., Shows how changing an event changes the theme., States the theme as a full sentence with evidence.]

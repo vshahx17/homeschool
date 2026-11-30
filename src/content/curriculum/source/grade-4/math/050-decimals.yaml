@@ -1,0 +1,43 @@
+t: Decimals & Money
+id: decimals
+qtr: 3
+idea: Decimals are fractions with tenths and hundredths units, written in place-value columns to the right of the ones.
+std: ['CCSS: 4.NF.C.5-7 Decimal notation and comparison', 'CCSS: 5.NBT.A.3 (extension) Thousandths', 'CCSS: 5.NBT.B.7 (extension) Add and subtract decimals', 'Singapore Dimensions: 4B Decimals', 'Cambridge Primary: Stage 5 Decimals']
+p:
+- t: Tenths & Hundredths
+  d: 3
+  tags: [decimals, place_value, fractions]
+  int: [sports]
+  hook: Olympic sprinters win by 0.01 seconds — one hundredth. How tiny is that?
+  idea: 'Place value continues right of the decimal point: **tenths**, then **hundredths**. `0.7 = 7/10`, `0.07 = 7/100`, `0.70 = 70/100 = 7/10`.'
+  cpa: ['Shade a 10 × 10 grid: one column = 0.1, one square = 0.01.', Write the place-value chart with ones . tenths hundredths., 0.35 = 35/100 = 3 tenths + 5 hundredths.]
+  tip: Money is the best decimal model — dimes are tenths, pennies are hundredths of a dollar.
+  q: ['? 0.6 = | 6/100 | *6/10 | 60/10 | 6 :: Six tenths.', '? Which equals 0.40? | *0.4 | 0.04 | 4.0 | 40 :: Trailing zero adds nothing.', '? 3/100 as a decimal | 0.3 | *0.03 | 3.00 | 0.300 :: Hundredths place.']
+  r: ['? 0.25 means | 25 tenths | *25 hundredths | 2.5 | 25 ones :: Hundredths.']
+  id: tenths-hundredths
+- t: Comparing & Ordering Decimals
+  d: 3
+  tags: [decimals, comparison, number_line]
+  hook: Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.
+  idea: 'Line up the decimal points and compare place by place, or rewrite with the same number of digits: `0.50 vs 0.45` → 50 hundredths > 45 hundredths. More digits doesn''t mean bigger.'
+  tip: 'Use money: 50 cents vs 45 cents. The misconception disappears.'
+  q: ['? Biggest? | 0.45 | *0.5 | 0.405 | 0.09 :: 0.50 is greatest.', '> Order smallest to largest | 0.09 | 0.2 | 0.25 | 0.3 :: Compare tenths first.', '? 1.07 vs 1.7 | 1.07 is bigger | *1.7 is bigger | equal | can''t tell :: 1.70 > 1.07.']
+  r: ['? Smallest? | 0.8 | *0.08 | 0.18 | 0.81 :: 8 hundredths.']
+  id: comparing-ordering-decimals
+- t: Adding & Subtracting Decimals
+  d: 4
+  tags: [decimals, addition, subtraction, money]
+  int: [markets]
+  hook: Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?
+  idea: 'Line up the **decimal points** so tenths add to tenths and hundredths to hundredths. Fill empty places with zeros: `12.4 = 12.40`. `3.75 + 12.40 + 0.99 = 17.14`.'
+  tip: Real receipts make great practice — check the store's maths!
+  q: ['# 3.75 + 12.40 + 0.99 = ? = 17.14 :: Line up the points.', '# 10 − 3.45 = ? = 6.55 :: 10.00 − 3.45.', '? 2.5 + 0.35 = | 0.60 | 2.40 | *2.85 | 5.85 :: 2.50 + 0.35.']
+  r: ['# 5.2 − 1.75 = ? = 3.45 :: 5.20 − 1.75.']
+  id: adding-subtracting-decimals
+o:
+- t: The Corner Store Cashier
+  set: Make a price list — milk $3.49, bread $2.75, apples $4.20, juice $1.99 — and play money.
+  ask: A customer buys one of each and pays with a $20 bill. Ring it up, count back the change using the fewest coins and bills, and explain your method.
+  mat: [Price list, Play money including coins]
+  tw: The customer has a coupon for $0.75 off any item over $4. Recalculate the change.
+  r: ['Total $12.43, change $7.57.', Applies coupon to apples → change $8.32., Counts up change efficiently and explains place value.]

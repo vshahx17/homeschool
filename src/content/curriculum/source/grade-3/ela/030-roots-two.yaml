@@ -1,0 +1,41 @@
+t: Roots of Science & Number
+id: roots-two
+qtr: 2
+idea: Greek and Latin roots for numbers, measurement and science unlock words in every subject.
+std: ['CCSS: L.3.4.C Root words as clues', 'CCSS: L.4.4.B Greek and Latin affixes and roots', 'MCT (approach): Caesar''s English roots', 'Cambridge Primary English: Stage 4 Vocabulary — word origins', 'IB PYP: Language — word study']
+p:
+- t: Number Roots
+  d: 2
+  tags: [etymology, roots, numbers]
+  int: [space, animals]
+  hook: An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern?
+  idea: '**Number roots**: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions.'
+  tip: Hunt for number roots in the world (bicycle, tripod, centipede) and keep a running list.
+  q: ['? A pentagon has how many sides? | 4 | *5 | 6 | 8 :: Penta = 5.', '? ''Bilingual'' means speaking | one language | *two languages | three languages | no languages :: Bi = 2.', '# How many years in a century? = 100 :: Cent = 100.']
+  r: ['? A tripod has | *three legs | two legs | four legs | one leg :: Tri = 3.']
+  id: number-roots
+- t: Measurement & Science Roots
+  d: 3
+  tags: [etymology, roots, science]
+  hook: Thermometer, speedometer, pedometer. What does every -meter do?
+  idea: '**meter/metr** (measure), **therm** (heat), **photo** (light), **scope** (look), **graph** (write), **phon** (sound). Combine them: `thermometer` = heat measurer, `telescope` = far looker.'
+  tip: Have him invent words with roots (a 'photometer' measures light!). It shows he owns them.
+  q: ['? A thermos keeps drinks | *hot or cold | light | loud | wet :: Therm = heat.', '? A microscope helps you | hear small sounds | *see small things | write small | measure heat :: Micro + scope.', '? ''Phonograph'' literally means | *sound writer | light looker | heat measurer | far writer :: Phon + graph.']
+  r: ['? A periscope lets you | *look around | measure | write | hear :: Peri = around, scope = look.']
+  id: measurement-science-roots
+- t: Suffixes That Change Jobs
+  d: 3
+  tags: [etymology, suffixes, parts_of_speech]
+  hook: Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!
+  idea: '**Suffixes** change a word''s job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). `Move` → `movement` (noun) → `movable` (adjective).'
+  tip: Pick one base word and see how many forms he can build (act, action, active, actor, activate).
+  q: ['? Which suffix turns ''kind'' into a noun? | -ly | *-ness | -ful | -ize :: Kindness is a thing.', '? ''Fearless'' means | full of fear | *without fear | fear again | before fear :: -less = without.', '~ Sort by part of speech | Noun: happiness, movement / Adjective: joyful, dangerous / Adverb: quickly, softly :: Suffixes signal the word''s job.']
+  r: ['? ''Enjoyment'' is a | verb | *noun | adjective | adverb :: -ment makes nouns.']
+  id: suffixes-that-change-jobs
+o:
+- t: The Word Inventor
+  set: Prepare cards with roots (therm, photo, tele, micro, scope, graph, meter, phon, aqua, bio) and suffixes.
+  ask: You're an inventor who needs names for three new gadgets. Build a word from roots for each, explain what it does, and use it in a sentence.
+  mat: [Root and suffix cards, Paper for gadget sketches]
+  tw: A customer misreads 'photometer' as a camera. Explain using the roots why it's different.
+  r: [Builds three plausible root words with correct meanings., Explains meter (measure) vs. graph (write) in the twist., Uses each word clearly in a sentence.]

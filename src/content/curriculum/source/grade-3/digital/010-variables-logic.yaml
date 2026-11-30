@@ -1,0 +1,56 @@
+t: Programs with Memory
+id: variables-logic
+qtr: 1
+idea: Variables let programs remember. Conditions and loops let them decide and repeat. Together they make games that respond.
+std: ['CSTA: 1B-AP-09 Variables to store and modify data', 'CSTA: 1B-AP-10 Programs with sequences, events, loops and conditionals', 'Cambridge Primary Computing: Stage 4 Programming', 'ISTE: 5c Computational Thinker — break problems into parts']
+p:
+- t: Variables Keep Score
+  d: 2
+  tags: [coding, variables, scratch]
+  int: [games]
+  hook: Every video game remembers your score, lives and level. Where does it keep them?
+  idea: 'A **variable** is a labelled box that stores a value. In Scratch: `set score to 0`, `change score by 1`. Variables can store numbers or words, and the program can check them later.'
+  cpa: [Use labelled cups with counters to 'store' score and lives., Draw a variable box diagram as the game runs., 'Scratch: when flag clicked → set score to 0; when touching coin → change score by 1.']
+  tip: Pair-program. He drives the mouse; you ask 'what's in the score box right now?'
+  q: ['# score starts at 0. It changes by 1 five times, then by −2 once. Final score? = 3 :: 5 − 2.', '? Why set score to 0 when the flag is clicked? | *So each game starts fresh | to make it faster | it''s decoration | to end the game :: Reset the variable.', '? A variable is like | *a labelled box holding a value | a loop | a sprite | a sound :: Stored data.']
+  r: ['# lives = 3. You touch 2 enemies (−1 each). Lives? = 1 :: 3 − 2.']
+  id: variables-keep-score
+- t: If, Else & Comparisons
+  d: 3
+  tags: [coding, conditionals, boolean]
+  int: [games, robots]
+  hook: '"If the score is more than 10, you win! Else, keep playing." Programs make decisions just like you do.'
+  idea: '**Conditionals** test something true or false: `if score > 10 then say ''You win!'' else …`. Comparisons use `>`, `<`, `=`. Combine tests with **and** / **or**.'
+  tip: Play 'human if/else' — give rules like 'if I clap, jump; else sit'.
+  q: ['? if (temperature > 30) say ''Hot'' else say ''Nice''. Temperature is 25. What''s said? | Hot | *Nice | nothing | both :: 25 is not > 30.', '? Which is true when score = 10 and lives = 0? | score > 10 | *score = 10 and lives < 1 | lives > 0 | score < 5 or lives = 3 :: Both parts are true.', '@ Write an if/else rule for a robot crossing the street. | Condition | Action if true | Action if false']
+  r: ['? ''or'' is true when | both parts are false | *at least one part is true | both must be true | never :: Either works.']
+  id: if-else-comparisons
+- t: Loops That Count
+  d: 3
+  tags: [coding, loops, patterns]
+  int: [art]
+  hook: Drawing a square takes 8 blocks. Drawing a 100-sided shape would take 200 — unless you use a loop.
+  idea: 'A **repeat** loop runs blocks a set number of times. To draw any regular polygon: `repeat N: move 50, turn 360/N`. **Nested loops** (loops inside loops) make patterns of patterns.'
+  cpa: ['Walk a square on the floor: forward 4 steps, turn right — 4 times.', 'Draw the shapes made by repeat 3, 5, 6.', Turn angle = 360 ÷ number of sides.]
+  tip: The 360 ÷ N discovery is pure math-coding magic. Let him find it.
+  q: ['# To draw a hexagon with repeat 6, turn by how many degrees? = 60 :: 360 ÷ 6.', '# A loop ''repeat 4: repeat 3: move'' moves how many times total? = 12 :: Nested: 4 × 3.', '? Why use a loop? | *To avoid repeating the same blocks | to make bugs | to slow down | to add colour :: Shorter, clearer code.']
+  r: ['# Turn angle for a pentagon? = 72 :: 360 ÷ 5.']
+  id: loops-that-count
+- t: Debugging Like a Detective
+  d: 4
+  x: 1
+  tags: [coding, debugging, testing]
+  int: [mystery]
+  hook: Your game character walks through walls. Something in the code is wrong. Where do you even start?
+  idea: '**Debugging** strategy: reproduce the bug, read the code step by step, add `say` blocks to show variable values, change **one thing** at a time, and test again. Most bugs are in the order of blocks or a wrong comparison.'
+  tip: Plant a bug in a working project and let him hunt for it.
+  q: ['? First step in debugging | change everything | *make the bug happen reliably | delete the project | ask someone else :: Reproduce it.', '? Code: if score > 10 say ''win''. He scores exactly 10 and nothing happens. The fix: | *use score > 9 or score ≥ 10 | delete the if | add a loop | change the colour :: Off-by-one.', '@ Explain why changing one thing at a time matters. | Know which change fixed it | Avoid new bugs | Like a fair test']
+  r: ['? Showing a variable''s value on screen helps | *see what the program is really doing | decorate | speed up | nothing :: Visibility.']
+  id: debugging-like-detective
+o:
+- t: The Arcade Cabinet Build
+  set: Open Scratch (or ScratchJr) with a blank project.
+  ask: Build a catch game — something falls, the player catches it, and a score variable goes up. Add a win condition at 10 and a lose condition. Demo it and explain your variables.
+  mat: [Computer or tablet with Scratch, Planning paper]
+  tw: Players say it's too easy. Add a rule that speeds up the falling object every 5 points. Where in the code does that go?
+  r: ['Working score, win and lose logic with variables.', Adds difficulty with a conditional tied to score., Explains each variable and condition clearly.]

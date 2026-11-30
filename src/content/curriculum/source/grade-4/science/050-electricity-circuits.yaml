@@ -1,0 +1,57 @@
+t: Electricity & Circuits
+id: electricity-circuits
+qtr: 3
+idea: Electric current is a flow of energy around a complete loop. Switches open and close the loop, and conductors and insulators control where it can go. Electricity converts into light, heat, sound and motion.
+std: ['NGSS: 4-PS3-2 Energy transferred by electric currents', 'NGSS: 4-PS3-4 Design a device that converts energy', 'NGSS: 3-5-ETS1-3 Plan and carry out fair tests of a prototype', 'Cambridge Primary Science: Stage 6 Physics — electrical circuits, conductors and insulators', 'Singapore Primary Science: Systems — electrical systems and circuits', 'IB PYP: How the world works — energy systems']
+p:
+- t: Complete Circuits
+  d: 3
+  tags: [circuits, current, battery]
+  int: [building, inventing]
+  hook: A flashlight has a battery, a bulb and a switch. Why does the bulb only light when the switch is on?
+  idea: A **circuit** is a complete loop from one end of a battery, through a device, back to the other end. If there's a **gap** (an open switch or broken wire), current stops. Circuit diagrams use symbols for cells, bulbs, wires and switches.
+  cpa: [Light a bulb with one battery and one wire (it can be done!)., Draw the circuit using standard symbols., Closed loop = current flows.]
+  tip: Use a 2xAA holder and LEDs with resistors, or a snap circuits kit. Never use mains power.
+  q: ['? A bulb won''t light. The most likely reason is | *the circuit has a gap | the battery is too heavy | the wire is too long | it''s daytime :: Check for an open loop.', '? A switch works by | *opening or closing the loop | storing energy | making electricity | cooling wires :: It breaks or completes the circuit.', '> Order the path of current in a simple circuit | Leaves the battery | Through the wire | Through the bulb | Back to the battery :: A complete loop.']
+  r: ['? Current flows only in a | *closed circuit | open circuit | broken wire | battery alone :: Closed loop.']
+  id: complete-circuits
+- t: Conductors & Insulators
+  d: 2
+  tags: [conductors, insulators, materials]
+  int: [building, safety]
+  hook: Electric wires are copper inside but covered in plastic. Why use two different materials?
+  idea: '**Conductors** let current flow easily (most metals, graphite, salty water). **Insulators** block it (plastic, rubber, wood, glass). Wires use a conductor to carry current and an insulator to keep it safely inside.'
+  cpa: [Build a tester circuit with a gap; touch the ends to 10 objects., Record results in a two-column table., Metals conduct; plastic insulates.]
+  tip: Pencil 'lead' (graphite) conducts, which surprises kids. Try it.
+  q: ['~ Sort with a circuit tester | Conductor: steel spoon, aluminium foil, pencil graphite / Insulator: rubber band, plastic ruler, wooden stick :: Test results.', '? Electricians wear rubber gloves because rubber is | *an insulator | a conductor | magnetic | heavy :: It blocks current.', '? Why are you never supposed to touch electrical outlets with wet hands? | *Water with salts conducts electricity | Water is an insulator | It''s only a rule | Outlets get wet :: Impure water conducts.']
+  r: ['? Copper is used inside wires because it is a good | *conductor | insulator | magnet | battery :: Conductors carry current.']
+  id: conductors-insulators
+- t: Series & Parallel
+  d: 4
+  tags: [series_circuit, parallel_circuit, circuit_design]
+  int: [building, holidays]
+  hook: In old holiday lights, one dead bulb made the whole string go dark. Newer ones don't. What changed?
+  idea: In a **series** circuit, there's only one path, so one break stops everything and bulbs share the energy (dimmer). In a **parallel** circuit, each bulb has its own path, so one can fail and the rest stay lit at full brightness.
+  cpa: ['Build two bulbs in series, then in parallel; compare brightness.', Draw both with circuit symbols., Series = one path; parallel = many paths.]
+  tip: Unscrew one bulb in each version. The difference is the lesson.
+  q: ['? Your house lights are wired in | *parallel | series | a single loop | no circuit :: Each light works independently.', '? Adding more bulbs in series makes each bulb | *dimmer | brighter | the same | explode :: They share the energy.', '@ Explain why parallel wiring is safer for a house. | One failure doesn''t stop others | Each path gets full voltage | Uses ''path''']
+  r: ['? In a series circuit, if one bulb breaks | *all go out | only it goes out | the others brighten | nothing happens :: One path only.']
+  id: series-parallel
+- t: Build an Alarm
+  d: 4
+  x: 1
+  tags: [engineering, circuits, switches, inventing]
+  int: [inventing, spy]
+  hook: Could you build a buzzer that goes off when someone opens your bedroom door?
+  idea: Inventors combine **switches**, **sensors** and **outputs**. A pressure pad switch (two foil sheets separated by a sponge) closes a circuit when stepped on, making a buzzer sound. Electrical energy becomes **sound** energy.
+  tip: A cheap piezo buzzer and foil make this a one-afternoon build. Let him demo it to the family.
+  q: ['? A buzzer alarm converts electrical energy into | *sound energy | light energy | stored energy | heat only :: Output = sound.', '? A foil pressure pad works as a | *switch | battery | bulb | conductor only :: Stepping closes the gap.', '@ Explain how your alarm turns a footstep into a sound. | Pressure closes the switch | Current flows through the circuit | Buzzer converts energy']
+  r: ['? A sensor in a circuit | *detects a change and controls the circuit | stores energy | is always on | makes light :: Sensors trigger outputs.']
+  id: build-alarm
+o:
+- t: The Mystery Box Circuit
+  set: Prepare a shoebox with a battery, bulb, switch and hidden wires, plus a separate kit of 2 batteries, 3 bulbs, wires and a switch.
+  ask: Build a circuit that lights two bulbs so that if one is removed, the other stays lit. Draw your circuit diagram and explain how it works.
+  mat: [2 AA batteries in holders, 3 small bulbs or LEDs with resistors, Insulated wires with clips, Switch, Paper]
+  tw: Now make one switch that turns both bulbs off together, and a second switch that controls just one. Where do the switches go?
+  r: [Builds a working parallel circuit and a correct diagram with symbols., Places a main switch in the shared path and a branch switch on one bulb., 'Explains paths, open and closed circuits, and energy conversion clearly.']

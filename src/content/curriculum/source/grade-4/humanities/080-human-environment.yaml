@@ -1,0 +1,57 @@
+t: People, Places & the Environment
+id: human-environment
+qtr: 4
+idea: Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.
+std: ['C3: D2.Geo.2.3-5 Maps and spatial patterns', 'C3: D2.Geo.5.3-5 Human-environment interaction', 'C3: D2.Geo.10.3-5 Regional and global connections', 'CA HSS: 4.1.5 Human and physical geography of California (water)', 'Cambridge Primary Global Perspectives: Stage 6 Sustainability', 'IB PYP: Sharing the Planet', 'Gifted: National Geographic GeoBee skills']
+p:
+- t: Latitude, Longitude & Map Projections
+  d: 4
+  tags: [latitude_longitude, projections, map_skills]
+  int: [maps, space]
+  hook: On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying?
+  idea: '**Latitude** lines run east-west and measure north or south of the **Equator** (0° to 90°). **Longitude** lines run north-south and measure east or west of the **Prime Meridian**. Together they give an exact address on Earth. Flattening a globe always **distorts** something; the Mercator map stretches lands near the poles.'
+  cpa: [Peel an orange and try to flatten the skin., Find your home's latitude and longitude on a map app., Lat = flat (east-west lines); long = long (pole to pole).]
+  tip: 'Play ''coordinates treasure hunt'': give him coordinates, and he finds the place on a globe.'
+  q: ['? Lines of latitude measure distance | *north or south of the Equator | east or west of London | above sea level | in kilometres :: The Equator is 0°.', '? Greenland looks huge on a Mercator map because | *the map stretches areas near the poles | Greenland is huge | it''s closer | ice is big :: Distortion.', '# The Equator is 0° and the North Pole is 90° N. About halfway, in degrees? = 45 :: Midway.']
+  r: ['? The Prime Meridian is at | *0° longitude | 0° latitude | 90° N | 180° :: Passes through Greenwich.']
+  id: latitude-longitude-map-projections
+- t: California's Water Story
+  d: 4
+  tags: [water_resources, human_environment, systems]
+  int: [nature, engineering]
+  hook: Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?
+  idea: California moves water huge distances through **aqueducts**, dams and canals (the State Water Project, the Los Angeles Aqueduct). The **Sierra snowpack** acts like a frozen reservoir. Droughts, farming needs and growing cities create hard **trade-offs**, and diverting water has damaged places like Owens Lake.
+  cpa: [Trace water from the Sierra to your tap on a map., 'Make a pie chart of California water use (environment, farms, cities).', Snowpack → rivers → aqueducts → cities and farms.]
+  tip: Look up your local water district's 'where your water comes from' page together.
+  q: ['? An aqueduct is | *a channel or pipe that carries water long distances | a type of fish | a dam for electricity | a water slide :: Roman invention, California scale.', '? The Sierra Nevada snowpack is important because | *it melts and fills rivers in spring and summer | it''s pretty | skiers need it only | it stops earthquakes :: A natural reservoir.', '@ A drought hits. Should farms or cities get water first? Argue with evidence. | Takes a position | Considers food and people | Suggests a compromise']
+  r: ['? Most of California''s precipitation falls in the | *north | south | desert | ocean :: Northern mountains get the most.']
+  id: californias-water-story
+- t: Changing the Land
+  d: 3
+  tags: [human_impact, urbanization, sustainability]
+  int: [nature, cities]
+  hook: Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?
+  idea: 'People **modify** environments: farming, cities, roads, dams. This helps people but can cause habitat loss, pollution and **urban heat islands**. People also **adapt** (terraced farms, levees) and **restore** (wetlands, wildlife corridors). Geographers use maps and data to plan better.'
+  cpa: [Compare old and new satellite images of your town (Google Earth timelapse)., 'Make a T-chart: modifications and their effects.', 'Modify, adapt, restore.']
+  tip: Google Earth timelapse is free and mesmerising. Pick a fast-growing city like Las Vegas.
+  q: ['~ Sort by type | Modify: building a dam, paving roads / Adapt: wearing warm clothes, building on stilts / Restore: replanting wetlands, wildlife bridges :: Three relationships.', '? Cities are often hotter than nearby countryside because | *pavement and buildings absorb heat | they''re closer to the Sun | people breathe | there are clouds :: Urban heat island.', '? A wildlife bridge over a highway helps | *animals cross safely between habitats | cars go faster | build houses | grow crops :: Reconnecting habitats.']
+  r: ['? Replanting a wetland is an example of | *restoring the environment | modifying | adapting | polluting :: Restoration.']
+  id: changing-land
+- t: Global Goals Project
+  d: 4
+  x: 1
+  tags: [sustainability, global_citizenship, research]
+  int: [nature, debate, community]
+  hook: World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?
+  idea: The **UN Sustainable Development Goals** set targets for 2030. **Global citizens** research a problem, find reliable data, and take local action. Good projects are specific, measurable and share results.
+  tip: Pick a goal he cares about and do a small, real project. Present it to family like a Model UN delegate.
+  q: ['? The UN Sustainable Development Goals number | *17 | 5 | 50 | 3 :: Seventeen goals for 2030.', '? A good action plan is | *specific and measurable | vague | secret | impossible :: You can track it.', '@ Choose one Global Goal and propose a local action. | Names the goal | A specific action | How you''d measure success']
+  r: ['? A global citizen | *thinks about how actions affect people worldwide | never travels | only votes | ignores news :: Thinking beyond borders.']
+  id: global-goals-project
+o:
+- t: The Town Planner's Map
+  set: Provide a large blank map of a fictional valley with a river, hills, forest and coastline, plus cut-out pieces for houses, farms, a factory, a park, a dam and a road.
+  ask: Plan where to build a new town of 5,000 people. Place each piece, and explain how your plan uses the land well and protects the environment.
+  mat: [Fictional valley map, Cut-out land-use pieces, Glue or tape, Coloured pencils, Grid coordinates]
+  tw: A flood hits the river once every 20 years. Which pieces would you move, and why?
+  r: [Places land uses logically with reasons tied to geography., Moves homes from the floodplain and adds adaptation such as levees or parks., 'Explains with modify, adapt, restore and map vocabulary.']

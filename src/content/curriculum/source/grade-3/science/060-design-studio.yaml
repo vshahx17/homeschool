@@ -1,0 +1,43 @@
+t: Engineering Design Studio
+id: design-studio
+qtr: 4
+idea: Engineers define problems precisely, compare solutions against criteria, and improve designs through testing.
+std: ['NGSS: 3-5-ETS1-1 Define a problem', 'NGSS: 3-5-ETS1-2 Compare solutions', 'NGSS: 3-5-ETS1-3 Fair tests and failure points', 'Cambridge Primary Science: Stage 4 Thinking and Working Scientifically', 'ISTE: 4 Innovative Designer', 'IB PYP: Design cycle', 'Gifted: Future Problem Solving Program']
+p:
+- t: Criteria & Constraints
+  d: 3
+  tags: [engineering, criteria, constraints]
+  int: [building]
+  hook: '"Build a bridge" is not a problem engineers can solve. "Hold 500 g across a 30 cm gap using 20 straws" is!'
+  idea: '**Criteria** say what success looks like (holds 500 g). **Constraints** are limits (20 straws, 30 minutes). Writing both down before building saves time and arguments.'
+  tip: Have him write criteria and constraints before every build — even LEGO.
+  q: ['? Which is a constraint? | holds 1 kg | *uses only 10 sticks | looks cool | is fast :: A limit.', '? Which is a criterion? | *the boat must stay afloat with 20 pennies | you have 10 minutes | only foil | no glue :: Success measure.', '@ Write a criterion and a constraint for building a paper airplane contest. | One criterion | One constraint | Measurable']
+  r: ['? Criteria describe | *what success looks like | the limits | the materials | the price :: Goals.']
+  id: criteria-constraints
+- t: Comparing Solutions with a Decision Matrix
+  d: 3
+  tags: [engineering, decision_matrix, trade_offs]
+  int: [inventing]
+  hook: Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly?
+  idea: A **decision matrix** scores each design on each criterion (1–3) and adds them up. You can **weight** important criteria. It turns opinions into evidence.
+  cpa: [Score three cereal-box designs for a pencil holder., 'Make a table: designs × criteria.', Highest total wins (unless a must-have fails).]
+  tip: Let siblings or parents vote too, then compare with the matrix.
+  q: ['# Design A scores strength 3, cost 1, looks 2. Total? = 6 :: 3 + 1 + 2.', '? A design scores highest but fails a must-have criterion. You should | choose it anyway | *reject or fix it | ignore the criterion | flip a coin :: Must-haves are required.', '? Weighting a criterion means | *it counts more in the total | it''s ignored | it''s heavier | it''s last :: Important criteria count more.']
+  r: ['? A decision matrix helps | *compare designs fairly | build faster | cost less | look nice :: Evidence-based choice.']
+  id: comparing-solutions-decision-matrix
+- t: Failure Points & Iteration
+  d: 4
+  tags: [engineering, testing, iteration]
+  hook: The first iPhone prototype broke constantly. Every break told engineers exactly what to fix.
+  idea: Testing finds the **failure point** — where and why a design breaks. Fix the weakest part, test again, and record results. Each loop is an **iteration**. Failure is data.
+  tip: Celebrate the first collapse. Ask 'what did it teach us?'
+  q: ['? A tower keeps falling at its base. You should | *widen or strengthen the base | make it taller | paint it | start over completely :: Fix the failure point.', '? Why test the same way each time? | *To compare results fairly | It''s faster | To win | No reason :: Fair comparison.', '@ Tell about something you built that failed and how you improved it. | Names the failure | Explains the fix | What was learned']
+  r: ['? An iteration is | *one loop of test and improve | the final product | a material | a mistake to hide :: Design cycle loop.']
+  id: failure-points-iteration
+o:
+- t: The Egg Drop Engineering Firm
+  set: Supply 1 egg (or a water balloon), 10 straws, tape, paper, string. Drop from a chair height first.
+  ask: Your firm must deliver a fragile 'package' safely from 2 meters. Write criteria and constraints, build, test from a chair, improve once, then do the final drop.
+  mat: [Egg or water balloon, 10 straws, Tape, Paper, String]
+  tw: The client cuts the budget — you must remove 3 straws. What do you change, and why there?
+  r: [Writes clear criteria/constraints and protects the package., Removes material from low-stress parts using test evidence., Explains the failure points and iterations.]

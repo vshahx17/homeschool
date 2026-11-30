@@ -1,0 +1,57 @@
+t: Body Systems & Senses
+id: body-systems
+qtr: 2
+idea: Plants and animals have internal and external structures that work together as systems to help them survive, grow, behave and reproduce. Senses send information to the brain, which decides how to respond.
+std: ['NGSS: 4-LS1-1 Structures support survival, growth, behavior and reproduction', 'NGSS: 4-LS1-2 Senses process information', 'NGSS: 5-LS1-1 (extension) Plants get materials mainly from air and water', 'Cambridge Primary Science: Stage 5–6 Biology — human body systems, circulation, digestion', 'Singapore Primary Science: Systems — human digestive, respiratory and circulatory systems', 'IB PYP: Who we are — body systems and health']
+p:
+- t: Systems Working Together
+  d: 3
+  tags: [body_systems, organs, systems_thinking]
+  int: [sports, health]
+  hook: When you sprint, your heart pounds and you breathe hard. Why do your heart and lungs speed up together?
+  idea: 'Your body has **systems**: groups of organs working together. The **respiratory** system brings in oxygen, the **circulatory** system (heart, blood vessels) delivers it, the **digestive** system breaks down food for energy, and the **skeletal** and **muscular** systems move you. They depend on each other.'
+  cpa: ['Count your pulse at rest, then after 1 minute of jumping jacks.', Draw a body outline and label the organs of 3 systems., Lungs → blood → muscles.]
+  tip: The pulse experiment is great graphing practice. Repeat it on three different days.
+  q: ['~ Match organs to systems | Respiratory: lungs, windpipe / Circulatory: heart, blood vessels / Digestive: stomach, intestines :: Organs group into systems.', '? During exercise your breathing speeds up to | *bring in more oxygen for your muscles | cool your lungs | slow your heart | digest faster :: Muscles need more oxygen.', '# Resting pulse is 18 beats in 15 seconds. How many beats per minute? = 72 :: 18 × 4.']
+  r: ['? The heart belongs to the | *circulatory system | digestive system | skeletal system | nervous system :: It pumps blood.']
+  id: systems-working-together
+- t: Senses & the Brain
+  d: 3
+  tags: [senses, nervous_system, reaction_time]
+  int: [sports, games]
+  hook: You touch a hot pan and yank your hand back before you even think 'ouch!' How did your hand know?
+  idea: '**Sense organs** (eyes, ears, skin, nose, tongue) gather information and send signals along **nerves** to the **brain**, which decides how to respond. Some responses are **reflexes** that skip thinking to keep you safe. Memory lets the brain use past experiences.'
+  cpa: [Do the ruler-drop reaction test 5 times each hand., 'Draw the path: sense organ → nerve → brain → muscle.', Stimulus → signal → response.]
+  tip: Graph reaction times across trials. Practice makes him faster, which shows the brain learning.
+  q: ['> Order what happens when you catch a ball | Eyes see the ball | Nerves send a signal | Brain decides | Muscles move your hands :: Sense → brain → response.', '? Pulling your hand from a hot stove before thinking is a | *reflex | memory | choice | dream :: Reflexes are fast and automatic.', '? An owl''s huge eyes help it | *see in dim light to hunt | smell prey | hear better | fly faster :: Structure fits function.']
+  r: ['? Nerves carry signals between the | *senses and the brain | stomach and lungs | bones | blood :: The nervous system.']
+  id: senses-brain
+- t: Plant & Animal Structures
+  d: 3
+  tags: [adaptations, structure_function, plants]
+  int: [animals, nature]
+  hook: A cactus has spines instead of leaves, and a duck has webbed feet. How does each body part help them survive?
+  idea: Every structure has a **function**. Plants have roots (water), stems (support and transport), leaves (make food from light) and flowers (reproduce). Animals have structures for eating, moving, protection and reproduction. Plants build their bodies mostly from **air and water**, not soil.
+  cpa: [Put a celery stalk in coloured water and watch it travel up., Make a structure → function table for 4 animals., Structure fits function.]
+  tip: The 'plants are made from air' fact amazes most adults. Discuss the famous willow tree experiment.
+  q: ['? A cactus''s spines help it | *protect itself and lose less water | make food | drink faster | grow taller :: Spines are leaves adapted for dry places.', '~ Match structure to function | Protection: turtle shell, porcupine quills / Movement: fish fins, bird wings / Getting food: eagle beak, anteater tongue :: Structures and functions.', '? Most of a tree''s mass comes from | *air (carbon dioxide) and water | soil | sunlight itself | fertilizer :: Photosynthesis builds sugar from air and water.']
+  r: ['? Coloured water rising in celery shows the stem | *transports water | makes food | stores seeds | is a root :: Stems transport.']
+  id: plant-animal-structures
+- t: Healthy Body Choices
+  d: 2
+  x: 1
+  tags: [health, nutrition, data]
+  int: [cooking, sports]
+  hook: Athletes plan what they eat and how they sleep. Can choices like these change how well your systems work?
+  idea: Your systems need **nutrients** (carbohydrates for energy, proteins for growth, fats, vitamins, minerals), **water**, **sleep** and **exercise**. Scientists test claims about health with careful studies, not just opinions.
+  tip: Read a cereal nutrition label together. Compare two cereals' sugar per serving.
+  q: ['? Proteins mainly help the body | *grow and repair | see in the dark | breathe | store water :: Building blocks.', '# One cereal has 12 g of sugar per serving. How much in 3 servings? = 36 g :: 12 × 3.', '@ An ad says a drink makes you run faster. How could you test it fairly? | Compare with and without the drink | Same runner and track | Many trials']
+  r: ['? Which gives quick energy? | *Carbohydrates | Vitamins | Water | Fiber only :: Carbs are fuel.']
+  id: healthy-body-choices
+o:
+- t: The Reaction Time Lab
+  set: Provide a 30 cm ruler, a data table, and a timer. A partner drops the ruler between the student's thumb and finger.
+  ask: Investigate a question about reaction time (for example, dominant vs. non-dominant hand, or seeing vs. hearing a signal). Run a fair test and present your result.
+  mat: [30 cm ruler, Data table, Pencil, Partner]
+  tw: Your results got better every trial no matter which hand you used. What might be going on, and how would you redesign the test?
+  r: [States a testable question and runs at least 5 trials per condition., Identifies practice or learning as a confounding variable and proposes alternating trials., Explains the sense → nerve → brain → muscle path using the data.]
