@@ -61,10 +61,45 @@ export type LearningState = {
   reviews: Review[];
   interests: string[];
   placement: PlacementResult | null;
+  /**
+   * Where each subject starts on the continuum (a chapter slug). Grades link into one path per
+   * subject; the child's grade picks the default entry, and the parent can move it.
+   */
+  entry: Partial<Record<SubjectSlug, string>>;
   history: { at: string; kind: "pearl" | "osce" | "mood"; slug?: string; subject?: SubjectSlug; score?: number; mood?: Mood }[];
 };
 
-export const emptyLearningState = (): LearningState => ({ pacing: {}, progress: {}, reviews: [], interests: [], placement: null, history: [] });
+export const emptyLearningState = (): LearningState => ({ pacing: {}, progress: {}, reviews: [], interests: [], placement: null, entry: {}, history: [] });
+
+const GRADE_ORDER = ["pre_k", "k", "1", "2", "3", "4", "5", "6", "7", "8"];
+
+/** Index of the chapter a subject starts at (chapters before it are assumed known). */
+export function entryIndex(subject: SubjectCurriculum, state: LearningState): number {
+  const slug = state.entry?.[subject.subject];
+  const i = slug ? subject.chapters.findIndex((c) => c.slug === slug) : -1;
+  return i === -1 ? 0 : i;
+}
+
+/** Default entry: the first chapter of the child's grade (or the nearest grade that has content). */
+export function gradeEntrySlug(subject: SubjectCurriculum, grade: string): string {
+  const g = GRADE_ORDER.indexOf(grade);
+  const ch = subject.chapters.find((c) => GRADE_ORDER.indexOf(c.grade ?? subject.grade_level) >= g) ?? subject.chapters[subject.chapters.length - 1];
+  return ch.slug;
+}
+
+/** Fills in a grade-based entry for every subject the parent hasn't placed by hand. */
+export function withGradeEntries(state: LearningState, subjects: SubjectCurriculum[], grade: string): LearningState {
+  const entry = { ...(state.entry ?? {}) };
+  for (const s of subjects) if (!entry[s.subject] || !s.chapters.some((c) => c.slug === entry[s.subject])) entry[s.subject] = gradeEntrySlug(s, grade);
+  return { ...state, entry };
+}
+
+export function setEntry(state: LearningState, subject: SubjectSlug, chapterSlug: string | null): LearningState {
+  const entry = { ...(state.entry ?? {}) };
+  if (chapterSlug) entry[subject] = chapterSlug;
+  else delete entry[subject];
+  return { ...state, entry };
+}
 
 export const PASS_PERCENT = 75;
 export const OSCE_PASS = 4;
@@ -265,7 +300,9 @@ function interestScore(p: Pearl, interests: string[]) {
 }
 
 function prereqsMet(p: Pearl, subject: SubjectCurriculum, state: LearningState, scheduled?: Set<string>) {
-  const own = new Set(pearlsInOrder(subject).map((x) => x.p.slug));
+  // Pearls before the entry point are assumed known, so only later ones gate.
+  const start = entryIndex(subject, state);
+  const own = new Set(pearlsInOrder(subject).filter((x) => x.ci >= start).map((x) => x.p.slug));
   // Prerequisites inside the subject gate; ones from other subjects are advisory.
   // "Attempted" is enough to move on: a missed Pearl returns through the review queue
   // in 7 days, so the child is never stuck waiting.
@@ -274,7 +311,8 @@ function prereqsMet(p: Pearl, subject: SubjectCurriculum, state: LearningState, 
 
 /** Index of the earliest chapter that still has an untried core Pearl (the one he's working in). */
 export function currentChapterIndex(subject: SubjectCurriculum, state: LearningState) {
-  const i = subject.chapters.findIndex((c) => c.pearls.some((p) => p.is_core && state.progress[p.slug] == null));
+  const start = entryIndex(subject, state);
+  const i = subject.chapters.findIndex((c, ci) => ci >= start && c.pearls.some((p) => p.is_core && state.progress[p.slug] == null));
   return i === -1 ? subject.chapters.length - 1 : i;
 }
 
@@ -326,11 +364,12 @@ export function pickPearls(ctx: Ctx, subjectSlug: SubjectSlug, budget: number): 
   }
 
   const current = currentChapterIndex(subject, ctx.state);
+  const start = entryIndex(subject, ctx.state);
   const today = new Set<string>();
   // Same-day prerequisites count when the pace allows two Pearls (bundling, then comparing).
   const openNow = () =>
     pearlsInOrder(subject).filter(
-      ({ p, ci }) => ci <= current && ctx.state.progress[p.slug] == null && !ctx.used.has(p.slug) && prereqsMet(p, subject, ctx.state, mode === "consolidate" ? undefined : today),
+      ({ p, ci }) => ci >= start && ci <= current && ctx.state.progress[p.slug] == null && !ctx.used.has(p.slug) && prereqsMet(p, subject, ctx.state, mode === "consolidate" ? undefined : today),
     );
   const newPearlCap = mode === "consolidate" ? 1 : 2;
   let added = 0;
@@ -410,7 +449,7 @@ export function readyOsce(ctx: Ctx, preferred: SubjectSlug[]): PlanItem | null {
   for (const slug of order) {
     const s = ctx.subjects.find((x) => x.subject === slug);
     if (!s) continue;
-    for (const ch of s.chapters) {
+    for (const ch of s.chapters.slice(entryIndex(s, ctx.state))) {
       const core = ch.pearls.filter((p) => p.is_core);
       if (!core.every((p) => ctx.state.progress[p.slug]?.status === "mastered")) break;
       const station = ch.osce_stations[0];
@@ -464,8 +503,9 @@ export function planDay(subjects: SubjectCurriculum[], state: LearningState, dat
 }
 
 /** Per-pearl status for the roadmap. */
-export function pearlStatus(p: Pearl, chapterIndex: number, subject: SubjectCurriculum, state: LearningState): "mastered" | "needs_review" | "ready" | "locked" {
+export function pearlStatus(p: Pearl, chapterIndex: number, subject: SubjectCurriculum, state: LearningState): "mastered" | "needs_review" | "ready" | "locked" | "before_start" {
   const pr = state.progress[p.slug];
   if (pr) return pr.status;
+  if (chapterIndex < entryIndex(subject, state)) return "before_start";
   return chapterIndex <= currentChapterIndex(subject, state) && prereqsMet(p, subject, state) ? "ready" : "locked";
 }

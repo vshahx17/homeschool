@@ -1,0 +1,2244 @@
+{
+  "subject": "ela",
+  "grade_level": "3",
+  "title": "Language Arts & Rhetoric",
+  "approach": "Year 2 of the path (advanced Grade 3–4 scope). Grammar as the architecture of thought (clauses and sentence types in the MCT spirit), stories read for how they work, word roots as keys to thousands of words, and writing that moves from the paragraph to the essay and the speech. Everything is read aloud and talked through.",
+  "chapters": [
+    {
+      "slug": "ela-9-clauses",
+      "title": "Clauses & Sentence Types",
+      "summary": "What Makes a Clause. Compound Sentences with FANBOYS. Complex Sentences.",
+      "big_idea": "A clause is a subject plus a predicate. Joining clauses in different ways makes simple, compound and complex sentences.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1.H Coordinating and subordinating conjunctions"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1.I Simple, compound and complex sentences"
+        },
+        {
+          "framework": "MCT-style",
+          "ref": "Grammar Town clauses"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-9-1-what-makes-clause",
+          "title": "What Makes a Clause",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "clauses",
+            "subject_predicate"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "\"The dragon roared.\" That's a complete thought. \"When the dragon roared\" leaves you hanging. What's missing?",
+            "concept": "A **clause** has a subject and a predicate. An **independent clause** stands alone (`The dragon roared.`). A **dependent clause** starts with a word like *when, because, if* and can't stand alone (`when the dragon roared`).",
+            "narration": "\"The dragon roared.\" That's a complete thought. \"When the dragon roared\" leaves you hanging. What's missing? A clause has a subject and a predicate. An independent clause stands alone (The dragon roared.). A dependent clause starts with a word like when, because, if and can't stand alone (when the dragon roared).",
+            "parent_tip": "Read dependent clauses with a dramatic pause and ask 'and then what?' He'll hear the incompleteness."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is an independent clause?",
+                "choices": [
+                  "because it rained",
+                  "the river flooded",
+                  "after lunch",
+                  "when we arrived"
+                ],
+                "answer": 1,
+                "explain": "It has a subject and predicate and stands alone."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word usually starts a dependent clause?",
+                "choices": [
+                  "the",
+                  "because",
+                  "and",
+                  "dog"
+                ],
+                "answer": 1,
+                "explain": "Subordinating conjunctions like because make a clause dependent."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the clauses",
+                "buckets": [
+                  {
+                    "label": "Independent",
+                    "items": [
+                      "Mia laughed",
+                      "the bell rang"
+                    ]
+                  },
+                  {
+                    "label": "Dependent",
+                    "items": [
+                      "if you hurry",
+                      "since it was late"
+                    ]
+                  }
+                ],
+                "explain": "Dependent clauses need more to finish the thought."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Although the storm was loud' is",
+                "choices": [
+                  "independent",
+                  "dependent",
+                  "not a clause",
+                  "a question"
+                ],
+                "answer": 1,
+                "explain": "Although makes it dependent."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-9-2-compound-sentences-fanboys",
+          "title": "Compound Sentences with FANBOYS",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "compound_sentences",
+            "conjunctions"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-9-1-what-makes-clause"
+          ],
+          "spark": {
+            "hook": "Seven little words can glue two whole sentences together. Their initials spell a silly word, FANBOYS.",
+            "concept": "**Coordinating conjunctions** (for, and, nor, but, or, yet, so) join two independent clauses into a **compound sentence**. Put a comma before the conjunction: `I was hungry, so I made toast.`",
+            "narration": "Seven little words can glue two whole sentences together. Their initials spell a silly word, FANBOYS. Coordinating conjunctions (for, and, nor, but, or, yet, so) join two independent clauses into a compound sentence. Put a comma before the conjunction: I was hungry, so I made toast.",
+            "parent_tip": "Make a FANBOYS card. Have him join two of his own sentences each day."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a correctly punctuated compound sentence?",
+                "choices": [
+                  "I ran fast but I lost.",
+                  "I ran fast, but I lost.",
+                  "I ran, fast but I lost.",
+                  "I ran fast but, I lost."
+                ],
+                "answer": 1,
+                "explain": "Comma before the conjunction joining two clauses."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Best conjunction: 'It was raining, ___ we stayed inside.'",
+                "choices": [
+                  "but",
+                  "or",
+                  "so",
+                  "nor"
+                ],
+                "answer": 2,
+                "explain": "So shows the result."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is NOT a coordinating conjunction?",
+                "choices": [
+                  "yet",
+                  "for",
+                  "because",
+                  "or"
+                ],
+                "answer": 2,
+                "explain": "Because is subordinating."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Join: 'I like cats. My sister likes dogs.'",
+                "choices": [
+                  "I like cats, but my sister likes dogs.",
+                  "I like cats because my sister likes dogs.",
+                  "I like cats my sister likes dogs.",
+                  "I like cats, my sister likes dogs."
+                ],
+                "answer": 0,
+                "explain": "Comma + but."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-9-3-complex-sentences",
+          "title": "Complex Sentences",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "complex_sentences",
+            "subordinating_conjunctions"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-9-2-compound-sentences-fanboys"
+          ],
+          "spark": {
+            "hook": "\"Because the bridge collapsed, the knights swam the moat.\" One clause is the boss, and one is the helper explaining why.",
+            "concept": "A **complex sentence** joins an independent clause with a dependent clause. If the dependent clause comes first, add a comma: `When the bell rang, we ran.` If it comes second, usually no comma: `We ran when the bell rang.`",
+            "narration": "\"Because the bridge collapsed, the knights swam the moat.\" One clause is the boss, and one is the helper explaining why. A complex sentence joins an independent clause with a dependent clause. If the dependent clause comes first, add a comma: When the bell rang, we ran. If it comes second, usually no comma: We ran when the bell rang.",
+            "parent_tip": "Flip sentences both ways and discuss which sounds better. Style is a choice."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is complex?",
+                "choices": [
+                  "I sang and I danced.",
+                  "I sang while my brother danced.",
+                  "I sang.",
+                  "Sing loudly!"
+                ],
+                "answer": 1,
+                "explain": "While joins a dependent clause."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where does the comma go? 'If it snows we'll build a fort.'",
+                "choices": [
+                  "after we'll",
+                  "after snows",
+                  "after If",
+                  "no comma"
+                ],
+                "answer": 1,
+                "explain": "Dependent clause first, then a comma."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Turn 'The game ended. It got dark.' into a complex sentence.",
+                "look_for": [
+                  "Uses when, because or after",
+                  "One clause depends on the other",
+                  "Correct comma if needed"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Since I was tired, I slept early.' The dependent clause is",
+                "choices": [
+                  "I slept early",
+                  "Since I was tired",
+                  "I was tired, I",
+                  "early"
+                ],
+                "answer": 1,
+                "explain": "Since starts it."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-9-osce-sentence-architect",
+          "title": "The Sentence Architect",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Write 6 short simple sentences on strips (e.g., 'The volcano rumbled.' 'The villagers fled.').",
+          "scenario_prompt": "You're a sentence architect. Combine the strips into at least one compound and two complex sentences, and read your mini-story aloud.",
+          "materials": [
+            "6 sentence strips",
+            "Conjunction cards (FANBOYS + because, when, although, if)",
+            "Tape"
+          ],
+          "twist_question": "Rewrite your best complex sentence so the dependent clause moves to the other end. What happens to the comma?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds correct compound and complex sentences."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Moves the clause and fixes the comma rule."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains independent vs. dependent in his own words."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-10-story-elements",
+      "title": "How Stories Work",
+      "summary": "The Story Mountain. Character Change. Finding the Theme.",
+      "big_idea": "Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.3 Describe characters and their actions"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.2 Central message"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.5 Parts of a story"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-10-1-story-mountain",
+          "title": "The Story Mountain",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "plot",
+            "story_structure"
+          ],
+          "interest_tags": [
+            "adventure"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going.",
+            "concept": "**Plot** climbs a mountain: exposition (meet the characters), rising action (problems grow), **climax** (the biggest moment), falling action, resolution. The **conflict** is the force pushing against the character.",
+            "narration": "Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going. Plot climbs a mountain: exposition (meet the characters), rising action (problems grow), climax (the biggest moment), falling action, resolution. The conflict is the force pushing against the character.",
+            "parent_tip": "Use a story he loves. Ask 'Where's the top of the mountain?'",
+            "cpa": {
+              "concrete": "Act out a favourite story in five scenes.",
+              "pictorial": "Draw the mountain and stick a sticky note at each stage.",
+              "abstract": "Name the climax in one sentence."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the plot in order",
+                "items": [
+                  "Exposition",
+                  "Rising action",
+                  "Climax",
+                  "Falling action",
+                  "Resolution"
+                ],
+                "explain": "The story mountain."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In Jack and the Beanstalk, the climax is",
+                "choices": [
+                  "Jack trading the cow",
+                  "the giant chasing Jack down the beanstalk",
+                  "Jack's mother being angry",
+                  "planting beans"
+                ],
+                "answer": 1,
+                "explain": "The highest tension."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A story's conflict is",
+                "choices": [
+                  "the setting",
+                  "the problem the character struggles against",
+                  "the title",
+                  "the ending"
+                ],
+                "answer": 1,
+                "explain": "Conflict drives the plot."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The resolution is",
+                "choices": [
+                  "how the problem is settled",
+                  "the first page",
+                  "the setting",
+                  "the main character"
+                ],
+                "answer": 0,
+                "explain": "The end of the mountain."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-10-2-character-change",
+          "title": "Character Change",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "character",
+            "inference"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-10-1-story-mountain"
+          ],
+          "spark": {
+            "hook": "At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?",
+            "concept": "Strong stories show **character change**. Compare the beginning and end: how does the character think, feel and act differently? What event caused the change? Use **evidence** from the text.",
+            "narration": "At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him? Strong stories show character change. Compare the beginning and end: how does the character think, feel and act differently? What event caused the change? Use evidence from the text.",
+            "parent_tip": "Ask 'What would the beginning version of the character do now?' It reveals the change."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A greedy king gives away his gold at the end after his daughter turns to gold. He learned",
+                "choices": [
+                  "gold is heavy",
+                  "love matters more than riches",
+                  "to hide gold",
+                  "to count faster"
+                ],
+                "answer": 1,
+                "explain": "His actions change after a loss."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Best evidence that a character became braver:",
+                "choices": [
+                  "She liked blue",
+                  "She stepped onto the stage alone",
+                  "She went home",
+                  "She ate lunch"
+                ],
+                "answer": 1,
+                "explain": "Actions show change."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Think of a book character who changed. What caused it?",
+                "look_for": [
+                  "Names the character",
+                  "Describes before and after",
+                  "Names the event that caused it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Character change is shown by",
+                "choices": [
+                  "the title",
+                  "different actions and thoughts by the end",
+                  "the setting",
+                  "the author's name"
+                ],
+                "answer": 1,
+                "explain": "Compare start and end."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-10-3-finding-theme",
+          "title": "Finding the Theme",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "theme",
+            "central_message"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-10-2-character-change"
+          ],
+          "spark": {
+            "hook": "The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?",
+            "concept": "The **theme** is the big life lesson, written as a sentence about people: `Slow and steady effort beats careless talent.` The **topic** is one word (racing); the theme is a message.",
+            "narration": "The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about? The theme is the big life lesson, written as a sentence about people: Slow and steady effort beats careless talent. The topic is one word (racing); the theme is a message.",
+            "parent_tip": "A theme is a full sentence, not a word. 'Friendship' is a topic; 'True friends help even when it's hard' is a theme."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a theme, not a topic?",
+                "choices": [
+                  "Honesty",
+                  "Telling the truth builds trust",
+                  "A boy and a wolf",
+                  "Sheep"
+                ],
+                "answer": 1,
+                "explain": "A theme is a full message."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A girl shares her lunch with a new student who later helps her on a test. Theme?",
+                "choices": [
+                  "Lunch is good",
+                  "Kindness comes back to you",
+                  "Tests are hard",
+                  "School is big"
+                ],
+                "answer": 1,
+                "explain": "The lesson about people."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What's the theme of a story you know, as a full sentence?",
+                "look_for": [
+                  "A full sentence",
+                  "About people or life",
+                  "Supported by an event"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Theme or topic: 'courage'?",
+                "choices": [
+                  "Theme",
+                  "Topic",
+                  "Both",
+                  "Neither"
+                ],
+                "answer": 1,
+                "explain": "One word is a topic."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-10-osce-story-doctor",
+          "title": "The Story Doctor",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Read aloud a short original fable (or a favourite picture book) together.",
+          "scenario_prompt": "You're a story doctor. Diagnose the story: draw its mountain, name the conflict, describe how the main character changes, and state the theme in one sentence.",
+          "materials": [
+            "A short story",
+            "Paper",
+            "Sticky notes"
+          ],
+          "twist_question": "Change one event so the character does NOT change. What happens to the theme?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Accurate mountain and conflict."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Shows how changing an event changes the theme."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "States the theme as a full sentence with evidence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-11-roots-two",
+      "title": "Roots of Science & Number",
+      "summary": "Number Roots. Measurement & Science Roots. Suffixes That Change Jobs.",
+      "big_idea": "Greek and Latin roots for numbers, measurement and science unlock words in every subject.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.3.4.C Root words as clues"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.4.4.B Greek and Latin affixes and roots"
+        },
+        {
+          "framework": "MCT-style",
+          "ref": "Caesar's English roots"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-11-1-number-roots",
+          "title": "Number Roots",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "etymology",
+            "roots",
+            "numbers"
+          ],
+          "interest_tags": [
+            "space",
+            "animals"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern?",
+            "concept": "**Number roots**: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions.",
+            "narration": "An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern? Number roots: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions.",
+            "parent_tip": "Hunt for number roots in the world (bicycle, tripod, centipede) and keep a running list."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A pentagon has how many sides?",
+                "choices": [
+                  "4",
+                  "5",
+                  "6",
+                  "8"
+                ],
+                "answer": 1,
+                "explain": "Penta = 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Bilingual' means speaking",
+                "choices": [
+                  "one language",
+                  "two languages",
+                  "three languages",
+                  "no languages"
+                ],
+                "answer": 1,
+                "explain": "Bi = 2."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many years in a century?",
+                "answer": 100,
+                "explain": "Cent = 100."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A tripod has",
+                "choices": [
+                  "three legs",
+                  "two legs",
+                  "four legs",
+                  "one leg"
+                ],
+                "answer": 0,
+                "explain": "Tri = 3."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-11-2-measurement-science-roots",
+          "title": "Measurement & Science Roots",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "etymology",
+            "roots",
+            "science"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-11-1-number-roots"
+          ],
+          "spark": {
+            "hook": "Thermometer, speedometer, pedometer. What does every -meter do?",
+            "concept": "**meter/metr** (measure), **therm** (heat), **photo** (light), **scope** (look), **graph** (write), **phon** (sound). Combine them: `thermometer` = heat measurer, `telescope` = far looker.",
+            "narration": "Thermometer, speedometer, pedometer. What does every -meter do? meter/metr (measure), therm (heat), photo (light), scope (look), graph (write), phon (sound). Combine them: thermometer = heat measurer, telescope = far looker.",
+            "parent_tip": "Have him invent words with roots (a 'photometer' measures light!). It shows he owns them."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A thermos keeps drinks",
+                "choices": [
+                  "hot or cold",
+                  "light",
+                  "loud",
+                  "wet"
+                ],
+                "answer": 0,
+                "explain": "Therm = heat."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A microscope helps you",
+                "choices": [
+                  "hear small sounds",
+                  "see small things",
+                  "write small",
+                  "measure heat"
+                ],
+                "answer": 1,
+                "explain": "Micro + scope."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Phonograph' literally means",
+                "choices": [
+                  "sound writer",
+                  "light looker",
+                  "heat measurer",
+                  "far writer"
+                ],
+                "answer": 0,
+                "explain": "Phon + graph."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A periscope lets you",
+                "choices": [
+                  "look around",
+                  "measure",
+                  "write",
+                  "hear"
+                ],
+                "answer": 0,
+                "explain": "Peri = around, scope = look."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-11-3-suffixes-that-change-jobs",
+          "title": "Suffixes That Change Jobs",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "etymology",
+            "suffixes",
+            "parts_of_speech"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-11-2-measurement-science-roots"
+          ],
+          "spark": {
+            "hook": "Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!",
+            "concept": "**Suffixes** change a word's job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). `Move` → `movement` (noun) → `movable` (adjective).",
+            "narration": "Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning! Suffixes change a word's job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). Move → movement (noun) → movable (adjective).",
+            "parent_tip": "Pick one base word and see how many forms he can build (act, action, active, actor, activate)."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which suffix turns 'kind' into a noun?",
+                "choices": [
+                  "-ly",
+                  "-ness",
+                  "-ful",
+                  "-ize"
+                ],
+                "answer": 1,
+                "explain": "Kindness is a thing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Fearless' means",
+                "choices": [
+                  "full of fear",
+                  "without fear",
+                  "fear again",
+                  "before fear"
+                ],
+                "answer": 1,
+                "explain": "-less = without."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort by part of speech",
+                "buckets": [
+                  {
+                    "label": "Noun",
+                    "items": [
+                      "happiness",
+                      "movement"
+                    ]
+                  },
+                  {
+                    "label": "Adjective",
+                    "items": [
+                      "joyful",
+                      "dangerous"
+                    ]
+                  },
+                  {
+                    "label": "Adverb",
+                    "items": [
+                      "quickly",
+                      "softly"
+                    ]
+                  }
+                ],
+                "explain": "Suffixes signal the word's job."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Enjoyment' is a",
+                "choices": [
+                  "verb",
+                  "noun",
+                  "adjective",
+                  "adverb"
+                ],
+                "answer": 1,
+                "explain": "-ment makes nouns."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-11-osce-word-inventor",
+          "title": "The Word Inventor",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare cards with roots (therm, photo, tele, micro, scope, graph, meter, phon, aqua, bio) and suffixes.",
+          "scenario_prompt": "You're an inventor who needs names for three new gadgets. Build a word from roots for each, explain what it does, and use it in a sentence.",
+          "materials": [
+            "Root and suffix cards",
+            "Paper for gadget sketches"
+          ],
+          "twist_question": "A customer misreads 'photometer' as a camera. Explain using the roots why it's different.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds three plausible root words with correct meanings."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains meter (measure) vs. graph (write) in the twist."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses each word clearly in a sentence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-12-world-tales",
+      "title": "Myths, Fables & Folktales",
+      "summary": "Why Stories — Myths That Explain. Tricksters Around the World. Same Tale, Different Cultures.",
+      "big_idea": "Cultures tell stories to explain the world and teach lessons. Comparing versions shows what people everywhere share.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.2 Recount fables, folktales and myths"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.9 Compare themes of stories"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who We Are"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-12-1-why-stories-myths-that",
+          "title": "Why Stories — Myths That Explain",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "myths",
+            "culture"
+          ],
+          "interest_tags": [
+            "space",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Long before science, people wondered why the sun moves across the sky. Greek myths said Helios drove a golden chariot. What would you have imagined?",
+            "concept": "**Myths** explain nature or customs with gods and heroes (Greek, Norse, Hindu, Ojibwe…). **Fables** teach a moral with animals. **Folktales** are passed down orally and change as they travel.",
+            "narration": "Long before science, people wondered why the sun moves across the sky. Greek myths said Helios drove a golden chariot. What would you have imagined? Myths explain nature or customs with gods and heroes (Greek, Norse, Hindu, Ojibwe…). Fables teach a moral with animals. Folktales are passed down orally and change as they travel.",
+            "parent_tip": "Read one myth per week from a different culture. Ask 'what was this story trying to explain?'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A story where animals teach a lesson is a",
+                "choices": [
+                  "myth",
+                  "fable",
+                  "biography",
+                  "report"
+                ],
+                "answer": 1,
+                "explain": "Fables end with a moral."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A story explaining thunder with a god's hammer is a",
+                "choices": [
+                  "fable",
+                  "myth",
+                  "folktale about tricks",
+                  "poem"
+                ],
+                "answer": 1,
+                "explain": "Myths explain nature."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a mini-myth explaining why the moon changes shape.",
+                "look_for": [
+                  "Explains the moon's phases",
+                  "Has a character or god",
+                  "Has a beginning and end"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Folktales are usually",
+                "choices": [
+                  "passed down by telling",
+                  "written by scientists",
+                  "true news",
+                  "only from one country"
+                ],
+                "answer": 0,
+                "explain": "Oral tradition."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-12-2-tricksters-around-world",
+          "title": "Tricksters Around the World",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "folktales",
+            "character",
+            "compare"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [
+            "ela-12-1-why-stories-myths-that"
+          ],
+          "spark": {
+            "hook": "Anansi the spider, Coyote, Br'er Rabbit and the Monkey King are all tricksters. Why does every culture love a clever troublemaker?",
+            "concept": "**Tricksters** are small or weak but outsmart the strong. Their stories teach that brains beat brawn, and sometimes that tricks backfire. Comparing tricksters shows shared human values.",
+            "narration": "Anansi the spider, Coyote, Br'er Rabbit and the Monkey King are all tricksters. Why does every culture love a clever troublemaker? Tricksters are small or weak but outsmart the strong. Their stories teach that brains beat brawn, and sometimes that tricks backfire. Comparing tricksters shows shared human values.",
+            "parent_tip": "Make a compare chart — trickster, culture, trick, lesson."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A trickster usually wins by",
+                "choices": [
+                  "being clever",
+                  "being biggest",
+                  "being rich",
+                  "being royal"
+                ],
+                "answer": 0,
+                "explain": "Wit over strength."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Anansi stories come from",
+                "choices": [
+                  "West Africa and the Caribbean",
+                  "Norway",
+                  "Japan",
+                  "Greece"
+                ],
+                "answer": 0,
+                "explain": "Akan traditions spread to the Caribbean."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why might powerless people love trickster stories?",
+                "look_for": [
+                  "Small can beat big",
+                  "Hope and humour",
+                  "Clever thinking matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Tricksters sometimes teach that",
+                "choices": [
+                  "tricks can backfire",
+                  "strength always wins",
+                  "lying is always good",
+                  "nothing matters"
+                ],
+                "answer": 0,
+                "explain": "Many end with the trickster tricked."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-12-3-same-tale-different-cultures",
+          "title": "Same Tale, Different Cultures",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "reading",
+            "compare_contrast",
+            "theme"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-12-2-tricksters-around-world"
+          ],
+          "spark": {
+            "hook": "There are hundreds of Cinderella stories — from China (Yeh-Shen), Egypt (Rhodopis) and Native America (the Rough-Face Girl). What changes and what stays?",
+            "concept": "To **compare** versions, use a chart: character, helper, magic object, ending, lesson. The details change with the culture, but the **theme** (goodness is rewarded) often stays.",
+            "narration": "There are hundreds of Cinderella stories — from China (Yeh-Shen), Egypt (Rhodopis) and Native America (the Rough-Face Girl). What changes and what stays? To compare versions, use a chart: character, helper, magic object, ending, lesson. The details change with the culture, but the theme (goodness is rewarded) often stays.",
+            "parent_tip": "A Venn diagram of two versions is a great 15-minute activity."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In most Cinderella tales, what stays the same?",
+                "choices": [
+                  "the shoe is glass",
+                  "a kind, mistreated girl is rewarded",
+                  "there's a pumpkin",
+                  "it's set in France"
+                ],
+                "answer": 1,
+                "explain": "The core theme."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Comparing versions shows",
+                "choices": [
+                  "how cultures share and change stories",
+                  "which one is correct",
+                  "who wrote the first",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Variation reveals culture."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick two versions of a story you know. Name one difference and one similarity.",
+                "look_for": [
+                  "One difference",
+                  "One similarity",
+                  "Connects to culture or theme"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A Venn diagram's middle holds",
+                "choices": [
+                  "differences",
+                  "similarities",
+                  "titles",
+                  "authors"
+                ],
+                "answer": 1,
+                "explain": "Shared parts overlap."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-12-osce-folktale-festival-storyteller",
+          "title": "The Folktale Festival Storyteller",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Choose two versions of the same tale (e.g., Little Red Riding Hood and Lon Po Po).",
+          "scenario_prompt": "You're the storyteller at a festival. Retell one version in under two minutes, then tell the audience how the other culture's version differs and why that might be.",
+          "materials": [
+            "Two versions of a folktale",
+            "Timer"
+          ],
+          "twist_question": "An audience member says, 'The other version is wrong because it's different.' How do you answer?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear, sequenced retelling."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains that versions reflect culture, not right vs. wrong."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Expressive delivery with a clear comparison."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-13-poetry-forms",
+      "title": "Poetry Forms & Dialogue",
+      "summary": "Haiku & Syllables. Limericks & Rhyme Schemes. Punctuating Dialogue.",
+      "big_idea": "Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.5 Refer to parts of poems (stanza)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.2.C Commas and quotation marks in dialogue"
+        },
+        {
+          "framework": "MCT-style",
+          "ref": "Music of poetry"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-13-1-haiku-syllables",
+          "title": "Haiku & Syllables",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "poetry",
+            "haiku",
+            "syllables"
+          ],
+          "interest_tags": [
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A whole moment captured in just 17 syllables. Japanese poets have done it for centuries.",
+            "concept": "A **haiku** has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: `fog-horn` = 2.",
+            "narration": "A whole moment captured in just 17 syllables. Japanese poets have done it for centuries. A haiku has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: fog-horn = 2.",
+            "parent_tip": "Go outside and write a haiku together about something you can see right now."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many syllables in 'butterfly'?",
+                "answer": 3,
+                "explain": "but-ter-fly."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A haiku's syllable pattern is",
+                "choices": [
+                  "7-5-7",
+                  "5-7-5",
+                  "5-5-5",
+                  "3-5-3"
+                ],
+                "answer": 1,
+                "explain": "Five, seven, five."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Say a 5-syllable line about the weather.",
+                "look_for": [
+                  "Exactly 5 syllables",
+                  "About weather",
+                  "A clear image"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Syllables in 'elephant'?",
+                "answer": 3,
+                "explain": "el-e-phant."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-13-2-limericks-rhyme-schemes",
+          "title": "Limericks & Rhyme Schemes",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "poetry",
+            "limerick",
+            "rhyme_scheme"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-13-1-haiku-syllables"
+          ],
+          "spark": {
+            "hook": "There once was a cat from Peru... Limericks are poems built for giggles.",
+            "concept": "A **limerick** has 5 lines with rhyme scheme **AABBA**: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending.",
+            "narration": "There once was a cat from Peru... Limericks are poems built for giggles. A limerick has 5 lines with rhyme scheme AABBA: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending.",
+            "parent_tip": "Laugh! Write a limerick about a family member (kindly)."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A limerick's rhyme scheme is",
+                "choices": [
+                  "ABAB",
+                  "AABBA",
+                  "AABB",
+                  "ABCD"
+                ],
+                "answer": 1,
+                "explain": "Lines 1, 2, 5 rhyme; 3 and 4 rhyme."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word rhymes with 'Peru' for line 2?",
+                "choices": [
+                  "cat",
+                  "shoe",
+                  "hat",
+                  "dog"
+                ],
+                "answer": 1,
+                "explain": "Peru / shoe."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Make up the first two lines of a limerick.",
+                "look_for": [
+                  "Two lines rhyme",
+                  "Bouncy rhythm",
+                  "Sets up a character"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "How many lines in a limerick?",
+                "choices": [
+                  "3",
+                  "4",
+                  "5",
+                  "14"
+                ],
+                "answer": 2,
+                "explain": "Five lines."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-13-3-punctuating-dialogue",
+          "title": "Punctuating Dialogue",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "punctuation",
+            "dialogue"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-13-2-limericks-rhyme-schemes"
+          ],
+          "spark": {
+            "hook": "\"Help\" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.",
+            "concept": "Quotation marks go around the **exact words** spoken. Punctuation goes **inside**: `\"Help!\" shouted the knight.` Use a comma before a tag: `The knight said, \"Run.\"` Start a new paragraph for each new speaker.",
+            "narration": "\"Help\" said the knight. Wait, does that look right? Dialogue has its own punctuation rules. Quotation marks go around the exact words spoken. Punctuation goes inside: \"Help!\" shouted the knight. Use a comma before a tag: The knight said, \"Run.\" Start a new paragraph for each new speaker.",
+            "parent_tip": "Have him write a 4-line conversation between two toys. New speaker, new line."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is correct?",
+                "choices": [
+                  "\"Run\", said Mom.",
+                  "\"Run,\" said Mom.",
+                  "\"Run\" said Mom.",
+                  "Run, \"said Mom.\""
+                ],
+                "answer": 1,
+                "explain": "The comma goes inside the quotes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where do quotation marks go?",
+                "choices": [
+                  "Around the whole sentence",
+                  "Around the exact words spoken",
+                  "Around the speaker's name",
+                  "Nowhere"
+                ],
+                "answer": 1,
+                "explain": "Only the spoken words."
+              },
+              {
+                "kind": "choice",
+                "prompt": "When does a new paragraph start in dialogue?",
+                "choices": [
+                  "Every sentence",
+                  "When the speaker changes",
+                  "Never",
+                  "After 5 lines"
+                ],
+                "answer": 1,
+                "explain": "New speaker, new paragraph."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Correct:",
+                "choices": [
+                  "She said \"hi.\"",
+                  "She said, \"Hi.\"",
+                  "She said, hi.",
+                  "\"She said hi.\""
+                ],
+                "answer": 1,
+                "explain": "Comma, quotes, capital."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-13-osce-poetry-slam",
+          "title": "The Poetry Slam",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Clear a 'stage' and set a 3-minute timer.",
+          "scenario_prompt": "Perform a three-poem set — a haiku, a limerick and a short free-verse poem — about one theme you choose (e.g., the ocean). Introduce each form to the audience before you read it.",
+          "materials": [
+            "Paper",
+            "Timer",
+            "Optional microphone toy"
+          ],
+          "twist_question": "An audience member says free verse is 'not a real poem because it doesn't rhyme.' Respond like a poet.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Three poems follow their forms."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Defends free verse using imagery, rhythm or line breaks."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Performs with expression and explains each form."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-14-research",
+      "title": "Research & Informational Writing",
+      "summary": "Asking a Research Question. Notes in Your Own Words. Building a Report with Sections.",
+      "big_idea": "Researchers ask a question, gather facts from reliable sources, take notes in their own words, and organise them into sections.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "W.3.2 Informative/explanatory texts"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.3.7 Short research projects"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.3.8 Take brief notes and sort evidence"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-14-1-asking-research-question",
+          "title": "Asking a Research Question",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "research",
+            "questions",
+            "inquiry"
+          ],
+          "interest_tags": [
+            "animals",
+            "space"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "\"Sharks\" is a topic. \"How do sharks find prey in dark water?\" is a research question. Which one is easier to answer well?",
+            "concept": "A good **research question** is focused and can't be answered with yes/no. Start with **how** or **why**. Then list 3 sub-questions that help answer it.",
+            "narration": "\"Sharks\" is a topic. \"How do sharks find prey in dark water?\" is a research question. Which one is easier to answer well? A good research question is focused and can't be answered with yes/no. Start with how or why. Then list 3 sub-questions that help answer it.",
+            "parent_tip": "Let him pick the topic. Interest powers research."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Best research question:",
+                "choices": [
+                  "Do owls fly?",
+                  "Owls",
+                  "How do owls hunt silently at night?",
+                  "Are owls cool?"
+                ],
+                "answer": 2,
+                "explain": "Focused and open."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A yes/no question is weak because",
+                "choices": [
+                  "it doesn't lead to explanation",
+                  "it's too long",
+                  "it uses 'why'",
+                  "it has a topic"
+                ],
+                "answer": 0,
+                "explain": "Research needs depth."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Turn 'volcanoes' into a research question with two sub-questions.",
+                "look_for": [
+                  "Main how/why question",
+                  "Two sub-questions",
+                  "Focused"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which starts a strong research question?",
+                "choices": [
+                  "Is",
+                  "Do",
+                  "Why",
+                  "Can"
+                ],
+                "answer": 2,
+                "explain": "Why invites explanation."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-14-2-notes-your-own-words",
+          "title": "Notes in Your Own Words",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "research",
+            "paraphrase",
+            "note_taking"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-14-1-asking-research-question"
+          ],
+          "spark": {
+            "hook": "Copying a sentence from a book isn't taking notes. It's photocopying with a pencil.",
+            "concept": "**Paraphrase**: read, cover the text, write key words, then say it your way. Record the **source** (title, author or website). Copying without credit is **plagiarism**.",
+            "narration": "Copying a sentence from a book isn't taking notes. It's photocopying with a pencil. Paraphrase: read, cover the text, write key words, then say it your way. Record the source (title, author or website). Copying without credit is plagiarism.",
+            "parent_tip": "Use the 'cover and tell' method. If he can't say it, he doesn't understand it yet."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Text: 'Bees communicate food locations through a waggle dance.' Best note:",
+                "choices": [
+                  "Bees dance to show where food is",
+                  "Bees communicate food locations through a waggle dance",
+                  "Bees are yellow",
+                  "Dancing is fun"
+                ],
+                "answer": 0,
+                "explain": "Own words, same meaning."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why record your source?",
+                "choices": [
+                  "It's decoration",
+                  "To give credit and let others check",
+                  "To make notes longer",
+                  "It's not needed"
+                ],
+                "answer": 1,
+                "explain": "Credit and checking."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which source is most reliable for facts about whales?",
+                "choices": [
+                  "A random comment",
+                  "A museum or university website",
+                  "An advert",
+                  "A rumour"
+                ],
+                "answer": 1,
+                "explain": "Expert sources."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Copying words without credit is",
+                "choices": [
+                  "paraphrasing",
+                  "plagiarism",
+                  "research",
+                  "summarising"
+                ],
+                "answer": 1,
+                "explain": "Always credit sources."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-14-3-building-report-sections",
+          "title": "Building a Report with Sections",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "informational",
+            "organisation"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-14-2-notes-your-own-words"
+          ],
+          "spark": {
+            "hook": "A great report is like a museum — an entrance, rooms with signs, and an exit you remember.",
+            "concept": "An **informational report** has an introduction (hook + topic), body sections with **headings** (one sub-topic each, with facts), and a conclusion. Text features (diagrams, captions, bold words) help readers.",
+            "narration": "A great report is like a museum — an entrance, rooms with signs, and an exit you remember. An informational report has an introduction (hook + topic), body sections with headings (one sub-topic each, with facts), and a conclusion. Text features (diagrams, captions, bold words) help readers.",
+            "parent_tip": "Use his sub-questions as headings. The structure appears almost by itself."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the report",
+                "items": [
+                  "Introduction",
+                  "Body sections with headings",
+                  "Conclusion"
+                ],
+                "explain": "Entrance, rooms, exit."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A heading tells the reader",
+                "choices": [
+                  "what the section is about",
+                  "the author's age",
+                  "the ending",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Headings sign-post sections."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a text feature?",
+                "choices": [
+                  "A labelled diagram",
+                  "A rhyme",
+                  "A character",
+                  "A plot twist"
+                ],
+                "answer": 0,
+                "explain": "Nonfiction uses features."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A conclusion should",
+                "choices": [
+                  "sum up the big idea",
+                  "introduce new topics",
+                  "list every fact",
+                  "repeat the title"
+                ],
+                "answer": 0,
+                "explain": "Wrap it up."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-14-osce-mini-museum-exhibit",
+          "title": "The Mini Museum Exhibit",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Give him a topic he chose and 2–3 kid-friendly sources (books or safe sites).",
+          "scenario_prompt": "Create a one-page exhibit card answering your research question, with 3 headed sections, one diagram, and a source list. Then give a 2-minute tour to a 'visitor'.",
+          "materials": [
+            "Sources",
+            "Large paper",
+            "Markers"
+          ],
+          "twist_question": "The visitor asks a question your exhibit doesn't answer. How would you find out, and which source would you trust?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Accurate facts, organised under headings with sources."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Names a reliable next source and how to search."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains in his own words, not copied."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-15-opinion",
+      "title": "Opinion Writing & Speeches",
+      "summary": "Claims, Reasons & Evidence. Answering the Other Side. Speaking to Persuade.",
+      "big_idea": "A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "W.3.1 Opinion pieces with reasons"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "SL.3.4 Report with appropriate facts and clear speech"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Communication skills"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-15-1-claims-reasons-evidence",
+          "title": "Claims, Reasons & Evidence",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "opinion",
+            "cer"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "\"Our school should have a garden.\" Good start. But why should anyone agree?",
+            "concept": "An opinion needs a **claim** (what you believe), **reasons** (why), and **evidence** (facts, examples, numbers). Linking words — *because, for example, also, therefore* — connect them.",
+            "narration": "\"Our school should have a garden.\" Good start. But why should anyone agree? An opinion needs a claim (what you believe), reasons (why), and evidence (facts, examples, numbers). Linking words — because, for example, also, therefore — connect them.",
+            "parent_tip": "Pick real family debates (bedtime, pets). He'll argue harder for things he cares about."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is evidence?",
+                "choices": [
+                  "I think it's great",
+                  "Students in garden programs eat more vegetables, studies show",
+                  "Gardens are nice",
+                  "Everyone agrees"
+                ],
+                "answer": 1,
+                "explain": "Evidence is a fact or example."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Best linking word: 'Recess should be longer ___ kids focus better afterwards.'",
+                "choices": [
+                  "because",
+                  "but",
+                  "although",
+                  "unless"
+                ],
+                "answer": 0,
+                "explain": "Because gives a reason."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give a claim and two reasons about a rule you'd change.",
+                "look_for": [
+                  "Clear claim",
+                  "Two distinct reasons",
+                  "Uses linking words"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A claim is",
+                "choices": [
+                  "what you believe and want to prove",
+                  "a fact anyone checks",
+                  "a question",
+                  "a title"
+                ],
+                "answer": 0,
+                "explain": "The position."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-15-2-answering-other-side",
+          "title": "Answering the Other Side",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "counterargument",
+            "persuasion"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "ela-15-1-claims-reasons-evidence"
+          ],
+          "spark": {
+            "hook": "The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.",
+            "concept": "A **counterargument** shows you've thought about objections. Name it fairly, then **rebut** it: `Some say gardens cost too much. However, parents offered to donate seeds and tools.`",
+            "narration": "The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger. A counterargument shows you've thought about objections. Name it fairly, then rebut it: Some say gardens cost too much. However, parents offered to donate seeds and tools.",
+            "parent_tip": "Play devil's advocate gently, then let him rebut you."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a good rebuttal?",
+                "choices": [
+                  "You're wrong",
+                  "However, the plan costs less than one field trip",
+                  "Whatever",
+                  "I don't care"
+                ],
+                "answer": 1,
+                "explain": "It answers with a reason."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why include a counterargument?",
+                "choices": [
+                  "It shows fairness and strengthens your case",
+                  "It's required to lose",
+                  "It confuses readers",
+                  "It makes it shorter"
+                ],
+                "answer": 0,
+                "explain": "Anticipating objections."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Someone says 'Homework helps you learn.' Rebut it politely.",
+                "look_for": [
+                  "Acknowledges the view",
+                  "Gives a reason or evidence",
+                  "Polite tone"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'However' often starts a",
+                "choices": [
+                  "claim",
+                  "rebuttal",
+                  "title",
+                  "fact list"
+                ],
+                "answer": 1,
+                "explain": "It turns the argument."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "ela-15-3-speaking-persuade",
+          "title": "Speaking to Persuade",
+          "difficulty": 3,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "speaking",
+            "rhetoric",
+            "persuasion"
+          ],
+          "interest_tags": [
+            "performing"
+          ],
+          "prerequisites": [
+            "ela-15-2-answering-other-side"
+          ],
+          "spark": {
+            "hook": "The same speech can bore people or fire them up. The difference is how it's delivered.",
+            "concept": "Persuasive speakers use **eye contact**, **pace**, **pauses** before key points, and **rhetorical questions** (`Wouldn't you want fresh tomatoes at lunch?`). End with a clear **call to action**.",
+            "narration": "The same speech can bore people or fire them up. The difference is how it's delivered. Persuasive speakers use eye contact, pace, pauses before key points, and rhetorical questions (Wouldn't you want fresh tomatoes at lunch?). End with a clear call to action.",
+            "parent_tip": "Record him on your phone and watch together. Celebrate one strength before one improvement."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A rhetorical question is",
+                "choices": [
+                  "asked for effect, not an answer",
+                  "a quiz question",
+                  "rude",
+                  "always funny"
+                ],
+                "answer": 0,
+                "explain": "It makes the listener think."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A call to action",
+                "choices": [
+                  "tells the audience what to do",
+                  "introduces the speaker",
+                  "lists facts",
+                  "repeats the title"
+                ],
+                "answer": 0,
+                "explain": "e.g. 'Sign the petition today!'"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give a 20-second pitch with a pause and a call to action.",
+                "look_for": [
+                  "Clear claim",
+                  "Deliberate pause",
+                  "Call to action"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Where should a pause go?",
+                "choices": [
+                  "Before an important point",
+                  "In every word",
+                  "Never",
+                  "At random"
+                ],
+                "answer": 0,
+                "explain": "Pauses build attention."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-15-osce-kids-council-speech",
+          "title": "The Kids' Council Speech",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Set up chairs as the 'council'. Give a 2-minute timer.",
+          "scenario_prompt": "Give a speech to the Kids' Council arguing for one change at home or school. Include a claim, two reasons with evidence, one counterargument and a call to action.",
+          "materials": [
+            "Timer",
+            "Note card"
+          ],
+          "twist_question": "A council member asks, 'What will it cost and who will do the work?' Answer on the spot.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Complete claim–reasons–evidence structure."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Handles the question with a practical plan."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Delivers with eye contact, pace and a call to action."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

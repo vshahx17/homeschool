@@ -29,6 +29,8 @@ export interface FamilyStore {
   recordOsceResult(childId: string, input: { slug: string; subject: SubjectSlug; scores: { concept: number; transfer: number; articulation: number }; mood?: Mood | null; notes?: string }): Promise<LearningState>;
   /** Pin a subject's pacing (or null to let the engine decide). */
   setPacingOverride(childId: string, subject: SubjectSlug, mode: PacingMode | null): Promise<LearningState>;
+  /** Move where a subject starts on the grade continuum (a chapter slug), or null for the grade default. */
+  setEntry(childId: string, subject: SubjectSlug, chapterSlug: string | null): Promise<LearningState>;
   /** Saves a finished Entry-Point Diagnostic and applies its placement. */
   completeDiagnostic(childId: string, input: DiagnosticSubmission): Promise<LearningState>;
 }

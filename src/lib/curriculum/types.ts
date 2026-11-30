@@ -91,6 +91,8 @@ export type Chapter = {
   title: string;
   summary: string;
   big_idea: string;
+  /** Grade this chapter belongs to on the continuum (filled in by the loader from the file). */
+  grade?: string;
   /** Suggested school quarter (1–4) for pacing the year. The adaptive engine can move faster or slower. */
   quarter: 1 | 2 | 3 | 4;
   standards: Standard[];

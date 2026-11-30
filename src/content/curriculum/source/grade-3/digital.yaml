@@ -1,0 +1,336 @@
+subject: digital
+title: Digital Making & Technology
+approach: >-
+  Year 2 of the path (advanced Grade 3–4 scope). From block coding to real programs with
+  variables, lists and events; from simple circuits to sensors and the micro:bit; from
+  first 3D shapes to measured, multi-part designs you print, test and improve. Digital
+  citizenship and data literacy run through every unit. Aligned to CSTA 1B (grades 3–5),
+  ISTE Student Standards, the Cambridge Primary Computing framework and the IB PYP design cycle.
+chapters:
+  - t: Programs with Memory
+    id: variables-logic
+    qtr: 1
+    idea: Variables let programs remember. Conditions and loops let them decide and repeat. Together they make games that respond.
+    std: ["CSTA: 1B-AP-09 Variables to store and modify data", "CSTA: 1B-AP-10 Programs with sequences, events, loops and conditionals", "Cambridge Primary Computing: Stage 4 Programming", "ISTE: 5c Computational Thinker — break problems into parts"]
+    p:
+      - t: Variables Keep Score
+        d: 2
+        tags: [coding, variables, scratch]
+        int: [games]
+        hook: Every video game remembers your score, lives and level. Where does it keep them?
+        idea: "A **variable** is a labelled box that stores a value. In Scratch: `set score to 0`, `change score by 1`. Variables can store numbers or words, and the program can check them later."
+        cpa: ["Use labelled cups with counters to 'store' score and lives.", "Draw a variable box diagram as the game runs.", "Scratch: when flag clicked → set score to 0; when touching coin → change score by 1."]
+        tip: Pair-program. He drives the mouse; you ask 'what's in the score box right now?'
+        q:
+          - "# score starts at 0. It changes by 1 five times, then by −2 once. Final score? = 3 :: 5 − 2."
+          - "? Why set score to 0 when the flag is clicked? | *So each game starts fresh | to make it faster | it's decoration | to end the game :: Reset the variable."
+          - "? A variable is like | *a labelled box holding a value | a loop | a sprite | a sound :: Stored data."
+        r:
+          - "# lives = 3. You touch 2 enemies (−1 each). Lives? = 1 :: 3 − 2."
+      - t: If, Else & Comparisons
+        d: 3
+        tags: [coding, conditionals, boolean]
+        int: [games, robots]
+        hook: '"If the score is more than 10, you win! Else, keep playing." Programs make decisions just like you do.'
+        idea: "**Conditionals** test something true or false: `if score > 10 then say 'You win!' else …`. Comparisons use `>`, `<`, `=`. Combine tests with **and** / **or**."
+        tip: Play 'human if/else' — give rules like 'if I clap, jump; else sit'.
+        q:
+          - "? if (temperature > 30) say 'Hot' else say 'Nice'. Temperature is 25. What's said? | Hot | *Nice | nothing | both :: 25 is not > 30."
+          - "? Which is true when score = 10 and lives = 0? | score > 10 | *score = 10 and lives < 1 | lives > 0 | score < 5 or lives = 3 :: Both parts are true."
+          - "@ Write an if/else rule for a robot crossing the street. | Condition | Action if true | Action if false"
+        r:
+          - "? 'or' is true when | both parts are false | *at least one part is true | both must be true | never :: Either works."
+      - t: Loops That Count
+        d: 3
+        tags: [coding, loops, patterns]
+        int: [art]
+        hook: Drawing a square takes 8 blocks. Drawing a 100-sided shape would take 200 — unless you use a loop.
+        idea: "A **repeat** loop runs blocks a set number of times. To draw any regular polygon: `repeat N: move 50, turn 360/N`. **Nested loops** (loops inside loops) make patterns of patterns."
+        cpa: ["Walk a square on the floor: forward 4 steps, turn right — 4 times.", "Draw the shapes made by repeat 3, 5, 6.", "Turn angle = 360 ÷ number of sides."]
+        tip: The 360 ÷ N discovery is pure math-coding magic. Let him find it.
+        q:
+          - "# To draw a hexagon with repeat 6, turn by how many degrees? = 60 :: 360 ÷ 6."
+          - "# A loop 'repeat 4: repeat 3: move' moves how many times total? = 12 :: Nested: 4 × 3."
+          - "? Why use a loop? | *To avoid repeating the same blocks | to make bugs | to slow down | to add colour :: Shorter, clearer code."
+        r:
+          - "# Turn angle for a pentagon? = 72 :: 360 ÷ 5."
+      - t: Debugging Like a Detective
+        d: 4
+        x: 1
+        tags: [coding, debugging, testing]
+        int: [mystery]
+        hook: Your game character walks through walls. Something in the code is wrong. Where do you even start?
+        idea: "**Debugging** strategy: reproduce the bug, read the code step by step, add `say` blocks to show variable values, change **one thing** at a time, and test again. Most bugs are in the order of blocks or a wrong comparison."
+        tip: Plant a bug in a working project and let him hunt for it.
+        q:
+          - "? First step in debugging | change everything | *make the bug happen reliably | delete the project | ask someone else :: Reproduce it."
+          - "? Code: if score > 10 say 'win'. He scores exactly 10 and nothing happens. The fix: | *use score > 9 or score ≥ 10 | delete the if | add a loop | change the colour :: Off-by-one."
+          - "@ Explain why changing one thing at a time matters. | Know which change fixed it | Avoid new bugs | Like a fair test"
+        r:
+          - "? Showing a variable's value on screen helps | *see what the program is really doing | decorate | speed up | nothing :: Visibility."
+    o:
+      - t: The Arcade Cabinet Build
+        set: Open Scratch (or ScratchJr) with a blank project.
+        ask: Build a catch game — something falls, the player catches it, and a score variable goes up. Add a win condition at 10 and a lose condition. Demo it and explain your variables.
+        mat: ["Computer or tablet with Scratch", "Planning paper"]
+        tw: Players say it's too easy. Add a rule that speeds up the falling object every 5 points. Where in the code does that go?
+        r: ["Working score, win and lose logic with variables.", "Adds difficulty with a conditional tied to score.", "Explains each variable and condition clearly."]
+  - t: Data, Spreadsheets & Graphs
+    id: data-literacy
+    qtr: 1
+    idea: Computers store and organise data in tables. Spreadsheets calculate automatically and turn data into charts that answer questions.
+    std: ["CSTA: 1B-DA-06 Organise and present data", "CSTA: 1B-DA-07 Use data to highlight cause and effect", "Cambridge Primary Computing: Stage 4 Managing data", "ISTE: 3 Knowledge Constructor"]
+    p:
+      - t: Rows, Columns & Cells
+        d: 2
+        tags: [data, spreadsheets, tables]
+        int: [sports, animals]
+        hook: A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way?
+        idea: "A **spreadsheet** is a grid of **cells** named by column letter and row number (B3). Each **row** is a record (one player); each **column** is a field (name, goals, games). Sorting and filtering find answers fast."
+        tip: Make a spreadsheet of something he cares about — Pokémon stats, LEGO sets, books read.
+        q:
+          - "? Cell C4 is in | row C, column 4 | *column C, row 4 | the 4th sheet | nowhere :: Letter = column, number = row."
+          - "? In a table of pets, each row is | *one pet | one fact type | the title | a chart :: A record."
+          - "? Sorting by 'goals' largest first shows | *the top scorer at the top | the alphabet | nothing | the oldest player :: Sort order."
+        r:
+          - "? A column holds | *one type of information for every record | one person | a chart | a formula only :: A field."
+      - t: Formulas Do the Math
+        d: 3
+        tags: [data, formulas, spreadsheets]
+        hook: Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules.
+        idea: "A **formula** starts with `=`: `=B2+C2`, `=SUM(B2:B10)`, `=AVERAGE(B2:B10)`. Formulas refer to **cells**, so when data changes, results update automatically."
+        tip: Have him change a number and watch the total change. That's the 'aha'.
+        q:
+          - "? Which adds cells A1 to A5? | SUM A1 A5 | *=SUM(A1:A5) | A1+A5 | =A1-A5 :: Range with SUM."
+          - "# A1 = 4, A2 = 6, A3 = 8. =AVERAGE(A1:A3) gives? = 6 :: (4 + 6 + 8) ÷ 3."
+          - "? Why use cell references instead of typing numbers? | *Results update when data changes | it's prettier | it's slower | no reason :: Live calculations."
+        r:
+          - "# =B1*3 when B1 = 7 gives? = 21 :: 7 × 3."
+      - t: Charts That Tell the Truth
+        d: 3
+        tags: [data, charts, misleading_graphs]
+        int: [data]
+        hook: Two charts show the same data. One makes sales look like a rocket; the other looks flat. How?
+        idea: "Choose the right chart: **bar** to compare, **line** for change over time, **pie** for parts of a whole. Watch for tricks: a **y-axis not starting at zero** exaggerates differences."
+        tip: Find a misleading chart in an advert and discuss it together.
+        q:
+          - "? Best chart for daily temperature over a month | pie | *line | bar of names | none :: Change over time."
+          - "? A bar chart's y-axis starts at 90 instead of 0. Differences look | *bigger than they are | smaller | correct | invisible :: Truncated axis."
+          - "@ Why should charts be honest? | Readers make decisions | Trust | Fair comparisons"
+        r:
+          - "? A pie chart shows | *parts of a whole | change over time | a map | a code :: Fractions of 100%."
+    o:
+      - t: The Family Data Detective
+        set: Open a spreadsheet app. Collect a week of data — minutes of reading per family member per day.
+        ask: Build a spreadsheet of the reading data, use formulas to find each person's total and average, make a chart, and answer — who read most, and on which day did the family read least?
+        mat: ["Spreadsheet app", "One week of reading minutes"]
+        tw: Dad's Sunday entry was typed as 300 instead of 30. How does this change the chart, and how could you spot errors like it?
+        r: ["Correct SUM/AVERAGE formulas and a suitable chart.", "Detects the outlier and explains its effect.", "Answers the questions with evidence from the data."]
+  - t: Electronics & Sensors
+    id: sensors-microbit
+    qtr: 2
+    idea: Computers sense the world through inputs (buttons, light, temperature, motion) and act through outputs (lights, sounds, motors).
+    std: ["CSTA: 1B-CS-02 Hardware and software model", "CSTA: 1B-CS-03 Troubleshoot hardware and software", "NGSS: 4-PS3-4 Energy conversion device", "Cambridge Primary Computing: Stage 4 Physical computing"]
+    p:
+      - t: Input, Process, Output
+        d: 2
+        tags: [hardware, input_output, systems]
+        int: [robots]
+        hook: When you press a doorbell, it rings. When a phone gets dark, its screen dims. What do these have in common?
+        idea: "Every computer system follows **input → process → output**. Inputs sense (button, microphone, light sensor). The processor follows the program. Outputs act (LED, speaker, motor, screen)."
+        tip: Walk around the house finding inputs and outputs on appliances.
+        q:
+          - "~ Sort | Input: keyboard, light sensor, microphone / Output: speaker, LED, motor :: Sense vs. act."
+          - "? A thermostat turns on heat when cold. The temperature sensor is the | output | *input | processor | battery :: It senses."
+          - "@ Describe a smart device's input, process and output. | Input named | Process rule | Output named"
+        r:
+          - "? A screen is an | input | *output | process | sensor :: It shows information."
+      - t: Meet the micro:bit
+        d: 3
+        tags: [microbit, physical_computing, coding]
+        int: [robots, inventing]
+        hook: A computer smaller than a credit card with buttons, lights, a compass and a motion sensor. What would you make it do?
+        idea: "The **micro:bit** has 25 LEDs, two buttons, light, temperature and motion sensors. Program it in MakeCode blocks: `on button A pressed → show icon heart`. Download to the board and it runs on its own."
+        cpa: ["Use the MakeCode simulator, then a real board.", "Sketch the LED grid for a custom icon.", "Code: on shake → show random number 1–6 (a dice!)."]
+        tip: The simulator works free in a browser. A real board (~$20) makes it real.
+        q:
+          - "? 'on shake' uses which sensor? | light | *accelerometer (motion) | button | compass :: Motion sensing."
+          - "# The micro:bit LED grid is 5 × 5. How many LEDs? = 25 :: 5 × 5."
+          - "@ Invent a micro:bit gadget for your room. | Named input | What it does | Output"
+        r:
+          - "? To make an electronic dice, use | *on shake → show random number 1 to 6 | on button → show 7 | forever show heart | nothing :: Random on shake."
+      - t: Sensors Make Decisions
+        d: 4
+        tags: [sensors, conditionals, physical_computing]
+        int: [nature, inventing]
+        hook: A plant can't tell you it's thirsty. A sensor and a few lines of code can.
+        idea: "Programs read sensor **values** and decide: `if light level < 50 then show moon`. Choosing a **threshold** (the cut-off value) takes testing in real conditions."
+        tip: Test thresholds in a dark closet and a sunny window and record values.
+        q:
+          - "? A night light should turn on when the light level is | above 200 | *below a chosen threshold | exactly 100 | never :: Dark = low level."
+          - "? To pick a good threshold you should | guess | *measure the sensor in real conditions | use 0 | use the biggest number :: Data-driven."
+          - "@ Design a plant-watering alert with a sensor. | Sensor named | Threshold idea | Output alert"
+        r:
+          - "? A threshold is | *the cut-off value for a decision | a sensor | an LED | a battery :: Decision boundary."
+    o:
+      - t: The Smart Room Gadget
+        set: Use a micro:bit (real or simulator).
+        ask: Build a gadget that uses at least one sensor and one button to help in your room — e.g., a night light, a 'do not disturb' sign, or a temperature alarm. Demo it and explain input, process and output.
+        mat: ["micro:bit or MakeCode simulator", "Battery pack (if real)"]
+        tw: It triggers at the wrong time (sunlight from a window). How do you find a better threshold?
+        r: ["Working gadget with sensor-based logic.", "Re-tests and adjusts threshold with data.", "Explains IPO and the decision rule."]
+  - t: Measured 3D Design
+    id: measured-cad
+    qtr: 3
+    idea: Real-world objects need exact measurements. Designers measure, plan with tolerances, and combine shapes precisely in CAD.
+    std: ["ISTE: 4a Innovative Designer — design process", "Cambridge Primary Computing: Stage 4 Design", "CCSS: 3.MD.B.4 Measure lengths (applied)", "IB PYP: Design cycle"]
+    p:
+      - t: Measuring Like an Engineer
+        d: 3
+        tags: [measurement, cad, precision]
+        int: [building, inventing]
+        hook: You design a cap for a marker. It prints beautifully — and doesn't fit. What went wrong?
+        idea: "Measure with a ruler or **calipers** in **millimeters**. Record every dimension on a sketch. Add **tolerance** (a little extra space, ~0.3–0.5 mm) so parts fit together after printing."
+        cpa: ["Measure a marker's diameter with a ruler, then calipers.", "Sketch the cap with labelled mm dimensions.", "Inner diameter = marker diameter + 0.4 mm."]
+        tip: Cheap plastic calipers are worth it. Measuring becomes a game.
+        q:
+          - "# A pencil is 7.0 mm wide. With 0.5 mm tolerance, the hole should be how wide? = 7.5 :: 7.0 + 0.5."
+          - "? Why add tolerance? | to save plastic | *so parts fit despite small printing errors | for colour | it's required by law :: Printed parts vary slightly."
+          - "# 1 cm = how many mm? = 10 :: Metric conversion."
+        r:
+          - "? Calipers measure | weight | *small distances precisely | temperature | time :: Precise length."
+      - t: Grouping, Holes & Alignment
+        d: 3
+        tags: [cad, tinkercad, boolean_operations]
+        hook: A cookie cutter is just a shape with a hole the same shape inside it. Can you make one in 3D?
+        idea: "In Tinkercad, **holes** subtract from solids when **grouped** (boolean operations). The **align** tool centres shapes exactly. **Workplanes** let you build on angled faces."
+        tip: Make a cookie cutter of his initial and actually use it with play-dough.
+        q:
+          - "? Grouping a solid with a hole shape | adds them | *cuts the hole out of the solid | colours them | deletes both :: Subtraction."
+          - "? To centre a hole inside a box precisely, use | eyeballing | *the align tool | zoom | colour :: Exact alignment."
+          - "@ Describe how you'd make a ring in Tinkercad. | Cylinder | Smaller cylinder hole | Align and group"
+        r:
+          - "? A workplane lets you | *build on any surface or angle | print faster | measure weight | change colour :: Placement."
+      - t: Design for a User
+        d: 4
+        tags: [design_thinking, empathy, user_testing]
+        int: [inventing]
+        hook: Grandma has trouble opening jars. A 3D-printed tool could help — but only if it fits her hands, not yours.
+        idea: "**User-centred design** starts by **interviewing** the user, defining their need, sketching several ideas, **prototyping**, and **testing with the user**. The user's feedback, not your opinion, decides success."
+        tip: A real user (grandparent, sibling) makes this unforgettable. Prepare 3 interview questions.
+        q:
+          - "> Order the design steps | Interview the user | Define the need | Sketch ideas | Prototype | Test with the user :: User-centred cycle."
+          - "? The best judge of a design for grandma is | *grandma using it | the designer | the printer | a friend :: The user."
+          - "@ Write three interview questions for a user who wants a better pencil holder. | Open questions | About needs | About problems"
+        r:
+          - "? Empathy in design means | *understanding the user's feelings and needs | making it pretty | making it fast | copying :: User focus."
+    o:
+      - t: The Custom Fit Challenge
+        set: Choose an object in the house that needs a holder or cap (a toothbrush, a charger cable, a marker).
+        ask: Interview the user, measure the object, design a holder in Tinkercad with tolerances labelled, and explain how it fits.
+        mat: ["Ruler or calipers", "Tinkercad", "Paper for sketches"]
+        tw: The user says the holder must also mount on a wall. Add a mounting feature without changing the fit.
+        r: ["Accurate measurements with tolerance applied.", "Adds a mounting feature using holes/workplanes.", "Explains fit and user needs."]
+  - t: Printing, Testing & Improving
+    id: print-iterate
+    qtr: 4
+    idea: A 3D printer turns a design into an object layer by layer. Testing printed parts reveals problems that only appear in the real world.
+    std: ["ISTE: 4c Develop, test and refine prototypes", "CSTA: 1B-AP-13 Iterative development with user feedback", "NGSS: 3-5-ETS1-3 Fair tests and failure points"]
+    p:
+      - t: Slicing Settings
+        d: 3
+        tags: [3d_printing, slicing, settings]
+        hook: The same model can print in 20 minutes or 3 hours. The difference is the slicer settings.
+        idea: "A **slicer** turns a 3D model into printer instructions. **Layer height** (thin = smooth but slow), **infill** (inside fill %, more = stronger and heavier), and **supports** (for overhangs) change time, strength and look."
+        tip: Print two test cubes with 10% and 50% infill and squeeze them. Data beats explanation.
+        q:
+          - "? Higher infill makes a part | *stronger and slower to print | weaker | invisible | faster :: More material."
+          - "? Thinner layers make a print | rougher | *smoother but slower | faster | stronger only :: More layers."
+          - "? A slicer | *turns a model into layer-by-layer instructions | melts plastic | designs models | paints prints :: Toolpaths."
+        r:
+          - "? Supports are needed for | *overhangs | flat bottoms | small holes only | colour :: Unsupported parts sag."
+      - t: Print Failures as Clues
+        d: 3
+        tags: [3d_printing, troubleshooting, iteration]
+        int: [mystery]
+        hook: The print looks like spaghetti. Or it peeled off the bed. Or the top has holes. Each failure is a clue.
+        idea: "Common failures: **poor bed adhesion** (warping, detaching), **stringing** (fine hairs), **spaghetti** (part came loose), **under-extrusion** (gaps). Each has a cause and a fix: level the bed, clean it, adjust temperature, add a brim."
+        tip: Keep a 'failure museum' shelf with labels. Failures become teaching tools.
+        q:
+          - "? A print peels off the bed mid-print. Try | *cleaning and levelling the bed, or adding a brim | more infill | thinner walls | painting it :: Adhesion."
+          - "? Thin hairs between parts are | warping | *stringing | supports | infill :: Oozing filament."
+          - "@ Describe a failure and how you'd test a fix. | Names the failure | Possible cause | One change, then reprint"
+        r:
+          - "? A brim helps | *the first layer stick to the bed | the top look smooth | speed | colour :: Bigger footprint."
+      - t: Version 2 Is Better
+        d: 4
+        x: 1
+        tags: [iteration, testing, design]
+        int: [inventing]
+        hook: Version 1 of every product is a draft. Version 2 is where the real design happens.
+        idea: "**Iterative design**: test V1 against criteria, record problems with **evidence** (measurements, photos), change the design, print V2, and compare. Keep a **design log** so you remember what changed and why."
+        tip: The design log matters more than the print. Photo every version.
+        q:
+          - "? A design log records | *each version, test results and changes | only the final photo | the printer price | nothing :: Evidence of iteration."
+          - "? V1 of a phone stand tips over. Best change: | *widen the base | make it taller | change the colour | print faster :: Fix the failure point."
+          - "@ What would you write in a design log after a failed test? | What failed | Measurement or photo | Planned change"
+        r:
+          - "? Iterative design means | *improving through repeated testing | one perfect try | copying | guessing :: Loops."
+    o:
+      - t: The Toy Designer Pitch
+        set: Prepare a small budget (e.g., 30 g of filament, 2 hours of printing).
+        ask: Design a small toy or puzzle for a younger child, print (or simulate print time in the slicer), test it with your 'user', and pitch V1 and V2 with your design log.
+        mat: ["Tinkercad", "Slicer software", "3D printer (optional)", "Design log"]
+        tw: The parent says small parts are a choking hazard for under-3s. What design changes make it safe?
+        r: ["V1 → V2 improvement supported by test evidence.", "Applies a safety criterion (size, edges) in the redesign.", "Clear pitch with slicer settings and trade-offs."]
+  - t: Digital Citizenship & AI
+    id: citizenship-ai
+    qtr: 4
+    idea: Being online is like being in a city — there are kind people, tricksters and rules. Smart citizens protect privacy, check facts and understand how AI works.
+    std: ["ISTE: 2 Digital Citizen", "CSTA: 1B-NI-05 Protect personal information", "CSTA: 1B-IC-18 Computing's effects on society", "Common Sense Media: Digital Citizenship Grade 3–4", "AI4K12: Big Idea 3 Learning"]
+    p:
+      - t: Privacy & Passwords
+        d: 2
+        tags: [privacy, security, passwords]
+        hook: Would you tell a stranger your address and when your family is on vacation? Online, people do it by accident every day.
+        idea: "**Personal information** (full name, address, school, birthday, photos with location) should stay private. Strong **passwords** are long passphrases (`purple-tiger-eats-37-tacos`) and never shared except with parents."
+        tip: Make a family rule list together and post it near the computer.
+        q:
+          - "? Which is the strongest password? | 1234 | password | *blue-river-jumps-82-moons | his name :: Long and unusual."
+          - "~ Sort | Private: home address, school name, password / OK to share: favourite colour, a drawing without your name :: Protect identifying info."
+          - "? A game asks for your home address to win a prize. You | *ask a parent first | type it in | share a friend's | ignore all rules :: Check with an adult."
+        r:
+          - "? You may share your password with | your best friend | *a parent | anyone nice | a game :: Parents only."
+      - t: Fact-Checking Online
+        d: 3
+        tags: [media_literacy, fact_checking, sources]
+        hook: '"Scientists discover a dog that can speak French!" The website looks real. How can you tell if it''s true?'
+        idea: "Check: **Who** made it? **When**? Do other **reliable sources** say the same (lateral reading)? Is it trying to make you feel strongly or **sell** something? Photos can be edited or AI-generated."
+        tip: Play 'real or fake headline' with a mix of true weird news and invented ones.
+        q:
+          - "? Lateral reading means | reading sideways | *checking what other sources say about a claim | reading only the headline | reading fast :: Open new tabs to verify."
+          - "? A red flag for a fake story is | it has sources | *it makes you angry or shocked and has no author | it's from a museum | it's old :: Emotional, anonymous."
+          - "@ How would you check if a viral animal photo is real? | Search other sources | Check the creator | Look for editing or AI signs"
+        r:
+          - "? Reliable sources usually show | *an author, a date and evidence | only pictures | no names | ads :: Transparency."
+      - t: How AI Learns
+        d: 4
+        tags: [ai, machine_learning, bias]
+        int: [robots]
+        hook: An AI can recognise cats in photos without anyone writing 'cat rules'. How did it learn?
+        idea: "**Machine learning** finds patterns in lots of **examples** (training data). If the examples are limited or **biased**, the AI makes mistakes. AI predicts; it doesn't 'know' things like people do, so we should check its answers."
+        cpa: ["Sort 20 picture cards into 'cat' and 'not cat' and write the rule you used.", "Draw training data → model → prediction.", "Biased data → biased predictions."]
+        tip: Try Teachable Machine (free, in the browser) to train a model on hand gestures.
+        q:
+          - "? An AI trained only on photos of orange cats might | *fail to recognise black cats | recognise every cat | become a cat | refuse to work :: Limited training data."
+          - "? Training data is | *the examples an AI learns from | the computer's battery | the screen | a password :: Examples."
+          - "@ Why should you double-check an AI's answer? | It can be wrong | It predicts from patterns | Data may be biased"
+        r:
+          - "? Bias in AI often comes from | *unbalanced training data | the keyboard | colours | electricity :: Data shapes predictions."
+    o:
+      - t: The AI Ethics Panel
+        set: Prepare a scenario card — 'A school wants an AI camera to check who is paying attention in class.'
+        ask: You're on the ethics panel. Explain how the AI might be trained, two ways it could be wrong or unfair, and your recommendation.
+        mat: ["Scenario card", "Paper for notes"]
+        tw: The company says the AI is '99% accurate'. In a school of 500, how many students could it wrongly flag each day, and does that change your view?
+        r: ["Explains training data and two specific failure risks.", "Calculates 5 wrongly flagged students and weighs the impact.", "Gives a reasoned, respectful recommendation."]

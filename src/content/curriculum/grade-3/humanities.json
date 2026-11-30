@@ -1,0 +1,2067 @@
+{
+  "subject": "humanities",
+  "grade_level": "3",
+  "title": "Global Humanities",
+  "approach": "Year 2 of the path (advanced Grade 3–4 scope). World history from the classical age into the medieval world, read through people, places and primary sources; geography as the stage; civics and economics as the rules of the game. Aligned to the California History–Social Science framework (Grades 3–4), the C3 inquiry arc, Cambridge Primary Global Perspectives and IB PYP transdisciplinary themes, in the spirit of Curiosity Chronicles.",
+  "chapters": [
+    {
+      "slug": "humanities-9-historian-skills",
+      "title": "Reading the Past Like a Historian",
+      "summary": "Primary vs. Secondary Sources. Timelines & Eras. Whose Story Is It?.",
+      "big_idea": "History is built from evidence. Primary sources are clues from the time; historians ask who made them, when, and why.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.His.9.3-5 Summarise primary and secondary sources"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.10.3-5 Compare information from sources"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "Historical and Social Sciences Analysis Skills 3–5"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Global Perspectives Stage 3 Research"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-9-1-primary-secondary-sources",
+          "title": "Primary vs. Secondary Sources",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "history",
+            "sources",
+            "evidence"
+          ],
+          "interest_tags": [
+            "mystery"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A knight's diary from 1350 and a textbook chapter about knights. Which one was actually there?",
+            "concept": "A **primary source** was made at the time by someone involved (letters, photos, tools, diaries). A **secondary source** is made later by someone studying it (textbooks, documentaries). Both are useful; primary sources are the raw evidence.",
+            "narration": "A knight's diary from 1350 and a textbook chapter about knights. Which one was actually there? A primary source was made at the time by someone involved (letters, photos, tools, diaries). A secondary source is made later by someone studying it (textbooks, documentaries). Both are useful; primary sources are the raw evidence.",
+            "parent_tip": "Find a primary source at home — an old photo, a grandparent's letter — and interview it like a detective."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort sources",
+                "buckets": [
+                  {
+                    "label": "Primary",
+                    "items": [
+                      "a Roman coin",
+                      "a 1906 earthquake photo",
+                      "a pilgrim's diary"
+                    ]
+                  },
+                  {
+                    "label": "Secondary",
+                    "items": [
+                      "an encyclopedia article",
+                      "a museum guidebook",
+                      "a documentary"
+                    ]
+                  }
+                ],
+                "explain": "Made at the time vs. made later."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why might a primary source be biased?",
+                "choices": [
+                  "It shows one person's view",
+                  "It's too old",
+                  "It's printed",
+                  "It's long"
+                ],
+                "answer": 0,
+                "explain": "One perspective."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name a primary source from your own life someone could study in 100 years.",
+                "look_for": [
+                  "A real object or document",
+                  "Made by you now",
+                  "What it would reveal"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A textbook about Egypt is",
+                "choices": [
+                  "primary",
+                  "secondary"
+                ],
+                "answer": 1,
+                "explain": "Written later."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-9-2-timelines-eras",
+          "title": "Timelines & Eras",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "history",
+            "timelines",
+            "chronology"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-9-1-primary-secondary-sources"
+          ],
+          "spark": {
+            "hook": "The pyramids were already 2,000 years old when Julius Caesar visited Egypt. How do we picture such enormous spans of time?",
+            "concept": "**Timelines** place events in order with even spacing. **BCE** years count down to year 1; **CE** years count up. A **century** is 100 years; the 1400s are the **15th century**.",
+            "narration": "The pyramids were already 2,000 years old when Julius Caesar visited Egypt. How do we picture such enormous spans of time? Timelines place events in order with even spacing. BCE years count down to year 1; CE years count up. A century is 100 years; the 1400s are the 15th century.",
+            "parent_tip": "The toilet-paper timeline across the hallway is unforgettable. Mark his birth year at the very end.",
+            "cpa": {
+              "concrete": "Make a toilet-paper timeline: 1 square = 100 years.",
+              "pictorial": "Draw a timeline from 3000 BCE to 2000 CE with 5 events.",
+              "abstract": "Years between 500 BCE and 500 CE = 1,000 (no year 0)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which came first?",
+                "choices": [
+                  "200 CE",
+                  "200 BCE",
+                  "They're the same",
+                  "Can't tell"
+                ],
+                "answer": 1,
+                "explain": "BCE years are earlier."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The 1700s are the",
+                "choices": [
+                  "17th century",
+                  "18th century",
+                  "7th century",
+                  "70th century"
+                ],
+                "answer": 1,
+                "explain": "Add one to the hundreds."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many years from 500 BCE to 100 BCE?",
+                "answer": 400,
+                "explain": "BCE counts down: 500 − 100 = 400."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "1066 is in the",
+                "choices": [
+                  "10th century",
+                  "11th century",
+                  "12th century",
+                  "106th century"
+                ],
+                "answer": 1,
+                "explain": "1000s = 11th century."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-9-3-whose-story-is-it",
+          "title": "Whose Story Is It?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "history",
+            "perspective",
+            "bias"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-9-2-timelines-eras"
+          ],
+          "spark": {
+            "hook": "The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth?",
+            "concept": "Every source has a **perspective** shaped by who wrote it and why. Historians compare several sources, look for **corroboration** (agreement), and ask what voices are missing (women, workers, children, the defeated).",
+            "narration": "The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth? Every source has a perspective shaped by who wrote it and why. Historians compare several sources, look for corroboration (agreement), and ask what voices are missing (women, workers, children, the defeated).",
+            "parent_tip": "Retell a family event from two people's points of view. It makes perspective personal."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Two sources disagree. A historian should",
+                "choices": [
+                  "pick the older one",
+                  "compare them and look for more evidence",
+                  "ignore both",
+                  "pick the longer one"
+                ],
+                "answer": 1,
+                "explain": "Corroborate."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Whose voices are often missing from old records?",
+                "choices": [
+                  "kings",
+                  "ordinary people like farmers and children",
+                  "generals",
+                  "scribes"
+                ],
+                "answer": 1,
+                "explain": "Few wrote."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why would a king's official historian describe him kindly?",
+                "look_for": [
+                  "Worked for the king",
+                  "Wanted to please him",
+                  "Fear or reward"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Corroboration means",
+                "choices": [
+                  "sources agree on something",
+                  "one source only",
+                  "a guess",
+                  "bias"
+                ],
+                "answer": 0,
+                "explain": "Agreement increases confidence."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-9-osce-mystery-artifact-lab",
+          "title": "The Mystery Artifact Lab",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Choose an unusual household object your child hasn't seen (an old key, a film camera, a rotary phone photo).",
+          "scenario_prompt": "Archaeologists found this object 500 years in the future. Examine it and write a museum label — what it is, who used it, when, and what it tells us about life now. Mark what's evidence and what's a guess.",
+          "materials": [
+            "A mystery object or photo",
+            "Index card for the label"
+          ],
+          "twist_question": "A second 'source' — a note from its owner — contradicts one of your guesses. How do you update the label?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Separates observation from inference."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Revises the label using the new source."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains how historians use evidence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-10-ancient-greece",
+      "title": "Ancient Greece",
+      "summary": "Geography Makes City-States. Athens vs. Sparta. Gifts of the Greeks.",
+      "big_idea": "Small Greek city-states, shaped by mountains and sea, invented ideas still used today — democracy, theatre, philosophy and the Olympics.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "6.4 (enriched) Ancient Greece"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.2.3-5 Origins of civic ideas"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Global Perspectives Stage 4 Values"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-10-1-geography-makes-city-states",
+          "title": "Geography Makes City-States",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "geography",
+            "greece",
+            "city_states"
+          ],
+          "interest_tags": [
+            "travel",
+            "maps"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Greece has so many mountains that walking to the next town could take days, but the sea is everywhere. How would that shape a country?",
+            "concept": "Mountains divided Greece into independent **city-states** (polis) like Athens and Sparta, each with its own government and army. The sea made Greeks **traders, sailors and colonists** around the Mediterranean.",
+            "narration": "Greece has so many mountains that walking to the next town could take days, but the sea is everywhere. How would that shape a country? Mountains divided Greece into independent city-states (polis) like Athens and Sparta, each with its own government and army. The sea made Greeks traders, sailors and colonists around the Mediterranean.",
+            "parent_tip": "Use a relief map or Google Earth tilted view to see how mountains split the land."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Mountains in Greece led to",
+                "choices": [
+                  "one big empire",
+                  "many independent city-states",
+                  "no farming",
+                  "flat cities"
+                ],
+                "answer": 1,
+                "explain": "Geography divided them."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Greeks became great sailors because",
+                "choices": [
+                  "the sea surrounded them",
+                  "they had no mountains",
+                  "Rome told them",
+                  "they disliked land"
+                ],
+                "answer": 0,
+                "explain": "Coasts everywhere."
+              },
+              {
+                "kind": "voice",
+                "prompt": "How might living on an island change your daily life?",
+                "look_for": [
+                  "Trade by sea",
+                  "Fishing",
+                  "Isolation or independence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A polis is a",
+                "choices": [
+                  "Greek city-state",
+                  "temple",
+                  "ship",
+                  "god"
+                ],
+                "answer": 0,
+                "explain": "Independent city."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-10-2-athens-sparta",
+          "title": "Athens vs. Sparta",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "greece",
+            "government",
+            "compare_contrast"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-10-1-geography-makes-city-states"
+          ],
+          "spark": {
+            "hook": "Two neighbours, two completely different ways of life. One trained philosophers; the other trained warriors from age seven.",
+            "concept": "**Athens** valued learning, arts and trade, and invented **direct democracy** (citizens voted on laws, though women, slaves and foreigners couldn't). **Sparta** was an **oligarchy** focused on military strength and discipline.",
+            "narration": "Two neighbours, two completely different ways of life. One trained philosophers; the other trained warriors from age seven. Athens valued learning, arts and trade, and invented direct democracy (citizens voted on laws, though women, slaves and foreigners couldn't). Sparta was an oligarchy focused on military strength and discipline.",
+            "parent_tip": "A two-column chart (school, women, government, army) makes a great debate starter."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In Athenian democracy, who could vote?",
+                "choices": [
+                  "everyone",
+                  "adult male citizens",
+                  "only the king",
+                  "women only"
+                ],
+                "answer": 1,
+                "explain": "Limited democracy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Spartan boys began military training at about age",
+                "choices": [
+                  "2",
+                  "7",
+                  "15",
+                  "30"
+                ],
+                "answer": 1,
+                "explain": "The agoge."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Would you rather live in Athens or Sparta? Give two reasons.",
+                "look_for": [
+                  "Clear choice",
+                  "Two reasons",
+                  "Uses facts"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Sparta's government was mainly",
+                "choices": [
+                  "democracy",
+                  "oligarchy",
+                  "anarchy",
+                  "empire"
+                ],
+                "answer": 1,
+                "explain": "Rule by a few."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-10-3-gifts-greeks",
+          "title": "Gifts of the Greeks",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "greece",
+            "legacy",
+            "ideas"
+          ],
+          "interest_tags": [
+            "sports",
+            "performing"
+          ],
+          "prerequisites": [
+            "humanities-10-2-athens-sparta"
+          ],
+          "spark": {
+            "hook": "Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention.",
+            "concept": "Greek **legacies**: democracy, the Olympic Games, theatre (comedy and tragedy), philosophy (Socrates asked questions to find truth), geometry (Euclid), medicine (Hippocrates) and columns in architecture.",
+            "narration": "Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention. Greek legacies: democracy, the Olympic Games, theatre (comedy and tragedy), philosophy (Socrates asked questions to find truth), geometry (Euclid), medicine (Hippocrates) and columns in architecture.",
+            "parent_tip": "Spot Greek columns on buildings in town. Doric, Ionic, Corinthian — make it a game."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Socratic method is",
+                "choices": [
+                  "memorising",
+                  "asking questions to test ideas",
+                  "voting",
+                  "building temples"
+                ],
+                "answer": 1,
+                "explain": "Questions lead to truth."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a Greek legacy?",
+                "choices": [
+                  "gunpowder",
+                  "the Olympic Games",
+                  "paper money",
+                  "the compass"
+                ],
+                "answer": 1,
+                "explain": "Olympia, 776 BCE."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Ask me three Socratic questions about 'What makes a good friend?'",
+                "look_for": [
+                  "Three questions",
+                  "Each digs deeper",
+                  "Open-ended"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Hippocrates is known as the father of",
+                "choices": [
+                  "geometry",
+                  "medicine",
+                  "theatre",
+                  "democracy"
+                ],
+                "answer": 1,
+                "explain": "Doctors' Hippocratic Oath."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-10-osce-agora-debate",
+          "title": "The Agora Debate",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Set up the room as the Athenian assembly (the agora). Prepare a question card — 'Should Athens build a bigger navy or new temples?'",
+          "scenario_prompt": "You're an Athenian citizen speaking in the assembly. Make the case for one side with two reasons, and then answer one question from another citizen.",
+          "materials": [
+            "Question card",
+            "Timer (2 minutes)"
+          ],
+          "twist_question": "A Spartan visitor asks why only some people can vote in your 'democracy'. How do you answer honestly?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Takes a clear position with historically grounded reasons."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Acknowledges Athens' limited democracy in the twist."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Speaks persuasively and responds to questions."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-11-ancient-rome",
+      "title": "Ancient Rome",
+      "summary": "Republic to Empire. Roads, Aqueducts & Arches. Laws for Everyone.",
+      "big_idea": "Rome grew from a small republic into a vast empire held together by roads, laws and engineering — and its ideas still shape governments today.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "6.7 (enriched) Ancient Rome"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.3.3-5 Purposes of rules and laws"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Global Perspectives Stage 4 Governance"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-11-1-republic-empire",
+          "title": "Republic to Empire",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rome",
+            "republic",
+            "empire",
+            "government"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Romans hated kings so much they threw theirs out. 500 years later they had an emperor with even more power. How did that happen?",
+            "concept": "The **Roman Republic** elected senators and consuls to represent citizens — a **representative** system. Civil wars and powerful generals (Julius Caesar) ended it; **Augustus** became the first emperor, ruling a huge empire.",
+            "narration": "Romans hated kings so much they threw theirs out. 500 years later they had an emperor with even more power. How did that happen? The Roman Republic elected senators and consuls to represent citizens — a representative system. Civil wars and powerful generals (Julius Caesar) ended it; Augustus became the first emperor, ruling a huge empire.",
+            "parent_tip": "Compare Rome's Senate with today's US Senate. Same name, similar ideas."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a republic, citizens",
+                "choices": [
+                  "elect representatives",
+                  "obey a king",
+                  "all vote on every law",
+                  "have no say"
+                ],
+                "answer": 0,
+                "explain": "Representation."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The first Roman emperor was",
+                "choices": [
+                  "Julius Caesar",
+                  "Augustus",
+                  "Romulus",
+                  "Nero"
+                ],
+                "answer": 1,
+                "explain": "Augustus, 27 BCE."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why might a republic be harder to keep than a monarchy?",
+                "look_for": [
+                  "Needs cooperation",
+                  "Power struggles",
+                  "Citizens must participate"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The US government borrowed the idea of a Senate from",
+                "choices": [
+                  "Egypt",
+                  "Rome",
+                  "China",
+                  "Sparta"
+                ],
+                "answer": 1,
+                "explain": "The Roman Senate."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-11-2-roads-aqueducts-arches",
+          "title": "Roads, Aqueducts & Arches",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rome",
+            "engineering",
+            "technology"
+          ],
+          "interest_tags": [
+            "building",
+            "engineering"
+          ],
+          "prerequisites": [
+            "humanities-11-1-republic-empire"
+          ],
+          "spark": {
+            "hook": "Some Roman roads and bridges are still used after 2,000 years. What did Romans know about building that made things last?",
+            "concept": "Romans mastered the **arch** (spreads weight sideways), **concrete**, and **aqueducts** that carried water downhill for miles using a gentle slope. 80,000 km of roads moved armies, traders and ideas.",
+            "narration": "Some Roman roads and bridges are still used after 2,000 years. What did Romans know about building that made things last? Romans mastered the arch (spreads weight sideways), concrete, and aqueducts that carried water downhill for miles using a gentle slope. 80,000 km of roads moved armies, traders and ideas.",
+            "parent_tip": "The sugar-cube arch only stands when the keystone goes in — a great 'aha' moment.",
+            "cpa": {
+              "concrete": "Build an arch from sugar cubes or foam blocks with a keystone.",
+              "pictorial": "Draw an aqueduct's slope from hills to city.",
+              "abstract": "Arch: weight pushes outward and down into the pillars."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Aqueducts moved water using",
+                "choices": [
+                  "pumps",
+                  "gravity on a gentle slope",
+                  "horses",
+                  "magic"
+                ],
+                "answer": 1,
+                "explain": "Slight downhill slope."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The keystone of an arch",
+                "choices": [
+                  "locks the arch so weight spreads to the sides",
+                  "is decoration",
+                  "is the lightest stone",
+                  "is at the bottom"
+                ],
+                "answer": 0,
+                "explain": "It holds the arch together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Roman roads helped the empire by",
+                "choices": [
+                  "moving armies and trade quickly",
+                  "blocking enemies",
+                  "growing food",
+                  "collecting rain"
+                ],
+                "answer": 0,
+                "explain": "Connection."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Romans invented a strong building material called",
+                "choices": [
+                  "steel",
+                  "concrete",
+                  "plastic",
+                  "glass"
+                ],
+                "answer": 1,
+                "explain": "Roman concrete."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-11-3-laws-everyone",
+          "title": "Laws for Everyone",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rome",
+            "law",
+            "civics"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-11-2-roads-aqueducts-arches"
+          ],
+          "spark": {
+            "hook": "In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.",
+            "concept": "The **Twelve Tables** (450 BCE) put Roman law in public view. Ideas like **innocent until proven guilty** and the right to present evidence began in Roman law and live on in courts today.",
+            "narration": "In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see. The Twelve Tables (450 BCE) put Roman law in public view. Ideas like innocent until proven guilty and the right to present evidence began in Roman law and live on in courts today.",
+            "parent_tip": "Discuss a family rule that should be 'written down' so it's fair to everyone."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why did ordinary Romans want written laws?",
+                "choices": [
+                  "So rules couldn't be secretly changed",
+                  "to decorate walls",
+                  "to learn to read",
+                  "for fun"
+                ],
+                "answer": 0,
+                "explain": "Fairness and transparency."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Innocent until proven guilty' means",
+                "choices": [
+                  "the accused is treated as innocent unless evidence proves otherwise",
+                  "everyone is guilty",
+                  "judges decide alone",
+                  "no trials"
+                ],
+                "answer": 0,
+                "explain": "Burden of proof."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write one fair rule for your house and explain why it should be public.",
+                "look_for": [
+                  "A clear rule",
+                  "Applies to everyone",
+                  "Why public matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Twelve Tables were",
+                "choices": [
+                  "Rome's first written laws",
+                  "dining tables",
+                  "temples",
+                  "maps"
+                ],
+                "answer": 0,
+                "explain": "450 BCE."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-11-osce-aqueduct-engineers-guild",
+          "title": "The Aqueduct Engineers' Guild",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide paper towel tubes cut in half, tape, books to make a hill, a cup of water and a bowl 'city'.",
+          "scenario_prompt": "The city of Roma Nova needs water from the hills 1 metre away. Build an aqueduct that delivers water without spilling, and explain how the slope works.",
+          "materials": [
+            "Paper tubes or foil channels",
+            "Tape",
+            "Books",
+            "Cup of water",
+            "Bowl"
+          ],
+          "twist_question": "Your slope is too steep and water splashes out at the city. What do you change, and why did the Romans use such gentle slopes?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Delivers water using a continuous downward slope."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adjusts the gradient and explains erosion/overflow."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Connects the model to Roman engineering."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-12-medieval-world",
+      "title": "The Medieval World",
+      "summary": "Castles & the Feudal Pyramid. The House of Wisdom. Inventions of Tang & Song China. The Black Death & Change.",
+      "big_idea": "After Rome fell, different regions built very different worlds — feudal Europe, the Islamic Golden Age, and Tang/Song China — connected by trade and faith.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "7.1–7.6 (enriched) Medieval civilisations"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.1.3-5 Context of events"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Global Perspectives Stage 4 Trade"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-12-1-castles-feudal-pyramid",
+          "title": "Castles & the Feudal Pyramid",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "medieval",
+            "feudalism",
+            "europe"
+          ],
+          "interest_tags": [
+            "knights",
+            "building"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In medieval Europe, a farmer gave crops to a knight, the knight served a lord, and the lord served the king. Why would anyone agree to that?",
+            "concept": "**Feudalism** traded land for loyalty and protection: king → lords → knights → peasants. Castles were defensive homes, built with moats, thick walls and towers when raids were common.",
+            "narration": "In medieval Europe, a farmer gave crops to a knight, the knight served a lord, and the lord served the king. Why would anyone agree to that? Feudalism traded land for loyalty and protection: king → lords → knights → peasants. Castles were defensive homes, built with moats, thick walls and towers when raids were common.",
+            "parent_tip": "Ask what each level gives and gets. Feudalism is a big trade agreement.",
+            "cpa": {
+              "concrete": "Build a feudal pyramid with blocks (fewest at the top).",
+              "pictorial": "Draw a castle and label its defences.",
+              "abstract": "Land ↔ loyalty ↔ protection."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the feudal pyramid from top",
+                "items": [
+                  "King",
+                  "Lords",
+                  "Knights",
+                  "Peasants"
+                ],
+                "explain": "Fewest at the top."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Peasants worked the land in exchange for",
+                "choices": [
+                  "gold",
+                  "protection and a place to live",
+                  "votes",
+                  "education"
+                ],
+                "answer": 1,
+                "explain": "Protection."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A moat helped a castle by",
+                "choices": [
+                  "making it hard to reach the walls",
+                  "providing fish only",
+                  "looking nice",
+                  "cooling it"
+                ],
+                "answer": 0,
+                "explain": "Defence."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A knight received land from a lord in exchange for",
+                "choices": [
+                  "military service",
+                  "taxes",
+                  "crops only",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Loyalty and service."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-12-2-house-wisdom",
+          "title": "The House of Wisdom",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "islamic_golden_age",
+            "science",
+            "mathematics"
+          ],
+          "interest_tags": [
+            "space",
+            "inventing"
+          ],
+          "prerequisites": [
+            "humanities-12-1-castles-feudal-pyramid"
+          ],
+          "spark": {
+            "hook": "The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?",
+            "concept": "During the **Islamic Golden Age** (around 800–1250 CE), scholars in Baghdad's **House of Wisdom** translated Greek and Indian books, and advanced **algebra** (al-Khwarizmi), optics (Ibn al-Haytham), astronomy and medicine. They spread Hindu–Arabic numerals.",
+            "narration": "The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from? During the Islamic Golden Age (around 800–1250 CE), scholars in Baghdad's House of Wisdom translated Greek and Indian books, and advanced algebra (al-Khwarizmi), optics (Ibn al-Haytham), astronomy and medicine. They spread Hindu–Arabic numerals.",
+            "parent_tip": "Show how Roman numerals make multiplication hard, then try it with Hindu–Arabic numerals."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Algorithm' comes from the name of",
+                "choices": [
+                  "al-Khwarizmi",
+                  "Aristotle",
+                  "Euclid",
+                  "Caesar"
+                ],
+                "answer": 0,
+                "explain": "The mathematician of Baghdad."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The House of Wisdom was in",
+                "choices": [
+                  "Rome",
+                  "Baghdad",
+                  "London",
+                  "Beijing"
+                ],
+                "answer": 1,
+                "explain": "Abbasid caliphate."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Hindu–Arabic numerals are easier than Roman numerals because",
+                "choices": [
+                  "they use place value and zero",
+                  "they're longer",
+                  "they use letters",
+                  "they're older"
+                ],
+                "answer": 0,
+                "explain": "Place value."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Ibn al-Haytham studied",
+                "choices": [
+                  "light and vision",
+                  "castles",
+                  "farming",
+                  "music only"
+                ],
+                "answer": 0,
+                "explain": "Optics."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-12-3-inventions-tang-song-china",
+          "title": "Inventions of Tang & Song China",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "china",
+            "inventions",
+            "technology"
+          ],
+          "interest_tags": [
+            "inventing"
+          ],
+          "prerequisites": [
+            "humanities-12-2-house-wisdom"
+          ],
+          "spark": {
+            "hook": "Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.",
+            "concept": "Under the **Tang and Song dynasties**, China invented **movable-type printing**, the **compass** for navigation, **gunpowder**, and **paper money**. Civil service **exams** chose officials by merit, not birth.",
+            "narration": "Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe. Under the Tang and Song dynasties, China invented movable-type printing, the compass for navigation, gunpowder, and paper money. Civil service exams chose officials by merit, not birth.",
+            "parent_tip": "Make a simple compass with a magnetised needle on a floating cork — and link back to science magnets."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The compass helped sailors because",
+                "choices": [
+                  "it shows direction using Earth's magnetism",
+                  "it measures speed",
+                  "it makes wind",
+                  "it counts stars"
+                ],
+                "answer": 0,
+                "explain": "Navigation."
+              },
+              {
+                "kind": "choice",
+                "prompt": "China's civil service exams chose officials by",
+                "choices": [
+                  "birth",
+                  "merit",
+                  "lottery",
+                  "strength"
+                ],
+                "answer": 1,
+                "explain": "Tested knowledge."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Which Chinese invention changed the world most? Give a reason.",
+                "look_for": [
+                  "Picks one",
+                  "Reason with effect",
+                  "Uses an example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Movable type made it easier to",
+                "choices": [
+                  "print many books",
+                  "build walls",
+                  "sail",
+                  "fight"
+                ],
+                "answer": 0,
+                "explain": "Printing."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-12-4-black-death-change",
+          "title": "The Black Death & Change",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "medieval",
+            "disease",
+            "change"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-12-3-inventions-tang-song-china"
+          ],
+          "spark": {
+            "hook": "In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?",
+            "concept": "The **Black Death** spread along trade routes. With fewer workers, survivors could demand **higher wages**, weakening feudalism. Historians study how disasters cause long-term **change**.",
+            "narration": "In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why? The Black Death spread along trade routes. With fewer workers, survivors could demand higher wages, weakening feudalism. Historians study how disasters cause long-term change.",
+            "parent_tip": "Keep it age-appropriate: focus on cause and effect rather than grim details."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The plague spread fast along",
+                "choices": [
+                  "mountains",
+                  "trade routes",
+                  "deserts only",
+                  "rivers only"
+                ],
+                "answer": 1,
+                "explain": "Ships and caravans."
+              },
+              {
+                "kind": "choice",
+                "prompt": "After the plague, workers could ask for more pay because",
+                "choices": [
+                  "workers were scarce",
+                  "they were richer",
+                  "kings asked them",
+                  "they had robots"
+                ],
+                "answer": 0,
+                "explain": "Supply and demand."
+              },
+              {
+                "kind": "voice",
+                "prompt": "How can a bad event cause a good change later?",
+                "look_for": [
+                  "A cause",
+                  "An effect",
+                  "Explains the link"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Black Death weakened",
+                "choices": [
+                  "feudalism",
+                  "trade forever",
+                  "the Roman Empire",
+                  "China's exams"
+                ],
+                "answer": 0,
+                "explain": "Labour changes."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-12-osce-silk-road-caravan-council",
+          "title": "The Silk Road Caravan Council",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Make three 'city' cards — Baghdad, Chang'an (Xi'an), Venice — each listing two goods and one idea it can share.",
+          "scenario_prompt": "You lead a caravan. Plan a route connecting all three cities, decide what to trade at each stop, and explain one idea (not a thing) your journey spreads.",
+          "materials": [
+            "City cards",
+            "World map",
+            "String for the route"
+          ],
+          "twist_question": "News arrives of plague in one city. Do you change your route? Explain the trade-off.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Sensible route and trades by region."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Weighs risk vs. profit when plague appears."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains how ideas travel along trade."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-13-regions",
+      "title": "Maps, Regions & Climate Zones",
+      "summary": "Climate Zones of the World. Why People Live Where They Live. Map Projections Lie (A Little).",
+      "big_idea": "Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.2.3-5 Use maps to explain relationships"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.4.3-5 Environmental characteristics and culture"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "3.1 Physical and human geography"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Geography Stage 4"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-13-1-climate-zones-world",
+          "title": "Climate Zones of the World",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "geography",
+            "climate_zones",
+            "latitude"
+          ],
+          "interest_tags": [
+            "travel",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Why is Brazil hot all year while Norway has months of darkness? It's about where they sit on the globe.",
+            "concept": "**Climate zones** follow latitude: **tropical** near the equator, **temperate** in the middle, **polar** near the poles. Mountains, oceans and deserts add twists (high mountains are cold even at the equator).",
+            "narration": "Why is Brazil hot all year while Norway has months of darkness? It's about where they sit on the globe. Climate zones follow latitude: tropical near the equator, temperate in the middle, polar near the poles. Mountains, oceans and deserts add twists (high mountains are cold even at the equator).",
+            "parent_tip": "Shine a flashlight on a ball at an angle. The spread-out light near the poles is weaker."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The tropics are near the",
+                "choices": [
+                  "poles",
+                  "equator",
+                  "Arctic",
+                  "Antarctic"
+                ],
+                "answer": 1,
+                "explain": "Low latitudes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mount Kilimanjaro has snow despite being near the equator because",
+                "choices": [
+                  "high altitude is cold",
+                  "it's in the Arctic",
+                  "it's windy",
+                  "magic"
+                ],
+                "answer": 0,
+                "explain": "Temperature drops with height."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Foster City is in which zone?",
+                "choices": [
+                  "tropical",
+                  "temperate",
+                  "polar",
+                  "desert only"
+                ],
+                "answer": 1,
+                "explain": "Mid-latitudes."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Polar regions are cold because sunlight",
+                "choices": [
+                  "hits at a low angle and spreads out",
+                  "never reaches them",
+                  "is blocked by snow",
+                  "is stronger"
+                ],
+                "answer": 0,
+                "explain": "Angle of sunlight."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-13-2-why-people-live-where",
+          "title": "Why People Live Where They Live",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "geography",
+            "settlement",
+            "population"
+          ],
+          "interest_tags": [
+            "maps"
+          ],
+          "prerequisites": [
+            "humanities-13-1-climate-zones-world"
+          ],
+          "spark": {
+            "hook": "A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern?",
+            "concept": "People settle near **water**, **flat fertile land**, **mild climates**, **resources** and **trade routes**. Population density maps show crowded cities and empty regions. Technology (irrigation, AC) changes where people can live.",
+            "narration": "A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern? People settle near water, flat fertile land, mild climates, resources and trade routes. Population density maps show crowded cities and empty regions. Technology (irrigation, AC) changes where people can live.",
+            "parent_tip": "Look at a night-lights map of Earth together and explain the bright and dark spots."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most big cities grew near",
+                "choices": [
+                  "coasts and rivers",
+                  "deserts",
+                  "ice caps",
+                  "mountain tops"
+                ],
+                "answer": 0,
+                "explain": "Water and trade."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Population density means",
+                "choices": [
+                  "how many people live in an area",
+                  "how tall people are",
+                  "the number of cities",
+                  "land size"
+                ],
+                "answer": 0,
+                "explain": "People per area."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why do so many people live in the Bay Area?",
+                "look_for": [
+                  "Mild climate",
+                  "Jobs and trade",
+                  "Coast and bay"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A desert usually has",
+                "choices": [
+                  "high density",
+                  "low population density",
+                  "many rivers",
+                  "snow"
+                ],
+                "answer": 1,
+                "explain": "Few people."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-13-3-map-projections-lie",
+          "title": "Map Projections Lie (A Little)",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "geography",
+            "maps",
+            "projections"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-13-2-why-people-live-where"
+          ],
+          "spark": {
+            "hook": "On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!",
+            "concept": "Flattening a round Earth always **distorts** something. The **Mercator** projection keeps directions for sailors but stretches land near the poles. Equal-area maps keep sizes but warp shapes. Globes are most accurate.",
+            "narration": "On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger! Flattening a round Earth always distorts something. The Mercator projection keeps directions for sailors but stretches land near the poles. Equal-area maps keep sizes but warp shapes. Globes are most accurate.",
+            "parent_tip": "Try peeling an orange and flattening the peel. It tears — that's the projection problem."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On a Mercator map, Greenland looks",
+                "choices": [
+                  "much bigger than it is",
+                  "smaller than it is",
+                  "correct",
+                  "invisible"
+                ],
+                "answer": 0,
+                "explain": "Stretched near poles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mercator maps were designed for",
+                "choices": [
+                  "navigation by sea",
+                  "measuring area",
+                  "weather",
+                  "space"
+                ],
+                "answer": 0,
+                "explain": "Constant compass bearings."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why can't a flat map be perfect?",
+                "look_for": [
+                  "Earth is a sphere",
+                  "Flattening stretches or tears",
+                  "Trade-offs"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The most accurate model of Earth is",
+                "choices": [
+                  "a globe",
+                  "a Mercator map",
+                  "a street map",
+                  "a photo"
+                ],
+                "answer": 0,
+                "explain": "Round like Earth."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-13-osce-new-colony-site-selector",
+          "title": "The New Colony Site Selector",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Draw or print a fictional island map with mountains, a river, a desert, a coastline, a forest and a swamp.",
+          "scenario_prompt": "You're choosing where 500 settlers should build their first town. Pick a site, defend it with three geographic reasons, and mark two risks.",
+          "materials": [
+            "Fictional island map",
+            "Coloured pencils"
+          ],
+          "twist_question": "A drought dries up the river in year 3. What do the settlers do, and does your site still work?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Picks a site justified by water, land and access."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Plans an adaptation for drought."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses geographic vocabulary accurately."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-14-civics-economics",
+      "title": "Community, Government & Money",
+      "summary": "Who Runs the City?. Producers, Consumers & Profit. Being a Responsible Citizen.",
+      "big_idea": "Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "3.4 Citizenship and government"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "3.5 Local economy"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.1.3-5 Choices and opportunity cost"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.10.3-5 Civic virtues"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-14-1-who-runs-city",
+          "title": "Who Runs the City?",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "local_government",
+            "services"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Who fixes potholes, runs the library and decides where the new park goes? Not the President!",
+            "concept": "Cities have a **city council** and **mayor** who make local laws and budgets. Services — police, fire, parks, libraries, roads, water — are paid for by **taxes**. Citizens influence decisions by voting, attending meetings and writing letters.",
+            "narration": "Who fixes potholes, runs the library and decides where the new park goes? Not the President! Cities have a city council and mayor who make local laws and budgets. Services — police, fire, parks, libraries, roads, water — are paid for by taxes. Citizens influence decisions by voting, attending meetings and writing letters.",
+            "parent_tip": "Look up the Foster City council agenda together. Real local issues make civics concrete."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Who usually decides where a new city park goes?",
+                "choices": [
+                  "the President",
+                  "the city council",
+                  "the school principal",
+                  "a random person"
+                ],
+                "answer": 1,
+                "explain": "Local government."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort services",
+                "buckets": [
+                  {
+                    "label": "Paid by city taxes",
+                    "items": [
+                      "library",
+                      "parks",
+                      "fire department"
+                    ]
+                  },
+                  {
+                    "label": "Private businesses",
+                    "items": [
+                      "grocery store",
+                      "toy shop",
+                      "movie theater"
+                    ]
+                  }
+                ],
+                "explain": "Public vs. private."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name a change you'd ask the city council for and how you'd ask.",
+                "look_for": [
+                  "A local issue",
+                  "A method (letter, meeting)",
+                  "A reason"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Taxes pay for",
+                "choices": [
+                  "public services like roads and schools",
+                  "toys",
+                  "private houses",
+                  "vacations"
+                ],
+                "answer": 0,
+                "explain": "Shared services."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-14-2-producers-consumers-profit",
+          "title": "Producers, Consumers & Profit",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "economics",
+            "production",
+            "profit"
+          ],
+          "interest_tags": [
+            "food",
+            "markets"
+          ],
+          "prerequisites": [
+            "humanities-14-1-who-runs-city"
+          ],
+          "spark": {
+            "hook": "A lemonade stand sells 40 cups at $1 each. Is that $40 profit? Not so fast!",
+            "concept": "**Producers** make goods or services; **consumers** buy them. **Revenue** is money in; **costs** are money out (lemons, sugar, cups). **Profit = revenue − costs.** Businesses decide what to make, how, and at what price.",
+            "narration": "A lemonade stand sells 40 cups at $1 each. Is that $40 profit? Not so fast! Producers make goods or services; consumers buy them. Revenue is money in; costs are money out (lemons, sugar, cups). Profit = revenue − costs. Businesses decide what to make, how, and at what price.",
+            "parent_tip": "A real stand on a sunny day is the best economics lesson there is.",
+            "cpa": {
+              "concrete": "Run a real or pretend lemonade stand with play money.",
+              "pictorial": "Make a table: costs, sales, profit.",
+              "abstract": "Profit = $40 − $15 = $25."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Revenue $60, costs $22. Profit?",
+                "answer": 38,
+                "explain": "60 − 22."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A baker selling bread is a",
+                "choices": [
+                  "consumer",
+                  "producer",
+                  "tax",
+                  "voter"
+                ],
+                "answer": 1,
+                "explain": "Makes goods."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To increase profit, a business could",
+                "choices": [
+                  "lower costs or sell more",
+                  "give everything away",
+                  "raise costs",
+                  "close"
+                ],
+                "answer": 0,
+                "explain": "Revenue up or costs down."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Sold 25 cookies at $2. Ingredients cost $15. Profit?",
+                "answer": 35,
+                "explain": "50 − 15."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-14-3-being-responsible-citizen",
+          "title": "Being a Responsible Citizen",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "rights",
+            "responsibilities"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-14-2-producers-consumers-profit"
+          ],
+          "spark": {
+            "hook": "You have the right to use the park. Do you also have a responsibility to it?",
+            "concept": "**Rights** are freedoms (speech, safety, education). **Responsibilities** are duties (follow laws, respect others, care for shared spaces, stay informed). Communities work when people do both. Heroes like Cesar Chavez organised peacefully to change unfair rules.",
+            "narration": "You have the right to use the park. Do you also have a responsibility to it? Rights are freedoms (speech, safety, education). Responsibilities are duties (follow laws, respect others, care for shared spaces, stay informed). Communities work when people do both. Heroes like Cesar Chavez organised peacefully to change unfair rules.",
+            "parent_tip": "Do a family service project (park cleanup) and talk about responsibility afterwards."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Rights",
+                    "items": [
+                      "speaking freely",
+                      "going to school"
+                    ]
+                  },
+                  {
+                    "label": "Responsibilities",
+                    "items": [
+                      "following laws",
+                      "picking up litter"
+                    ]
+                  }
+                ],
+                "explain": "Freedoms vs. duties."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Cesar Chavez worked to",
+                "choices": [
+                  "improve farmworkers' lives peacefully",
+                  "build roads",
+                  "invent computers",
+                  "lead an army"
+                ],
+                "answer": 0,
+                "explain": "Labour rights."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a responsibility that comes with one of your rights.",
+                "look_for": [
+                  "Names a right",
+                  "Matching responsibility",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Voting is both a right and a",
+                "choices": [
+                  "punishment",
+                  "responsibility",
+                  "tax",
+                  "law"
+                ],
+                "answer": 1,
+                "explain": "Civic duty."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-14-osce-pop-up-market-business",
+          "title": "The Pop-Up Market Business Plan",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide play money and a price sheet for supplies (cups $0.10, lemons $0.25 each, sugar $2/bag).",
+          "scenario_prompt": "Plan a lemonade stand for the city's weekend market. Decide your price, estimate costs and sales, and calculate expected profit. The city charges a $5 permit fee — include it.",
+          "materials": [
+            "Price sheet",
+            "Play money",
+            "Paper"
+          ],
+          "twist_question": "It rains on Saturday and you only sell half. Do you still make a profit? What would you change next time?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correct costs, revenue and profit including the permit."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Recalculates for the rain scenario and adapts."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains producer decisions and the role of the city fee."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

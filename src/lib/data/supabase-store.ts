@@ -124,7 +124,7 @@ export class SupabaseStore implements FamilyStore {
   async getLearning(childId: string): Promise<LearningState> {
     const since = new Date(Date.now() - 30 * 86_400_000).toISOString();
     const [pacing, progress, reviews, interests, diag, attempts, osce] = await Promise.all([
-      this.db.from("child_subject_pacing").select("mode, difficulty_target, accuracy_ema, mood_ema, signals_count, streak_high, streak_low, parent_override, subjects(slug)").eq("child_id", childId),
+      this.db.from("child_subject_pacing").select("mode, difficulty_target, accuracy_ema, mood_ema, signals_count, streak_high, streak_low, parent_override, entry_chapter_slug, subjects(slug)").eq("child_id", childId),
       this.db.from("student_progress").select("status, av_score, best_score, attempts, reinforcement_step, last_attempt_at, pearls(slug)").eq("child_id", childId),
       this.db
         .from("review_queue")
@@ -163,6 +163,7 @@ export class SupabaseStore implements FamilyStore {
         streak_low: row.streak_low,
         parent_override: (row.parent_override as PacingMode | null) ?? null,
       };
+      if (row.entry_chapter_slug) state.entry[slug] = row.entry_chapter_slug;
     }
     for (const row of progress.data ?? []) {
       const slug = one(row.pearls as unknown as { slug: string } | null)?.slug;
@@ -233,6 +234,15 @@ export class SupabaseStore implements FamilyStore {
     const { error } = await this.db
       .from("child_subject_pacing")
       .upsert({ child_id: childId, subject_id: subjectId, parent_override: mode }, { onConflict: "child_id,subject_id" });
+    if (error) throw error;
+    return this.getLearning(childId);
+  }
+
+  async setEntry(childId: string, subject: SubjectSlug, chapterSlug: string | null) {
+    const subjectId = await this.idOf("subjects", subject);
+    const { error } = await this.db
+      .from("child_subject_pacing")
+      .upsert({ child_id: childId, subject_id: subjectId, entry_chapter_slug: chapterSlug }, { onConflict: "child_id,subject_id" });
     if (error) throw error;
     return this.getLearning(childId);
   }

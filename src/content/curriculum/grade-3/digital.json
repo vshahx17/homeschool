@@ -1,0 +1,2021 @@
+{
+  "subject": "digital",
+  "grade_level": "3",
+  "title": "Digital Making & Technology",
+  "approach": "Year 2 of the path (advanced Grade 3–4 scope). From block coding to real programs with variables, lists and events; from simple circuits to sensors and the micro:bit; from first 3D shapes to measured, multi-part designs you print, test and improve. Digital citizenship and data literacy run through every unit. Aligned to CSTA 1B (grades 3–5), ISTE Student Standards, the Cambridge Primary Computing framework and the IB PYP design cycle.",
+  "chapters": [
+    {
+      "slug": "digital-7-variables-logic",
+      "title": "Programs with Memory",
+      "summary": "Variables Keep Score. If, Else & Comparisons. Loops That Count. Debugging Like a Detective.",
+      "big_idea": "Variables let programs remember. Conditions and loops let them decide and repeat. Together they make games that respond.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-09 Variables to store and modify data"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-10 Programs with sequences, events, loops and conditionals"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Programming"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5c Computational Thinker — break problems into parts"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-7-1-variables-keep-score",
+          "title": "Variables Keep Score",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "coding",
+            "variables",
+            "scratch"
+          ],
+          "interest_tags": [
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Every video game remembers your score, lives and level. Where does it keep them?",
+            "concept": "A **variable** is a labelled box that stores a value. In Scratch: `set score to 0`, `change score by 1`. Variables can store numbers or words, and the program can check them later.",
+            "narration": "Every video game remembers your score, lives and level. Where does it keep them? A variable is a labelled box that stores a value. In Scratch: set score to 0, change score by 1. Variables can store numbers or words, and the program can check them later.",
+            "parent_tip": "Pair-program. He drives the mouse; you ask 'what's in the score box right now?'",
+            "cpa": {
+              "concrete": "Use labelled cups with counters to 'store' score and lives.",
+              "pictorial": "Draw a variable box diagram as the game runs.",
+              "abstract": "Scratch: when flag clicked → set score to 0; when touching coin → change score by 1."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "score starts at 0. It changes by 1 five times, then by −2 once. Final score?",
+                "answer": 3,
+                "explain": "5 − 2."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why set score to 0 when the flag is clicked?",
+                "choices": [
+                  "So each game starts fresh",
+                  "to make it faster",
+                  "it's decoration",
+                  "to end the game"
+                ],
+                "answer": 0,
+                "explain": "Reset the variable."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A variable is like",
+                "choices": [
+                  "a labelled box holding a value",
+                  "a loop",
+                  "a sprite",
+                  "a sound"
+                ],
+                "answer": 0,
+                "explain": "Stored data."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "lives = 3. You touch 2 enemies (−1 each). Lives?",
+                "answer": 1,
+                "explain": "3 − 2."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-7-2-if-else-comparisons",
+          "title": "If, Else & Comparisons",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "coding",
+            "conditionals",
+            "boolean"
+          ],
+          "interest_tags": [
+            "games",
+            "robots"
+          ],
+          "prerequisites": [
+            "digital-7-1-variables-keep-score"
+          ],
+          "spark": {
+            "hook": "\"If the score is more than 10, you win! Else, keep playing.\" Programs make decisions just like you do.",
+            "concept": "**Conditionals** test something true or false: `if score > 10 then say 'You win!' else …`. Comparisons use `>`, `<`, `=`. Combine tests with **and** / **or**.",
+            "narration": "\"If the score is more than 10, you win! Else, keep playing.\" Programs make decisions just like you do. Conditionals test something true or false: if score > 10 then say 'You win!' else …. Comparisons use >, <, =. Combine tests with and / or.",
+            "parent_tip": "Play 'human if/else' — give rules like 'if I clap, jump; else sit'."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "if (temperature > 30) say 'Hot' else say 'Nice'. Temperature is 25. What's said?",
+                "choices": [
+                  "Hot",
+                  "Nice",
+                  "nothing",
+                  "both"
+                ],
+                "answer": 1,
+                "explain": "25 is not > 30."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is true when score = 10 and lives = 0?",
+                "choices": [
+                  "score > 10",
+                  "score = 10 and lives < 1",
+                  "lives > 0",
+                  "score < 5 or lives = 3"
+                ],
+                "answer": 1,
+                "explain": "Both parts are true."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write an if/else rule for a robot crossing the street.",
+                "look_for": [
+                  "Condition",
+                  "Action if true",
+                  "Action if false"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'or' is true when",
+                "choices": [
+                  "both parts are false",
+                  "at least one part is true",
+                  "both must be true",
+                  "never"
+                ],
+                "answer": 1,
+                "explain": "Either works."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-7-3-loops-that-count",
+          "title": "Loops That Count",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "coding",
+            "loops",
+            "patterns"
+          ],
+          "interest_tags": [
+            "art"
+          ],
+          "prerequisites": [
+            "digital-7-2-if-else-comparisons"
+          ],
+          "spark": {
+            "hook": "Drawing a square takes 8 blocks. Drawing a 100-sided shape would take 200 — unless you use a loop.",
+            "concept": "A **repeat** loop runs blocks a set number of times. To draw any regular polygon: `repeat N: move 50, turn 360/N`. **Nested loops** (loops inside loops) make patterns of patterns.",
+            "narration": "Drawing a square takes 8 blocks. Drawing a 100-sided shape would take 200 — unless you use a loop. A repeat loop runs blocks a set number of times. To draw any regular polygon: repeat N: move 50, turn 360/N. Nested loops (loops inside loops) make patterns of patterns.",
+            "parent_tip": "The 360 ÷ N discovery is pure math-coding magic. Let him find it.",
+            "cpa": {
+              "concrete": "Walk a square on the floor: forward 4 steps, turn right — 4 times.",
+              "pictorial": "Draw the shapes made by repeat 3, 5, 6.",
+              "abstract": "Turn angle = 360 ÷ number of sides."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "To draw a hexagon with repeat 6, turn by how many degrees?",
+                "answer": 60,
+                "explain": "360 ÷ 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "A loop 'repeat 4: repeat 3: move' moves how many times total?",
+                "answer": 12,
+                "explain": "Nested: 4 × 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why use a loop?",
+                "choices": [
+                  "To avoid repeating the same blocks",
+                  "to make bugs",
+                  "to slow down",
+                  "to add colour"
+                ],
+                "answer": 0,
+                "explain": "Shorter, clearer code."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Turn angle for a pentagon?",
+                "answer": 72,
+                "explain": "360 ÷ 5."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-7-4-debugging-like-detective",
+          "title": "Debugging Like a Detective",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "coding",
+            "debugging",
+            "testing"
+          ],
+          "interest_tags": [
+            "mystery"
+          ],
+          "prerequisites": [
+            "digital-7-3-loops-that-count"
+          ],
+          "spark": {
+            "hook": "Your game character walks through walls. Something in the code is wrong. Where do you even start?",
+            "concept": "**Debugging** strategy: reproduce the bug, read the code step by step, add `say` blocks to show variable values, change **one thing** at a time, and test again. Most bugs are in the order of blocks or a wrong comparison.",
+            "narration": "Your game character walks through walls. Something in the code is wrong. Where do you even start? Debugging strategy: reproduce the bug, read the code step by step, add say blocks to show variable values, change one thing at a time, and test again. Most bugs are in the order of blocks or a wrong comparison.",
+            "parent_tip": "Plant a bug in a working project and let him hunt for it."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "First step in debugging",
+                "choices": [
+                  "change everything",
+                  "make the bug happen reliably",
+                  "delete the project",
+                  "ask someone else"
+                ],
+                "answer": 1,
+                "explain": "Reproduce it."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Code: if score > 10 say 'win'. He scores exactly 10 and nothing happens. The fix:",
+                "choices": [
+                  "use score > 9 or score ≥ 10",
+                  "delete the if",
+                  "add a loop",
+                  "change the colour"
+                ],
+                "answer": 0,
+                "explain": "Off-by-one."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why changing one thing at a time matters.",
+                "look_for": [
+                  "Know which change fixed it",
+                  "Avoid new bugs",
+                  "Like a fair test"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Showing a variable's value on screen helps",
+                "choices": [
+                  "see what the program is really doing",
+                  "decorate",
+                  "speed up",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Visibility."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-7-osce-arcade-cabinet-build",
+          "title": "The Arcade Cabinet Build",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Open Scratch (or ScratchJr) with a blank project.",
+          "scenario_prompt": "Build a catch game — something falls, the player catches it, and a score variable goes up. Add a win condition at 10 and a lose condition. Demo it and explain your variables.",
+          "materials": [
+            "Computer or tablet with Scratch",
+            "Planning paper"
+          ],
+          "twist_question": "Players say it's too easy. Add a rule that speeds up the falling object every 5 points. Where in the code does that go?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Working score, win and lose logic with variables."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adds difficulty with a conditional tied to score."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains each variable and condition clearly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-8-data-literacy",
+      "title": "Data, Spreadsheets & Graphs",
+      "summary": "Rows, Columns & Cells. Formulas Do the Math. Charts That Tell the Truth.",
+      "big_idea": "Computers store and organise data in tables. Spreadsheets calculate automatically and turn data into charts that answer questions.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-DA-06 Organise and present data"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-DA-07 Use data to highlight cause and effect"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Managing data"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "3 Knowledge Constructor"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-8-1-rows-columns-cells",
+          "title": "Rows, Columns & Cells",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "data",
+            "spreadsheets",
+            "tables"
+          ],
+          "interest_tags": [
+            "sports",
+            "animals"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way?",
+            "concept": "A **spreadsheet** is a grid of **cells** named by column letter and row number (B3). Each **row** is a record (one player); each **column** is a field (name, goals, games). Sorting and filtering find answers fast.",
+            "narration": "A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way? A spreadsheet is a grid of cells named by column letter and row number (B3). Each row is a record (one player); each column is a field (name, goals, games). Sorting and filtering find answers fast.",
+            "parent_tip": "Make a spreadsheet of something he cares about — Pokémon stats, LEGO sets, books read."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Cell C4 is in",
+                "choices": [
+                  "row C, column 4",
+                  "column C, row 4",
+                  "the 4th sheet",
+                  "nowhere"
+                ],
+                "answer": 1,
+                "explain": "Letter = column, number = row."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In a table of pets, each row is",
+                "choices": [
+                  "one pet",
+                  "one fact type",
+                  "the title",
+                  "a chart"
+                ],
+                "answer": 0,
+                "explain": "A record."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Sorting by 'goals' largest first shows",
+                "choices": [
+                  "the top scorer at the top",
+                  "the alphabet",
+                  "nothing",
+                  "the oldest player"
+                ],
+                "answer": 0,
+                "explain": "Sort order."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A column holds",
+                "choices": [
+                  "one type of information for every record",
+                  "one person",
+                  "a chart",
+                  "a formula only"
+                ],
+                "answer": 0,
+                "explain": "A field."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-8-2-formulas-do-math",
+          "title": "Formulas Do the Math",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "data",
+            "formulas",
+            "spreadsheets"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "digital-8-1-rows-columns-cells"
+          ],
+          "spark": {
+            "hook": "Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules.",
+            "concept": "A **formula** starts with `=`: `=B2+C2`, `=SUM(B2:B10)`, `=AVERAGE(B2:B10)`. Formulas refer to **cells**, so when data changes, results update automatically.",
+            "narration": "Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules. A formula starts with =: =B2+C2, =SUM(B2:B10), =AVERAGE(B2:B10). Formulas refer to cells, so when data changes, results update automatically.",
+            "parent_tip": "Have him change a number and watch the total change. That's the 'aha'."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which adds cells A1 to A5?",
+                "choices": [
+                  "SUM A1 A5",
+                  "=SUM(A1:A5)",
+                  "A1+A5",
+                  "=A1-A5"
+                ],
+                "answer": 1,
+                "explain": "Range with SUM."
+              },
+              {
+                "kind": "number",
+                "prompt": "A1 = 4, A2 = 6, A3 = 8. =AVERAGE(A1:A3) gives?",
+                "answer": 6,
+                "explain": "(4 + 6 + 8) ÷ 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why use cell references instead of typing numbers?",
+                "choices": [
+                  "Results update when data changes",
+                  "it's prettier",
+                  "it's slower",
+                  "no reason"
+                ],
+                "answer": 0,
+                "explain": "Live calculations."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "=B1*3 when B1 = 7 gives?",
+                "answer": 21,
+                "explain": "7 × 3."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-8-3-charts-that-tell-truth",
+          "title": "Charts That Tell the Truth",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "data",
+            "charts",
+            "misleading_graphs"
+          ],
+          "interest_tags": [
+            "data"
+          ],
+          "prerequisites": [
+            "digital-8-2-formulas-do-math"
+          ],
+          "spark": {
+            "hook": "Two charts show the same data. One makes sales look like a rocket; the other looks flat. How?",
+            "concept": "Choose the right chart: **bar** to compare, **line** for change over time, **pie** for parts of a whole. Watch for tricks: a **y-axis not starting at zero** exaggerates differences.",
+            "narration": "Two charts show the same data. One makes sales look like a rocket; the other looks flat. How? Choose the right chart: bar to compare, line for change over time, pie for parts of a whole. Watch for tricks: a y-axis not starting at zero exaggerates differences.",
+            "parent_tip": "Find a misleading chart in an advert and discuss it together."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Best chart for daily temperature over a month",
+                "choices": [
+                  "pie",
+                  "line",
+                  "bar of names",
+                  "none"
+                ],
+                "answer": 1,
+                "explain": "Change over time."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A bar chart's y-axis starts at 90 instead of 0. Differences look",
+                "choices": [
+                  "bigger than they are",
+                  "smaller",
+                  "correct",
+                  "invisible"
+                ],
+                "answer": 0,
+                "explain": "Truncated axis."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why should charts be honest?",
+                "look_for": [
+                  "Readers make decisions",
+                  "Trust",
+                  "Fair comparisons"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A pie chart shows",
+                "choices": [
+                  "parts of a whole",
+                  "change over time",
+                  "a map",
+                  "a code"
+                ],
+                "answer": 0,
+                "explain": "Fractions of 100%."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-8-osce-family-data-detective",
+          "title": "The Family Data Detective",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Open a spreadsheet app. Collect a week of data — minutes of reading per family member per day.",
+          "scenario_prompt": "Build a spreadsheet of the reading data, use formulas to find each person's total and average, make a chart, and answer — who read most, and on which day did the family read least?",
+          "materials": [
+            "Spreadsheet app",
+            "One week of reading minutes"
+          ],
+          "twist_question": "Dad's Sunday entry was typed as 300 instead of 30. How does this change the chart, and how could you spot errors like it?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correct SUM/AVERAGE formulas and a suitable chart."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Detects the outlier and explains its effect."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Answers the questions with evidence from the data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-9-sensors-microbit",
+      "title": "Electronics & Sensors",
+      "summary": "Input, Process, Output. Meet the micro:bit. Sensors Make Decisions.",
+      "big_idea": "Computers sense the world through inputs (buttons, light, temperature, motion) and act through outputs (lights, sounds, motors).",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-CS-02 Hardware and software model"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-CS-03 Troubleshoot hardware and software"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-4 Energy conversion device"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Physical computing"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-9-1-input-process-output",
+          "title": "Input, Process, Output",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "hardware",
+            "input_output",
+            "systems"
+          ],
+          "interest_tags": [
+            "robots"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "When you press a doorbell, it rings. When a phone gets dark, its screen dims. What do these have in common?",
+            "concept": "Every computer system follows **input → process → output**. Inputs sense (button, microphone, light sensor). The processor follows the program. Outputs act (LED, speaker, motor, screen).",
+            "narration": "When you press a doorbell, it rings. When a phone gets dark, its screen dims. What do these have in common? Every computer system follows input → process → output. Inputs sense (button, microphone, light sensor). The processor follows the program. Outputs act (LED, speaker, motor, screen).",
+            "parent_tip": "Walk around the house finding inputs and outputs on appliances."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Input",
+                    "items": [
+                      "keyboard",
+                      "light sensor",
+                      "microphone"
+                    ]
+                  },
+                  {
+                    "label": "Output",
+                    "items": [
+                      "speaker",
+                      "LED",
+                      "motor"
+                    ]
+                  }
+                ],
+                "explain": "Sense vs. act."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A thermostat turns on heat when cold. The temperature sensor is the",
+                "choices": [
+                  "output",
+                  "input",
+                  "processor",
+                  "battery"
+                ],
+                "answer": 1,
+                "explain": "It senses."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a smart device's input, process and output.",
+                "look_for": [
+                  "Input named",
+                  "Process rule",
+                  "Output named"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A screen is an",
+                "choices": [
+                  "input",
+                  "output",
+                  "process",
+                  "sensor"
+                ],
+                "answer": 1,
+                "explain": "It shows information."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-9-2-meet-micro-bit",
+          "title": "Meet the micro:bit",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "microbit",
+            "physical_computing",
+            "coding"
+          ],
+          "interest_tags": [
+            "robots",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-9-1-input-process-output"
+          ],
+          "spark": {
+            "hook": "A computer smaller than a credit card with buttons, lights, a compass and a motion sensor. What would you make it do?",
+            "concept": "The **micro:bit** has 25 LEDs, two buttons, light, temperature and motion sensors. Program it in MakeCode blocks: `on button A pressed → show icon heart`. Download to the board and it runs on its own.",
+            "narration": "A computer smaller than a credit card with buttons, lights, a compass and a motion sensor. What would you make it do? The micro:bit has 25 LEDs, two buttons, light, temperature and motion sensors. Program it in MakeCode blocks: on button A pressed → show icon heart. Download to the board and it runs on its own.",
+            "parent_tip": "The simulator works free in a browser. A real board (~$20) makes it real.",
+            "cpa": {
+              "concrete": "Use the MakeCode simulator, then a real board.",
+              "pictorial": "Sketch the LED grid for a custom icon.",
+              "abstract": "Code: on shake → show random number 1–6 (a dice!)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'on shake' uses which sensor?",
+                "choices": [
+                  "light",
+                  "accelerometer (motion)",
+                  "button",
+                  "compass"
+                ],
+                "answer": 1,
+                "explain": "Motion sensing."
+              },
+              {
+                "kind": "number",
+                "prompt": "The micro:bit LED grid is 5 × 5. How many LEDs?",
+                "answer": 25,
+                "explain": "5 × 5."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a micro:bit gadget for your room.",
+                "look_for": [
+                  "Named input",
+                  "What it does",
+                  "Output"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To make an electronic dice, use",
+                "choices": [
+                  "on shake → show random number 1 to 6",
+                  "on button → show 7",
+                  "forever show heart",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Random on shake."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-9-3-sensors-make-decisions",
+          "title": "Sensors Make Decisions",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "sensors",
+            "conditionals",
+            "physical_computing"
+          ],
+          "interest_tags": [
+            "nature",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-9-2-meet-micro-bit"
+          ],
+          "spark": {
+            "hook": "A plant can't tell you it's thirsty. A sensor and a few lines of code can.",
+            "concept": "Programs read sensor **values** and decide: `if light level < 50 then show moon`. Choosing a **threshold** (the cut-off value) takes testing in real conditions.",
+            "narration": "A plant can't tell you it's thirsty. A sensor and a few lines of code can. Programs read sensor values and decide: if light level < 50 then show moon. Choosing a threshold (the cut-off value) takes testing in real conditions.",
+            "parent_tip": "Test thresholds in a dark closet and a sunny window and record values."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A night light should turn on when the light level is",
+                "choices": [
+                  "above 200",
+                  "below a chosen threshold",
+                  "exactly 100",
+                  "never"
+                ],
+                "answer": 1,
+                "explain": "Dark = low level."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To pick a good threshold you should",
+                "choices": [
+                  "guess",
+                  "measure the sensor in real conditions",
+                  "use 0",
+                  "use the biggest number"
+                ],
+                "answer": 1,
+                "explain": "Data-driven."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Design a plant-watering alert with a sensor.",
+                "look_for": [
+                  "Sensor named",
+                  "Threshold idea",
+                  "Output alert"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A threshold is",
+                "choices": [
+                  "the cut-off value for a decision",
+                  "a sensor",
+                  "an LED",
+                  "a battery"
+                ],
+                "answer": 0,
+                "explain": "Decision boundary."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-9-osce-smart-room-gadget",
+          "title": "The Smart Room Gadget",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Use a micro:bit (real or simulator).",
+          "scenario_prompt": "Build a gadget that uses at least one sensor and one button to help in your room — e.g., a night light, a 'do not disturb' sign, or a temperature alarm. Demo it and explain input, process and output.",
+          "materials": [
+            "micro:bit or MakeCode simulator",
+            "Battery pack (if real)"
+          ],
+          "twist_question": "It triggers at the wrong time (sunlight from a window). How do you find a better threshold?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Working gadget with sensor-based logic."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Re-tests and adjusts threshold with data."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains IPO and the decision rule."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-10-measured-cad",
+      "title": "Measured 3D Design",
+      "summary": "Measuring Like an Engineer. Grouping, Holes & Alignment. Design for a User.",
+      "big_idea": "Real-world objects need exact measurements. Designers measure, plan with tolerances, and combine shapes precisely in CAD.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "ISTE",
+          "ref": "4a Innovative Designer — design process"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Design"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.MD.B.4 Measure lengths (applied)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-10-1-measuring-like-engineer",
+          "title": "Measuring Like an Engineer",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "measurement",
+            "cad",
+            "precision"
+          ],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You design a cap for a marker. It prints beautifully — and doesn't fit. What went wrong?",
+            "concept": "Measure with a ruler or **calipers** in **millimeters**. Record every dimension on a sketch. Add **tolerance** (a little extra space, ~0.3–0.5 mm) so parts fit together after printing.",
+            "narration": "You design a cap for a marker. It prints beautifully — and doesn't fit. What went wrong? Measure with a ruler or calipers in millimeters. Record every dimension on a sketch. Add tolerance (a little extra space, ~0.3–0.5 mm) so parts fit together after printing.",
+            "parent_tip": "Cheap plastic calipers are worth it. Measuring becomes a game.",
+            "cpa": {
+              "concrete": "Measure a marker's diameter with a ruler, then calipers.",
+              "pictorial": "Sketch the cap with labelled mm dimensions.",
+              "abstract": "Inner diameter = marker diameter + 0.4 mm."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A pencil is 7.0 mm wide. With 0.5 mm tolerance, the hole should be how wide?",
+                "answer": 7.5,
+                "explain": "7.0 + 0.5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why add tolerance?",
+                "choices": [
+                  "to save plastic",
+                  "so parts fit despite small printing errors",
+                  "for colour",
+                  "it's required by law"
+                ],
+                "answer": 1,
+                "explain": "Printed parts vary slightly."
+              },
+              {
+                "kind": "number",
+                "prompt": "1 cm = how many mm?",
+                "answer": 10,
+                "explain": "Metric conversion."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Calipers measure",
+                "choices": [
+                  "weight",
+                  "small distances precisely",
+                  "temperature",
+                  "time"
+                ],
+                "answer": 1,
+                "explain": "Precise length."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-10-2-grouping-holes-alignment",
+          "title": "Grouping, Holes & Alignment",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "cad",
+            "tinkercad",
+            "boolean_operations"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "digital-10-1-measuring-like-engineer"
+          ],
+          "spark": {
+            "hook": "A cookie cutter is just a shape with a hole the same shape inside it. Can you make one in 3D?",
+            "concept": "In Tinkercad, **holes** subtract from solids when **grouped** (boolean operations). The **align** tool centres shapes exactly. **Workplanes** let you build on angled faces.",
+            "narration": "A cookie cutter is just a shape with a hole the same shape inside it. Can you make one in 3D? In Tinkercad, holes subtract from solids when grouped (boolean operations). The align tool centres shapes exactly. Workplanes let you build on angled faces.",
+            "parent_tip": "Make a cookie cutter of his initial and actually use it with play-dough."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Grouping a solid with a hole shape",
+                "choices": [
+                  "adds them",
+                  "cuts the hole out of the solid",
+                  "colours them",
+                  "deletes both"
+                ],
+                "answer": 1,
+                "explain": "Subtraction."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To centre a hole inside a box precisely, use",
+                "choices": [
+                  "eyeballing",
+                  "the align tool",
+                  "zoom",
+                  "colour"
+                ],
+                "answer": 1,
+                "explain": "Exact alignment."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe how you'd make a ring in Tinkercad.",
+                "look_for": [
+                  "Cylinder",
+                  "Smaller cylinder hole",
+                  "Align and group"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A workplane lets you",
+                "choices": [
+                  "build on any surface or angle",
+                  "print faster",
+                  "measure weight",
+                  "change colour"
+                ],
+                "answer": 0,
+                "explain": "Placement."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-10-3-design-user",
+          "title": "Design for a User",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "design_thinking",
+            "empathy",
+            "user_testing"
+          ],
+          "interest_tags": [
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-10-2-grouping-holes-alignment"
+          ],
+          "spark": {
+            "hook": "Grandma has trouble opening jars. A 3D-printed tool could help — but only if it fits her hands, not yours.",
+            "concept": "**User-centred design** starts by **interviewing** the user, defining their need, sketching several ideas, **prototyping**, and **testing with the user**. The user's feedback, not your opinion, decides success.",
+            "narration": "Grandma has trouble opening jars. A 3D-printed tool could help — but only if it fits her hands, not yours. User-centred design starts by interviewing the user, defining their need, sketching several ideas, prototyping, and testing with the user. The user's feedback, not your opinion, decides success.",
+            "parent_tip": "A real user (grandparent, sibling) makes this unforgettable. Prepare 3 interview questions."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the design steps",
+                "items": [
+                  "Interview the user",
+                  "Define the need",
+                  "Sketch ideas",
+                  "Prototype",
+                  "Test with the user"
+                ],
+                "explain": "User-centred cycle."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The best judge of a design for grandma is",
+                "choices": [
+                  "grandma using it",
+                  "the designer",
+                  "the printer",
+                  "a friend"
+                ],
+                "answer": 0,
+                "explain": "The user."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write three interview questions for a user who wants a better pencil holder.",
+                "look_for": [
+                  "Open questions",
+                  "About needs",
+                  "About problems"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Empathy in design means",
+                "choices": [
+                  "understanding the user's feelings and needs",
+                  "making it pretty",
+                  "making it fast",
+                  "copying"
+                ],
+                "answer": 0,
+                "explain": "User focus."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-10-osce-custom-fit-challenge",
+          "title": "The Custom Fit Challenge",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Choose an object in the house that needs a holder or cap (a toothbrush, a charger cable, a marker).",
+          "scenario_prompt": "Interview the user, measure the object, design a holder in Tinkercad with tolerances labelled, and explain how it fits.",
+          "materials": [
+            "Ruler or calipers",
+            "Tinkercad",
+            "Paper for sketches"
+          ],
+          "twist_question": "The user says the holder must also mount on a wall. Add a mounting feature without changing the fit.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Accurate measurements with tolerance applied."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adds a mounting feature using holes/workplanes."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains fit and user needs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-11-print-iterate",
+      "title": "Printing, Testing & Improving",
+      "summary": "Slicing Settings. Print Failures as Clues. Version 2 Is Better.",
+      "big_idea": "A 3D printer turns a design into an object layer by layer. Testing printed parts reveals problems that only appear in the real world.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "ISTE",
+          "ref": "4c Develop, test and refine prototypes"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-13 Iterative development with user feedback"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-3 Fair tests and failure points"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-11-1-slicing-settings",
+          "title": "Slicing Settings",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "3d_printing",
+            "slicing",
+            "settings"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "The same model can print in 20 minutes or 3 hours. The difference is the slicer settings.",
+            "concept": "A **slicer** turns a 3D model into printer instructions. **Layer height** (thin = smooth but slow), **infill** (inside fill %, more = stronger and heavier), and **supports** (for overhangs) change time, strength and look.",
+            "narration": "The same model can print in 20 minutes or 3 hours. The difference is the slicer settings. A slicer turns a 3D model into printer instructions. Layer height (thin = smooth but slow), infill (inside fill %, more = stronger and heavier), and supports (for overhangs) change time, strength and look.",
+            "parent_tip": "Print two test cubes with 10% and 50% infill and squeeze them. Data beats explanation."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Higher infill makes a part",
+                "choices": [
+                  "stronger and slower to print",
+                  "weaker",
+                  "invisible",
+                  "faster"
+                ],
+                "answer": 0,
+                "explain": "More material."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Thinner layers make a print",
+                "choices": [
+                  "rougher",
+                  "smoother but slower",
+                  "faster",
+                  "stronger only"
+                ],
+                "answer": 1,
+                "explain": "More layers."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A slicer",
+                "choices": [
+                  "turns a model into layer-by-layer instructions",
+                  "melts plastic",
+                  "designs models",
+                  "paints prints"
+                ],
+                "answer": 0,
+                "explain": "Toolpaths."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Supports are needed for",
+                "choices": [
+                  "overhangs",
+                  "flat bottoms",
+                  "small holes only",
+                  "colour"
+                ],
+                "answer": 0,
+                "explain": "Unsupported parts sag."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-11-2-print-failures-as-clues",
+          "title": "Print Failures as Clues",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "3d_printing",
+            "troubleshooting",
+            "iteration"
+          ],
+          "interest_tags": [
+            "mystery"
+          ],
+          "prerequisites": [
+            "digital-11-1-slicing-settings"
+          ],
+          "spark": {
+            "hook": "The print looks like spaghetti. Or it peeled off the bed. Or the top has holes. Each failure is a clue.",
+            "concept": "Common failures: **poor bed adhesion** (warping, detaching), **stringing** (fine hairs), **spaghetti** (part came loose), **under-extrusion** (gaps). Each has a cause and a fix: level the bed, clean it, adjust temperature, add a brim.",
+            "narration": "The print looks like spaghetti. Or it peeled off the bed. Or the top has holes. Each failure is a clue. Common failures: poor bed adhesion (warping, detaching), stringing (fine hairs), spaghetti (part came loose), under-extrusion (gaps). Each has a cause and a fix: level the bed, clean it, adjust temperature, add a brim.",
+            "parent_tip": "Keep a 'failure museum' shelf with labels. Failures become teaching tools."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A print peels off the bed mid-print. Try",
+                "choices": [
+                  "cleaning and levelling the bed, or adding a brim",
+                  "more infill",
+                  "thinner walls",
+                  "painting it"
+                ],
+                "answer": 0,
+                "explain": "Adhesion."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Thin hairs between parts are",
+                "choices": [
+                  "warping",
+                  "stringing",
+                  "supports",
+                  "infill"
+                ],
+                "answer": 1,
+                "explain": "Oozing filament."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a failure and how you'd test a fix.",
+                "look_for": [
+                  "Names the failure",
+                  "Possible cause",
+                  "One change, then reprint"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A brim helps",
+                "choices": [
+                  "the first layer stick to the bed",
+                  "the top look smooth",
+                  "speed",
+                  "colour"
+                ],
+                "answer": 0,
+                "explain": "Bigger footprint."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-11-3-version-2-is-better",
+          "title": "Version 2 Is Better",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "iteration",
+            "testing",
+            "design"
+          ],
+          "interest_tags": [
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-11-2-print-failures-as-clues"
+          ],
+          "spark": {
+            "hook": "Version 1 of every product is a draft. Version 2 is where the real design happens.",
+            "concept": "**Iterative design**: test V1 against criteria, record problems with **evidence** (measurements, photos), change the design, print V2, and compare. Keep a **design log** so you remember what changed and why.",
+            "narration": "Version 1 of every product is a draft. Version 2 is where the real design happens. Iterative design: test V1 against criteria, record problems with evidence (measurements, photos), change the design, print V2, and compare. Keep a design log so you remember what changed and why.",
+            "parent_tip": "The design log matters more than the print. Photo every version."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A design log records",
+                "choices": [
+                  "each version, test results and changes",
+                  "only the final photo",
+                  "the printer price",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Evidence of iteration."
+              },
+              {
+                "kind": "choice",
+                "prompt": "V1 of a phone stand tips over. Best change:",
+                "choices": [
+                  "widen the base",
+                  "make it taller",
+                  "change the colour",
+                  "print faster"
+                ],
+                "answer": 0,
+                "explain": "Fix the failure point."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What would you write in a design log after a failed test?",
+                "look_for": [
+                  "What failed",
+                  "Measurement or photo",
+                  "Planned change"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Iterative design means",
+                "choices": [
+                  "improving through repeated testing",
+                  "one perfect try",
+                  "copying",
+                  "guessing"
+                ],
+                "answer": 0,
+                "explain": "Loops."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-11-osce-toy-designer-pitch",
+          "title": "The Toy Designer Pitch",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a small budget (e.g., 30 g of filament, 2 hours of printing).",
+          "scenario_prompt": "Design a small toy or puzzle for a younger child, print (or simulate print time in the slicer), test it with your 'user', and pitch V1 and V2 with your design log.",
+          "materials": [
+            "Tinkercad",
+            "Slicer software",
+            "3D printer (optional)",
+            "Design log"
+          ],
+          "twist_question": "The parent says small parts are a choking hazard for under-3s. What design changes make it safe?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "V1 → V2 improvement supported by test evidence."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Applies a safety criterion (size, edges) in the redesign."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear pitch with slicer settings and trade-offs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-12-citizenship-ai",
+      "title": "Digital Citizenship & AI",
+      "summary": "Privacy & Passwords. Fact-Checking Online. How AI Learns.",
+      "big_idea": "Being online is like being in a city — there are kind people, tricksters and rules. Smart citizens protect privacy, check facts and understand how AI works.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "ISTE",
+          "ref": "2 Digital Citizen"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-NI-05 Protect personal information"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-IC-18 Computing's effects on society"
+        },
+        {
+          "framework": "Common Sense Media",
+          "ref": "Digital Citizenship Grade 3–4"
+        },
+        {
+          "framework": "AI4K12",
+          "ref": "Big Idea 3 Learning"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-12-1-privacy-passwords",
+          "title": "Privacy & Passwords",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "privacy",
+            "security",
+            "passwords"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Would you tell a stranger your address and when your family is on vacation? Online, people do it by accident every day.",
+            "concept": "**Personal information** (full name, address, school, birthday, photos with location) should stay private. Strong **passwords** are long passphrases (`purple-tiger-eats-37-tacos`) and never shared except with parents.",
+            "narration": "Would you tell a stranger your address and when your family is on vacation? Online, people do it by accident every day. Personal information (full name, address, school, birthday, photos with location) should stay private. Strong passwords are long passphrases (purple-tiger-eats-37-tacos) and never shared except with parents.",
+            "parent_tip": "Make a family rule list together and post it near the computer."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is the strongest password?",
+                "choices": [
+                  "1234",
+                  "password",
+                  "blue-river-jumps-82-moons",
+                  "his name"
+                ],
+                "answer": 2,
+                "explain": "Long and unusual."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort",
+                "buckets": [
+                  {
+                    "label": "Private",
+                    "items": [
+                      "home address",
+                      "school name",
+                      "password"
+                    ]
+                  },
+                  {
+                    "label": "OK to share",
+                    "items": [
+                      "favourite colour",
+                      "a drawing without your name"
+                    ]
+                  }
+                ],
+                "explain": "Protect identifying info."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A game asks for your home address to win a prize. You",
+                "choices": [
+                  "ask a parent first",
+                  "type it in",
+                  "share a friend's",
+                  "ignore all rules"
+                ],
+                "answer": 0,
+                "explain": "Check with an adult."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "You may share your password with",
+                "choices": [
+                  "your best friend",
+                  "a parent",
+                  "anyone nice",
+                  "a game"
+                ],
+                "answer": 1,
+                "explain": "Parents only."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-12-2-fact-checking-online",
+          "title": "Fact-Checking Online",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "media_literacy",
+            "fact_checking",
+            "sources"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "digital-12-1-privacy-passwords"
+          ],
+          "spark": {
+            "hook": "\"Scientists discover a dog that can speak French!\" The website looks real. How can you tell if it's true?",
+            "concept": "Check: **Who** made it? **When**? Do other **reliable sources** say the same (lateral reading)? Is it trying to make you feel strongly or **sell** something? Photos can be edited or AI-generated.",
+            "narration": "\"Scientists discover a dog that can speak French!\" The website looks real. How can you tell if it's true? Check: Who made it? When? Do other reliable sources say the same (lateral reading)? Is it trying to make you feel strongly or sell something? Photos can be edited or AI-generated.",
+            "parent_tip": "Play 'real or fake headline' with a mix of true weird news and invented ones."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Lateral reading means",
+                "choices": [
+                  "reading sideways",
+                  "checking what other sources say about a claim",
+                  "reading only the headline",
+                  "reading fast"
+                ],
+                "answer": 1,
+                "explain": "Open new tabs to verify."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A red flag for a fake story is",
+                "choices": [
+                  "it has sources",
+                  "it makes you angry or shocked and has no author",
+                  "it's from a museum",
+                  "it's old"
+                ],
+                "answer": 1,
+                "explain": "Emotional, anonymous."
+              },
+              {
+                "kind": "voice",
+                "prompt": "How would you check if a viral animal photo is real?",
+                "look_for": [
+                  "Search other sources",
+                  "Check the creator",
+                  "Look for editing or AI signs"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Reliable sources usually show",
+                "choices": [
+                  "an author, a date and evidence",
+                  "only pictures",
+                  "no names",
+                  "ads"
+                ],
+                "answer": 0,
+                "explain": "Transparency."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-12-3-how-ai-learns",
+          "title": "How AI Learns",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "ai",
+            "machine_learning",
+            "bias"
+          ],
+          "interest_tags": [
+            "robots"
+          ],
+          "prerequisites": [
+            "digital-12-2-fact-checking-online"
+          ],
+          "spark": {
+            "hook": "An AI can recognise cats in photos without anyone writing 'cat rules'. How did it learn?",
+            "concept": "**Machine learning** finds patterns in lots of **examples** (training data). If the examples are limited or **biased**, the AI makes mistakes. AI predicts; it doesn't 'know' things like people do, so we should check its answers.",
+            "narration": "An AI can recognise cats in photos without anyone writing 'cat rules'. How did it learn? Machine learning finds patterns in lots of examples (training data). If the examples are limited or biased, the AI makes mistakes. AI predicts; it doesn't 'know' things like people do, so we should check its answers.",
+            "parent_tip": "Try Teachable Machine (free, in the browser) to train a model on hand gestures.",
+            "cpa": {
+              "concrete": "Sort 20 picture cards into 'cat' and 'not cat' and write the rule you used.",
+              "pictorial": "Draw training data → model → prediction.",
+              "abstract": "Biased data → biased predictions."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An AI trained only on photos of orange cats might",
+                "choices": [
+                  "fail to recognise black cats",
+                  "recognise every cat",
+                  "become a cat",
+                  "refuse to work"
+                ],
+                "answer": 0,
+                "explain": "Limited training data."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Training data is",
+                "choices": [
+                  "the examples an AI learns from",
+                  "the computer's battery",
+                  "the screen",
+                  "a password"
+                ],
+                "answer": 0,
+                "explain": "Examples."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why should you double-check an AI's answer?",
+                "look_for": [
+                  "It can be wrong",
+                  "It predicts from patterns",
+                  "Data may be biased"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Bias in AI often comes from",
+                "choices": [
+                  "unbalanced training data",
+                  "the keyboard",
+                  "colours",
+                  "electricity"
+                ],
+                "answer": 0,
+                "explain": "Data shapes predictions."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-12-osce-ai-ethics-panel",
+          "title": "The AI Ethics Panel",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a scenario card — 'A school wants an AI camera to check who is paying attention in class.'",
+          "scenario_prompt": "You're on the ethics panel. Explain how the AI might be trained, two ways it could be wrong or unfair, and your recommendation.",
+          "materials": [
+            "Scenario card",
+            "Paper for notes"
+          ],
+          "twist_question": "The company says the AI is '99% accurate'. In a school of 500, how many students could it wrongly flag each day, and does that change your view?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains training data and two specific failure risks."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Calculates 5 wrongly flagged students and weighs the impact."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Gives a reasoned, respectful recommendation."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

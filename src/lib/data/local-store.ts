@@ -162,6 +162,10 @@ export class LocalStore implements FamilyStore {
     return writeLearning(childId, engine.setOverride(readLearning(childId), subject, mode));
   }
 
+  async setEntry(childId: string, subject: SubjectSlug, chapterSlug: string | null) {
+    return writeLearning(childId, engine.setEntry(readLearning(childId), subject, chapterSlug));
+  }
+
   async completeDiagnostic(childId: string, input: DiagnosticSubmission) {
     return writeLearning(childId, engine.applyPlacement(readLearning(childId), input.placement));
   }

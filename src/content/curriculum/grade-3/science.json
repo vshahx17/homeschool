@@ -1,0 +1,2187 @@
+{
+  "subject": "science",
+  "grade_level": "3",
+  "title": "Applied Science & Engineering",
+  "approach": "Year 2 of the path (advanced Grade 3–4 scope). Phenomenon first: every chapter opens with something puzzling to observe, then builds the model that explains it. Fair tests, claims from evidence, and an engineering design challenge in every unit (NGSS 3–4 and Cambridge Stage 4 aligned, in the spirit of William & Mary units).",
+  "chapters": [
+    {
+      "slug": "science-7-forces-magnets",
+      "title": "Forces, Magnets & Motion",
+      "summary": "Push, Pull & Net Force. Magnets & Fields. Patterns of Motion. Design a Magnetic Latch.",
+      "big_idea": "Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-1 Balanced and unbalanced forces"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-2 Patterns of motion"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-3 Magnetic and electric interactions"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-4 Design with magnets"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-7-1-push-pull-net-force",
+          "title": "Push, Pull & Net Force",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "forces",
+            "balanced_forces",
+            "motion"
+          ],
+          "interest_tags": [
+            "sports"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In tug-of-war, both teams pull as hard as they can and the rope doesn't move. Are no forces acting?",
+            "concept": "Forces have a **size** and a **direction**. When forces are **balanced**, motion doesn't change. When they're **unbalanced**, the object speeds up, slows down or turns, in the direction of the stronger force.",
+            "narration": "In tug-of-war, both teams pull as hard as they can and the rope doesn't move. Are no forces acting? Forces have a size and a direction. When forces are balanced, motion doesn't change. When they're unbalanced, the object speeds up, slows down or turns, in the direction of the stronger force.",
+            "parent_tip": "Arrows are the language of forces. Have him draw them for every situation.",
+            "cpa": {
+              "concrete": "Play gentle tug-of-war with a towel.",
+              "pictorial": "Draw force arrows: longer arrow = stronger force.",
+              "abstract": "Net force = difference between opposite forces."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A book rests on a table. The forces are",
+                "choices": [
+                  "balanced",
+                  "unbalanced",
+                  "zero",
+                  "only gravity"
+                ],
+                "answer": 0,
+                "explain": "Gravity down, table pushes up."
+              },
+              {
+                "kind": "number",
+                "prompt": "Team A pulls with 50 units left, Team B with 30 right. What's the net force (units, toward A)?",
+                "answer": 20,
+                "explain": "50 − 30."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A soccer ball curves because",
+                "choices": [
+                  "a force changes its direction",
+                  "it's out of energy",
+                  "balanced forces",
+                  "it's round"
+                ],
+                "answer": 0,
+                "explain": "Unbalanced forces change motion."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Balanced forces cause",
+                "choices": [
+                  "speeding up",
+                  "no change in motion",
+                  "turning",
+                  "stopping always"
+                ],
+                "answer": 1,
+                "explain": "Motion stays the same."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-7-2-magnets-fields",
+          "title": "Magnets & Fields",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "magnets",
+            "fields",
+            "poles"
+          ],
+          "interest_tags": [
+            "space",
+            "building"
+          ],
+          "prerequisites": [
+            "science-7-1-push-pull-net-force"
+          ],
+          "spark": {
+            "hook": "A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through?",
+            "concept": "Magnets have **north and south poles**. Like poles repel, opposite poles attract. The invisible **magnetic field** acts at a distance and gets weaker farther away. Iron, nickel and cobalt are magnetic; most metals aren't.",
+            "narration": "A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through? Magnets have north and south poles. Like poles repel, opposite poles attract. The invisible magnetic field acts at a distance and gets weaker farther away. Iron, nickel and cobalt are magnetic; most metals aren't.",
+            "parent_tip": "Let him predict before each test. Surprises (aluminium foil isn't magnetic!) make it stick.",
+            "cpa": {
+              "concrete": "Test household objects with a magnet and sort them.",
+              "pictorial": "Sprinkle iron filings over paper above a magnet and sketch the pattern.",
+              "abstract": "Like poles repel; opposite poles attract."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Two north poles brought together will",
+                "choices": [
+                  "attract",
+                  "repel",
+                  "do nothing",
+                  "stick"
+                ],
+                "answer": 1,
+                "explain": "Like poles repel."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort: attracted to a magnet?",
+                "buckets": [
+                  {
+                    "label": "Yes",
+                    "items": [
+                      "iron nail",
+                      "steel paperclip"
+                    ]
+                  },
+                  {
+                    "label": "No",
+                    "items": [
+                      "aluminium can",
+                      "copper coin",
+                      "plastic spoon"
+                    ]
+                  }
+                ],
+                "explain": "Iron and steel are magnetic."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A magnet pulls a clip from 1 cm but not 10 cm because",
+                "choices": [
+                  "the field weakens with distance",
+                  "the clip got heavier",
+                  "magnets run out",
+                  "air blocks it"
+                ],
+                "answer": 0,
+                "explain": "Field strength drops with distance."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "All metals are magnetic.",
+                "choices": [
+                  "True",
+                  "False"
+                ],
+                "answer": 1,
+                "explain": "Only some, like iron."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-7-3-patterns-motion",
+          "title": "Patterns of Motion",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "motion",
+            "patterns",
+            "prediction"
+          ],
+          "interest_tags": [
+            "sports",
+            "amusement_parks"
+          ],
+          "prerequisites": [
+            "science-7-2-magnets-fields"
+          ],
+          "spark": {
+            "hook": "A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds?",
+            "concept": "Some motion repeats in **patterns**: pendulums, swings, a bouncing ball. Measuring the pattern lets you **predict** future motion. A pendulum's swing time depends on its length, not its weight!",
+            "narration": "A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds? Some motion repeats in patterns: pendulums, swings, a bouncing ball. Measuring the pattern lets you predict future motion. A pendulum's swing time depends on its length, not its weight!",
+            "parent_tip": "The weight-doesn't-matter result surprises adults too. Let him discover it with a fair test.",
+            "cpa": {
+              "concrete": "Make a pendulum from string and a washer; time 10 swings.",
+              "pictorial": "Graph swing time against string length.",
+              "abstract": "Longer string → slower swings."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To make a pendulum swing slower, you should",
+                "choices": [
+                  "add weight",
+                  "make the string longer",
+                  "push harder",
+                  "shorten the string"
+                ],
+                "answer": 1,
+                "explain": "Length controls the period."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To test whether weight matters, keep the same",
+                "choices": [
+                  "weight",
+                  "string length and starting height",
+                  "number of trials only",
+                  "nothing"
+                ],
+                "answer": 1,
+                "explain": "Change one variable at a time."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a motion pattern you see every day and how you could predict it.",
+                "look_for": [
+                  "A repeating motion",
+                  "How to measure it",
+                  "A prediction"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A bouncing ball's bounces get",
+                "choices": [
+                  "higher",
+                  "lower each time",
+                  "the same",
+                  "random"
+                ],
+                "answer": 1,
+                "explain": "Energy is lost each bounce."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-7-4-design-magnetic-latch",
+          "title": "Design a Magnetic Latch",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering",
+            "magnets",
+            "design"
+          ],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
+          "prerequisites": [
+            "science-7-3-patterns-motion"
+          ],
+          "spark": {
+            "hook": "Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door?",
+            "concept": "Engineers **define the problem** (criteria and constraints), **brainstorm**, build a prototype, **test** and **improve**. A good latch holds firmly but opens with an easy push.",
+            "narration": "Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door? Engineers define the problem (criteria and constraints), brainstorm, build a prototype, test and improve. A good latch holds firmly but opens with an easy push.",
+            "parent_tip": "A shoebox 'door' is plenty. Value the test data over the looks."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 'constraint' is",
+                "choices": [
+                  "a limit, like size or cost",
+                  "the best idea",
+                  "the test result",
+                  "a magnet"
+                ],
+                "answer": 0,
+                "explain": "Constraints limit designs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To test latch strength fairly, you should",
+                "choices": [
+                  "pull with the same spring scale each time",
+                  "use different doors",
+                  "guess",
+                  "test once"
+                ],
+                "answer": 0,
+                "explain": "Same measurement every trial."
+              },
+              {
+                "kind": "voice",
+                "prompt": "How would you improve a latch that's too hard to open?",
+                "look_for": [
+                  "Weaker magnet or farther apart",
+                  "Tests again",
+                  "Uses data"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the design steps",
+                "items": [
+                  "Define the problem",
+                  "Brainstorm",
+                  "Build a prototype",
+                  "Test",
+                  "Improve"
+                ],
+                "explain": "The design cycle."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-7-osce-magnetic-sorting-machine",
+          "title": "The Magnetic Sorting Machine",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Mix 20 small items (paperclips, foil balls, buttons, steel washers, coins) in a bowl.",
+          "scenario_prompt": "A recycling center needs a machine that separates steel from everything else. Design and demonstrate a sorting method using a magnet, and explain why it works.",
+          "materials": [
+            "Bowl of mixed small items",
+            "Bar magnet",
+            "Two containers",
+            "Paper ramp (optional)"
+          ],
+          "twist_question": "An aluminium can and a steel can look the same. A worker says the magnet is broken because it only picks up one. Explain.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Separates steel items reliably with the magnet."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains aluminium isn't magnetic though it is a metal."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses 'attract', 'field' and evidence from testing."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-8-life-cycles",
+      "title": "Life Cycles & Inheritance",
+      "summary": "Life Cycles Compared. Traits from Parents. Nature and Nurture.",
+      "big_idea": "Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "3-LS1-1 Life cycles"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-LS3-1 Inherited traits"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-LS3-2 Environment affects traits"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-8-1-life-cycles-compared",
+          "title": "Life Cycles Compared",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "life_cycles",
+            "metamorphosis",
+            "biology"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A caterpillar becomes a butterfly. A tadpole becomes a frog. A puppy just... gets bigger. Why so different?",
+            "concept": "All organisms are **born, grow, reproduce and die**. Some go through **metamorphosis** (complete: egg → larva → pupa → adult; incomplete: egg → nymph → adult). Mammals grow without changing form.",
+            "narration": "A caterpillar becomes a butterfly. A tadpole becomes a frog. A puppy just... gets bigger. Why so different? All organisms are born, grow, reproduce and die. Some go through metamorphosis (complete: egg → larva → pupa → adult; incomplete: egg → nymph → adult). Mammals grow without changing form.",
+            "parent_tip": "A butterfly kit in spring is unforgettable. Keep a daily observation journal.",
+            "cpa": {
+              "concrete": "Raise butterflies from a kit or observe tadpoles.",
+              "pictorial": "Draw three life-cycle wheels side by side.",
+              "abstract": "Compare stages in a table."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order a butterfly's life cycle",
+                "items": [
+                  "Egg",
+                  "Larva (caterpillar)",
+                  "Pupa (chrysalis)",
+                  "Adult"
+                ],
+                "explain": "Complete metamorphosis."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which goes through incomplete metamorphosis?",
+                "choices": [
+                  "butterfly",
+                  "grasshopper",
+                  "dog",
+                  "frog"
+                ],
+                "answer": 1,
+                "explain": "Egg → nymph → adult."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What do ALL life cycles include?",
+                "choices": [
+                  "metamorphosis",
+                  "birth, growth, reproduction and death",
+                  "eggs",
+                  "wings"
+                ],
+                "answer": 1,
+                "explain": "The universal stages."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A tadpole is a stage in the life cycle of a",
+                "choices": [
+                  "fish",
+                  "frog",
+                  "snake",
+                  "bird"
+                ],
+                "answer": 1,
+                "explain": "Frogs metamorphose."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-8-2-traits-from-parents",
+          "title": "Traits from Parents",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "inheritance",
+            "traits",
+            "genetics"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [
+            "science-8-1-life-cycles-compared"
+          ],
+          "spark": {
+            "hook": "Why does a kitten look like its mother but not exactly like her? And why do siblings look different?",
+            "concept": "**Inherited traits** come from parents (eye colour, fur pattern, leaf shape). Offspring get a **mix** from both parents, so siblings vary. **Learned behaviours** (riding a bike) are not inherited.",
+            "narration": "Why does a kitten look like its mother but not exactly like her? And why do siblings look different? Inherited traits come from parents (eye colour, fur pattern, leaf shape). Offspring get a mix from both parents, so siblings vary. Learned behaviours (riding a bike) are not inherited.",
+            "parent_tip": "Look at family photos together. Which traits come from which side?"
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort traits",
+                "buckets": [
+                  {
+                    "label": "Inherited",
+                    "items": [
+                      "eye colour",
+                      "curly hair",
+                      "flower colour"
+                    ]
+                  },
+                  {
+                    "label": "Learned",
+                    "items": [
+                      "speaking French",
+                      "riding a bike",
+                      "a dog fetching"
+                    ]
+                  }
+                ],
+                "explain": "Learned behaviours come from practice."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Siblings look different because",
+                "choices": [
+                  "each gets a different mix from parents",
+                  "they eat differently",
+                  "they're different ages",
+                  "luck only"
+                ],
+                "answer": 0,
+                "explain": "Inheritance mixes traits."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name a trait you inherited and one you learned.",
+                "look_for": [
+                  "One inherited trait",
+                  "One learned skill",
+                  "Explains the difference"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A parrot saying words is",
+                "choices": [
+                  "inherited",
+                  "learned",
+                  "both",
+                  "neither"
+                ],
+                "answer": 1,
+                "explain": "It's taught."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-8-3-nature-nurture",
+          "title": "Nature and Nurture",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "environment",
+            "traits",
+            "variation"
+          ],
+          "interest_tags": [
+            "plants",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-8-2-traits-from-parents"
+          ],
+          "spark": {
+            "hook": "Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different!",
+            "concept": "Traits can be **influenced by the environment**: plants in shade grow taller and paler; flamingos are pink from their food; hydrangea flower colour depends on soil. Genes set the range; the environment acts within it.",
+            "narration": "Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different! Traits can be influenced by the environment: plants in shade grow taller and paler; flamingos are pink from their food; hydrangea flower colour depends on soil. Genes set the range; the environment acts within it.",
+            "parent_tip": "The bean experiment takes 3 weeks. Start it now and check in during later Pearls.",
+            "cpa": {
+              "concrete": "Grow bean plants in sun and shade and measure weekly.",
+              "pictorial": "Graph the heights over 3 weeks.",
+              "abstract": "Same genes, different environment → different traits."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Flamingos are pink because of",
+                "choices": [
+                  "their genes only",
+                  "the shrimp and algae they eat",
+                  "the sun",
+                  "painting"
+                ],
+                "answer": 1,
+                "explain": "Diet affects colour."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In the bean test, what must stay the same?",
+                "choices": [
+                  "the light",
+                  "the seeds, water and soil",
+                  "the height",
+                  "the date"
+                ],
+                "answer": 1,
+                "explain": "Only the light changes."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why might two twins have different heights?",
+                "look_for": [
+                  "Same genes",
+                  "Different food, sleep or health",
+                  "Environment matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A trait affected by the environment:",
+                "choices": [
+                  "eye colour",
+                  "a plant's height in shade",
+                  "blood type",
+                  "number of legs"
+                ],
+                "answer": 1,
+                "explain": "Environment shapes growth."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-8-osce-seed-bank-detective",
+          "title": "The Seed Bank Detective",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Show photos (or real plants) of two bean plants — one tall and pale, one short and green.",
+          "scenario_prompt": "A gardener says these two plants must be different species because they look so different. Investigate: what could cause the difference, and how would you test it?",
+          "materials": [
+            "Two plant photos or real plants",
+            "Paper for a test plan"
+          ],
+          "twist_question": "The gardener plants seeds from the tall plant in the sun. They grow short and green. What does that tell you?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Identifies light as an environmental cause."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses the twist to show the trait wasn't inherited."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Designs a fair test with one variable."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-9-adaptations",
+      "title": "Ecosystems, Adaptations & Fossils",
+      "summary": "Adaptations for Survival. Living in Groups. Fossils Tell Stories. When Environments Change.",
+      "big_idea": "Organisms survive where their traits fit the environment. When environments change, some survive, some move, and some go extinct — fossils tell the story.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "3-LS4-1 Fossils and past environments"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-LS4-3 Survival in habitats"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-LS4-4 Environmental change"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-LS2-1 Animals in groups"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-9-1-adaptations-survival",
+          "title": "Adaptations for Survival",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "adaptations",
+            "habitats",
+            "survival"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A polar bear in the desert, a camel in the Arctic. Both would struggle. Why?",
+            "concept": "An **adaptation** is a trait that helps an organism survive in its habitat: thick fur (cold), wide feet (sand), camouflage (hiding), sharp beaks (cracking seeds). Variation means some individuals survive better than others.",
+            "narration": "A polar bear in the desert, a camel in the Arctic. Both would struggle. Why? An adaptation is a trait that helps an organism survive in its habitat: thick fur (cold), wide feet (sand), camouflage (hiding), sharp beaks (cracking seeds). Variation means some individuals survive better than others.",
+            "parent_tip": "Visit a zoo or aquarium and play 'name the adaptation' for each animal."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A cactus's spines help it",
+                "choices": [
+                  "keep animals away and lose less water",
+                  "grow faster",
+                  "attract bees",
+                  "swim"
+                ],
+                "answer": 0,
+                "explain": "Protection and water saving."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A white rabbit in snow survives better because of",
+                "choices": [
+                  "speed",
+                  "camouflage",
+                  "size",
+                  "diet"
+                ],
+                "answer": 1,
+                "explain": "Hides from predators."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent an animal for a swamp and explain two adaptations.",
+                "look_for": [
+                  "Two adaptations",
+                  "Linked to swamp conditions",
+                  "Explains survival"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Webbed feet are an adaptation for",
+                "choices": [
+                  "climbing",
+                  "swimming",
+                  "digging",
+                  "flying"
+                ],
+                "answer": 1,
+                "explain": "Paddles in water."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-9-2-living-groups",
+          "title": "Living in Groups",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "behaviour",
+            "groups",
+            "cooperation"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [
+            "science-9-1-adaptations-survival"
+          ],
+          "spark": {
+            "hook": "Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo?",
+            "concept": "Many animals form **groups** to survive: protection (herds), finding food (packs), raising young (elephants), sharing work (ants and bees). Groups have costs too — competition for food and spreading disease.",
+            "narration": "Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo? Many animals form groups to survive: protection (herds), finding food (packs), raising young (elephants), sharing work (ants and bees). Groups have costs too — competition for food and spreading disease.",
+            "parent_tip": "Ask 'what would happen if this animal lived alone?' for each example."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Fish swim in schools mainly to",
+                "choices": [
+                  "confuse predators",
+                  "get warm",
+                  "find light",
+                  "sleep"
+                ],
+                "answer": 0,
+                "explain": "Safety in numbers."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A cost of living in a group is",
+                "choices": [
+                  "protection",
+                  "competition for food",
+                  "shared work",
+                  "warmth"
+                ],
+                "answer": 1,
+                "explain": "Groups compete too."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why do honeybees divide jobs?",
+                "look_for": [
+                  "Different jobs",
+                  "Colony survives better",
+                  "Efficiency"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Meerkats post a guard to",
+                "choices": [
+                  "eat",
+                  "warn of predators",
+                  "sleep",
+                  "play"
+                ],
+                "answer": 1,
+                "explain": "Lookouts protect the group."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-9-3-fossils-tell-stories",
+          "title": "Fossils Tell Stories",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "fossils",
+            "past_environments",
+            "extinction"
+          ],
+          "interest_tags": [
+            "dinosaurs",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-9-2-living-groups"
+          ],
+          "spark": {
+            "hook": "Scientists found sea shell fossils on top of a mountain. How did shells get up there?",
+            "concept": "**Fossils** are traces of ancient life preserved in rock. They show what lived long ago and what the **environment was like**: shells on a mountain mean it was once under the sea. Rock layers act like a timeline — deeper is older.",
+            "narration": "Scientists found sea shell fossils on top of a mountain. How did shells get up there? Fossils are traces of ancient life preserved in rock. They show what lived long ago and what the environment was like: shells on a mountain mean it was once under the sea. Rock layers act like a timeline — deeper is older.",
+            "parent_tip": "A clay fossil and a stack of coloured play-dough layers make deep time tangible.",
+            "cpa": {
+              "concrete": "Press a shell into clay to make a mold fossil.",
+              "pictorial": "Draw rock layers with fossils, oldest at the bottom.",
+              "abstract": "Fossil + layer = what lived where, and when."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Fish fossils in a desert show the area",
+                "choices": [
+                  "was always a desert",
+                  "was once underwater",
+                  "had no animals",
+                  "is new"
+                ],
+                "answer": 1,
+                "explain": "Fossils reveal past environments."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In undisturbed rock layers, the oldest are",
+                "choices": [
+                  "on top",
+                  "at the bottom",
+                  "in the middle",
+                  "random"
+                ],
+                "answer": 1,
+                "explain": "Layers stack over time."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A fern fossil in Antarctica suggests",
+                "choices": [
+                  "Antarctica was once warmer",
+                  "ferns live on ice",
+                  "it's a mistake",
+                  "penguins planted it"
+                ],
+                "answer": 0,
+                "explain": "Climate changed."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Fossils are usually found in",
+                "choices": [
+                  "lava",
+                  "sedimentary rock",
+                  "air",
+                  "metal"
+                ],
+                "answer": 1,
+                "explain": "Sediment buries remains."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-9-4-when-environments-change",
+          "title": "When Environments Change",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "environmental_change",
+            "extinction",
+            "migration"
+          ],
+          "interest_tags": [
+            "nature"
+          ],
+          "prerequisites": [
+            "science-9-3-fossils-tell-stories"
+          ],
+          "spark": {
+            "hook": "When a pond dries up, the frogs can't stay. What are their choices?",
+            "concept": "When an environment changes (drought, flooding, new species, human building), organisms may **adapt**, **move**, or **die out**. Extinction happens when no individuals survive. People can help with habitat protection.",
+            "narration": "When a pond dries up, the frogs can't stay. What are their choices? When an environment changes (drought, flooding, new species, human building), organisms may adapt, move, or die out. Extinction happens when no individuals survive. People can help with habitat protection.",
+            "parent_tip": "Connect to local news (Bay wetlands restoration)."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A new road splits a forest. A likely effect is",
+                "choices": [
+                  "animals struggle to find mates and food",
+                  "animals all get faster",
+                  "nothing",
+                  "more trees"
+                ],
+                "answer": 0,
+                "explain": "Habitat fragmentation."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which helps a species survive change?",
+                "choices": [
+                  "Variation in the population",
+                  "Everyone identical",
+                  "Fewer babies",
+                  "Staying put always"
+                ],
+                "answer": 0,
+                "explain": "Variation gives options."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Suggest one way to help animals after a wetland is built over.",
+                "look_for": [
+                  "Protect or restore habitat",
+                  "Wildlife corridors",
+                  "Explains why"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Extinction means",
+                "choices": [
+                  "no members of a species remain",
+                  "animals moved",
+                  "animals sleep",
+                  "animals grew"
+                ],
+                "answer": 0,
+                "explain": "Gone forever."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-9-osce-museum-fossil-puzzle",
+          "title": "The Museum Fossil Puzzle",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Draw three rock layers. Bottom has fish fossils, middle has fern fossils, top has mammal footprints.",
+          "scenario_prompt": "You're the museum paleontologist. Tell the visitors the story of how this place changed over time, from the bottom layer up.",
+          "materials": [
+            "Rock-layer drawing",
+            "Fossil pictures"
+          ],
+          "twist_question": "A visitor says the mammals must have eaten the fish. Use the layers to explain why that's unlikely.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Sea → swampy forest → land story in the right order."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains layers as time: fish lived much earlier."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear, evidence-based storytelling."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-10-weather-climate",
+      "title": "Weather & Climate",
+      "summary": "Weather vs. Climate. Reading Weather Data. Preparing for Weather Hazards.",
+      "big_idea": "Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "3-ESS2-1 Weather data"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-ESS2-2 Climate around the world"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-ESS3-1 Reduce weather hazards"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-10-1-weather-climate",
+          "title": "Weather vs. Climate",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "weather",
+            "climate",
+            "data"
+          ],
+          "interest_tags": [
+            "travel"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "\"It's snowing in Alaska today\" and \"Alaska is cold\" — one is weather and one is climate. Which is which?",
+            "concept": "**Weather** is the conditions now (temperature, rain, wind). **Climate** is the average pattern over many years. You pack for the climate; you dress for the weather.",
+            "narration": "\"It's snowing in Alaska today\" and \"Alaska is cold\" — one is weather and one is climate. Which is which? Weather is the conditions now (temperature, rain, wind). Climate is the average pattern over many years. You pack for the climate; you dress for the weather.",
+            "parent_tip": "Compare Foster City's climate with a place relatives live."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'It's 72°F and sunny right now' describes",
+                "choices": [
+                  "weather",
+                  "climate",
+                  "both",
+                  "neither"
+                ],
+                "answer": 0,
+                "explain": "Right now = weather."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'The Sahara gets little rain each year' describes",
+                "choices": [
+                  "weather",
+                  "climate",
+                  "both",
+                  "neither"
+                ],
+                "answer": 1,
+                "explain": "Long-term pattern."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe your home's climate in one sentence.",
+                "look_for": [
+                  "Long-term pattern",
+                  "Temperature or rain",
+                  "Not just today"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Climate is measured over",
+                "choices": [
+                  "one day",
+                  "one week",
+                  "many years",
+                  "one hour"
+                ],
+                "answer": 2,
+                "explain": "Long-term."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-10-2-reading-weather-data",
+          "title": "Reading Weather Data",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "weather",
+            "data",
+            "graphs"
+          ],
+          "interest_tags": [
+            "data"
+          ],
+          "prerequisites": [
+            "science-10-1-weather-climate"
+          ],
+          "spark": {
+            "hook": "A weather station records temperature every day. Can its graph tell you the best month for a beach trip?",
+            "concept": "Scientists record **data** in tables and graphs: line graphs for temperature over time, bar graphs for rainfall per month. Patterns help predict: July is usually warmest, February wettest (in the Bay Area).",
+            "narration": "A weather station records temperature every day. Can its graph tell you the best month for a beach trip? Scientists record data in tables and graphs: line graphs for temperature over time, bar graphs for rainfall per month. Patterns help predict: July is usually warmest, February wettest (in the Bay Area).",
+            "parent_tip": "A cheap outdoor thermometer and a fridge-door chart make this a running project.",
+            "cpa": {
+              "concrete": "Record the temperature at the same time daily for 2 weeks.",
+              "pictorial": "Plot a line graph of your data.",
+              "abstract": "Describe the trend: rising, falling, steady."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Best graph for temperature over a month",
+                "choices": [
+                  "pie chart",
+                  "line graph",
+                  "pictograph",
+                  "Venn diagram"
+                ],
+                "answer": 1,
+                "explain": "Line graphs show change over time."
+              },
+              {
+                "kind": "number",
+                "prompt": "Rainfall: Jan 4 in, Feb 5 in, Mar 3 in. Total?",
+                "answer": 12,
+                "explain": "4 + 5 + 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A line graph slopes upward all spring. Temperatures are",
+                "choices": [
+                  "rising",
+                  "falling",
+                  "steady",
+                  "random"
+                ],
+                "answer": 0,
+                "explain": "Upward means increasing."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A bar graph is good for",
+                "choices": [
+                  "comparing rainfall by month",
+                  "showing parts of a whole",
+                  "nothing",
+                  "sound"
+                ],
+                "answer": 0,
+                "explain": "Compare categories."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-10-3-preparing-weather-hazards",
+          "title": "Preparing for Weather Hazards",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "hazards",
+            "engineering",
+            "safety"
+          ],
+          "interest_tags": [
+            "building"
+          ],
+          "prerequisites": [
+            "science-10-2-reading-weather-data"
+          ],
+          "spark": {
+            "hook": "California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.",
+            "concept": "**Weather hazards** include floods, storms, droughts and heat waves. Engineers reduce damage with levees, storm shutters, lightning rods and drainage. Each solution has trade-offs: cost, looks, upkeep.",
+            "narration": "California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous. Weather hazards include floods, storms, droughts and heat waves. Engineers reduce damage with levees, storm shutters, lightning rods and drainage. Each solution has trade-offs: cost, looks, upkeep.",
+            "parent_tip": "Make a family emergency kit together and discuss local hazards."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A levee protects against",
+                "choices": [
+                  "floods",
+                  "earthquakes",
+                  "heat waves",
+                  "wind only"
+                ],
+                "answer": 0,
+                "explain": "Walls hold back water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A trade-off of storm shutters is",
+                "choices": [
+                  "they protect windows",
+                  "they cost money and must be closed in time",
+                  "they stop rain",
+                  "they are invisible"
+                ],
+                "answer": 1,
+                "explain": "Every solution has costs."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Design one way to protect a house from flooding.",
+                "look_for": [
+                  "A clear solution",
+                  "How it works",
+                  "One trade-off"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Lightning rods work by",
+                "choices": [
+                  "giving lightning a safe path to the ground",
+                  "stopping storms",
+                  "attracting rain",
+                  "blocking wind"
+                ],
+                "answer": 0,
+                "explain": "Safe path."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-10-osce-junior-meteorologist-forecast",
+          "title": "The Junior Meteorologist Forecast",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a 7-day table of made-up temperature, rain and wind data with a storm arriving day 6.",
+          "scenario_prompt": "You're on TV. Present a forecast for the week, point out the hazard coming, and tell families how to prepare.",
+          "materials": [
+            "Data table",
+            "Paper 'map'",
+            "Marker"
+          ],
+          "twist_question": "The data says 80% chance of rain on Saturday — the day of the town picnic. The mayor asks, should we cancel? Give advice using the data.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Reads trends and spots the hazard correctly."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Gives a reasoned recommendation using probability."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear, confident delivery with safety advice."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-11-light-sound",
+      "title": "Light, Sound & Waves",
+      "summary": "Sound Is Vibration. How Light Travels & Bounces. Waves Carry Energy & Messages.",
+      "big_idea": "Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "1-PS4-1 Sound and vibration"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-1 Wave patterns"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-2 Light reflects into the eye"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Stage 4 Light and Sound"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-11-1-sound-is-vibration",
+          "title": "Sound Is Vibration",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "sound",
+            "vibration",
+            "waves"
+          ],
+          "interest_tags": [
+            "music"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Put your hand on your throat and hum. Feel that buzz? That's sound being made.",
+            "concept": "Sound is made by **vibrations** that travel as **waves** through solids, liquids and gases — but not through empty space. Faster vibrations make **higher pitch**; bigger vibrations make **louder** sounds.",
+            "narration": "Put your hand on your throat and hum. Feel that buzz? That's sound being made. Sound is made by vibrations that travel as waves through solids, liquids and gases — but not through empty space. Faster vibrations make higher pitch; bigger vibrations make louder sounds.",
+            "parent_tip": "A shoebox guitar takes 10 minutes and teaches pitch better than any diagram.",
+            "cpa": {
+              "concrete": "Stretch rubber bands over a box and pluck short vs. long sections.",
+              "pictorial": "Draw waves: close together (high pitch) vs. spread out (low).",
+              "abstract": "Pitch = how fast; volume = how big."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A shorter, tighter guitar string makes a",
+                "choices": [
+                  "lower pitch",
+                  "higher pitch",
+                  "quieter sound",
+                  "no sound"
+                ],
+                "answer": 1,
+                "explain": "Faster vibration."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Sound can't travel through",
+                "choices": [
+                  "water",
+                  "steel",
+                  "air",
+                  "empty space"
+                ],
+                "answer": 3,
+                "explain": "It needs matter to vibrate."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Plucking a string harder makes the sound",
+                "choices": [
+                  "higher",
+                  "louder",
+                  "lower",
+                  "shorter"
+                ],
+                "answer": 1,
+                "explain": "Bigger vibration = louder."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Sound is caused by",
+                "choices": [
+                  "light",
+                  "vibrations",
+                  "heat",
+                  "magnets"
+                ],
+                "answer": 1,
+                "explain": "Vibration."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-11-2-how-light-travels-bounces",
+          "title": "How Light Travels & Bounces",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "light",
+            "reflection",
+            "vision"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-11-1-sound-is-vibration"
+          ],
+          "spark": {
+            "hook": "You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?",
+            "concept": "Light travels in **straight lines**. We see objects when light **reflects** off them into our eyes. Mirrors reflect light at the same angle it hits. Objects can be **transparent**, **translucent**, or **opaque**.",
+            "narration": "You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need? Light travels in straight lines. We see objects when light reflects off them into our eyes. Mirrors reflect light at the same angle it hits. Objects can be transparent, translucent, or opaque.",
+            "parent_tip": "The flashlight-and-mirror target game is a favourite. Add a second mirror for a challenge.",
+            "cpa": {
+              "concrete": "Bounce a flashlight beam off a mirror to hit a target.",
+              "pictorial": "Draw ray diagrams: lamp → object → eye.",
+              "abstract": "Angle in = angle out on a mirror."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "We see a red apple because",
+                "choices": [
+                  "it makes light",
+                  "light reflects off it into our eyes",
+                  "our eyes shine on it",
+                  "it's hot"
+                ],
+                "answer": 1,
+                "explain": "Reflected light enters the eye."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort materials",
+                "buckets": [
+                  {
+                    "label": "Transparent",
+                    "items": [
+                      "clear glass",
+                      "water"
+                    ]
+                  },
+                  {
+                    "label": "Translucent",
+                    "items": [
+                      "wax paper",
+                      "frosted glass"
+                    ]
+                  },
+                  {
+                    "label": "Opaque",
+                    "items": [
+                      "wood",
+                      "cardboard"
+                    ]
+                  }
+                ],
+                "explain": "How much light passes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A shadow forms because light",
+                "choices": [
+                  "bends around",
+                  "travels in straight lines and is blocked",
+                  "is absorbed by air",
+                  "reflects"
+                ],
+                "answer": 1,
+                "explain": "Straight lines blocked."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A mirror reflects light",
+                "choices": [
+                  "randomly",
+                  "at the same angle it arrives",
+                  "straight back always",
+                  "not at all"
+                ],
+                "answer": 1,
+                "explain": "Equal angles."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-11-3-waves-carry-energy-messages",
+          "title": "Waves Carry Energy & Messages",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "waves",
+            "energy",
+            "communication"
+          ],
+          "interest_tags": [
+            "inventing",
+            "robots"
+          ],
+          "prerequisites": [
+            "science-11-2-how-light-travels-bounces"
+          ],
+          "spark": {
+            "hook": "Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves.",
+            "concept": "Waves carry **energy** without carrying the water or air along. Waves have **amplitude** (height) and **wavelength** (distance between peaks). Patterns of waves (like Morse code) can **encode information**.",
+            "narration": "Ancient people used drums and smoke. We use phones and Wi-Fi. All of them send messages with patterns of waves. Waves carry energy without carrying the water or air along. Waves have amplitude (height) and wavelength (distance between peaks). Patterns of waves (like Morse code) can encode information.",
+            "parent_tip": "Tap Morse code messages on the table to each other."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A cork bobbing on a wave mostly",
+                "choices": [
+                  "travels to shore",
+                  "moves up and down in place",
+                  "sinks",
+                  "spins"
+                ],
+                "answer": 1,
+                "explain": "Waves move energy, not water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Bigger amplitude in a sound wave means",
+                "choices": [
+                  "higher pitch",
+                  "louder sound",
+                  "slower sound",
+                  "no sound"
+                ],
+                "answer": 1,
+                "explain": "Amplitude = loudness."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a code using light flashes to send 'YES' and 'NO'.",
+                "look_for": [
+                  "Distinct patterns",
+                  "Reliable to read",
+                  "Explains the code"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Morse code sends messages with",
+                "choices": [
+                  "colours",
+                  "patterns of short and long signals",
+                  "smells",
+                  "magnets"
+                ],
+                "answer": 1,
+                "explain": "Encoded patterns."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-11-osce-spy-signal-challenge",
+          "title": "The Spy Signal Challenge",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a flashlight, a mirror, and a hallway or room corner.",
+          "scenario_prompt": "You're a spy who must send a secret message around a corner to a partner using only light. Design the system, send a 3-letter word, and explain how the light gets there.",
+          "materials": [
+            "Flashlight",
+            "1–2 mirrors",
+            "Code sheet"
+          ],
+          "twist_question": "A curtain partly blocks the path. How do you change your design?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses reflection angles to route light around the corner."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adapts the mirror path for the obstacle."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains straight-line travel and reflection."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-12-design-studio",
+      "title": "Engineering Design Studio",
+      "summary": "Criteria & Constraints. Comparing Solutions with a Decision Matrix. Failure Points & Iteration.",
+      "big_idea": "Engineers define problems precisely, compare solutions against criteria, and improve designs through testing.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-1 Define a problem"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-2 Compare solutions"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-3 Fair tests and failure points"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-12-1-criteria-constraints",
+          "title": "Criteria & Constraints",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "engineering",
+            "criteria",
+            "constraints"
+          ],
+          "interest_tags": [
+            "building"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "\"Build a bridge\" is not a problem engineers can solve. \"Hold 500 g across a 30 cm gap using 20 straws\" is!",
+            "concept": "**Criteria** say what success looks like (holds 500 g). **Constraints** are limits (20 straws, 30 minutes). Writing both down before building saves time and arguments.",
+            "narration": "\"Build a bridge\" is not a problem engineers can solve. \"Hold 500 g across a 30 cm gap using 20 straws\" is! Criteria say what success looks like (holds 500 g). Constraints are limits (20 straws, 30 minutes). Writing both down before building saves time and arguments.",
+            "parent_tip": "Have him write criteria and constraints before every build — even LEGO."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a constraint?",
+                "choices": [
+                  "holds 1 kg",
+                  "uses only 10 sticks",
+                  "looks cool",
+                  "is fast"
+                ],
+                "answer": 1,
+                "explain": "A limit."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a criterion?",
+                "choices": [
+                  "the boat must stay afloat with 20 pennies",
+                  "you have 10 minutes",
+                  "only foil",
+                  "no glue"
+                ],
+                "answer": 0,
+                "explain": "Success measure."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write a criterion and a constraint for building a paper airplane contest.",
+                "look_for": [
+                  "One criterion",
+                  "One constraint",
+                  "Measurable"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Criteria describe",
+                "choices": [
+                  "what success looks like",
+                  "the limits",
+                  "the materials",
+                  "the price"
+                ],
+                "answer": 0,
+                "explain": "Goals."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-12-2-comparing-solutions-decision-matrix",
+          "title": "Comparing Solutions with a Decision Matrix",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "engineering",
+            "decision_matrix",
+            "trade_offs"
+          ],
+          "interest_tags": [
+            "inventing"
+          ],
+          "prerequisites": [
+            "science-12-1-criteria-constraints"
+          ],
+          "spark": {
+            "hook": "Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly?",
+            "concept": "A **decision matrix** scores each design on each criterion (1–3) and adds them up. You can **weight** important criteria. It turns opinions into evidence.",
+            "narration": "Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly? A decision matrix scores each design on each criterion (1–3) and adds them up. You can weight important criteria. It turns opinions into evidence.",
+            "parent_tip": "Let siblings or parents vote too, then compare with the matrix.",
+            "cpa": {
+              "concrete": "Score three cereal-box designs for a pencil holder.",
+              "pictorial": "Make a table: designs × criteria.",
+              "abstract": "Highest total wins (unless a must-have fails)."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Design A scores strength 3, cost 1, looks 2. Total?",
+                "answer": 6,
+                "explain": "3 + 1 + 2."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A design scores highest but fails a must-have criterion. You should",
+                "choices": [
+                  "choose it anyway",
+                  "reject or fix it",
+                  "ignore the criterion",
+                  "flip a coin"
+                ],
+                "answer": 1,
+                "explain": "Must-haves are required."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Weighting a criterion means",
+                "choices": [
+                  "it counts more in the total",
+                  "it's ignored",
+                  "it's heavier",
+                  "it's last"
+                ],
+                "answer": 0,
+                "explain": "Important criteria count more."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A decision matrix helps",
+                "choices": [
+                  "compare designs fairly",
+                  "build faster",
+                  "cost less",
+                  "look nice"
+                ],
+                "answer": 0,
+                "explain": "Evidence-based choice."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-12-3-failure-points-iteration",
+          "title": "Failure Points & Iteration",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "engineering",
+            "testing",
+            "iteration"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-12-2-comparing-solutions-decision-matrix"
+          ],
+          "spark": {
+            "hook": "The first iPhone prototype broke constantly. Every break told engineers exactly what to fix.",
+            "concept": "Testing finds the **failure point** — where and why a design breaks. Fix the weakest part, test again, and record results. Each loop is an **iteration**. Failure is data.",
+            "narration": "The first iPhone prototype broke constantly. Every break told engineers exactly what to fix. Testing finds the failure point — where and why a design breaks. Fix the weakest part, test again, and record results. Each loop is an iteration. Failure is data.",
+            "parent_tip": "Celebrate the first collapse. Ask 'what did it teach us?'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A tower keeps falling at its base. You should",
+                "choices": [
+                  "widen or strengthen the base",
+                  "make it taller",
+                  "paint it",
+                  "start over completely"
+                ],
+                "answer": 0,
+                "explain": "Fix the failure point."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why test the same way each time?",
+                "choices": [
+                  "To compare results fairly",
+                  "It's faster",
+                  "To win",
+                  "No reason"
+                ],
+                "answer": 0,
+                "explain": "Fair comparison."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell about something you built that failed and how you improved it.",
+                "look_for": [
+                  "Names the failure",
+                  "Explains the fix",
+                  "What was learned"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An iteration is",
+                "choices": [
+                  "one loop of test and improve",
+                  "the final product",
+                  "a material",
+                  "a mistake to hide"
+                ],
+                "answer": 0,
+                "explain": "Design cycle loop."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-12-osce-egg-drop-engineering-firm",
+          "title": "The Egg Drop Engineering Firm",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Supply 1 egg (or a water balloon), 10 straws, tape, paper, string. Drop from a chair height first.",
+          "scenario_prompt": "Your firm must deliver a fragile 'package' safely from 2 meters. Write criteria and constraints, build, test from a chair, improve once, then do the final drop.",
+          "materials": [
+            "Egg or water balloon",
+            "10 straws",
+            "Tape",
+            "Paper",
+            "String"
+          ],
+          "twist_question": "The client cuts the budget — you must remove 3 straws. What do you change, and why there?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Writes clear criteria/constraints and protects the package."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Removes material from low-stress parts using test evidence."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains the failure points and iterations."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

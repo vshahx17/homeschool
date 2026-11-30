@@ -26,8 +26,11 @@ const contentDir = join(root, "src/content/curriculum");
 
 export function loadContent() {
   const subjects: SubjectCurriculum[] = [];
-  for (const grade of readdirSync(contentDir, { withFileTypes: true })) {
-    if (!grade.isDirectory()) continue;
+  const order = ["pre_k", "k", "1", "2", "3", "4", "5", "6", "7", "8"];
+  const grades = readdirSync(contentDir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && d.name.startsWith("grade-"))
+    .sort((a, b) => order.indexOf(a.name.slice(6)) - order.indexOf(b.name.slice(6)));
+  for (const grade of grades) {
     for (const f of readdirSync(join(contentDir, grade.name)).filter((n) => n.endsWith(".json")).sort()) {
       subjects.push(JSON.parse(readFileSync(join(contentDir, grade.name, f), "utf8")));
     }

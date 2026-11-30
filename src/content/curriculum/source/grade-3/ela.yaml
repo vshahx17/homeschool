@@ -1,0 +1,360 @@
+subject: ela
+title: Language Arts & Rhetoric
+approach: >-
+  Year 2 of the path (advanced Grade 3–4 scope). Grammar as the architecture of thought
+  (clauses and sentence types in the MCT spirit), stories read for how they work,
+  word roots as keys to thousands of words, and writing that moves from the paragraph
+  to the essay and the speech. Everything is read aloud and talked through.
+chapters:
+  - t: Clauses & Sentence Types
+    id: clauses
+    qtr: 1
+    idea: A clause is a subject plus a predicate. Joining clauses in different ways makes simple, compound and complex sentences.
+    std: ["CCSS: L.3.1.H Coordinating and subordinating conjunctions", "CCSS: L.3.1.I Simple, compound and complex sentences", "MCT-style: Grammar Town clauses"]
+    p:
+      - t: What Makes a Clause
+        d: 2
+        tags: [grammar, clauses, subject_predicate]
+        hook: '"The dragon roared." That''s a complete thought. "When the dragon roared" leaves you hanging. What''s missing?'
+        idea: "A **clause** has a subject and a predicate. An **independent clause** stands alone (`The dragon roared.`). A **dependent clause** starts with a word like *when, because, if* and can't stand alone (`when the dragon roared`)."
+        tip: Read dependent clauses with a dramatic pause and ask 'and then what?' He'll hear the incompleteness.
+        q:
+          - "? Which is an independent clause? | because it rained | *the river flooded | after lunch | when we arrived :: It has a subject and predicate and stands alone."
+          - "? Which word usually starts a dependent clause? | the | *because | and | dog :: Subordinating conjunctions like because make a clause dependent."
+          - "~ Sort the clauses | Independent: Mia laughed, the bell rang / Dependent: if you hurry, since it was late :: Dependent clauses need more to finish the thought."
+        r:
+          - "? 'Although the storm was loud' is | independent | *dependent | not a clause | a question :: Although makes it dependent."
+      - t: Compound Sentences with FANBOYS
+        d: 2
+        tags: [grammar, compound_sentences, conjunctions]
+        hook: Seven little words can glue two whole sentences together. Their initials spell a silly word, FANBOYS.
+        idea: "**Coordinating conjunctions** (for, and, nor, but, or, yet, so) join two independent clauses into a **compound sentence**. Put a comma before the conjunction: `I was hungry, so I made toast.`"
+        tip: Make a FANBOYS card. Have him join two of his own sentences each day.
+        q:
+          - "? Which is a correctly punctuated compound sentence? | I ran fast but I lost. | *I ran fast, but I lost. | I ran, fast but I lost. | I ran fast but, I lost. :: Comma before the conjunction joining two clauses."
+          - "? Best conjunction: 'It was raining, ___ we stayed inside.' | but | or | *so | nor :: So shows the result."
+          - "? Which is NOT a coordinating conjunction? | yet | for | *because | or :: Because is subordinating."
+        r:
+          - "? Join: 'I like cats. My sister likes dogs.' | *I like cats, but my sister likes dogs. | I like cats because my sister likes dogs. | I like cats my sister likes dogs. | I like cats, my sister likes dogs. :: Comma + but."
+      - t: Complex Sentences
+        d: 3
+        tags: [grammar, complex_sentences, subordinating_conjunctions]
+        hook: '"Because the bridge collapsed, the knights swam the moat." One clause is the boss, and one is the helper explaining why.'
+        idea: "A **complex sentence** joins an independent clause with a dependent clause. If the dependent clause comes first, add a comma: `When the bell rang, we ran.` If it comes second, usually no comma: `We ran when the bell rang.`"
+        tip: Flip sentences both ways and discuss which sounds better. Style is a choice.
+        q:
+          - "? Which is complex? | I sang and I danced. | *I sang while my brother danced. | I sang. | Sing loudly! :: While joins a dependent clause."
+          - "? Where does the comma go? 'If it snows we'll build a fort.' | after we'll | *after snows | after If | no comma :: Dependent clause first, then a comma."
+          - "@ Turn 'The game ended. It got dark.' into a complex sentence. | Uses when, because or after | One clause depends on the other | Correct comma if needed"
+        r:
+          - "? 'Since I was tired, I slept early.' The dependent clause is | I slept early | *Since I was tired | I was tired, I | early :: Since starts it."
+    o:
+      - t: The Sentence Architect
+        set: Write 6 short simple sentences on strips (e.g., 'The volcano rumbled.' 'The villagers fled.').
+        ask: You're a sentence architect. Combine the strips into at least one compound and two complex sentences, and read your mini-story aloud.
+        mat: ["6 sentence strips", "Conjunction cards (FANBOYS + because, when, although, if)", "Tape"]
+        tw: Rewrite your best complex sentence so the dependent clause moves to the other end. What happens to the comma?
+        r: ["Builds correct compound and complex sentences.", "Moves the clause and fixes the comma rule.", "Explains independent vs. dependent in his own words."]
+  - t: How Stories Work
+    id: story-elements
+    qtr: 1
+    idea: Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.
+    std: ["CCSS: RL.3.3 Describe characters and their actions", "CCSS: RL.3.2 Central message", "CCSS: RL.3.5 Parts of a story"]
+    p:
+      - t: The Story Mountain
+        d: 2
+        tags: [reading, plot, story_structure]
+        int: [adventure]
+        hook: Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going.
+        idea: "**Plot** climbs a mountain: exposition (meet the characters), rising action (problems grow), **climax** (the biggest moment), falling action, resolution. The **conflict** is the force pushing against the character."
+        cpa: ["Act out a favourite story in five scenes.", "Draw the mountain and stick a sticky note at each stage.", "Name the climax in one sentence."]
+        tip: Use a story he loves. Ask 'Where's the top of the mountain?'
+        q:
+          - "> Put the plot in order | Exposition | Rising action | Climax | Falling action | Resolution :: The story mountain."
+          - "? In Jack and the Beanstalk, the climax is | Jack trading the cow | *the giant chasing Jack down the beanstalk | Jack's mother being angry | planting beans :: The highest tension."
+          - "? A story's conflict is | the setting | *the problem the character struggles against | the title | the ending :: Conflict drives the plot."
+        r:
+          - "? The resolution is | *how the problem is settled | the first page | the setting | the main character :: The end of the mountain."
+      - t: Character Change
+        d: 3
+        tags: [reading, character, inference]
+        hook: At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?
+        idea: "Strong stories show **character change**. Compare the beginning and end: how does the character think, feel and act differently? What event caused the change? Use **evidence** from the text."
+        tip: Ask 'What would the beginning version of the character do now?' It reveals the change.
+        q:
+          - "? A greedy king gives away his gold at the end after his daughter turns to gold. He learned | gold is heavy | *love matters more than riches | to hide gold | to count faster :: His actions change after a loss."
+          - "? Best evidence that a character became braver: | She liked blue | *She stepped onto the stage alone | She went home | She ate lunch :: Actions show change."
+          - "@ Think of a book character who changed. What caused it? | Names the character | Describes before and after | Names the event that caused it"
+        r:
+          - "? Character change is shown by | the title | *different actions and thoughts by the end | the setting | the author's name :: Compare start and end."
+      - t: Finding the Theme
+        d: 3
+        tags: [reading, theme, central_message]
+        hook: The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?
+        idea: "The **theme** is the big life lesson, written as a sentence about people: `Slow and steady effort beats careless talent.` The **topic** is one word (racing); the theme is a message."
+        tip: A theme is a full sentence, not a word. 'Friendship' is a topic; 'True friends help even when it's hard' is a theme.
+        q:
+          - "? Which is a theme, not a topic? | Honesty | *Telling the truth builds trust | A boy and a wolf | Sheep :: A theme is a full message."
+          - "? A girl shares her lunch with a new student who later helps her on a test. Theme? | Lunch is good | *Kindness comes back to you | Tests are hard | School is big :: The lesson about people."
+          - "@ What's the theme of a story you know, as a full sentence? | A full sentence | About people or life | Supported by an event"
+        r:
+          - "? Theme or topic: 'courage'? | Theme | *Topic | Both | Neither :: One word is a topic."
+    o:
+      - t: The Story Doctor
+        set: Read aloud a short original fable (or a favourite picture book) together.
+        ask: You're a story doctor. Diagnose the story: draw its mountain, name the conflict, describe how the main character changes, and state the theme in one sentence.
+        mat: ["A short story", "Paper", "Sticky notes"]
+        tw: Change one event so the character does NOT change. What happens to the theme?
+        r: ["Accurate mountain and conflict.", "Shows how changing an event changes the theme.", "States the theme as a full sentence with evidence."]
+  - t: Roots of Science & Number
+    id: roots-two
+    qtr: 2
+    idea: Greek and Latin roots for numbers, measurement and science unlock words in every subject.
+    std: ["CCSS: L.3.4.C Root words as clues", "CCSS: L.4.4.B Greek and Latin affixes and roots", "MCT-style: Caesar's English roots"]
+    p:
+      - t: Number Roots
+        d: 2
+        tags: [etymology, roots, numbers]
+        int: [space, animals]
+        hook: An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern?
+        idea: "**Number roots**: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions."
+        tip: Hunt for number roots in the world (bicycle, tripod, centipede) and keep a running list.
+        q:
+          - "? A pentagon has how many sides? | 4 | *5 | 6 | 8 :: Penta = 5."
+          - "? 'Bilingual' means speaking | one language | *two languages | three languages | no languages :: Bi = 2."
+          - "# How many years in a century? = 100 :: Cent = 100."
+        r:
+          - "? A tripod has | *three legs | two legs | four legs | one leg :: Tri = 3."
+      - t: Measurement & Science Roots
+        d: 3
+        tags: [etymology, roots, science]
+        hook: Thermometer, speedometer, pedometer. What does every -meter do?
+        idea: "**meter/metr** (measure), **therm** (heat), **photo** (light), **scope** (look), **graph** (write), **phon** (sound). Combine them: `thermometer` = heat measurer, `telescope` = far looker."
+        tip: Have him invent words with roots (a 'photometer' measures light!). It shows he owns them.
+        q:
+          - "? A thermos keeps drinks | *hot or cold | light | loud | wet :: Therm = heat."
+          - "? A microscope helps you | hear small sounds | *see small things | write small | measure heat :: Micro + scope."
+          - "? 'Phonograph' literally means | *sound writer | light looker | heat measurer | far writer :: Phon + graph."
+        r:
+          - "? A periscope lets you | *look around | measure | write | hear :: Peri = around, scope = look."
+      - t: Suffixes That Change Jobs
+        d: 3
+        tags: [etymology, suffixes, parts_of_speech]
+        hook: Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!
+        idea: "**Suffixes** change a word's job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). `Move` → `movement` (noun) → `movable` (adjective)."
+        tip: Pick one base word and see how many forms he can build (act, action, active, actor, activate).
+        q:
+          - "? Which suffix turns 'kind' into a noun? | -ly | *-ness | -ful | -ize :: Kindness is a thing."
+          - "? 'Fearless' means | full of fear | *without fear | fear again | before fear :: -less = without."
+          - "~ Sort by part of speech | Noun: happiness, movement / Adjective: joyful, dangerous / Adverb: quickly, softly :: Suffixes signal the word's job."
+        r:
+          - "? 'Enjoyment' is a | verb | *noun | adjective | adverb :: -ment makes nouns."
+    o:
+      - t: The Word Inventor
+        set: Prepare cards with roots (therm, photo, tele, micro, scope, graph, meter, phon, aqua, bio) and suffixes.
+        ask: You're an inventor who needs names for three new gadgets. Build a word from roots for each, explain what it does, and use it in a sentence.
+        mat: ["Root and suffix cards", "Paper for gadget sketches"]
+        tw: A customer misreads 'photometer' as a camera. Explain using the roots why it's different.
+        r: ["Builds three plausible root words with correct meanings.", "Explains meter (measure) vs. graph (write) in the twist.", "Uses each word clearly in a sentence."]
+  - t: Myths, Fables & Folktales
+    id: world-tales
+    qtr: 2
+    idea: Cultures tell stories to explain the world and teach lessons. Comparing versions shows what people everywhere share.
+    std: ["CCSS: RL.3.2 Recount fables, folktales and myths", "CCSS: RL.3.9 Compare themes of stories", "IB PYP: Who We Are"]
+    p:
+      - t: Why Stories — Myths That Explain
+        d: 2
+        tags: [reading, myths, culture]
+        int: [space, nature]
+        hook: Long before science, people wondered why the sun moves across the sky. Greek myths said Helios drove a golden chariot. What would you have imagined?
+        idea: "**Myths** explain nature or customs with gods and heroes (Greek, Norse, Hindu, Ojibwe…). **Fables** teach a moral with animals. **Folktales** are passed down orally and change as they travel."
+        tip: Read one myth per week from a different culture. Ask 'what was this story trying to explain?'
+        q:
+          - "? A story where animals teach a lesson is a | myth | *fable | biography | report :: Fables end with a moral."
+          - "? A story explaining thunder with a god's hammer is a | fable | *myth | folktale about tricks | poem :: Myths explain nature."
+          - "@ Invent a mini-myth explaining why the moon changes shape. | Explains the moon's phases | Has a character or god | Has a beginning and end"
+        r:
+          - "? Folktales are usually | *passed down by telling | written by scientists | true news | only from one country :: Oral tradition."
+      - t: Tricksters Around the World
+        d: 3
+        tags: [reading, folktales, character, compare]
+        int: [animals]
+        hook: Anansi the spider, Coyote, Br'er Rabbit and the Monkey King are all tricksters. Why does every culture love a clever troublemaker?
+        idea: "**Tricksters** are small or weak but outsmart the strong. Their stories teach that brains beat brawn, and sometimes that tricks backfire. Comparing tricksters shows shared human values."
+        tip: Make a compare chart — trickster, culture, trick, lesson.
+        q:
+          - "? A trickster usually wins by | *being clever | being biggest | being rich | being royal :: Wit over strength."
+          - "? Anansi stories come from | *West Africa and the Caribbean | Norway | Japan | Greece :: Akan traditions spread to the Caribbean."
+          - "@ Why might powerless people love trickster stories? | Small can beat big | Hope and humour | Clever thinking matters"
+        r:
+          - "? Tricksters sometimes teach that | *tricks can backfire | strength always wins | lying is always good | nothing matters :: Many end with the trickster tricked."
+      - t: Same Tale, Different Cultures
+        d: 3
+        tags: [reading, compare_contrast, theme]
+        hook: There are hundreds of Cinderella stories — from China (Yeh-Shen), Egypt (Rhodopis) and Native America (the Rough-Face Girl). What changes and what stays?
+        idea: "To **compare** versions, use a chart: character, helper, magic object, ending, lesson. The details change with the culture, but the **theme** (goodness is rewarded) often stays."
+        tip: A Venn diagram of two versions is a great 15-minute activity.
+        q:
+          - "? In most Cinderella tales, what stays the same? | the shoe is glass | *a kind, mistreated girl is rewarded | there's a pumpkin | it's set in France :: The core theme."
+          - "? Comparing versions shows | *how cultures share and change stories | which one is correct | who wrote the first | nothing :: Variation reveals culture."
+          - "@ Pick two versions of a story you know. Name one difference and one similarity. | One difference | One similarity | Connects to culture or theme"
+        r:
+          - "? A Venn diagram's middle holds | differences | *similarities | titles | authors :: Shared parts overlap."
+    o:
+      - t: The Folktale Festival Storyteller
+        set: Choose two versions of the same tale (e.g., Little Red Riding Hood and Lon Po Po).
+        ask: You're the storyteller at a festival. Retell one version in under two minutes, then tell the audience how the other culture's version differs and why that might be.
+        mat: ["Two versions of a folktale", "Timer"]
+        tw: An audience member says, 'The other version is wrong because it's different.' How do you answer?
+        r: ["Clear, sequenced retelling.", "Explains that versions reflect culture, not right vs. wrong.", "Expressive delivery with a clear comparison."]
+  - t: Poetry Forms & Dialogue
+    id: poetry-forms
+    qtr: 3
+    idea: Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.
+    std: ["CCSS: RL.3.5 Refer to parts of poems (stanza)", "CCSS: L.3.2.C Commas and quotation marks in dialogue", "MCT-style: Music of poetry"]
+    p:
+      - t: Haiku & Syllables
+        d: 2
+        tags: [poetry, haiku, syllables]
+        int: [nature]
+        hook: A whole moment captured in just 17 syllables. Japanese poets have done it for centuries.
+        idea: "A **haiku** has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: `fog-horn` = 2."
+        tip: Go outside and write a haiku together about something you can see right now.
+        q:
+          - "# How many syllables in 'butterfly'? = 3 :: but-ter-fly."
+          - "? A haiku's syllable pattern is | 7-5-7 | *5-7-5 | 5-5-5 | 3-5-3 :: Five, seven, five."
+          - "@ Say a 5-syllable line about the weather. | Exactly 5 syllables | About weather | A clear image"
+        r:
+          - "# Syllables in 'elephant'? = 3 :: el-e-phant."
+      - t: Limericks & Rhyme Schemes
+        d: 3
+        tags: [poetry, limerick, rhyme_scheme]
+        hook: There once was a cat from Peru... Limericks are poems built for giggles.
+        idea: "A **limerick** has 5 lines with rhyme scheme **AABBA**: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending."
+        tip: Laugh! Write a limerick about a family member (kindly).
+        q:
+          - "? A limerick's rhyme scheme is | ABAB | *AABBA | AABB | ABCD :: Lines 1, 2, 5 rhyme; 3 and 4 rhyme."
+          - "? Which word rhymes with 'Peru' for line 2? | cat | *shoe | hat | dog :: Peru / shoe."
+          - "@ Make up the first two lines of a limerick. | Two lines rhyme | Bouncy rhythm | Sets up a character"
+        r:
+          - "? How many lines in a limerick? | 3 | 4 | *5 | 14 :: Five lines."
+      - t: Punctuating Dialogue
+        d: 3
+        tags: [writing, punctuation, dialogue]
+        hook: '"Help" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.'
+        idea: "Quotation marks go around the **exact words** spoken. Punctuation goes **inside**: `\"Help!\" shouted the knight.` Use a comma before a tag: `The knight said, \"Run.\"` Start a new paragraph for each new speaker."
+        tip: Have him write a 4-line conversation between two toys. New speaker, new line.
+        q:
+          - "? Which is correct? | \"Run\", said Mom. | *\"Run,\" said Mom. | \"Run\" said Mom. | Run, \"said Mom.\" :: The comma goes inside the quotes."
+          - "? Where do quotation marks go? | Around the whole sentence | *Around the exact words spoken | Around the speaker's name | Nowhere :: Only the spoken words."
+          - "? When does a new paragraph start in dialogue? | Every sentence | *When the speaker changes | Never | After 5 lines :: New speaker, new paragraph."
+        r:
+          - "? Correct: | She said \"hi.\" | *She said, \"Hi.\" | She said, hi. | \"She said hi.\" :: Comma, quotes, capital."
+    o:
+      - t: The Poetry Slam
+        set: Clear a 'stage' and set a 3-minute timer.
+        ask: Perform a three-poem set — a haiku, a limerick and a short free-verse poem — about one theme you choose (e.g., the ocean). Introduce each form to the audience before you read it.
+        mat: ["Paper", "Timer", "Optional microphone toy"]
+        tw: An audience member says free verse is 'not a real poem because it doesn't rhyme.' Respond like a poet.
+        r: ["Three poems follow their forms.", "Defends free verse using imagery, rhythm or line breaks.", "Performs with expression and explains each form."]
+  - t: Research & Informational Writing
+    id: research
+    qtr: 3
+    idea: Researchers ask a question, gather facts from reliable sources, take notes in their own words, and organise them into sections.
+    std: ["CCSS: W.3.2 Informative/explanatory texts", "CCSS: W.3.7 Short research projects", "CCSS: W.3.8 Take brief notes and sort evidence"]
+    p:
+      - t: Asking a Research Question
+        d: 2
+        tags: [research, questions, inquiry]
+        int: [animals, space]
+        hook: '"Sharks" is a topic. "How do sharks find prey in dark water?" is a research question. Which one is easier to answer well?'
+        idea: "A good **research question** is focused and can't be answered with yes/no. Start with **how** or **why**. Then list 3 sub-questions that help answer it."
+        tip: Let him pick the topic. Interest powers research.
+        q:
+          - "? Best research question: | Do owls fly? | Owls | *How do owls hunt silently at night? | Are owls cool? :: Focused and open."
+          - "? A yes/no question is weak because | *it doesn't lead to explanation | it's too long | it uses 'why' | it has a topic :: Research needs depth."
+          - "@ Turn 'volcanoes' into a research question with two sub-questions. | Main how/why question | Two sub-questions | Focused"
+        r:
+          - "? Which starts a strong research question? | Is | Do | *Why | Can :: Why invites explanation."
+      - t: Notes in Your Own Words
+        d: 3
+        tags: [research, paraphrase, note_taking]
+        hook: Copying a sentence from a book isn't taking notes. It's photocopying with a pencil.
+        idea: "**Paraphrase**: read, cover the text, write key words, then say it your way. Record the **source** (title, author or website). Copying without credit is **plagiarism**."
+        tip: Use the 'cover and tell' method. If he can't say it, he doesn't understand it yet.
+        q:
+          - "? Text: 'Bees communicate food locations through a waggle dance.' Best note: | *Bees dance to show where food is | Bees communicate food locations through a waggle dance | Bees are yellow | Dancing is fun :: Own words, same meaning."
+          - "? Why record your source? | It's decoration | *To give credit and let others check | To make notes longer | It's not needed :: Credit and checking."
+          - "? Which source is most reliable for facts about whales? | A random comment | *A museum or university website | An advert | A rumour :: Expert sources."
+        r:
+          - "? Copying words without credit is | paraphrasing | *plagiarism | research | summarising :: Always credit sources."
+      - t: Building a Report with Sections
+        d: 3
+        tags: [writing, informational, organisation]
+        hook: A great report is like a museum — an entrance, rooms with signs, and an exit you remember.
+        idea: "An **informational report** has an introduction (hook + topic), body sections with **headings** (one sub-topic each, with facts), and a conclusion. Text features (diagrams, captions, bold words) help readers."
+        tip: Use his sub-questions as headings. The structure appears almost by itself.
+        q:
+          - "> Order the report | Introduction | Body sections with headings | Conclusion :: Entrance, rooms, exit."
+          - "? A heading tells the reader | *what the section is about | the author's age | the ending | nothing :: Headings sign-post sections."
+          - "? Which is a text feature? | *A labelled diagram | A rhyme | A character | A plot twist :: Nonfiction uses features."
+        r:
+          - "? A conclusion should | *sum up the big idea | introduce new topics | list every fact | repeat the title :: Wrap it up."
+    o:
+      - t: The Mini Museum Exhibit
+        set: Give him a topic he chose and 2–3 kid-friendly sources (books or safe sites).
+        ask: Create a one-page exhibit card answering your research question, with 3 headed sections, one diagram, and a source list. Then give a 2-minute tour to a 'visitor'.
+        mat: ["Sources", "Large paper", "Markers"]
+        tw: The visitor asks a question your exhibit doesn't answer. How would you find out, and which source would you trust?
+        r: ["Accurate facts, organised under headings with sources.", "Names a reliable next source and how to search.", "Explains in his own words, not copied."]
+  - t: Opinion Writing & Speeches
+    id: opinion
+    qtr: 4
+    idea: A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.
+    std: ["CCSS: W.3.1 Opinion pieces with reasons", "CCSS: SL.3.4 Report with appropriate facts and clear speech", "IB PYP: Communication skills"]
+    p:
+      - t: Claims, Reasons & Evidence
+        d: 3
+        tags: [writing, opinion, cer]
+        hook: '"Our school should have a garden." Good start. But why should anyone agree?'
+        idea: "An opinion needs a **claim** (what you believe), **reasons** (why), and **evidence** (facts, examples, numbers). Linking words — *because, for example, also, therefore* — connect them."
+        tip: Pick real family debates (bedtime, pets). He'll argue harder for things he cares about.
+        q:
+          - "? Which is evidence? | I think it's great | *Students in garden programs eat more vegetables, studies show | Gardens are nice | Everyone agrees :: Evidence is a fact or example."
+          - "? Best linking word: 'Recess should be longer ___ kids focus better afterwards.' | *because | but | although | unless :: Because gives a reason."
+          - "@ Give a claim and two reasons about a rule you'd change. | Clear claim | Two distinct reasons | Uses linking words"
+        r:
+          - "? A claim is | *what you believe and want to prove | a fact anyone checks | a question | a title :: The position."
+      - t: Answering the Other Side
+        d: 4
+        tags: [writing, counterargument, persuasion]
+        hook: The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.
+        idea: "A **counterargument** shows you've thought about objections. Name it fairly, then **rebut** it: `Some say gardens cost too much. However, parents offered to donate seeds and tools.`"
+        tip: Play devil's advocate gently, then let him rebut you.
+        q:
+          - "? Which is a good rebuttal? | You're wrong | *However, the plan costs less than one field trip | Whatever | I don't care :: It answers with a reason."
+          - "? Why include a counterargument? | *It shows fairness and strengthens your case | It's required to lose | It confuses readers | It makes it shorter :: Anticipating objections."
+          - "@ Someone says 'Homework helps you learn.' Rebut it politely. | Acknowledges the view | Gives a reason or evidence | Polite tone"
+        r:
+          - "? 'However' often starts a | claim | *rebuttal | title | fact list :: It turns the argument."
+      - t: Speaking to Persuade
+        d: 3
+        x: 1
+        tags: [speaking, rhetoric, persuasion]
+        int: [performing]
+        hook: The same speech can bore people or fire them up. The difference is how it's delivered.
+        idea: "Persuasive speakers use **eye contact**, **pace**, **pauses** before key points, and **rhetorical questions** (`Wouldn't you want fresh tomatoes at lunch?`). End with a clear **call to action**."
+        tip: Record him on your phone and watch together. Celebrate one strength before one improvement.
+        q:
+          - "? A rhetorical question is | *asked for effect, not an answer | a quiz question | rude | always funny :: It makes the listener think."
+          - "? A call to action | *tells the audience what to do | introduces the speaker | lists facts | repeats the title :: e.g. 'Sign the petition today!'"
+          - "@ Give a 20-second pitch with a pause and a call to action. | Clear claim | Deliberate pause | Call to action"
+        r:
+          - "? Where should a pause go? | *Before an important point | In every word | Never | At random :: Pauses build attention."
+    o:
+      - t: The Kids' Council Speech
+        set: Set up chairs as the 'council'. Give a 2-minute timer.
+        ask: Give a speech to the Kids' Council arguing for one change at home or school. Include a claim, two reasons with evidence, one counterargument and a call to action.
+        mat: ["Timer", "Note card"]
+        tw: A council member asks, 'What will it cost and who will do the work?' Answer on the spot.
+        r: ["Complete claim–reasons–evidence structure.", "Handles the question with a practical plan.", "Delivers with eye contact, pace and a call to action."]
