@@ -7,9 +7,9 @@
     {
       "slug": "humanities-1-cartography",
       "title": "Cartography, Geography & Landforms",
-      "quarter": 1,
       "summary": "Decode the secret language of maps, zoom out to continents and oceans, and read the landforms that decide where people live.",
       "big_idea": "Maps are models of the world. Physical geography explains many human choices.",
+      "quarter": 1,
       "standards": [
         {
           "framework": "CA HSS",
@@ -26,6 +26,14 @@
         {
           "framework": "Digital literacy",
           "ref": "Compare paper maps with digital maps and GPS"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        },
+        {
+          "framework": "CA History-Social Science",
+          "ref": "2.2"
         }
       ],
       "pearls": [
@@ -111,6 +119,19 @@
                   "Gives steps in order",
                   "Directions match the real layout"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a map, 1 inch equals 5 miles. If Foster City and Half Moon Bay are 3 inches apart on the map, how many real miles apart are they?",
+                "choices": [
+                  "15 miles",
+                  "8 miles",
+                  "3 miles",
+                  "20 miles"
+                ],
+                "answer": 0,
+                "hint": "Count by 5s three times: 5, 10, 15!",
+                "explain": "Count by 5s three times: 5, 10, 15!"
               }
             ]
           },
@@ -134,7 +155,8 @@
                 "explain": "4 × 10 = 40."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "humanities-1-2-continents-landforms",
@@ -216,6 +238,19 @@
                   }
                 ],
                 "explain": "Count the water sides."
+              },
+              {
+                "kind": "choice",
+                "prompt": "San Mateo County has the Pacific Ocean on the west and San Francisco Bay on the east, with water to the north. What landform is it part of?",
+                "choices": [
+                  "A peninsula",
+                  "An island",
+                  "A desert",
+                  "A plateau"
+                ],
+                "answer": 0,
+                "hint": "Water on THREE sides = peninsula!",
+                "explain": "Water on THREE sides = peninsula!"
               }
             ]
           },
@@ -234,7 +269,8 @@
                 "explain": "California is in North America."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "humanities-1-3-physical-maps",
@@ -305,6 +341,17 @@
                   "Mentions mountains or rivers as obstacles",
                   "Mentions steepness or bridges"
                 ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and explain: If you were building a new railroad across a continent, would you look at a political map or a physical map first, and why?",
+                "look_for": [
+                  "Mentions physical",
+                  "Mentions mountains",
+                  "Mentions rivers",
+                  "Mentions steep",
+                  "Hint if stuck: Trains can't easily climb giant mountains or cross wide rivers without bridges!"
+                ]
               }
             ]
           },
@@ -322,7 +369,8 @@
                 "explain": "Nature's features."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "humanities-1-4-latitude-longitude",
@@ -401,7 +449,8 @@
                 "explain": "Latitude = north/south."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -459,9 +508,9 @@
     {
       "slug": "humanities-2-river-civilizations",
       "title": "Nomads to River Valley Civilizations",
-      "quarter": 1,
       "summary": "The biggest turning point in human history: from wandering hunter-gatherers to farmers, and the first great cities that grew beside rivers.",
       "big_idea": "Farming created surplus food, and surplus let people settle, specialize and build civilizations.",
+      "quarter": 1,
       "standards": [
         {
           "framework": "CA HSS",
@@ -474,6 +523,14 @@
         {
           "framework": "IB PYP",
           "ref": "Where we are in place and time; How we organize ourselves"
+        },
+        {
+          "framework": "Curiosity Chronicles",
+          "ref": "Ancient Ch.1-3"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Human Systems"
         }
       ],
       "pearls": [
@@ -546,6 +603,19 @@
                   }
                 ],
                 "explain": "Farming lets people stay put."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What was the biggest superpower that farming gave ancient humans?",
+                "choices": [
+                  "Surplus (extra) food so not everyone had to hunt all day.",
+                  "Faster horses for racing.",
+                  "Instant skyscrapers.",
+                  "Electricity."
+                ],
+                "answer": 0,
+                "hint": "When farmers grow extra grain, other people have time to become builders, potters, and inventors!",
+                "explain": "When farmers grow extra grain, other people have time to become builders, potters, and inventors!"
               }
             ]
           },
@@ -563,7 +633,8 @@
                 "explain": "Surplus = extra."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "humanities-2-2-river-valleys",
@@ -655,7 +726,8 @@
                 "explain": "Also called the Huang He."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "humanities-2-3-irrigation-specialization",
@@ -727,6 +799,17 @@
                   "Explains what that job produces",
                   "Explains who needs it or how it's traded"
                 ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and explain: If you lived in an ancient Mesopotamian village, which specialized job would you choose (farmer, canal engineer, potter, or scribe) and how would you help the town?",
+                "look_for": [
+                  "Mentions help",
+                  "Mentions trade",
+                  "Mentions village",
+                  "Mentions job",
+                  "Hint if stuck: Think about what your job creates that other villagers need!"
+                ]
               }
             ]
           },
@@ -744,7 +827,8 @@
                 "explain": "Specialists are experts."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -798,23 +882,19 @@
       ]
     },
     {
-      "slug": "humanities-3-innovation-trade",
-      "title": "Ancient Innovation & Trade",
+      "slug": "humanities-3-egypt-mesopotamia",
+      "title": "Ancient Egypt & Mesopotamia",
+      "summary": "From Pictures to Letters. The Code of Hammurabi (Early Written Laws). Pyramids, Simple Machines & The Nile Calendar.",
+      "big_idea": "Writing and written laws let early cities keep records, share rules and plan around the river.",
       "quarter": 2,
-      "summary": "Writing, money, aqueducts, pyramids and the Silk Road: the inventions that let strangers share ideas and goods across the ancient world.",
-      "big_idea": "Inventions solve problems, and trade spreads both goods and ideas.",
       "standards": [
         {
-          "framework": "CA HSS",
-          "ref": "2.4.3 How and why people trade and use money"
-        },
-        {
-          "framework": "CA HSS",
-          "ref": "6.2.9 Development of writing (accelerated preview)"
+          "framework": "Curiosity Chronicles",
+          "ref": "Ancient Ch.4-9"
         },
         {
           "framework": "IB PYP",
-          "ref": "How we organize ourselves"
+          "ref": "Where We Are in Place and Time"
         }
       ],
       "pearls": [
@@ -887,6 +967,19 @@
                   "Combines them into a message",
                   "Notices a limitation (hard to show ideas like 'yesterday')"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did ancient Sumerians invent cuneiform writing on clay tablets?",
+                "choices": [
+                  "To keep accurate records of grain, trade, and taxes",
+                  "To send text messages across oceans",
+                  "To print daily newspapers",
+                  "To write comic books"
+                ],
+                "answer": 0,
+                "hint": "Once cities grew huge, nobody could memorize who owed 40 baskets of barley!",
+                "explain": "Once cities grew huge, nobody could memorize who owed 40 baskets of barley!"
               }
             ]
           },
@@ -904,10 +997,270 @@
                 "explain": "Carved on temple walls."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
-          "slug": "humanities-3-2-barter-currency",
+          "slug": "humanities-3-2-code-hammurabi",
+          "title": "The Code of Hammurabi (Early Written Laws)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "laws",
+            "civics",
+            "ancient_mesopotamia",
+            "fairness"
+          ],
+          "interest_tags": [
+            "ancient_civilizations"
+          ],
+          "prerequisites": [
+            "humanities-3-1-writing-systems"
+          ],
+          "spark": {
+            "hook": "Imagine a game where the referee invents a new rule every time you score. That's why Hammurabi carved his laws in stone.",
+            "concept": "King Hammurabi of Babylon carved 282 laws onto a giant black stone pillar in the town square. Even though many punishments were harsh, **writing laws in public** meant rulers couldn't secretly change the rules whenever they felt like it.",
+            "narration": "Why does carving laws in stone protect ordinary citizens? King Hammurabi of Babylon carved 282 laws onto a giant black stone pillar in the town square. Even though many punishments were harsh, writing laws in public meant rulers couldn't secretly change the rules whenever they felt like it.",
+            "parent_tip": "Compare to family rules: are they written down? Would writing them make them fairer?"
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and explain: Why is it fairer for a city to have written laws everyone can read, instead of letting a king make up punishments on the spot?",
+                "look_for": [
+                  "Mentions fair",
+                  "Mentions same",
+                  "Mentions know",
+                  "Mentions rules",
+                  "Mentions change",
+                  "Hint if stuck: Think about playing a board game where someone invents new rules halfway through!"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where did Hammurabi put his laws?",
+                "choices": [
+                  "Carved on a stone pillar for everyone to see",
+                  "Hidden in the palace",
+                  "He never wrote them"
+                ],
+                "answer": 0,
+                "explain": "Public laws can't be secretly changed."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do written laws help ordinary people?",
+                "choices": [
+                  "Everyone can know the rules ahead of time",
+                  "They make the king richer"
+                ],
+                "answer": 0,
+                "explain": "Rules apply the same way to everyone."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Many of Hammurabi's punishments were…",
+                "choices": [
+                  "Very harsh by today's standards",
+                  "Exactly like ours"
+                ],
+                "answer": 0,
+                "explain": "Writing laws was progress, even if the laws themselves were harsh."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Hammurabi ruled…",
+                "choices": [
+                  "Babylon",
+                  "Rome"
+                ],
+                "answer": 0,
+                "explain": "In Mesopotamia."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-3-3-pyramids-simple-machines-nile",
+          "title": "Pyramids, Simple Machines & The Nile Calendar",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_egypt",
+            "calendar",
+            "engineering",
+            "simple_machines"
+          ],
+          "interest_tags": [
+            "ancient_egypt",
+            "architecture"
+          ],
+          "prerequisites": [
+            "humanities-3-2-code-hammurabi"
+          ],
+          "spark": {
+            "hook": "Egyptian farmers couldn't plant while the Nile flooded. So the pharaohs found them another job: building mountains of stone.",
+            "concept": "Egyptians tracked the Nile's yearly flood so accurately they invented a **365-day solar calendar**. During flood season when farmers couldn't plant, thousands worked together using ramps, sledges, and levers to engineer the Great Pyramids.",
+            "narration": "Connect science and history! How did the Nile's flood build the Great Pyramid? Egyptians tracked the Nile's yearly flood so accurately they invented a 365-day solar calendar. During flood season when farmers couldn't plant, thousands worked together using ramps, sledges, and levers to engineer the Great Pyramids.",
+            "parent_tip": "Link to science: the pyramids are a giant simple-machines project."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which simple machine did Egyptian engineers most likely use to haul massive stone blocks up the sides of a pyramid?",
+                "choices": [
+                  "Long inclined planes (ramps) and levers",
+                  "Gasoline cranes",
+                  "Helicopters",
+                  "Magnetic tracks"
+                ],
+                "answer": 0,
+                "hint": "Remember our science chapter on trading distance for less force!",
+                "explain": "Remember our science chapter on trading distance for less force!"
+              },
+              {
+                "kind": "number",
+                "prompt": "The Egyptian solar calendar had how many days?",
+                "answer": 365,
+                "explain": "Based on the Nile flood and the sun."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why track the Nile's flood so carefully?",
+                "choices": [
+                  "To know when to plant and harvest",
+                  "To plan birthday parties"
+                ],
+                "answer": 0,
+                "explain": "Farming depended on the flood."
+              },
+              {
+                "kind": "choice",
+                "prompt": "When did many pyramid workers do their building?",
+                "choices": [
+                  "During flood season, when fields were underwater",
+                  "Only at night"
+                ],
+                "answer": 0,
+                "explain": "Farmers had free time then."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Pyramid blocks were hauled up using…",
+                "choices": [
+                  "Ramps and levers",
+                  "Cranes"
+                ],
+                "answer": 0,
+                "explain": "Simple machines and teamwork."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-3-osce-royal-scribe-lawgiver",
+          "title": "The Royal Scribe & Lawgiver",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Playdough + toothpick OR paper + marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Create a 'Clay Tablet' (on paper or playdough) with 3 original symbols of your own writing system to record a trade (e.g., '5 baskets of wheat traded for 2 goats'). Then write 2 fair public laws for your ancient river city.",
+          "materials": [
+            "Playdough + toothpick OR paper + marker"
+          ],
+          "twist_question": "A merchant claims he never heard of your laws! How will you display or share them in a city where most people cannot read yet?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Creates clear symbolic trade record and logical community laws."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Solves the literacy twist creatively (town criers, picture symbols, public plazas)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains why written records and public laws helped civilizations grow."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-4-trade-currency",
+      "title": "Trade, Barter & Standardized Currency",
+      "summary": "Barter or Coins?. What Makes Good Money?. Aqueducts, Pyramids & the Silk Road.",
+      "big_idea": "Money solved barter's problems, and trade routes carried ideas as well as goods.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.4.3 How and why people trade and use money"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "6.2.9 Development of writing (accelerated preview)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How we organize ourselves"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organize Ourselves"
+        },
+        {
+          "framework": "CA Economics",
+          "ref": "2.4"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-4-1-barter-currency",
           "title": "Barter or Coins?",
           "difficulty": 3,
           "is_core": true,
@@ -969,6 +1322,19 @@
                 ],
                 "answer": 0,
                 "explain": "Money is a shared tool."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You are a shoemaker who wants bread, but the baker only wants firewood. What makes barter hard here?",
+                "choices": [
+                  "The baker doesn't want what you have to offer.",
+                  "Bread is too heavy.",
+                  "Shoes are invisible.",
+                  "Firewood is free."
+                ],
+                "answer": 0,
+                "hint": "You'd have to find a woodcutter who needs shoes FIRST, just to trade with the baker!",
+                "explain": "You'd have to find a woodcutter who needs shoes FIRST, just to trade with the baker!"
               }
             ]
           },
@@ -986,10 +1352,117 @@
                 "explain": "Money keeps its value."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
-          "slug": "humanities-3-3-wonders-silk-road",
+          "slug": "humanities-4-2-what-makes-good-money",
+          "title": "What Makes Good Money?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "money",
+            "economics",
+            "properties_of_money"
+          ],
+          "interest_tags": [
+            "markets",
+            "food"
+          ],
+          "prerequisites": [
+            "humanities-4-1-barter-currency"
+          ],
+          "spark": {
+            "hook": "Could you use bananas as money? Boulders? Pebbles from the beach? Let's test each one like an economist.",
+            "concept": "To fix barter, ancient kingdoms invented **currency** (like Lydian gold/silver coins). Great money must be **durable** (doesn't rot like bananas), **portable** (not heavy boulders), **divisible** (can make change), and **scarce** (not common pebbles).",
+            "narration": "Test weird objects to see if they pass the 4 Rules of Great Money! To fix barter, ancient kingdoms invented currency (like Lydian gold/silver coins). Great money must be durable (doesn't rot like bananas), portable (not heavy boulders), divisible (can make change), and scarce (not common pebbles).",
+            "parent_tip": "Brainstorm silly 'money' (ice cubes, LEGO, leaves) and test each against the four rules."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why would fresh strawberries make TERRIBLE money?",
+                "choices": [
+                  "They rot quickly (not durable).",
+                  "They are too rare.",
+                  "They are too heavy to carry.",
+                  "Nobody likes strawberries."
+                ],
+                "answer": 0,
+                "hint": "Imagine saving your allowance in strawberries for 6 months!",
+                "explain": "Imagine saving your allowance in strawberries for 6 months!"
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which rule does each bad 'money' break?",
+                "buckets": [
+                  {
+                    "label": "Not durable",
+                    "items": [
+                      "Ice cubes"
+                    ]
+                  },
+                  {
+                    "label": "Not portable",
+                    "items": [
+                      "Giant boulders"
+                    ]
+                  },
+                  {
+                    "label": "Not scarce",
+                    "items": [
+                      "Beach pebbles"
+                    ]
+                  }
+                ],
+                "explain": "Good money lasts, travels, divides and is limited."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is it useful that coins come in different sizes (1¢, 5¢, 25¢)?",
+                "choices": [
+                  "You can make exact change (divisible)",
+                  "They look nicer"
+                ],
+                "answer": 0,
+                "explain": "Divisibility lets you pay any amount."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The first known coins came from…",
+                "choices": [
+                  "Lydia (in today's Turkey)",
+                  "Antarctica"
+                ],
+                "answer": 0,
+                "explain": "Lydian coins of gold and silver."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Good money should be durable, portable, divisible and…",
+                "choices": [
+                  "Scarce",
+                  "Heavy"
+                ],
+                "answer": 0,
+                "explain": "If it's everywhere, it's worthless."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-4-3-wonders-silk-road",
           "title": "Aqueducts, Pyramids & the Silk Road",
           "difficulty": 4,
           "is_core": true,
@@ -1005,7 +1478,7 @@
             "ancient_civilizations"
           ],
           "prerequisites": [
-            "humanities-3-2-barter-currency"
+            "humanities-4-1-barter-currency"
           ],
           "spark": {
             "hook": "Roman water flowed for miles without a single pump. Chinese silk reached Rome without a single airplane. How?",
@@ -1067,6 +1540,19 @@
                   "States the problem it solved",
                   "Names a modern equivalent"
                 ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and explain: Besides physical goods like silk and spices, what invisible treasures traveled along the Silk Road?",
+                "look_for": [
+                  "Mentions ideas",
+                  "Mentions inventions",
+                  "Mentions stories",
+                  "Mentions math",
+                  "Mentions language",
+                  "Mentions recipes",
+                  "Hint if stuck: Think about what merchants shared around campfires at night!"
+                ]
               }
             ]
           },
@@ -1084,12 +1570,61 @@
                 "explain": "Paper changed record-keeping everywhere."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-3-osce-silk-road-post",
+          "slug": "humanities-4-osce-silk-road-trader",
+          "title": "The Silk Road Trader",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Household tokens (spoons, cups, books); 10 pennies as standardized coins. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Play a 3-round trading game using household tokens (e.g., 3 spoons = silk, 3 cups = salt, 3 books = grain). Round 1: Barter only (parent plays a picky merchant who wants what you don't have). Round 2: Introduce 10 'gold coins' (pennies). Afterward, explain why currency sped up trade.",
+          "materials": [
+            "Household tokens (spoons, cups, books)",
+            "10 pennies as standardized coins"
+          ],
+          "twist_question": "What if someone starts painting regular pebbles gold and pretending they are coins? How could the kingdom stop fake money?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains the barter bottleneck and at least 3 properties of good currency."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Proposes realistic anti-counterfeiting ideas (royal stamp, weight test, rare metal)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clearly contrasts Round 1 (barter) vs. Round 2 (currency)."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "humanities-4-osce-silk-road-post",
           "title": "The Silk Road Trading Post",
           "minutes": 7,
           "xp": 25,
@@ -1139,49 +1674,39 @@
       ]
     },
     {
-      "slug": "humanities-4-economics-civics",
-      "title": "Economics & Civic Systems",
+      "slug": "humanities-5-greece-rome",
+      "title": "Ancient Greece & Rome",
+      "summary": "Direct Democracy vs. Republic. Roman Engineering: Arches, Aqueducts & Roads. Greek Myths & Socratic Questioning. How Laws Solve Shared Problems.",
+      "big_idea": "Greece and Rome tested new ways for citizens to govern and built engineering that still stands.",
       "quarter": 3,
-      "summary": "Why we can't have everything, how prices move, and how communities make fair rules to share what they have.",
-      "big_idea": "Every choice has a cost, and laws help people share scarce things fairly.",
       "standards": [
         {
-          "framework": "CA HSS",
-          "ref": "2.4 Basic economic reasoning: producers, consumers and choices"
+          "framework": "Curiosity Chronicles",
+          "ref": "Ancient Ch.16-24"
         },
         {
-          "framework": "CA HSS",
-          "ref": "3.4.1 Why we have rules and laws"
-        },
-        {
-          "framework": "C3",
-          "ref": "D2.Eco.1.K-2 Explain how scarcity requires choices"
+          "framework": "IB PYP",
+          "ref": "How We Organize Ourselves"
         }
       ],
       "pearls": [
         {
-          "slug": "humanities-4-1-scarcity-opportunity-cost",
-          "title": "Scarcity & Opportunity Cost",
+          "slug": "humanities-5-1-direct-democracy-republic",
+          "title": "Direct Democracy vs. Republic",
           "difficulty": 3,
           "is_core": true,
-          "minutes": 12,
-          "xp": 12,
+          "minutes": 15,
+          "xp": 10,
           "concept_tags": [
-            "economics",
-            "scarcity",
-            "opportunity_cost",
-            "decision_making"
+            "direct_democracy_republic"
           ],
-          "interest_tags": [
-            "sports",
-            "games"
-          ],
+          "interest_tags": [],
           "prerequisites": [],
           "spark": {
-            "hook": "Saturday: soccer game or the science museum? You can't do both. Whatever you skip has a name.",
-            "concept": "Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.",
-            "narration": "We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!",
-            "parent_tip": "Narrate your own choices this week: 'I chose X, so my opportunity cost was Y.'"
+            "hook": "Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws!",
+            "concept": "Ancient Athens experimented with **Direct Democracy** (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a **Republic**—citizens voted for **representatives** to make laws for them!",
+            "narration": "Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws! Ancient Athens experimented with Direct Democracy (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a Republic—citizens voted for representatives to make laws for them!",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
           },
           "check": {
             "type": "multiple_choice",
@@ -1189,150 +1714,119 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Scarcity means…",
+                "prompt": "Why does the United States use a Republic (voting for representatives) instead of having all 330 million people gather in one stadium to vote on every law?",
                 "choices": [
-                  "There's not enough of something for everyone who wants it",
-                  "There's too much of something"
+                  "Too many people live across a huge country for everyone to debate every single law.",
+                  "Stadiums don't have microphones.",
+                  "Representatives don't need to read.",
+                  "Direct democracy is illegal everywhere."
                 ],
                 "answer": 0,
-                "explain": "Limited supply, unlimited wants."
-              },
+                "hint": "Think about how scale changes how a group makes decisions!",
+                "explain": "Think about how scale changes how a group makes decisions!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-5-2-roman-engineering-arches-aqueducts",
+          "title": "Roman Engineering: Arches, Aqueducts & Roads",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "roman_engineering_arches"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-5-1-direct-democracy-republic"
+          ],
+          "spark": {
+            "hook": "Discover why the curved arch is one of the strongest shapes ever invented!",
+            "concept": "Roman engineers mastered the **stone arch** (which channels heavy weight sideways and down into pillars) and built gravity-fed **aqueducts** carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!",
+            "narration": "Discover why the curved arch is one of the strongest shapes ever invented! Roman engineers mastered the stone arch (which channels heavy weight sideways and down into pillars) and built gravity-fed aqueducts carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
               {
                 "kind": "choice",
-                "prompt": "You choose soccer over the museum. Your opportunity cost is…",
+                "prompt": "How did Roman aqueducts move millions of gallons of water into Rome without electric pumps?",
                 "choices": [
-                  "The museum trip you gave up",
-                  "Soccer"
+                  "Gravity—by building a super-gentle downhill slope for miles",
+                  "Giant windmills",
+                  "Steam engines",
+                  "Bucket brigades"
                 ],
                 "answer": 0,
-                "explain": "The next-best option you skipped."
-              },
-              {
-                "kind": "choice",
-                "prompt": "On a long desert trip, which is most scarce?",
-                "choices": [
-                  "Water",
-                  "Sand"
-                ],
-                "answer": 0,
-                "explain": "Sand is everywhere; water isn't."
-              },
+                "hint": "Water always flows downhill—engineers just kept the slope exact!",
+                "explain": "Water always flows downhill—engineers just kept the slope exact!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-5-3-greek-myths-socratic-questioning",
+          "title": "Greek Myths & Socratic Questioning",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "greek_myths_socratic"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-5-2-roman-engineering-arches-aqueducts"
+          ],
+          "spark": {
+            "hook": "Think like Socrates! Test ideas with curious 'Why?' questions.",
+            "concept": "Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher **Socrates** taught by asking deep *'Why?'* questions to test whether an idea really held up.",
+            "narration": "Think like Socrates! Test ideas with curious 'Why?' questions. Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher Socrates taught by asking deep 'Why?' questions to test whether an idea really held up.",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
               {
                 "kind": "voice",
-                "prompt": "Tell me a choice you made today and what you gave up.",
+                "prompt": "Tap the mic and explain the lesson of Icarus (who flew too close to the sun with wax wings) in one clear sentence.",
                 "look_for": [
-                  "Names a real choice",
-                  "Names the opportunity cost correctly"
+                  "Mentions listen",
+                  "Mentions pride",
+                  "Mentions careful",
+                  "Mentions limits",
+                  "Mentions warning",
+                  "Hint if stuck: What mistake caused Icarus's wings to melt?"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "Time is scarce because…",
-                "choices": [
-                  "There are only 24 hours in a day",
-                  "Clocks are expensive"
-                ],
-                "answer": 0,
-                "explain": "Limited time forces choices."
-              }
-            ]
-          }
+            "items": []
+          },
+          "depth": "outline"
         },
         {
-          "slug": "humanities-4-2-supply-demand",
-          "title": "Supply & Demand at the Lemonade Stand",
-          "difficulty": 4,
-          "is_core": true,
-          "minutes": 13,
-          "xp": 15,
-          "concept_tags": [
-            "economics",
-            "supply",
-            "demand",
-            "prices"
-          ],
-          "interest_tags": [
-            "food",
-            "markets"
-          ],
-          "prerequisites": [
-            "humanities-4-1-scarcity-opportunity-cost"
-          ],
-          "spark": {
-            "hook": "Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?",
-            "concept": "Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.",
-            "narration": "Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.",
-            "parent_tip": "Track the price of one fruit at your grocery store (or its app) over a few weeks."
-          },
-          "check": {
-            "type": "multiple_choice",
-            "pass_percent": 75,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "Everyone wants the new toy, but the store has only a few. The price will likely…",
-                "choices": [
-                  "Go up",
-                  "Go down"
-                ],
-                "answer": 0,
-                "explain": "High demand, low supply."
-              },
-              {
-                "kind": "choice",
-                "prompt": "A farm grows far too many tomatoes this summer. Tomato prices will likely…",
-                "choices": [
-                  "Fall",
-                  "Rise"
-                ],
-                "answer": 0,
-                "explain": "High supply."
-              },
-              {
-                "kind": "choice",
-                "prompt": "On a hot day, more people want lemonade. That's a rise in…",
-                "choices": [
-                  "Demand",
-                  "Supply"
-                ],
-                "answer": 0,
-                "explain": "Wanting more = demand."
-              },
-              {
-                "kind": "number",
-                "prompt": "You sell 10 cups at 50¢ each. How many cents do you earn?",
-                "answer": 500,
-                "unit": "¢",
-                "explain": "10 × 50 = 500¢, which is $5."
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "Supply means…",
-                "choices": [
-                  "How much is available",
-                  "How much people want"
-                ],
-                "answer": 0,
-                "explain": "Supply = available."
-              }
-            ]
-          }
-        },
-        {
-          "slug": "humanities-4-3-laws-shared-problems",
+          "slug": "humanities-5-4-laws-shared-problems",
           "title": "How Laws Solve Shared Problems",
           "difficulty": 3,
-          "is_core": true,
+          "is_core": false,
           "minutes": 13,
           "xp": 12,
           "concept_tags": [
@@ -1345,9 +1839,7 @@
           "interest_tags": [
             "community"
           ],
-          "prerequisites": [
-            "humanities-4-1-scarcity-opportunity-cost"
-          ],
+          "prerequisites": [],
           "spark": {
             "hook": "A park belongs to everyone. So whose job is it to keep it clean? Without a rule, maybe nobody's.",
             "concept": "When many people share something (a road, a park, a lake, the internet), it can be ruined if everyone uses it carelessly. Laws and rules help people share fairly and stay safe: speed limits near schools, no littering, taking turns. In many towns a city council, elected by residents, makes local laws. Good rules are clear, fair to everyone, and have a reason people can understand. Online communities need rules too: be kind, keep private information private.",
@@ -1424,12 +1916,581 @@
                 "explain": "People must understand and accept it."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-4-osce-foster-city-cafe",
+          "slug": "humanities-5-osce-town-council-debate",
+          "title": "The Town Council Debate",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Optional scratch paper for 3 bullet points. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Propose ONE new rule or upgrade for our house (or a Foster City park). Present a 60-second speech with 1 clear Claim and 2 strong Reasons, then answer 1 Socratic counter-argument question from me.",
+          "materials": [
+            "Optional scratch paper for 3 bullet points"
+          ],
+          "twist_question": "What if 3 people vote YES and 3 people vote NO? Design a fair tie-breaking system that everyone would respect.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Presents a structured Claim + 2 logical reasons."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Handles counter-argument calmly and invents a fair civic tie-breaker."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Speaks persuasively and listens respectfully to the opposing point."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-6-india-china",
+      "title": "Ancient India & China",
+      "summary": "Indus Valley Urban Planning & Zero. Four Great Inventions of Ancient China. Connecting Civilizations (Comparing Systems).",
+      "big_idea": "India and China invented systems (zero, paper, the compass) that changed the whole world.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "Curiosity Chronicles",
+          "ref": "Ancient Ch.10-15"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-6-1-indus-valley-urban-planning",
+          "title": "Indus Valley Urban Planning & Zero",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "indus_valley_urban"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Explore the world's first planned grid cities and the invention of Zero!",
+            "concept": "Over 4,000 years ago, Indus Valley cities like **Mohenjo-Daro** had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the **number zero (0)** and our Base-10 place-value numerals.",
+            "narration": "Explore the world's first planned grid cities and the invention of Zero! Over 4,000 years ago, Indus Valley cities like Mohenjo-Daro had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the number zero (0) and our Base-10 place-value numerals.",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why was inventing the placeholder '0' in Ancient India such a massive breakthrough for math?",
+                "choices": [
+                  "It let people write huge place-value numbers like 205 and 1,000 easily.",
+                  "It looked like a nice circle.",
+                  "It replaced all other numbers.",
+                  "It made Roman numerals longer."
+                ],
+                "answer": 0,
+                "hint": "Without zero, how would you tell 25 apart from 205 or 2,005?",
+                "explain": "Without zero, how would you tell 25 apart from 205 or 2,005?"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-6-2-four-great-inventions-ancient",
+          "title": "Four Great Inventions of Ancient China",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "four_great_inventions"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-6-1-indus-valley-urban-planning"
+          ],
+          "spark": {
+            "hook": "Discover four ancient inventions that shaped the modern world!",
+            "concept": "Ancient Chinese inventors changed global history with **paper** (cheap, light writing), **printing**, the **magnetic compass** (safe ocean navigation), and **silk**. Notice how paper + printing multiplied how fast humanity could share knowledge!",
+            "narration": "Discover four ancient inventions that shaped the modern world! Ancient Chinese inventors changed global history with paper (cheap, light writing), printing, the magnetic compass (safe ocean navigation), and silk. Notice how paper + printing multiplied how fast humanity could share knowledge!",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "How did inventing the magnetic compass change sea exploration?",
+                "choices": [
+                  "Sailors could find North even in thick fog or cloudy nights without seeing stars.",
+                  "It made boats sail twice as fast.",
+                  "It melted icebergs.",
+                  "It predicted fish locations."
+                ],
+                "answer": 0,
+                "hint": "Before compasses, cloudy skies meant sailors got lost instantly!",
+                "explain": "Before compasses, cloudy skies meant sailors got lost instantly!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-6-3-connecting-civilizations",
+          "title": "Connecting Civilizations (Comparing Systems)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "connecting_civilizations"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-6-2-four-great-inventions-ancient"
+          ],
+          "spark": {
+            "hook": "Zoom out like a world historian and spot the universal patterns!",
+            "concept": "Great historians compare **patterns**: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.",
+            "narration": "Zoom out like a world historian and spot the universal patterns! Great historians compare patterns: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and pick ONE ancient invention (zero, paper, the arch, or the compass) that you think changed the world the MOST, and defend your choice!",
+                "look_for": [
+                  "Mentions because",
+                  "Mentions changed",
+                  "Mentions world",
+                  "Mentions without",
+                  "Hint if stuck: Imagine what today's world would look like if that single invention never existed!"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-6-osce-time-travelers-hall-fame",
+          "title": "The Time-Traveler's Hall of Fame",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Paper to draw a 1-2-3 podium. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Rank 3 ancient breakthroughs (Zero, Paper, Compass, or Indoor Plumbing) in a 1st-2nd-3rd podium. Defend your #1 winner with 2 real-world examples of how we STILL rely on it every single day in Foster City.",
+          "materials": [
+            "Paper to draw a 1-2-3 podium"
+          ],
+          "twist_question": "I'll argue for your #3 choice instead! Listen to my case and give a respectful rebuttal explaining why your #1 still edges it out.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Accurately links each invention to its origin and real-world function."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Connects ancient innovations directly to modern daily life."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Delivers a thoughtful, respectful rebuttal during the twist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-7-economics",
+      "title": "Economics, Scarcity & Opportunity Cost",
+      "summary": "Scarcity & Opportunity Cost. Supply & Demand at the Lemonade Stand. Spend, Save, Share & Invest (Revenue vs. Profit).",
+      "big_idea": "Every choice has a cost, prices respond to supply and demand, and money can be spent, saved or shared.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.4 Basic economic reasoning: producers, consumers and choices"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "3.4.1 Why we have rules and laws"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.1.K-2 Explain how scarcity requires choices"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organize Ourselves"
+        },
+        {
+          "framework": "CA Economics",
+          "ref": "2.4"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-7-1-scarcity-opportunity-cost",
+          "title": "Scarcity & Opportunity Cost",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 12,
+          "concept_tags": [
+            "economics",
+            "scarcity",
+            "opportunity_cost",
+            "decision_making"
+          ],
+          "interest_tags": [
+            "sports",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Saturday: soccer game or the science museum? You can't do both. Whatever you skip has a name.",
+            "concept": "Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.",
+            "narration": "We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!",
+            "parent_tip": "Narrate your own choices this week: 'I chose X, so my opportunity cost was Y.'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Scarcity means…",
+                "choices": [
+                  "There's not enough of something for everyone who wants it",
+                  "There's too much of something"
+                ],
+                "answer": 0,
+                "explain": "Limited supply, unlimited wants."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You choose soccer over the museum. Your opportunity cost is…",
+                "choices": [
+                  "The museum trip you gave up",
+                  "Soccer"
+                ],
+                "answer": 0,
+                "explain": "The next-best option you skipped."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a long desert trip, which is most scarce?",
+                "choices": [
+                  "Water",
+                  "Sand"
+                ],
+                "answer": 0,
+                "explain": "Sand is everywhere; water isn't."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell me a choice you made today and what you gave up.",
+                "look_for": [
+                  "Names a real choice",
+                  "Names the opportunity cost correctly"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "You have 1 free hour on Saturday. Your top two choices are (1) riding bikes or (2) building a robot. You choose riding bikes. What is your Opportunity Cost?",
+                "choices": [
+                  "The hour of building a robot you gave up",
+                  "The price of the bike",
+                  "Zero, because riding bikes is free",
+                  "Sleeping"
+                ],
+                "answer": 0,
+                "hint": "Even 'free' activities have an opportunity cost—your time!",
+                "explain": "Even 'free' activities have an opportunity cost—your time!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Time is scarce because…",
+                "choices": [
+                  "There are only 24 hours in a day",
+                  "Clocks are expensive"
+                ],
+                "answer": 0,
+                "explain": "Limited time forces choices."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-7-2-supply-demand",
+          "title": "Supply & Demand at the Lemonade Stand",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 15,
+          "concept_tags": [
+            "economics",
+            "supply",
+            "demand",
+            "prices"
+          ],
+          "interest_tags": [
+            "food",
+            "markets"
+          ],
+          "prerequisites": [
+            "humanities-7-1-scarcity-opportunity-cost"
+          ],
+          "spark": {
+            "hook": "Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?",
+            "concept": "Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.",
+            "narration": "Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.",
+            "parent_tip": "Track the price of one fruit at your grocery store (or its app) over a few weeks."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Everyone wants the new toy, but the store has only a few. The price will likely…",
+                "choices": [
+                  "Go up",
+                  "Go down"
+                ],
+                "answer": 0,
+                "explain": "High demand, low supply."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A farm grows far too many tomatoes this summer. Tomato prices will likely…",
+                "choices": [
+                  "Fall",
+                  "Rise"
+                ],
+                "answer": 0,
+                "explain": "High supply."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a hot day, more people want lemonade. That's a rise in…",
+                "choices": [
+                  "Demand",
+                  "Supply"
+                ],
+                "answer": 0,
+                "explain": "Wanting more = demand."
+              },
+              {
+                "kind": "number",
+                "prompt": "You sell 10 cups at 50¢ each. How many cents do you earn?",
+                "answer": 500,
+                "unit": "¢",
+                "explain": "10 × 50 = 500¢, which is $5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A rare trading card only has 5 copies in the whole school, and 40 kids want it. What happens to its trade value?",
+                "choices": [
+                  "Value goes UP (high demand, low supply).",
+                  "Value drops to zero.",
+                  "Value stays the same as a common card.",
+                  "The card disappears."
+                ],
+                "answer": 0,
+                "hint": "Scarce supply + huge demand = high value!",
+                "explain": "Scarce supply + huge demand = high value!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Supply means…",
+                "choices": [
+                  "How much is available",
+                  "How much people want"
+                ],
+                "answer": 0,
+                "explain": "Supply = available."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-7-3-spend-save-share-invest",
+          "title": "Spend, Save, Share & Invest (Revenue vs. Profit)",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "spend_save_share"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-7-2-supply-demand"
+          ],
+          "spark": {
+            "hook": "Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit!",
+            "concept": "If your lemonade stand takes in `$25` (**Revenue**), you didn't keep $25! Subtract the `$9` you spent on lemons and cups (**Costs**), and your true **Profit** is `$16`. Smart builders split profit into Spend, Save, and Re-invest.",
+            "narration": "Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit! If your lemonade stand takes in $25 (Revenue), you didn't keep $25! Subtract the $9 you spent on lemons and cups (Costs), and your true Profit is $16. Smart builders split profit into Spend, Save, and Re-invest.",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "You spend $12 on supplies for a bake sale and sell 10 cookies for $2 each ($20 revenue). What is your PROFIT?",
+                "choices": [
+                  "$8",
+                  "$20",
+                  "$32",
+                  "$12"
+                ],
+                "answer": 0,
+                "hint": "Profit = Revenue ($20) - Costs ($12) = $8!",
+                "explain": "Profit = Revenue ($20) - Costs ($12) = $8!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-7-osce-mini-entrepreneur-pitch",
+          "title": "The Mini-Entrepreneur Pitch",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Paper and pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Design a weekend kid-business (lemonade stand, dog-walking, bookmark shop, or origami studio). List your Supply Costs, set a fair Price per item, calculate how many items you must sell to cover costs (break-even), and compute your Profit if you sell 12 items.",
+          "materials": [
+            "Paper and pencil"
+          ],
+          "twist_question": "It suddenly starts raining and foot traffic drops in half (low demand)! How will you adapt your price, location, or product to still make a profit?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly distinguishes Revenue, Costs, and Profit with accurate math."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adapts creatively to the low-demand rain twist (e.g., switch to hot cocoa, move indoors, bundle discount)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses scarcity, opportunity cost, demand, and profit accurately."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "humanities-7-osce-foster-city-cafe",
           "title": "The Foster City Café",
           "minutes": 7,
           "xp": 25,
@@ -1472,6 +2533,208 @@
                 "0": "No.",
                 "1": "'The café wanted more money.'",
                 "2": "'More people want juice on a hot day: demand went up.'"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-8-luminary-expo",
+      "title": "IB PYP Transdisciplinary Capstone Exhibition",
+      "summary": "Choosing a Big Essential Question. Connecting All 4 Worlds (Math + Science + ELA + Humanities). Rehearsing Your 5-Minute Luminary Talk.",
+      "big_idea": "Big questions connect every subject. Research, build and explain your own answer to an audience.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "IB PYP",
+          "ref": "Exhibition Framework"
+        },
+        {
+          "framework": "Cross-curricular",
+          "ref": "Cross-Curricular Synthesis"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-8-1-choosing-big-essential-question",
+          "title": "Choosing a Big Essential Question",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "choosing_big_essential"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar.",
+            "concept": "An **Essential Question** cannot be answered in 1 second on Google. Instead of 'When was the Golden Gate Bridge built?', ask: **'How do bridges overcome gravity, earthquakes, and geography to connect human communities?'**",
+            "narration": "Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar. An Essential Question cannot be answered in 1 second on Google. Instead of 'When was the Golden Gate Bridge built?', ask: 'How do bridges overcome gravity, earthquakes, and geography to connect human communities?'",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which of these is a deep IB Essential Question?",
+                "choices": [
+                  "How can cities design parks and waterways so both people and wildlife thrive?",
+                  "How many legs does a spider have?",
+                  "What color is the sky?",
+                  "What year is it?"
+                ],
+                "answer": 0,
+                "hint": "Essential questions invite research, math, science, and real-world design!",
+                "explain": "Essential questions invite research, math, science, and real-world design!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-8-2-connecting-all-4-worlds",
+          "title": "Connecting All 4 Worlds (Math + Science + ELA + Humanities)",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "connecting_all_4"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-8-1-choosing-big-essential-question"
+          ],
+          "spark": {
+            "hook": "Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece!",
+            "concept": "Real-world problems don't stay inside one school subject! Your Capstone weaves **all 4 worlds** together: a real **Math** calculation/graph, a **Science** principle/model, a **Humanities** map/history link, and a crisp **ELA** CER summary.",
+            "narration": "Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece! Real-world problems don't stay inside one school subject! Your Capstone weaves all 4 worlds together: a real Math calculation/graph, a Science principle/model, a Humanities map/history link, and a crisp ELA CER summary.",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and pitch your Capstone Exhibition topic! Tell us your Essential Question and ONE way it connects Math or Science to real life.",
+                "look_for": [
+                  "Mentions question",
+                  "Mentions math",
+                  "Mentions science",
+                  "Mentions model",
+                  "Mentions show",
+                  "Hint if stuck: Pick a topic you're genuinely excited to teach your family about!"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "humanities-8-3-rehearsing-your-5-minute",
+          "title": "Rehearsing Your 5-Minute Luminary Talk",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rehearsing_your_5"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "humanities-8-2-connecting-all-4-worlds"
+          ],
+          "spark": {
+            "hook": "Final dress rehearsal! Polish your voice, visuals, and Q&A confidence.",
+            "concept": "Great presenters make eye contact, point to their physical model or poster, explain the *'why'* behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).",
+            "narration": "Final dress rehearsal! Polish your voice, visuals, and Q&A confidence. Great presenters make eye contact, point to their physical model or poster, explain the 'why' behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).",
+            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "During Q&A, an audience member asks a super tough question you don't know the answer to. What does a confident scholar say?",
+                "choices": [
+                  "'That's a great question! I haven't tested that yet, here's my hypothesis—let's research it!'",
+                  "Make up a fake fact.",
+                  "Run out of the room.",
+                  "Freeze and stay silent."
+                ],
+                "answer": 0,
+                "hint": "Real scientists love questions they haven't solved yet!",
+                "explain": "Real scientists love questions they haven't solved yet!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-8-osce-year-end-luminary-expo",
+          "title": "The Year-End Luminary Expo",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Poster board or slides; Physical build/model; CER summary card. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Deliver a 5-minute family Expo presentation answering your Essential Question. Display: (1) a physical model, map, or diagram, (2) one Math calculation or data chart, and (3) a 5-sentence CER written summary. Host a 2-minute Q&A afterward!",
+          "materials": [
+            "Poster board or slides",
+            "Physical build/model",
+            "CER summary card"
+          ],
+          "twist_question": "Reflection Question: 'Looking back across this whole year, what was the hardest puzzle or build you got stuck on—and what strategy helped you break through?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Integrates accurate Math, Science, Humanities, and ELA elements seamlessly."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Connects the exhibition topic to real life and handles audience Q&A thoughtfully."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Presents with poise, clarity, enthusiasm, and genuine pride in learning."
               }
             }
           ]

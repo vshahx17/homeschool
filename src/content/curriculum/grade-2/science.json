@@ -7,9 +7,9 @@
     {
       "slug": "science-1-matter",
       "title": "Scientific Method, Matter & Buoyancy",
-      "quarter": 1,
       "summary": "How scientists test ideas fairly, what everything is made of, and why a steel ship floats while a pebble sinks.",
       "big_idea": "Change one thing at a time. Matter is made of tiny moving particles, and how tightly they pack explains melting, floating and mixing.",
+      "quarter": 1,
       "standards": [
         {
           "framework": "NGSS",
@@ -34,6 +34,18 @@
         {
           "framework": "Cambridge Primary",
           "ref": "Stage 3 Science: materials and thinking and working scientifically"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-PS1"
+        },
+        {
+          "framework": "Cambridge",
+          "ref": "Stage 3 Cp"
+        },
+        {
+          "framework": "William & Mary",
+          "ref": "What's the Matter"
         }
       ],
       "pearls": [
@@ -124,6 +136,19 @@
                   "Names at least two controls (same size piece, same amount of water, same time)",
                   "Says what to measure"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "Maya wants to test if plants grow taller in sunlight or shade. She puts Plant A in the sun with 2 cups of water, and Plant B in the shade with 0 water. Why is this test unfair?",
+                "choices": [
+                  "She changed TWO things (light AND water) instead of just light.",
+                  "She should have used rocks instead of plants.",
+                  "Sunlight doesn't affect plants.",
+                  "She needs to wait 100 years."
+                ],
+                "answer": 0,
+                "hint": "To test light fairly, both plants must get the exact same amount of water.",
+                "explain": "To test light fairly, both plants must get the exact same amount of water."
               }
             ]
           },
@@ -151,7 +176,8 @@
                 "explain": "It's a testable guess with a reason."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "science-1-2-states-of-matter",
@@ -247,6 +273,19 @@
                 ],
                 "answer": 0,
                 "explain": "Heat = faster particles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does liquid water take the shape of whatever cup you pour it into, while an ice cube keeps its own shape?",
+                "choices": [
+                  "Liquid particles can slide past each other; solid ice particles are locked in place.",
+                  "Ice cubes are heavier than water.",
+                  "Liquid water has no particles.",
+                  "Cups are magnetic."
+                ],
+                "answer": 0,
+                "hint": "Think about how tightly the tiny molecules are held together.",
+                "explain": "Think about how tightly the tiny molecules are held together."
               }
             ]
           },
@@ -275,7 +314,8 @@
                 "explain": "Liquid water becomes gas."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "science-1-3-density-buoyancy",
@@ -351,6 +391,18 @@
                   "Mentions trapping air",
                   "Mentions pushing aside more water"
                 ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and predict: A tight ball of clay sinks in water. How could you reshape that exact same clay so it floats?",
+                "look_for": [
+                  "Mentions bowl",
+                  "Mentions boat",
+                  "Mentions hollow",
+                  "Mentions air",
+                  "Mentions push water",
+                  "Hint if stuck: Think about trapping air inside a hollow shape!"
+                ]
               }
             ]
           },
@@ -379,7 +431,8 @@
               }
             ]
           },
-          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers."
+          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers.",
+          "depth": "full"
         },
         {
           "slug": "science-1-4-mixtures-reactions",
@@ -480,7 +533,8 @@
                 "explain": "You can't un-burn toast."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "science-1-5-oobleck",
@@ -557,7 +611,8 @@
                 "explain": "Slow movement lets grains slide."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -664,32 +719,118 @@
       ]
     },
     {
-      "slug": "science-2-forces-machines",
-      "title": "Forces, Energy & Simple Machines",
+      "slug": "science-2-motion-forces",
+      "title": "Motion, Friction & Gravity",
+      "summary": "Balanced vs. Unbalanced Forces. Gravity Pulls, Friction Grips. Gravity & Air Resistance.",
+      "big_idea": "Things keep doing what they're doing until an unbalanced force (a push, friction or gravity) changes it.",
       "quarter": 2,
-      "summary": "Pushes, pulls, friction and gravity, the six simple machines that multiply our strength, and energy that changes form but never vanishes.",
-      "big_idea": "Machines don't create energy; they trade force for distance. Energy changes form but is never destroyed.",
       "standards": [
         {
-          "framework": "NGSS",
-          "ref": "K-PS2-1 Effects of pushes and pulls on motion"
+          "framework": "Beast Academy",
+          "ref": "Science 3A Motion"
         },
         {
           "framework": "NGSS",
-          "ref": "3-PS2-1 Balanced and unbalanced forces (stretch)"
+          "ref": "3-PS2-1"
         },
         {
-          "framework": "NGSS",
-          "ref": "4-PS3-3 Energy changes when objects collide (stretch)"
-        },
-        {
-          "framework": "NGSS",
-          "ref": "K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function"
+          "framework": "Cambridge",
+          "ref": "Stage 3 Pf"
         }
       ],
       "pearls": [
         {
-          "slug": "science-2-1-gravity-friction",
+          "slug": "science-2-1-balanced-unbalanced-forces",
+          "title": "Balanced vs. Unbalanced Forces",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "forces",
+            "balanced_forces",
+            "motion"
+          ],
+          "interest_tags": [
+            "sports"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In a perfectly even tug-of-war, both teams are pulling as hard as they can, and nobody moves. How can so much force cause no motion?",
+            "concept": "A **force** is a push or pull. When two equal forces pull in opposite directions (like an even tug-of-war), forces are **balanced** and motion does not change. When one side pulls harder, forces are **unbalanced** and objects speed up, slow down, or turn!",
+            "narration": "Invisible arrows of force are pushing and pulling everything around you! A force is a push or pull. When two equal forces pull in opposite directions (like an even tug-of-war), forces are balanced and motion does not change. When one side pulls harder, forces are unbalanced and objects speed up, slow down, or turn!",
+            "parent_tip": "Do a gentle tug-of-war with a towel. Ask him to make it unbalanced on purpose."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A book is sitting completely still on a table. Gravity pulls it down. What keeps it from falling through the table?",
+                "choices": [
+                  "The table pushes UP with an equal, balanced force.",
+                  "Gravity turns off indoors.",
+                  "The book is lighter than air.",
+                  "Magnetism holds it."
+                ],
+                "answer": 0,
+                "hint": "If an object isn't accelerating, the forces acting on it must be balanced!",
+                "explain": "If an object isn't accelerating, the forces acting on it must be balanced!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two teams pull a rope equally hard. What happens?",
+                "choices": [
+                  "Nothing moves: the forces are balanced",
+                  "The rope snaps every time",
+                  "The stronger shoes win"
+                ],
+                "answer": 0,
+                "explain": "Equal and opposite forces cancel."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A soccer ball is rolling. You kick it from behind. What happens?",
+                "choices": [
+                  "It speeds up: unbalanced force",
+                  "It stops",
+                  "Nothing changes"
+                ],
+                "answer": 0,
+                "explain": "An unbalanced push changes motion."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Unbalanced forces can make an object…",
+                "choices": [
+                  "Speed up, slow down or turn",
+                  "Only stay still"
+                ],
+                "answer": 0,
+                "explain": "Any change in motion needs an unbalanced force."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A book resting on a table has…",
+                "choices": [
+                  "Balanced forces",
+                  "Unbalanced forces"
+                ],
+                "answer": 0,
+                "explain": "Gravity down, table up."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-2-2-gravity-friction",
           "title": "Gravity Pulls, Friction Grips",
           "difficulty": 2,
           "is_core": true,
@@ -757,6 +898,19 @@
                   "Explains less air pushes on the small ball",
                   "Mentions gravity pulls both"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "You roll a toy car down the same ramp onto three floors: ice, hardwood, and thick shag carpet. On which surface will the car travel the SHORTEST distance?",
+                "choices": [
+                  "Thick shag carpet",
+                  "Ice",
+                  "Hardwood",
+                  "All three are equal"
+                ],
+                "answer": 0,
+                "hint": "Rough, bumpy fibers grab the wheels and create the most friction!",
+                "explain": "Rough, bumpy fibers grab the wheels and create the most friction!"
               }
             ]
           },
@@ -774,10 +928,192 @@
                 "explain": "Gravity pulls toward Earth."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
-          "slug": "science-2-2-simple-machines",
+          "slug": "science-2-3-gravity-air-resistance",
+          "title": "Gravity & Air Resistance",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "gravity",
+            "air_resistance",
+            "fair_test"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "science-2-2-gravity-friction"
+          ],
+          "spark": {
+            "hook": "An astronaut on the Moon dropped a hammer and a feather at the same time. With no air, they landed together.",
+            "concept": "Gravity pulls heavy and light objects downward at the exact same acceleration! A feather falls slower than a rock only because **air resistance** (air friction) pushes up against the feather's wide, light surface.",
+            "narration": "Galileo's famous drop test! Why does a parachute slow you down? Gravity pulls heavy and light objects downward at the exact same acceleration! A feather falls slower than a rock only because air resistance (air friction) pushes up against the feather's wide, light surface.",
+            "parent_tip": "Do the flat-paper vs. crumpled-paper drop. Then drop two balls of different weights together."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and predict: If you drop a flat sheet of paper and a tightly crumpled ball of the EXACT same paper at the same time, which hits the floor first and why?",
+                "look_for": [
+                  "Mentions crumpled",
+                  "Mentions ball",
+                  "Mentions air",
+                  "Mentions resistance",
+                  "Mentions surface",
+                  "Hint if stuck: Both weigh the exact same—think about how much air each one has to push out of the way!"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "Without any air (like on the Moon), a hammer and a feather dropped together…",
+                "choices": [
+                  "Land at the same time",
+                  "Hammer lands first",
+                  "Feather floats away"
+                ],
+                "answer": 0,
+                "explain": "Gravity speeds them up equally; only air slows the feather."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does a parachute slow a skydiver down?",
+                "choices": [
+                  "Its big surface catches lots of air resistance",
+                  "It makes gravity weaker"
+                ],
+                "answer": 0,
+                "explain": "More surface, more air pushing back."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which falls fastest through air?",
+                "choices": [
+                  "A crumpled paper ball",
+                  "A flat sheet of the same paper"
+                ],
+                "answer": 0,
+                "explain": "Less surface for air to push on."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Air resistance pushes…",
+                "choices": [
+                  "Against falling objects",
+                  "Objects down faster"
+                ],
+                "answer": 0,
+                "explain": "It's air friction."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-2-osce-backyard-physics-inspector",
+          "title": "The Backyard Physics Inspector",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Toy car; Cardboard/book ramp; Towel; Measuring tape or ruler. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Build a ramp using a book and a cutting board/cardboard. Roll a toy car down the ramp onto 3 different surfaces (tile/wood, towel, carpet). Measure each roll distance with a ruler or tape measure, keep it a FAIR TEST, and explain what caused the difference.",
+          "materials": [
+            "Toy car",
+            "Cardboard/book ramp",
+            "Towel",
+            "Measuring tape or ruler"
+          ],
+          "twist_question": "What if we raise the ramp twice as high on the carpet? Predict what happens to the car's energy and distance, then test it!",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Accurately links surface roughness to friction and stopping distance."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Maintains fair-test controls (same release point, no pushing) and predicts steeper ramp = more speed/distance."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains results using terms like friction, gravity, and fair test."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-3-simple-machines",
+      "title": "Simple Machines & Mechanical Advantage",
+      "summary": "Levers, Ramps and Pulleys. Inclined Planes, Wedges & Screws. Pulleys, Wheels & Gears. Stored Energy, Moving Energy.",
+      "big_idea": "Simple machines trade distance for force, so a small push over a long way lifts something heavy.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "K-PS2-1 Effects of pushes and pulls on motion"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-1 Balanced and unbalanced forces (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-3 Energy changes when objects collide (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function"
+        },
+        {
+          "framework": "Beast Academy",
+          "ref": "Science 3A Forces"
+        },
+        {
+          "framework": "Cambridge",
+          "ref": "Stage 3 Pf"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the World Works"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-3-1-simple-machines",
           "title": "Levers, Ramps and Pulleys",
           "difficulty": 3,
           "is_core": true,
@@ -795,7 +1131,7 @@
             "castles"
           ],
           "prerequisites": [
-            "science-2-1-gravity-friction"
+            "science-2-2-gravity-friction"
           ],
           "spark": {
             "hook": "How did ancient builders lift stone blocks heavier than cars without engines? With machines so simple you use them every day.",
@@ -865,6 +1201,19 @@
                 ],
                 "answer": 0,
                 "explain": "The blades pivot around the screw."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You want to lift a heavy rock using a wooden plank and a fulcrum stone. Where should you place the fulcrum to use the LEAST effort?",
+                "choices": [
+                  "Close to the heavy rock",
+                  "Close to your hands",
+                  "Far away from the plank",
+                  "On top of the rock"
+                ],
+                "answer": 0,
+                "hint": "A longer handle on your side multiplies your pushing power!",
+                "explain": "A longer handle on your side multiplies your pushing power!"
               }
             ]
           },
@@ -883,13 +1232,200 @@
               }
             ]
           },
-          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf."
+          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf.",
+          "depth": "full"
         },
         {
-          "slug": "science-2-3-energy",
-          "title": "Stored Energy, Moving Energy",
+          "slug": "science-3-2-inclined-planes-wedges-screws",
+          "title": "Inclined Planes, Wedges & Screws",
           "difficulty": 3,
           "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "simple_machines",
+            "inclined_planes",
+            "wedges",
+            "screws"
+          ],
+          "interest_tags": [
+            "vehicles",
+            "mountains"
+          ],
+          "prerequisites": [
+            "science-3-1-simple-machines"
+          ],
+          "spark": {
+            "hook": "A screw, an axe and a wheelchair ramp are secretly the same machine.",
+            "concept": "An **inclined plane** (ramp) trades extra distance for less lifting force. A **wedge** (axe, knife, front of a boat) is two ramps back-to-back that split things apart. A **screw** is simply a tiny ramp wrapped around a cylinder!",
+            "narration": "Spot the hidden ramps disguised as axes, zippers, and spiral staircases! An inclined plane (ramp) trades extra distance for less lifting force. A wedge (axe, knife, front of a boat) is two ramps back-to-back that split things apart. A screw is simply a tiny ramp wrapped around a cylinder!",
+            "parent_tip": "Wrap a paper right-triangle around a pencil: the slope becomes a screw thread."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why do mountain roads zigzag in switchbacks instead of going straight up the cliff?",
+                "choices": [
+                  "Longer gentle ramps require less force from car engines.",
+                  "Road builders forgot their rulers.",
+                  "Cars cannot drive straight.",
+                  "Zigzags make the mountain shorter."
+                ],
+                "answer": 0,
+                "hint": "Think of the trade-off: longer distance = less force!",
+                "explain": "Think of the trade-off: longer distance = less force!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "An axe blade is a…",
+                "choices": [
+                  "Wedge",
+                  "Pulley",
+                  "Lever"
+                ],
+                "answer": 0,
+                "explain": "Two ramps back to back that split wood."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A screw is really…",
+                "choices": [
+                  "A ramp wrapped around a cylinder",
+                  "A tiny wheel",
+                  "A lever"
+                ],
+                "answer": 0,
+                "explain": "Wrap a slope around a pencil and see."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A longer, gentler ramp means…",
+                "choices": [
+                  "Less force over more distance",
+                  "More force over less distance"
+                ],
+                "answer": 0,
+                "explain": "The trade-off of every simple machine."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The front of a boat that splits the water works like a…",
+                "choices": [
+                  "Wedge",
+                  "Pulley"
+                ],
+                "answer": 0,
+                "explain": "It's shaped to split."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-3-3-pulleys-wheels-gears",
+          "title": "Pulleys, Wheels & Gears",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "simple_machines",
+            "pulleys",
+            "gears",
+            "wheel_and_axle"
+          ],
+          "interest_tags": [
+            "vehicles",
+            "robots"
+          ],
+          "prerequisites": [
+            "science-3-2-inclined-planes-wedges-screws"
+          ],
+          "spark": {
+            "hook": "How does a tiny kid lift a heavy flag to the top of a pole? A wheel, a rope, and gravity on your side.",
+            "concept": "A **pulley** uses a grooved wheel and rope to change the direction of your pull (pulling DOWN with gravity is easier than lifting UP). Adding more pulleys splits the load's weight across multiple ropes!",
+            "narration": "See how cranes lift steel beams 50 stories into the sky using ropes and wheels! A pulley uses a grooved wheel and rope to change the direction of your pull (pulling DOWN with gravity is easier than lifting UP). Adding more pulleys splits the load's weight across multiple ropes!",
+            "parent_tip": "Look at bike gears together. Count teeth on the front and back gear and turn the pedal once."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and name TWO simple machines hidden on a regular bicycle, and explain what each one does.",
+                "look_for": [
+                  "Mentions wheel",
+                  "Mentions axle",
+                  "Mentions lever",
+                  "Mentions gears",
+                  "Mentions pulley",
+                  "Mentions screw",
+                  "Hint if stuck: Look at the wheels, the brake handles, the pedals, and the chain gears!"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "A single pulley at the top of a flagpole helps because…",
+                "choices": [
+                  "You can pull down to lift the flag up",
+                  "It makes the flag lighter"
+                ],
+                "answer": 0,
+                "explain": "It changes the direction of the pull."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Using two pulleys together lets you…",
+                "choices": [
+                  "Split the load across more rope, so you pull with less force",
+                  "Make the load disappear"
+                ],
+                "answer": 0,
+                "explain": "More rope, less force, more pulling distance."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a bike, a big front gear and a small back gear make the wheel…",
+                "choices": [
+                  "Turn many times per pedal: faster but harder",
+                  "Turn slower"
+                ],
+                "answer": 0,
+                "explain": "Gears trade force for speed."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A doorknob is a…",
+                "choices": [
+                  "Wheel and axle",
+                  "Wedge"
+                ],
+                "answer": 0,
+                "explain": "A big wheel turning a small axle."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-3-4-energy",
+          "title": "Stored Energy, Moving Energy",
+          "difficulty": 3,
+          "is_core": false,
           "minutes": 13,
           "xp": 12,
           "concept_tags": [
@@ -903,7 +1439,7 @@
             "sports"
           ],
           "prerequisites": [
-            "science-2-1-gravity-friction"
+            "science-2-2-gravity-friction"
           ],
           "spark": {
             "hook": "A roller coaster has no engine on its biggest drop. Where does all that speed come from?",
@@ -970,57 +1506,56 @@
                 "explain": "Motion = kinetic."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
         {
-          "slug": "science-2-osce-bridge-inspector",
-          "title": "The Bridge Inspector",
-          "minutes": 8,
+          "slug": "science-3-osce-lever-lift-challenge",
+          "title": "The Lever Lift Challenge",
+          "minutes": 15,
           "xp": 25,
-          "setup": "Place two stacks of books 6 inches apart. Give him 10 index cards, 30 cm of tape and a cup of pennies.",
-          "scenario_prompt": "Say: 'The town needs a bridge across the 6-inch river. Build one from these cards and tape. Predict how many pennies it will hold, then test it.'",
+          "setup": "Lay out: 12-inch sturdy ruler; Marker or triangular block (fulcrum); Heavy hardcover book. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Use a sturdy ruler (lever) and a thick marker or wooden block (fulcrum) to lift a heavy hardcover book using ONLY one finger. Test 3 different fulcrum positions (near your finger, in the middle, near the book) and prove which gives the greatest mechanical advantage.",
           "materials": [
-            "10 index cards",
-            "Tape",
-            "Pennies",
-            "Books",
-            "Ruler"
+            "12-inch sturdy ruler",
+            "Marker or triangular block (fulcrum)",
+            "Heavy hardcover book"
           ],
-          "twist_question": "'Flood season! The river widens to 8 inches. Redesign your bridge to hold at least as many pennies.'",
+          "twist_question": "Notice how high the book actually rose when it was easiest to lift. What is the 'hidden cost' (trade-off) of using less force?",
           "rubric": [
             {
               "key": "concept",
               "label": "Conceptual Accuracy",
-              "prompt": "Did he use shape (folds, beams, arches) to make the cards stronger?",
+              "prompt": "Is the core idea right?",
               "max": 2,
               "levels": {
-                "0": "Flat card only.",
-                "1": "Some folding, without a reason.",
-                "2": "Deliberate folds or layers, explaining they resist bending."
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Identifies fulcrum near the load as requiring the least force."
               }
             },
             {
               "key": "transfer",
               "label": "Real-World Transfer",
-              "prompt": "Did his redesign handle the longer span?",
+              "prompt": "Can he use it when the twist changes the problem?",
               "max": 2,
               "levels": {
-                "0": "Collapsed with no changes.",
-                "1": "Improved with hints.",
-                "2": "Added supports or stiffer beams on his own."
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Recognizes the force-vs-distance trade-off (pushed finger farther, book rose less)."
               }
             },
             {
               "key": "articulation",
               "label": "Articulation",
-              "prompt": "Could he explain why the new design is stronger?",
+              "prompt": "Can he explain why, in his own words?",
               "max": 2,
               "levels": {
-                "0": "No explanation.",
-                "1": "'It has more cards.'",
-                "2": "Explains how the shape spreads the pennies' weight."
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses terms lever, fulcrum, load, and effort accurately."
               }
             }
           ]
@@ -1028,11 +1563,11 @@
       ]
     },
     {
-      "slug": "science-3-earth-ecosystems",
-      "title": "Earth Systems & Ecosystems",
+      "slug": "science-4-weather-water",
+      "title": "Weather, Atmosphere & Water Cycle",
+      "summary": "The Never-Ending Water Journey. Air Pressure, Wind & Coastal Fog. Cloud Detective (Cumulus, Stratus, Cirrus). Moving Plates, Wearing Rock.",
+      "big_idea": "The sun powers the water cycle, and air pressure and temperature differences make wind and weather.",
       "quarter": 3,
-      "summary": "Water that travels in a never-ending loop, food webs where every creature matters, and a planet whose surface slowly moves and wears away.",
-      "big_idea": "Earth is a set of connected systems. Change one part, and the effects ripple through the rest.",
       "standards": [
         {
           "framework": "NGSS",
@@ -1053,11 +1588,23 @@
         {
           "framework": "IB PYP",
           "ref": "Sharing the planet"
+        },
+        {
+          "framework": "Beast Academy",
+          "ref": "Science 3B Weather"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-ESS2"
+        },
+        {
+          "framework": "Cambridge",
+          "ref": "Stage 3 Es"
         }
       ],
       "pearls": [
         {
-          "slug": "science-3-1-water-cycle-weather",
+          "slug": "science-4-1-water-cycle-weather",
           "title": "The Never-Ending Water Journey",
           "difficulty": 2,
           "is_core": true,
@@ -1127,6 +1674,19 @@
                 ],
                 "answer": 0,
                 "explain": "A rain gauge collects and measures rain."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do tiny water droplets form on the OUTSIDE of an ice-cold glass of lemonade on a warm day?",
+                "choices": [
+                  "Water vapor in the warm air cooled and condensed on the glass.",
+                  "Lemonade leaked through solid glass.",
+                  "The ice melted through the wall.",
+                  "Rain fell indoors."
+                ],
+                "answer": 0,
+                "hint": "Warm invisible gas + cold surface = condensation!",
+                "explain": "Warm invisible gas + cold surface = condensation!"
               }
             ]
           },
@@ -1144,111 +1704,103 @@
                 "explain": "Vapor cools into droplets."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
-          "slug": "science-3-2-food-webs",
-          "title": "Food Webs & Trophic Cascades",
-          "difficulty": 4,
+          "slug": "science-4-2-air-pressure-wind-coastal",
+          "title": "Air Pressure, Wind & Coastal Fog",
+          "difficulty": 3,
           "is_core": true,
           "minutes": 15,
-          "xp": 15,
+          "xp": 10,
           "concept_tags": [
-            "ecosystems",
-            "food_webs",
-            "systems_thinking",
-            "decomposers"
+            "air_pressure_wind"
           ],
-          "interest_tags": [
-            "animals",
-            "nature"
+          "interest_tags": [],
+          "prerequisites": [
+            "science-4-1-water-cycle-weather"
           ],
-          "prerequisites": [],
           "spark": {
-            "hook": "When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?",
-            "concept": "Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.",
-            "narration": "The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!",
-            "parent_tip": "Build a web with yarn: each family member is a creature holding strings. 'Remove' one and see who feels the tug."
+            "hook": "Uncover the invisible engine that drives wind and Bay Area coastal fog!",
+            "concept": "Air has weight! Warm air expands and rises (**low pressure**); cool air sinks (**high pressure**). **Wind** is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!",
+            "narration": "Uncover the invisible engine that drives wind and Bay Area coastal fog! Air has weight! Warm air expands and rises (low pressure); cool air sinks (high pressure). Wind is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
           },
           "check": {
-            "type": "drag_drop",
+            "type": "multiple_choice",
             "pass_percent": 75,
             "items": [
               {
-                "kind": "order",
-                "prompt": "Order this food chain from the sun to the top predator.",
-                "items": [
-                  "Sun",
-                  "Grass",
-                  "Rabbit",
-                  "Fox"
-                ],
-                "explain": "Energy flows from the sun upward."
-              },
-              {
                 "kind": "choice",
-                "prompt": "If all the frogs in a pond disappeared, what might happen to the insects they eat?",
+                "prompt": "On a sunny afternoon, land heats up faster than the ocean, causing warm inland air to rise. Which way does the cool ocean breeze blow?",
                 "choices": [
-                  "Insects could increase a lot",
-                  "Insects would vanish too"
+                  "From the cool ocean toward the warm land",
+                  "Straight down into the ground",
+                  "From the land out to space",
+                  "Air never moves"
                 ],
                 "answer": 0,
-                "explain": "Fewer predators, more prey."
-              },
-              {
-                "kind": "choice",
-                "prompt": "Wolves eat deer, and deer eat young saplings. If all the wolves disappear, what happens to the forest over 10 years?",
-                "choices": [
-                  "Deer boom, saplings get eaten, the forest thins",
-                  "Nothing changes",
-                  "The forest grows faster"
-                ],
-                "answer": 0,
-                "explain": "A trophic cascade: losing a predator ripples down."
-              },
-              {
-                "kind": "choice",
-                "prompt": "Which is a decomposer?",
-                "choices": [
-                  "Mushroom",
-                  "Hawk",
-                  "Deer"
-                ],
-                "answer": 0,
-                "explain": "Fungi break down dead material."
-              },
+                "hint": "Cool air rushes in to replace the rising warm air!",
+                "explain": "Cool air rushes in to replace the rising warm air!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "science-4-3-cloud-detective",
+          "title": "Cloud Detective (Cumulus, Stratus, Cirrus)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "cloud_detective"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-4-2-air-pressure-wind-coastal"
+          ],
+          "spark": {
+            "hook": "Look up! Read the clouds to predict tomorrow's weather.",
+            "concept": "Clouds are sky forecasts: **Cumulus** (puffy cotton balls = fair weather, unless they tower into dark *cumulonimbus* storm anvils), **Stratus** (flat grey blankets = drizzle/fog), **Cirrus** (high wispy ice feathers = weather changing soon).",
+            "narration": "Look up! Read the clouds to predict tomorrow's weather. Clouds are sky forecasts: Cumulus (puffy cotton balls = fair weather, unless they tower into dark cumulonimbus storm anvils), Stratus (flat grey blankets = drizzle/fog), Cirrus (high wispy ice feathers = weather changing soon).",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
               {
                 "kind": "voice",
-                "prompt": "Pick an animal you love. What does it eat, what eats it, and what would change if it disappeared?",
+                "prompt": "Tap the mic and describe the difference between fluffy Cumulus clouds and flat Stratus clouds.",
                 "look_for": [
-                  "Names food and predator correctly",
-                  "Describes at least one ripple effect",
-                  "Uses words like producer, consumer or decomposer"
+                  "Mentions puffy",
+                  "Mentions cotton",
+                  "Mentions flat",
+                  "Mentions blanket",
+                  "Mentions fog",
+                  "Hint if stuck: Stratus sounds like 'stratosphere/layers'—a flat blanket!"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": [
-              {
-                "kind": "choice",
-                "prompt": "Plants are called producers because…",
-                "choices": [
-                  "they make food from sunlight",
-                  "they eat animals"
-                ],
-                "answer": 0,
-                "explain": "Photosynthesis."
-              }
-            ]
-          }
+            "items": []
+          },
+          "depth": "outline"
         },
         {
-          "slug": "science-3-3-plates-erosion",
+          "slug": "science-4-4-plates-erosion",
           "title": "Moving Plates, Wearing Rock",
           "difficulty": 4,
-          "is_core": true,
+          "is_core": false,
           "minutes": 14,
           "xp": 15,
           "concept_tags": [
@@ -1329,12 +1881,61 @@
                 "explain": "Seconds versus millions of years."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
         {
-          "slug": "science-3-osce-weather-reporter",
+          "slug": "science-4-osce-foster-city-meteorologist",
+          "title": "The Foster City Meteorologist",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: 3-5 day weather log; Simple thermometer or weather app reading. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Observe the sky, wind direction, and temperature outside for 3–5 days (record in a mini log). Then deliver a 60-second TV Weather Forecast explaining what cloud type you saw today and how evaporation/condensation or bay breezes shaped our local weather.",
+          "materials": [
+            "3-5 day weather log",
+            "Simple thermometer or weather app reading"
+          ],
+          "twist_question": "A viewer asks: 'Wait—what is the difference between WEATHER today and Foster City's CLIMATE?' Answer live on air!",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly identifies cloud type and uses water-cycle/wind concepts accurately."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Distinguishes weather (today's conditions) from climate (long-term seasonal pattern)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Presents data clearly and enthusiastically like a real broadcaster."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "science-4-osce-weather-reporter",
           "title": "The Weather Reporter",
           "minutes": 6,
           "xp": 25,
@@ -1378,6 +1979,535 @@
                 "0": "No reason given.",
                 "1": "A reason without data.",
                 "2": "Pointed to a pattern in his own data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-5-ecosystems",
+      "title": "Ecosystems, Food Webs & Energy Flow",
+      "summary": "Producers, Consumers & Decomposers. Food Webs & Trophic Cascades. Adaptations & Human Stewardship.",
+      "big_idea": "Energy flows from the sun through producers, consumers and decomposers, and every link matters.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "2-LS4 / 5-LS2"
+        },
+        {
+          "framework": "Cambridge",
+          "ref": "Stage 3-4 Be"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-5-1-producers-consumers-decomposers",
+          "title": "Producers, Consumers & Decomposers",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "producers_consumers_decomposers"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Trace solar energy as it flows through every living thing on Earth!",
+            "concept": "Almost all energy on Earth starts at the **Sun**. **Producers** (plants/algae) capture sunlight to make food. **Consumers** eat plants or animals. **Decomposers** (fungi, worms, bacteria) recycle dead matter back into rich soil!",
+            "narration": "Trace solar energy as it flows through every living thing on Earth! Almost all energy on Earth starts at the Sun. Producers (plants/algae) capture sunlight to make food. Consumers eat plants or animals. Decomposers (fungi, worms, bacteria) recycle dead matter back into rich soil!",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What would happen to a forest if all DECOMPOSERS (mushrooms, worms, bacteria) disappeared?",
+                "choices": [
+                  "Dead leaves and logs would pile up forever and soil would lose its nutrients.",
+                  "Trees would grow twice as fast.",
+                  "Animals would stop breathing.",
+                  "Sunlight would turn off."
+                ],
+                "answer": 0,
+                "hint": "Decomposers are nature's recycling crew!",
+                "explain": "Decomposers are nature's recycling crew!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "science-5-2-food-webs",
+          "title": "Food Webs & Trophic Cascades",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "ecosystems",
+            "food_webs",
+            "systems_thinking",
+            "decomposers"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?",
+            "concept": "Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.",
+            "narration": "The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!",
+            "parent_tip": "Build a web with yarn: each family member is a creature holding strings. 'Remove' one and see who feels the tug."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order this food chain from the sun to the top predator.",
+                "items": [
+                  "Sun",
+                  "Grass",
+                  "Rabbit",
+                  "Fox"
+                ],
+                "explain": "Energy flows from the sun upward."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If all the frogs in a pond disappeared, what might happen to the insects they eat?",
+                "choices": [
+                  "Insects could increase a lot",
+                  "Insects would vanish too"
+                ],
+                "answer": 0,
+                "explain": "Fewer predators, more prey."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Wolves eat deer, and deer eat young saplings. If all the wolves disappear, what happens to the forest over 10 years?",
+                "choices": [
+                  "Deer boom, saplings get eaten, the forest thins",
+                  "Nothing changes",
+                  "The forest grows faster"
+                ],
+                "answer": 0,
+                "explain": "A trophic cascade: losing a predator ripples down."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a decomposer?",
+                "choices": [
+                  "Mushroom",
+                  "Hawk",
+                  "Deer"
+                ],
+                "answer": 0,
+                "explain": "Fungi break down dead material."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick an animal you love. What does it eat, what eats it, and what would change if it disappeared?",
+                "look_for": [
+                  "Names food and predator correctly",
+                  "Describes at least one ripple effect",
+                  "Uses words like producer, consumer or decomposer"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "In California coastal waters: Kelp -> Sea Urchins -> Sea Otters. If Sea Otters return and grow in number, what happens to the Kelp forest?",
+                "choices": [
+                  "Kelp grows healthier because otters keep urchin numbers in check.",
+                  "Kelp disappears completely.",
+                  "Otters eat all the kelp.",
+                  "Nothing changes."
+                ],
+                "answer": 0,
+                "hint": "More otters = fewer urchins = more surviving kelp!",
+                "explain": "More otters = fewer urchins = more surviving kelp!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Plants are called producers because…",
+                "choices": [
+                  "they make food from sunlight",
+                  "they eat animals"
+                ],
+                "answer": 0,
+                "explain": "Photosynthesis."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-5-3-adaptations-human-stewardship",
+          "title": "Adaptations & Human Stewardship",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "adaptations_human_stewardship"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-5-2-food-webs"
+          ],
+          "spark": {
+            "hook": "Spot the survival superpowers built into Bay Area wildlife!",
+            "concept": "Every organism has **structural** (pelican pouch, webbed feet) and **behavioral** (migration, burrowing) adaptations suited to its habitat. Healthy cities protect local wetlands and bays so wildlife and humans thrive together.",
+            "narration": "Spot the survival superpowers built into Bay Area wildlife! Every organism has structural (pelican pouch, webbed feet) and behavioral (migration, burrowing) adaptations suited to its habitat. Healthy cities protect local wetlands and bays so wildlife and humans thrive together.",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and name ONE structural adaptation of a bird or ocean animal, and explain how it helps it survive.",
+                "look_for": [
+                  "Mentions beak",
+                  "Mentions webbed",
+                  "Mentions feathers",
+                  "Mentions fins",
+                  "Mentions camouflage",
+                  "Mentions survive",
+                  "Hint if stuck: Think of a pelican's scoop beak, a heron's long legs, or a seal's blubber!"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-5-osce-baylands-ecologist",
+          "title": "The Baylands Ecologist",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: iPhone camera (optional); Paper and colored pencils. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Take a short walk to the Foster City Lagoon, Leo J. Ryan Park, or Bay Trail (or your backyard). Spot/photograph 3 living (biotic) organisms and 2 non-living (abiotic) factors, then draw a local mini food web showing how energy flows from the Sun through them.",
+          "materials": [
+            "iPhone camera (optional)",
+            "Paper and colored pencils"
+          ],
+          "twist_question": "Suppose plastic trash washes into the lagoon. Point to where in your food web it causes harm and propose 1 practical action our family or city can take.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly labels biotic/abiotic factors and draws arrows pointing in the direction of energy flow (Sun -> Producer -> Consumer)."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Traces human impact realistically and suggests an actionable conservation step."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses producer, consumer, decomposer, and adaptation accurately."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-6-engineering-design",
+      "title": "Iterative Engineering Design Capstone",
+      "summary": "Criteria, Constraints & Blueprints. Why Triangles & Corrugation Are Super Strong. Fail Fast, Measure & Iterate (V1 -> V2).",
+      "big_idea": "Engineers define the problem, build, test, measure and improve, and failure is data.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1 / 3-5-ETS1"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the World Works"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-6-1-criteria-constraints-blueprints",
+          "title": "Criteria, Constraints & Blueprints",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "criteria_constraints_blueprints"
+          ],
+          "interest_tags": [],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Think like a NASA or Bay Bridge structural engineer!",
+            "concept": "Every real engineering mission has **Criteria** (what success looks like: 'must span 6 inches and hold 20 pennies') and **Constraints** (limits: 'only 10 index cards, tape, and 15 minutes'). Always sketch a blueprint BEFORE touching tape!",
+            "narration": "Think like a NASA or Bay Bridge structural engineer! Every real engineering mission has Criteria (what success looks like: 'must span 6 inches and hold 20 pennies') and Constraints (limits: 'only 10 index cards, tape, and 15 minutes'). Always sketch a blueprint BEFORE touching tape!",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a bridge challenge, 'You may only use 10 index cards and 1 foot of tape' is an example of a:",
+                "choices": [
+                  "Constraint (limit)",
+                  "Hypothesis",
+                  "Variable",
+                  "Conclusion"
+                ],
+                "answer": 0,
+                "hint": "Constraints are the rules and limits you must work inside!",
+                "explain": "Constraints are the rules and limits you must work inside!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "science-6-2-why-triangles-corrugation-are",
+          "title": "Why Triangles & Corrugation Are Super Strong",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "why_triangles_corrugation"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-6-1-criteria-constraints-blueprints"
+          ],
+          "spark": {
+            "hook": "Turn flimsy paper into a skyscraper-grade beam using geometry!",
+            "concept": "A flat sheet of paper flops under 1 penny. Fold that exact same paper into **accordion pleats (triangles)** or roll it into a **cylinder**, and it can hold a heavy book! Shapes distribute weight and resist bending.",
+            "narration": "Turn flimsy paper into a skyscraper-grade beam using geometry! A flat sheet of paper flops under 1 penny. Fold that exact same paper into accordion pleats (triangles) or roll it into a cylinder, and it can hold a heavy book! Shapes distribute weight and resist bending.",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why do steel bridges (like the San Mateo–Hayward or Golden Gate approaches) use tons of triangles in their trusses?",
+                "choices": [
+                  "Triangles cannot be squished out of shape without bending a side.",
+                  "Triangles use less paint.",
+                  "Squares are invisible.",
+                  "Circles are illegal on bridges."
+                ],
+                "answer": 0,
+                "hint": "Push on the corner of a square and it leans; push on a triangle and it locks rigid!",
+                "explain": "Push on the corner of a square and it leans; push on a triangle and it locks rigid!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        },
+        {
+          "slug": "science-6-3-fail-fast-measure-iterate",
+          "title": "Fail Fast, Measure & Iterate (V1 -> V2)",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "fail_fast_measure"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "science-6-2-why-triangles-corrugation-are"
+          ],
+          "spark": {
+            "hook": "Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable!",
+            "concept": "In engineering, a collapsed prototype isn't a 'bad grade'—it's **gold-mine data**! Watch *where* Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.",
+            "narration": "Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable! In engineering, a collapsed prototype isn't a 'bad grade'—it's gold-mine data! Watch where Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.",
+            "parent_tip": "Let him predict before he tests. Write the prediction down so he can compare it with what happened."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and explain: If your paper bridge sags right in the middle when you add coins, what is ONE structural upgrade you would make for Version 2?",
+                "look_for": [
+                  "Mentions fold",
+                  "Mentions triangle",
+                  "Mentions arch",
+                  "Mentions beam",
+                  "Mentions cylinder",
+                  "Mentions middle",
+                  "Hint if stuck: Think about folding pleats, adding an arch underneath, or rolling tubes!"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": []
+          },
+          "depth": "outline"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-6-osce-bridge-inspector-capstone",
+          "title": "The Bridge Inspector Capstone",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: 8 index cards; 12 inches masking tape; 2 stacks of books (6 inches apart); 30-50 pennies; Ruler. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Criteria: Build a bridge spanning a 6-inch gap between two stacks of books that holds at least 25 pennies. Constraints: Only 8 index cards and 12 inches of masking tape. Sketch your blueprint, build V1, test to failure, then iterate V2 to beat V1's record!",
+          "materials": [
+            "8 index cards",
+            "12 inches masking tape",
+            "2 stacks of books (6 inches apart)",
+            "30-50 pennies",
+            "Ruler"
+          ],
+          "twist_question": "Earthquake test! Gently shake one book stack. How did your bridge react, and what could engineers add to make bridges earthquake-resistant in California?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses structural geometry (folds, tubes, arches, or triangles) rather than flat paper."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Diagnoses V1's failure point accurately and improves load capacity in V2."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains criteria, constraints, and why the chosen shape distributed force."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "science-6-osce-bridge-inspector",
+          "title": "The Bridge Inspector",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Place two stacks of books 6 inches apart. Give him 10 index cards, 30 cm of tape and a cup of pennies.",
+          "scenario_prompt": "Say: 'The town needs a bridge across the 6-inch river. Build one from these cards and tape. Predict how many pennies it will hold, then test it.'",
+          "materials": [
+            "10 index cards",
+            "Tape",
+            "Pennies",
+            "Books",
+            "Ruler"
+          ],
+          "twist_question": "'Flood season! The river widens to 8 inches. Redesign your bridge to hold at least as many pennies.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he use shape (folds, beams, arches) to make the cards stronger?",
+              "max": 2,
+              "levels": {
+                "0": "Flat card only.",
+                "1": "Some folding, without a reason.",
+                "2": "Deliberate folds or layers, explaining they resist bending."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did his redesign handle the longer span?",
+              "max": 2,
+              "levels": {
+                "0": "Collapsed with no changes.",
+                "1": "Improved with hints.",
+                "2": "Added supports or stiffer beams on his own."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why the new design is stronger?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It has more cards.'",
+                "2": "Explains how the shape spreads the pennies' weight."
               }
             }
           ]

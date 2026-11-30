@@ -56,6 +56,11 @@ export type Pearl = {
   review: { minutes: number; items: AvItem[] };
   /** Optional "go further" challenge for an accelerating child. */
   extension?: string;
+  /**
+   * "full" = hand-built Pearl with CPA steps and a review set. "outline" = imported from the
+   * year plan with its questions only; the review falls back to the check items until it's deepened.
+   */
+  depth?: "full" | "outline";
 };
 
 export type RubricCriterion = {

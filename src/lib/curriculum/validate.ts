@@ -35,8 +35,9 @@ export function validateCurriculum(subjects: SubjectCurriculum[], diagnostic?: D
         if (p.difficulty < 1 || p.difficulty > 5) errors.push(`${pat}: difficulty must be 1–5`);
         if (p.minutes < 1 || p.minutes > 60) errors.push(`${pat}: minutes must be 1–60`);
         if (p.check.pass_percent !== 75) errors.push(`${pat}: pass_percent should be 75 (the review rule)`);
-        if (p.check.items.length < 3) errors.push(`${pat}: AV check needs at least 3 items`);
-        if (!p.review.items.length) errors.push(`${pat}: review needs at least 1 item`);
+        const outline = p.depth === "outline";
+        if (p.check.items.length < (outline ? 1 : 3)) errors.push(`${pat}: AV check needs at least ${outline ? 1 : 3} items`);
+        if (!outline && !p.review.items.length) errors.push(`${pat}: review needs at least 1 item`);
         if (!p.spark.hook || !p.spark.concept || !p.spark.narration) errors.push(`${pat}: spark needs hook, concept and narration`);
         for (const pre of p.prerequisites) {
           if (pre === p.slug) errors.push(`${pat}: lists itself as a prerequisite`);

@@ -107,6 +107,19 @@
                   "Includes small steps (loosen laces, open the shoe)",
                   "Revises after seeing the robot fail"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot is facing North on a grid. The treasure is 2 steps straight ahead, then 1 step to the right. Which algorithm reaches it?",
+                "choices": [
+                  "Forward, Forward, Turn Right, Forward",
+                  "Forward, Turn Right, Forward, Forward",
+                  "Turn Right, Forward, Forward",
+                  "Forward, Forward, Forward"
+                ],
+                "answer": 0,
+                "hint": "Trace the robot's nose! Turning right only rotates the robot—it still needs a Forward step.",
+                "explain": "Trace the robot's nose! Turning right only rotates the robot—it still needs a Forward step."
               }
             ]
           },
@@ -124,7 +137,8 @@
                 "explain": "A precise recipe."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-1-2-loops-conditionals",
@@ -197,6 +211,32 @@
                   "Has an action (THEN …)",
                   "Has an alternative (ELSE …)"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot runs: REPEAT 3 TIMES { Step Forward 2, Jump 1 }. How many total steps forward does the robot take?",
+                "choices": [
+                  "6 steps",
+                  "3 steps",
+                  "5 steps",
+                  "9 steps"
+                ],
+                "answer": 0,
+                "hint": "3 loops × 2 steps each loop = 6 steps!",
+                "explain": "3 loops × 2 steps each loop = 6 steps!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Rule: IF card is RED, score +2 points. ELSE, score -1 point. You draw Red, Black, Red. What is your score?",
+                "choices": [
+                  "3 points",
+                  "4 points",
+                  "1 point",
+                  "5 points"
+                ],
+                "answer": 0,
+                "hint": "+2 (Red), -1 (Black -> 1), +2 (Red -> 3)!",
+                "explain": "+2 (Red), -1 (Black -> 1), +2 (Red -> 3)!"
               }
             ]
           },
@@ -210,7 +250,8 @@
                 "explain": "5 × 2 = 10."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-1-3-decomposition-debugging",
@@ -282,6 +323,30 @@
                   "Covers guests, food, decorations or place",
                   "Mentions keeping it secret or timing"
                 ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "To brush teeth, a robot ran: 1. Put toothpaste on brush. 2. Open toothpaste cap. 3. Brush teeth. Which two steps need to be swapped?",
+                "choices": [
+                  "Steps 1 and 2",
+                  "Steps 2 and 3",
+                  "Steps 1 and 3",
+                  "No swap needed"
+                ],
+                "answer": 0,
+                "hint": "You can't squeeze toothpaste out before opening the cap!",
+                "explain": "You can't squeeze toothpaste out before opening the cap!"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and decompose 'Throw a surprise birthday party' into 4 clear mini-missions.",
+                "look_for": [
+                  "Mentions guests",
+                  "Mentions food",
+                  "Mentions decorations",
+                  "Mentions plan",
+                  "Hint if stuck: Think: Who is coming? What will they eat? Where will it happen? How do we keep it secret?"
+                ]
               }
             ]
           },
@@ -299,7 +364,8 @@
                 "explain": "Big task → mini-missions."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -485,7 +551,8 @@
                 "explain": "You touch it (input) and it shows things (output)."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-2-2-files-and-typing",
@@ -575,7 +642,8 @@
               }
             ]
           },
-          "extension": "Type your full name and a sentence without looking at the keyboard. Time it, then try to beat it next week."
+          "extension": "Type your full name and a sentence without looking at the keyboard. Time it, then try to beat it next week.",
+          "depth": "full"
         },
         {
           "slug": "digital-2-3-internet-safety",
@@ -687,7 +755,8 @@
                 "explain": "Passwords stay private."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -764,6 +833,14 @@
         {
           "framework": "CSTA",
           "ref": "1B-AP-10 Programs that include sequences, events, loops and conditionals (stretch)"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-10"
+        },
+        {
+          "framework": "Cross-curricular",
+          "ref": "Scratch / Python Readiness"
         }
       ],
       "pearls": [
@@ -838,6 +915,18 @@
                   "Explains each block",
                   "Program runs as described"
                 ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and invent TWO 'WHEN -> THEN' event rules for a space-explorer video game.",
+                "look_for": [
+                  "Mentions when",
+                  "Mentions then",
+                  "Mentions if",
+                  "Mentions press",
+                  "Mentions touch",
+                  "Hint if stuck: Example: 'WHEN the ship touches an asteroid, THEN lose 1 shield!'"
+                ]
               }
             ]
           },
@@ -856,7 +945,8 @@
                 "explain": "Sequence matters."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-3-2-coordinates-motion",
@@ -877,7 +967,7 @@
           ],
           "prerequisites": [
             "digital-3-1-sprites-events",
-            "math-4-4-arrays-scaling"
+            "math-6-3-arrays-scaling"
           ],
           "spark": {
             "hook": "How does a game know exactly where your spaceship is? Every spot on the screen has an address made of two numbers.",
@@ -937,7 +1027,8 @@
                 "explain": "0 − 30 = −30."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-3-3-variables-games",
@@ -1021,7 +1112,8 @@
               }
             ]
           },
-          "extension": "Add a timer variable that counts down from 30 and ends the game at 0."
+          "extension": "Add a timer variable that counts down from 30 and ends the game at 0.",
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -1068,6 +1160,54 @@
                 "0": "No.",
                 "1": "Explained the general idea.",
                 "2": "Explained specific blocks and why they're there."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "digital-3-osce-card-game-algorithm-designer",
+          "title": "The Card-Game Algorithm Designer",
+          "minutes": 15,
+          "xp": 25,
+          "setup": "Lay out: Deck of playing cards; Paper and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Using a standard deck of playing cards, write a 3-rule 'Robot Card Game' on paper that uses at least ONE Loop ('Repeat 5 times') and ONE Conditional ('IF heart/diamond THEN ..., ELSE ...'). Test it with me for 5 rounds!",
+          "materials": [
+            "Deck of playing cards",
+            "Paper and marker"
+          ],
+          "twist_question": "Add a nested twist: 'IF it is a face card (J, Q, K), double the points!' Trace one tricky card to prove your code has no bugs.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly applies both Loop and IF/THEN/ELSE logic with zero ambiguity."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Integrates the nested twist cleanly and handles edge cases."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Traces the rules step-by-step like a computer executing code."
               }
             }
           ]
@@ -1189,7 +1329,8 @@
                 "explain": "Closed loop."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-4-2-conductors-insulators",
@@ -1281,7 +1422,8 @@
                 "explain": "Metals conduct."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-4-3-switches-series-parallel",
@@ -1370,7 +1512,8 @@
               }
             ]
           },
-          "extension": "Design a 'burglar alarm' for your bedroom door: a switch that closes when the door opens."
+          "extension": "Design a 'burglar alarm' for your bedroom door: a switch that closes when the door opens.",
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -1471,7 +1614,7 @@
             "games"
           ],
           "prerequisites": [
-            "math-3-1-polygons-angles"
+            "math-5-2-polygons-angles"
           ],
           "spark": {
             "hook": "A drawing on paper is flat. A toy in your hand is not. 3D designers need one more direction than artists do.",
@@ -1538,7 +1681,8 @@
                 "explain": "A cube."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-5-2-shapes-and-holes",
@@ -1623,7 +1767,8 @@
                 "explain": "It subtracts."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-5-3-design-for-purpose",
@@ -1709,7 +1854,8 @@
                 "explain": "Room to slide in."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -1872,7 +2018,8 @@
                 "explain": "A plant-based plastic."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-6-2-overhangs-supports",
@@ -1893,7 +2040,7 @@
           ],
           "prerequisites": [
             "digital-6-1-layer-by-layer",
-            "science-2-1-gravity-friction"
+            "science-2-2-gravity-friction"
           ],
           "spark": {
             "hook": "Try to print a letter T standing up. The arms of the T would be printed in mid-air. Gravity has something to say about that.",
@@ -1961,7 +2108,8 @@
                 "explain": "It hangs over empty space."
               }
             ]
-          }
+          },
+          "depth": "full"
         },
         {
           "slug": "digital-6-3-print-test-improve",
@@ -2052,7 +2200,8 @@
                 "explain": "It teaches you what to fix."
               }
             ]
-          }
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [

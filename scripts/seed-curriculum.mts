@@ -92,10 +92,10 @@ export function buildSql(subjects: SubjectCurriculum[]) {
     "-- Idempotent: rows are matched by slug. Run after all migrations.",
     "begin;",
     "",
-    "-- Park existing order positions out of the way so re-ordered content can't collide on (parent, order_index).",
-    "update public.chapters set order_index = order_index + 1000 where order_index < 1000;",
-    "update public.pearls set order_index = order_index + 1000 where order_index < 1000;",
-    "update public.osce_stations set order_index = order_index + 1000 where order_index < 1000;",
+    "-- Park live order positions above every existing one so re-ordered content can't collide on (parent, order_index).",
+    "update public.chapters set order_index = order_index + (select coalesce(max(order_index), 0) + 1000 from public.chapters) where order_index < 1000;",
+    "update public.pearls set order_index = order_index + (select coalesce(max(order_index), 0) + 1000 from public.pearls) where order_index < 1000;",
+    "update public.osce_stations set order_index = order_index + (select coalesce(max(order_index), 0) + 1000 from public.osce_stations) where order_index < 1000;",
     "",
   ];
   let counts = { chapters: 0, pearls: 0, osce: 0 };
@@ -115,7 +115,23 @@ export function buildSql(subjects: SubjectCurriculum[]) {
       out.push("");
     });
   }
+  // Content that was renamed or removed: delete it only if no child has used it (deletes cascade to
+  // attempts and progress). Used rows stay parked at order_index ≥ 1000; the app plans from the files.
+  const list = (xs: string[]) => `array[${xs.map((x) => `'${x}'`).join(",")}]::text[]`;
+  const pearlSlugs = subjects.flatMap((s) => s.chapters.flatMap((c) => c.pearls.map((p) => p.slug)));
+  const osceSlugs = subjects.flatMap((s) => s.chapters.flatMap((c) => c.osce_stations.map((o) => o.slug)));
+  const chapterSlugs = subjects.flatMap((s) => s.chapters.map((c) => c.slug));
   out.push(
+    "-- Retire content no longer in the files, unless a child has already used it.",
+    `delete from public.pearls p where p.slug is not null and p.slug <> all(${list(pearlSlugs)})`,
+    "  and not exists (select 1 from public.pearl_attempts a where a.pearl_id = p.id)",
+    "  and not exists (select 1 from public.student_progress sp where sp.pearl_id = p.id);",
+    `delete from public.osce_stations o where o.slug is not null and o.slug <> all(${list(osceSlugs)})`,
+    "  and not exists (select 1 from public.osce_logs l where l.osce_id = o.id);",
+    `delete from public.chapters c where c.slug is not null and c.slug <> all(${list(chapterSlugs)})`,
+    "  and not exists (select 1 from public.pearls p where p.chapter_id = c.id)",
+    "  and not exists (select 1 from public.osce_stations o where o.chapter_id = c.id);",
+    "",
     "-- Resolve prerequisite slugs to ids.",
     "update public.pearls p set prerequisite_pearl_ids = coalesce((",
     "  select array_agg(x.id order by x.slug) from public.pearls x where x.slug = any(p.prerequisite_slugs)), '{}')",
