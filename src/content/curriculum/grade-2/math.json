@@ -68,12 +68,12 @@
             "hook": "Captain Bundle runs the cargo bay on a space station. Star-stones arrive loose, and loose stones roll everywhere in zero gravity! So the Captain has one rule: every 10 loose stones get strapped into a rod, and every 10 rods get packed into a crate.",
             "concept": "We write numbers by counting crates (hundreds), rods (tens) and loose stones (ones). In 346 the 3 means 3 crates, the 4 means 4 rods and the 6 means 6 loose stones. Ten ones can always be traded for one ten, and one ten can be opened up into ten ones. The amount never changes, only the packaging.",
             "narration": "Welcome to the cargo bay! Captain Bundle has a rule: ten loose star-stones make one rod, and ten rods make one crate. When we write a number, each spot tells us how many crates, rods and loose stones there are. Let's pack some cargo!",
+            "parent_tip": "Let him do the bundling with his hands before any writing. If he says '23 tens' for 230 he has the deep idea; celebrate it.",
             "cpa": {
               "concrete": "Count out 34 dried beans or pasta pieces. Bundle tens into small cups or zip bags. How many full bags? How many loose?",
               "pictorial": "Draw each ten as a tall stick and each one as a dot. Draw 34, then 43. What changed?",
               "abstract": "Write 34 = 3 tens + 4 ones = 30 + 4."
-            },
-            "parent_tip": "Let him do the bundling with his hands before any writing. If he says '23 tens' for 230 he has the deep idea; celebrate it."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -212,8 +212,8 @@
               }
             ]
           },
-          "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones."
         },
         {
           "slug": "math-1-2-comparing-magnitudes",
@@ -237,12 +237,12 @@
             "hook": "Mission control spots three asteroids heading our way: 409 tonnes, 490 tonnes and 94 tonnes. Which one should the shields block first? The biggest, of course. But which is biggest?",
             "concept": "To compare numbers, start at the biggest place. More crates always wins, no matter how many rods or stones the other number has. If the crates tie, compare rods, then stones. The symbols < and > open their wide side toward the bigger number. A number line shows how far apart numbers are, not just which is bigger. Even better than asking which is bigger: ask how far apart. Jump to friendly landmarks like 100 or 250 to measure any distance quickly.",
             "narration": "When numbers race, the hundreds go first! Whoever has more hundreds wins. If it's a tie, we check the tens, then the ones. Let's find the biggest asteroid.",
+            "parent_tip": "Ask 'How much bigger?' as well as 'Which is bigger?'. It plants subtraction as distance.",
             "cpa": {
               "concrete": "Build 409 and 490 with bags of ten and loose beans (or draw crates). Which pile is bigger?",
               "pictorial": "Draw a number line from 0 to 1,000 with marks at each hundred. Place 409, 490 and 94 on it.",
               "abstract": "Write 490 > 409 > 94 and read it aloud."
-            },
-            "parent_tip": "Ask 'How much bigger?' as well as 'Which is bigger?'. It plants subtraction as distance."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -368,8 +368,8 @@
               }
             ]
           },
-          "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?"
         },
         {
           "slug": "math-1-3-alien-counting",
@@ -395,12 +395,12 @@
             "hook": "The aliens of Planet Pentar have only five fingers in total, so they bundle in fives, not tens. And the Beep-Bots on their moon have only two choices: light on or light off.",
             "concept": "We bundle in tens because we have ten fingers, but any number can be the bundle size. On Pentar, the places are ones, fives and twenty-fives. Pentar '23' means 2 fives and 3 ones, which is our 13. Beep-Bots use bundles of two (binary): each light is worth 1, 2, 4 or 8, doubling each time. Lights 'on, off, on' with values 4, 2, 1 mean 4 + 1 = 5.",
             "narration": "On Planet Pentar, they count in fives! When they write two-three, they mean two fives and three ones. That's thirteen in our numbers. And the Beep-Bots count with lights. Each light is worth double the one before it. Let's decode their messages!",
+            "parent_tip": "This is a stretch idea, so expect wonder, not speed. If it lands, ask: 'What would counting look like for an octopus with 8 arms?'",
             "cpa": {
               "concrete": "Bundle 13 beans in groups of 5. How many bundles and loose beans? Write it Pentar-style.",
               "pictorial": "Draw three light bulbs labelled 4, 2, 1. Shade some in and add their values.",
               "abstract": "Pentar 23 = 2 × 5 + 3 = 13. Binary 101 = 4 + 0 + 1 = 5."
-            },
-            "parent_tip": "This is a stretch idea, so expect wonder, not speed. If it lands, ask: 'What would counting look like for an octopus with 8 arms?'"
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -515,8 +515,8 @@
               }
             ]
           },
-          "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?"
         },
         {
           "slug": "math-1-4-digit-detective",
@@ -745,12 +745,12 @@
             "hook": "Some numbers are prickly, like 48 and 37. Some are friendly, like 50. Math wizards don't fight prickly numbers. They make them friendly first.",
             "concept": "Compensation means changing a problem into an easier one with the same answer. For adding, move some from one number to the other: 48 + 37 is the same as 50 + 35, because we moved 2 from the 37 to the 48. For subtracting, shift both numbers the same way: 62 − 29 is the same as 63 − 30, because the gap between them did not change.",
             "narration": "Here's a wizard trick. To add 48 and 37, give 2 to the 48 so it becomes 50. Now the 37 becomes 35. Fifty plus thirty-five is easy: eighty-five! The total didn't change. We only moved things around.",
+            "parent_tip": "For subtraction, many kids want to add to one number only. Act it out: two kids standing 29 steps apart both step forward once; the distance stays the same.",
             "cpa": {
               "concrete": "Make two piles, 48 and 37 beans. Move 2 beans from one pile to the other. Did the total change?",
               "pictorial": "Draw a number line. Show 62 − 29 as a jump, then slide both ends one step right to 63 − 30. Same size jump!",
               "abstract": "48 + 37 = 50 + 35 = 85, and 62 − 29 = 63 − 30 = 33."
-            },
-            "parent_tip": "For subtraction, many kids want to add to one number only. Act it out: two kids standing 29 steps apart both step forward once; the distance stays the same."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -847,8 +847,8 @@
               }
             ]
           },
-          "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198."
         },
         {
           "slug": "math-2-2-friendly-pairs",
@@ -873,12 +873,12 @@
             "hook": "A long chain like 17 + 26 + 13 + 4 looks like hard work. Turn on your radar and look for numbers that want to be partners.",
             "concept": "In addition, order doesn't matter (we can swap and regroup). So scan a long chain for partners that make a ten or a hundred first: (17 + 13) + (26 + 4) = 30 + 30 = 60. This is the commutative and associative property, but you can call it the Partner Power.",
             "narration": "Turn on your number radar! Scan for partners that make friendly tens. Seventeen and thirteen make thirty. Twenty-six and four make thirty. Thirty plus thirty is sixty. Easy!",
+            "parent_tip": "If he already does this instinctively, skip to the extension. No need to drill what he owns.",
             "cpa": {
               "concrete": "Write each number on a card. Physically slide partner cards together.",
               "pictorial": "Draw rainbow arcs connecting partners that make 10s.",
               "abstract": "14 + 29 + 16 + 11 = (14 + 16) + (29 + 11) = 30 + 40 = 70."
-            },
-            "parent_tip": "If he already does this instinctively, skip to the extension. No need to drill what he owns."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -943,8 +943,8 @@
               }
             ]
           },
-          "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?"
         },
         {
           "slug": "math-2-3-bar-models",
@@ -967,12 +967,12 @@
             "hook": "Word problems can be tangled like seaweed. Bar models untangle them: draw the story as bars, and the answer appears.",
             "concept": "A part-whole bar shows a total split into parts. A comparison bar puts two bars side by side; the extra bit on the longer bar is the difference. Draw first, then decide whether to add, subtract or split. Equal parts are drawn as equal-length boxes.",
             "narration": "Let's draw the story! One bar for each thing. If one has more, its bar sticks out further. That extra piece is the difference.",
+            "parent_tip": "Insist on the drawing even when he can do it in his head. The bar model pays off hugely in harder problems later.",
             "cpa": {
               "concrete": "Use Lego or paper strips: one strip for Sam's stickers, a longer strip for Priya's.",
               "pictorial": "Draw two bars, label what you know with numbers and the unknown with a ?.",
               "abstract": "Write the number sentence the bar shows, like 34 + 18 = ?."
-            },
-            "parent_tip": "Insist on the drawing even when he can do it in his head. The bar model pays off hugely in harder problems later."
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -1041,8 +1041,8 @@
               }
             ]
           },
-          "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight."
         }
       ],
       "osce_stations": [
@@ -1579,12 +1579,12 @@
             "hook": "The Queen's scale never lies. If it's level, both sides weigh exactly the same. The royal jeweller uses it to find the weight of mystery gems.",
             "concept": "A level balance means the two sides are equal. You can take the same thing off both sides and it stays level. If a circle balances two triangles, you can swap any circle for two triangles. Swapping and removing let you find the weight of one shape.",
             "narration": "When the scale is level, both sides are equal. Here's the secret: you can take the same thing off both sides, and it stays balanced. Let's use that to find the mystery gems!",
+            "parent_tip": "This is the Day 1 diagnostic puzzle extended. If he solved it then, move quickly to the third and fourth items.",
             "cpa": {
               "concrete": "Make a hanger balance: a coat hanger, two paper cups and string. Balance coins against marbles.",
               "pictorial": "Draw a scale with shapes. Cross out matching shapes on both sides.",
               "abstract": "▲ + ▲ = ● and ● + ▲ = 15, so ▲ + ▲ + ▲ = 15 and ▲ = 5."
-            },
-            "parent_tip": "This is the Day 1 diagnostic puzzle extended. If he solved it then, move quickly to the third and fourth items."
+            }
           },
           "check": {
             "type": "balance_scale",
@@ -1653,8 +1653,8 @@
               }
             ]
           },
-          "extension": "Two squares and a circle balance 20. A circle balances two squares. What does each weigh?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Two squares and a circle balance 20. A circle balances two squares. What does each weigh?"
         },
         {
           "slug": "math-4-3-working-backwards",
@@ -1745,8 +1745,8 @@
               }
             ]
           },
-          "extension": "I take a number, add 4, double it, then subtract 6, and get 20. What was my number?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "I take a number, add 4, double it, then subtract 6, and get 20. What was my number?"
         }
       ],
       "osce_stations": [
@@ -1954,12 +1954,12 @@
             "hook": "Look around the room: windows, tiles, the TV, a slice of pizza. The world is a parade of polygons.",
             "concept": "A polygon is a closed shape made only of straight sides. It is named by its number of sides: triangle 3, quadrilateral 4, pentagon 5, hexagon 6, octagon 8. Where two sides meet is a vertex. A right angle is a square corner, like the corner of a sheet of paper. Smaller than that is acute; bigger is obtuse.",
             "narration": "A polygon has straight sides and no gaps. Count the sides to name it. And the corner of a piece of paper is a right angle. Let's use it to test some corners!",
+            "parent_tip": "The angle-tester hunt is the heart of this Pearl. Let it run long if he's into it.",
             "cpa": {
               "concrete": "Fold a paper corner as an 'angle tester'. Hunt for 3 right angles, 1 acute and 1 obtuse angle in the house.",
               "pictorial": "Draw a pentagon and a hexagon; dot every vertex.",
               "abstract": "Hexagon: 6 sides, 6 vertices."
-            },
-            "parent_tip": "The angle-tester hunt is the heart of this Pearl. Let it run long if he's into it."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -2065,12 +2065,12 @@
             "hook": "The village needs a fence around the dragon's field. Fence costs gold, so they need the exact distance around.",
             "concept": "Perimeter is the total distance around a shape: add every side. For a rectangle, opposite sides match, so a 7 by 3 rectangle has perimeter 7 + 3 + 7 + 3 = 20. Surprise: cutting a square corner out of a rectangle doesn't change the perimeter, because the two new edges slide out to replace the old ones.",
             "narration": "Perimeter means walking all the way around the edge. Add up every side. And here's a puzzle: if we cut a corner out of the field, does the fence get shorter? Let's find out!",
+            "parent_tip": "The 'corner cut' result surprises adults too. Let him prove it by pushing the notch's edges outward with his fingers.",
             "cpa": {
               "concrete": "Use string around a book, then measure the string with a ruler.",
               "pictorial": "On grid paper draw a 6 by 4 rectangle, then cut a 2 by 2 corner. Count the edges both times.",
               "abstract": "P = 6 + 4 + 6 + 4 = 20."
-            },
-            "parent_tip": "The 'corner cut' result surprises adults too. Let him prove it by pushing the notch's edges outward with his fingers."
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -2140,8 +2140,8 @@
               }
             ]
           },
-          "extension": "Draw two different shapes on grid paper that each have a perimeter of 12.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Draw two different shapes on grid paper that each have a perimeter of 12."
         },
         {
           "slug": "math-5-4-area-tiling",
@@ -2166,12 +2166,12 @@
             "hook": "The King wants a new tile floor. The tiler must know how many square tiles to bring: not one too many, not one too few.",
             "concept": "Area is how many unit squares cover a shape with no gaps or overlaps. A rectangle 4 tiles long and 3 tiles wide has 3 rows of 4, which is 12 tiles. Perimeter is the fence; area is the lawn. Two shapes can have the same area but different perimeters.",
             "narration": "Area means covering the floor with square tiles. Count the rows and how many in each row. Is the area the same as the perimeter? Not at all! Let's see why.",
+            "parent_tip": "Pair this with real tiles: bathroom floor, a chocolate bar, a waffle.",
             "cpa": {
               "concrete": "Cover a book with sticky notes or crackers. Count them.",
               "pictorial": "Shade a 4 by 3 rectangle on grid paper; count by rows.",
               "abstract": "3 rows of 4 = 4 + 4 + 4 = 12 square units."
-            },
-            "parent_tip": "Pair this with real tiles: bathroom floor, a chocolate bar, a waffle."
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -2238,8 +2238,8 @@
               }
             ]
           },
-          "extension": "With 24 square tiles, how many different rectangles can you build? Which has the smallest perimeter?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "With 24 square tiles, how many different rectangles can you build? Which has the smallest perimeter?"
         },
         {
           "slug": "math-5-5-polyominoes-symmetry",
@@ -2265,12 +2265,12 @@
             "hook": "Glue squares together edge to edge and you get polyominoes, the shapes in many block-stacking games. How many different ones can you make?",
             "concept": "Shapes made of 4 squares are tetrominoes. If flipping or turning a shape makes it match another, they count as the same. There are exactly 5 different tetrominoes. A line of symmetry is a fold line where both halves match like a mirror.",
             "narration": "Let's build shapes from four squares. But watch out: if you can turn or flip one shape to make another, they're twins and only count once!",
+            "parent_tip": "Systematic search is the real lesson: start with all 4 in a row, then 3 in a row plus one, and so on.",
             "cpa": {
               "concrete": "Cut out 20 paper squares (or use Lego) and build every tetromino you can.",
               "pictorial": "Draw each one on grid paper. Cross out twins.",
               "abstract": "Record: 5 tetrominoes (I, O, T, L, S shapes)."
-            },
-            "parent_tip": "Systematic search is the real lesson: start with all 4 in a row, then 3 in a row plus one, and so on."
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -2337,8 +2337,8 @@
               }
             ]
           },
-          "extension": "There are 12 pentominoes. Can you find at least 8?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "There are 12 pentominoes. Can you find at least 8?"
         }
       ],
       "osce_stations": [
@@ -2583,12 +2583,12 @@
             "hook": "The Giant Machine makes things 3 times bigger. Feed it a 7 cm toy robot and out walks a 21 cm robot!",
             "concept": "Multiplication counts equal groups. An array of 4 rows with 6 in each row is 4 × 6 = 24. Turn the array sideways and it's 6 rows of 4: the same 24, so 4 × 6 = 6 × 4. Scaling means making something a number of times as big: 3 times as tall as 7 cm is 3 × 7 = 21 cm.",
             "narration": "An array is a neat rectangle of things, in rows and columns. Count the rows, count how many in each row, and multiply. Turn it on its side and the total stays the same!",
+            "parent_tip": "Connect back to area: an array is a rectangle of tiles.",
             "cpa": {
               "concrete": "Arrange 24 coins in rows. How many different rectangles can you make?",
               "pictorial": "Draw a 4 by 6 dot array; circle the rows.",
               "abstract": "4 × 6 = 6 × 4 = 24."
-            },
-            "parent_tip": "Connect back to area: an array is a rectangle of tiles."
+            }
           },
           "check": {
             "type": "interactive_svg",
@@ -3068,12 +3068,12 @@
             "hook": "With 3 shirts and 2 pairs of pants, how many different outfits can you wear before you repeat?",
             "concept": "A tree diagram branches for each choice. Each shirt grows 2 pants-branches, so 3 shirts make 3 × 2 = 6 outfits. When order matters, like friends standing in a line, the first spot has 3 choices, the next 2, the last 1: 3 × 2 × 1 = 6 orders.",
             "narration": "Let's grow a tree! Each shirt grows a branch for every pair of pants. Count the leaves at the end, and that's how many outfits.",
+            "parent_tip": "Encourage him to predict before drawing, then check with the tree.",
             "cpa": {
               "concrete": "Lay out 3 real shirts and 2 pants; build each outfit.",
               "pictorial": "Draw the tree: 3 branches, each splitting into 2.",
               "abstract": "3 × 2 = 6."
-            },
-            "parent_tip": "Encourage him to predict before drawing, then check with the tree."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -3136,8 +3136,8 @@
               }
             ]
           },
-          "extension": "A sandwich needs 1 bread (3 kinds), 1 filling (4 kinds) and optional cheese (yes or no). How many sandwiches?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "A sandwich needs 1 bread (3 kinds), 1 filling (4 kinds) and optional cheese (yes or no). How many sandwiches?"
         },
         {
           "slug": "math-8-4-venn-diagrams",
@@ -3159,12 +3159,12 @@
             "hook": "Is a frog a water animal or a land animal? Both! When things belong to two groups, we need overlapping circles.",
             "concept": "A Venn diagram uses circles for groups. Things in both groups go in the overlap. Things in neither go outside the circles. When counting, the overlap is easy to count twice by accident: 12 like pizza and 9 like tacos, with 4 who like both, means only 17 different kids, not 21.",
             "narration": "Two circles, overlapping in the middle. If something belongs to both groups, it lives in the middle. If it belongs to neither, it lives outside. Let's sort some animals!",
+            "parent_tip": "Survey the family about real preferences. Real data makes the overlap meaningful.",
             "cpa": {
               "concrete": "Make two yarn loops on the floor that overlap. Sort toy animals into 'lives in water' and 'has legs'.",
               "pictorial": "Draw two circles and write names in each region.",
               "abstract": "Pizza only = 12 − 4 = 8. Total = 8 + 4 + 5 = 17."
-            },
-            "parent_tip": "Survey the family about real preferences. Real data makes the overlap meaningful."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -3349,8 +3349,8 @@
               }
             ]
           },
-          "extension": "Write your own knights-and-knaves puzzle for a parent to solve.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Write your own knights-and-knaves puzzle for a parent to solve."
         }
       ],
       "osce_stations": [

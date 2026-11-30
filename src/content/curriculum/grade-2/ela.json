@@ -60,12 +60,12 @@
             "hook": "In the Word Village, eight neighbours each have one job. Every sentence you've ever said was built by these eight.",
             "concept": "Noun Nell names a person, place, thing or idea (comet, Lisbon, courage). Pronoun Pip stands in for a noun (she, it, they). Verb Vic shows action or being (whispered, is). Adjective Ada describes a noun (shiny, three). Adverb Avi tells how, when or where about a verb (quickly, tomorrow, outside). Preposition Perry shows position or relation (under, after, with). Conjunction Connie joins words or ideas (and, but, or). Interjection Izzy shouts a feeling (Wow! Oops!). A word can change jobs: in 'I run' run is a verb; in 'a long run' it's a noun.",
             "narration": "Welcome to the Word Village! Eight neighbours live here, and each one has a special job. Nell names things. Vic does the action. Ada describes. Let's meet them all and see what jobs they do in a sentence.",
+            "parent_tip": "Keep it playful: you say a word, he names the character. Words that switch jobs ('light', 'run', 'fly') are the most fun.",
             "cpa": {
               "concrete": "Write words on coloured index cards (one colour per part of speech) and build silly sentences.",
               "pictorial": "Draw each character with a symbol: Nell's name tag, Vic's running shoes, Perry's arrow.",
               "abstract": "Label each word: The (adj) tiny (adj) robot (n) quickly (adv) beeped (v)."
-            },
-            "parent_tip": "Keep it playful: you say a word, he names the character. Words that switch jobs ('light', 'run', 'fly') are the most fun."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -198,8 +198,8 @@
               }
             ]
           },
-          "extension": "Write one sentence that uses all eight parts of speech. (Hint: start with an interjection!)",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Write one sentence that uses all eight parts of speech. (Hint: start with an interjection!)"
         },
         {
           "slug": "ela-1-2-action-linking-verbs",
@@ -336,12 +336,12 @@
             "hook": "Every sentence is like a magnet with two poles. Without both, it falls apart.",
             "concept": "The subject is who or what the sentence is about. The predicate tells what the subject does or is. 'The enormous whale | sang all night.' The simple subject is the key noun (whale); the simple predicate is the key verb (sang). A group of words missing either pole is a fragment, not a sentence.",
             "narration": "Every sentence has two halves. The subject tells us who or what. The predicate tells us what they did. Let's split some sentences down the middle!",
+            "parent_tip": "Swapping halves between sentences ('The enormous whale / laughed at the clown') is hilarious and teaches the concept fast.",
             "cpa": {
               "concrete": "Write a sentence on a paper strip and cut it into subject and predicate. Swap halves with another sentence.",
               "pictorial": "Draw a vertical line between subject and predicate.",
               "abstract": "Subject: The three sleepy dragons. Predicate: yawned."
-            },
-            "parent_tip": "Swapping halves between sentences ('The enormous whale / laughed at the clown') is hilarious and teaches the concept fast."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -548,8 +548,8 @@
               }
             ]
           },
-          "extension": "Rewrite a fairy tale sentence in passive voice to make a villain sound innocent.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Rewrite a fairy tale sentence in passive voice to make a villain sound innocent."
         }
       ],
       "osce_stations": [
@@ -811,8 +811,8 @@
               }
             ]
           },
-          "extension": "Write what happens next winter, when Pell is very hungry. Does the farmer remember?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Write what happens next winter, when Pell is very hungry. Does the farmer remember?"
         },
         {
           "slug": "ela-2-2-prove-it",
@@ -1198,8 +1198,8 @@
               }
             ]
           },
-          "extension": "Invent a new science: what would 'dinology' or 'aquabiology' study?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Invent a new science: what would 'dinology' or 'aquabiology' study?"
         },
         {
           "slug": "ela-3-2-tele-port",
@@ -1441,8 +1441,8 @@
               }
             ]
           },
-          "extension": "Decode 'introspection' (intro = inside). What does it mean to be introspective?",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Decode 'introspection' (intro = inside). What does it mean to be introspective?"
         },
         {
           "slug": "ela-3-4-prefixes-that-flip-meaning",

@@ -20,6 +20,9 @@ Item shorthand (one string per question):
 Pearl keys: t title, d difficulty, m minutes, x stretch, tags, int, hook, idea,
   cpa [concrete, pictorial, abstract], tip, q check items, r review items, ext.
 OSCE keys: t, set, ask, mat, tw, r [what a 2 looks like for concept, transfer, articulation], ext.
+  An r entry may be a {prompt, "0", "1", "2"} map to override the question and the generic 0 and 1 levels.
+Overrides (rarely needed): pearl xp, narr (narration), pre [pearl ids], type (check type),
+  depth: outline; OSCE m, xp; chapter sum. An item may be a full JSON object instead of shorthand.
 """
 import json, re, sys, unicodedata
 from pathlib import Path
@@ -61,6 +64,8 @@ def split_tail(body):
 
 
 def item(raw, where):
+    if isinstance(raw, dict):  # full form, for kinds the shorthand can't express (balance, visuals)
+        return raw
     raw = raw.strip()
     sigil, body = raw[0], raw[1:].strip()
     main, explain, hint = split_tail(body)
@@ -132,6 +137,29 @@ def quote_scalars(text):
     return "\n".join(out)
 
 
+def resolve_prereqs(chapters, subject, grade):
+    """`pre` entries are pearl ids (the slug's tail), so they survive renumbering."""
+    known = []
+    for g in ORDER[: ORDER.index(grade)]:
+        f = CUR / f"grade-{g}" / f"{subject}.json"
+        if f.exists():
+            known += [p["slug"] for c in json.loads(f.read_text())["chapters"] for p in c["pearls"]]
+    known += [p["slug"] for c in chapters for p in c["pearls"]]
+    tails = {}
+    for s in known:
+        tails.setdefault(re.sub(r"^[a-z]+-\d+-\d+-", "", s), s)
+    for c in chapters:
+        for p in c["pearls"]:
+            fixed = []
+            for pre in p["prerequisites"]:
+                # Another subject's Pearl is named by its full slug (checked by the validator).
+                slug = pre if (pre in known or re.match(r"^[a-z]+-\d+-\d+-", pre)) else tails.get(pre)
+                if not slug:
+                    sys.exit(f"{p['slug']}: unknown prerequisite {pre!r}")
+                fixed.append(slug)
+            p["prerequisites"] = fixed
+
+
 def compile_file(path: Path, grade: str):
     doc = yaml.safe_load(quote_scalars(path.read_text()))
     subject = doc["subject"]
@@ -145,7 +173,7 @@ def compile_file(path: Path, grade: str):
             slug = f"{prefix}-{pi}-{p.get('id') or kebab(p['t'])}"
             core = not p.get("x")
             checks = [item(q, where) for q in p["q"]]
-            spark = {"hook": p["hook"], "concept": p["idea"], "narration": (p["hook"] + " " + plain(p["idea"])).strip(), "parent_tip": p["tip"]}
+            spark = {"hook": p["hook"], "concept": p["idea"], "narration": p.get("narr") or (p["hook"] + " " + plain(p["idea"])).strip(), "parent_tip": p["tip"]}
             if p.get("cpa"):
                 c = p["cpa"]
                 spark["cpa"] = {"concrete": c[0], "pictorial": c[1], "abstract": c[2]}
@@ -158,11 +186,11 @@ def compile_file(path: Path, grade: str):
                 "xp": p.get("xp", 10 if core else 15),
                 "concept_tags": p.get("tags", [kebab(p["t"], 3).replace("-", "_")]),
                 "interest_tags": p.get("int", []),
-                "prerequisites": [prev] if (prev and core) else ([prev] if prev and not core else []),
+                "prerequisites": p["pre"] if "pre" in p else ([prev] if prev else []),
                 "spark": spark,
-                "check": {"type": KIND_TYPE[checks[0]["kind"]], "pass_percent": 75, "items": checks},
+                "check": {"type": p.get("type") or KIND_TYPE[checks[0]["kind"]], "pass_percent": 75, "items": checks},
                 "review": {"minutes": 5, "items": [item(q, where + " review") for q in p.get("r", [])]},
-                "depth": "full",
+                "depth": p.get("depth", "full"),
             }
             if p.get("ext"):
                 out["extension"] = p["ext"]
@@ -176,13 +204,13 @@ def compile_file(path: Path, grade: str):
                 "slug": f"{prefix}-osce-{o.get('id') or kebab(o['t'])}",
                 "title": o["t"],
                 "minutes": o.get("m", 10),
-                "xp": 25,
+                "xp": o.get("xp", 25),
                 "setup": o["set"],
                 "scenario_prompt": o["ask"],
                 "materials": o["mat"],
                 "twist_question": o["tw"],
                 "rubric": [
-                    {"key": k, "label": label, "prompt": prompt, "max": 2, "levels": {
+                    {"key": k, "label": label, "prompt": r[i].get("prompt", prompt) if isinstance(r[i], dict) else prompt, "max": 2, "levels": {d: r[i][d] for d in "012"} if isinstance(r[i], dict) else {
                         "0": "Not yet, even with a hint. Model it, then retry in a week.",
                         "1": "Partly there: gets it with one hint, or explains only part of it.",
                         "2": r[i],
@@ -201,6 +229,7 @@ def compile_file(path: Path, grade: str):
             "pearls": pearls,
             "osce_stations": oscs,
         })
+    resolve_prereqs(chapters, subject, grade)
     out = {"subject": subject, "grade_level": grade, "title": doc["title"], "approach": doc["approach"], "chapters": chapters}
     dest = CUR / f"grade-{grade}" / f"{subject}.json"
     dest.parent.mkdir(parents=True, exist_ok=True)

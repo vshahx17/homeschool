@@ -1,0 +1,448 @@
+subject: humanities
+title: Global Humanities
+approach: 'Story-driven world history and geography (in the spirit of narrative histories like Story of the World and Curiosity Chronicles), anchored in maps and in IB PYP questions: where are we in place and time, and how do we organize ourselves?'
+chapters:
+- t: Cartography, Geography & Landforms
+  id: cartography
+  qtr: 1
+  idea: Maps are models of the world. Physical geography explains many human choices.
+  std: ['CA HSS: 2.2 Map skills: locate places on maps and globes, use a legend, directions and scale', 'C3: D2.Geo.2.K-2 Use maps, globes and other representations to describe places', 'IB PYP: Where we are in place and time', 'Digital literacy: Compare paper maps with digital maps and GPS', 'IB PYP: Where We Are in Place and Time', 'CA History-Social Science: 2.2']
+  sum: Decode the secret language of maps, zoom out to continents and oceans, and read the landforms that decide where people live.
+  p:
+  - t: Compass Rose, Legend & Scale
+    id: map-tools
+    d: 2
+    m: 13
+    tags: [maps, compass_rose, legend, scale, directions]
+    int: [pirates, adventure]
+    hook: Every treasure map speaks a secret code. Crack three tools and you can read any map on Earth, or even on your phone.
+    idea: 'The compass rose shows directions: North, South, East, West, and in-between ones like Northeast and Southwest. Most maps put North at the top. The legend (or key) explains what each symbol means. The scale shows how distance on paper matches real distance: if 1 inch means 5 miles, then 3 inches means 15 miles. Digital maps on a phone use the same three tools; the blue dot is GPS showing where you are.'
+    narr: Every map has three secret tools. The compass rose shows direction. The legend tells you what the symbols mean. And the scale tells you how far things really are. Let's crack the code!
+    cpa: ['Find North in your home using a phone compass app. Label the walls N, S, E, W.', Draw a map of your bedroom with a legend of 4 symbols., Scale 1 inch = 5 miles; 3 inches = 15 miles.]
+    tip: Compare a paper map of your town with the same area on a phone map. What's the same? What's different?
+    q: ['? On most maps, which direction is at the top? | *North | South | East :: North is usually up.', '? Which part of a map explains what the symbols mean? | *Legend (key) | Compass rose | Title :: The legend is the key to the code.', '# On a map, 1 inch equals 5 miles. Foster City and Half Moon Bay are 3 inches apart. How many real miles apart are they? = 15 miles :: 5, 10, 15.', '? You''re walking with the sunrise in front of you in the morning. Which way are you facing? | *East | West | North :: The sun rises in the east.', '@ Tell me how to get from your bed to the kitchen using only North, South, East and West. | Uses cardinal directions | Gives steps in order | Directions match the real layout', '? On a map, 1 inch equals 5 miles. If Foster City and Half Moon Bay are 3 inches apart on the map, how many real miles apart are they? | *15 miles | 8 miles | 3 miles | 20 miles :: Count by 5s three times: 5, 10, 15! ;; Count by 5s three times: 5, 10, 15!']
+    r: ['? The opposite of East is… | *West | North :: East and West are opposites.', '# Scale: 1 cm = 10 km. 4 cm on the map is how many km? = 40 :: 4 × 10 = 40.']
+  - t: Continents, Oceans & Peninsulas
+    id: continents-landforms
+    d: 2
+    m: 13
+    tags: [continents, oceans, landforms, local_geography]
+    int: [ocean, animals]
+    hook: Zoom out to satellite view. Earth is mostly blue, with seven giant pieces of land. And you live on a special landform with water on three sides!
+    idea: There are seven continents (Africa, Antarctica, Asia, Australia, Europe, North America, South America) and five oceans (Pacific, Atlantic, Indian, Southern, Arctic). A peninsula is land with water on three sides, like the San Francisco Peninsula where Foster City sits. An island has water all around. A strait is a narrow water passage between two pieces of land, and a bay is water partly surrounded by land.
+    narr: 'Let''s zoom out! Seven continents and five oceans. And look: our home is on a peninsula, with water on three sides!'
+    tip: Spin a globe (or a digital globe) and play 'land or water?' with eyes closed. About 7 in 10 landings should be water.
+    q: ['? San Mateo County has the Pacific Ocean to the west, San Francisco Bay to the east and water to the north. What landform is it part of? | *A peninsula | An island | A desert | A plateau :: Water on three sides = peninsula. ;; Count the sides with water.', '# How many continents are there? = 7 :: Africa, Antarctica, Asia, Australia, Europe, North America, South America.', '? Which is the largest ocean? | *Pacific | Atlantic | Arctic :: The Pacific is bigger than all the land on Earth combined.', '~ Island or peninsula? | Island (water all around): Hawaii''s Big Island, Madagascar / Peninsula (water on three sides): Florida, Italy :: Count the water sides.', '? San Mateo County has the Pacific Ocean on the west and San Francisco Bay on the east, with water to the north. What landform is it part of? | *A peninsula | An island | A desert | A plateau :: Water on THREE sides = peninsula! ;; Water on THREE sides = peninsula!']
+    r: ['? Which continent do you live on? | *North America | Europe | Asia :: California is in North America.']
+  - t: Reading Physical & Topographic Maps
+    id: physical-maps
+    m: 14
+    xp: 12
+    tags: [maps, topography, elevation, political_maps]
+    int: [mountains, trains]
+    hook: If you were building a railroad across a whole continent, which map would you look at first?
+    idea: 'A political map shows human-made borders: countries, states, cities. A physical map shows nature: mountains, rivers, deserts, elevation (often with color, green low and brown high). A topographic map uses contour lines; each line joins places at the same height, and lines close together mean a steep slope. Physical features often explain why borders, roads and cities ended up where they are.'
+    narr: 'Political maps show people''s borders. Physical maps show nature''s borders: mountains, rivers and valleys. And on a topographic map, lines squeezed close together mean it''s steep!'
+    tip: 'Make contour lines with a clay ''mountain'': slice it into layers and trace each layer from above.'
+    pre: [map-tools]
+    q: ['? On a topographic map, contour lines very close together mean… | *A steep slope | Flat land | A lake :: Height changes fast over a short distance.', '? A political map mainly shows… | *Borders, countries and cities | Only mountains and rivers :: Human-made boundaries.', '? Many old borders follow… | *Rivers and mountain ridges | Random straight lines :: Natural barriers were easy boundaries.', '@ You''re building a railroad across a continent. Would you look at a political or a physical map first, and why? | Chooses physical (or both, with reason) | Mentions mountains or rivers as obstacles | Mentions steepness or bridges', '@ Tap the mic and explain: If you were building a new railroad across a continent, would you look at a political map or a physical map first, and why? | Mentions physical | Mentions mountains | Mentions rivers | Mentions steep | Hint if stuck: Trains can''t easily climb giant mountains or cross wide rivers without bridges!']
+    r: ['? A map showing mountains and rivers is a… | *Physical map | Political map :: Nature''s features.']
+  - t: 'Stretch: A Grid for the Whole Planet'
+    id: latitude-longitude
+    d: 4
+    m: 14
+    x: 1
+    xp: 20
+    tags: [latitude, longitude, coordinates, gps]
+    int: [space, adventure]
+    hook: How does a phone know exactly where you are, anywhere on Earth? It uses an invisible grid wrapped around the planet.
+    idea: Lines of latitude run east-west, like rungs on a ladder, measuring how far north or south you are from the equator (0°). Lines of longitude run north-south from pole to pole, measuring how far east or west you are from the Prime Meridian in Greenwich, England. Every place has a pair of coordinates. GPS satellites help your phone calculate yours. Near the equator it's warm all year; near the poles it's cold.
+    narr: Imagine an invisible net around the Earth. Latitude lines go across, longitude lines go from pole to pole. Where they cross, you get an address for any spot on the planet!
+    tip: Offered when humanities is accelerating. Look up your home's coordinates on a phone map together.
+    q: ['? The equator is at what latitude? | *0° | 90° | 180° :: It''s the starting line for latitude.', '? Lines that run from the North Pole to the South Pole are lines of… | *Longitude | Latitude :: Longitude lines are ''long'' from pole to pole.', '? Places near the equator are usually… | *Warm all year | Snowy all year :: The sun shines most directly there.']
+    r: ['? Latitude tells you how far… | *North or south of the equator | East or west of England :: Latitude = north/south.']
+  o:
+  - t: The Island Cartographer
+    id: island-cartographer
+    m: 8
+    set: Give him blank paper, coloured pencils and a ruler. Allow 10 minutes to draw before the 5-minute station.
+    ask: 'Say: ''Design a brand-new island. Your map MUST include a compass rose, a legend with at least 4 symbols (mountains, river, forest, harbor), a scale bar and a peninsula.'' Then ask for a tour.'
+    mat: [Blank paper, Coloured pencils, Ruler]
+    tw: '''A ship arrives from the Southwest looking for fresh water and wood to fix its mast. Trace the safest route using compass directions, like "sail Northeast, then hike North".'''
+    r:
+    - {prompt: 'Compass rose, legend, scale and a correctly drawn peninsula included?', '0': Two or more missing., '1': One missing or incorrect., '2': All four present and correct.}
+    - {prompt: 'Did he navigate the twist logically with correct directions and terrain awareness?', '0': Directions wrong., '1': 'Correct directions, ignores terrain.', '2': Correct directions that avoid mountains and use the river.}
+    - {prompt: 'Could he explain why the harbor and town are where they are?', '0': No reason., '1': One reason., '2': 'Links placement to water, shelter or resources.'}
+- t: Nomads to River Valley Civilizations
+  id: river-civilizations
+  qtr: 1
+  idea: Farming created surplus food, and surplus let people settle, specialize and build civilizations.
+  std: ['CA HSS: 6.1–6.2 Early humans and river civilizations (accelerated preview)', 'CA HSS: 2.4 Producers and consumers; how people depend on each other', 'IB PYP: Where we are in place and time; How we organize ourselves', 'Curiosity Chronicles: Ancient Ch.1-3', 'IB PYP: Human Systems']
+  sum: 'The biggest turning point in human history: from wandering hunter-gatherers to farmers, and the first great cities that grew beside rivers.'
+  p:
+  - t: Hunter-Gatherers vs. Early Farmers
+    id: hunters-farmers
+    d: 2
+    m: 13
+    tags: [prehistory, agriculture, surplus]
+    int: [animals, adventure]
+    hook: Travel back 10,000 years. You have no house, no shop, and tonight's dinner is somewhere out there, running or growing.
+    idea: 'For most of human history people were nomads, moving to follow herds and ripening plants. Then people learned to plant seeds and tame animals: agriculture. Farming let people stay in one place, build permanent villages and store extra food (a surplus). With a surplus, not everyone had to find food all day.'
+    narr: Ten thousand years ago, people moved from place to place, hunting and gathering. Then someone planted a seed and waited. That simple idea changed everything!
+    tip: 'Plant a few beans in a cup. Ask: if this were all your food, how would your life change?'
+    q: ['? What was the biggest superpower farming gave ancient people? | *Surplus food, so not everyone had to hunt all day | Faster horses | Skyscrapers | Electricity :: Extra food freed people for other jobs.', '? Why did hunter-gatherers move so often? | *To follow animals and ripe plants | They liked camping :: Food moved with the seasons.', '~ Nomad life or farming life? | Nomads: Tents or temporary shelters, Following herds / Farmers: Permanent villages, Storing grain :: Farming lets people stay put.', '? What was the biggest superpower that farming gave ancient humans? | *Surplus (extra) food so not everyone had to hunt all day. | Faster horses for racing. | Instant skyscrapers. | Electricity. :: When farmers grow extra grain, other people have time to become builders, potters, and inventors! ;; When farmers grow extra grain, other people have time to become builders, potters, and inventors!']
+    r: ['? A ''surplus'' is… | *Extra beyond what you need | Not enough :: Surplus = extra.']
+  - t: Why Civilizations Grew by Rivers
+    id: river-valleys
+    m: 14
+    xp: 12
+    tags: [civilizations, rivers, geography, silt]
+    int: [ancient_egypt, ancient_civilizations]
+    hook: The first four great civilizations were thousands of miles apart, yet they all made the same choice. They built beside giant rivers.
+    idea: 'Egypt grew along the Nile, Mesopotamia (''land between rivers'') between the Tigris and Euphrates, the Harappan civilization along the Indus, and early China along the Yellow River. Rivers gave drinking water, fish, and highways for boats. When rivers flooded gently and pulled back, they left silt: rich, dark mud full of nutrients for crops. But floods could also destroy homes, so people had to plan.'
+    narr: The Nile, the Tigris and Euphrates, the Indus, the Yellow River. Four rivers, four great civilizations. Why rivers? Water, food, travel, and magic mud called silt!
+    tip: Find the four rivers on a globe or a digital map. What do the places have in common?
+    pre: [hunters-farmers, physical-maps]
+    q: ['? After a river gently flooded and pulled back, what treasure did it leave on the fields? | *Rich, dark mud (silt) full of nutrients | Salt water | Ice | Desert sand :: Silt is natural plant food.', '? Which river did ancient Egypt grow along? | *Nile | Amazon | Thames :: Egypt is called the gift of the Nile.', '? Mesopotamia means ''land between rivers.'' Which two? | *Tigris and Euphrates | Nile and Congo :: Today mostly in Iraq.', '? What was a danger of living by a river? | *Floods could destroy homes | There was no water :: Rivers give and take.']
+    r: ['? Which river is linked with early China? | *Yellow River | Mississippi :: Also called the Huang He.']
+  - t: Canals, Jobs and Cities
+    id: irrigation-specialization
+    m: 14
+    xp: 12
+    tags: [irrigation, specialization, engineering, economics]
+    int: [architecture, ancient_civilizations]
+    hook: How did digging a ditch lead to the invention of writing, doctors and architects?
+    idea: 'Ancient engineers dug irrigation canals to carry river water to dry fields and to steer floods away from houses. Bigger harvests meant bigger surpluses, so people could specialize: become toolmakers, potters, scribes, builders, doctors. Specialists traded what they made, towns grew into cities, and someone had to keep records of all that trade, which led to writing.'
+    narr: A canal carries water to thirsty fields. More food means some people can become potters, builders or scribes. And just like that, cities are born!
+    tip: In a sandbox or tray, dig a 'river' and canals, then pour water. Which fields get watered?
+    q: ['? What is an irrigation canal for? | *Carrying water to fields | Keeping out enemies | Racing boats :: It waters crops.', '? Why could some people become potters or scribes instead of farmers? | *Farmers grew extra food to share or trade | Nobody needed food anymore :: Surplus allows specialization.', '> Put the chain of events in order. | Canals water more fields | Farmers grow a surplus | People specialize in other jobs | Towns grow into cities :: Each step makes the next possible.', '@ If you lived in an ancient Mesopotamian village, which job would you choose (farmer, canal engineer, potter or scribe), and how would you help the town? | Chooses a job | Explains what that job produces | Explains who needs it or how it''s traded', '@ Tap the mic and explain: If you lived in an ancient Mesopotamian village, which specialized job would you choose (farmer, canal engineer, potter, or scribe) and how would you help the town? | Mentions help | Mentions trade | Mentions village | Mentions job | Hint if stuck: Think about what your job creates that other villagers need!']
+    r: ['? ''Specialize'' means… | *Focus on one kind of job | Do every job :: Specialists are experts.']
+  o:
+  - t: The Ancient Town Founder
+    id: town-founder
+    m: 8
+    set: 'Draw or describe three sites: (A) a high snowy mountain peak, (B) a flat river valley with yearly floods, (C) a dry desert oasis with one tiny well. Provide paper, or clay and blocks to model.'
+    ask: 'Say: ''You''re leading 50 ancient settlers looking for a home. Pick your spot, give me 3 reasons, and sketch how you''ll protect houses from floods while still watering crops.'''
+    mat: ['Paper and pencil, or clay and blocks to model the river and canals']
+    tw: '''A drought hits for 2 months and the river drops low! How does your town''s design or food-storage plan keep everyone alive?'''
+    r:
+    - {prompt: 'Chose the river valley and cited fresh water, fertile silt and boat transport?', '0': Chose a poor site with weak reasons., '1': 'Good site, one or two reasons.', '2': River valley with three solid reasons.}
+    - {prompt: 'Sensible flood protection (higher ground, levees, canals) and a drought plan (granaries, reservoirs)?', '0': No plan., '1': 'Plan for floods or drought, not both.', '2': Both planned sensibly.}
+    - {prompt: 'Clearly connected geography to survival and specialization?', '0': No connection., '1': Connected geography to survival only., '2': 'Connected geography, surplus and jobs.'}
+- t: Ancient Egypt & Mesopotamia
+  id: egypt-mesopotamia
+  qtr: 2
+  idea: Writing and written laws let early cities keep records, share rules and plan around the river.
+  std: ['Curiosity Chronicles: Ancient Ch.4-9', 'IB PYP: Where We Are in Place and Time', 'CA HSS: 6.2 (enriched) Mesopotamia, Egypt and Kush', 'C3: D2.His.2.K-2 Compare life in the past to life today', 'Cambridge Primary Global Perspectives: Stage 2 Research']
+  p:
+  - t: From Pictures to Letters
+    id: writing-systems
+    m: 14
+    xp: 12
+    tags: [writing_systems, cuneiform, hieroglyphs, alphabet]
+    int: [ancient_egypt, codes]
+    hook: The first writing wasn't stories or poems. It was a list of who owed whom how much grain.
+    idea: 'In Sumer (Mesopotamia), traders pressed wedge-shaped marks into wet clay tablets: cuneiform. Egyptians carved hieroglyphs, mixing pictures for things and symbols for sounds. A pictograph is a picture of a thing; an alphabet letter stands for a sound. The Phoenicians, a trading people, spread an alphabet that became Greek and then the Latin letters you''re reading now.'
+    narr: Long ago, people pressed little wedge shapes into clay to keep track of grain. That was the start of writing! Later came alphabets, where each letter stands for a sound.
+    tip: Press 'cuneiform' into play-dough with a chopstick end. Then ask him to invent a symbol for 'dog'.
+    pre: [irrigation-specialization]
+    q: ['? Why did people first invent writing in Sumer? | *To keep track of grain and trade | To write birthday cards :: Records came first.', '? Cuneiform was pressed into… | *Clay tablets | Paper | Glass :: Wet clay, then dried.', '? What''s the difference between a pictograph and an alphabet letter? | *A pictograph shows a thing; a letter stands for a sound | There is no difference :: Letters are sound symbols.', '@ Invent 5 pictographs for your family and ''write'' a sentence with them. Tell me what it says. | Creates clear symbols | Combines them into a message | Notices a limitation (hard to show ideas like ''yesterday'')', '? Why did ancient Sumerians invent cuneiform writing on clay tablets? | *To keep accurate records of grain, trade, and taxes | To send text messages across oceans | To print daily newspapers | To write comic books :: Once cities grew huge, nobody could memorize who owed 40 baskets of barley! ;; Once cities grew huge, nobody could memorize who owed 40 baskets of barley!']
+    r: ['? Egyptian picture-writing is called… | *Hieroglyphs | Cuneiform :: Carved on temple walls.']
+  - t: The Code of Hammurabi (Early Written Laws)
+    id: code-hammurabi
+    tags: [laws, civics, ancient_mesopotamia, fairness]
+    int: [ancient_civilizations]
+    hook: Imagine a game where the referee invents a new rule every time you score. That's why Hammurabi carved his laws in stone.
+    idea: King Hammurabi of Babylon carved 282 laws onto a giant black stone pillar in the town square. Even though many punishments were harsh, **writing laws in public** meant rulers couldn't secretly change the rules whenever they felt like it.
+    narr: Why does carving laws in stone protect ordinary citizens? King Hammurabi of Babylon carved 282 laws onto a giant black stone pillar in the town square. Even though many punishments were harsh, writing laws in public meant rulers couldn't secretly change the rules whenever they felt like it.
+    tip: 'Compare to family rules: are they written down? Would writing them make them fairer?'
+    q: ['@ Tap the mic and explain: Why is it fairer for a city to have written laws everyone can read, instead of letting a king make up punishments on the spot? | Mentions fair | Mentions same | Mentions know | Mentions rules | Mentions change | Hint if stuck: Think about playing a board game where someone invents new rules halfway through!', '? Where did Hammurabi put his laws? | *Carved on a stone pillar for everyone to see | Hidden in the palace | He never wrote them :: Public laws can''t be secretly changed.', '? Why do written laws help ordinary people? | *Everyone can know the rules ahead of time | They make the king richer :: Rules apply the same way to everyone.', '? Many of Hammurabi''s punishments were… | *Very harsh by today''s standards | Exactly like ours :: Writing laws was progress, even if the laws themselves were harsh.']
+    r: ['? Hammurabi ruled… | *Babylon | Rome :: In Mesopotamia.']
+  - t: Pyramids, Simple Machines & The Nile Calendar
+    id: pyramids-simple-machines-nile
+    tags: [ancient_egypt, calendar, engineering, simple_machines]
+    int: [ancient_egypt, architecture]
+    hook: 'Egyptian farmers couldn''t plant while the Nile flooded. So the pharaohs found them another job: building mountains of stone.'
+    idea: Egyptians tracked the Nile's yearly flood so accurately they invented a **365-day solar calendar**. During flood season when farmers couldn't plant, thousands worked together using ramps, sledges, and levers to engineer the Great Pyramids.
+    narr: Connect science and history! How did the Nile's flood build the Great Pyramid? Egyptians tracked the Nile's yearly flood so accurately they invented a 365-day solar calendar. During flood season when farmers couldn't plant, thousands worked together using ramps, sledges, and levers to engineer the Great Pyramids.
+    tip: 'Link to science: the pyramids are a giant simple-machines project.'
+    q: ['? Which simple machine did Egyptian engineers most likely use to haul massive stone blocks up the sides of a pyramid? | *Long inclined planes (ramps) and levers | Gasoline cranes | Helicopters | Magnetic tracks :: Remember our science chapter on trading distance for less force! ;; Remember our science chapter on trading distance for less force!', '# The Egyptian solar calendar had how many days? = 365 :: Based on the Nile flood and the sun.', '? Why track the Nile''s flood so carefully? | *To know when to plant and harvest | To plan birthday parties :: Farming depended on the flood.', '? When did many pyramid workers do their building? | *During flood season, when fields were underwater | Only at night :: Farmers had free time then.']
+    r: ['? Pyramid blocks were hauled up using… | *Ramps and levers | Cranes :: Simple machines and teamwork.']
+  o:
+  - t: The Royal Scribe & Lawgiver
+    id: royal-scribe-lawgiver
+    set: 'Lay out: Playdough + toothpick OR paper + marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: Create a 'Clay Tablet' (on paper or playdough) with 3 original symbols of your own writing system to record a trade (e.g., '5 baskets of wheat traded for 2 goats'). Then write 2 fair public laws for your ancient river city.
+    mat: [Playdough + toothpick OR paper + marker]
+    tw: A merchant claims he never heard of your laws! How will you display or share them in a city where most people cannot read yet?
+    r: [Creates clear symbolic trade record and logical community laws., 'Solves the literacy twist creatively (town criers, picture symbols, public plazas).', Explains why written records and public laws helped civilizations grow.]
+- t: Trade, Barter & Standardized Currency
+  id: trade-currency
+  qtr: 2
+  idea: Money solved barter's problems, and trade routes carried ideas as well as goods.
+  std: ['CA HSS: 2.4.3 How and why people trade and use money', 'CA HSS: 6.2.9 Development of writing (accelerated preview)', 'IB PYP: How we organize ourselves', 'CA Economics: 2.4', 'C3: D2.Eco.1.K-2 Choices people make when resources are limited', 'Cambridge Primary Global Perspectives: Stage 2 Trade']
+  p:
+  - t: Barter or Coins?
+    id: barter-currency
+    m: 13
+    xp: 12
+    tags: [economics, barter, money, trade]
+    int: [food, markets]
+    hook: You're a baker who needs new shoes. The shoemaker doesn't want bread. Now what?
+    idea: 'Barter means trading goods directly: 3 fish for a basket. It only works when both people want what the other has. Money solves this: everyone accepts it, it''s easy to carry and count, and it doesn''t rot like fish. Early money included shells, metal bars and finally coins stamped by kings. Today a lot of money is just numbers on a computer.'
+    narr: Before coins, people traded things directly. That's barter. But what if nobody wants your fish? Money fixed that problem!
+    tip: Play a 2-minute barter game with toys, then repeat with play coins. Which was easier?
+    q: ['? Barter means… | *Trading goods directly, like 3 fish for a basket | Paying with coins :: No money involved.', '? A baker wants shoes, but the shoemaker doesn''t want bread. What''s the problem? | *They can''t trade unless both want what the other has | Bread is too heavy :: Barter needs a double match.', '# At a market, 1 goat = 4 baskets and 1 basket = 3 fish. How many fish for 1 goat? = 12 :: 4 baskets × 3 fish = 12.', '? Why did coins help trade? | *Everyone accepts them and they''re easy to carry and count | They''re shiny :: Money is a shared tool.', '? You are a shoemaker who wants bread, but the baker only wants firewood. What makes barter hard here? | *The baker doesn''t want what you have to offer. | Bread is too heavy. | Shoes are invisible. | Firewood is free. :: You''d have to find a woodcutter who needs shoes FIRST, just to trade with the baker! ;; You''d have to find a woodcutter who needs shoes FIRST, just to trade with the baker!']
+    r: ['? Which doesn''t rot: fish or coins? | *Coins | Fish :: Money keeps its value.']
+  - t: What Makes Good Money?
+    id: what-makes-good-money
+    tags: [money, economics, properties_of_money]
+    int: [markets, food]
+    hook: Could you use bananas as money? Boulders? Pebbles from the beach? Let's test each one like an economist.
+    idea: To fix barter, ancient kingdoms invented **currency** (like Lydian gold/silver coins). Great money must be **durable** (doesn't rot like bananas), **portable** (not heavy boulders), **divisible** (can make change), and **scarce** (not common pebbles).
+    narr: Test weird objects to see if they pass the 4 Rules of Great Money! To fix barter, ancient kingdoms invented currency (like Lydian gold/silver coins). Great money must be durable (doesn't rot like bananas), portable (not heavy boulders), divisible (can make change), and scarce (not common pebbles).
+    tip: Brainstorm silly 'money' (ice cubes, LEGO, leaves) and test each against the four rules.
+    q: ['? Why would fresh strawberries make TERRIBLE money? | *They rot quickly (not durable). | They are too rare. | They are too heavy to carry. | Nobody likes strawberries. :: Imagine saving your allowance in strawberries for 6 months! ;; Imagine saving your allowance in strawberries for 6 months!', '~ Which rule does each bad ''money'' break? | Not durable: Ice cubes / Not portable: Giant boulders / Not scarce: Beach pebbles :: Good money lasts, travels, divides and is limited.', '? Why is it useful that coins come in different sizes (1¢, 5¢, 25¢)? | *You can make exact change (divisible) | They look nicer :: Divisibility lets you pay any amount.', '? The first known coins came from… | *Lydia (in today''s Turkey) | Antarctica :: Lydian coins of gold and silver.']
+    r: ['? Good money should be durable, portable, divisible and… | *Scarce | Heavy :: If it''s everywhere, it''s worthless.']
+  - t: Aqueducts, Pyramids & the Silk Road
+    id: wonders-silk-road
+    d: 4
+    xp: 15
+    tags: [engineering, trade_routes, cultural_exchange]
+    int: [architecture, ancient_civilizations]
+    hook: Roman water flowed for miles without a single pump. Chinese silk reached Rome without a single airplane. How?
+    idea: Roman aqueducts carried water downhill on a very gentle slope, so gravity did all the work. Egyptian pyramids were built with ramps, levers and thousands of organized workers. The Silk Road was a network of trade routes linking China to the Mediterranean. Along with silk and spices, it carried ideas, inventions like paper, religions and languages.
+    narr: The Romans used gravity to carry water for miles. And along the Silk Road, traders carried silk, spices and even ideas from China all the way to Europe!
+    tip: 'Link to science: aqueducts use gravity, pyramids use ramps and levers.'
+    pre: [barter-currency]
+    q: ['? Roman aqueducts carried… | *Water | Soldiers | Silk :: Fresh water for cities.', '? Aqueducts sloped gently downhill. Which force moved the water? | *Gravity | Wind | Magnets :: Water flows downhill.', '? The Silk Road was… | *A network of trade routes linking China to the Mediterranean | One road paved with silk :: Many routes, many traders.', '? Besides goods, what else traveled the Silk Road? | *Ideas, inventions like paper, religions and languages | Nothing else :: Trade spreads culture.', '@ Pick an ancient invention. What problem did it solve, and what do we use today that does the same job? | Names an invention | States the problem it solved | Names a modern equivalent', '@ Tap the mic and explain: Besides physical goods like silk and spices, what invisible treasures traveled along the Silk Road? | Mentions ideas | Mentions inventions | Mentions stories | Mentions math | Mentions language | Mentions recipes | Hint if stuck: Think about what merchants shared around campfires at night!']
+    r: ['? Which invention travelled from China on the Silk Road? | *Paper | Television :: Paper changed record-keeping everywhere.']
+  o:
+  - t: The Silk Road Trader
+    id: silk-road-trader
+    set: 'Lay out: Household tokens (spoons, cups, books); 10 pennies as standardized coins. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: 'Play a 3-round trading game using household tokens (e.g., 3 spoons = silk, 3 cups = salt, 3 books = grain). Round 1: Barter only (parent plays a picky merchant who wants what you don''t have). Round 2: Introduce 10 ''gold coins'' (pennies). Afterward, explain why currency sped up trade.'
+    mat: ['Household tokens (spoons, cups, books)', 10 pennies as standardized coins]
+    tw: What if someone starts painting regular pebbles gold and pretending they are coins? How could the kingdom stop fake money?
+    r: [Explains the barter bottleneck and at least 3 properties of good currency., 'Proposes realistic anti-counterfeiting ideas (royal stamp, weight test, rare metal).', Clearly contrasts Round 1 (barter) vs. Round 2 (currency).]
+  - t: The Silk Road Trading Post
+    id: silk-road-post
+    m: 7
+    set: 'Set up a market stall with ''goods'' (toy items or picture cards: silk, spices, paper, horses, jade). Start with barter, then hand out play coins.'
+    ask: 'Say: ''You run a trading post on the Silk Road. I''m a merchant from Rome. Let''s trade!'' Barter first, then switch to coins. Ask which system was easier and why.'
+    mat: [Toy goods or picture cards, Play coins]
+    tw: '''The camel caravan is three weeks late. Spices are suddenly rare! What happens to their price, and why?'''
+    r:
+    - {prompt: 'Did he explain barter vs. money correctly?', '0': Confused the two., '1': Correct with help., '2': Explains the double-match problem and how coins fix it.}
+    - {prompt: 'Did he reason that scarce spices cost more?', '0': No connection., '1': Raised the price without a reason., '2': Raised the price because few spices and many buyers.}
+    - {prompt: 'Could he explain how trade spreads ideas, not just goods?', '0': No., '1': Mentioned one idea., '2': 'Explains with an example (paper, numbers, stories).'}
+- t: Ancient Greece & Rome
+  id: greece-rome
+  qtr: 3
+  idea: Greece and Rome tested new ways for citizens to govern and built engineering that still stands.
+  std: ['Curiosity Chronicles: Ancient Ch.16-24', 'IB PYP: How We Organize Ourselves', 'CA HSS: 6.4 and 6.7 (enriched) Ancient Greece and Rome', 'C3: D2.His.3.K-2 Generate questions about individuals and groups', 'Cambridge Primary Global Perspectives: Stage 2 Values']
+  p:
+  - t: Direct Democracy vs. Republic
+    id: direct-democracy-republic
+    tags: [direct_democracy_republic]
+    int: []
+    hook: Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws!
+    idea: Ancient Athens experimented with **Direct Democracy** (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a **Republic**—citizens voted for **representatives** to make laws for them!
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? Why does the United States use a Republic (voting for representatives) instead of having all 330 million people gather in one stadium to vote on every law? | *Too many people live across a huge country for everyone to debate every single law. | Stadiums don''t have microphones. | Representatives don''t need to read. | Direct democracy is illegal everywhere. :: Think about how scale changes how a group makes decisions! ;; Think about how scale changes how a group makes decisions!']
+    r: []
+    depth: outline
+  - t: 'Roman Engineering: Arches, Aqueducts & Roads'
+    id: roman-engineering-arches-aqueducts
+    tags: [roman_engineering_arches]
+    int: []
+    hook: Discover why the curved arch is one of the strongest shapes ever invented!
+    idea: Roman engineers mastered the **stone arch** (which channels heavy weight sideways and down into pillars) and built gravity-fed **aqueducts** carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? How did Roman aqueducts move millions of gallons of water into Rome without electric pumps? | *Gravity—by building a super-gentle downhill slope for miles | Giant windmills | Steam engines | Bucket brigades :: Water always flows downhill—engineers just kept the slope exact! ;; Water always flows downhill—engineers just kept the slope exact!']
+    r: []
+    depth: outline
+  - t: Greek Myths & Socratic Questioning
+    id: greek-myths-socratic-questioning
+    tags: [greek_myths_socratic]
+    int: []
+    hook: Think like Socrates! Test ideas with curious 'Why?' questions.
+    idea: Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher **Socrates** taught by asking deep *'Why?'* questions to test whether an idea really held up.
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['@ Tap the mic and explain the lesson of Icarus (who flew too close to the sun with wax wings) in one clear sentence. | Mentions listen | Mentions pride | Mentions careful | Mentions limits | Mentions warning | Hint if stuck: What mistake caused Icarus''s wings to melt?']
+    r: []
+    depth: outline
+  - t: How Laws Solve Shared Problems
+    id: laws-shared-problems
+    m: 13
+    x: 1
+    xp: 12
+    tags: [civics, laws, fairness, common_resources, digital_citizenship]
+    int: [community]
+    hook: A park belongs to everyone. So whose job is it to keep it clean? Without a rule, maybe nobody's.
+    idea: 'When many people share something (a road, a park, a lake, the internet), it can be ruined if everyone uses it carelessly. Laws and rules help people share fairly and stay safe: speed limits near schools, no littering, taking turns. In many towns a city council, elected by residents, makes local laws. Good rules are clear, fair to everyone, and have a reason people can understand. Online communities need rules too: be kind, keep private information private.'
+    narr: When lots of people share something, we need rules so it stays safe and fair for everyone. That's what laws are for!
+    tip: 'Write a family ''constitution'' together: three rules, each with a reason.'
+    pre: []
+    q: ['? Why do towns have low speed limits near schools? | *To keep children safe where many people share the road | To make drivers late :: Shared spaces need safety rules.', '? A shared park can be ruined if… | *Everyone uses it carelessly with no rules | People take turns on the swings :: Common resources need care.', '? Who makes local laws in many towns? | *A city council | The school principal | The newspaper :: Elected by residents.', '? Which is a good rule for an online game chat? | *Never share your address or password | Share your full name with everyone :: Keep private information private.', '@ Invent a fair family rule for sharing the tablet. How would you make sure it''s fair for everyone? | Clear rule | Reason for the rule | A fair way to enforce or take turns']
+    r: ['? A good rule should be… | *Clear and fair to everyone | Secret :: People must understand and accept it.']
+  o:
+  - t: The Town Council Debate
+    id: town-council-debate
+    set: 'Lay out: Optional scratch paper for 3 bullet points. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: Propose ONE new rule or upgrade for our house (or a Foster City park). Present a 60-second speech with 1 clear Claim and 2 strong Reasons, then answer 1 Socratic counter-argument question from me.
+    mat: [Optional scratch paper for 3 bullet points]
+    tw: What if 3 people vote YES and 3 people vote NO? Design a fair tie-breaking system that everyone would respect.
+    r: [Presents a structured Claim + 2 logical reasons., Handles counter-argument calmly and invents a fair civic tie-breaker., Speaks persuasively and listens respectfully to the opposing point.]
+- t: Ancient India & China
+  id: india-china
+  qtr: 3
+  idea: India and China invented systems (zero, paper, the compass) that changed the whole world.
+  std: ['Curiosity Chronicles: Ancient Ch.10-15', 'IB PYP: Sharing the Planet', 'CA HSS: 6.5 and 6.6 (enriched) Ancient India and China', 'C3: D2.Geo.4.K-2 Environmental characteristics of places', 'Cambridge Primary Global Perspectives: Stage 2 Culture']
+  p:
+  - t: Indus Valley Urban Planning & Zero
+    id: indus-valley-urban-planning
+    tags: [indus_valley_urban]
+    int: []
+    hook: Explore the world's first planned grid cities and the invention of Zero!
+    idea: Over 4,000 years ago, Indus Valley cities like **Mohenjo-Daro** had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the **number zero (0)** and our Base-10 place-value numerals.
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? Why was inventing the placeholder ''0'' in Ancient India such a massive breakthrough for math? | *It let people write huge place-value numbers like 205 and 1,000 easily. | It looked like a nice circle. | It replaced all other numbers. | It made Roman numerals longer. :: Without zero, how would you tell 25 apart from 205 or 2,005? ;; Without zero, how would you tell 25 apart from 205 or 2,005?']
+    r: []
+    depth: outline
+  - t: Four Great Inventions of Ancient China
+    id: four-great-inventions-ancient
+    tags: [four_great_inventions]
+    int: []
+    hook: Discover four ancient inventions that shaped the modern world!
+    idea: Ancient Chinese inventors changed global history with **paper** (cheap, light writing), **printing**, the **magnetic compass** (safe ocean navigation), and **silk**. Notice how paper + printing multiplied how fast humanity could share knowledge!
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? How did inventing the magnetic compass change sea exploration? | *Sailors could find North even in thick fog or cloudy nights without seeing stars. | It made boats sail twice as fast. | It melted icebergs. | It predicted fish locations. :: Before compasses, cloudy skies meant sailors got lost instantly! ;; Before compasses, cloudy skies meant sailors got lost instantly!']
+    r: []
+    depth: outline
+  - t: Connecting Civilizations (Comparing Systems)
+    id: connecting-civilizations
+    tags: [connecting_civilizations]
+    int: []
+    hook: Zoom out like a world historian and spot the universal patterns!
+    idea: 'Great historians compare **patterns**: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.'
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['@ Tap the mic and pick ONE ancient invention (zero, paper, the arch, or the compass) that you think changed the world the MOST, and defend your choice! | Mentions because | Mentions changed | Mentions world | Mentions without | Hint if stuck: Imagine what today''s world would look like if that single invention never existed!']
+    r: []
+    depth: outline
+  o:
+  - t: The Time-Traveler's Hall of Fame
+    id: time-travelers-hall-fame
+    set: 'Lay out: Paper to draw a 1-2-3 podium. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: 'Rank 3 ancient breakthroughs (Zero, Paper, Compass, or Indoor Plumbing) in a 1st-2nd-3rd podium. Defend your #1 winner with 2 real-world examples of how we STILL rely on it every single day in Foster City.'
+    mat: [Paper to draw a 1-2-3 podium]
+    tw: 'I''ll argue for your #3 choice instead! Listen to my case and give a respectful rebuttal explaining why your #1 still edges it out.'
+    r: [Accurately links each invention to its origin and real-world function., Connects ancient innovations directly to modern daily life., 'Delivers a thoughtful, respectful rebuttal during the twist.']
+- t: Economics, Scarcity & Opportunity Cost
+  id: economics
+  qtr: 4
+  idea: Every choice has a cost, prices respond to supply and demand, and money can be spent, saved or shared.
+  std: ['CA HSS: 2.4 Basic economic reasoning: producers, consumers and choices', 'CA HSS: 3.4.1 Why we have rules and laws', 'C3: D2.Eco.1.K-2 Explain how scarcity requires choices', 'IB PYP: How We Organize Ourselves', 'CA Economics: 2.4']
+  p:
+  - t: Scarcity & Opportunity Cost
+    id: scarcity-opportunity-cost
+    m: 12
+    xp: 12
+    tags: [economics, scarcity, opportunity_cost, decision_making]
+    int: [sports, games]
+    hook: 'Saturday: soccer game or the science museum? You can''t do both. Whatever you skip has a name.'
+    idea: Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.
+    narr: We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!
+    tip: 'Narrate your own choices this week: ''I chose X, so my opportunity cost was Y.'''
+    q: ['? Scarcity means… | *There''s not enough of something for everyone who wants it | There''s too much of something :: Limited supply, unlimited wants.', '? You choose soccer over the museum. Your opportunity cost is… | *The museum trip you gave up | Soccer :: The next-best option you skipped.', '? On a long desert trip, which is most scarce? | *Water | Sand :: Sand is everywhere; water isn''t.', '@ Tell me a choice you made today and what you gave up. | Names a real choice | Names the opportunity cost correctly', '? You have 1 free hour on Saturday. Your top two choices are (1) riding bikes or (2) building a robot. You choose riding bikes. What is your Opportunity Cost? | *The hour of building a robot you gave up | The price of the bike | Zero, because riding bikes is free | Sleeping :: Even ''free'' activities have an opportunity cost—your time! ;; Even ''free'' activities have an opportunity cost—your time!']
+    r: ['? Time is scarce because… | *There are only 24 hours in a day | Clocks are expensive :: Limited time forces choices.']
+  - t: Supply & Demand at the Lemonade Stand
+    id: supply-demand
+    d: 4
+    m: 13
+    xp: 15
+    tags: [economics, supply, demand, prices]
+    int: [food, markets]
+    hook: Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?
+    idea: Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.
+    narr: Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.
+    tip: Track the price of one fruit at your grocery store (or its app) over a few weeks.
+    q: ['? Everyone wants the new toy, but the store has only a few. The price will likely… | *Go up | Go down :: High demand, low supply.', '? A farm grows far too many tomatoes this summer. Tomato prices will likely… | *Fall | Rise :: High supply.', '? On a hot day, more people want lemonade. That''s a rise in… | *Demand | Supply :: Wanting more = demand.', '# You sell 10 cups at 50¢ each. How many cents do you earn? = 500 ¢ :: 10 × 50 = 500¢, which is $5.', '? A rare trading card only has 5 copies in the whole school, and 40 kids want it. What happens to its trade value? | *Value goes UP (high demand, low supply). | Value drops to zero. | Value stays the same as a common card. | The card disappears. :: Scarce supply + huge demand = high value! ;; Scarce supply + huge demand = high value!']
+    r: ['? Supply means… | *How much is available | How much people want :: Supply = available.']
+  - t: Spend, Save, Share & Invest (Revenue vs. Profit)
+    id: spend-save-share-invest
+    d: 4
+    tags: [spend_save_share]
+    int: []
+    hook: 'Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit!'
+    idea: If your lemonade stand takes in `$25` (**Revenue**), you didn't keep $25! Subtract the `$9` you spent on lemons and cups (**Costs**), and your true **Profit** is `$16`. Smart builders split profit into Spend, Save, and Re-invest.
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? You spend $12 on supplies for a bake sale and sell 10 cookies for $2 each ($20 revenue). What is your PROFIT? | *$8 | $20 | $32 | $12 :: Profit = Revenue ($20) - Costs ($12) = $8! ;; Profit = Revenue ($20) - Costs ($12) = $8!']
+    r: []
+    depth: outline
+  o:
+  - t: The Mini-Entrepreneur Pitch
+    id: mini-entrepreneur-pitch
+    set: 'Lay out: Paper and pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: Design a weekend kid-business (lemonade stand, dog-walking, bookmark shop, or origami studio). List your Supply Costs, set a fair Price per item, calculate how many items you must sell to cover costs (break-even), and compute your Profit if you sell 12 items.
+    mat: [Paper and pencil]
+    tw: It suddenly starts raining and foot traffic drops in half (low demand)! How will you adapt your price, location, or product to still make a profit?
+    r: ['Correctly distinguishes Revenue, Costs, and Profit with accurate math.', 'Adapts creatively to the low-demand rain twist (e.g., switch to hot cocoa, move indoors, bundle discount).', 'Uses scarcity, opportunity cost, demand, and profit accurately.']
+  - t: The Foster City Café
+    id: foster-city-cafe
+    m: 7
+    set: Give him $20 in play money and a 4-item café menu (e.g. sandwich $8, soup $6, juice $3, cookie $2). You're the customer, then the café owner.
+    ask: 'Say: ''You have $20 to buy lunch for two people. Choose what to buy, tell me what it costs and what change you get. What did you give up? That''s your opportunity cost.'''
+    mat: [$20 in play money, A 4-item menu card]
+    tw: '''Oh no, the soup is sold out, and because it''s a hot day, juice now costs $4! What do you change?'''
+    r:
+    - {prompt: 'Correct total, change and opportunity cost?', '0': Over budget or wrong change., '1': 'Correct math, no opportunity cost.', '2': Correct math and named the opportunity cost.}
+    - {prompt: 'Did he re-plan for the sold-out item and price rise?', '0': Stuck., '1': Re-planned but went over budget., '2': Re-planned within budget.}
+    - {prompt: 'Could he explain why juice got more expensive?', '0': No., '1': '''The café wanted more money.''', '2': '''More people want juice on a hot day: demand went up.'''}
+- t: IB PYP Transdisciplinary Capstone Exhibition
+  id: luminary-expo
+  qtr: 4
+  idea: Big questions connect every subject. Research, build and explain your own answer to an audience.
+  std: ['IB PYP: Exhibition Framework', 'Cross-curricular: Cross-Curricular Synthesis', 'C3: D4.2.K-2 Construct an explanation', 'C3: D4.7.K-2 Take group or individual action', 'Cambridge Primary Global Perspectives: Stage 2 Collaboration and Communication']
+  p:
+  - t: Choosing a Big Essential Question
+    id: choosing-big-essential-question
+    d: 4
+    tags: [choosing_big_essential]
+    int: []
+    hook: Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar.
+    idea: 'An **Essential Question** cannot be answered in 1 second on Google. Instead of ''When was the Golden Gate Bridge built?'', ask: **''How do bridges overcome gravity, earthquakes, and geography to connect human communities?''**'
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? Which of these is a deep IB Essential Question? | *How can cities design parks and waterways so both people and wildlife thrive? | How many legs does a spider have? | What color is the sky? | What year is it? :: Essential questions invite research, math, science, and real-world design! ;; Essential questions invite research, math, science, and real-world design!']
+    r: []
+    depth: outline
+  - t: Connecting All 4 Worlds (Math + Science + ELA + Humanities)
+    id: connecting-all-4-worlds
+    d: 4
+    tags: [connecting_all_4]
+    int: []
+    hook: Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece!
+    idea: 'Real-world problems don''t stay inside one school subject! Your Capstone weaves **all 4 worlds** together: a real **Math** calculation/graph, a **Science** principle/model, a **Humanities** map/history link, and a crisp **ELA** CER summary.'
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['@ Tap the mic and pitch your Capstone Exhibition topic! Tell us your Essential Question and ONE way it connects Math or Science to real life. | Mentions question | Mentions math | Mentions science | Mentions model | Mentions show | Hint if stuck: Pick a topic you''re genuinely excited to teach your family about!']
+    r: []
+    depth: outline
+  - t: Rehearsing Your 5-Minute Luminary Talk
+    id: rehearsing-your-5-minute
+    d: 4
+    tags: [rehearsing_your_5]
+    int: []
+    hook: Final dress rehearsal! Polish your voice, visuals, and Q&A confidence.
+    idea: Great presenters make eye contact, point to their physical model or poster, explain the *'why'* behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).
+    tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+    q: ['? During Q&A, an audience member asks a super tough question you don''t know the answer to. What does a confident scholar say? | *''That''s a great question! I haven''t tested that yet, here''s my hypothesis—let''s research it!'' | Make up a fake fact. | Run out of the room. | Freeze and stay silent. :: Real scientists love questions they haven''t solved yet! ;; Real scientists love questions they haven''t solved yet!']
+    r: []
+    depth: outline
+  o:
+  - t: The Year-End Luminary Expo
+    id: year-end-luminary-expo
+    set: 'Lay out: Poster board or slides; Physical build/model; CER summary card. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+    ask: 'Deliver a 5-minute family Expo presentation answering your Essential Question. Display: (1) a physical model, map, or diagram, (2) one Math calculation or data chart, and (3) a 5-sentence CER written summary. Host a 2-minute Q&A afterward!'
+    mat: [Poster board or slides, Physical build/model, CER summary card]
+    tw: 'Reflection Question: ''Looking back across this whole year, what was the hardest puzzle or build you got stuck on—and what strategy helped you break through?'''
+    r: ['Integrates accurate Math, Science, Humanities, and ELA elements seamlessly.', Connects the exhibition topic to real life and handles audience Q&A thoughtfully., 'Presents with poise, clarity, enthusiasm, and genuine pride in learning.']

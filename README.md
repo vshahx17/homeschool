@@ -55,7 +55,7 @@ Every chapter maps at least 4 standards from at least 3 framework families, incl
 
 ### Authoring
 
-Grades 3 and up are written as compact YAML in `src/content/curriculum/source/grade-<g>/<subject>.yaml` and compiled to JSON. One line per question:
+Every grade is written as compact YAML in `src/content/curriculum/source/grade-<g>/<subject>.yaml` and compiled to JSON. One line per question:
 
 ```
 "? prompt | choice | *correct | choice :: explanation ;; hint"   multiple choice
@@ -75,7 +75,7 @@ npm test             # engine, planner, continuum and content tests
 
 - Each Pearl: hook, concept spark, Concrete → Pictorial → Abstract steps, parent tip, AV check (pass at 75%), 5-minute review set, optional extension. Pearls marked `depth: "outline"` come straight from the year plan with its questions and are deepened before their quarter.
 - Each chapter ends with an OSCE station (setup, materials, scenario, twist, 3 × 0–2 rubric); later stations are alternates used for 7-day OSCE reviews.
-- Grade 2 is edited as JSON directly. `scripts/import/build_full.py` rebuilt it from the full Q1–Q4 plan and is kept for reference only: re-running it would drop later edits.
+- The JSON files are build output: edit the YAML. `scripts/import/build_full.py` first built Grade 2 from the full Q1–Q4 plan and is kept for reference only.
 
 ## Install on iPhone
 

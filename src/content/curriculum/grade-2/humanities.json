@@ -60,12 +60,12 @@
             "hook": "Every treasure map speaks a secret code. Crack three tools and you can read any map on Earth, or even on your phone.",
             "concept": "The compass rose shows directions: North, South, East, West, and in-between ones like Northeast and Southwest. Most maps put North at the top. The legend (or key) explains what each symbol means. The scale shows how distance on paper matches real distance: if 1 inch means 5 miles, then 3 inches means 15 miles. Digital maps on a phone use the same three tools; the blue dot is GPS showing where you are.",
             "narration": "Every map has three secret tools. The compass rose shows direction. The legend tells you what the symbols mean. And the scale tells you how far things really are. Let's crack the code!",
+            "parent_tip": "Compare a paper map of your town with the same area on a phone map. What's the same? What's different?",
             "cpa": {
               "concrete": "Find North in your home using a phone compass app. Label the walls N, S, E, W.",
               "pictorial": "Draw a map of your bedroom with a legend of 4 symbols.",
               "abstract": "Scale 1 inch = 5 miles; 3 inches = 15 miles."
-            },
-            "parent_tip": "Compare a paper map of your town with the same area on a phone map. What's the same? What's different?"
+            }
           },
           "check": {
             "type": "multiple_choice",

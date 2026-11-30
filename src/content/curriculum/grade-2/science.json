@@ -71,12 +71,12 @@
             "hook": "You fold a new paper airplane AND throw it harder. It flies farther! But was it the fold or the throw? Nobody can tell.",
             "concept": "Real scientists change only ONE thing (the variable) and keep everything else the same (the controls). First make a prediction (a hypothesis): 'I think hot water dissolves sugar faster because…'. Then test, measure and compare. If you change two things at once, you can't know which one made the difference.",
             "narration": "Welcome to the Inventor's Forge! A scientist's secret rule: change only one thing at a time. Keep everything else exactly the same. That's a fair test.",
+            "parent_tip": "Use this vocabulary all year: 'What's our ONE change? What stays the same?'",
             "cpa": {
               "concrete": "Race two toy cars down the same ramp. Change only one thing: the ramp's height.",
               "pictorial": "Draw a table: what I change | what I keep the same | what I measure.",
               "abstract": "Variable: ramp height. Controls: same car, same start line, same floor. Measure: distance rolled."
-            },
-            "parent_tip": "Use this vocabulary all year: 'What's our ONE change? What stays the same?'"
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -201,12 +201,12 @@
             "hook": "Zoom in with your molecular microscope. Everything, even you, is made of particles too small to see, and they never stop dancing.",
             "concept": "In a solid, particles are packed tight and only wiggle in place, so it keeps its shape. In a liquid, they slide past each other, so it takes the shape of its container. In a gas, they zoom around freely and fill any space. Heating makes particles move faster (ice melts, water evaporates); cooling slows them down (steam condenses, water freezes).",
             "narration": "In a solid, the particles hold hands and wiggle. In a liquid, they slide and slip past each other. In a gas, they zoom around the room! Let's dance like particles.",
+            "parent_tip": "Act it out together: link arms and wiggle (solid), shuffle loosely (liquid), run around (gas).",
             "cpa": {
               "concrete": "Watch an ice cube melt on a plate, then a few drops of water dry up in the sun.",
               "pictorial": "Draw three boxes: tightly packed dots, loose dots, scattered dots with motion lines.",
               "abstract": "Solid → (heat) → liquid → (heat) → gas."
-            },
-            "parent_tip": "Act it out together: link arms and wiggle (solid), shuffle loosely (liquid), run around (gas)."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -340,12 +340,12 @@
             "hook": "A cargo ship made of steel weighs as much as thousands of elephants, yet it floats in San Francisco Bay. A small steel bolt sinks. How?",
             "concept": "Density is how tightly packed the stuff in an object is. Things denser than water sink; less dense things float. Size doesn't decide it: a big log floats and a tiny pebble sinks. A ship's hull is shaped wide and hollow so it traps air and pushes aside (displaces) lots of water; the whole ship is, on average, less dense than the water it pushes away.",
             "narration": "A solid ball of steel sinks. But shape that same steel into a wide, hollow boat, and it floats! The boat pushes aside lots of water, and the water pushes back up.",
+            "parent_tip": "Don't correct 'heavy things sink' right away. Let the log-and-pebble test surprise him.",
             "cpa": {
               "concrete": "Drop a ball of clay in water (sinks). Reshape the same clay into a bowl (floats).",
               "pictorial": "Draw the water level before and after placing the boat. Mark the displaced water.",
               "abstract": "Floats if the object's average density is less than water's."
-            },
-            "parent_tip": "Don't correct 'heavy things sink' right away. Let the log-and-pebble test surprise him."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -431,8 +431,8 @@
               }
             ]
           },
-          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers."
         },
         {
           "slug": "science-1-4-mixtures-reactions",
@@ -1240,8 +1240,8 @@
               }
             ]
           },
-          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf."
         },
         {
           "slug": "science-3-2-inclined-planes-wedges-screws",

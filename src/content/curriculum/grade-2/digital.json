@@ -7,9 +7,9 @@
     {
       "slug": "digital-1-unplugged",
       "title": "Unplugged Computational Thinking",
-      "quarter": 1,
       "summary": "Think like a computer before touching one: precise algorithms, loops, conditionals, breaking big problems into small ones, and calm debugging.",
       "big_idea": "Computers are fast but completely literal. Clear, step-by-step thinking is the real skill behind coding.",
+      "quarter": 1,
       "standards": [
         {
           "framework": "CSTA",
@@ -66,12 +66,12 @@
             "hook": "Tell a robot to 'put peanut butter on the bread' and it might smash the whole jar onto the loaf. It never opened the lid, because you never told it to.",
             "concept": "An algorithm is a step-by-step recipe with zero guesswork. Computers are super fast and 100% literal: they do exactly what you say, not what you meant. Good algorithms have the right steps, in the right order, with nothing left out. On a grid, 'Turn Right' only rotates the robot; it still needs 'Forward' to move.",
             "narration": "Time to think like a programmer! A computer does exactly what you say, step by step. Miss one tiny step, and things go silly. Let's write some perfect instructions.",
+            "parent_tip": "Be a hilariously literal robot. The laughter is the lesson.",
             "cpa": {
               "concrete": "He gives you exact instructions to make a sandwich; you follow them literally (and comically).",
               "pictorial": "Draw arrow cards on a grid to guide a robot to treasure.",
               "abstract": "Forward, Forward, Turn Right, Forward."
-            },
-            "parent_tip": "Be a hilariously literal robot. The laughter is the lesson."
+            }
           },
           "check": {
             "type": "drag_drop",
@@ -435,9 +435,9 @@
     {
       "slug": "digital-2-computer-literacy",
       "title": "Computer & Internet Literacy",
-      "quarter": 1,
       "summary": "What's inside a computer, how files are organized, how the internet carries messages, and how to stay safe and kind online.",
       "big_idea": "Computers take input, process it, store it and give output. The internet is a giant network of computers passing messages, and we are responsible for what we share.",
+      "quarter": 1,
       "standards": [
         {
           "framework": "CSTA",
@@ -666,8 +666,8 @@
               }
             ]
           },
-          "extension": "Type your full name and a sentence without looking at the keyboard. Time it, then try to beat it next week.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Type your full name and a sentence without looking at the keyboard. Time it, then try to beat it next week."
         },
         {
           "slug": "digital-2-3-internet-safety",
@@ -838,9 +838,9 @@
     {
       "slug": "digital-3-block-coding",
       "title": "Coding with Blocks: ScratchJr to Scratch",
-      "quarter": 2,
       "summary": "Make characters move, talk and react. Events, sequences, loops, coordinates and variables, all by snapping blocks together.",
       "big_idea": "A program is an algorithm a computer can run. Events start code, loops repeat it, and variables remember things.",
+      "quarter": 2,
       "standards": [
         {
           "framework": "CSTA",
@@ -1148,8 +1148,8 @@
               }
             ]
           },
-          "extension": "Add a timer variable that counts down from 30 and ends the game at 0.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Add a timer variable that counts down from 30 and ends the game at 0."
         }
       ],
       "osce_stations": [
@@ -1253,9 +1253,9 @@
     {
       "slug": "digital-4-circuits",
       "title": "Electricity & Circuits",
-      "quarter": 2,
       "summary": "Light up LEDs with coin batteries and copper tape, find conductors and insulators, and add switches. The electronics inside every gadget, made visible.",
       "big_idea": "Electricity only flows in a complete loop. Switches open and close the loop.",
+      "quarter": 2,
       "standards": [
         {
           "framework": "NGSS",
@@ -1310,12 +1310,12 @@
             "hook": "A coin battery, a tiny LED and two strips of copper tape. Connect them just right, and you make light from nothing but a loop.",
             "concept": "Electricity flows only around a complete, closed loop called a circuit: from the battery, through wires, through the device, and back to the battery. Break the loop anywhere and it stops. An LED has a long leg (+) and a short leg (−); it only lights when + connects toward the battery's + side. Safety rules: only use small batteries (coin cells or AA), never wall sockets, and keep coin batteries away from little siblings (they're dangerous if swallowed).",
             "narration": "Electricity is like a race car on a circular track. If the track is complete, it zooms around and lights the LED. Break the track, and it stops!",
+            "parent_tip": "Coin cell batteries are a serious swallowing hazard for the 4-year-old. Store them up high and count them back after each session.",
             "cpa": {
               "concrete": "Paper circuit: copper tape on card, a CR2032 coin battery and an LED. Fold the corner to press the battery.",
               "pictorial": "Draw the loop with arrows showing the path.",
               "abstract": "Battery (+) → LED long leg → LED short leg → battery (−)."
-            },
-            "parent_tip": "Coin cell batteries are a serious swallowing hazard for the 4-year-old. Store them up high and count them back after each session."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1560,8 +1560,8 @@
               }
             ]
           },
-          "extension": "Design a 'burglar alarm' for your bedroom door: a switch that closes when the door opens.",
-          "depth": "full"
+          "depth": "full",
+          "extension": "Design a 'burglar alarm' for your bedroom door: a switch that closes when the door opens."
         }
       ],
       "osce_stations": [
@@ -1622,9 +1622,9 @@
     {
       "slug": "digital-5-3d-modeling",
       "title": "3D Modeling (CAD)",
-      "quarter": 3,
       "summary": "Design objects on screen in three dimensions with a kid-friendly CAD tool such as Tinkercad: views, millimetres, combining shapes, cutting holes and designing for a real purpose.",
       "big_idea": "Complex objects are built by adding and subtracting simple shapes, measured precisely in three dimensions.",
+      "quarter": 3,
       "standards": [
         {
           "framework": "NGSS",
@@ -1969,9 +1969,9 @@
     {
       "slug": "digital-6-3d-printing",
       "title": "3D Printing & the Engineering Loop",
-      "quarter": 4,
       "summary": "How a 3D printer builds layer by layer, why overhangs need support, and the engineer's loop of print, test and improve.",
       "big_idea": "First versions are supposed to have problems. Engineers test, learn and improve.",
+      "quarter": 4,
       "standards": [
         {
           "framework": "NGSS",
