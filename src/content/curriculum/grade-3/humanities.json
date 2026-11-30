@@ -5,7 +5,7 @@
   "approach": "Year 2 of the path (advanced Grade 3–4 scope). World history from the classical age into the medieval world, read through people, places and primary sources; geography as the stage; civics and economics as the rules of the game. Aligned to the California History–Social Science framework (Grades 3–4), the C3 inquiry arc, Cambridge Primary Global Perspectives and IB PYP transdisciplinary themes, in the spirit of Curiosity Chronicles.",
   "chapters": [
     {
-      "slug": "humanities-9-historian-skills",
+      "slug": "humanities-11-historian-skills",
       "title": "Reading the Past Like a Historian",
       "summary": "Primary vs. Secondary Sources. Timelines & Eras. Whose Story Is It?.",
       "big_idea": "History is built from evidence. Primary sources are clues from the time; historians ask who made them, when, and why.",
@@ -34,7 +34,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-9-1-primary-secondary-sources",
+          "slug": "humanities-11-1-primary-secondary-sources",
           "title": "Primary vs. Secondary Sources",
           "difficulty": 2,
           "is_core": true,
@@ -123,7 +123,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-9-2-timelines-eras",
+          "slug": "humanities-11-2-timelines-eras",
           "title": "Timelines & Eras",
           "difficulty": 2,
           "is_core": true,
@@ -136,7 +136,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-9-1-primary-secondary-sources"
+            "humanities-11-1-primary-secondary-sources"
           ],
           "spark": {
             "hook": "The pyramids were already 2,000 years old when Julius Caesar visited Egypt. How do we picture such enormous spans of time?",
@@ -205,7 +205,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-9-3-whose-story-is-it",
+          "slug": "humanities-11-3-whose-story-is-it",
           "title": "Whose Story Is It?",
           "difficulty": 3,
           "is_core": true,
@@ -218,7 +218,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-9-2-timelines-eras"
+            "humanities-11-2-timelines-eras"
           ],
           "spark": {
             "hook": "The same battle is described as a 'glorious victory' in one kingdom's chronicle and a 'cruel invasion' in another's. Who's telling the truth?",
@@ -287,7 +287,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-9-osce-mystery-artifact-lab",
+          "slug": "humanities-11-osce-mystery-artifact-lab",
           "title": "The Mystery Artifact Lab",
           "minutes": 10,
           "xp": 25,
@@ -337,7 +337,7 @@
       ]
     },
     {
-      "slug": "humanities-10-ancient-greece",
+      "slug": "humanities-12-ancient-greece",
       "title": "Ancient Greece",
       "summary": "Geography Makes City-States. Athens vs. Sparta. Gifts of the Greeks.",
       "big_idea": "Small Greek city-states, shaped by mountains and sea, invented ideas still used today — democracy, theatre, philosophy and the Olympics.",
@@ -362,7 +362,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-10-1-geography-makes-city-states",
+          "slug": "humanities-12-1-geography-makes-city-states",
           "title": "Geography Makes City-States",
           "difficulty": 2,
           "is_core": true,
@@ -443,7 +443,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-10-2-athens-sparta",
+          "slug": "humanities-12-2-athens-sparta",
           "title": "Athens vs. Sparta",
           "difficulty": 3,
           "is_core": true,
@@ -456,7 +456,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-10-1-geography-makes-city-states"
+            "humanities-12-1-geography-makes-city-states"
           ],
           "spark": {
             "hook": "Two neighbours, two completely different ways of life. One trained philosophers; the other trained warriors from age seven.",
@@ -523,7 +523,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-10-3-gifts-greeks",
+          "slug": "humanities-12-3-gifts-greeks",
           "title": "Gifts of the Greeks",
           "difficulty": 3,
           "is_core": true,
@@ -539,7 +539,7 @@
             "performing"
           ],
           "prerequisites": [
-            "humanities-10-2-athens-sparta"
+            "humanities-12-2-athens-sparta"
           ],
           "spark": {
             "hook": "Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention.",
@@ -608,7 +608,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-10-osce-agora-debate",
+          "slug": "humanities-12-osce-agora-debate",
           "title": "The Agora Debate",
           "minutes": 10,
           "xp": 25,
@@ -658,7 +658,7 @@
       ]
     },
     {
-      "slug": "humanities-11-ancient-rome",
+      "slug": "humanities-13-ancient-rome",
       "title": "Ancient Rome",
       "summary": "Republic to Empire. Roads, Aqueducts & Arches. Laws for Everyone.",
       "big_idea": "Rome grew from a small republic into a vast empire held together by roads, laws and engineering — and its ideas still shape governments today.",
@@ -683,7 +683,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-11-1-republic-empire",
+          "slug": "humanities-13-1-republic-empire",
           "title": "Republic to Empire",
           "difficulty": 3,
           "is_core": true,
@@ -762,7 +762,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-11-2-roads-aqueducts-arches",
+          "slug": "humanities-13-2-roads-aqueducts-arches",
           "title": "Roads, Aqueducts & Arches",
           "difficulty": 3,
           "is_core": true,
@@ -778,7 +778,7 @@
             "engineering"
           ],
           "prerequisites": [
-            "humanities-11-1-republic-empire"
+            "humanities-13-1-republic-empire"
           ],
           "spark": {
             "hook": "Some Roman roads and bridges are still used after 2,000 years. What did Romans know about building that made things last?",
@@ -853,7 +853,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-11-3-laws-everyone",
+          "slug": "humanities-13-3-laws-everyone",
           "title": "Laws for Everyone",
           "difficulty": 4,
           "is_core": true,
@@ -866,7 +866,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-11-2-roads-aqueducts-arches"
+            "humanities-13-2-roads-aqueducts-arches"
           ],
           "spark": {
             "hook": "In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.",
@@ -935,7 +935,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-11-osce-aqueduct-engineers-guild",
+          "slug": "humanities-13-osce-aqueduct-engineers-guild",
           "title": "The Aqueduct Engineers' Guild",
           "minutes": 10,
           "xp": 25,
@@ -988,7 +988,7 @@
       ]
     },
     {
-      "slug": "humanities-12-medieval-world",
+      "slug": "humanities-14-medieval-world",
       "title": "The Medieval World",
       "summary": "Castles & the Feudal Pyramid. The House of Wisdom. Inventions of Tang & Song China. The Black Death & Change.",
       "big_idea": "After Rome fell, different regions built very different worlds — feudal Europe, the Islamic Golden Age, and Tang/Song China — connected by trade and faith.",
@@ -1013,7 +1013,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-12-1-castles-feudal-pyramid",
+          "slug": "humanities-14-1-castles-feudal-pyramid",
           "title": "Castles & the Feudal Pyramid",
           "difficulty": 2,
           "is_core": true,
@@ -1101,7 +1101,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-12-2-house-wisdom",
+          "slug": "humanities-14-2-house-wisdom",
           "title": "The House of Wisdom",
           "difficulty": 3,
           "is_core": true,
@@ -1117,7 +1117,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-12-1-castles-feudal-pyramid"
+            "humanities-14-1-castles-feudal-pyramid"
           ],
           "spark": {
             "hook": "The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?",
@@ -1187,7 +1187,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-12-3-inventions-tang-song-china",
+          "slug": "humanities-14-3-inventions-tang-song-china",
           "title": "Inventions of Tang & Song China",
           "difficulty": 3,
           "is_core": true,
@@ -1202,7 +1202,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-12-2-house-wisdom"
+            "humanities-14-2-house-wisdom"
           ],
           "spark": {
             "hook": "Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.",
@@ -1269,7 +1269,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-12-4-black-death-change",
+          "slug": "humanities-14-4-black-death-change",
           "title": "The Black Death & Change",
           "difficulty": 4,
           "is_core": false,
@@ -1282,7 +1282,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-12-3-inventions-tang-song-china"
+            "humanities-14-3-inventions-tang-song-china"
           ],
           "spark": {
             "hook": "In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?",
@@ -1351,7 +1351,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-12-osce-silk-road-caravan-council",
+          "slug": "humanities-14-osce-silk-road-caravan-council",
           "title": "The Silk Road Caravan Council",
           "minutes": 10,
           "xp": 25,
@@ -1402,7 +1402,7 @@
       ]
     },
     {
-      "slug": "humanities-13-regions",
+      "slug": "humanities-15-regions",
       "title": "Maps, Regions & Climate Zones",
       "summary": "Climate Zones of the World. Why People Live Where They Live. Map Projections Lie (A Little).",
       "big_idea": "Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.",
@@ -1427,7 +1427,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-13-1-climate-zones-world",
+          "slug": "humanities-15-1-climate-zones-world",
           "title": "Climate Zones of the World",
           "difficulty": 2,
           "is_core": true,
@@ -1511,7 +1511,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-13-2-why-people-live-where",
+          "slug": "humanities-15-2-why-people-live-where",
           "title": "Why People Live Where They Live",
           "difficulty": 3,
           "is_core": true,
@@ -1526,7 +1526,7 @@
             "maps"
           ],
           "prerequisites": [
-            "humanities-13-1-climate-zones-world"
+            "humanities-15-1-climate-zones-world"
           ],
           "spark": {
             "hook": "A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern?",
@@ -1593,7 +1593,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-13-3-map-projections-lie",
+          "slug": "humanities-15-3-map-projections-lie",
           "title": "Map Projections Lie (A Little)",
           "difficulty": 4,
           "is_core": false,
@@ -1606,7 +1606,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-13-2-why-people-live-where"
+            "humanities-15-2-why-people-live-where"
           ],
           "spark": {
             "hook": "On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!",
@@ -1675,7 +1675,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-13-osce-new-colony-site-selector",
+          "slug": "humanities-15-osce-new-colony-site-selector",
           "title": "The New Colony Site Selector",
           "minutes": 10,
           "xp": 25,
@@ -1725,7 +1725,7 @@
       ]
     },
     {
-      "slug": "humanities-14-civics-economics",
+      "slug": "humanities-16-civics-economics",
       "title": "Community, Government & Money",
       "summary": "Who Runs the City?. Producers, Consumers & Profit. Being a Responsible Citizen.",
       "big_idea": "Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.",
@@ -1754,7 +1754,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-14-1-who-runs-city",
+          "slug": "humanities-16-1-who-runs-city",
           "title": "Who Runs the City?",
           "difficulty": 2,
           "is_core": true,
@@ -1843,7 +1843,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-14-2-producers-consumers-profit",
+          "slug": "humanities-16-2-producers-consumers-profit",
           "title": "Producers, Consumers & Profit",
           "difficulty": 3,
           "is_core": true,
@@ -1859,7 +1859,7 @@
             "markets"
           ],
           "prerequisites": [
-            "humanities-14-1-who-runs-city"
+            "humanities-16-1-who-runs-city"
           ],
           "spark": {
             "hook": "A lemonade stand sells 40 cups at $1 each. Is that $40 profit? Not so fast!",
@@ -1922,7 +1922,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-14-3-being-responsible-citizen",
+          "slug": "humanities-16-3-being-responsible-citizen",
           "title": "Being a Responsible Citizen",
           "difficulty": 3,
           "is_core": true,
@@ -1935,7 +1935,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "humanities-14-2-producers-consumers-profit"
+            "humanities-16-2-producers-consumers-profit"
           ],
           "spark": {
             "hook": "You have the right to use the park. Do you also have a responsibility to it?",
@@ -2013,7 +2013,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-14-osce-pop-up-market-business",
+          "slug": "humanities-16-osce-pop-up-market-business",
           "title": "The Pop-Up Market Business Plan",
           "minutes": 10,
           "xp": 25,

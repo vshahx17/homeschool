@@ -5,7 +5,524 @@
   "approach": "Story-driven world history and geography (in the spirit of narrative histories like Story of the World and Curiosity Chronicles), anchored in maps and in IB PYP questions: where are we in place and time, and how do we organize ourselves?",
   "chapters": [
     {
-      "slug": "humanities-1-cartography",
+      "slug": "humanities-1-time-family-history",
+      "title": "My Story in Time",
+      "summary": "Make timelines of your own life, investigate artifacts like a historian, and interview family to compare life then and now.",
+      "big_idea": "The past is made of real people's stories. Timelines put events in order, and artifacts and family memories are evidence of how life has changed.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.1 Differentiate between things that happened long ago and things that happened yesterday"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "2.1.1 Trace the history of a family through primary and secondary sources"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.2.K-2 Compare life in the past to life today"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.10.K-2 Compare different accounts of the same historical event"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where we are in place and time"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 2 Research"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-1-1-timelines-past-present-future",
+          "title": "Past, Present, Future on a Timeline",
+          "difficulty": 1,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "timelines",
+            "chronology",
+            "past_present_future",
+            "sequencing"
+          ],
+          "interest_tags": [
+            "family",
+            "history"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You were once a baby who couldn't walk. Now you read and build things. How can we show your whole story on one line?",
+            "concept": "Things that happened **before now** are in the **past**. **Now** is the **present**. Things that haven't happened yet are in the **future**. A **timeline** shows events **in order** on a line, from the earliest on the **left** to the latest on the **right**. Time words help: **yesterday**, **last year**, **long ago**, **a decade** (10 years), **a century** (100 years). Spacing matters: if each mark is one year, events far apart in time are far apart on the line.",
+            "narration": "You were once a baby who couldn't walk. Now you read and build things. How can we show your whole story on one line? Things that happened before now are in the past. Now is the present. Things that haven't happened yet are in the future. A timeline shows events in order on a line, from the earliest on the left to the latest on the right. Time words help: yesterday, last year, long ago, a decade (10 years), a century (100 years). Spacing matters: if each mark is one year, events far apart in time are far apart on the line.",
+            "parent_tip": "Photos make this concrete. Use real ages so the spacing is honest: it's also a number line, which links to Grade 2 math.",
+            "cpa": {
+              "concrete": "Make a paper-strip timeline of your life, one tick per year.",
+              "pictorial": "Order photos of yourself at different ages.",
+              "abstract": "Left = earlier, right = later."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put these in order on a timeline.",
+                "items": [
+                  "Born",
+                  "Learned to walk",
+                  "Started kindergarten",
+                  "Started second grade"
+                ],
+                "explain": "Earliest on the left."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Past, present or future?",
+                "buckets": [
+                  {
+                    "label": "Past",
+                    "items": [
+                      "Yesterday's lunch",
+                      "When you were a baby"
+                    ]
+                  },
+                  {
+                    "label": "Present",
+                    "items": [
+                      "Right now"
+                    ]
+                  },
+                  {
+                    "label": "Future",
+                    "items": [
+                      "Your next birthday",
+                      "When you grow up"
+                    ]
+                  }
+                ],
+                "explain": "Before now, now, or later?"
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a timeline, where do the earliest events go?",
+                "choices": [
+                  "On the left",
+                  "On the right",
+                  "In the middle"
+                ],
+                "answer": 0,
+                "hint": "Where does a number line start?",
+                "explain": "We read timelines left to right."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many years are in a decade?",
+                "answer": 10,
+                "explain": "Deca means ten."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How many years are in a century?",
+                "choices": [
+                  "10",
+                  "100",
+                  "1,000"
+                ],
+                "answer": 1,
+                "explain": "A century is 100 years, like 100 cents in a dollar."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Tomorrow is in the…",
+                "choices": [
+                  "Future",
+                  "Past"
+                ],
+                "answer": 0,
+                "explain": "It hasn't happened yet."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your life is a story. Let's put it on a timeline!"
+            },
+            {
+              "kind": "do",
+              "text": "Get a long strip of paper. Draw a line and mark one tick for each year of your life, starting with 0 on the left."
+            },
+            {
+              "kind": "do",
+              "text": "Add important events: when you were born, learned to walk, started school, lost a tooth. Ask your grown-up for help with dates."
+            },
+            {
+              "kind": "ask",
+              "text": "Which event is farthest to the left? Why is it there?"
+            },
+            {
+              "kind": "do",
+              "text": "Now add a dotted line past today, and put one thing you hope will happen in the future."
+            },
+            {
+              "kind": "ask",
+              "text": "Which part of your timeline is the past? The present? The future?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-1-2-artifacts-primary-sources",
+          "title": "Historian's Toolkit: Artifacts and Sources",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "primary_sources",
+            "artifacts",
+            "evidence",
+            "historical_thinking"
+          ],
+          "interest_tags": [
+            "history",
+            "mystery"
+          ],
+          "prerequisites": [
+            "humanities-1-1-timelines-past-present-future"
+          ],
+          "spark": {
+            "hook": "An archaeologist digs up a small clay toy that's 4,000 years old. It can't talk. So how can it tell us about the child who played with it?",
+            "concept": "Historians are detectives of the past. Their clues are **sources**. A **primary source** was made by someone who was **there**: a photo, a letter, a diary, an old toy, a tool, a birth certificate. An object from the past is called an **artifact**. A **secondary source** was made **later** by someone who studied it, like a history book or a video. To read an artifact, ask: **What is it made of? Who used it? What was it for? What does it tell us about their life?**",
+            "narration": "An archaeologist digs up a small clay toy that's 4,000 years old. It can't talk. So how can it tell us about the child who played with it? Historians are detectives of the past. Their clues are sources. A primary source was made by someone who was there: a photo, a letter, a diary, an old toy, a tool, a birth certificate. An object from the past is called an artifact. A secondary source was made later by someone who studied it, like a history book or a video. To read an artifact, ask: What is it made of? Who used it? What was it for? What does it tell us about their life?",
+            "parent_tip": "Grandparents' objects are gold here. Even a 20-year-old phone or a paper map works as an artifact.",
+            "cpa": {
+              "concrete": "Investigate a real family artifact with the four detective questions.",
+              "pictorial": "Make an artifact card: drawing, material, who used it, what it tells us.",
+              "abstract": "Primary = made then. Secondary = made later about then."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A letter your great-grandmother wrote in 1960 is a…",
+                "choices": [
+                  "Primary source",
+                  "Secondary source"
+                ],
+                "answer": 0,
+                "hint": "Who wrote it, and when?",
+                "explain": "She was there and made it then."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A history book written this year about ancient Egypt is a…",
+                "choices": [
+                  "Secondary source",
+                  "Primary source"
+                ],
+                "answer": 0,
+                "explain": "It was written much later."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Primary or secondary source?",
+                "buckets": [
+                  {
+                    "label": "Primary",
+                    "items": [
+                      "An old family photo",
+                      "A diary",
+                      "An ancient clay pot"
+                    ]
+                  },
+                  {
+                    "label": "Secondary",
+                    "items": [
+                      "A history textbook",
+                      "A video about dinosaurs made today"
+                    ]
+                  }
+                ],
+                "explain": "Made then, or made later?"
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is an artifact?",
+                "choices": [
+                  "An object made or used by people in the past",
+                  "A type of rock",
+                  "A new toy"
+                ],
+                "answer": 0,
+                "explain": "Objects are clues."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe an artifact and what it tells us about people's lives.",
+                "look_for": [
+                  "Names the object and its material",
+                  "Guesses who used it and why",
+                  "Says what it shows about life then"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Historians use sources as…",
+                "choices": [
+                  "Evidence about the past",
+                  "Decorations"
+                ],
+                "answer": 0,
+                "explain": "Sources are clues."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Today you're a history detective!"
+            },
+            {
+              "kind": "do",
+              "text": "Find an old object at home, like an old photo, a key, a coin or something from a grandparent."
+            },
+            {
+              "kind": "ask",
+              "text": "What is it made of? Who do you think used it? What was it for?"
+            },
+            {
+              "kind": "ask",
+              "text": "What does this object tell us about life back then?"
+            },
+            {
+              "kind": "say",
+              "text": "An object from the past is called an artifact. Something made by a person who was really there is a primary source!"
+            },
+            {
+              "kind": "do",
+              "text": "Now pick a book about history. Was it made by someone who was there, or someone who studied it later?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-1-3-family-then-now",
+          "title": "Then and Now: Interview a Family Historian",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "family_history",
+            "interviews",
+            "compare_contrast",
+            "change_over_time"
+          ],
+          "interest_tags": [
+            "family",
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-1-2-artifacts-primary-sources"
+          ],
+          "spark": {
+            "hook": "When your grandparents were seven, there were no tablets, no video calls and maybe no TV at home. What did they do all day?",
+            "concept": "Life **changes over time**. Some things change a lot: **technology** (phones, computers), **transport**, **jobs**, **toys** and **school**. Some things stay the **same**: families love each other, kids play, people eat together. One way to learn history is an **interview**: ask an older person good questions and **listen** carefully. Their memories are a **primary source**. Different people may remember the same event differently, so historians compare many accounts.",
+            "narration": "When your grandparents were seven, there were no tablets, no video calls and maybe no TV at home. What did they do all day? Life changes over time. Some things change a lot: technology (phones, computers), transport, jobs, toys and school. Some things stay the same: families love each other, kids play, people eat together. One way to learn history is an interview: ask an older person good questions and listen carefully. Their memories are a primary source. Different people may remember the same event differently, so historians compare many accounts.",
+            "parent_tip": "A video call counts. If there's no grandparent nearby, interview a neighbour or family friend. Ask permission before recording.",
+            "cpa": {
+              "concrete": "Interview a grandparent or older friend with four planned questions.",
+              "pictorial": "Make a Then | Now chart from the answers.",
+              "abstract": "Change over time; some things stay the same."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a good interview question?",
+                "choices": [
+                  "\"What games did you play when you were seven?\"",
+                  "\"Is your name Grandma?\""
+                ],
+                "answer": 0,
+                "hint": "Which one gets a long answer?",
+                "explain": "Open questions get stories."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Has it changed a lot, or stayed the same?",
+                "buckets": [
+                  {
+                    "label": "Changed a lot",
+                    "items": [
+                      "How people make phone calls",
+                      "How people watch movies"
+                    ]
+                  },
+                  {
+                    "label": "Stayed the same",
+                    "items": [
+                      "Families eating together",
+                      "Kids playing games"
+                    ]
+                  }
+                ],
+                "explain": "Some things change; some don't."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Grandpa's memory of his school is a…",
+                "choices": [
+                  "Primary source",
+                  "Secondary source"
+                ],
+                "answer": 0,
+                "explain": "He was there."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two people remember the same storm differently. What should a historian do?",
+                "choices": [
+                  "Compare both accounts and look for more evidence",
+                  "Pick the louder one",
+                  "Ignore both"
+                ],
+                "answer": 0,
+                "explain": "Compare sources."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell one way life was different when your grandparents were young, and one way it was the same.",
+                "look_for": [
+                  "Names a change",
+                  "Names something the same",
+                  "Says who told them (the source)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An interview is a way to…",
+                "choices": [
+                  "Learn from someone's memories",
+                  "Take a test"
+                ],
+                "answer": 0,
+                "explain": "Listen to history."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Older people in your family are walking history books! Let's interview one."
+            },
+            {
+              "kind": "do",
+              "text": "Write four questions to ask, like \"What games did you play?\", \"What was school like?\", \"How did you talk to friends far away?\""
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it important to listen carefully and not interrupt during an interview?"
+            },
+            {
+              "kind": "do",
+              "text": "Call or visit a grandparent or older friend. Ask your questions and write or draw their answers."
+            },
+            {
+              "kind": "do",
+              "text": "Make a chart: Then | Now. Fill in what was different and what stayed the same."
+            },
+            {
+              "kind": "ask",
+              "text": "What surprised you most? What is the same for kids then and now?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-1-osce-family-museum-curator",
+          "title": "The Family Museum Curator",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Three family objects or photos from different times (for example, a grandparent's item, a parent's childhood photo, and something from this year). Paper for labels. A strip of paper for a timeline.",
+          "scenario_prompt": "Say: 'You are the curator of our Family Museum. Put these artifacts on a timeline in order, and write a museum label for each: what it is, when it's from, and what it tells visitors about life then.'",
+          "materials": [
+            "Three family artifacts or photos",
+            "Label cards",
+            "Paper strip timeline"
+          ],
+          "twist_question": "'A visitor says the oldest object proves life was harder back then. Is that true? What other evidence would you want?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Are the artifacts in the right time order on the timeline, with earliest on the left?",
+              "max": 2,
+              "levels": {
+                "0": "Random order.",
+                "1": "Mostly right with help.",
+                "2": "Correct order and can explain how they knew."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Do the labels use the artifact as evidence of life at that time?",
+              "max": 2,
+              "levels": {
+                "0": "Only names the object.",
+                "1": "Names the object and the time.",
+                "2": "Says what the object shows about how people lived."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can they weigh the visitor's claim in the twist?",
+              "max": 2,
+              "levels": {
+                "0": "Agrees without thinking.",
+                "1": "Disagrees without a reason.",
+                "2": "Says one object isn''t enough and names more evidence to look for."
+              }
+            }
+          ],
+          "extension": "Interview a second family member and compare their memories with the first."
+        }
+      ]
+    },
+    {
+      "slug": "humanities-2-cartography",
       "title": "Cartography, Geography & Landforms",
       "summary": "Decode the secret language of maps, zoom out to continents and oceans, and read the landforms that decide where people live.",
       "big_idea": "Maps are models of the world. Physical geography explains many human choices.",
@@ -38,7 +555,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-1-1-map-tools",
+          "slug": "humanities-2-1-map-tools",
           "title": "Compass Rose, Legend & Scale",
           "difficulty": 2,
           "is_core": true,
@@ -156,10 +673,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Maps have three secret tools. Let's learn to use all of them!"
+            },
+            {
+              "kind": "do",
+              "text": "Open a compass app with your grown-up. Find North in your room and stick a paper N on that wall. Add S, E and W."
+            },
+            {
+              "kind": "ask",
+              "text": "If North is in front of you, which way is behind you? Which way is on your right?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a map of your room from above. Make a little symbol for your bed and your door, and explain them in a box called a legend."
+            },
+            {
+              "kind": "ask",
+              "text": "Your map is tiny, but your room is big. If 1 finger-width means 1 big step, how many finger-widths long is your room?"
+            },
+            {
+              "kind": "say",
+              "text": "That's scale! A compass rose, a legend and a scale help anyone read your map."
+            }
+          ]
         },
         {
-          "slug": "humanities-1-2-continents-landforms",
+          "slug": "humanities-2-2-continents-landforms",
           "title": "Continents, Oceans & Peninsulas",
           "difficulty": 2,
           "is_core": true,
@@ -176,7 +719,7 @@
             "animals"
           ],
           "prerequisites": [
-            "humanities-1-1-map-tools"
+            "humanities-2-1-map-tools"
           ],
           "spark": {
             "hook": "Zoom out to satellite view. Earth is mostly blue, with seven giant pieces of land. And you live on a special landform with water on three sides!",
@@ -270,10 +813,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's take a trip around the whole planet!"
+            },
+            {
+              "kind": "do",
+              "text": "Find a globe or a world map. Put your finger on where you live."
+            },
+            {
+              "kind": "ask",
+              "text": "Which continent are you on? Which ocean is closest to you?"
+            },
+            {
+              "kind": "do",
+              "text": "Trace all seven continents with your finger and say their names. Then find the five oceans."
+            },
+            {
+              "kind": "say",
+              "text": "Foster City sits on a peninsula: land with water on three sides. An island has water all around."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you find another peninsula or island on the map?"
+            }
+          ]
         },
         {
-          "slug": "humanities-1-3-physical-maps",
+          "slug": "humanities-2-3-physical-maps",
           "title": "Reading Physical & Topographic Maps",
           "difficulty": 3,
           "is_core": true,
@@ -290,7 +859,7 @@
             "trains"
           ],
           "prerequisites": [
-            "humanities-1-1-map-tools"
+            "humanities-2-1-map-tools"
           ],
           "spark": {
             "hook": "If you were building a railroad across a whole continent, which map would you look at first?",
@@ -370,10 +939,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some maps show where people drew borders. Others show mountains and rivers!"
+            },
+            {
+              "kind": "ask",
+              "text": "Look at a map with lots of colours. What do you think green and brown might show?"
+            },
+            {
+              "kind": "say",
+              "text": "Physical maps often use green for low land and brown for high mountains. Blue is water."
+            },
+            {
+              "kind": "do",
+              "text": "Make a fist with your knuckles up. Draw rings around each knuckle with a washable marker, at the same height, like contour lines."
+            },
+            {
+              "kind": "do",
+              "text": "Open your hand flat. Where are the lines close together? Those are the steep parts!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why might people build a road along a river valley instead of over a mountain?"
+            }
+          ]
         },
         {
-          "slug": "humanities-1-4-latitude-longitude",
+          "slug": "humanities-2-4-latitude-longitude",
           "title": "Stretch: A Grid for the Whole Planet",
           "difficulty": 4,
           "is_core": false,
@@ -390,7 +985,7 @@
             "adventure"
           ],
           "prerequisites": [
-            "humanities-1-3-physical-maps"
+            "humanities-2-3-physical-maps"
           ],
           "spark": {
             "hook": "How does a phone know exactly where you are, anywhere on Earth? It uses an invisible grid wrapped around the planet.",
@@ -450,12 +1045,38 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every place on Earth has its own secret address made of two numbers!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a grid on paper. Letter the columns A to E and number the rows 1 to 5. Hide a treasure in one square."
+            },
+            {
+              "kind": "ask",
+              "text": "Can your grown-up find the treasure if you say only \"B\"? What if you say \"B 3\"?"
+            },
+            {
+              "kind": "say",
+              "text": "Earth has a grid too! Latitude lines go across, like ladder rungs. Longitude lines go from pole to pole."
+            },
+            {
+              "kind": "do",
+              "text": "On a globe, find the equator. Is it hot or cold near there?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think a phone needs both numbers to know exactly where you are?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-1-osce-island-cartographer",
+          "slug": "humanities-2-osce-island-cartographer",
           "title": "The Island Cartographer",
           "minutes": 8,
           "xp": 25,
@@ -506,7 +1127,7 @@
       ]
     },
     {
-      "slug": "humanities-2-river-civilizations",
+      "slug": "humanities-3-river-civilizations",
       "title": "Nomads to River Valley Civilizations",
       "summary": "The biggest turning point in human history: from wandering hunter-gatherers to farmers, and the first great cities that grew beside rivers.",
       "big_idea": "Farming created surplus food, and surplus let people settle, specialize and build civilizations.",
@@ -535,7 +1156,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-2-1-hunters-farmers",
+          "slug": "humanities-3-1-hunters-farmers",
           "title": "Hunter-Gatherers vs. Early Farmers",
           "difficulty": 2,
           "is_core": true,
@@ -634,10 +1255,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Long ago, people didn't have houses that stayed in one place. Let's find out why!"
+            },
+            {
+              "kind": "say",
+              "text": "Hunter-gatherers moved all the time, following animals and picking wild plants as they ripened."
+            },
+            {
+              "kind": "ask",
+              "text": "If you had to move every few weeks, what would you carry? What would you leave behind?"
+            },
+            {
+              "kind": "say",
+              "text": "Then people learned to plant seeds and tame animals. That's farming!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw two pictures: a hunter-gatherer camp and an early farming village. Show what's different."
+            },
+            {
+              "kind": "ask",
+              "text": "Why could farmers build bigger, stronger houses? What did they do with extra food?"
+            }
+          ]
         },
         {
-          "slug": "humanities-2-2-river-valleys",
+          "slug": "humanities-3-2-river-valleys",
           "title": "Why Civilizations Grew by Rivers",
           "difficulty": 3,
           "is_core": true,
@@ -654,8 +1301,8 @@
             "ancient_civilizations"
           ],
           "prerequisites": [
-            "humanities-2-1-hunters-farmers",
-            "humanities-1-3-physical-maps"
+            "humanities-3-1-hunters-farmers",
+            "humanities-2-3-physical-maps"
           ],
           "spark": {
             "hook": "The first four great civilizations were thousands of miles apart, yet they all made the same choice. They built beside giant rivers.",
@@ -727,10 +1374,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The very first cities all grew beside big rivers. Let's find out why!"
+            },
+            {
+              "kind": "do",
+              "text": "On a map, find the Nile, the Tigris and Euphrates, the Indus and the Yellow River."
+            },
+            {
+              "kind": "ask",
+              "text": "Why would people want to live next to a river? Think of at least three reasons."
+            },
+            {
+              "kind": "do",
+              "text": "Mix a little soil with water in a tray, let the water drain, and feel the mud left behind."
+            },
+            {
+              "kind": "say",
+              "text": "When rivers flooded and pulled back, they left rich mud called silt. Crops grew amazingly in it!"
+            },
+            {
+              "kind": "ask",
+              "text": "Floods brought good soil, but what problems could floods cause?"
+            }
+          ]
         },
         {
-          "slug": "humanities-2-3-irrigation-specialization",
+          "slug": "humanities-3-3-irrigation-specialization",
           "title": "Canals, Jobs and Cities",
           "difficulty": 3,
           "is_core": true,
@@ -747,7 +1420,7 @@
             "ancient_civilizations"
           ],
           "prerequisites": [
-            "humanities-2-2-river-valleys"
+            "humanities-3-2-river-valleys"
           ],
           "spark": {
             "hook": "How did digging a ditch lead to the invention of writing, doctors and architects?",
@@ -828,12 +1501,38 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Ancient engineers moved water to dry fields. Let's be one!"
+            },
+            {
+              "kind": "do",
+              "text": "In a tray of sand or soil, scoop a river along one side. Dig a little canal from the river to a dry corner. Pour water into the river."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did the water go? How would that help a farmer far from the river?"
+            },
+            {
+              "kind": "say",
+              "text": "More water meant more food. With extra food, not everyone had to farm!"
+            },
+            {
+              "kind": "ask",
+              "text": "If you didn't have to farm, what job would you choose? Potter, builder, scribe, doctor?"
+            },
+            {
+              "kind": "say",
+              "text": "Lots of people doing different jobs is called specializing. That's how villages grew into cities!"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-2-osce-town-founder",
+          "slug": "humanities-3-osce-town-founder",
           "title": "The Ancient Town Founder",
           "minutes": 8,
           "xp": 25,
@@ -882,7 +1581,7 @@
       ]
     },
     {
-      "slug": "humanities-3-egypt-mesopotamia",
+      "slug": "humanities-4-egypt-mesopotamia",
       "title": "Ancient Egypt & Mesopotamia",
       "summary": "From Pictures to Letters. The Code of Hammurabi (Early Written Laws). Pyramids, Simple Machines & The Nile Calendar.",
       "big_idea": "Writing and written laws let early cities keep records, share rules and plan around the river.",
@@ -911,7 +1610,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-3-1-writing-systems",
+          "slug": "humanities-4-1-writing-systems",
           "title": "From Pictures to Letters",
           "difficulty": 3,
           "is_core": true,
@@ -928,7 +1627,7 @@
             "codes"
           ],
           "prerequisites": [
-            "humanities-2-3-irrigation-specialization"
+            "humanities-3-3-irrigation-specialization"
           ],
           "spark": {
             "hook": "The first writing wasn't stories or poems. It was a list of who owed whom how much grain.",
@@ -1010,10 +1709,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Before alphabets, people wrote with pictures and wedge marks. Let's try!"
+            },
+            {
+              "kind": "do",
+              "text": "Press a flat piece of play dough into a tablet. Use the end of a pencil to press wedge marks. That's cuneiform!"
+            },
+            {
+              "kind": "do",
+              "text": "Now write a short message using only little pictures, like Egyptian hieroglyphs."
+            },
+            {
+              "kind": "ask",
+              "text": "Could your grown-up read your picture message? What was hard about it?"
+            },
+            {
+              "kind": "say",
+              "text": "A picture stands for a thing. A letter stands for a sound. With just 26 letters, you can write any word!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think traders liked a short alphabet better than thousands of pictures?"
+            }
+          ]
         },
         {
-          "slug": "humanities-3-2-code-hammurabi",
+          "slug": "humanities-4-2-code-hammurabi",
           "title": "The Code of Hammurabi (Early Written Laws)",
           "difficulty": 3,
           "is_core": true,
@@ -1029,7 +1754,7 @@
             "ancient_civilizations"
           ],
           "prerequisites": [
-            "humanities-3-1-writing-systems"
+            "humanities-4-1-writing-systems"
           ],
           "spark": {
             "hook": "Imagine a game where the referee invents a new rule every time you score. That's why Hammurabi carved his laws in stone.",
@@ -1101,10 +1826,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "About 3,800 years ago, a king wrote his laws on a giant stone for everyone to see!"
+            },
+            {
+              "kind": "ask",
+              "text": "Imagine a game where only the leader knows the rules, and they can change them anytime. Is that fair?"
+            },
+            {
+              "kind": "say",
+              "text": "King Hammurabi of Babylon carved 282 laws on a tall stone in the city, so everyone could read them."
+            },
+            {
+              "kind": "do",
+              "text": "Write three rules for your home on a big paper. Put it where everyone can see it."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it fairer when rules are written down for everyone to see?"
+            },
+            {
+              "kind": "say",
+              "text": "Some of Hammurabi's punishments were very harsh. Today we try to make laws that are fair and kind too."
+            }
+          ]
         },
         {
-          "slug": "humanities-3-3-pyramids-simple-machines-nile",
+          "slug": "humanities-4-3-pyramids-simple-machines-nile",
           "title": "Pyramids, Simple Machines & The Nile Calendar",
           "difficulty": 3,
           "is_core": true,
@@ -1121,7 +1872,7 @@
             "architecture"
           ],
           "prerequisites": [
-            "humanities-3-2-code-hammurabi"
+            "humanities-4-2-code-hammurabi"
           ],
           "spark": {
             "hook": "Egyptian farmers couldn't plant while the Nile flooded. So the pharaohs found them another job: building mountains of stone.",
@@ -1189,12 +1940,38 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The Egyptians watched their river so closely, they built a calendar around it!"
+            },
+            {
+              "kind": "say",
+              "text": "Every year the Nile flooded at about the same time. Egyptians counted the days between floods and made a 365-day calendar."
+            },
+            {
+              "kind": "ask",
+              "text": "How many days are in our year? Does that number sound familiar?"
+            },
+            {
+              "kind": "say",
+              "text": "During the flood, farmers couldn't farm, so many of them helped build the pyramids."
+            },
+            {
+              "kind": "do",
+              "text": "Push a heavy book up a ramp made from a board, then try lifting it straight up. Which was easier?"
+            },
+            {
+              "kind": "ask",
+              "text": "How do you think ramps and levers helped move giant stone blocks?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-3-osce-royal-scribe-lawgiver",
+          "slug": "humanities-4-osce-royal-scribe-lawgiver",
           "title": "The Royal Scribe & Lawgiver",
           "minutes": 10,
           "xp": 25,
@@ -1243,7 +2020,7 @@
       ]
     },
     {
-      "slug": "humanities-4-trade-currency",
+      "slug": "humanities-5-trade-currency",
       "title": "Trade, Barter & Standardized Currency",
       "summary": "Barter or Coins?. What Makes Good Money?. Aqueducts, Pyramids & the Silk Road.",
       "big_idea": "Money solved barter's problems, and trade routes carried ideas as well as goods.",
@@ -1276,7 +2053,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-4-1-barter-currency",
+          "slug": "humanities-5-1-barter-currency",
           "title": "Barter or Coins?",
           "difficulty": 3,
           "is_core": true,
@@ -1369,10 +2146,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Imagine a world with no money. How would you get what you need?"
+            },
+            {
+              "kind": "do",
+              "text": "Play a trading game with your grown-up. Trade toys or snacks, but only if you both want what the other has."
+            },
+            {
+              "kind": "ask",
+              "text": "What happens if you want their apple but they don't want anything you have?"
+            },
+            {
+              "kind": "say",
+              "text": "That's the big problem with barter. Money fixes it because everyone accepts it!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why would fish be a bad kind of money? What might happen after a few days?"
+            }
+          ]
         },
         {
-          "slug": "humanities-4-2-what-makes-good-money",
+          "slug": "humanities-5-2-what-makes-good-money",
           "title": "What Makes Good Money?",
           "difficulty": 3,
           "is_core": true,
@@ -1388,7 +2187,7 @@
             "food"
           ],
           "prerequisites": [
-            "humanities-4-1-barter-currency"
+            "humanities-5-1-barter-currency"
           ],
           "spark": {
             "hook": "Could you use bananas as money? Boulders? Pebbles from the beach? Let's test each one like an economist.",
@@ -1475,10 +2274,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Not everything makes good money. Let's test some!"
+            },
+            {
+              "kind": "do",
+              "text": "Line up a banana, a big rock, a toy coin and a pebble from outside."
+            },
+            {
+              "kind": "ask",
+              "text": "Which would rot? Which is too heavy to carry? Which could anyone pick up for free?"
+            },
+            {
+              "kind": "say",
+              "text": "Good money lasts a long time, is easy to carry, can be split for change, and is hard to find or make."
+            },
+            {
+              "kind": "do",
+              "text": "Give each item a thumbs up or down for each rule. Which one wins?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why are coins made of metal and not chocolate?"
+            }
+          ]
         },
         {
-          "slug": "humanities-4-3-wonders-silk-road",
+          "slug": "humanities-5-3-wonders-silk-road",
           "title": "Aqueducts, Pyramids & the Silk Road",
           "difficulty": 4,
           "is_core": true,
@@ -1494,7 +2319,7 @@
             "ancient_civilizations"
           ],
           "prerequisites": [
-            "humanities-4-1-barter-currency"
+            "humanities-5-1-barter-currency"
           ],
           "spark": {
             "hook": "Roman water flowed for miles without a single pump. Chinese silk reached Rome without a single airplane. How?",
@@ -1587,12 +2412,38 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Ancient people built amazing things and travelled far to trade. Let's explore!"
+            },
+            {
+              "kind": "do",
+              "text": "Tape a straw to a stack of books so it slopes gently down to a cup. Pour a little water in the top."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the water need a pump? What made it flow? Roman aqueducts used this same trick!"
+            },
+            {
+              "kind": "say",
+              "text": "The Silk Road was a long chain of trade routes between China and Europe."
+            },
+            {
+              "kind": "do",
+              "text": "On a map, trace a path from China to Italy with your finger."
+            },
+            {
+              "kind": "ask",
+              "text": "Traders carried silk and spices. What else do you think travelled with them? Ideas? Stories? Inventions?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-4-osce-silk-road-trader",
+          "slug": "humanities-5-osce-silk-road-trader",
           "title": "The Silk Road Trader",
           "minutes": 10,
           "xp": 25,
@@ -1640,7 +2491,7 @@
           ]
         },
         {
-          "slug": "humanities-4-osce-silk-road-post",
+          "slug": "humanities-5-osce-silk-road-post",
           "title": "The Silk Road Trading Post",
           "minutes": 7,
           "xp": 25,
@@ -1690,9 +2541,9 @@
       ]
     },
     {
-      "slug": "humanities-5-greece-rome",
+      "slug": "humanities-6-greece-rome",
       "title": "Ancient Greece & Rome",
-      "summary": "Direct Democracy vs. Republic. Roman Engineering: Arches, Aqueducts & Roads. Greek Myths & Socratic Questioning. How Laws Solve Shared Problems.",
+      "summary": "Direct Democracy vs. Republic. Roman Engineering: Arches, Aqueducts & Roads. Greek Myths & Socratic Questioning. How Laws Solve Shared Problems. Who's in Charge? Town, State & Country. Rights and Responsibilities of a Citizen.",
       "big_idea": "Greece and Rome tested new ways for citizens to govern and built engineering that still stands.",
       "quarter": 3,
       "standards": [
@@ -1719,22 +2570,37 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-5-1-direct-democracy-republic",
+          "slug": "humanities-6-1-direct-democracy-republic",
           "title": "Direct Democracy vs. Republic",
           "difficulty": 3,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 14,
           "xp": 10,
           "concept_tags": [
-            "direct_democracy_republic"
+            "civics",
+            "democracy",
+            "republic",
+            "voting",
+            "ancient_greece",
+            "ancient_rome"
           ],
-          "interest_tags": [],
-          "prerequisites": [],
+          "interest_tags": [
+            "community",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-6-4-laws-shared-problems"
+          ],
           "spark": {
-            "hook": "Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws!",
-            "concept": "Ancient Athens experimented with **Direct Democracy** (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a **Republic**—citizens voted for **representatives** to make laws for them!",
-            "narration": "Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws! Ancient Athens experimented with Direct Democracy (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a Republic—citizens voted for representatives to make laws for them!",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+            "hook": "In ancient Athens, thousands of citizens squeezed onto one hill to vote on every single law. What would happen if all of America tried that today?",
+            "concept": "About 2,500 years ago, the city of **Athens** in Greece tried something new: **democracy**, which means \"rule by the people\". In a **direct democracy**, citizens meet and vote on **every law themselves**. But Athens had a big problem: only free men born in Athens counted as citizens. Women, enslaved people and newcomers could not vote. **Rome** grew far too big for everyone to meet on one hill, so it became a **republic**: citizens **vote for representatives** who make laws for them. The United States is a republic too, and today almost every adult citizen can vote.",
+            "narration": "In ancient Athens, thousands of citizens squeezed onto one hill to vote on every single law. What would happen if all of America tried that today? About 2,500 years ago, the city of Athens in Greece tried something new: democracy, which means \"rule by the people\". In a direct democracy, citizens meet and vote on every law themselves. But Athens had a big problem: only free men born in Athens counted as citizens. Women, enslaved people and newcomers could not vote. Rome grew far too big for everyone to meet on one hill, so it became a republic: citizens vote for representatives who make laws for them. The United States is a republic too, and today almost every adult citizen can vote.",
+            "parent_tip": "Be honest about who was left out in Athens. 'Who got to vote, and was that fair?' is a great discussion question for a 7-year-old.",
+            "cpa": {
+              "concrete": "Hold a family direct vote, then a vote for a representative.",
+              "pictorial": "Draw Athens (everyone on one hill) and Rome (citizens choosing a few senators).",
+              "abstract": "Direct democracy: vote on laws. Republic: vote for lawmakers."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -1742,116 +2608,395 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Why does the United States use a Republic (voting for representatives) instead of having all 330 million people gather in one stadium to vote on every law?",
+                "prompt": "In a direct democracy, who votes on each law?",
                 "choices": [
-                  "Too many people live across a huge country for everyone to debate every single law.",
-                  "Stadiums don't have microphones.",
-                  "Representatives don't need to read.",
-                  "Direct democracy is illegal everywhere."
+                  "The citizens themselves",
+                  "Only the king",
+                  "Nobody"
                 ],
                 "answer": 0,
-                "hint": "Think about how scale changes how a group makes decisions!",
-                "explain": "Think about how scale changes how a group makes decisions!"
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": []
-          },
-          "depth": "outline"
-        },
-        {
-          "slug": "humanities-5-2-roman-engineering-arches-aqueducts",
-          "title": "Roman Engineering: Arches, Aqueducts & Roads",
-          "difficulty": 3,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "roman_engineering_arches"
-          ],
-          "interest_tags": [],
-          "prerequisites": [
-            "humanities-5-1-direct-democracy-republic"
-          ],
-          "spark": {
-            "hook": "Discover why the curved arch is one of the strongest shapes ever invented!",
-            "concept": "Roman engineers mastered the **stone arch** (which channels heavy weight sideways and down into pillars) and built gravity-fed **aqueducts** carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!",
-            "narration": "Discover why the curved arch is one of the strongest shapes ever invented! Roman engineers mastered the stone arch (which channels heavy weight sideways and down into pillars) and built gravity-fed aqueducts carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
-          },
-          "check": {
-            "type": "multiple_choice",
-            "pass_percent": 75,
-            "items": [
+                "explain": "Every citizen votes on every law."
+              },
               {
                 "kind": "choice",
-                "prompt": "How did Roman aqueducts move millions of gallons of water into Rome without electric pumps?",
+                "prompt": "Why does the United States use a republic instead of having everyone vote on every law?",
                 "choices": [
-                  "Gravity—by building a super-gentle downhill slope for miles",
-                  "Giant windmills",
-                  "Steam engines",
-                  "Bucket brigades"
+                  "There are too many people across a huge country for everyone to debate every law",
+                  "Stadiums have no microphones",
+                  "Representatives don't need to read"
                 ],
                 "answer": 0,
-                "hint": "Water always flows downhill—engineers just kept the slope exact!",
-                "explain": "Water always flows downhill—engineers just kept the slope exact!"
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": []
-          },
-          "depth": "outline"
-        },
-        {
-          "slug": "humanities-5-3-greek-myths-socratic-questioning",
-          "title": "Greek Myths & Socratic Questioning",
-          "difficulty": 3,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "greek_myths_socratic"
-          ],
-          "interest_tags": [],
-          "prerequisites": [
-            "humanities-5-2-roman-engineering-arches-aqueducts"
-          ],
-          "spark": {
-            "hook": "Think like Socrates! Test ideas with curious 'Why?' questions.",
-            "concept": "Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher **Socrates** taught by asking deep *'Why?'* questions to test whether an idea really held up.",
-            "narration": "Think like Socrates! Test ideas with curious 'Why?' questions. Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher Socrates taught by asking deep 'Why?' questions to test whether an idea really held up.",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
-          },
-          "check": {
-            "type": "voice_response",
-            "pass_percent": 75,
-            "items": [
+                "hint": "Imagine 330 million people in one meeting.",
+                "explain": "Size changes how a group decides."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In a republic, citizens vote for…",
+                "choices": [
+                  "Representatives who make the laws",
+                  "A new king every day",
+                  "Nothing"
+                ],
+                "answer": 0,
+                "explain": "They choose lawmakers."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Who could NOT vote in ancient Athens?",
+                "choices": [
+                  "Women and enslaved people",
+                  "Free men born in Athens"
+                ],
+                "answer": 0,
+                "explain": "Many people were left out."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Direct democracy or republic?",
+                "buckets": [
+                  {
+                    "label": "Direct democracy",
+                    "items": [
+                      "Everyone votes on each law",
+                      "A class votes on the field trip"
+                    ]
+                  },
+                  {
+                    "label": "Republic",
+                    "items": [
+                      "People elect a senator",
+                      "A town elects a council to decide"
+                    ]
+                  }
+                ],
+                "explain": "Do people decide themselves, or choose someone to decide?"
+              },
               {
                 "kind": "voice",
-                "prompt": "Tap the mic and explain the lesson of Icarus (who flew too close to the sun with wax wings) in one clear sentence.",
+                "prompt": "Was democracy in Athens fair? Explain your thinking.",
                 "look_for": [
-                  "Mentions listen",
-                  "Mentions pride",
-                  "Mentions careful",
-                  "Mentions limits",
-                  "Mentions warning",
-                  "Hint if stuck: What mistake caused Icarus's wings to melt?"
+                  "Says it was new and let some people vote",
+                  "Says women and enslaved people were left out",
+                  "Gives an opinion with a reason"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Rome and the United States are both…",
+                "choices": [
+                  "Republics",
+                  "Direct democracies"
+                ],
+                "answer": 0,
+                "explain": "Citizens elect representatives."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Groups have to decide things together all the time. Let's try two ways!"
+            },
+            {
+              "kind": "do",
+              "text": "Direct democracy! Hold a family vote on what to have for dinner. Everyone votes on the choice themselves."
+            },
+            {
+              "kind": "ask",
+              "text": "That was quick with a few people. What would happen if 1,000 people all had to agree on dinner?"
+            },
+            {
+              "kind": "do",
+              "text": "Now a republic! Pretend your family is a big town. Each person picks one representative to decide for them."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way is faster for a huge group? Which way lets every person speak for themselves?"
+            },
+            {
+              "kind": "say",
+              "text": "Athens used direct democracy. Rome and the United States use a republic, where we vote for people to make laws for us."
+            }
+          ]
         },
         {
-          "slug": "humanities-5-4-laws-shared-problems",
+          "slug": "humanities-6-2-roman-engineering-arches-aqueducts",
+          "title": "Roman Engineering: Arches, Aqueducts & Roads",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_rome",
+            "engineering",
+            "arches",
+            "roads",
+            "structures"
+          ],
+          "interest_tags": [
+            "building",
+            "engineering",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-5-3-wonders-silk-road"
+          ],
+          "spark": {
+            "hook": "Some Roman bridges are 2,000 years old and still carry cars today. What was their secret shape?",
+            "concept": "Roman engineers loved the **arch**. In an arch, every stone pushes **sideways and down** on its neighbours, sending the heavy weight along the curve and into the strong **pillars** on each side. The top middle stone is the **keystone**: it locks the arch together. Arches let Romans build long **bridges**, huge buildings like the **Colosseum**, and the tall bridges that carried **aqueducts** across valleys. Romans also built more than 80,000 km of straight, layered **roads**, so armies, traders and news could travel fast. People said \"**All roads lead to Rome**.\"",
+            "narration": "Some Roman bridges are 2,000 years old and still carry cars today. What was their secret shape? Roman engineers loved the arch. In an arch, every stone pushes sideways and down on its neighbours, sending the heavy weight along the curve and into the strong pillars on each side. The top middle stone is the keystone: it locks the arch together. Arches let Romans build long bridges, huge buildings like the Colosseum, and the tall bridges that carried aqueducts across valleys. Romans also built more than 80,000 km of straight, layered roads, so armies, traders and news could travel fast. People said \"All roads lead to Rome.\"",
+            "parent_tip": "Count coins on each bridge and record them: the numbers turn 'I think' into evidence. Science lesson 'Why Triangles & Corrugation Are Super Strong' pairs well.",
+            "cpa": {
+              "concrete": "Flat paper bridge vs arch bridge, tested with coins.",
+              "pictorial": "Draw an arch with arrows showing weight going down the sides; label the keystone.",
+              "abstract": "Arch: weight flows along the curve into the pillars."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What does an arch do with the heavy weight on top?",
+                "choices": [
+                  "Sends it along the curve, sideways and down into the pillars",
+                  "Makes it disappear",
+                  "Pushes it up into the sky"
+                ],
+                "answer": 0,
+                "hint": "Follow the stones down each side.",
+                "explain": "The curve spreads the load."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is the keystone?",
+                "choices": [
+                  "The top middle stone that locks the arch",
+                  "The first stone on the ground",
+                  "A key to the city"
+                ],
+                "answer": 0,
+                "explain": "It holds the arch together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did Romans build so many straight roads?",
+                "choices": [
+                  "So armies, traders and news could travel fast",
+                  "For racing chariots only",
+                  "To keep people out of Rome"
+                ],
+                "answer": 0,
+                "explain": "Roads connected the empire."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How did aqueduct water cross deep valleys?",
+                "choices": [
+                  "On tall bridges built from rows of arches",
+                  "Pumped by electric motors",
+                  "Carried in buckets"
+                ],
+                "answer": 0,
+                "explain": "Arches held the channel up high."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why do you think some Roman arches are still standing after 2,000 years?",
+                "look_for": [
+                  "Mentions the arch shape spreading weight",
+                  "Mentions strong stone or concrete",
+                  "Mentions good planning or engineering"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which shape did Roman engineers use for strong bridges?",
+                "choices": [
+                  "The arch",
+                  "The flat beam"
+                ],
+                "answer": 0,
+                "explain": "Curves carry weight well."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's build like a Roman engineer!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut a paper strip and lay it flat across two stacks of books. Put a coin in the middle. What happens?"
+            },
+            {
+              "kind": "do",
+              "text": "Now bend the same strip into an arch between the stacks, with its ends pressed against the books. Add coins on top."
+            },
+            {
+              "kind": "ask",
+              "text": "Which held more coins: the flat strip or the arch? Why do you think the curve helps?"
+            },
+            {
+              "kind": "say",
+              "text": "The arch pushes the weight sideways and down into the books, like Roman pillars. The keystone at the top locks it all together!"
+            },
+            {
+              "kind": "ask",
+              "text": "Where have you seen an arch? Look at bridges, doorways and windows near you."
+            }
+          ]
+        },
+        {
+          "slug": "humanities-6-3-greek-myths-socratic-questioning",
+          "title": "Greek Myths & Socratic Questioning",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_greece",
+            "myths",
+            "philosophy",
+            "questioning",
+            "critical_thinking"
+          ],
+          "interest_tags": [
+            "stories",
+            "history"
+          ],
+          "prerequisites": [
+            "ela-5-5-fables-central-message"
+          ],
+          "spark": {
+            "hook": "A boy named Icarus got wings made of feathers and wax. His father warned him not to fly too high. What do you think happened?",
+            "concept": "The ancient Greeks told **myths**: stories about gods, heroes and monsters that taught **lessons** about how to live. **Icarus** flew too close to the sun, the wax melted, and he fell, a lesson about ignoring warnings and **pride**. **Arachne** bragged she could weave better than the goddess Athena and was turned into a spider. Greece also had thinkers called **philosophers**. **Socrates** taught by asking question after question: \"Why do you think that? How do you know? Is it always true?\" Asking good questions to test an idea is still called the **Socratic method**.",
+            "narration": "A boy named Icarus got wings made of feathers and wax. His father warned him not to fly too high. What do you think happened? The ancient Greeks told myths: stories about gods, heroes and monsters that taught lessons about how to live. Icarus flew too close to the sun, the wax melted, and he fell, a lesson about ignoring warnings and pride. Arachne bragged she could weave better than the goddess Athena and was turned into a spider. Greece also had thinkers called philosophers. Socrates taught by asking question after question: \"Why do you think that? How do you know? Is it always true?\" Asking good questions to test an idea is still called the Socratic method.",
+            "parent_tip": "Keep Socratic questions friendly and curious, not a trap. Let him play Socrates with your claims too.",
+            "cpa": {
+              "concrete": "Retell the Icarus myth with paper wings; play a 'Socrates says Why?' game.",
+              "pictorial": "Draw a comic strip of Icarus in four boxes, with the lesson in the last box.",
+              "abstract": "Myth → lesson. Idea → why? → evidence → better idea."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What lesson does the myth of Icarus teach?",
+                "choices": [
+                  "Listen to wise warnings and don't let pride carry you away",
+                  "Always fly as high as you can",
+                  "Wax is the best glue"
+                ],
+                "answer": 0,
+                "hint": "Why did his wings melt?",
+                "explain": "He ignored a warning."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is a myth?",
+                "choices": [
+                  "An old story that explains the world or teaches a lesson",
+                  "A news report",
+                  "A science experiment"
+                ],
+                "answer": 0,
+                "explain": "Myths teach lessons through stories."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How did Socrates teach?",
+                "choices": [
+                  "By asking question after question to test ideas",
+                  "By giving tests with grades",
+                  "By writing comic books"
+                ],
+                "answer": 0,
+                "explain": "The Socratic method."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Someone says \"All birds can fly.\" Which question would Socrates ask?",
+                "choices": [
+                  "\"Is that always true? What about penguins?\"",
+                  "\"What's your favourite colour?\""
+                ],
+                "answer": 0,
+                "explain": "Look for an example that breaks the idea."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell the story of Arachne or Icarus in your own words and say its lesson.",
+                "look_for": [
+                  "Retells beginning, middle and end",
+                  "Names the mistake",
+                  "States the lesson"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Arachne was turned into a…",
+                "choices": [
+                  "Spider",
+                  "Owl"
+                ],
+                "answer": 0,
+                "explain": "She bragged about her weaving."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's hear a Greek myth, then think like a Greek philosopher!"
+            },
+            {
+              "kind": "say",
+              "text": "Icarus and his dad escaped a tower on wings made of feathers and wax. His dad said, \"Don't fly too high!\" But Icarus flew up, up, up toward the sun."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you think happened to the wax wings near the hot sun? What lesson does the story teach?"
+            },
+            {
+              "kind": "say",
+              "text": "Now let's be Socrates. He tested ideas with \"Why?\" questions."
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up says an idea, like \"Bigger is always better.\" Ask three \"Why?\" or \"Is it always true?\" questions about it."
+            },
+            {
+              "kind": "ask",
+              "text": "Did your questions find a time when the idea isn't true? That's how Socrates tested ideas!"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-6-4-laws-shared-problems",
           "title": "How Laws Solve Shared Problems",
           "difficulty": 3,
           "is_core": false,
@@ -1945,12 +3090,330 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some things belong to everyone, like a park. Who takes care of them?"
+            },
+            {
+              "kind": "ask",
+              "text": "What would a park look like if nobody had rules about litter?"
+            },
+            {
+              "kind": "say",
+              "text": "Rules and laws help people share fairly and stay safe."
+            },
+            {
+              "kind": "do",
+              "text": "With your family, write a \"family constitution\": three rules, each with a reason."
+            },
+            {
+              "kind": "ask",
+              "text": "Is each rule clear? Is it fair to everyone? Can everyone understand why it matters?"
+            },
+            {
+              "kind": "say",
+              "text": "Good laws are clear, fair and have a reason. Online games need rules too, like keeping private information private!"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-6-5-levels-of-government",
+          "title": "Who's in Charge? Town, State & Country",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "government",
+            "levels_of_government",
+            "community"
+          ],
+          "interest_tags": [
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-6-4-laws-shared-problems"
+          ],
+          "spark": {
+            "hook": "Who fixes the potholes on your street? Who builds the freeways? Who makes money and prints stamps? It isn't the same group!",
+            "concept": "Government is the group of people who make laws and run services for everyone. It has **three levels**. **Local** government (city or town, led by a **mayor** and **city council**) runs parks, libraries, fire stations and street repairs. **State** government (led by a **governor**) runs state highways and state parks and sets many school rules. **National** or federal government (led by the **President** and **Congress**) prints money, runs the mail, and deals with other countries. People pay **taxes** so governments can pay for these services. And other countries have their own governments, which work together through agreements.",
+            "narration": "Who fixes the potholes on your street? Who builds the freeways? Who makes money and prints stamps? It isn't the same group! Government is the group of people who make laws and run services for everyone. It has three levels. Local government (city or town, led by a mayor and city council) runs parks, libraries, fire stations and street repairs. State government (led by a governor) runs state highways and state parks and sets many school rules. National or federal government (led by the President and Congress) prints money, runs the mail, and deals with other countries. People pay taxes so governments can pay for these services. And other countries have their own governments, which work together through agreements.",
+            "parent_tip": "Look up your real mayor and governor together and find one thing each has done this year. CA HSS 2.3.",
+            "cpa": {
+              "concrete": "Three nested circles: town, state, country. Sort services into them.",
+              "pictorial": "Make a chart: Level | Leader | Jobs.",
+              "abstract": "Local (mayor), state (governor), national (President and Congress)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Who leads a city or town?",
+                "choices": [
+                  "A mayor",
+                  "A governor",
+                  "The President"
+                ],
+                "answer": 0,
+                "explain": "Local leader."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Who leads a state?",
+                "choices": [
+                  "A governor",
+                  "A mayor",
+                  "A principal"
+                ],
+                "answer": 0,
+                "explain": "State leader."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which level of government does this job?",
+                "buckets": [
+                  {
+                    "label": "Local",
+                    "items": [
+                      "Fixing a pothole on your street",
+                      "Running the town library"
+                    ]
+                  },
+                  {
+                    "label": "State",
+                    "items": [
+                      "Building state highways"
+                    ]
+                  },
+                  {
+                    "label": "National",
+                    "items": [
+                      "Printing money",
+                      "Delivering the mail"
+                    ]
+                  }
+                ],
+                "explain": "Smaller jobs near home are local."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do people pay taxes?",
+                "choices": [
+                  "To pay for shared services like schools, roads and fire fighters",
+                  "To buy toys for the mayor",
+                  "Taxes are a kind of game"
+                ],
+                "answer": 0,
+                "explain": "Taxes pay for things we share."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order from smallest to biggest.",
+                "items": [
+                  "Town",
+                  "State",
+                  "Country"
+                ],
+                "explain": "Each fits inside the next."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Who leads the whole country?",
+                "choices": [
+                  "The President",
+                  "The mayor"
+                ],
+                "answer": 0,
+                "explain": "National leader."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Lots of people work to keep our community running. Let's find out who does what!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw three circles inside each other. Label the smallest one Town, then State, then Country."
+            },
+            {
+              "kind": "ask",
+              "text": "Who do you think fixes a pothole on your street: the town, the state or the country?"
+            },
+            {
+              "kind": "say",
+              "text": "The town does! Local government takes care of streets, parks, libraries and fire stations."
+            },
+            {
+              "kind": "do",
+              "text": "Put these in the right circle: a library, a freeway, coins and dollar bills, a fire truck, a state park."
+            },
+            {
+              "kind": "ask",
+              "text": "How do governments pay for all these things? What do you think taxes are for?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-6-6-citizen-rights-responsibilities",
+          "title": "Rights and Responsibilities of a Citizen",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "civics",
+            "citizenship",
+            "rights",
+            "responsibilities",
+            "digital_citizenship"
+          ],
+          "interest_tags": [
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-6-5-levels-of-government"
+          ],
+          "spark": {
+            "hook": "You have the right to play at the park. Do you also have a job to do when you're there?",
+            "concept": "A **citizen** is a member of a community or country. Citizens have **rights**: freedoms everyone gets, like speaking your mind, being treated fairly, and (for adults) voting. Citizens also have **responsibilities**: jobs we do so the community works, like following laws, telling the truth, helping neighbours, taking care of shared places and, for adults, voting and serving on juries. Rights and responsibilities go **together**: your right to a clean park comes with your job of not littering. Online, you are a **digital citizen**: you have the right to be safe and the responsibility to be kind.",
+            "narration": "You have the right to play at the park. Do you also have a job to do when you're there? A citizen is a member of a community or country. Citizens have rights: freedoms everyone gets, like speaking your mind, being treated fairly, and (for adults) voting. Citizens also have responsibilities: jobs we do so the community works, like following laws, telling the truth, helping neighbours, taking care of shared places and, for adults, voting and serving on juries. Rights and responsibilities go together: your right to a clean park comes with your job of not littering. Online, you are a digital citizen: you have the right to be safe and the responsibility to be kind.",
+            "parent_tip": "Point out real responsibilities you do as an adult citizen: voting, jury duty, paying taxes. Kids love knowing grown-ups have jobs too.",
+            "cpa": {
+              "concrete": "Fold-and-match chart: right on one side, responsibility on the other.",
+              "pictorial": "Draw yourself doing one responsibility in your community.",
+              "abstract": "Right ↔ responsibility pairs."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Right or responsibility?",
+                "buckets": [
+                  {
+                    "label": "Right",
+                    "items": [
+                      "Speaking your mind",
+                      "Being treated fairly",
+                      "Going to school"
+                    ]
+                  },
+                  {
+                    "label": "Responsibility",
+                    "items": [
+                      "Following laws",
+                      "Not littering",
+                      "Telling the truth"
+                    ]
+                  }
+                ],
+                "explain": "Something you get, or a job you do?"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which responsibility goes with the right to use the park?",
+                "choices": [
+                  "Cleaning up after yourself",
+                  "Taking the swings home"
+                ],
+                "answer": 0,
+                "explain": "Rights come with jobs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is a digital citizen?",
+                "choices": [
+                  "A person who uses the internet safely and kindly",
+                  "A robot",
+                  "A video game character"
+                ],
+                "answer": 0,
+                "explain": "Citizenship online."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a responsibility of adult citizens?",
+                "choices": [
+                  "Voting in elections",
+                  "Eating breakfast"
+                ],
+                "answer": 0,
+                "explain": "Voting helps choose leaders."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name one right you have and the responsibility that goes with it.",
+                "look_for": [
+                  "Names a right",
+                  "Names a matching responsibility",
+                  "Explains how they connect"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Following laws is a…",
+                "choices": [
+                  "Responsibility",
+                  "Right"
+                ],
+                "answer": 0,
+                "explain": "It's a job citizens do."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Being a citizen means you get rights AND you have responsibilities. Let's match them up!"
+            },
+            {
+              "kind": "say",
+              "text": "A right is something you're allowed to have or do. A responsibility is a job you do for the community."
+            },
+            {
+              "kind": "do",
+              "text": "Fold a paper in half. Write Rights on one side and Responsibilities on the other."
+            },
+            {
+              "kind": "ask",
+              "text": "You have the right to play in the park. What responsibility goes with that right?"
+            },
+            {
+              "kind": "do",
+              "text": "Think of three more pairs, like 'the right to learn' and 'the job to listen in class'. Write them on your paper."
+            },
+            {
+              "kind": "ask",
+              "text": "What is one responsibility you have when you play games online?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-5-osce-town-council-debate",
+          "slug": "humanities-6-osce-town-council-debate",
           "title": "The Town Council Debate",
           "minutes": 10,
           "xp": 25,
@@ -1999,9 +3462,9 @@
       ]
     },
     {
-      "slug": "humanities-6-india-china",
+      "slug": "humanities-7-india-china",
       "title": "Ancient India & China",
-      "summary": "Indus Valley Urban Planning & Zero. Four Great Inventions of Ancient China. Connecting Civilizations (Comparing Systems).",
+      "summary": "Indus Valley Cities & the Gift of Zero. Four Great Inventions of Ancient China. Connecting Civilizations (Comparing Systems).",
       "big_idea": "India and China invented systems (zero, paper, the compass) that changed the whole world.",
       "quarter": 3,
       "standards": [
@@ -2028,22 +3491,38 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-6-1-indus-valley-urban-planning",
-          "title": "Indus Valley Urban Planning & Zero",
+          "slug": "humanities-7-1-indus-valley-urban-planning",
+          "title": "Indus Valley Cities & the Gift of Zero",
           "difficulty": 3,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 14,
           "xp": 10,
           "concept_tags": [
-            "indus_valley_urban"
+            "ancient_india",
+            "indus_valley",
+            "city_planning",
+            "zero",
+            "place_value"
           ],
-          "interest_tags": [],
-          "prerequisites": [],
+          "interest_tags": [
+            "building",
+            "maths",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-3-2-river-valleys",
+            "math-1-4-zero-placeholder"
+          ],
           "spark": {
-            "hook": "Explore the world's first planned grid cities and the invention of Zero!",
-            "concept": "Over 4,000 years ago, Indus Valley cities like **Mohenjo-Daro** had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the **number zero (0)** and our Base-10 place-value numerals.",
-            "narration": "Explore the world's first planned grid cities and the invention of Zero! Over 4,000 years ago, Indus Valley cities like Mohenjo-Daro had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the number zero (0) and our Base-10 place-value numerals.",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+            "hook": "Over 4,000 years ago, a city had straight streets, bathrooms and covered drains, long before most cities in the world. Where was it?",
+            "concept": "Along the **Indus River** (in today's Pakistan and India), people built **Mohenjo-Daro** and **Harappa**. These were **planned cities**: streets in a neat **grid**, houses made of **baked bricks all the same size**, wells, bathrooms, and **covered drains** that carried dirty water away. Everyone used the **same weights** for trade. Much later, mathematicians in ancient India gave the world another gift: the number **zero** as a placeholder, and the place-value digits we use today (people call them Hindu-Arabic numerals). Without zero, how could you tell 25 from 205?",
+            "narration": "Over 4,000 years ago, a city had straight streets, bathrooms and covered drains, long before most cities in the world. Where was it? Along the Indus River (in today's Pakistan and India), people built Mohenjo-Daro and Harappa. These were planned cities: streets in a neat grid, houses made of baked bricks all the same size, wells, bathrooms, and covered drains that carried dirty water away. Everyone used the same weights for trade. Much later, mathematicians in ancient India gave the world another gift: the number zero as a placeholder, and the place-value digits we use today (people call them Hindu-Arabic numerals). Without zero, how could you tell 25 from 205?",
+            "parent_tip": "Links to Grade 2 math place value. Ask him to find something at home that is standard-sized (LEGO, bricks, rulers) and why that helps.",
+            "cpa": {
+              "concrete": "Plan a grid city on graph paper with streets, drains and a well.",
+              "pictorial": "Compare a twisty-street map with a grid map; trace the shortest route on each.",
+              "abstract": "205 vs 25: zero holds the tens place."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2051,117 +3530,409 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Why was inventing the placeholder '0' in Ancient India such a massive breakthrough for math?",
+                "prompt": "Why were the Indus Valley cities special?",
                 "choices": [
-                  "It let people write huge place-value numbers like 205 and 1,000 easily.",
-                  "It looked like a nice circle.",
-                  "It replaced all other numbers.",
-                  "It made Roman numerals longer."
+                  "They were planned with grid streets and covered drains",
+                  "They were built on clouds",
+                  "They had no houses"
                 ],
                 "answer": 0,
-                "hint": "Without zero, how would you tell 25 apart from 205 or 2,005?",
-                "explain": "Without zero, how would you tell 25 apart from 205 or 2,005?"
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": []
-          },
-          "depth": "outline"
-        },
-        {
-          "slug": "humanities-6-2-four-great-inventions-ancient",
-          "title": "Four Great Inventions of Ancient China",
-          "difficulty": 3,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "four_great_inventions"
-          ],
-          "interest_tags": [],
-          "prerequisites": [
-            "humanities-6-1-indus-valley-urban-planning"
-          ],
-          "spark": {
-            "hook": "Discover four ancient inventions that shaped the modern world!",
-            "concept": "Ancient Chinese inventors changed global history with **paper** (cheap, light writing), **printing**, the **magnetic compass** (safe ocean navigation), and **silk**. Notice how paper + printing multiplied how fast humanity could share knowledge!",
-            "narration": "Discover four ancient inventions that shaped the modern world! Ancient Chinese inventors changed global history with paper (cheap, light writing), printing, the magnetic compass (safe ocean navigation), and silk. Notice how paper + printing multiplied how fast humanity could share knowledge!",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
-          },
-          "check": {
-            "type": "multiple_choice",
-            "pass_percent": 75,
-            "items": [
+                "hint": "Think about the streets and the water.",
+                "explain": "Careful city planning."
+              },
               {
                 "kind": "choice",
-                "prompt": "How did inventing the magnetic compass change sea exploration?",
+                "prompt": "Why did they make all their bricks the same size?",
                 "choices": [
-                  "Sailors could find North even in thick fog or cloudy nights without seeing stars.",
-                  "It made boats sail twice as fast.",
-                  "It melted icebergs.",
-                  "It predicted fish locations."
+                  "So walls fit together neatly and building was easier",
+                  "Because they only had one brick",
+                  "For decoration"
                 ],
                 "answer": 0,
-                "hint": "Before compasses, cloudy skies meant sailors got lost instantly!",
-                "explain": "Before compasses, cloudy skies meant sailors got lost instantly!"
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": []
-          },
-          "depth": "outline"
-        },
-        {
-          "slug": "humanities-6-3-connecting-civilizations",
-          "title": "Connecting Civilizations (Comparing Systems)",
-          "difficulty": 3,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "connecting_civilizations"
-          ],
-          "interest_tags": [],
-          "prerequisites": [
-            "humanities-6-2-four-great-inventions-ancient"
-          ],
-          "spark": {
-            "hook": "Zoom out like a world historian and spot the universal patterns!",
-            "concept": "Great historians compare **patterns**: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.",
-            "narration": "Zoom out like a world historian and spot the universal patterns! Great historians compare patterns: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
-          },
-          "check": {
-            "type": "voice_response",
-            "pass_percent": 75,
-            "items": [
+                "explain": "Standard sizes fit together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why was inventing zero as a placeholder so important?",
+                "choices": [
+                  "It lets us tell numbers like 25 and 205 apart",
+                  "It looks like a nice circle",
+                  "It replaced all other numbers"
+                ],
+                "answer": 0,
+                "explain": "Zero holds a place."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What river did the Indus Valley civilization grow beside?",
+                "choices": [
+                  "The Indus River",
+                  "The Nile River",
+                  "The Amazon River"
+                ],
+                "answer": 0,
+                "explain": "It's in the name!"
+              },
               {
                 "kind": "voice",
-                "prompt": "Tap the mic and pick ONE ancient invention (zero, paper, the arch, or the compass) that you think changed the world the MOST, and defend your choice!",
+                "prompt": "Why do you think covered drains made a city healthier?",
                 "look_for": [
-                  "Mentions because",
-                  "Mentions changed",
-                  "Mentions world",
-                  "Mentions without",
-                  "Hint if stuck: Imagine what today's world would look like if that single invention never existed!"
+                  "Dirty water carried away",
+                  "Fewer germs or smells",
+                  "Clean drinking water stays clean"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In the number 305, what does the 0 tell you?",
+                "choices": [
+                  "There are no tens",
+                  "There is nothing at all"
+                ],
+                "answer": 0,
+                "explain": "Zero holds the tens place."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's visit one of the first planned cities in the world!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a city on grid paper. Make all the streets straight, crossing like a tic-tac-toe board."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might straight streets make a city easier to get around than twisty paths?"
+            },
+            {
+              "kind": "say",
+              "text": "The people of Mohenjo-Daro also built covered drains to keep their city clean and healthy. That was 4,500 years ago!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 25 and 205. Now cover the zero in 205 with your finger."
+            },
+            {
+              "kind": "ask",
+              "text": "Without the zero, could you tell those numbers apart? Why was inventing zero such a big deal?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-7-2-four-great-inventions-ancient",
+          "title": "Four Great Inventions of Ancient China",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "ancient_china",
+            "inventions",
+            "paper",
+            "printing",
+            "compass",
+            "technology"
+          ],
+          "interest_tags": [
+            "inventions",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-5-3-wonders-silk-road"
+          ],
+          "spark": {
+            "hook": "You use at least two ancient Chinese inventions every single day. Can you guess which ones?",
+            "concept": "Ancient China gave the world **four great inventions**. **Paper** (around 2,000 years ago) was cheaper and lighter than writing on bamboo or silk. **Printing** let people copy a page again and again from carved wooden blocks, and later from movable letters. The **compass** uses a magnet that always points north, so sailors could find their way even on cloudy nights. **Gunpowder** was first used for fireworks. Paper plus printing meant **ideas could spread** faster than ever. The **Silk Road** carried these inventions west.",
+            "narration": "You use at least two ancient Chinese inventions every single day. Can you guess which ones? Ancient China gave the world four great inventions. Paper (around 2,000 years ago) was cheaper and lighter than writing on bamboo or silk. Printing let people copy a page again and again from carved wooden blocks, and later from movable letters. The compass uses a magnet that always points north, so sailors could find their way even on cloudy nights. Gunpowder was first used for fireworks. Paper plus printing meant ideas could spread faster than ever. The Silk Road carried these inventions west.",
+            "parent_tip": "Adult hands for the needle and the knife. If a magnet isn't handy, use a phone compass app and talk about how it does the same job.",
+            "cpa": {
+              "concrete": "Make a floating-needle compass; make potato-stamp prints.",
+              "pictorial": "Draw the four inventions with a label of who used them and why.",
+              "abstract": "Paper + printing → ideas spread fast."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "How did the compass help sailors?",
+                "choices": [
+                  "They could find north even on cloudy nights",
+                  "Boats went twice as fast",
+                  "It caught fish"
+                ],
+                "answer": 0,
+                "hint": "What could sailors not see when it was cloudy?",
+                "explain": "The magnet points north."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why was paper better than writing on bamboo strips?",
+                "choices": [
+                  "It was lighter and cheaper",
+                  "It was waterproof",
+                  "It glowed in the dark"
+                ],
+                "answer": 0,
+                "explain": "Easy to carry and make."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How did printing change the world?",
+                "choices": [
+                  "Many copies could be made quickly, so ideas spread",
+                  "It made books disappear",
+                  "Only kings could read"
+                ],
+                "answer": 0,
+                "explain": "Copies spread knowledge."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which invention?",
+                "buckets": [
+                  {
+                    "label": "Helps you find your way",
+                    "items": [
+                      "Compass"
+                    ]
+                  },
+                  {
+                    "label": "Lets you make many copies",
+                    "items": [
+                      "Printing"
+                    ]
+                  },
+                  {
+                    "label": "Used for fireworks",
+                    "items": [
+                      "Gunpowder"
+                    ]
+                  },
+                  {
+                    "label": "Light, cheap writing material",
+                    "items": [
+                      "Paper"
+                    ]
+                  }
+                ],
+                "explain": "Match the job."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Which ancient Chinese invention do you use the most? Explain how.",
+                "look_for": [
+                  "Names an invention",
+                  "Gives a real example from life",
+                  "Explains why it matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which way does a compass needle point?",
+                "choices": [
+                  "North",
+                  "Down"
+                ],
+                "answer": 0,
+                "explain": "The magnet lines up north-south."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Ancient Chinese inventors made things you still use today. Let's try two of them!"
+            },
+            {
+              "kind": "do",
+              "text": "Rub a needle along a magnet 20 times in one direction. Float it on a small leaf or cork in a bowl of water."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way does the needle point? Turn the bowl. Does the needle keep pointing the same way?"
+            },
+            {
+              "kind": "say",
+              "text": "You built a compass! Sailors used this to find north even when clouds hid the stars."
+            },
+            {
+              "kind": "do",
+              "text": "Cut a shape from a potato half (with your grown-up), dip it in paint and stamp it five times."
+            },
+            {
+              "kind": "ask",
+              "text": "How is stamping like printing? Why was printing faster than copying a book by hand?"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-7-3-connecting-civilizations",
+          "title": "Connecting Civilizations (Comparing Systems)",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "compare_contrast",
+            "civilizations",
+            "patterns",
+            "historical_thinking"
+          ],
+          "interest_tags": [
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-7-1-indus-valley-urban-planning",
+            "humanities-7-2-four-great-inventions-ancient",
+            "humanities-4-1-writing-systems"
+          ],
+          "spark": {
+            "hook": "Egypt, Mesopotamia, the Indus Valley and China never had a meeting. So how did they all invent writing, farming and cities?",
+            "concept": "Historians look for **patterns**. Egypt, Mesopotamia, the Indus Valley and China all grew beside **rivers**. They all had to solve the same problems: getting **water** to crops, **storing food**, **measuring** fairly, keeping **records**, and **trading**. They solved them in different ways using the **materials** around them: clay tablets in Mesopotamia, papyrus in Egypt, baked bricks in the Indus, paper in China. Comparing what's the **same** and what's **different** helps us understand all of them. Historians also ask **how we know**: from artifacts like pots, tools, seals and writing that archaeologists dig up.",
+            "narration": "Egypt, Mesopotamia, the Indus Valley and China never had a meeting. So how did they all invent writing, farming and cities? Historians look for patterns. Egypt, Mesopotamia, the Indus Valley and China all grew beside rivers. They all had to solve the same problems: getting water to crops, storing food, measuring fairly, keeping records, and trading. They solved them in different ways using the materials around them: clay tablets in Mesopotamia, papyrus in Egypt, baked bricks in the Indus, paper in China. Comparing what's the same and what's different helps us understand all of them. Historians also ask how we know: from artifacts like pots, tools, seals and writing that archaeologists dig up.",
+            "parent_tip": "Comparing is a core C3 historical thinking skill. Let him fill the chart from memory first, then check with the earlier lessons.",
+            "cpa": {
+              "concrete": "Fill in a four-column comparison chart.",
+              "pictorial": "Make a Venn diagram comparing two civilizations.",
+              "abstract": "Same problems, different solutions."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What did Egypt, Mesopotamia, the Indus Valley and China all have?",
+                "choices": [
+                  "A great river",
+                  "The same language",
+                  "Skyscrapers"
+                ],
+                "answer": 0,
+                "hint": "Where did each one grow?",
+                "explain": "Rivers gave water and rich soil."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did different civilizations write on different materials?",
+                "choices": [
+                  "They used what was around them: clay, papyrus, bamboo, paper",
+                  "They all shopped at the same store",
+                  "It was a rule from the king"
+                ],
+                "answer": 0,
+                "explain": "Local materials."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Same in all four, or different?",
+                "buckets": [
+                  {
+                    "label": "Same",
+                    "items": [
+                      "Grew by rivers",
+                      "Farmed crops",
+                      "Kept records"
+                    ]
+                  },
+                  {
+                    "label": "Different",
+                    "items": [
+                      "Writing system",
+                      "Building materials"
+                    ]
+                  }
+                ],
+                "explain": "Patterns and differences."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How do historians know about people from 4,000 years ago?",
+                "choices": [
+                  "From artifacts and writing that archaeologists dig up",
+                  "They asked them",
+                  "From cartoons"
+                ],
+                "answer": 0,
+                "explain": "Evidence from the past."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick ONE ancient invention (zero, paper, the arch or the compass) that changed the world the most. Defend your choice!",
+                "look_for": [
+                  "Names one invention",
+                  "Says what changed because of it",
+                  "Imagines the world without it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Clay tablets were used for writing in…",
+                "choices": [
+                  "Mesopotamia",
+                  "China"
+                ],
+                "answer": 0,
+                "explain": "Cuneiform on clay."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's zoom out like a world historian and spot patterns!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a chart with four columns: Egypt, Mesopotamia, Indus, China. Add rows: River, Writing, Building material, Famous invention."
+            },
+            {
+              "kind": "ask",
+              "text": "Look across the River row. What do all four have in common?"
+            },
+            {
+              "kind": "say",
+              "text": "They all grew beside rivers! People everywhere needed water for drinking, farming and travel."
+            },
+            {
+              "kind": "ask",
+              "text": "Now look at Writing. Is everyone's writing the same? Why might they be different?"
+            },
+            {
+              "kind": "do",
+              "text": "Circle one thing that's the same for all four in green, and one thing that's different in orange."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-6-osce-time-travelers-hall-fame",
+          "slug": "humanities-7-osce-time-travelers-hall-fame",
           "title": "The Time-Traveler's Hall of Fame",
           "minutes": 10,
           "xp": 25,
@@ -2210,9 +3981,9 @@
       ]
     },
     {
-      "slug": "humanities-7-economics",
+      "slug": "humanities-8-economics",
       "title": "Economics, Scarcity & Opportunity Cost",
-      "summary": "Scarcity & Opportunity Cost. Supply & Demand at the Lemonade Stand. Spend, Save, Share & Invest (Revenue vs. Profit).",
+      "summary": "From Farm to Table. Scarcity & Opportunity Cost. Supply & Demand at the Lemonade Stand. Spend, Save, Share & Invest (Revenue vs. Profit).",
       "big_idea": "Every choice has a cost, prices respond to supply and demand, and money can be spent, saved or shared.",
       "quarter": 4,
       "standards": [
@@ -2239,7 +4010,141 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-7-1-scarcity-opportunity-cost",
+          "slug": "humanities-8-1-farm-to-table",
+          "title": "From Farm to Table",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "economics",
+            "producers",
+            "consumers",
+            "food_supply",
+            "interdependence"
+          ],
+          "interest_tags": [
+            "food",
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-3-1-hunters-farmers"
+          ],
+          "spark": {
+            "hook": "Your breakfast cereal travelled hundreds of miles and passed through many hands before it reached your bowl. Whose hands?",
+            "concept": "Most of our food is grown by **farmers** far away. Then it travels a long chain: farmers **grow** it, factories **process** it (wheat becomes flour, then cereal), truck drivers and trains **transport** it, stores **sell** it, and families **buy** it. **Producers** make or grow goods. **Consumers** buy and use them. Most people are both! Everyone in the chain **depends on** everyone else: if the truck driver can't work, the shelves go empty. Some food comes from other countries, like bananas, so countries depend on each other too.",
+            "narration": "Your breakfast cereal travelled hundreds of miles and passed through many hands before it reached your bowl. Whose hands? Most of our food is grown by farmers far away. Then it travels a long chain: farmers grow it, factories process it (wheat becomes flour, then cereal), truck drivers and trains transport it, stores sell it, and families buy it. Producers make or grow goods. Consumers buy and use them. Most people are both! Everyone in the chain depends on everyone else: if the truck driver can't work, the shelves go empty. Some food comes from other countries, like bananas, so countries depend on each other too.",
+            "parent_tip": "CA HSS 2.4.1. A grocery trip is the best field trip: ask a store worker where the bananas come from.",
+            "cpa": {
+              "concrete": "Read a food label to find where it came from.",
+              "pictorial": "Draw the farm-to-table chain with a worker in each box.",
+              "abstract": "Producer → processor → transport → store → consumer."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the bread chain in order.",
+                "items": [
+                  "A farmer grows wheat",
+                  "A mill grinds wheat into flour",
+                  "A bakery bakes the bread",
+                  "A truck takes it to the store",
+                  "A family buys the bread"
+                ],
+                "explain": "Grow, process, bake, transport, sell."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A farmer who grows apples is a…",
+                "choices": [
+                  "Producer",
+                  "Consumer only"
+                ],
+                "answer": 0,
+                "explain": "Producers make or grow goods."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You buy an apple at the store. You are a…",
+                "choices": [
+                  "Consumer",
+                  "Producer"
+                ],
+                "answer": 0,
+                "explain": "Consumers buy and use goods."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What might happen if truck drivers could not deliver food?",
+                "choices": [
+                  "Store shelves would run out",
+                  "Food would grow faster",
+                  "Nothing would change"
+                ],
+                "answer": 0,
+                "hint": "Who moves food to the store?",
+                "explain": "Everyone depends on each other."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose a food and explain every step it takes from the farm to your plate.",
+                "look_for": [
+                  "Names who grows it",
+                  "Names how it is changed or packaged",
+                  "Names transport and the store"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Bananas in California stores often come from…",
+                "choices": [
+                  "Other countries with warm weather",
+                  "Antarctica"
+                ],
+                "answer": 0,
+                "explain": "Countries trade food."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's follow your food all the way back to the farm!"
+            },
+            {
+              "kind": "do",
+              "text": "Pick one food from your kitchen, like bread, milk or an apple. Look at the label: where was it made?"
+            },
+            {
+              "kind": "ask",
+              "text": "Who grew it? Who moved it? Who sold it? Guess every person in the chain."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a chain of boxes: Farm → Factory → Truck → Store → Your table. Draw a person in each box."
+            },
+            {
+              "kind": "ask",
+              "text": "What would happen if one person in the chain stopped working?"
+            },
+            {
+              "kind": "say",
+              "text": "Every person in the chain depends on the others. Producers make things, and consumers buy them!"
+            }
+          ]
+        },
+        {
+          "slug": "humanities-8-2-scarcity-opportunity-cost",
           "title": "Scarcity & Opportunity Cost",
           "difficulty": 3,
           "is_core": true,
@@ -2255,7 +4160,9 @@
             "sports",
             "games"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "humanities-8-1-farm-to-table"
+          ],
           "spark": {
             "hook": "Saturday: soccer game or the science museum? You can't do both. Whatever you skip has a name.",
             "concept": "Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.",
@@ -2334,10 +4241,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You can't have everything you want. So how do you choose?"
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up offers two treats, but you can pick only one. Choose!"
+            },
+            {
+              "kind": "ask",
+              "text": "What did you give up by choosing that one? That's your opportunity cost."
+            },
+            {
+              "kind": "say",
+              "text": "Scarcity means there isn't enough of something for everyone who wants it, like time, money or cookies."
+            },
+            {
+              "kind": "ask",
+              "text": "Saturday has time for soccer or the museum, not both. If you choose soccer, what's the opportunity cost?"
+            },
+            {
+              "kind": "say",
+              "text": "Smart choosers think about what they give up, not just what they get!"
+            }
+          ]
         },
         {
-          "slug": "humanities-7-2-supply-demand",
+          "slug": "humanities-8-3-supply-demand",
           "title": "Supply & Demand at the Lemonade Stand",
           "difficulty": 4,
           "is_core": true,
@@ -2354,7 +4287,7 @@
             "markets"
           ],
           "prerequisites": [
-            "humanities-7-1-scarcity-opportunity-cost"
+            "humanities-8-2-scarcity-opportunity-cost"
           ],
           "spark": {
             "hook": "Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?",
@@ -2433,27 +4366,66 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Why are strawberries cheap in summer but expensive in winter? Let's find out!"
+            },
+            {
+              "kind": "say",
+              "text": "Supply is how much of something there is. Demand is how much people want it."
+            },
+            {
+              "kind": "ask",
+              "text": "It's a super hot day and everyone wants lemonade. Should your price go up or down? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Play a game: your grown-up has only 2 stickers, and three people want them. What happens to the sticker price?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now imagine you have 100 stickers and nobody wants them. What happens to the price?"
+            },
+            {
+              "kind": "say",
+              "text": "When lots of people want something rare, the price goes up. When there's plenty and few want it, the price goes down."
+            }
+          ]
         },
         {
-          "slug": "humanities-7-3-spend-save-share-invest",
+          "slug": "humanities-8-4-spend-save-share-invest",
           "title": "Spend, Save, Share & Invest (Revenue vs. Profit)",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "spend_save_share"
+            "economics",
+            "profit",
+            "saving",
+            "financial_literacy",
+            "subtraction"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "business",
+            "money"
+          ],
           "prerequisites": [
-            "humanities-7-2-supply-demand"
+            "humanities-8-3-supply-demand",
+            "math-11-2-dollars-and-cents"
           ],
           "spark": {
-            "hook": "Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit!",
-            "concept": "If your lemonade stand takes in `$25` (**Revenue**), you didn't keep $25! Subtract the `$9` you spent on lemons and cups (**Costs**), and your true **Profit** is `$16`. Smart builders split profit into Spend, Save, and Re-invest.",
-            "narration": "Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit! If your lemonade stand takes in $25 (Revenue), you didn't keep $25! Subtract the $9 you spent on lemons and cups (Costs), and your true Profit is $16. Smart builders split profit into Spend, Save, and Re-invest.",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+            "hook": "Your lemonade stand made $25 today! Do you get to keep all $25? Not so fast.",
+            "concept": "Money that comes in from selling is **revenue**. But you had to buy lemons, sugar and cups: those are **costs**. What you really earned is **profit**: **profit = revenue − costs**. If you took in $25 and spent $9, your profit is $16. Smart money planners split money into jars: **Spend** (something you want now), **Save** (for something bigger later), **Share** (to help others), and **Invest** (to grow, like buying more lemons to sell more lemonade). Saving means waiting, but your money adds up.",
+            "narration": "Your lemonade stand made $25 today! Do you get to keep all $25? Not so fast. Money that comes in from selling is revenue. But you had to buy lemons, sugar and cups: those are costs. What you really earned is profit: profit = revenue − costs. If you took in $25 and spent $9, your profit is $16. Smart money planners split money into jars: Spend (something you want now), Save (for something bigger later), Share (to help others), and Invest (to grow, like buying more lemons to sell more lemonade). Saving means waiting, but your money adds up.",
+            "parent_tip": "If he has pocket money, the four jars are worth setting up for real. Links to Grade 2 math money and subtraction.",
+            "cpa": {
+              "concrete": "Run a pretend stand with play money and four jars.",
+              "pictorial": "Draw a bar: revenue, with a piece cut off for costs. The rest is profit.",
+              "abstract": "Profit = revenue − costs."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2461,29 +4433,123 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "You spend $12 on supplies for a bake sale and sell 10 cookies for $2 each ($20 revenue). What is your PROFIT?",
+                "prompt": "You spend $12 on supplies and sell 10 cookies for $2 each. What is your profit?",
                 "choices": [
                   "$8",
                   "$20",
-                  "$32",
-                  "$12"
+                  "$32"
                 ],
                 "answer": 0,
-                "hint": "Profit = Revenue ($20) - Costs ($12) = $8!",
-                "explain": "Profit = Revenue ($20) - Costs ($12) = $8!"
+                "hint": "First find the revenue: 10 × $2.",
+                "explain": "Revenue $20 − costs $12 = $8."
+              },
+              {
+                "kind": "number",
+                "prompt": "Your stand took in $25. You spent $9 on supplies. What is your profit?",
+                "answer": 16,
+                "unit": "dollars",
+                "explain": "25 − 9 = 16."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Revenue is…",
+                "choices": [
+                  "All the money that comes in from selling",
+                  "Only the money you keep",
+                  "Money you spend"
+                ],
+                "answer": 0,
+                "explain": "Money in from sales."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which jar?",
+                "buckets": [
+                  {
+                    "label": "Spend",
+                    "items": [
+                      "A comic book this week"
+                    ]
+                  },
+                  {
+                    "label": "Save",
+                    "items": [
+                      "A bike next summer"
+                    ]
+                  },
+                  {
+                    "label": "Share",
+                    "items": [
+                      "Giving to the animal shelter"
+                    ]
+                  },
+                  {
+                    "label": "Invest",
+                    "items": [
+                      "More lemons to sell more lemonade"
+                    ]
+                  }
+                ],
+                "explain": "Each jar has a job."
+              },
+              {
+                "kind": "voice",
+                "prompt": "You earned $10 profit. How would you split it into Spend, Save, Share and Invest, and why?",
+                "look_for": [
+                  "Splits all the money",
+                  "Gives a reason for saving",
+                  "Gives a reason for sharing or investing"
+                ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Profit equals…",
+                "choices": [
+                  "Revenue minus costs",
+                  "Revenue plus costs"
+                ],
+                "answer": 0,
+                "explain": "What's left after costs."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's run a pretend lemonade stand and see where the money goes!"
+            },
+            {
+              "kind": "say",
+              "text": "You sold 10 cups at $2 each. How much money came in? That's your revenue."
+            },
+            {
+              "kind": "do",
+              "text": "Now take away your costs: you spent $8 on lemons, sugar and cups. Work out what's left."
+            },
+            {
+              "kind": "ask",
+              "text": "Revenue was $20, costs were $8. What's your profit?"
+            },
+            {
+              "kind": "do",
+              "text": "Make four jars or cups labelled Spend, Save, Share and Invest. Split your $12 profit between them with play money or buttons."
+            },
+            {
+              "kind": "ask",
+              "text": "Why might you put some in Invest? What could it help you do next time?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-7-osce-mini-entrepreneur-pitch",
+          "slug": "humanities-8-osce-mini-entrepreneur-pitch",
           "title": "The Mini-Entrepreneur Pitch",
           "minutes": 10,
           "xp": 25,
@@ -2530,7 +4596,7 @@
           ]
         },
         {
-          "slug": "humanities-7-osce-foster-city-cafe",
+          "slug": "humanities-8-osce-foster-city-cafe",
           "title": "The Foster City Café",
           "minutes": 7,
           "xp": 25,
@@ -2580,7 +4646,507 @@
       ]
     },
     {
-      "slug": "humanities-8-luminary-expo",
+      "slug": "humanities-9-people-who-make-a-difference",
+      "title": "People Who Make a Difference",
+      "summary": "Meet scientists and leaders who changed the world, find heroes in your own community, and plan a small action of your own.",
+      "big_idea": "Ordinary people, through curiosity, courage and hard work, have changed the world, and so can you.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.5 Understand the importance of individual action and character; explain how heroes from long ago and the recent past have made a difference"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.3.K-2 Generate questions about individuals and groups who have shaped significant events"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.2.K-2 Explain how all people play important roles in their community"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who we are"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 2 Values"
+        },
+        {
+          "framework": "C3",
+          "ref": "D4.7.K-2 Identify ways to take action to help address local problems"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-9-1-scientists-who-changed-world",
+          "title": "Scientists Who Changed the World",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "biography",
+            "scientists",
+            "perseverance",
+            "character"
+          ],
+          "interest_tags": [
+            "science",
+            "inventions"
+          ],
+          "prerequisites": [
+            "humanities-1-1-timelines-past-present-future"
+          ],
+          "spark": {
+            "hook": "Your doctor gives you vaccines and the milk in your fridge is safe to drink, thanks to a scientist who lived over 150 years ago. Who was he?",
+            "concept": "A **biography** is the true story of a real person's life. **Louis Pasteur** (France) discovered that tiny germs cause disease and spoil food. He invented **pasteurization**, heating milk to kill germs, and made early **vaccines**. **Marie Curie** (born in Poland) studied **radioactivity**, became the first woman to win a Nobel Prize, and is the only person to win Nobel Prizes in two different sciences. **George Washington Carver** (USA), born into slavery, taught farmers to grow peanuts and sweet potatoes to make tired soil healthy again. They all shared **curiosity** and **perseverance**: they kept trying after many failures.",
+            "narration": "Your doctor gives you vaccines and the milk in your fridge is safe to drink, thanks to a scientist who lived over 150 years ago. Who was he? A biography is the true story of a real person's life. Louis Pasteur (France) discovered that tiny germs cause disease and spoil food. He invented pasteurization, heating milk to kill germs, and made early vaccines. Marie Curie (born in Poland) studied radioactivity, became the first woman to win a Nobel Prize, and is the only person to win Nobel Prizes in two different sciences. George Washington Carver (USA), born into slavery, taught farmers to grow peanuts and sweet potatoes to make tired soil healthy again. They all shared curiosity and perseverance: they kept trying after many failures.",
+            "parent_tip": "CA HSS 2.5 names Pasteur and Curie. Library biographies like the Little People, Big Dreams series fit this age well.",
+            "cpa": {
+              "concrete": "Find 'pasteurized' on a milk carton; make scientist trading cards.",
+              "pictorial": "Draw a timeline with Pasteur, Curie and Carver on it.",
+              "abstract": "Person → discovery → how it helps us today."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Louis Pasteur discovered that…",
+                "choices": [
+                  "Tiny germs can cause disease and spoil food",
+                  "The Earth is round",
+                  "Plants need sunlight"
+                ],
+                "answer": 0,
+                "hint": "What does pasteurized milk have less of?",
+                "explain": "Germ theory."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is pasteurization?",
+                "choices": [
+                  "Heating food like milk to kill harmful germs",
+                  "Freezing food",
+                  "Painting milk cartons"
+                ],
+                "answer": 0,
+                "explain": "Named after Pasteur."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What was special about Marie Curie?",
+                "choices": [
+                  "She won Nobel Prizes in two different sciences",
+                  "She invented the telephone",
+                  "She was the first astronaut"
+                ],
+                "answer": 0,
+                "explain": "Physics and chemistry."
+              },
+              {
+                "kind": "choice",
+                "prompt": "George Washington Carver helped farmers by…",
+                "choices": [
+                  "Showing that peanuts and sweet potatoes make tired soil healthy",
+                  "Building tractors",
+                  "Inventing the light bulb"
+                ],
+                "answer": 0,
+                "explain": "Smart planting."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What did all three scientists share?",
+                "choices": [
+                  "Curiosity and not giving up after failures",
+                  "Being from the same country",
+                  "Being rich"
+                ],
+                "answer": 0,
+                "explain": "Character matters."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose one scientist. Explain their discovery and how it helps people today.",
+                "look_for": [
+                  "Names the scientist",
+                  "Explains the discovery",
+                  "Connects it to life today"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A biography is…",
+                "choices": [
+                  "The true story of a real person's life",
+                  "A made-up fairy tale"
+                ],
+                "answer": 0,
+                "explain": "Bio means life."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's meet three scientists whose ideas still help you every day!"
+            },
+            {
+              "kind": "say",
+              "text": "Louis Pasteur found out that tiny germs make milk go sour and make people sick. He learned to heat milk to kill the germs."
+            },
+            {
+              "kind": "ask",
+              "text": "Look at a milk carton. Can you find the word \"pasteurized\"? Who is it named after?"
+            },
+            {
+              "kind": "say",
+              "text": "Marie Curie studied mysterious rays and won two Nobel Prizes. George Washington Carver taught farmers to make tired soil healthy again."
+            },
+            {
+              "kind": "ask",
+              "text": "These scientists failed many times before they succeeded. What helped them keep going?"
+            },
+            {
+              "kind": "do",
+              "text": "Pick one scientist and draw a trading card: their name, country, discovery and one character trait."
+            }
+          ]
+        },
+        {
+          "slug": "humanities-9-2-leaders-for-fairness",
+          "title": "Leaders Who Stood Up for Fairness",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "biography",
+            "civil_rights",
+            "courage",
+            "fairness",
+            "leadership"
+          ],
+          "interest_tags": [
+            "sports",
+            "community",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-6-6-citizen-rights-responsibilities"
+          ],
+          "spark": {
+            "hook": "In 1947, one baseball player walked onto a field where people like him had never been allowed to play. Everyone was watching. What did he do?",
+            "concept": "Some heroes made the world **fairer**. **Jackie Robinson** became the first Black player in modern Major League Baseball in 1947. Some people yelled mean things, but he stayed **calm and brave**, played brilliantly, and opened the door for many others. **Martin Luther King Jr.** led **peaceful** protests and gave speeches about a dream that all people would be treated **equally**. **Indira Gandhi** became the first woman prime minister of India. These leaders showed **courage**: doing what's right even when it's hard or scary. Real heroes aren't perfect, but their **actions** made life better for others.",
+            "narration": "In 1947, one baseball player walked onto a field where people like him had never been allowed to play. Everyone was watching. What did he do? Some heroes made the world fairer. Jackie Robinson became the first Black player in modern Major League Baseball in 1947. Some people yelled mean things, but he stayed calm and brave, played brilliantly, and opened the door for many others. Martin Luther King Jr. led peaceful protests and gave speeches about a dream that all people would be treated equally. Indira Gandhi became the first woman prime minister of India. These leaders showed courage: doing what's right even when it's hard or scary. Real heroes aren't perfect, but their actions made life better for others.",
+            "parent_tip": "Talk honestly about unfairness at a 7-year-old level: some people were treated badly because of their skin colour or because they were girls. CA HSS 2.5 names Robinson and Indira Gandhi.",
+            "cpa": {
+              "concrete": "Design a medal for a hero with a character trait on it.",
+              "pictorial": "Make a chart: Hero | What was unfair | What they did | What changed.",
+              "abstract": "Problem → brave action → change."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What did Jackie Robinson do in 1947?",
+                "choices": [
+                  "Became the first Black player in modern Major League Baseball",
+                  "Invented baseball",
+                  "Became President"
+                ],
+                "answer": 0,
+                "hint": "What sport did he play?",
+                "explain": "He broke a barrier."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How did Martin Luther King Jr. work for change?",
+                "choices": [
+                  "With peaceful marches and powerful speeches",
+                  "With an army",
+                  "By keeping quiet"
+                ],
+                "answer": 0,
+                "explain": "Peaceful protest."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Indira Gandhi was the first woman to…",
+                "choices": [
+                  "Lead India as prime minister",
+                  "Fly a plane",
+                  "Climb Mount Everest"
+                ],
+                "answer": 0,
+                "explain": "A leader of India."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is courage?",
+                "choices": [
+                  "Doing what is right even when it is hard or scary",
+                  "Never feeling afraid",
+                  "Being the loudest"
+                ],
+                "answer": 0,
+                "explain": "Brave people can feel scared."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick one leader. What was unfair, what did they do, and what changed?",
+                "look_for": [
+                  "Names the unfair problem",
+                  "Names their action",
+                  "Names what changed"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Martin Luther King Jr. dreamed that all people would be…",
+                "choices": [
+                  "Treated equally",
+                  "The same height"
+                ],
+                "answer": 0,
+                "explain": "Fairness for everyone."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some heroes made the world fairer for everyone. Let's meet them!"
+            },
+            {
+              "kind": "say",
+              "text": "Jackie Robinson was the first Black player in modern big-league baseball. Some fans shouted mean things, but he stayed calm and played his best."
+            },
+            {
+              "kind": "ask",
+              "text": "How do you think he felt? Why do you think he stayed calm instead of shouting back?"
+            },
+            {
+              "kind": "say",
+              "text": "Martin Luther King Jr. used words and peaceful marches, not fighting, to change unfair laws."
+            },
+            {
+              "kind": "ask",
+              "text": "What does courage mean? Can you be brave without being loud?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a medal for one of these heroes. Write the character trait you'd award them, like courage or kindness."
+            }
+          ]
+        },
+        {
+          "slug": "humanities-9-3-everyday-heroes-changemaker",
+          "title": "Everyday Heroes and You",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "community_helpers",
+            "service",
+            "action",
+            "character",
+            "civics"
+          ],
+          "interest_tags": [
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-9-2-leaders-for-fairness"
+          ],
+          "spark": {
+            "hook": "Heroes aren't only in history books. Somebody near your home made your day a little better this week. Who?",
+            "concept": "Every community has **everyday heroes**: nurses, firefighters, teachers, librarians, farmers, volunteers who clean beaches or help at food banks. They make a difference through **service**: helping others. You can be a **changemaker** too. Notice a **problem** (litter at the park, a lonely neighbour, an empty food bank shelf). Think of a **small action** you could really do. Make a **plan**, **do it**, then **reflect**: did it help, and what would you do next time? Small actions add up.",
+            "narration": "Heroes aren't only in history books. Somebody near your home made your day a little better this week. Who? Every community has everyday heroes: nurses, firefighters, teachers, librarians, farmers, volunteers who clean beaches or help at food banks. They make a difference through service: helping others. You can be a changemaker too. Notice a problem (litter at the park, a lonely neighbour, an empty food bank shelf). Think of a small action you could really do. Make a plan, do it, then reflect: did it help, and what would you do next time? Small actions add up.",
+            "parent_tip": "Help him follow through on the action, even a tiny one. The 'reflect' step builds the habit. C3 D4.7.",
+            "cpa": {
+              "concrete": "Make and deliver a thank-you card; plan and do one small helping action.",
+              "pictorial": "Fill in a plan: Problem | My action | When | Who helps.",
+              "abstract": "Notice → plan → act → reflect."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is an everyday hero?",
+                "choices": [
+                  "A nurse who cares for sick people",
+                  "A cartoon superhero"
+                ],
+                "answer": 0,
+                "hint": "Who helps people in real life?",
+                "explain": "Real people who serve."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the changemaker steps in order.",
+                "items": [
+                  "Notice a problem",
+                  "Plan a small action",
+                  "Do it",
+                  "Reflect: did it help?"
+                ],
+                "explain": "Notice, plan, act, reflect."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Litter keeps piling up at your park. What is a realistic action for a kid?",
+                "choices": [
+                  "Organize a family clean-up and ask for a new trash can",
+                  "Buy the park",
+                  "Ignore it"
+                ],
+                "answer": 0,
+                "explain": "Small, real actions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is service?",
+                "choices": [
+                  "Helping others in your community",
+                  "Getting a prize",
+                  "Eating at a restaurant"
+                ],
+                "answer": 0,
+                "explain": "Service means helping."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a problem you noticed and the action you planned to help.",
+                "look_for": [
+                  "Names a real problem",
+                  "Names a doable action",
+                  "Says how they would know if it helped"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Small helpful actions…",
+                "choices": [
+                  "Add up to make a big difference",
+                  "Never matter"
+                ],
+                "answer": 0,
+                "explain": "Many small actions change things."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Heroes are all around you, and you can be one too!"
+            },
+            {
+              "kind": "ask",
+              "text": "Think about this week. Who helped you or your family? What did they do?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a thank-you card for one everyday hero, like a mail carrier, librarian or crossing guard."
+            },
+            {
+              "kind": "ask",
+              "text": "What is one problem you've noticed in your neighbourhood or at home?"
+            },
+            {
+              "kind": "do",
+              "text": "Plan a small action to help: what will you do, when, and who will help you?"
+            },
+            {
+              "kind": "say",
+              "text": "After you do it, ask yourself: Did it help? What would I do next time? That's how changemakers grow!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-9-osce-hall-of-heroes-speech",
+          "title": "The Hall of Heroes Speech",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Paper, crayons or markers. Pick any hero from history or the community studied this quarter.",
+          "scenario_prompt": "Say: 'You're nominating a hero for the Hall of Heroes. Give a 1-minute speech: who they are, what problem they faced, what they did, and one character trait that made it possible. Show a picture you drew.'",
+          "materials": [
+            "Paper",
+            "Markers or crayons"
+          ],
+          "twist_question": "'A judge says, \"But your hero made some mistakes too.\" How do you answer?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Does the speech name the person, the problem and the action accurately?",
+              "max": 2,
+              "levels": {
+                "0": "Facts missing or wrong.",
+                "1": "Some facts right.",
+                "2": "Person, problem and action all correct."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Is a character trait named and backed with an example?",
+              "max": 2,
+              "levels": {
+                "0": "No trait.",
+                "1": "Names a trait without an example.",
+                "2": "Names a trait and shows it with an example from the person's life."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can they handle the twist thoughtfully?",
+              "max": 2,
+              "levels": {
+                "0": "Gets upset or gives up.",
+                "1": "Agrees or disagrees without reasons.",
+                "2": "Says heroes are real people who make mistakes and explains why the good action still matters."
+              }
+            }
+          ],
+          "extension": "Interview someone in your community who helps others and add them to your Hall of Heroes."
+        }
+      ]
+    },
+    {
+      "slug": "humanities-10-luminary-expo",
       "title": "IB PYP Transdisciplinary Capstone Exhibition",
       "summary": "Choosing a Big Essential Question. Connecting All 4 Worlds (Math + Science + ELA + Humanities). Rehearsing Your 5-Minute Luminary Talk.",
       "big_idea": "Big questions connect every subject. Research, build and explain your own answer to an audience.",
@@ -2609,22 +5175,32 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-8-1-choosing-big-essential-question",
+          "slug": "humanities-10-1-choosing-big-essential-question",
           "title": "Choosing a Big Essential Question",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "choosing_big_essential"
+            "inquiry",
+            "essential_questions",
+            "research",
+            "exhibition"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "any"
+          ],
           "prerequisites": [],
           "spark": {
-            "hook": "Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar.",
-            "concept": "An **Essential Question** cannot be answered in 1 second on Google. Instead of 'When was the Golden Gate Bridge built?', ask: **'How do bridges overcome gravity, earthquakes, and geography to connect human communities?'**",
-            "narration": "Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar. An Essential Question cannot be answered in 1 second on Google. Instead of 'When was the Golden Gate Bridge built?', ask: 'How do bridges overcome gravity, earthquakes, and geography to connect human communities?'",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+            "hook": "\"How tall is the Golden Gate Bridge?\" takes one second to look up. \"How do bridges survive earthquakes?\" could keep you busy for weeks. Which one is a scholar's question?",
+            "concept": "Every big project starts with a great question. A **fact question** has one quick answer you can look up (\"How many legs does a spider have?\"). An **essential question** is **open**: it needs research, thinking and evidence, and it can have more than one good answer (\"How do spiders build webs strong enough to catch bugs without breaking?\"). Good essential questions are about something you **care about**, connect to the **real world**, and let you use **more than one subject**. Turn a fact question into an essential one by asking **how** or **why**, or **what would happen if**.",
+            "narration": "\"How tall is the Golden Gate Bridge?\" takes one second to look up. \"How do bridges survive earthquakes?\" could keep you busy for weeks. Which one is a scholar's question? Every big project starts with a great question. A fact question has one quick answer you can look up (\"How many legs does a spider have?\"). An essential question is open: it needs research, thinking and evidence, and it can have more than one good answer (\"How do spiders build webs strong enough to catch bugs without breaking?\"). Good essential questions are about something you care about, connect to the real world, and let you use more than one subject. Turn a fact question into an essential one by asking how or why, or what would happen if.",
+            "parent_tip": "Let him choose, even if the topic surprises you. Interest drives the whole exhibition. IB PYP Exhibition; C3 D1.1.",
+            "cpa": {
+              "concrete": "Sort question cards into 'Quick fact' and 'Big question'.",
+              "pictorial": "Turn three fact questions into how/why questions.",
+              "abstract": "Fact question → essential question."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2632,88 +5208,143 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "Which of these is a deep IB Essential Question?",
+                "prompt": "Which is an essential question?",
                 "choices": [
-                  "How can cities design parks and waterways so both people and wildlife thrive?",
+                  "How can cities design parks so people and wildlife both thrive?",
                   "How many legs does a spider have?",
-                  "What color is the sky?",
                   "What year is it?"
                 ],
                 "answer": 0,
-                "hint": "Essential questions invite research, math, science, and real-world design!",
-                "explain": "Essential questions invite research, math, science, and real-world design!"
-              }
-            ]
-          },
-          "review": {
-            "minutes": 5,
-            "items": []
-          },
-          "depth": "outline"
-        },
-        {
-          "slug": "humanities-8-2-connecting-all-4-worlds",
-          "title": "Connecting All 4 Worlds (Math + Science + ELA + Humanities)",
-          "difficulty": 4,
-          "is_core": true,
-          "minutes": 15,
-          "xp": 10,
-          "concept_tags": [
-            "connecting_all_4"
-          ],
-          "interest_tags": [],
-          "prerequisites": [
-            "humanities-8-1-choosing-big-essential-question"
-          ],
-          "spark": {
-            "hook": "Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece!",
-            "concept": "Real-world problems don't stay inside one school subject! Your Capstone weaves **all 4 worlds** together: a real **Math** calculation/graph, a **Science** principle/model, a **Humanities** map/history link, and a crisp **ELA** CER summary.",
-            "narration": "Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece! Real-world problems don't stay inside one school subject! Your Capstone weaves all 4 worlds together: a real Math calculation/graph, a Science principle/model, a Humanities map/history link, and a crisp ELA CER summary.",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
-          },
-          "check": {
-            "type": "voice_response",
-            "pass_percent": 75,
-            "items": [
+                "hint": "Could you answer it in one second?",
+                "explain": "It needs research and has many good answers."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Quick fact or big question?",
+                "buckets": [
+                  {
+                    "label": "Quick fact",
+                    "items": [
+                      "What is the capital of France?",
+                      "How many days are in a week?"
+                    ]
+                  },
+                  {
+                    "label": "Big question",
+                    "items": [
+                      "Why do some animals migrate?",
+                      "How could we keep our beach clean?"
+                    ]
+                  }
+                ],
+                "explain": "Big questions need research."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How can you turn a fact question into a big question?",
+                "choices": [
+                  "Start it with How or Why",
+                  "Make it shorter",
+                  "Add a question mark"
+                ],
+                "answer": 0,
+                "explain": "How and why invite thinking."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A good essential question is about…",
+                "choices": [
+                  "Something you care about that connects to the real world",
+                  "Something boring",
+                  "Something with a one-word answer"
+                ],
+                "answer": 0,
+                "explain": "Interest powers research."
+              },
               {
                 "kind": "voice",
-                "prompt": "Tap the mic and pitch your Capstone Exhibition topic! Tell us your Essential Question and ONE way it connects Math or Science to real life.",
+                "prompt": "Say your essential question for the exhibition and why you care about it.",
                 "look_for": [
-                  "Mentions question",
-                  "Mentions math",
-                  "Mentions science",
-                  "Mentions model",
-                  "Mentions show",
-                  "Hint if stuck: Pick a topic you're genuinely excited to teach your family about!"
+                  "States a how or why question",
+                  "Explains why it matters to you",
+                  "Says how you could find out"
                 ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "\"Why do leaves change color?\" is a…",
+                "choices": [
+                  "Big question",
+                  "Quick fact"
+                ],
+                "answer": 0,
+                "explain": "It needs explaining."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Today you'll choose the big question for your year-end exhibition!"
+            },
+            {
+              "kind": "say",
+              "text": "Some questions are quick facts. Others are big questions that make you think for a long time."
+            },
+            {
+              "kind": "ask",
+              "text": "\"What color is a flamingo?\" Is that a quick fact or a big question? What about \"Why are flamingos pink?\""
+            },
+            {
+              "kind": "do",
+              "text": "Write down three things you love or wonder about. They can be animals, machines, places, anything!"
+            },
+            {
+              "kind": "do",
+              "text": "For each one, write a big question that starts with How or Why."
+            },
+            {
+              "kind": "ask",
+              "text": "Which question are you MOST excited to explore? Could you use maths or science to answer it?"
+            }
+          ]
         },
         {
-          "slug": "humanities-8-3-rehearsing-your-5-minute",
-          "title": "Rehearsing Your 5-Minute Luminary Talk",
+          "slug": "humanities-10-2-connecting-all-4-worlds",
+          "title": "Connecting All 4 Worlds (Math + Science + ELA + Humanities)",
           "difficulty": 4,
           "is_core": true,
           "minutes": 15,
           "xp": 10,
           "concept_tags": [
-            "rehearsing_your_5"
+            "interdisciplinary",
+            "planning",
+            "exhibition",
+            "research"
           ],
-          "interest_tags": [],
+          "interest_tags": [
+            "any"
+          ],
           "prerequisites": [
-            "humanities-8-2-connecting-all-4-worlds"
+            "humanities-10-1-choosing-big-essential-question",
+            "ela-12-3-cer-paragraph"
           ],
           "spark": {
-            "hook": "Final dress rehearsal! Polish your voice, visuals, and Q&A confidence.",
-            "concept": "Great presenters make eye contact, point to their physical model or poster, explain the *'why'* behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).",
-            "narration": "Final dress rehearsal! Polish your voice, visuals, and Q&A confidence. Great presenters make eye contact, point to their physical model or poster, explain the 'why' behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).",
-            "parent_tip": "Connect it to something he knows: a place you've visited, a shop in Foster City, or a book he loves."
+            "hook": "Real problems don't stay inside one subject. A bridge needs maths, science, history AND clear writing. How will your project use all four?",
+            "concept": "Your exhibition shows everything you've learned this year, working together. Plan one part from each world: **Maths**: a measurement, a calculation, or a graph of data you collected. **Science**: an experiment, a model, or a fair test. **Humanities**: a map, a timeline, or how people in history or around the world deal with your question. **ELA**: a clear **CER** explanation: your **Claim**, your **Evidence**, and your **Reasoning**. A **plan** with steps and dates keeps a big project on track.",
+            "narration": "Real problems don't stay inside one subject. A bridge needs maths, science, history AND clear writing. How will your project use all four? Your exhibition shows everything you've learned this year, working together. Plan one part from each world: Maths: a measurement, a calculation, or a graph of data you collected. Science: an experiment, a model, or a fair test. Humanities: a map, a timeline, or how people in history or around the world deal with your question. ELA: a clear CER explanation: your Claim, your Evidence, and your Reasoning. A plan with steps and dates keeps a big project on track.",
+            "parent_tip": "A visible checklist on the fridge helps. Expect the plan to change as he learns: that is part of real research.",
+            "cpa": {
+              "concrete": "Four-box planner: one idea per subject.",
+              "pictorial": "Make a timeline of project steps with dates.",
+              "abstract": "Claim + evidence + reasoning."
+            }
           },
           "check": {
             "type": "multiple_choice",
@@ -2721,29 +5352,258 @@
             "items": [
               {
                 "kind": "choice",
-                "prompt": "During Q&A, an audience member asks a super tough question you don't know the answer to. What does a confident scholar say?",
+                "prompt": "What does CER stand for?",
                 "choices": [
-                  "'That's a great question! I haven't tested that yet, here's my hypothesis—let's research it!'",
-                  "Make up a fake fact.",
-                  "Run out of the room.",
-                  "Freeze and stay silent."
+                  "Claim, Evidence, Reasoning",
+                  "Count, Estimate, Repeat",
+                  "Colour, Erase, Redo"
                 ],
                 "answer": 0,
-                "hint": "Real scientists love questions they haven't solved yet!",
-                "explain": "Real scientists love questions they haven't solved yet!"
+                "explain": "How scientists and writers explain."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Your question is \"How do bees help our food grow?\" Which is a good MATHS part?",
+                "choices": [
+                  "Count bees visiting flowers for 5 minutes and make a graph",
+                  "Write a poem about bees",
+                  "Draw a bee"
+                ],
+                "answer": 0,
+                "explain": "Maths uses numbers and data."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which world does it belong to?",
+                "buckets": [
+                  {
+                    "label": "Maths",
+                    "items": [
+                      "A bar graph of your data"
+                    ]
+                  },
+                  {
+                    "label": "Science",
+                    "items": [
+                      "A fair test"
+                    ]
+                  },
+                  {
+                    "label": "Humanities",
+                    "items": [
+                      "A map of where bees live"
+                    ]
+                  },
+                  {
+                    "label": "ELA",
+                    "items": [
+                      "A written CER summary"
+                    ]
+                  }
+                ],
+                "explain": "Each world adds something."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why make a plan with dates?",
+                "choices": [
+                  "So a big project gets done step by step on time",
+                  "Plans are boring",
+                  "So you can skip steps"
+                ],
+                "answer": 0,
+                "explain": "Plans keep you on track."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pitch your exhibition: say your question and one way it uses maths or science.",
+                "look_for": [
+                  "States the question",
+                  "Names a maths or science part",
+                  "Says what you'll show"
+                ]
               }
             ]
           },
           "review": {
             "minutes": 5,
-            "items": []
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Evidence is…",
+                "choices": [
+                  "Facts or data that support your claim",
+                  "Your favourite colour"
+                ],
+                "answer": 0,
+                "explain": "Proof for your claim."
+              }
+            ]
           },
-          "depth": "outline"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's plan your exhibition so it uses all four worlds!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a big plus sign to make four boxes. Label them Maths, Science, Humanities and ELA."
+            },
+            {
+              "kind": "ask",
+              "text": "For your question, what could you measure or count? Write it in the Maths box."
+            },
+            {
+              "kind": "ask",
+              "text": "What could you test or build? What map or history could you show? Fill in those boxes."
+            },
+            {
+              "kind": "do",
+              "text": "In the ELA box, write your claim: one sentence that answers your question, as best you think right now."
+            },
+            {
+              "kind": "say",
+              "text": "Your plan is ready! Next, pick dates for each part so you finish on time."
+            }
+          ]
+        },
+        {
+          "slug": "humanities-10-3-rehearsing-your-5-minute",
+          "title": "Rehearsing Your 5-Minute Luminary Talk",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "speaking_listening",
+            "presentation",
+            "confidence",
+            "q_and_a"
+          ],
+          "interest_tags": [
+            "any"
+          ],
+          "prerequisites": [
+            "humanities-10-2-connecting-all-4-worlds"
+          ],
+          "spark": {
+            "hook": "Even famous speakers practise their talks many times. What makes a talk easy to listen to?",
+            "concept": "Great presenters: **look at the audience** (eye contact), speak **loudly and slowly** enough to hear, **point** to their model, map or graph while explaining, and tell the **why**, not only the what. A talk has a **beginning** (your question and why it matters), a **middle** (what you did and found, with evidence) and an **end** (your answer and what you'd explore next). In **Q&A**, listen to the whole question, then answer. If you don't know, a scholar says: \"Great question! I haven't tested that yet. Here's my guess, and how I could find out.\"",
+            "narration": "Even famous speakers practise their talks many times. What makes a talk easy to listen to? Great presenters: look at the audience (eye contact), speak loudly and slowly enough to hear, point to their model, map or graph while explaining, and tell the why, not only the what. A talk has a beginning (your question and why it matters), a middle (what you did and found, with evidence) and an end (your answer and what you'd explore next). In Q&A, listen to the whole question, then answer. If you don't know, a scholar says: \"Great question! I haven't tested that yet. Here's my guess, and how I could find out.\"",
+            "parent_tip": "Video one rehearsal and watch it together. Pick ONE thing to improve, not five. CCSS SL.2.4, SL.2.6.",
+            "cpa": {
+              "concrete": "Rehearse in front of a mirror, then for a stuffed-animal audience, then for family.",
+              "pictorial": "Make three cue cards: beginning, middle, end.",
+              "abstract": "Beginning (question) → middle (evidence) → end (answer + next question)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Someone asks a hard question you can't answer. What does a confident scholar say?",
+                "choices": [
+                  "\"Great question! I haven't tested that yet. Here's my guess and how I could find out.\"",
+                  "Make up a fake fact",
+                  "Freeze and say nothing"
+                ],
+                "answer": 0,
+                "explain": "Real scientists love open questions."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the talk in order.",
+                "items": [
+                  "Say your question and why it matters",
+                  "Show what you did and found",
+                  "Give your answer",
+                  "Say what you'd explore next"
+                ],
+                "explain": "Beginning, middle, end."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which helps the audience understand?",
+                "choices": [
+                  "Pointing to your graph while you explain it",
+                  "Reading quietly with your back to them",
+                  "Talking super fast"
+                ],
+                "answer": 0,
+                "explain": "Show and tell."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do presenters make eye contact?",
+                "choices": [
+                  "So the audience feels you are talking to them",
+                  "To stare people down",
+                  "Because it's a rule"
+                ],
+                "answer": 0,
+                "explain": "Connection."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give the first 30 seconds of your talk.",
+                "look_for": [
+                  "Clear, loud voice",
+                  "States the question",
+                  "Says why it matters"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A good talk ends with…",
+                "choices": [
+                  "Your answer and what you'd explore next",
+                  "A random joke"
+                ],
+                "answer": 0,
+                "explain": "Wrap it up clearly."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Time for a dress rehearsal! Practice makes talks feel easy."
+            },
+            {
+              "kind": "do",
+              "text": "Stand up and say your talk's beginning: your question and why you care about it."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you look at your audience? Was your voice loud and slow enough? Do it once more even better!"
+            },
+            {
+              "kind": "do",
+              "text": "Now point to your model or graph while you explain what you found."
+            },
+            {
+              "kind": "say",
+              "text": "Here's a secret for tricky questions: if you don't know, say \"Great question! I haven't tested that yet. Here's my guess.\""
+            },
+            {
+              "kind": "do",
+              "text": "Ask your grown-up to ask you a hard question. Practise answering it calmly."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "humanities-8-osce-year-end-luminary-expo",
+          "slug": "humanities-10-osce-year-end-luminary-expo",
           "title": "The Year-End Luminary Expo",
           "minutes": 10,
           "xp": 25,

@@ -1,0 +1,61 @@
+t: My Story in Time
+id: time-family-history
+qtr: 1
+idea: The past is made of real people's stories. Timelines put events in order, and artifacts and family memories are evidence of how life has changed.
+std: ['CA HSS: 2.1 Differentiate between things that happened long ago and things that happened yesterday', 'CA HSS: 2.1.1 Trace the history of a family through primary and secondary sources', 'C3: D2.His.2.K-2 Compare life in the past to life today', 'C3: D2.His.10.K-2 Compare different accounts of the same historical event', 'IB PYP: Where we are in place and time', 'Cambridge Primary Global Perspectives: Stage 2 Research']
+sum: Make timelines of your own life, investigate artifacts like a historian, and interview family to compare life then and now.
+p:
+- t: Past, Present, Future on a Timeline
+  id: timelines-past-present-future
+  d: 1
+  m: 12
+  tags: [timelines, chronology, past_present_future, sequencing]
+  int: [family, history]
+  hook: You were once a baby who couldn't walk. Now you read and build things. How can we show your whole story on one line?
+  idea: 'Things that happened **before now** are in the **past**. **Now** is the **present**. Things that haven''t happened yet are in the **future**. A **timeline** shows events **in order** on a line, from the earliest on the **left** to the latest on the **right**. Time words help: **yesterday**, **last year**, **long ago**, **a decade** (10 years), **a century** (100 years). Spacing matters: if each mark is one year, events far apart in time are far apart on the line.'
+  k: ['Your life is a story. Let''s put it on a timeline!', 'do: Get a long strip of paper. Draw a line and mark one tick for each year of your life, starting with 0 on the left.', 'do: Add important events: when you were born, learned to walk, started school, lost a tooth. Ask your grown-up for help with dates.', 'ask: Which event is farthest to the left? Why is it there?', 'do: Now add a dotted line past today, and put one thing you hope will happen in the future.', 'ask: Which part of your timeline is the past? The present? The future?']
+  cpa: ['Make a paper-strip timeline of your life, one tick per year.', 'Order photos of yourself at different ages.', 'Left = earlier, right = later.']
+  tip: 'Photos make this concrete. Use real ages so the spacing is honest: it''s also a number line, which links to Grade 2 math.'
+  q: ['> Put these in order on a timeline. | Born | Learned to walk | Started kindergarten | Started second grade :: Earliest on the left.', '~ Past, present or future? | Past: Yesterday''s lunch, When you were a baby / Present: Right now / Future: Your next birthday, When you grow up :: Before now, now, or later?', '? On a timeline, where do the earliest events go? | *On the left | On the right | In the middle :: We read timelines left to right. ;; Where does a number line start?', '# How many years are in a decade? = 10 :: Deca means ten.', '? How many years are in a century? | 10 | *100 | 1,000 :: A century is 100 years, like 100 cents in a dollar.']
+  r: ['? Tomorrow is in the… | *Future | Past :: It hasn''t happened yet.']
+- t: Historian's Toolkit: Artifacts and Sources
+  id: artifacts-primary-sources
+  d: 2
+  m: 13
+  tags: [primary_sources, artifacts, evidence, historical_thinking]
+  int: [history, mystery]
+  hook: An archaeologist digs up a small clay toy that's 4,000 years old. It can't talk. So how can it tell us about the child who played with it?
+  idea: 'Historians are detectives of the past. Their clues are **sources**. A **primary source** was made by someone who was **there**: a photo, a letter, a diary, an old toy, a tool, a birth certificate. An object from the past is called an **artifact**. A **secondary source** was made **later** by someone who studied it, like a history book or a video. To read an artifact, ask: **What is it made of? Who used it? What was it for? What does it tell us about their life?**'
+  k: ['Today you''re a history detective!', 'do: Find an old object at home, like an old photo, a key, a coin or something from a grandparent.', 'ask: What is it made of? Who do you think used it? What was it for?', 'ask: What does this object tell us about life back then?', 'An object from the past is called an artifact. Something made by a person who was really there is a primary source!', 'do: Now pick a book about history. Was it made by someone who was there, or someone who studied it later?']
+  cpa: ['Investigate a real family artifact with the four detective questions.', 'Make an artifact card: drawing, material, who used it, what it tells us.', 'Primary = made then. Secondary = made later about then.']
+  tip: 'Grandparents'' objects are gold here. Even a 20-year-old phone or a paper map works as an artifact.'
+  pre: ['timelines-past-present-future']
+  q: ['? A letter your great-grandmother wrote in 1960 is a… | *Primary source | Secondary source :: She was there and made it then. ;; Who wrote it, and when?', '? A history book written this year about ancient Egypt is a… | *Secondary source | Primary source :: It was written much later.', '~ Primary or secondary source? | Primary: An old family photo, A diary, An ancient clay pot / Secondary: A history textbook, A video about dinosaurs made today :: Made then, or made later?', '? What is an artifact? | *An object made or used by people in the past | A type of rock | A new toy :: Objects are clues.', '@ Describe an artifact and what it tells us about people''s lives. | Names the object and its material | Guesses who used it and why | Says what it shows about life then']
+  r: ['? Historians use sources as… | *Evidence about the past | Decorations :: Sources are clues.']
+- t: Then and Now: Interview a Family Historian
+  id: family-then-now
+  d: 2
+  m: 15
+  tags: [family_history, interviews, compare_contrast, change_over_time]
+  int: [family, community]
+  hook: When your grandparents were seven, there were no tablets, no video calls and maybe no TV at home. What did they do all day?
+  idea: 'Life **changes over time**. Some things change a lot: **technology** (phones, computers), **transport**, **jobs**, **toys** and **school**. Some things stay the **same**: families love each other, kids play, people eat together. One way to learn history is an **interview**: ask an older person good questions and **listen** carefully. Their memories are a **primary source**. Different people may remember the same event differently, so historians compare many accounts.'
+  k: ['Older people in your family are walking history books! Let''s interview one.', 'do: Write four questions to ask, like "What games did you play?", "What was school like?", "How did you talk to friends far away?"', 'ask: Why is it important to listen carefully and not interrupt during an interview?', 'do: Call or visit a grandparent or older friend. Ask your questions and write or draw their answers.', 'do: Make a chart: Then | Now. Fill in what was different and what stayed the same.', 'ask: What surprised you most? What is the same for kids then and now?']
+  cpa: ['Interview a grandparent or older friend with four planned questions.', 'Make a Then | Now chart from the answers.', 'Change over time; some things stay the same.']
+  tip: 'A video call counts. If there''s no grandparent nearby, interview a neighbour or family friend. Ask permission before recording.'
+  pre: ['artifacts-primary-sources']
+  q: ['? Which is a good interview question? | *"What games did you play when you were seven?" | "Is your name Grandma?" :: Open questions get stories. ;; Which one gets a long answer?', '~ Has it changed a lot, or stayed the same? | Changed a lot: How people make phone calls, How people watch movies / Stayed the same: Families eating together, Kids playing games :: Some things change; some don''t.', '? Grandpa''s memory of his school is a… | *Primary source | Secondary source :: He was there.', '? Two people remember the same storm differently. What should a historian do? | *Compare both accounts and look for more evidence | Pick the louder one | Ignore both :: Compare sources.', '@ Tell one way life was different when your grandparents were young, and one way it was the same. | Names a change | Names something the same | Says who told them (the source)']
+  r: ['? An interview is a way to… | *Learn from someone''s memories | Take a test :: Listen to history.']
+o:
+- t: The Family Museum Curator
+  id: family-museum-curator
+  m: 10
+  set: Three family objects or photos from different times (for example, a grandparent's item, a parent's childhood photo, and something from this year). Paper for labels. A strip of paper for a timeline.
+  ask: 'Say: ''You are the curator of our Family Museum. Put these artifacts on a timeline in order, and write a museum label for each: what it is, when it''s from, and what it tells visitors about life then.'''
+  mat: [Three family artifacts or photos, Label cards, Paper strip timeline]
+  tw: '''A visitor says the oldest object proves life was harder back then. Is that true? What other evidence would you want?'''
+  r:
+  - {prompt: 'Are the artifacts in the right time order on the timeline, with earliest on the left?', '0': Random order., '1': Mostly right with help., '2': Correct order and can explain how they knew.}
+  - {prompt: 'Do the labels use the artifact as evidence of life at that time?', '0': Only names the object., '1': Names the object and the time., '2': Says what the object shows about how people lived.}
+  - {prompt: 'Can they weigh the visitor''s claim in the twist?', '0': Agrees without thinking., '1': Disagrees without a reason., '2': Says one object isn''t enough and names more evidence to look for.}
+  ext: Interview a second family member and compare their memories with the first.

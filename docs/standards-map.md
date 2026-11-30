@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 114 of 118 |
-| IB PYP / MYP | 69 of 118 |
-| Common Core (CCSS) | 60 of 118 |
-| Singapore (Dimensions, MOE syllabi) | 50 of 118 |
-| Gifted programs | 43 of 118 |
-| NGSS | 28 of 118 |
-| Teaching approach notes | 25 of 118 |
-| C3 Social Studies | 22 of 118 |
-| ISTE | 21 of 118 |
-| California HSS | 21 of 118 |
-| CSTA Computer Science | 18 of 118 |
-| Cross-curricular | 2 of 118 |
-| Common Sense Media | 2 of 118 |
-| AI4K12 | 2 of 118 |
-| William & Mary | 1 of 118 |
-| Digital literacy | 1 of 118 |
-| Jump$tart Financial Literacy | 1 of 118 |
+| Cambridge Primary / Lower Secondary | 116 of 120 |
+| IB PYP / MYP | 71 of 120 |
+| Common Core (CCSS) | 60 of 120 |
+| Singapore (Dimensions, MOE syllabi) | 50 of 120 |
+| Gifted programs | 43 of 120 |
+| NGSS | 28 of 120 |
+| Teaching approach notes | 25 of 120 |
+| C3 Social Studies | 24 of 120 |
+| California HSS | 23 of 120 |
+| ISTE | 21 of 120 |
+| CSTA Computer Science | 18 of 120 |
+| Cross-curricular | 2 of 120 |
+| Common Sense Media | 2 of 120 |
+| AI4K12 | 2 of 120 |
+| William & Mary | 1 of 120 |
+| Digital literacy | 1 of 120 |
+| Jump$tart Financial Literacy | 1 of 120 |
 
 ## Math
 
@@ -747,7 +747,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ## Humanities
 
-### Grade 2 · Cartography, Geography & Landforms (`humanities-1-cartography`)
+### Grade 2 · My Story in Time (`humanities-1-time-family-history`)
+
+- **CA HSS**: 2.1 Differentiate between things that happened long ago and things that happened yesterday
+- **CA HSS**: 2.1.1 Trace the history of a family through primary and secondary sources
+- **C3**: D2.His.2.K-2 Compare life in the past to life today
+- **C3**: D2.His.10.K-2 Compare different accounts of the same historical event
+- **IB PYP**: Where we are in place and time
+- **Cambridge Primary Global Perspectives**: Stage 2 Research
+
+### Grade 2 · Cartography, Geography & Landforms (`humanities-2-cartography`)
 
 - **CA HSS**: 2.2 Map skills: locate places on maps and globes, use a legend, directions and scale
 - **C3**: D2.Geo.2.K-2 Use maps, globes and other representations to describe places
@@ -756,7 +765,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Where We Are in Place and Time
 - **CA History-Social Science**: 2.2
 
-### Grade 2 · Nomads to River Valley Civilizations (`humanities-2-river-civilizations`)
+### Grade 2 · Nomads to River Valley Civilizations (`humanities-3-river-civilizations`)
 
 - **CA HSS**: 6.1–6.2 Early humans and river civilizations (accelerated preview)
 - **CA HSS**: 2.4 Producers and consumers; how people depend on each other
@@ -764,7 +773,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Curiosity Chronicles**: Ancient Ch.1-3
 - **IB PYP**: Human Systems
 
-### Grade 2 · Ancient Egypt & Mesopotamia (`humanities-3-egypt-mesopotamia`)
+### Grade 2 · Ancient Egypt & Mesopotamia (`humanities-4-egypt-mesopotamia`)
 
 - **Curiosity Chronicles**: Ancient Ch.4-9
 - **IB PYP**: Where We Are in Place and Time
@@ -772,7 +781,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.His.2.K-2 Compare life in the past to life today
 - **Cambridge Primary Global Perspectives**: Stage 2 Research
 
-### Grade 2 · Trade, Barter & Standardized Currency (`humanities-4-trade-currency`)
+### Grade 2 · Trade, Barter & Standardized Currency (`humanities-5-trade-currency`)
 
 - **CA HSS**: 2.4.3 How and why people trade and use money
 - **CA HSS**: 6.2.9 Development of writing (accelerated preview)
@@ -781,7 +790,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.Eco.1.K-2 Choices people make when resources are limited
 - **Cambridge Primary Global Perspectives**: Stage 2 Trade
 
-### Grade 2 · Ancient Greece & Rome (`humanities-5-greece-rome`)
+### Grade 2 · Ancient Greece & Rome (`humanities-6-greece-rome`)
 
 - **Curiosity Chronicles**: Ancient Ch.16-24
 - **IB PYP**: How We Organize Ourselves
@@ -789,7 +798,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.His.3.K-2 Generate questions about individuals and groups
 - **Cambridge Primary Global Perspectives**: Stage 2 Values
 
-### Grade 2 · Ancient India & China (`humanities-6-india-china`)
+### Grade 2 · Ancient India & China (`humanities-7-india-china`)
 
 - **Curiosity Chronicles**: Ancient Ch.10-15
 - **IB PYP**: Sharing the Planet
@@ -797,7 +806,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.Geo.4.K-2 Environmental characteristics of places
 - **Cambridge Primary Global Perspectives**: Stage 2 Culture
 
-### Grade 2 · Economics, Scarcity & Opportunity Cost (`humanities-7-economics`)
+### Grade 2 · Economics, Scarcity & Opportunity Cost (`humanities-8-economics`)
 
 - **CA HSS**: 2.4 Basic economic reasoning: producers, consumers and choices
 - **CA HSS**: 3.4.1 Why we have rules and laws
@@ -805,7 +814,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organize Ourselves
 - **CA Economics**: 2.4
 
-### Grade 2 · IB PYP Transdisciplinary Capstone Exhibition (`humanities-8-luminary-expo`)
+### Grade 2 · People Who Make a Difference (`humanities-9-people-who-make-a-difference`)
+
+- **CA HSS**: 2.5 Understand the importance of individual action and character; explain how heroes from long ago and the recent past have made a difference
+- **C3**: D2.His.3.K-2 Generate questions about individuals and groups who have shaped significant events
+- **C3**: D2.Civ.2.K-2 Explain how all people play important roles in their community
+- **IB PYP**: Who we are
+- **Cambridge Primary Global Perspectives**: Stage 2 Values
+- **C3**: D4.7.K-2 Identify ways to take action to help address local problems
+
+### Grade 2 · IB PYP Transdisciplinary Capstone Exhibition (`humanities-10-luminary-expo`)
 
 - **IB PYP**: Exhibition Framework
 - **Cross-curricular**: Cross-Curricular Synthesis
@@ -813,7 +831,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D4.7.K-2 Take group or individual action
 - **Cambridge Primary Global Perspectives**: Stage 2 Collaboration and Communication
 
-### Grade 3 · Reading the Past Like a Historian (`humanities-9-historian-skills`)
+### Grade 3 · Reading the Past Like a Historian (`humanities-11-historian-skills`)
 
 - **C3**: D2.His.9.3-5 Summarise primary and secondary sources
 - **C3**: D2.His.10.3-5 Compare information from sources
@@ -821,35 +839,35 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Where We Are in Place and Time
 - **Cambridge Primary**: Global Perspectives Stage 3 Research
 
-### Grade 3 · Ancient Greece (`humanities-10-ancient-greece`)
+### Grade 3 · Ancient Greece (`humanities-12-ancient-greece`)
 
 - **CA HSS**: 6.4 (enriched) Ancient Greece
 - **C3**: D2.Civ.2.3-5 Origins of civic ideas
 - **IB PYP**: How We Organise Ourselves
 - **Cambridge Primary**: Global Perspectives Stage 4 Values
 
-### Grade 3 · Ancient Rome (`humanities-11-ancient-rome`)
+### Grade 3 · Ancient Rome (`humanities-13-ancient-rome`)
 
 - **CA HSS**: 6.7 (enriched) Ancient Rome
 - **C3**: D2.Civ.3.3-5 Purposes of rules and laws
 - **IB PYP**: How We Organise Ourselves
 - **Cambridge Primary**: Global Perspectives Stage 4 Governance
 
-### Grade 3 · The Medieval World (`humanities-12-medieval-world`)
+### Grade 3 · The Medieval World (`humanities-14-medieval-world`)
 
 - **CA HSS**: 7.1–7.6 (enriched) Medieval civilisations
 - **C3**: D2.His.1.3-5 Context of events
 - **IB PYP**: Where We Are in Place and Time
 - **Cambridge Primary**: Global Perspectives Stage 4 Trade
 
-### Grade 3 · Maps, Regions & Climate Zones (`humanities-13-regions`)
+### Grade 3 · Maps, Regions & Climate Zones (`humanities-15-regions`)
 
 - **C3**: D2.Geo.2.3-5 Use maps to explain relationships
 - **C3**: D2.Geo.4.3-5 Environmental characteristics and culture
 - **CA HSS**: 3.1 Physical and human geography
 - **Cambridge Primary**: Geography Stage 4
 
-### Grade 3 · Community, Government & Money (`humanities-14-civics-economics`)
+### Grade 3 · Community, Government & Money (`humanities-16-civics-economics`)
 
 - **CA HSS**: 3.4 Citizenship and government
 - **CA HSS**: 3.5 Local economy
@@ -857,7 +875,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.Civ.10.3-5 Civic virtues
 - **IB PYP**: How We Organise Ourselves
 
-### Grade 4 · The Renaissance & the Printing Press (`humanities-15-renaissance`)
+### Grade 4 · The Renaissance & the Printing Press (`humanities-17-renaissance`)
 
 - **CA HSS**: 7.8 (enriched) The Renaissance
 - **C3**: D2.His.1.3-5 Events in historical context
@@ -866,7 +884,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Express Ourselves
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · The Age of Exploration (`humanities-16-age-of-exploration`)
+### Grade 4 · The Age of Exploration (`humanities-18-age-of-exploration`)
 
 - **CA HSS**: 5.2 Early explorations of the Americas
 - **CA HSS**: 4.2.3 Spanish exploration and colonisation of California
@@ -875,7 +893,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Trade and globalisation
 - **IB PYP**: Where We Are in Place and Time
 
-### Grade 4 · Native California (`humanities-17-native-california`)
+### Grade 4 · Native California (`humanities-19-native-california`)
 
 - **CA HSS**: 4.1 Physical and human geography of California
 - **CA HSS**: 4.2.1 Major nations of California Indians and their use of resources
@@ -884,7 +902,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Culture and diversity
 - **IB PYP**: Sharing the Planet
 
-### Grade 4 · Missions, Ranchos & the Gold Rush (`humanities-18-gold-rush`)
+### Grade 4 · Missions, Ranchos & the Gold Rush (`humanities-20-gold-rush`)
 
 - **CA HSS**: 4.2.4–4.2.8 Missions, presidios, pueblos and the Mexican rancho era
 - **CA HSS**: 4.3 Gold Rush and statehood
@@ -894,7 +912,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Migration
 - **IB PYP**: Where We Are in Place and Time
 
-### Grade 4 · Revolution & a New Nation (`humanities-19-american-revolution`)
+### Grade 4 · Revolution & a New Nation (`humanities-21-american-revolution`)
 
 - **CA HSS**: 5.4 Colonial life
 - **CA HSS**: 5.5 Causes of the American Revolution
@@ -905,7 +923,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: National History Day research process
 
-### Grade 4 · How the Constitution Works (`humanities-20-constitution`)
+### Grade 4 · How the Constitution Works (`humanities-22-constitution`)
 
 - **CA HSS**: 5.7 The US Constitution and Bill of Rights
 - **C3**: D2.Civ.3.3-5 Purposes of rules and laws
@@ -915,7 +933,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: Model UN and mock trial skills
 
-### Grade 4 · Markets, Money & Entrepreneurs (`humanities-21-markets-money`)
+### Grade 4 · Markets, Money & Entrepreneurs (`humanities-23-markets-money`)
 
 - **C3**: D2.Eco.1.3-5 Choices and opportunity costs
 - **C3**: D2.Eco.4.3-5 Markets and prices
@@ -926,7 +944,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 6 Trade and economics
 - **IB PYP**: How We Organise Ourselves
 
-### Grade 4 · People, Places & the Environment (`humanities-22-human-environment`)
+### Grade 4 · People, Places & the Environment (`humanities-24-human-environment`)
 
 - **C3**: D2.Geo.2.3-5 Maps and spatial patterns
 - **C3**: D2.Geo.5.3-5 Human-environment interaction

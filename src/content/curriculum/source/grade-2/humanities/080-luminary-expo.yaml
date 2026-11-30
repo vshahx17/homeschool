@@ -7,36 +7,44 @@ p:
 - t: Choosing a Big Essential Question
   id: choosing-big-essential-question
   d: 4
-  tags: [choosing_big_essential]
-  int: []
-  hook: Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar.
-  idea: 'An **Essential Question** cannot be answered in 1 second on Google. Instead of ''When was the Golden Gate Bridge built?'', ask: **''How do bridges overcome gravity, earthquakes, and geography to connect human communities?''**'
-  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
-  q: ['? Which of these is a deep IB Essential Question? | *How can cities design parks and waterways so both people and wildlife thrive? | How many legs does a spider have? | What color is the sky? | What year is it? :: Essential questions invite research, math, science, and real-world design! ;; Essential questions invite research, math, science, and real-world design!']
-  r: []
-  depth: outline
+  m: 15
+  tags: [inquiry, essential_questions, research, exhibition]
+  int: [any]
+  hook: '"How tall is the Golden Gate Bridge?" takes one second to look up. "How do bridges survive earthquakes?" could keep you busy for weeks. Which one is a scholar''s question?'
+  idea: 'Every big project starts with a great question. A **fact question** has one quick answer you can look up ("How many legs does a spider have?"). An **essential question** is **open**: it needs research, thinking and evidence, and it can have more than one good answer ("How do spiders build webs strong enough to catch bugs without breaking?"). Good essential questions are about something you **care about**, connect to the **real world**, and let you use **more than one subject**. Turn a fact question into an essential one by asking **how** or **why**, or **what would happen if**.'
+  k: [Today you'll choose the big question for your year-end exhibition!, Some questions are quick facts. Others are big questions that make you think for a long time., 'ask: "What color is a flamingo?" Is that a quick fact or a big question? What about "Why are flamingos pink?"', 'do: Write down three things you love or wonder about. They can be animals, machines, places, anything!', 'do: For each one, write a big question that starts with How or Why.', 'ask: Which question are you MOST excited to explore? Could you use maths or science to answer it?']
+  cpa: [Sort question cards into 'Quick fact' and 'Big question'., Turn three fact questions into how/why questions., Fact question → essential question.]
+  tip: Let him choose, even if the topic surprises you. Interest drives the whole exhibition. IB PYP Exhibition; C3 D1.1.
+  q: ['? Which is an essential question? | *How can cities design parks so people and wildlife both thrive? | How many legs does a spider have? | What year is it? :: It needs research and has many good answers. ;; Could you answer it in one second?', '~ Quick fact or big question? | Quick fact: What is the capital of France?, How many days are in a week? / Big question: Why do some animals migrate?, How could we keep our beach clean? :: Big questions need research.', '? How can you turn a fact question into a big question? | *Start it with How or Why | Make it shorter | Add a question mark :: How and why invite thinking.', '? A good essential question is about… | *Something you care about that connects to the real world | Something boring | Something with a one-word answer :: Interest powers research.', '@ Say your essential question for the exhibition and why you care about it. | States a how or why question | Explains why it matters to you | Says how you could find out']
+  r: ['? "Why do leaves change color?" is a… | *Big question | Quick fact :: It needs explaining.']
 - t: Connecting All 4 Worlds (Math + Science + ELA + Humanities)
   id: connecting-all-4-worlds
   d: 4
-  tags: [connecting_all_4]
-  int: []
-  hook: Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece!
-  idea: 'Real-world problems don''t stay inside one school subject! Your Capstone weaves **all 4 worlds** together: a real **Math** calculation/graph, a **Science** principle/model, a **Humanities** map/history link, and a crisp **ELA** CER summary.'
-  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
-  q: ['@ Tap the mic and pitch your Capstone Exhibition topic! Tell us your Essential Question and ONE way it connects Math or Science to real life. | Mentions question | Mentions math | Mentions science | Mentions model | Mentions show | Hint if stuck: Pick a topic you''re genuinely excited to teach your family about!']
-  r: []
-  depth: outline
+  m: 15
+  tags: [interdisciplinary, planning, exhibition, research]
+  int: [any]
+  hook: Real problems don't stay inside one subject. A bridge needs maths, science, history AND clear writing. How will your project use all four?
+  idea: 'Your exhibition shows everything you''ve learned this year, working together. Plan one part from each world: **Maths**: a measurement, a calculation, or a graph of data you collected. **Science**: an experiment, a model, or a fair test. **Humanities**: a map, a timeline, or how people in history or around the world deal with your question. **ELA**: a clear **CER** explanation: your **Claim**, your **Evidence**, and your **Reasoning**. A **plan** with steps and dates keeps a big project on track.'
+  k: [Let's plan your exhibition so it uses all four worlds!, 'do: Draw a big plus sign to make four boxes. Label them Maths, Science, Humanities and ELA.', 'ask: For your question, what could you measure or count? Write it in the Maths box.', 'ask: What could you test or build? What map or history could you show? Fill in those boxes.', 'do: In the ELA box, write your claim: one sentence that answers your question, as best you think right now.', 'Your plan is ready! Next, pick dates for each part so you finish on time.']
+  cpa: ['Four-box planner: one idea per subject.', Make a timeline of project steps with dates., Claim + evidence + reasoning.]
+  tip: 'A visible checklist on the fridge helps. Expect the plan to change as he learns: that is part of real research.'
+  pre: [choosing-big-essential-question, 'ela:cer-paragraph']
+  q: ['? What does CER stand for? | *Claim, Evidence, Reasoning | Count, Estimate, Repeat | Colour, Erase, Redo :: How scientists and writers explain.', '? Your question is "How do bees help our food grow?" Which is a good MATHS part? | *Count bees visiting flowers for 5 minutes and make a graph | Write a poem about bees | Draw a bee :: Maths uses numbers and data.', '~ Which world does it belong to? | Maths: A bar graph of your data / Science: A fair test / Humanities: A map of where bees live / ELA: A written CER summary :: Each world adds something.', '? Why make a plan with dates? | *So a big project gets done step by step on time | Plans are boring | So you can skip steps :: Plans keep you on track.', '@ Pitch your exhibition: say your question and one way it uses maths or science. | States the question | Names a maths or science part | Says what you''ll show']
+  r: ['? Evidence is… | *Facts or data that support your claim | Your favourite colour :: Proof for your claim.']
 - t: Rehearsing Your 5-Minute Luminary Talk
   id: rehearsing-your-5-minute
   d: 4
-  tags: [rehearsing_your_5]
-  int: []
-  hook: Final dress rehearsal! Polish your voice, visuals, and Q&A confidence.
-  idea: Great presenters make eye contact, point to their physical model or poster, explain the *'why'* behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).
-  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
-  q: ['? During Q&A, an audience member asks a super tough question you don''t know the answer to. What does a confident scholar say? | *''That''s a great question! I haven''t tested that yet, here''s my hypothesis—let''s research it!'' | Make up a fake fact. | Run out of the room. | Freeze and stay silent. :: Real scientists love questions they haven''t solved yet! ;; Real scientists love questions they haven''t solved yet!']
-  r: []
-  depth: outline
+  m: 15
+  tags: [speaking_listening, presentation, confidence, q_and_a]
+  int: [any]
+  hook: Even famous speakers practise their talks many times. What makes a talk easy to listen to?
+  idea: 'Great presenters: **look at the audience** (eye contact), speak **loudly and slowly** enough to hear, **point** to their model, map or graph while explaining, and tell the **why**, not only the what. A talk has a **beginning** (your question and why it matters), a **middle** (what you did and found, with evidence) and an **end** (your answer and what you''d explore next). In **Q&A**, listen to the whole question, then answer. If you don''t know, a scholar says: "Great question! I haven''t tested that yet. Here''s my guess, and how I could find out."'
+  k: [Time for a dress rehearsal! Practice makes talks feel easy., 'do: Stand up and say your talk''s beginning: your question and why you care about it.', 'ask: Did you look at your audience? Was your voice loud and slow enough? Do it once more even better!', 'do: Now point to your model or graph while you explain what you found.', 'Here''s a secret for tricky questions: if you don''t know, say "Great question! I haven''t tested that yet. Here''s my guess."', 'do: Ask your grown-up to ask you a hard question. Practise answering it calmly.']
+  cpa: ['Rehearse in front of a mirror, then for a stuffed-animal audience, then for family.', 'Make three cue cards: beginning, middle, end.', Beginning (question) → middle (evidence) → end (answer + next question).]
+  tip: Video one rehearsal and watch it together. Pick ONE thing to improve, not five. CCSS SL.2.4, SL.2.6.
+  pre: [connecting-all-4-worlds]
+  q: ['? Someone asks a hard question you can''t answer. What does a confident scholar say? | *"Great question! I haven''t tested that yet. Here''s my guess and how I could find out." | Make up a fake fact | Freeze and say nothing :: Real scientists love open questions.', '> Put the talk in order. | Say your question and why it matters | Show what you did and found | Give your answer | Say what you''d explore next :: Beginning, middle, end.', '? Which helps the audience understand? | *Pointing to your graph while you explain it | Reading quietly with your back to them | Talking super fast :: Show and tell.', '? Why do presenters make eye contact? | *So the audience feels you are talking to them | To stare people down | Because it''s a rule :: Connection.', '@ Give the first 30 seconds of your talk. | Clear, loud voice | States the question | Says why it matters']
+  r: ['? A good talk ends with… | *Your answer and what you''d explore next | A random joke :: Wrap it up clearly.']
 o:
 - t: The Year-End Luminary Expo
   id: year-end-luminary-expo
