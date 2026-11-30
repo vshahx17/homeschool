@@ -4,39 +4,48 @@ qtr: 3
 idea: Electric current is a flow of energy around a complete loop. Switches open and close the loop, and conductors and insulators control where it can go. Electricity converts into light, heat, sound and motion.
 std: ['NGSS: 4-PS3-2 Energy transferred by electric currents', 'NGSS: 4-PS3-4 Design a device that converts energy', 'NGSS: 3-5-ETS1-3 Plan and carry out fair tests of a prototype', 'Cambridge Primary Science: Stage 6 Physics — electrical circuits, conductors and insulators', 'Singapore Primary Science: Systems — electrical systems and circuits', 'IB PYP: How the world works — energy systems']
 p:
-- t: Complete Circuits
+- t: Circuit Diagrams & Energy Flow
+  id: circuit-diagrams
   d: 3
-  tags: [circuits, current, battery]
-  int: [building, inventing]
-  hook: A flashlight has a battery, a bulb and a switch. Why does the bulb only light when the switch is on?
-  idea: A **circuit** is a complete loop from one end of a battery, through a device, back to the other end. If there's a **gap** (an open switch or broken wire), current stops. Circuit diagrams use symbols for cells, bulbs, wires and switches.
-  cpa: [Light a bulb with one battery and one wire (it can be done!)., Draw the circuit using standard symbols., Closed loop = current flows.]
-  tip: Use a 2xAA holder and LEDs with resistors, or a snap circuits kit. Never use mains power.
-  q: ['? A bulb won''t light. The most likely reason is | *the circuit has a gap | the battery is too heavy | the wire is too long | it''s daytime :: Check for an open loop.', '? A switch works by | *opening or closing the loop | storing energy | making electricity | cooling wires :: It breaks or completes the circuit.', '> Order the path of current in a simple circuit | Leaves the battery | Through the wire | Through the bulb | Back to the battery :: A complete loop.']
-  r: ['? Current flows only in a | *closed circuit | open circuit | broken wire | battery alone :: Closed loop.']
-  id: complete-circuits
-- t: Conductors & Insulators
-  d: 2
-  tags: [conductors, insulators, materials]
-  int: [building, safety]
-  hook: Electric wires are copper inside but covered in plastic. Why use two different materials?
-  idea: '**Conductors** let current flow easily (most metals, graphite, salty water). **Insulators** block it (plastic, rubber, wood, glass). Wires use a conductor to carry current and an insulator to keep it safely inside.'
-  cpa: [Build a tester circuit with a gap; touch the ends to 10 objects., Record results in a two-column table., Metals conduct; plastic insulates.]
-  tip: Pencil 'lead' (graphite) conducts, which surprises kids. Try it.
-  q: ['~ Sort with a circuit tester | Conductor: steel spoon, aluminium foil, pencil graphite / Insulator: rubber band, plastic ruler, wooden stick :: Test results.', '? Electricians wear rubber gloves because rubber is | *an insulator | a conductor | magnetic | heavy :: It blocks current.', '? Why are you never supposed to touch electrical outlets with wet hands? | *Water with salts conducts electricity | Water is an insulator | It''s only a rule | Outlets get wet :: Impure water conducts.']
-  r: ['? Copper is used inside wires because it is a good | *conductor | insulator | magnet | battery :: Conductors carry current.']
-  id: conductors-insulators
-- t: Series & Parallel
+  m: 14
+  tags: [circuits, diagrams, symbols, energy_transfer, current]
+  int: [technology, engineering]
+  hook: Electricians never draw pictures of real batteries and bulbs. They use a secret code of symbols that every engineer in the world can read.
+  idea: 'You built circuits in Grade 2. Engineers plan them with **circuit diagrams**: straight lines for **wires**, a long and short line for a **cell** (battery), a circle with a cross for a **bulb**, a gap with a lever for a **switch**, and a box for a **resistor**. Think of electric **current** as a flow carrying **energy** from the battery to the devices, where it becomes **light**, **heat**, **sound** or **motion** (NGSS 4-PS3-2). **More cells** push harder, so bulbs glow **brighter**; adding **more bulbs in one loop** shares the energy, so each glows **dimmer**.'
+  k: [Engineers use a secret symbol code for circuits. Let's learn it!, 'do: Look at a chart of circuit symbols: cell, wire, bulb, switch and buzzer. Copy each one.', 'do: Draw a circuit diagram with one cell, one switch and one bulb. Then build it.', 'ask: Does your real circuit match your drawing? What happens when the switch opens?', 'do: Add a second cell in your diagram, then in your circuit. Then try two bulbs with one cell.', 'ask: Which made the bulb brighter? Which made it dimmer? Why?']
+  cpa: [Build circuits only from your own diagrams., 'Symbol chart and three diagrams: 1 cell + 1 bulb, 2 cells + 1 bulb, 1 cell + 2 bulbs.', 'Battery energy → current → device → light, heat, sound or motion.']
+  tip: Builds on Grade 2 digital circuits; the new skills are diagrams and energy reasoning. Use only small batteries.
+  pre: ['digital:closed-circuits', what-is-energy]
+  q: ['? In a circuit diagram, a long and a short line together mean… | A bulb | *A cell (battery) | A switch :: Cell symbol.', '? Adding a second battery in the loop makes a bulb… | *Brighter | Dimmer | Turn off :: More push, more energy.', '? Two bulbs in one loop with one battery glow… | Brighter | *Dimmer than one bulb alone | Not at all :: They share the energy. ;; How many bulbs share the battery''s push?', '? A circuit''s energy comes from… | The wires | *The battery | The bulb :: The source.', '@ Draw a circuit diagram for a torch with a switch and explain how energy flows. | Correct symbols | Complete loop with switch | Explains battery to light energy']
+  r: ['? A gap in a circuit diagram with a lever is a… | *Switch | Bulb :: It opens and closes.']
+- t: 'Generators: Making Electricity from Motion'
+  id: generators
   d: 4
-  tags: [series_circuit, parallel_circuit, circuit_design]
-  int: [building, holidays]
-  hook: In old holiday lights, one dead bulb made the whole string go dark. Newer ones don't. What changed?
-  idea: In a **series** circuit, there's only one path, so one break stops everything and bulbs share the energy (dimmer). In a **parallel** circuit, each bulb has its own path, so one can fail and the rest stay lit at full brightness.
-  cpa: ['Build two bulbs in series, then in parallel; compare brightness.', Draw both with circuit symbols., Series = one path; parallel = many paths.]
-  tip: Unscrew one bulb in each version. The difference is the lesson.
-  q: ['? Your house lights are wired in | *parallel | series | a single loop | no circuit :: Each light works independently.', '? Adding more bulbs in series makes each bulb | *dimmer | brighter | the same | explode :: They share the energy.', '@ Explain why parallel wiring is safer for a house. | One failure doesn''t stop others | Each path gets full voltage | Uses ''path''']
-  r: ['? In a series circuit, if one bulb breaks | *all go out | only it goes out | the others brighten | nothing happens :: One path only.']
-  id: series-parallel
+  m: 15
+  tags: [generators, energy_conversion, magnets, power_stations, electricity]
+  int: [technology, engineering, energy]
+  hook: 'Some torches have no batteries: you crank a handle and they light up. Where does that electricity come from?'
+  idea: 'A **generator** turns **motion** into **electricity**. Inside, a **magnet** spins near **coils of wire** (or a coil spins near a magnet), and the moving magnetic field pushes current through the wire. A **motor** does the **opposite**: electricity in, motion out. In fact, spinning a small motor''s shaft by hand can light an LED. **Power stations** use giant generators: something must spin them, like **wind** (wind turbines), **falling water** (hydroelectric dams), or **steam** from burning fuel or nuclear energy. Only **solar panels** make electricity without spinning.'
+  k: [Let's make electricity with our own muscles!, 'do: Connect an LED to a small hobby motor''s two wires. Spin the motor''s shaft fast between your fingers or with a string.', 'ask: What happened to the LED? Where did the energy come from?', A motor turns electricity into motion. Spin it backwards and it turns motion into electricity. That's a generator!, 'ask: Wind turbines and dams both spin generators. What spins each one?', 'do: Draw an energy chain for a wind turbine: wind → spinning blades → generator → electricity → your light.']
+  cpa: [Spin a hobby motor to light an LED; try a hand-crank torch., 'Energy chains for wind, water and steam power stations.', Motion + magnet + coil → electricity.]
+  tip: 'If the LED doesn''t light, swap its legs: it only works one way. Small motors make a tiny voltage, so spin fast. NGSS 4-PS3-2, 4-PS3-4.'
+  pre: [circuit-diagrams]
+  q: ['? A generator changes… | Electricity into motion | *Motion into electricity | Light into sound :: Spin to make power. ;; What did you do to light the LED?', '? What is inside a generator? | *Magnets and coils of wire | Batteries | Light bulbs :: Moving magnetism makes current.', '? What spins the generator in a hydroelectric dam? | Wind | *Falling water | Sunlight :: Water power.', '? Which makes electricity without anything spinning? | *A solar panel | A wind turbine | A coal power station :: Light straight to electricity.', '@ Explain how electricity from a wind farm reaches your home light. | Wind spins blades | Generator turns motion into electricity | Wires carry it to devices']
+  r: ['? A motor is the opposite of a… | *Generator | Battery :: Electricity ↔ motion.']
+- t: Electromagnets
+  id: electromagnets
+  d: 4
+  m: 15
+  tags: [electromagnets, magnetism, electricity, variables, fair_test]
+  int: [technology, engineering]
+  hook: Scrapyard cranes pick up whole cars with a giant magnet, then drop them with the flick of a switch. A normal magnet can't be switched off. How does that one work?
+  idea: 'Electricity and magnetism are linked. When current flows through a **coil of wire**, it makes a **magnetic field**. Wrap the coil around an **iron nail** and you have an **electromagnet**: a magnet you can **switch on and off**. It gets **stronger** with **more coils** or **more current** (more batteries). Electromagnets are in **doorbells**, **speakers**, **motors**, **MRI scanners** and **scrapyard cranes**. Testing what makes it stronger is a perfect **fair test**: change one variable (number of coils), keep the others the same, measure (paper clips picked up).'
+  k: [Let's build a magnet you can switch on and off!, 'do: With your grown-up, wrap insulated wire 20 times around a large iron nail. Touch the wire ends to a battery for a few seconds only.', 'ask: How many paper clips can the nail pick up? What happens when you disconnect the battery?', 'do: Now wrap 40 coils, keeping the same battery. Test again.', 'ask: What one thing did you change? What stayed the same? Did more coils make it stronger?', 'Electromagnets are in doorbells, speakers and giant scrapyard cranes!']
+  cpa: [Nail electromagnet with 20 vs 40 coils; count paper clips., 'Results table and bar graph: coils vs clips.', Current + coil + iron = switchable magnet.]
+  tip: 'Connect only for a few seconds: the wire and battery get warm. Use a fresh AA or a D cell, never a wall socket. Builds on Grade 3 magnets. NGSS 3-PS2-3, 4-PS3-2.'
+  pre: [circuit-diagrams, 'science:magnets-fields']
+  q: ['? What makes an electromagnet different from a normal magnet? | *It can be switched on and off | It''s always stronger | It''s made of plastic :: Current controls it.', '? How could you make an electromagnet stronger? | *Add more coils of wire | Use a plastic nail | Remove the battery :: More coils, stronger field. ;; What did you change in the test?', '? In a fair test of coils, what must stay the same? | *The battery, nail and wire | The number of coils :: Only one variable changes.', '? Which device uses an electromagnet? | A wooden spoon | *A doorbell | A pencil :: Switchable magnetism.', '@ Plan a fair test to see if more batteries make a stronger electromagnet. | Changes only the number of batteries | Keeps coils and nail the same | Measures clips picked up']
+  r: ['? Electricity flowing in a coil makes a… | *Magnetic field | Light bulb :: Electromagnetism.']
 - t: Build an Alarm
   d: 4
   x: 1
@@ -44,6 +53,7 @@ p:
   int: [inventing, spy]
   hook: Could you build a buzzer that goes off when someone opens your bedroom door?
   idea: Inventors combine **switches**, **sensors** and **outputs**. A pressure pad switch (two foil sheets separated by a sponge) closes a circuit when stepped on, making a buzzer sound. Electrical energy becomes **sound** energy.
+  k: ["Inventors put together a switch, a power source and an output to solve problems. Let's invent a door alarm!", "ask: What has to happen in the circuit for a buzzer to sound?", "do: Make a pressure switch: two pieces of foil with a sponge between them that has a hole cut in the middle. Wire it into a circuit with a battery and a buzzer, with your grown-up's help.", "do: Press the switch and listen.", "ask: Why does pressing it make the buzzer sound? Which kind of energy changed into which?", "ask: Where in your house would an alarm like this be useful? How would you improve it?"]
   tip: A cheap piezo buzzer and foil make this a one-afternoon build. Let him demo it to the family.
   q: ['? A buzzer alarm converts electrical energy into | *sound energy | light energy | stored energy | heat only :: Output = sound.', '? A foil pressure pad works as a | *switch | battery | bulb | conductor only :: Stepping closes the gap.', '@ Explain how your alarm turns a footstep into a sound. | Pressure closes the switch | Current flows through the circuit | Buzzer converts energy']
   r: ['? A sensor in a circuit | *detects a change and controls the circuit | stores energy | is always on | makes light :: Sensors trigger outputs.']

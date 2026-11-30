@@ -11,6 +11,7 @@ p:
   hook: When you sprint, your heart pounds and you breathe hard. Why do your heart and lungs speed up together?
   idea: 'Your body has **systems**: groups of organs working together. The **respiratory** system brings in oxygen, the **circulatory** system (heart, blood vessels) delivers it, the **digestive** system breaks down food for energy, and the **skeletal** and **muscular** systems move you. They depend on each other.'
   cpa: ['Count your pulse at rest, then after 1 minute of jumping jacks.', Draw a body outline and label the organs of 3 systems., Lungs → blood → muscles.]
+  k: ["Your body is a team of systems. When one works hard, the others help out!", "do: Find your pulse on your wrist. Count the beats for 15 seconds while sitting still.", "do: Do jumping jacks for 1 minute, then count again for 15 seconds. Notice your breathing too.", "ask: What changed? Why would your heart and lungs both speed up at the same time?", "Your muscles need oxygen. Lungs bring it in, and your heart pumps it through your blood to the muscles.", "ask: Where does the energy for your muscles come from in the first place? Which system helps with that?"]
   tip: The pulse experiment is great graphing practice. Repeat it on three different days.
   q: ['~ Match organs to systems | Respiratory: lungs, windpipe / Circulatory: heart, blood vessels / Digestive: stomach, intestines :: Organs group into systems.', '? During exercise your breathing speeds up to | *bring in more oxygen for your muscles | cool your lungs | slow your heart | digest faster :: Muscles need more oxygen.', '# Resting pulse is 18 beats in 15 seconds. How many beats per minute? = 72 :: 18 × 4.']
   r: ['? The heart belongs to the | *circulatory system | digestive system | skeletal system | nervous system :: It pumps blood.']
@@ -22,21 +23,40 @@ p:
   hook: You touch a hot pan and yank your hand back before you even think 'ouch!' How did your hand know?
   idea: '**Sense organs** (eyes, ears, skin, nose, tongue) gather information and send signals along **nerves** to the **brain**, which decides how to respond. Some responses are **reflexes** that skip thinking to keep you safe. Memory lets the brain use past experiences.'
   cpa: [Do the ruler-drop reaction test 5 times each hand., 'Draw the path: sense organ → nerve → brain → muscle.', Stimulus → signal → response.]
+  k: ["Your senses are messengers, nerves are the wires, and your brain is the boss.", "do: Have your grown-up hold a ruler above your open hand. Catch it as soon as it drops. Read where you caught it.", "do: Try 5 times with each hand and write the numbers.", "ask: Did you get faster with practice? Which hand was quicker?", "Some messages skip the thinking part. Those are reflexes, and they keep you safe from things like hot pans.", "ask: Which senses did you use to catch the ruler? Which part of you made the decision?"]
   tip: Graph reaction times across trials. Practice makes him faster, which shows the brain learning.
   q: ['> Order what happens when you catch a ball | Eyes see the ball | Nerves send a signal | Brain decides | Muscles move your hands :: Sense → brain → response.', '? Pulling your hand from a hot stove before thinking is a | *reflex | memory | choice | dream :: Reflexes are fast and automatic.', '? An owl''s huge eyes help it | *see in dim light to hunt | smell prey | hear better | fly faster :: Structure fits function.']
   r: ['? Nerves carry signals between the | *senses and the brain | stomach and lungs | bones | blood :: The nervous system.']
   id: senses-brain
-- t: Plant & Animal Structures
+- t: 'Inside Structures: Pipes, Pumps & Frames'
+  id: internal-structures
   d: 3
-  tags: [adaptations, structure_function, plants]
-  int: [animals, nature]
-  hook: A cactus has spines instead of leaves, and a duck has webbed feet. How does each body part help them survive?
-  idea: Every structure has a **function**. Plants have roots (water), stems (support and transport), leaves (make food from light) and flowers (reproduce). Animals have structures for eating, moving, protection and reproduction. Plants build their bodies mostly from **air and water**, not soil.
-  cpa: [Put a celery stalk in coloured water and watch it travel up., Make a structure → function table for 4 animals., Structure fits function.]
-  tip: The 'plants are made from air' fact amazes most adults. Discuss the famous willow tree experiment.
-  q: ['? A cactus''s spines help it | *protect itself and lose less water | make food | drink faster | grow taller :: Spines are leaves adapted for dry places.', '~ Match structure to function | Protection: turtle shell, porcupine quills / Movement: fish fins, bird wings / Getting food: eagle beak, anteater tongue :: Structures and functions.', '? Most of a tree''s mass comes from | *air (carbon dioxide) and water | soil | sunlight itself | fertilizer :: Photosynthesis builds sugar from air and water.']
-  r: ['? Coloured water rising in celery shows the stem | *transports water | makes food | stores seeds | is a root :: Stems transport.']
-  id: plant-animal-structures
+  m: 14
+  tags: [structure_function, internal_structures, plants, animals, transport]
+  int: [animals, nature, human_body]
+  hook: A giant redwood lifts water higher than a 30-storey building, with no pump at all. Your heart pumps about 7,000 litres of blood a day. How do living things move stuff around inside?
+  idea: 'Living things have **internal structures** with jobs. **Plants** have tiny tubes: **xylem** carries **water** up from the roots, and **phloem** carries **sugar** (food) made in the leaves to the rest of the plant. Water evaporating from leaves **pulls** more water up, like sucking a straw. **Animals** have a **heart** (a pump) and **blood vessels** (pipes) to carry oxygen and food. A **skeleton** is a frame for support and protection: inside (**endoskeleton**, like yours) or outside (**exoskeleton**, like a beetle''s). Shape matches job: thick-walled arteries handle strong pumps, hollow bird bones are light for flying.'
+  k: ['Living things have hidden pipes, pumps and frames inside. Let''s find them!', 'do: Stand a celery stalk in coloured water overnight. Cut it across in the morning.', 'ask: Where are the coloured dots? What do you think those tiny tubes do?', 'Those tubes are xylem. They carry water up, just like pipes!', 'do: Find your pulse on your wrist. Count the beats for 15 seconds, then multiply by 4.', 'ask: Your heart is a pump and your blood vessels are pipes. How are they like the plant''s tubes? How are they different?']
+  cpa: [Celery xylem test; take your pulse before and after jumping., 'Side-by-side diagram: plant tubes and animal heart and vessels.', 'Pipes carry, pumps push, frames support.']
+  tip: Builds on Grade 2 plant parts and Grade 3 adaptations by going inside. NGSS 4-LS1-1 covers internal and external structures.
+  pre: [systems-working-together, 'science:plant-parts']
+  q: ['? What carries water up a plant? | Phloem | *Xylem | Petals :: Water tubes. ;; Remember the celery dots.', '? What does phloem carry? | *Sugar (food) from the leaves | Air | Soil :: Food tubes.', '? Your heart is like a… | *Pump | Filter | Frame :: It pushes blood.', '? A beetle''s skeleton is on the outside. It''s called an… | Endoskeleton | *Exoskeleton :: Exo = outside.', '@ Compare how water moves in a plant with how blood moves in your body. | Plant uses xylem tubes and evaporation pull | Body uses a heart pump and vessels | One similarity and one difference']
+  r: ['# Your pulse is 20 beats in 15 seconds. How many beats per minute? = 80 :: 20 × 4.']
+- t: Where Does a Tree Get Its Mass?
+  id: tree-mass-from-air
+  d: 5
+  x: 1
+  m: 15
+  tags: [photosynthesis, matter, plants, evidence, misconceptions]
+  int: [nature, mystery]
+  hook: A tiny acorn grows into an oak tree that weighs as much as several cars. Most people guess the mass came from the soil. Scientists tested it. They were wrong!
+  idea: About 400 years ago, Jan van Helmont grew a willow tree in a weighed pot of soil for 5 years. The tree gained about **74 kg**, but the soil lost only about **60 grams**! So where did the mass come from? Plants take in **carbon dioxide** from the **air** through their leaves and **water** through their roots. Using **light energy**, they build **sugar**, and from it, wood, leaves and roots. This is **photosynthesis**. So most of a tree is made from **air and water**! Soil gives only small amounts of **minerals**. Plants also release **oxygen**, which we breathe.
+  k: [Here's a mystery that fooled people for centuries. Let's solve it!, 'ask: A huge oak tree grew from a tiny acorn. Where do you think all that wood came from?', 'A scientist grew a tree in a pot of soil for 5 years. The tree gained 74 kg, but the soil lost only 60 grams!', 'ask: If the soil barely changed, where else could the mass have come from? What touches the plant?', 'Plants take carbon dioxide from the air and water from the soil. With sunlight, they turn them into sugar and wood!', 'do: Draw a tree with arrows: air going into the leaves, water going up from the roots, sunlight shining in, oxygen coming out.']
+  cpa: ['Weigh a pot of soil, plant beans, and weigh again after a month: soil barely changes.', 'Arrow diagram: CO₂ + water + light → sugar + oxygen.', Most plant mass comes from air and water.]
+  tip: A famous misconception, even among adults. NGSS 5-LS1-1 (extension). Let him guess wrong first; the surprise is the lesson.
+  pre: [internal-structures, conservation-mass]
+  q: ['? Where does most of a tree''s mass come from? | The soil | *Carbon dioxide from the air and water | Sunlight itself :: Surprising but true. ;; Remember the willow experiment.', '? In van Helmont''s experiment, how much soil was lost as the tree grew 74 kg? | About 74 kg | *Only about 60 grams | None at all :: Almost nothing.', '? What does a plant release during photosynthesis? | Carbon dioxide | *Oxygen | Soil :: We breathe it.', '? What does sunlight provide? | Mass | *Energy to build sugar | Water :: Light is energy, not stuff.', '@ Explain why the soil in a plant pot doesn''t disappear as the plant grows. | Mass comes from air and water | Soil gives only small minerals | Mentions photosynthesis']
+  r: ['? Photosynthesis needs… | *Light, water and carbon dioxide | Only soil :: Ingredients for sugar.']
 - t: Healthy Body Choices
   d: 2
   x: 1
@@ -44,6 +64,7 @@ p:
   int: [cooking, sports]
   hook: Athletes plan what they eat and how they sleep. Can choices like these change how well your systems work?
   idea: Your systems need **nutrients** (carbohydrates for energy, proteins for growth, fats, vitamins, minerals), **water**, **sleep** and **exercise**. Scientists test claims about health with careful studies, not just opinions.
+  k: ["Your body systems need fuel, water, sleep and movement to do their best work.", "ask: What did you eat for breakfast? Which foods give quick energy, and which help you grow?", "do: Sort a day of meals into carbohydrates, proteins, fats, and fruits and vegetables.", "Scientists don't just trust opinions about health. They test ideas with careful studies.", "ask: An ad says 'This drink makes you run faster!' What would you need to see to believe it?", "do: Pick one healthy habit to try for a week, like drinking water with every meal. Make a chart to track it."]
   tip: Read a cereal nutrition label together. Compare two cereals' sugar per serving.
   q: ['? Proteins mainly help the body | *grow and repair | see in the dark | breathe | store water :: Building blocks.', '# One cereal has 12 g of sugar per serving. How much in 3 servings? = 36 g :: 12 × 3.', '@ An ad says a drink makes you run faster. How could you test it fairly? | Compare with and without the drink | Same runner and track | Many trials']
   r: ['? Which gives quick energy? | *Carbohydrates | Vitamins | Water | Fiber only :: Carbs are fuel.']

@@ -11,32 +11,39 @@ p:
   hook: A floating duck bobs up and down as waves pass, but it doesn't travel to shore. So what is actually moving?
   idea: A **wave** moves **energy**, not stuff. Its **amplitude** is how tall it is (more energy). Its **wavelength** is the distance from one peak to the next. **Frequency** is how many waves pass each second.
   cpa: ['Shake a jump rope tied to a chair: slow and big, then fast and small.', 'Draw a wave and label crest, trough, amplitude and wavelength.', Higher frequency → shorter wavelength.]
+  k: ["Waves look like they're carrying water, but they're actually carrying energy. Let's prove it!", "do: Tie a jump rope to a chair. Shake your end slowly with big movements, then fast with small ones.", "ask: When were the waves tallest? When were they closest together?", "Tall waves have big amplitude, which means more energy. The distance from peak to peak is the wavelength.", "do: Tie a ribbon in the middle of the rope and send waves again.", "ask: Did the ribbon travel to the chair, or just go up and down? What moved to the chair, then?"]
   tip: A slinky stretched across the floor shows both side-to-side and push-pull waves.
   q: ['? A wave mainly carries | *energy | water to shore | air | the duck :: The duck bobs in place.', '? A bigger amplitude means | *more energy | shorter wavelength | slower wave | less energy :: Taller wave = more energy.', '~ Sort into labels | Height of a wave: amplitude / Peak to peak distance: wavelength / Waves per second: frequency :: The three wave measures.']
   r: ['? The top of a wave is the | *crest | trough | amplitude | frequency :: Crest is the peak.']
   id: making-waves
-- t: Sound Is Vibration
-  d: 3
-  tags: [sound, vibration, pitch]
-  int: [music]
-  hook: Put your hand on your throat and hum. What do you feel, and what does it have to do with the sound?
-  idea: 'Sound is made by **vibrations** that push air particles, forming a wave. Faster vibrations make a **higher pitch**; bigger vibrations make a **louder** sound. Sound needs a medium: it can''t travel through empty space.'
-  cpa: [Stretch rubber bands of different thickness across a box and pluck them., Fill glasses with different water levels and tap; order them by pitch., Fast vibration → high pitch; big vibration → loud.]
-  tip: Make a string telephone with cups. Ask why it works better when the string is tight.
-  q: ['? A thinner, tighter guitar string makes a | *higher pitch | lower pitch | louder sound only | no sound :: It vibrates faster.', '? Astronauts on a spacewalk can''t hear each other directly because | *there''s no air to carry sound | helmets block light | space is cold | sound is too slow :: Sound needs a medium.', '? Hitting a drum harder makes a sound that is | *louder | higher | lower | quieter :: Bigger vibration, bigger amplitude.']
-  r: ['? All sound comes from | *vibrations | light | heat | magnets :: Vibrations make sound.']
-  id: sound-is-vibration
-- t: Light, Reflection & Seeing
-  d: 3
-  tags: [light, reflection, vision]
-  int: [space, art]
-  hook: You can't see anything in a pitch-black room, even with your eyes wide open. So what does seeing actually need?
-  idea: Light travels in **straight lines**. We see an object when light **reflects** off it **into our eyes**. Mirrors reflect at the same angle light comes in. Light can also be **absorbed** (dark things) or **bent** (refraction), like a straw that looks broken in water.
-  cpa: [Bounce a flashlight beam off a mirror to hit a target., 'Draw ray diagrams: light source → object → eye.', Angle in = angle out for a mirror.]
-  tip: The common misconception is that light comes out of our eyes. Keep asking where the light starts.
-  q: ['> Order how you see a book | Light leaves the lamp | Light hits the book | Light reflects into your eye | Your brain makes the image :: Light source → object → eye.', '? A straw looks bent in a glass of water because light | *bends as it moves from water to air | is absorbed | reflects off the glass only | stops :: That''s refraction.', '? Dark clothes feel hotter in sunlight because they | *absorb more light | reflect more light | make light | are heavier :: Absorbed light becomes heat.']
-  r: ['? We see objects because light | *reflects from them into our eyes | leaves our eyes | stays inside objects | is sound :: Light enters the eye.']
-  id: light-reflection-seeing
+- t: Pitch, Volume & Wave Size
+  id: pitch-volume-waves
+  d: 4
+  m: 14
+  tags: [sound, waves, amplitude, frequency, pitch, volume]
+  int: [music, technology]
+  hook: In Grade 3 you learned sound is vibration. Now look at a sound wave on a screen. Can you tell a loud sound from a soft one, and a high note from a low one, just by its shape?
+  idea: 'Sound travels as a **wave** of squeezed and spread-out air particles. On a screen, sound is drawn as a wavy line. **Amplitude** (how tall the waves are) shows **volume**: bigger amplitude = **louder**, carrying more energy. **Frequency** (how many waves pass each second, measured in **hertz**, Hz) shows **pitch**: more waves squeezed together = **higher** pitch. Humans hear about **20 to 20,000 Hz**. Dogs and bats hear much higher; elephants hear much lower (infrasound).'
+  k: [Let's see what sounds look like!, 'do: Open a free sound-wave or oscilloscope app on a phone or tablet. Hum a low note, then a high note.', 'ask: How did the wave change when your note got higher? Were the waves closer together or farther apart?', 'do: Now hum the same note softly, then loudly.', 'ask: What changed this time: the height of the waves or how close together they were?', 'Height is amplitude, which means volume. How close together is frequency, which means pitch!']
+  cpa: [Use a sound-wave app; pluck a ruler over a table edge at different lengths and strengths., 'Draw four waves: loud-high, loud-low, soft-high, soft-low.', Amplitude ↔ loudness; frequency ↔ pitch.]
+  tip: Builds on Grade 3 'Sound Is Vibration' and 'Echoes'. NGSS 4-PS4-1 asks for a wave model showing amplitude and wavelength.
+  pre: [making-waves, 'science:sound-is-vibration']
+  q: ['? Tall waves on a sound screen mean the sound is… | *Loud | High-pitched | Silent :: Amplitude = volume.', '? Waves squeezed close together mean the sound is… | Louder | *Higher-pitched | Slower :: Higher frequency. ;; Count how many waves fit.', '? What unit measures frequency? | Metres | *Hertz | Grams :: Hz = waves per second.', '? A dog whistle is too high for people to hear. Its frequency is… | *Above about 20,000 Hz | Below 20 Hz :: Beyond our range.', '@ Draw and explain the wave of a soft, high-pitched sound. | Small amplitude | Waves close together | Explains both']
+  r: ['? More amplitude means… | *More energy and louder sound | Higher pitch only :: Bigger waves, more energy.']
+- t: Bending Light & How Eyes See
+  id: refraction-eyes
+  d: 4
+  m: 15
+  tags: [light, refraction, lenses, eyes, models]
+  int: [science, technology, art]
+  hook: Put a pencil in a glass of water. It looks broken! It isn't, so what's playing a trick on your eyes?
+  idea: 'You know light travels in straight lines and **reflects** into your eyes. When light passes from one material into another (air into water or glass), it **bends**: that''s **refraction**. That''s why the pencil looks broken. A **lens** is curved glass that bends light on purpose: **magnifying glasses**, **glasses**, **cameras** and **telescopes** use lenses. Your **eye** has a lens too: light enters through the **pupil**, the **lens** bends it to make a picture on the **retina** at the back, and **nerves** carry the signal to your **brain**. Glasses fix eyes whose lens focuses the picture in the wrong spot.'
+  k: ['Light can bend, and that''s how your eyes work! Let''s see it.', 'do: Put a pencil in a clear glass of water. Look at it from the side.', 'ask: Why does the pencil look broken where it enters the water?', Light bends when it goes from water to air. That's refraction!, 'do: Look at words through a magnifying glass or a water drop on plastic wrap. What happens?', 'ask: Your eye has a lens too. Where does the picture land, and what carries it to your brain?']
+  cpa: [Broken pencil in water; a water-drop magnifier on plastic wrap; a coin that appears when water is added to a cup., 'Draw an eye diagram: pupil, lens, retina, nerve to brain, with light arrows.', Object → light reflects → lens bends it → retina → brain.]
+  tip: 'The ''appearing coin'' trick is memorable: put a coin in a mug, step back until it''s hidden, then pour in water. Builds on Grade 3 light. NGSS 4-PS4-2, 4-LS1-2.'
+  pre: ['science:how-light-travels-bounces']
+  q: ['? Why does a pencil in water look broken? | *Light bends when it moves from water into air | The water breaks it | Pencils are magic :: Refraction. ;; What happens to light at the water''s surface?', '? What does a lens do? | *Bends light to focus it | Stops all light | Makes light :: Curved glass bends light.', '> Order how you see a tree. | Light hits the tree | Light reflects into your eye | The lens focuses it on the retina | Nerves carry the signal to the brain :: Light to brain.', '? Glasses help some people by… | *Bending light so the image focuses on the retina | Making light brighter | Blocking light :: Correcting focus.', '@ Explain how the eye works like a camera. | Both have a lens | Light makes an image (retina or sensor) | Signal goes to the brain or a memory card']
+  r: ['? Refraction means… | *Light bending | Light bouncing :: Bending between materials.']
 - t: Codes & Signals
   d: 4
   x: 1
@@ -44,6 +51,7 @@ p:
   int: [coding, spy, space]
   hook: Ships used flashing lights to talk at night, and today your Wi-Fi sends movies through the air. How can a pattern of waves carry a message?
   idea: 'Information can be sent as **patterns**: Morse code (dots and dashes), drum signals, or **digital** signals of on/off (1s and 0s). Digital signals are reliable because a little noise can''t turn a 1 into a 0 easily.'
+  k: ["People have always found clever ways to send messages far away using patterns.", "do: Make up a 3-letter word. Send it to your grown-up using flashlight blinks in Morse code: short blink = dot, long blink = dash.", "ask: Was it easy or hard to read? What made mistakes happen?", "Computers use only two signals: on and off, written 1 and 0. That's called digital.", "ask: Why is it easier to tell 'on' from 'off' than to tell 7 shades of brightness apart?", "do: Invent your own on/off code for 4 words, like 'yes', 'no', 'help' and 'snack'."]
   tip: Send each other messages with a flashlight in Morse. Connects directly to the binary Pearl in Digital Making.
   q: ['? Morse code ''SOS'' is ... --- ... It uses | *patterns of short and long signals | colors | words | numbers only :: Dots and dashes.', '? A digital signal uses | *two states, like on and off | smooth changing waves only | colors | smells :: 1s and 0s.', '@ Invent a 3-flash code for ''yes'', ''no'' and ''help'', and explain why it won''t get mixed up. | Three distinct patterns | Explains clarity | Mentions noise or errors']
   r: ['? Wi-Fi sends information using | *radio waves carrying digital patterns | wires only | sound | magnets :: Patterns on waves.']
