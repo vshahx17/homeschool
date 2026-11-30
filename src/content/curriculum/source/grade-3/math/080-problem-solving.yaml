@@ -11,6 +11,7 @@ p:
   hook: Ava had $50. She bought 3 books at $8 each. How much is left? Two steps hide in one story.
   idea: 'Draw a **bar model**: one long bar for $50, three small bars for the books, and a mystery bar for what''s left. Step 1: `3 × 8 = 24`. Step 2: `50 − 24 = 26`.'
   cpa: [Act it out with play money., Draw the bar model and label every part., 50 − 3 × 8 = 26.]
+  k: ["Some problems have two steps. A bar model shows both!", "ask: You have $50 and buy 3 books for $8 each. What do you need to find first?", "do: Draw a bar for $50. Draw 3 small bars for the books, and a mystery bar for what's left.", "ask: Step 1: how much did the books cost? Step 2: how much is left?", "Estimate to check: about $25 for books, so about $25 left. Does your answer match?"]
   tip: Insist on the drawing even when he can do it in his head. Harder problems will need it.
   q: ['# 4 packs of 6 juice boxes. 9 were drunk. How many left? = 15 :: 24 − 9.', '# Leo has 3 times as many marbles as Mia. Together they have 48. How many does Mia have? = 12 :: 4 equal units = 48, 1 unit = 12.', '? Which bar model fits ''Sam has 5 more than Kai, together 25''? | *Two bars, Sam''s longer by 5 | One bar of 25 | Two equal bars | Five bars :: Comparison model: remove the 5 and share 20.']
   r: ['# Tickets cost $7. A family buys 4 and pays with $50. Change? = 22 :: 50 − 28.']
@@ -22,6 +23,7 @@ p:
   hook: A robot takes in 3 and spits out 10. It takes in 5 and spits out 16. What is the robot doing?
   idea: 'A **function machine** follows a rule. Make a table of inputs and outputs and test guesses. Here: × 3 + 1. Patterns that grow by the same amount each time are **linear**.'
   cpa: [Play 'guess my rule' with a cardboard box machine., Make an In/Out table and look at the differences., 'Rule: out = 3 × in + 1.']
+  k: ["A function machine has a secret rule. Can you crack it?", "do: Your grown-up is the machine. Give it a number, and it gives one back using a secret rule.", "ask: Write the ins and outs in a table. What pattern do you see?", "do: Test your guess with a new number before you say the rule.", "ask: Now you be the machine. Can your grown-up crack your rule?"]
   tip: Take turns being the machine. Making up rules is as valuable as guessing them.
   q: ['# In 2 → out 7, in 4 → out 13, in 6 → out 19. In 10 → out ? = 31 :: Rule: × 3 + 1.', '# 5, 9, 13, 17, ... What is the 10th number? = 41 :: Start at 5 and add 4 nine times.', '? A pattern: 2, 6, 18, 54. The rule is | + 4 | *× 3 | + 12 | × 2 + 2 :: Each term is 3 times the last.']
   r: ['# In 1 → 5, in 2 → 7, in 3 → 9. In 8 → ? = 19 :: × 2 + 3.']
@@ -33,6 +35,7 @@ p:
   hook: I'm thinking of a number. I doubled it, added 6, and got 20. What was my number? Rewind the tape!
   idea: 'When you know the end, **undo** each step in reverse order: 20 − 6 = 14, then 14 ÷ 2 = **7**. Every operation has an inverse.'
   cpa: ['Act out steps with counters forward, then rewind.', 'Draw arrows with operations, then reverse each arrow.', x × 2 + 6 = 20 → x = (20 − 6) ÷ 2 = 7.]
+  k: ["When you know the ending, you can rewind to the start!", "\"I think of a number, double it, then add 6. I get 20.\" What was my number?", "ask: What's the last thing that happened? How do you undo adding 6?", "do: Go backwards: 20 − 6 = 14. Now undo doubling.", "ask: What's the opposite of doubling? So what was the start number?", "Every operation has an undo button, called its inverse!"]
   tip: Arrows that reverse are the whole trick. Have him draw them.
   q: ['# I multiply by 4, subtract 3, and get 25. My number? = 7 :: 25 + 3 = 28, 28 ÷ 4 = 7.', '# After spending $12 and then half of what was left, Zoe has $9. How much did she start with? = 30 :: 9 × 2 = 18, 18 + 12 = 30.', '@ Why do you undo the last step first? | Steps happened in order | Reverse order to rewind | Like taking off socks after shoes']
   r: ['# I add 5, then triple, and get 30. Number? = 5 :: 30 ÷ 3 = 10, 10 − 5 = 5.']
@@ -44,6 +47,7 @@ p:
   int: [puzzles, mystery]
   hook: Three friends, three pets, three clues. Who owns the parrot? A grid will crack the case.
   idea: A **logic grid** marks ✗ for impossible and ✓ for certain. Each ✓ wipes out the rest of its row and column. Keep going until every person has exactly one match.
+  k: ["Logic grids help you solve tricky who-has-what puzzles!", "do: Draw a 3 × 3 grid with three names down the side and three pets across the top.", "Clue: \"Ava doesn't have the cat.\" Put an X where Ava meets cat.", "ask: When you put a tick in a box, what can you do with the rest of that row and column?", "do: Keep using the clues until each person has exactly one pet."]
   tip: Print a small 3×3 grid. Talk through each ✗ out loud.
   q: ['? Ana, Ben, Cy own a cat, a dog, a fish. Ana is allergic to fur. Ben''s pet barks. Who has the cat? | Ana | Ben | *Cy | Can''t tell :: Ana has the fish, Ben the dog, so Cy the cat.', '? Red, blue, green houses. Pat isn''t in red. Jo is in green. Where is Pat? | Red | *Blue | Green | Can''t tell :: Jo has green, Pat isn''t red.', '@ How does one ✓ help you fill in other boxes? | Rest of row is ✗ | Rest of column is ✗ | One match each']
   r: ['? A is taller than B, B taller than C. Who is shortest? | A | B | *C | Can''t tell :: A > B > C.']

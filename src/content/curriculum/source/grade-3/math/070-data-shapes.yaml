@@ -4,17 +4,34 @@ qtr: 4
 idea: Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.
 std: ['CCSS: 3.MD.B.3 Scaled picture and bar graphs', 'CCSS: 3.G.A.1 Quadrilateral categories', 'Cambridge Primary: Stage 4 Statistics', 'Singapore Dimensions: 3B Graphs and geometry', 'IB PYP: Mathematics — data handling']
 p:
-- t: Scaled Bar Graphs
+- t: Scaled Picture Graphs
+  id: scaled-picture-graphs
   d: 3
-  tags: [data, graphs, scale]
-  int: [animals, sports]
-  hook: A graph shows 3 dog icons for 'beagles', but each icon means 5 dogs. How many beagles really came to the park?
-  idea: On a **scaled graph**, each mark stands for more than one. Read the **key** first. With 1 icon = 5, three icons = 15. Half an icon = 2 or 3? Look for half-icons meaning half the scale.
-  cpa: [Survey the family's favourite fruits and make a pictograph with stickers., Redraw it as a bar graph with a scale of 2., 'Compare: ''how many more'' = subtract bar heights.']
-  tip: Collect real data (cars by colour on a walk). Your own data is always more interesting.
-  q: ['# Each ★ = 4 votes. Pizza got ★★★★★. How many votes? = 20 :: 5 × 4.', '# A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer? = 15 :: 35 − 20.', '? A graph has a scale of 10 and a bar halfway between 30 and 40. What''s its value? | 30 | *35 | 40 | 3.5 :: Halfway between 30 and 40.']
-  r: ['# Each 🍎 = 2. Row has 7 apples. How many? = 14 :: 7 × 2.']
+  m: 12
+  tags: [data, picture_graphs, scale, multiplication]
+  int: [animals, nature]
+  hook: You counted 40 sparrows. Drawing 40 little birds would take forever. What if one picture stood for 5 birds?
+  idea: 'In a **scaled picture graph**, each picture stands for **more than one**. The **key** tells you how many: if 🐦 = 5 birds, then 4 pictures = 4 × 5 = **20** birds. A **half picture** means half the amount: half of 5 is 2 and a half, so scales of **2 or 10** make halves easier. Choose a scale that fits your data: big numbers need a bigger scale. Always read the key first!'
+  cpa: [Count objects into groups of 5 and replace each group with one sticker., Draw a picture graph with a key where each symbol = 2., Total = number of symbols × key value.]
+  k: ["Drawing 40 birds would take forever. Let's use a key!", "do: Count 20 objects. Make groups of 5. Put one sticker for each group.", "ask: How many stickers did you use? What does each sticker stand for?", "In a scaled picture graph, one picture stands for more than one. Read the key first!", "ask: If each picture is 4, what does half a picture mean?"]
+  tip: Compare with Grade 2 picture graphs where 1 picture = 1. Ask 'Why did we change the key?' CCSS 3.MD.B.3.
+  pre: ['math:picture-graphs']
+  q: ['# In a graph, ⭐ = 10 votes. Pizza has 6 stars. How many votes? = 60 :: 6 × 10.', '# ⭐ = 4 apples. Half a star means how many apples? = 2 :: Half of 4.', '# 🐦 = 5. Sparrows: 7 birds pictured. Robins: 3 birds pictured. How many more sparrows than robins? = 20 :: (7 − 3) × 5 = 20.', '? You counted 80 cars. Which key is the best choice? | Each picture = 1 car | *Each picture = 10 cars | Each picture = 3 cars :: 8 pictures is easy to draw and read. ;; How many pictures would each key need?', '@ Explain why you must read the key before reading a picture graph. | Each picture may stand for more than one | Multiply by the key | Gives an example']
+  r: ['# ● = 2. Five dots show how many? = 10 :: 5 × 2.']
+- t: Scaled Bar Graphs
   id: scaled-bar-graphs
+  d: 3
+  m: 13
+  tags: [data, bar_graphs, scale, comparison]
+  int: [animals, sports]
+  hook: Your class counted 35 dogs at the park and 20 cats. A bar graph with squares of 1 would need 35 squares. How can a graph go up by 5s instead?
+  idea: 'A **scaled bar graph** has a number line up the side (the **scale**) that counts by 2s, 5s, 10s or more. Read a bar by looking straight across from its top to the scale. If the top lands **between** two lines, find the halfway value: halfway between 30 and 40 is **35**. To compare, **subtract** bar values: "how many more" or "how many fewer". Choose a scale so the tallest bar fits and the lines are easy to read. Always give a graph a **title** and **labels**.'
+  cpa: ['Survey family favourites; redraw your picture graph as a bar graph with a scale of 2, then 5.', 'Draw bars on grid paper; label the scale, title and categories.', How many more = taller bar − shorter bar.]
+  k: ["Bar graphs can count by 2s, 5s or 10s up the side!", "do: Survey your family's favourite fruit. Make a bar graph that counts by 2s.", "ask: A bar ends halfway between 30 and 40. What number is that?", "ask: How many more people chose the top fruit than the bottom one? Did you add or subtract?", "do: Give your graph a title and labels so anyone can read it."]
+  tip: Collect real data (car colours on a walk). Ask him to choose the scale and defend it.
+  pre: [scaled-picture-graphs, 'math:bar-graphs']
+  q: ['# A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer? = 15 :: 35 − 20.', '? A graph has a scale of 10 and a bar halfway between 30 and 40. What''s its value? | 30 | *35 | 40 :: Halfway between 30 and 40. ;; What number is in the middle of 30 and 40?', '? Your biggest count is 48. Which scale fits best? | Count by 1s | *Count by 5s or 10s | Count by 100s :: The bar fits without being tiny.', '# Bars show 15 apples, 25 bananas and 10 pears. How many fruits altogether? = 50 :: 15 + 25 + 10.', '@ Make a bar graph of four favourites in your family and say two things it shows. | Has title, labels and a scale | Bars match the data | States a comparison']
+  r: ['# Scale counts by 2s. A bar ends one line above 8. What is it? = 10 :: 8 + 2.']
 - t: Quadrilateral Family Tree
   d: 3
   tags: [geometry, quadrilaterals, classification]
@@ -22,6 +39,7 @@ p:
   hook: Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.
   idea: A **quadrilateral** has 4 sides. A **parallelogram** has 2 pairs of parallel sides. A **rectangle** is a parallelogram with 4 right angles. A **rhombus** has 4 equal sides. A **square** is both a rectangle and a rhombus!
   cpa: [Build shapes with straws and pipe-cleaner joints; squish a square into a rhombus., Draw a family tree (Venn diagram) of quadrilaterals., Square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral.]
+  k: ["Four-sided shapes are a big family with cousins and twins!", "do: Make a square from 4 straws and pipe cleaner corners. Gently squish it.", "ask: Is it still a four-sided shape? Are all sides still equal? What shape is it now?", "You made a rhombus! A square is a special rhombus AND a special rectangle.", "do: Draw a family tree: quadrilateral at the top, then parallelogram, then rectangle and rhombus, then square.", "ask: Is every square a rectangle? Is every rectangle a square?"]
   tip: The straw model is magic. Pushing a square into a rhombus shows what stays (sides) and what changes (angles).
   q: ['? Is every square a rectangle? | *Yes, it has 4 right angles | No, its sides are equal | Only big squares | No, squares aren''t parallelograms :: Squares meet every rectangle rule.', '? Which shape is ALWAYS a rhombus? | Rectangle | *Square | Trapezoid | Parallelogram :: Squares always have 4 equal sides.', '~ Sort by right angles | 4 right angles: square, rectangle / Not always: rhombus, parallelogram, trapezoid :: Only squares and rectangles must have 4 right angles.']
   r: ['? A rectangle with 4 equal sides is a | rhombus only | *square | trapezoid | kite :: Equal sides + right angles = square.']
@@ -33,6 +51,7 @@ p:
   int: [nature]
   hook: Measure 10 leaves from the backyard to the nearest half inch. What size is most common?
   idea: A **line plot** puts an X above a number line for each measurement. It shows the **most common** value, the **range** (biggest − smallest), and clusters.
+  k: ["Let's measure things and show them on a line plot!", "do: Measure 10 pencils or crayons to the nearest centimetre. Write each length.", "do: Draw a number line. Put an X above the number for each measurement.", "ask: Which length has the most Xs? What's the longest minus the shortest?", "That difference is called the range!"]
   tip: Real measuring of real objects. The data will be messy, and that's the point.
   q: ['# Lengths 3, 4, 4, 5, 4, 6 in. Which length is most common? = 4 :: 4 appears 3 times.', '# Same data. What is the range? = 3 :: 6 − 3.', '@ What does a cluster of Xs on a line plot tell you? | Many values are close | Typical size | Fewer outliers']
   r: ['# Data 2, 2, 3, 7. Range? = 5 :: 7 − 2.']

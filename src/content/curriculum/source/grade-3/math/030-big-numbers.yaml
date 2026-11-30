@@ -11,6 +11,7 @@ p:
   hook: Mount Tamalpais is 2,574 feet tall. What does each digit tell you about how tall it is?
   idea: 'Ten hundreds make a **thousand**. In 2,574: 2 thousands, 5 hundreds, 7 tens, 4 ones. Expanded form: `2,000 + 500 + 70 + 4`. The comma separates thousands so big numbers are easy to read.'
   cpa: [Stack 10 hundred-flats into a thousand-cube (or draw it)., 'Draw place-value columns for 2,574.', '2,574 = 2,000 + 500 + 70 + 4.']
+  k: ["Ten hundreds make a thousand. Let's build one!", "do: Draw or stack 10 hundred-squares. How many little squares altogether?", "ask: In 2,574, what does the 2 stand for? What does the 5 stand for?", "do: Write 2,574 in expanded form: 2,000 + 500 + 70 + 4.", "ask: Why do we put a comma in big numbers?"]
   tip: Read numbers from the real world (house prices, distances, heights) and ask him to say each place.
   q: ['? What is the value of 6 in 3,642? | 6 | 60 | *600 | 6,000 :: It''s in the hundreds place.', '# Write 4,000 + 300 + 9 as a number. = 4309 :: No tens, so a 0 holds the tens place.', '? Which is greatest? | 3,999 | 3,909 | *4,001 | 3,990 :: Compare thousands first: 4 > 3.']
   r: ['# How many hundreds are in 2,500? = 25 :: 2 thousands = 20 hundreds, plus 5 hundreds.']
@@ -21,6 +22,7 @@ p:
   hook: Is 347 closer to 300 or 400? Picture it on a number line and the answer jumps out.
   idea: '**Rounding** finds the nearest landmark number. Put the number on a line between two landmarks and see which is closer. Halfway (350) rounds up by convention.'
   cpa: [Tape a 300–400 number line on the floor and stand at 347., 'Draw the line, mark 350 as halfway, place 347.', '347 → 300 (nearest hundred), 350 (nearest ten).']
+  k: ["Rounding finds the nearest landmark number!", "do: Draw a number line from 300 to 400. Mark 347 on it.", "ask: Is 347 closer to 300 or to 400? How do you know?", "ask: Where is the halfway point? What do we do with a number exactly halfway?", "Halfway numbers round up. So 350 rounds to 400!", "do: Round 347 to the nearest ten. Which two tens is it between?"]
   tip: Rounding is a picture, not a rule. Ask 'which landmark are you closer to?'
   q: ['# Round 682 to the nearest hundred. = 700 :: 682 is past 650, so closer to 700.', '# Round 4,449 to the nearest hundred. = 4400 :: 4,449 is below 4,450.', '? Which number rounds to 500 (nearest hundred)? | 449 | *463 | 551 | 405 :: 463 is between 450 and 550.']
   r: ['# Round 2,375 to the nearest ten. = 2380 :: 5 in the ones rounds up.']
@@ -31,6 +33,7 @@ p:
   int: [food, markets]
   hook: The grocery bill says $412, but you bought things costing $98, $203 and $47. Without a calculator, does $412 look right?
   idea: 'Estimate first: `100 + 200 + 50 = 350`. If the real answer is far from the estimate, something went wrong. **Estimation** is a mistake detector.'
+  k: ["Estimating first is your mistake detector!", "ask: 98 + 203 + 47. Before you add exactly, about how much is it?", "Round to friendly numbers: 100 + 200 + 50 is about 350.", "do: Now add exactly. Is your answer close to your estimate?", "ask: If you got 3,480, how would your estimate tell you something went wrong?"]
   tip: Make 'estimate first' a habit for every word problem. It's a lifelong skill.
   q: ['? 298 + 512 is about | 700 | *800 | 900 | 1,000 :: 300 + 500 = 800.', '? Someone says 703 − 298 = 505. Is it reasonable? | Yes | *No, it should be about 400 | No, it should be about 1,000 | Can''t tell :: 700 − 300 = 400, so 505 is suspicious (real: 405).', '@ Why estimate before calculating? | Catches mistakes | Quick check | Knows roughly what to expect']
   r: ['? 51 + 49 + 98 is about | *200 | 150 | 250 | 300 :: 50 + 50 + 100.']

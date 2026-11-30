@@ -11,6 +11,7 @@ p:
   hook: 'Two ways to split 12 cookies: share them fairly among 3 friends, or put them in bags of 3. Both are 12 ÷ 3, but the question is different!'
   idea: '**Division** asks either ''how many in each group?'' (sharing) or ''how many groups?'' (grouping). `12 ÷ 3 = 4` answers both, but the 4 means something different each time.'
   cpa: ['Deal 12 cards to 3 people, then repack 12 cards into piles of 3.', 'Draw a bar of 12 split into 3 parts, and a bar of 12 chopped into 3s.', 12 ÷ 3 = 4 because 3 × 4 = 12.]
+  k: ["Division can ask two different questions. Let's find both!", "do: Deal 12 cards to 3 people, one at a time. How many does each person get?", "do: Now put 12 cards into piles of 3. How many piles?", "ask: Both answers are 4. But what does the 4 mean each time?", "Sharing asks how many in each group. Grouping asks how many groups.", "ask: \"24 kids get into teams of 6.\" Is that sharing or grouping?"]
   tip: After each answer ask 'Four what?' (four cookies each, or four bags). Units keep the meaning clear.
   q: ['? 20 stickers go in rows of 5. What does 20 ÷ 5 tell you? | Stickers in each row | *How many rows | Stickers left over | The total :: Grouping: we know the group size (5) and find how many groups.', '# 24 pencils shared equally by 6 kids. How many each? = 4 :: 6 × 4 = 24.', '# 18 ÷ 3 = ? = 6 :: 3 × 6 = 18.']
   r: ['# 30 apples in bags of 10. How many bags? = 3 :: 10 × 3 = 30.']
@@ -21,10 +22,25 @@ p:
   hook: '7, 8 and 56 are a family. They always travel together: two multiplication facts and two division facts.'
   idea: 'A **fact family** links ×and ÷: `7 × 8 = 56`, `8 × 7 = 56`, `56 ÷ 7 = 8`, `56 ÷ 8 = 7`. To divide, ask ''what times 7 makes 56?'' — division is a multiplication with a missing piece.'
   cpa: [Make a 7 × 8 array and cover one side to hide a factor., Draw a fact triangle with 56 on top and 7 and 8 at the corners., '56 ÷ 8 = ? → 8 × ? = 56 → 7.']
+  k: ["Multiplication and division are a family. Know one, and you know four!", "do: Build a 7 by 8 array. Write four facts about it: two × and two ÷.", "ask: To find 56 ÷ 7, what question can you ask using multiplication?", "\"What times 7 makes 56?\" Division is a multiplication with a missing piece!", "do: Cover one side of the array with paper. Can your grown-up find the hidden number?"]
   tip: Fact triangles (cover one corner) beat drills. Two minutes a day, mixed families.
   q: ['? Which is NOT in the family of 6, 9, 54? | 54 ÷ 6 = 9 | 9 × 6 = 54 | *6 + 9 = 15 | 54 ÷ 9 = 6 :: Fact families are multiplication and division only.', '# 9 × ? = 63 = 7 :: 9 × 7 = 63.', '# 48 ÷ 8 = ? = 6 :: 8 × 6 = 48.']
   r: ['# ? × 4 = 36 = 9 :: 4 × 9 = 36.']
   id: fact-families-missing-factor
+- t: Dividing with 0 and 1
+  id: dividing-zero-one
+  d: 3
+  m: 12
+  tags: [division, zero, identity, reasoning]
+  int: [puzzles]
+  hook: Share 6 cookies among 6 friends. Easy. Share 0 cookies among 6 friends. Easy too. Now share 6 cookies among 0 friends. Wait, what?
+  idea: '**Any number ÷ 1 = itself**: 8 shared into 1 group leaves 8 in it. **Any number (except 0) ÷ itself = 1**: 8 ÷ 8 = 1. **0 ÷ any number = 0**: no cookies shared means everyone gets none. But **dividing by 0 doesn''t work**: `6 ÷ 0` asks "what times 0 makes 6?", and nothing does, because anything × 0 = 0. Mathematicians say division by zero is **undefined**.'
+  cpa: ['Share counters into 1 group, into equal-sized groups, and into 0 groups.', 'Write each as a multiplication check: 8 ÷ 1 = 8 because 1 × 8 = 8.', 'n ÷ 1 = n, n ÷ n = 1, 0 ÷ n = 0, n ÷ 0 is undefined.']
+  k: ["Let's test what happens when we divide with 0 and 1!", "do: Share 6 counters into 1 group. How many are in it? Now share 6 counters among 6 people.", "ask: What is 6 ÷ 1? What is 6 ÷ 6?", "do: Now share 0 counters among 6 people. How many does each get?", "ask: Try 6 ÷ 0. What number times 0 makes 6? Can you find one?", "No number works! That's why dividing by zero is impossible, and mathematicians call it undefined."]
+  tip: The 'what times 0 makes 6?' question is the proof. Let him try to find a number; failing to find one is the point.
+  pre: [fact-families-missing-factor, zero-one-squares]
+  q: ['# 47 ÷ 1 = ? = 47 :: 1 group holds all 47.', '# 9 ÷ 9 = ? = 1 :: 9 shared among 9 is 1 each.', '# 0 ÷ 5 = ? = 0 :: Nothing to share.', '? What is 6 ÷ 0? | 0 | 6 | *It can''t be done (undefined) :: No number times 0 makes 6. ;; Check with multiplication: ? × 0 = 6.', '@ Explain why 0 ÷ 4 = 0 but 4 ÷ 0 doesn''t work. | 0 shared among 4 gives 0 each | Uses multiplication to check | Says no number times 0 makes 4']
+  r: ['# 12 ÷ 12 = ? = 1 :: Any number divided by itself is 1.']
 - t: Remainders That Matter
   d: 3
   tags: [division, remainders, word_problems]
@@ -32,11 +48,26 @@ p:
   hook: 23 kids go on a trip and each car holds 4. Five cars carry 20 kids... but 3 kids are still on the sidewalk!
   idea: 'When groups don''t come out even, there''s a **remainder**. `23 ÷ 4 = 5 R3`. The story decides what to do with it: round up (another car), drop it (leftover cookies), or share it.'
   cpa: [Group 23 counters into 4s and see what's left., Draw 5 full cars and one car with 3 kids., '23 = 4 × 5 + 3, so 23 ÷ 4 = 5 R3.']
+  k: ["Sometimes things don't share out evenly. Then the story decides what to do!", "do: Put 23 counters into groups of 4. How many groups? How many are left over?", "23 ÷ 4 is 5 with 3 left over. We write 5 R3.", "ask: 23 kids need cars that hold 4. How many cars? Do the 3 leftover kids stay home?", "ask: 23 cookies shared by 4 friends. What could you do with the 3 extra cookies?", "The same remainder can mean round up, leave it, or share it. Always check the story!"]
   tip: Always finish with 'So what's the answer to the story?' The remainder question is the real thinking.
   q: ['# 23 kids, cars hold 4. How many cars are needed? = 6 :: 5 cars carry 20; the other 3 still need a car.', '# 17 cookies shared by 5 kids, whole cookies only. How many each? = 3 :: 5 × 3 = 15, 2 left over.', '? 29 ÷ 6 = ? | 4 R3 | *4 R5 | 5 R1 | 3 R11 :: 6 × 4 = 24, 29 − 24 = 5.']
   r: ['# 14 socks, how many complete pairs? = 7 :: 14 ÷ 2 = 7, no remainder.']
   ext: A number divided by 3 leaves 2, and divided by 4 leaves 3. What's the smallest it could be?
   id: remainders-that-matter
+- t: Word Problems with Equal Groups (Bar Models)
+  id: equal-groups-word-problems
+  d: 3
+  m: 15
+  tags: [word_problems, multiplication, division, bar_models, unknowns]
+  int: [food, sports]
+  hook: 'Three different questions about 4 bags of 6 oranges: How many oranges? How many bags? How many in each bag? Same picture, three different unknowns!'
+  idea: 'Every equal-groups problem has three numbers: **number of groups**, **size of each group**, and **total**. One is missing. Draw a **bar model**: a long bar for the total, cut into equal parts. If the **total** is missing, **multiply**. If the **number of groups** or **size of each group** is missing, **divide**. Comparison problems work too: "Max has **3 times as many** stickers as Lily" means Max''s bar is 3 of Lily''s bars.'
+  cpa: ['Act out problems with bags and counters, covering the unknown with a sticky note.', 'Draw bar models: total on top, equal parts below, ? on the unknown.', groups × size = total; total ÷ groups = size; total ÷ size = groups.]
+  k: ["Every equal-groups problem has three numbers. One is hiding!", "The three numbers are: how many groups, how many in each group, and the total.", "do: Draw a long bar cut into 4 equal parts. Write 6 in each part. What is the total?", "ask: Now the total is 24 and there are 6 in each bag. Which number is hiding? Multiply or divide?", "do: Cover one number in each problem with a sticky note. Find it using your bar model."]
+  tip: Insist on the bar model even when he 'just knows'. It pays off hugely in Grade 4 two-step and fraction problems. CCSS 3.OA.A.3.
+  pre: [sharing-grouping, fact-families-missing-factor]
+  q: ['# 4 bags hold 6 oranges each. How many oranges? = 24 :: Total missing: 4 × 6.', '# 24 oranges are packed 6 in a bag. How many bags? = 4 :: Number of groups missing: 24 ÷ 6.', '# 24 oranges are shared equally in 4 bags. How many in each? = 6 :: Group size missing: 24 ÷ 4.', '# Lily has 7 stickers. Max has 3 times as many. How many does Max have? = 21 :: 3 bars of 7.', '? Ana has 36 beads and makes bracelets with 9 beads each. Which number sentence fits? | 36 × 9 = ? | *36 ÷ 9 = ? | 36 + 9 = ? :: Number of bracelets is missing. ;; Which number is the total?', '@ Write your own word problem for 5 × 8 = 40 and draw its bar model. | Story has equal groups | Bar shows 5 equal parts of 8 | Total 40 is labelled']
+  r: ['# 42 children sit in 6 equal rows. How many in each row? = 7 :: 42 ÷ 6 = 7.']
 - t: Division Riddles
   d: 4
   x: 1
@@ -44,6 +75,7 @@ p:
   int: [puzzles]
   hook: I'm a number less than 50. Divide me by 5 and you get a remainder of 4. Divide me by 7 and there's no remainder. Who am I?
   idea: Riddles combine conditions. List the candidates for one clue, then test them against the next. **Organised lists** beat guessing.
+  k: ["Riddles have clues. Use one clue at a time and make a list!", "do: Riddle: \"I am a number between 20 and 40. I divide by 7 with nothing left.\" List every number that fits.", "ask: Now add a clue: \"I am odd.\" Which numbers on your list survive?", "Organised lists beat guessing every time.", "do: Write your own riddle with two clues and test it on your grown-up."]
   tip: Let him write the candidate list. Crossing out numbers is half the fun.
   q: ['# Under 50, divisible by 7, and leaves remainder 4 when divided by 5. What is it? = 14 :: Multiples of 7: 7, 14, 21... 14 ÷ 5 = 2 R4.', '# The smallest number that leaves remainder 1 when divided by 2, 3 and 4. (Not 1.) = 13 :: 12 is divisible by all three, so 13 leaves 1.', '@ How did you make sure you didn''t miss a number? | Listed in order | Checked each clue | Crossed out failures']
   r: ['# Two-digit, divisible by 9, digits add to 9, and less than 20. = 18 :: 18 = 9 × 2, 1 + 8 = 9.']

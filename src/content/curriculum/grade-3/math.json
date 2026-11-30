@@ -7,7 +7,7 @@
     {
       "slug": "math-12-multiplication-structure",
       "title": "Multiplication as Structure",
-      "summary": "Equal Groups & Arrays. The Distributive Breakup. Patterns in the Times Table. Multiplying by 10s and 100s.",
+      "summary": "Equal Groups & Arrays. The Distributive Breakup. Grouping Factors (The Associative Trick). Patterns in the Times Table. Multiplying by 10s and 100s.",
       "big_idea": "Multiplication counts equal groups. Arrays show why the order doesn't matter and why big facts break into easy ones.",
       "quarter": 1,
       "standards": [
@@ -114,7 +114,33 @@
             ]
           },
           "depth": "full",
-          "extension": "Find every array that holds exactly 24 dots. How many different rectangles are there?"
+          "extension": "Find every array that holds exactly 24 dots. How many different rectangles are there?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Counting one by one is slow. Let's find a faster way!"
+            },
+            {
+              "kind": "do",
+              "text": "Make 4 rows with 6 coins in each row."
+            },
+            {
+              "kind": "ask",
+              "text": "How many rows? How many in each row? Say both numbers before you count."
+            },
+            {
+              "kind": "say",
+              "text": "4 rows of 6 is written 4 × 6. Multiplication counts equal groups!"
+            },
+            {
+              "kind": "do",
+              "text": "Turn your array sideways. Now it's 6 rows of 4."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the total change? So what do you know about 4 × 6 and 6 × 4?"
+            }
+          ]
         },
         {
           "slug": "math-12-2-distributive-breakup",
@@ -184,10 +210,152 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Hard facts can be built from two easy ones!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 7 by 8 array on grid paper. Draw a line after the 5th column."
+            },
+            {
+              "kind": "ask",
+              "text": "What are the two smaller arrays? Can you find each one?"
+            },
+            {
+              "kind": "say",
+              "text": "7 × 5 is 35 and 7 × 3 is 21. Add them: 56. So 7 × 8 = 56!"
+            },
+            {
+              "kind": "ask",
+              "text": "Could you cut it somewhere else? Try it. Do you get the same total?"
+            }
+          ]
         },
         {
-          "slug": "math-12-3-patterns-times-table",
+          "slug": "math-12-3-grouping-factors",
+          "title": "Grouping Factors (The Associative Trick)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "associative_property",
+            "mental_math",
+            "properties"
+          ],
+          "interest_tags": [
+            "building",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-12-1-equal-groups-arrays"
+          ],
+          "spark": {
+            "hook": "A box holds 2 layers of chocolates. Each layer has 3 rows of 5. Some people find 2 × 3 first, some find 3 × 5 first. Who gets the right answer?",
+            "concept": "When you multiply three numbers, you can **group** them any way you like and the product stays the same: `(2 × 3) × 5 = 2 × (3 × 5) = 30`. This is the **associative property**. Smart multipliers pick the grouping that makes friendly numbers: `5 × 7 × 2` is easiest as `(5 × 2) × 7 = 10 × 7 = 70`. Combine it with the **commutative property** (order doesn't matter) to move factors next to their best friends.",
+            "narration": "A box holds 2 layers of chocolates. Each layer has 3 rows of 5. Some people find 2 × 3 first, some find 3 × 5 first. Who gets the right answer? When you multiply three numbers, you can group them any way you like and the product stays the same: (2 × 3) × 5 = 2 × (3 × 5) = 30. This is the associative property. Smart multipliers pick the grouping that makes friendly numbers: 5 × 7 × 2 is easiest as (5 × 2) × 7 = 10 × 7 = 70. Combine it with the commutative property (order doesn't matter) to move factors next to their best friends.",
+            "parent_tip": "Ask 'Which two numbers make a 10?' before every three-factor problem. Finding 5 × 2 first becomes a habit.",
+            "cpa": {
+              "concrete": "Build a box of 2 layers × 3 rows × 5 cubes; count it two different ways.",
+              "pictorial": "Draw the layers as two 3 × 5 arrays side by side.",
+              "abstract": "(2 × 3) × 5 = 2 × (3 × 5) = 30."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Find 5 × 9 × 2 the smart way.",
+                "answer": 90,
+                "explain": "5 × 2 = 10, and 10 × 9 = 90."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which grouping makes 4 × 7 × 25 easiest?",
+                "choices": [
+                  "(4 × 7) × 25",
+                  "(4 × 25) × 7",
+                  "4 × (7 × 25)"
+                ],
+                "answer": 1,
+                "hint": "Which two numbers make 100?",
+                "explain": "4 × 25 = 100, then 100 × 7 = 700."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Is (3 × 4) × 2 equal to 3 × (4 × 2)?",
+                "choices": [
+                  "Yes, both are 24",
+                  "No, the first is bigger",
+                  "No, the second is bigger"
+                ],
+                "answer": 0,
+                "explain": "Grouping doesn't change the product."
+              },
+              {
+                "kind": "number",
+                "prompt": "A crate has 3 layers. Each layer is 4 rows of 6 apples. How many apples?",
+                "answer": 72,
+                "explain": "3 × 4 × 6 = 12 × 6 = 72."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 2 × 8 × 5 is easy to do in your head.",
+                "look_for": [
+                  "Groups 2 and 5 to make 10",
+                  "Then multiplies 10 × 8",
+                  "Says grouping or order doesn't change the answer"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "5 × 6 × 2 = ?",
+                "answer": 60,
+                "explain": "(5 × 2) × 6 = 60."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When you multiply three numbers, you get to choose which two go first!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a box with cubes: 2 layers, each with 3 rows of 5."
+            },
+            {
+              "kind": "ask",
+              "text": "Count it two ways: first 2 × 3 and then × 5, or first 3 × 5 and then × 2. Same total?"
+            },
+            {
+              "kind": "say",
+              "text": "Grouping doesn't change the answer. So pick the grouping that's easiest!"
+            },
+            {
+              "kind": "ask",
+              "text": "For 5 × 7 × 2, which two numbers make a friendly 10?"
+            },
+            {
+              "kind": "do",
+              "text": "Solve 4 × 9 × 25 by finding the friendly pair first."
+            }
+          ]
+        },
+        {
+          "slug": "math-12-4-patterns-times-table",
           "title": "Patterns in the Times Table",
           "difficulty": 3,
           "is_core": true,
@@ -202,7 +370,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-12-2-distributive-breakup"
+            "math-12-3-grouping-factors"
           ],
           "spark": {
             "hook": "The times table hides secret patterns. Some columns are always even. One column's digits always add to 9. Detectives, find them!",
@@ -268,10 +436,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The times table is full of secret patterns. Let's be detectives!"
+            },
+            {
+              "kind": "do",
+              "text": "Fill in a times table. Colour every even product one colour and every odd product another."
+            },
+            {
+              "kind": "ask",
+              "text": "Which rows are all even? Why do you think that happens?"
+            },
+            {
+              "kind": "do",
+              "text": "Look at the 9s: 18, 27, 36, 45. Add the two digits of each one."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you notice? How could this pattern help you check your answers?"
+            }
+          ]
         },
         {
-          "slug": "math-12-4-multiplying-by-10s-100s",
+          "slug": "math-12-5-multiplying-by-10s-100s",
           "title": "Multiplying by 10s and 100s",
           "difficulty": 4,
           "is_core": false,
@@ -284,7 +474,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-12-3-patterns-times-table"
+            "math-12-4-patterns-times-table"
           ],
           "spark": {
             "hook": "If 3 × 4 = 12, what is 30 × 4? What about 300 × 4? Every place-value bundle gets multiplied too.",
@@ -338,7 +528,29 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "If you know 3 × 4, you secretly know 30 × 4 and 300 × 4!"
+            },
+            {
+              "kind": "do",
+              "text": "Make 4 groups of 3 ten-rods (or 3 bundles of 10 sticks)."
+            },
+            {
+              "kind": "ask",
+              "text": "How many tens do you have? So what is 30 × 4?"
+            },
+            {
+              "kind": "say",
+              "text": "12 tens is 120. The digits move one place to the left because the bundles are ten times bigger."
+            },
+            {
+              "kind": "ask",
+              "text": "What would 300 × 4 be? How many hundreds is that?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -393,9 +605,560 @@
       ]
     },
     {
-      "slug": "math-13-division",
+      "slug": "math-13-fact-strategies",
+      "title": "Fact Strategies & Fluency",
+      "summary": "Learn the times tables through strategies, not rote drill, so every fact can be rebuilt in seconds even if it's forgotten.",
+      "big_idea": "Every hard fact is built from an easy one. Doubling, using friendly neighbours and spotting square numbers make all 100 facts quick and reliable.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.C.7 Fluently multiply and divide within 100 using strategies"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.B.5 Apply properties of operations as strategies to multiply"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.D.9 Identify arithmetic patterns"
+        },
+        {
+          "framework": "Singapore Dimensions (approach)",
+          "ref": "3A Multiplication tables of 6, 7, 8 and 9 through derived facts"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 3–4 Number — multiplication facts"
+        },
+        {
+          "framework": "Beast Academy (approach)",
+          "ref": "Strategy over memorisation"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-13-1-doubling-facts",
+          "title": "Doubling Facts: 2s, 4s and 8s",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "fact_fluency",
+            "doubling"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "food"
+          ],
+          "prerequisites": [
+            "math-12-3-grouping-factors"
+          ],
+          "spark": {
+            "hook": "If you know 2 × 7, you secretly already know 4 × 7 and 8 × 7. Want to see the trick?",
+            "concept": "**×2 is doubling.** **×4 is double, then double again** (4 = 2 × 2). **×8 is double, double, double** (8 = 2 × 2 × 2). So `8 × 7`: double 7 = 14, double 14 = 28, double 28 = **56**. Each doubling is a small, easy step, and it works for every number. This is the associative property hiding inside the times table.",
+            "narration": "If you know 2 × 7, you secretly already know 4 × 7 and 8 × 7. Want to see the trick? ×2 is doubling. ×4 is double, then double again (4 = 2 × 2). ×8 is double, double, double (8 = 2 × 2 × 2). So 8 × 7: double 7 = 14, double 14 = 28, double 28 = 56. Each doubling is a small, easy step, and it works for every number. This is the associative property hiding inside the times table.",
+            "parent_tip": "Doubling is fast for kids who know doubles from Grade 2. Say the ladder out loud: '7, 14, 28, 56'.",
+            "cpa": {
+              "concrete": "Build 7 with cubes, then keep doubling the pile: 7, 14, 28, 56.",
+              "pictorial": "Draw a doubling ladder: ×2 → ×4 → ×8.",
+              "abstract": "8 × 7 = 2 × 2 × 2 × 7 = 56."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Double, double: 4 × 9 = ?",
+                "answer": 36,
+                "explain": "9 → 18 → 36."
+              },
+              {
+                "kind": "number",
+                "prompt": "Double three times: 8 × 6 = ?",
+                "answer": 48,
+                "explain": "6 → 12 → 24 → 48."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does ×4 mean \"double, then double again\"?",
+                "choices": [
+                  "Because 4 = 2 × 2",
+                  "Because 4 is even",
+                  "Because 4 + 4 = 8"
+                ],
+                "answer": 0,
+                "hint": "What is 2 × 2?",
+                "explain": "Two doublings make ×4."
+              },
+              {
+                "kind": "number",
+                "prompt": "You know 4 × 7 = 28. What is 8 × 7?",
+                "answer": 56,
+                "explain": "Double 28."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how to find 8 × 9 by doubling.",
+                "look_for": [
+                  "Doubles 9 to 18",
+                  "Doubles to 36",
+                  "Doubles to 72"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "4 × 8 = ?",
+                "answer": 32,
+                "explain": "8 → 16 → 32."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "If you can double, you can do the 2s, 4s and 8s!"
+            },
+            {
+              "kind": "say",
+              "text": "×2 is doubling. ×4 is double, then double again. ×8 is double, double, double."
+            },
+            {
+              "kind": "do",
+              "text": "Make a pile of 7 counters. Double it. Double it again. Double it again."
+            },
+            {
+              "kind": "ask",
+              "text": "What did you get after one double? Two? Three? So what are 2 × 7, 4 × 7 and 8 × 7?"
+            },
+            {
+              "kind": "do",
+              "text": "Try the doubling ladder for 6: 6, 12, 24, 48. Say it out loud!"
+            }
+          ]
+        },
+        {
+          "slug": "math-13-2-building-from-friends",
+          "title": "Building from Friends: 3s, 6s and 9s",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "fact_fluency",
+            "derived_facts",
+            "distributive_property"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-13-1-doubling-facts",
+            "math-12-2-distributive-breakup"
+          ],
+          "spark": {
+            "hook": "9 × 7 looks scary. But 10 × 7 is easy. How far is 9 × 7 from 10 × 7?",
+            "concept": "Use a **friendly fact** next door. **×3 = ×2 + one more group**: `3 × 8 = 16 + 8 = 24`. **×6 = double the ×3 fact**: `6 × 8 = 2 × 24 = 48`, or **×5 plus one more group**: `6 × 8 = 40 + 8 = 48`. **×9 = ×10 minus one group**: `9 × 7 = 70 − 7 = 63`. Check 9s with the pattern: the digits add to 9, and the tens digit is one less than the number you multiplied by.",
+            "narration": "9 × 7 looks scary. But 10 × 7 is easy. How far is 9 × 7 from 10 × 7? Use a friendly fact next door. ×3 = ×2 + one more group: 3 × 8 = 16 + 8 = 24. ×6 = double the ×3 fact: 6 × 8 = 2 × 24 = 48, or ×5 plus one more group: 6 × 8 = 40 + 8 = 48. ×9 = ×10 minus one group: 9 × 7 = 70 − 7 = 63. Check 9s with the pattern: the digits add to 9, and the tens digit is one less than the number you multiplied by.",
+            "parent_tip": "Ask 'Which friend fact is next door?' instead of 'Do you remember?' This turns forgetting into problem solving.",
+            "cpa": {
+              "concrete": "Make a 10 × 7 array of cubes, then remove one row to show 9 × 7.",
+              "pictorial": "Draw the '×10 minus one group' bar.",
+              "abstract": "9 × 7 = 10 × 7 − 7 = 63; 6 × 8 = 5 × 8 + 8 = 48."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Use 10 × 6 to find 9 × 6.",
+                "answer": 54,
+                "explain": "60 − 6 = 54."
+              },
+              {
+                "kind": "number",
+                "prompt": "Use 5 × 7 to find 6 × 7.",
+                "answer": 42,
+                "explain": "35 + 7 = 42."
+              },
+              {
+                "kind": "number",
+                "prompt": "Use 2 × 9 to find 3 × 9.",
+                "answer": 27,
+                "explain": "18 + 9 = 27."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a 9s fact?",
+                "choices": [
+                  "9 × 4 = 38",
+                  "9 × 4 = 36",
+                  "9 × 4 = 34"
+                ],
+                "answer": 1,
+                "hint": "Try ×10 minus one group.",
+                "explain": "40 − 4 = 36, and 3 + 6 = 9."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain two different ways to find 6 × 8.",
+                "look_for": [
+                  "Uses 5 × 8 + 8",
+                  "Uses double 3 × 8",
+                  "Both reach 48"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "9 × 8 = ?",
+                "answer": 72,
+                "explain": "80 − 8 = 72."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every tricky fact has a friendly fact living right next door!"
+            },
+            {
+              "kind": "ask",
+              "text": "You know 10 × 7 = 70. How is 9 × 7 different from 10 × 7?"
+            },
+            {
+              "kind": "say",
+              "text": "9 × 7 is one group of 7 less: 70 − 7 = 63."
+            },
+            {
+              "kind": "do",
+              "text": "Find 6 × 8 using 5 × 8 = 40, plus one more 8."
+            },
+            {
+              "kind": "do",
+              "text": "Find 3 × 9 using 2 × 9 = 18, plus one more 9."
+            },
+            {
+              "kind": "ask",
+              "text": "Which friend fact helped the most? Can you find another way to get 6 × 8?"
+            }
+          ]
+        },
+        {
+          "slug": "math-13-3-zero-one-squares",
+          "title": "Zero, One & Square Numbers",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "identity",
+            "zero_property",
+            "square_numbers",
+            "patterns"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "art"
+          ],
+          "prerequisites": [
+            "math-12-4-patterns-times-table"
+          ],
+          "spark": {
+            "hook": "Multiply any number by 1 and nothing happens. Multiply by 0 and everything vanishes. And some numbers make perfect squares. Why?",
+            "concept": "**Anything × 1 = itself** (1 group of 7 is 7). **Anything × 0 = 0** (0 groups of 7, or 7 empty groups, is nothing). A **square number** comes from a number times itself: `3 × 3 = 9`, and its array is a perfect **square**. The square numbers up to 100 are **1, 4, 9, 16, 25, 36, 49, 64, 81, 100**. Squares are great anchors: `7 × 8` is one more 7 than `7 × 7 = 49`, so it's 56.",
+            "narration": "Multiply any number by 1 and nothing happens. Multiply by 0 and everything vanishes. And some numbers make perfect squares. Why? Anything × 1 = itself (1 group of 7 is 7). Anything × 0 = 0 (0 groups of 7, or 7 empty groups, is nothing). A square number comes from a number times itself: 3 × 3 = 9, and its array is a perfect square. The square numbers up to 100 are 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Squares are great anchors: 7 × 8 is one more 7 than 7 × 7 = 49, so it's 56.",
+            "parent_tip": "Square numbers along the diagonal of a times table are a lovely surprise. Let him discover it.",
+            "cpa": {
+              "concrete": "Build squares from tiles: 1 × 1, 2 × 2, up to 6 × 6.",
+              "pictorial": "Shade the square numbers on a times table: they make a diagonal.",
+              "abstract": "n × n; 7 × 8 = 7 × 7 + 7."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "846 × 1 = ?",
+                "answer": 846,
+                "explain": "One group of 846."
+              },
+              {
+                "kind": "number",
+                "prompt": "999 × 0 = ?",
+                "answer": 0,
+                "explain": "Zero groups is zero."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a square number?",
+                "choices": [
+                  "12",
+                  "49",
+                  "50"
+                ],
+                "answer": 1,
+                "explain": "7 × 7 = 49."
+              },
+              {
+                "kind": "number",
+                "prompt": "Use 6 × 6 = 36 to find 6 × 7.",
+                "answer": 42,
+                "explain": "36 + 6 = 42."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the square numbers in order.",
+                "items": [
+                  "4",
+                  "9",
+                  "16",
+                  "25",
+                  "36"
+                ],
+                "explain": "2×2, 3×3, 4×4, 5×5, 6×6."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why any number times 0 is 0.",
+                "look_for": [
+                  "Talks about zero groups or empty groups",
+                  "Gives an example",
+                  "Says nothing is left to count"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 × 8 = ?",
+                "answer": 64,
+                "explain": "A square number."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some numbers have superpowers in multiplication!"
+            },
+            {
+              "kind": "ask",
+              "text": "What is one group of 846? What is zero groups of 846?"
+            },
+            {
+              "kind": "say",
+              "text": "Anything times 1 stays the same. Anything times 0 is 0!"
+            },
+            {
+              "kind": "do",
+              "text": "Build squares with tiles: 2 by 2, 3 by 3, 4 by 4. Count each one."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you notice about 4, 9 and 16? What shape do their arrays make?"
+            },
+            {
+              "kind": "say",
+              "text": "Square numbers are great anchors: 7 × 8 is just 7 × 7 plus one more 7!"
+            }
+          ]
+        },
+        {
+          "slug": "math-13-4-taming-last-facts",
+          "title": "Taming the Last Facts (7s and Friends)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "multiplication",
+            "fact_fluency",
+            "strategies",
+            "self_assessment"
+          ],
+          "interest_tags": [
+            "games",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-13-2-building-from-friends",
+            "math-13-3-zero-one-squares"
+          ],
+          "spark": {
+            "hook": "Once you know 2s, 3s, 4s, 5s, 6s, 8s, 9s, 10s, 0s, 1s and squares, how many facts are left to learn? Fewer than you think!",
+            "concept": "Because `3 × 7 = 7 × 3`, every fact you know works **both ways**. After using all the strategies, only a few facts are left, mostly with 7: `7 × 7 = 49`, `7 × 8 = 56` (remember **5, 6, 7, 8**: 56 = 7 × 8). For any stubborn fact, use a **ladder**: start from a fact you know and add or subtract groups. Then practise in **short, spaced bursts** (a few minutes a day) and track only the facts that still feel slow.",
+            "narration": "Once you know 2s, 3s, 4s, 5s, 6s, 8s, 9s, 10s, 0s, 1s and squares, how many facts are left to learn? Fewer than you think! Because 3 × 7 = 7 × 3, every fact you know works both ways. After using all the strategies, only a few facts are left, mostly with 7: 7 × 7 = 49, 7 × 8 = 56 (remember 5, 6, 7, 8: 56 = 7 × 8). For any stubborn fact, use a ladder: start from a fact you know and add or subtract groups. Then practise in short, spaced bursts (a few minutes a day) and track only the facts that still feel slow.",
+            "parent_tip": "Lumi revisits slow facts in later reviews. Two minutes of spaced practice beats twenty minutes of drilling.",
+            "cpa": {
+              "concrete": "Colour every fact you know on a times table; count the blank squares left.",
+              "pictorial": "Make a personal 'tricky five' card with a strategy written next to each fact.",
+              "abstract": "7 × 8 = 7 × 5 + 7 × 3 = 35 + 21 = 56."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "7 × 8 = ?",
+                "answer": 56,
+                "explain": "5, 6, 7, 8: 56 = 7 × 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "7 × 7 = ?",
+                "answer": 49,
+                "explain": "A square number."
+              },
+              {
+                "kind": "number",
+                "prompt": "7 × 6 = ?",
+                "answer": 42,
+                "explain": "7 × 5 + 7 = 42."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You forgot 7 × 9. Which is the best plan?",
+                "choices": [
+                  "Guess",
+                  "Find 7 × 10 = 70, then take away 7",
+                  "Count by 1s"
+                ],
+                "answer": 1,
+                "hint": "Which ×10 fact is next door?",
+                "explain": "Use a friendly fact."
+              },
+              {
+                "kind": "number",
+                "prompt": "3 × 7 × 2 = ?",
+                "answer": 42,
+                "explain": "3 × 2 = 6, and 6 × 7 = 42."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 × 7 = ?",
+                "answer": 56,
+                "explain": "Same as 7 × 8."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "With all your strategies, only a few facts are left. Let's tame them!"
+            },
+            {
+              "kind": "do",
+              "text": "Colour every fact you know on a times table. Count how many squares are still blank."
+            },
+            {
+              "kind": "ask",
+              "text": "Were there fewer left than you expected? Why does knowing 3 × 7 also give you 7 × 3?"
+            },
+            {
+              "kind": "say",
+              "text": "Here's a trick: 5, 6, 7, 8 means 56 = 7 × 8."
+            },
+            {
+              "kind": "do",
+              "text": "Make a \"tricky five\" card. Write each tricky fact with the strategy that helps you rebuild it."
+            },
+            {
+              "kind": "say",
+              "text": "Practise a few minutes every day. Little and often beats one long drill!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-13-osce-times-table-detective",
+          "title": "The Times-Table Detective Agency",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "A blank 10 × 10 multiplication grid, coloured pencils, and a timer (optional, not for speed but for spaced checks).",
+          "scenario_prompt": "Say: 'You're a detective. Fill in the whole times table, but you may only use strategies (doubling, friendly facts, squares, ×0 and ×1). For each colour, explain the strategy you used. Then find three patterns the table is hiding.'",
+          "materials": [
+            "Blank 10 × 10 grid",
+            "Coloured pencils"
+          ],
+          "twist_question": "'A suspect claims 8 × 7 = 54. Prove them wrong two different ways.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did they fill the table using named strategies instead of guessing?",
+              "max": 2,
+              "levels": {
+                "0": "Guesses or skips many.",
+                "1": "Uses one or two strategies.",
+                "2": "Uses several strategies and names each."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did they find real patterns (even products, 9s digit sums, square diagonal, symmetry)?",
+              "max": 2,
+              "levels": {
+                "0": "None.",
+                "1": "One pattern.",
+                "2": "Three patterns explained."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could they disprove 8 × 7 = 54 two ways?",
+              "max": 2,
+              "levels": {
+                "0": "Accepts it.",
+                "1": "One method.",
+                "2": "Two methods, e.g. doubling 7 three times and noting even × anything is even but 54 ≠ 56."
+              }
+            }
+          ],
+          "extension": "Build a 12 × 12 table and find which new facts can be derived from known ones."
+        }
+      ]
+    },
+    {
+      "slug": "math-14-division",
       "title": "Division & Fact Families",
-      "summary": "Sharing vs. Grouping. Fact Families & the Missing Factor. Remainders That Matter. Division Riddles.",
+      "summary": "Sharing vs. Grouping. Fact Families & the Missing Factor. Dividing with 0 and 1. Remainders That Matter. Word Problems with Equal Groups (Bar Models). Division Riddles.",
       "big_idea": "Division undoes multiplication. Sharing and grouping are two ways to see the same question.",
       "quarter": 1,
       "standards": [
@@ -422,7 +1185,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-13-1-sharing-grouping",
+          "slug": "math-14-1-sharing-grouping",
           "title": "Sharing vs. Grouping",
           "difficulty": 2,
           "is_core": true,
@@ -489,10 +1252,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Division can ask two different questions. Let's find both!"
+            },
+            {
+              "kind": "do",
+              "text": "Deal 12 cards to 3 people, one at a time. How many does each person get?"
+            },
+            {
+              "kind": "do",
+              "text": "Now put 12 cards into piles of 3. How many piles?"
+            },
+            {
+              "kind": "ask",
+              "text": "Both answers are 4. But what does the 4 mean each time?"
+            },
+            {
+              "kind": "say",
+              "text": "Sharing asks how many in each group. Grouping asks how many groups."
+            },
+            {
+              "kind": "ask",
+              "text": "\"24 kids get into teams of 6.\" Is that sharing or grouping?"
+            }
+          ]
         },
         {
-          "slug": "math-13-2-fact-families-missing-factor",
+          "slug": "math-14-2-fact-families-missing-factor",
           "title": "Fact Families & the Missing Factor",
           "difficulty": 3,
           "is_core": true,
@@ -505,7 +1294,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-13-1-sharing-grouping"
+            "math-14-1-sharing-grouping"
           ],
           "spark": {
             "hook": "7, 8 and 56 are a family. They always travel together: two multiplication facts and two division facts.",
@@ -559,10 +1348,147 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Multiplication and division are a family. Know one, and you know four!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a 7 by 8 array. Write four facts about it: two × and two ÷."
+            },
+            {
+              "kind": "ask",
+              "text": "To find 56 ÷ 7, what question can you ask using multiplication?"
+            },
+            {
+              "kind": "say",
+              "text": "\"What times 7 makes 56?\" Division is a multiplication with a missing piece!"
+            },
+            {
+              "kind": "do",
+              "text": "Cover one side of the array with paper. Can your grown-up find the hidden number?"
+            }
+          ]
         },
         {
-          "slug": "math-13-3-remainders-that-matter",
+          "slug": "math-14-3-dividing-zero-one",
+          "title": "Dividing with 0 and 1",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "division",
+            "zero",
+            "identity",
+            "reasoning"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-14-2-fact-families-missing-factor",
+            "math-13-3-zero-one-squares"
+          ],
+          "spark": {
+            "hook": "Share 6 cookies among 6 friends. Easy. Share 0 cookies among 6 friends. Easy too. Now share 6 cookies among 0 friends. Wait, what?",
+            "concept": "**Any number ÷ 1 = itself**: 8 shared into 1 group leaves 8 in it. **Any number (except 0) ÷ itself = 1**: 8 ÷ 8 = 1. **0 ÷ any number = 0**: no cookies shared means everyone gets none. But **dividing by 0 doesn't work**: `6 ÷ 0` asks \"what times 0 makes 6?\", and nothing does, because anything × 0 = 0. Mathematicians say division by zero is **undefined**.",
+            "narration": "Share 6 cookies among 6 friends. Easy. Share 0 cookies among 6 friends. Easy too. Now share 6 cookies among 0 friends. Wait, what? Any number ÷ 1 = itself: 8 shared into 1 group leaves 8 in it. Any number (except 0) ÷ itself = 1: 8 ÷ 8 = 1. 0 ÷ any number = 0: no cookies shared means everyone gets none. But dividing by 0 doesn't work: 6 ÷ 0 asks \"what times 0 makes 6?\", and nothing does, because anything × 0 = 0. Mathematicians say division by zero is undefined.",
+            "parent_tip": "The 'what times 0 makes 6?' question is the proof. Let him try to find a number; failing to find one is the point.",
+            "cpa": {
+              "concrete": "Share counters into 1 group, into equal-sized groups, and into 0 groups.",
+              "pictorial": "Write each as a multiplication check: 8 ÷ 1 = 8 because 1 × 8 = 8.",
+              "abstract": "n ÷ 1 = n, n ÷ n = 1, 0 ÷ n = 0, n ÷ 0 is undefined."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "47 ÷ 1 = ?",
+                "answer": 47,
+                "explain": "1 group holds all 47."
+              },
+              {
+                "kind": "number",
+                "prompt": "9 ÷ 9 = ?",
+                "answer": 1,
+                "explain": "9 shared among 9 is 1 each."
+              },
+              {
+                "kind": "number",
+                "prompt": "0 ÷ 5 = ?",
+                "answer": 0,
+                "explain": "Nothing to share."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is 6 ÷ 0?",
+                "choices": [
+                  "0",
+                  "6",
+                  "It can't be done (undefined)"
+                ],
+                "answer": 2,
+                "hint": "Check with multiplication: ? × 0 = 6.",
+                "explain": "No number times 0 makes 6."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 0 ÷ 4 = 0 but 4 ÷ 0 doesn't work.",
+                "look_for": [
+                  "0 shared among 4 gives 0 each",
+                  "Uses multiplication to check",
+                  "Says no number times 0 makes 4"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "12 ÷ 12 = ?",
+                "answer": 1,
+                "explain": "Any number divided by itself is 1."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's test what happens when we divide with 0 and 1!"
+            },
+            {
+              "kind": "do",
+              "text": "Share 6 counters into 1 group. How many are in it? Now share 6 counters among 6 people."
+            },
+            {
+              "kind": "ask",
+              "text": "What is 6 ÷ 1? What is 6 ÷ 6?"
+            },
+            {
+              "kind": "do",
+              "text": "Now share 0 counters among 6 people. How many does each get?"
+            },
+            {
+              "kind": "ask",
+              "text": "Try 6 ÷ 0. What number times 0 makes 6? Can you find one?"
+            },
+            {
+              "kind": "say",
+              "text": "No number works! That's why dividing by zero is impossible, and mathematicians call it undefined."
+            }
+          ]
+        },
+        {
+          "slug": "math-14-4-remainders-that-matter",
           "title": "Remainders That Matter",
           "difficulty": 3,
           "is_core": true,
@@ -578,7 +1504,7 @@
             "travel"
           ],
           "prerequisites": [
-            "math-13-2-fact-families-missing-factor"
+            "math-14-3-dividing-zero-one"
           ],
           "spark": {
             "hook": "23 kids go on a trip and each car holds 4. Five cars carry 20 kids... but 3 kids are still on the sidewalk!",
@@ -633,10 +1559,155 @@
             ]
           },
           "depth": "full",
-          "extension": "A number divided by 3 leaves 2, and divided by 4 leaves 3. What's the smallest it could be?"
+          "extension": "A number divided by 3 leaves 2, and divided by 4 leaves 3. What's the smallest it could be?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Sometimes things don't share out evenly. Then the story decides what to do!"
+            },
+            {
+              "kind": "do",
+              "text": "Put 23 counters into groups of 4. How many groups? How many are left over?"
+            },
+            {
+              "kind": "say",
+              "text": "23 ÷ 4 is 5 with 3 left over. We write 5 R3."
+            },
+            {
+              "kind": "ask",
+              "text": "23 kids need cars that hold 4. How many cars? Do the 3 leftover kids stay home?"
+            },
+            {
+              "kind": "ask",
+              "text": "23 cookies shared by 4 friends. What could you do with the 3 extra cookies?"
+            },
+            {
+              "kind": "say",
+              "text": "The same remainder can mean round up, leave it, or share it. Always check the story!"
+            }
+          ]
         },
         {
-          "slug": "math-13-4-division-riddles",
+          "slug": "math-14-5-equal-groups-word-problems",
+          "title": "Word Problems with Equal Groups (Bar Models)",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "word_problems",
+            "multiplication",
+            "division",
+            "bar_models",
+            "unknowns"
+          ],
+          "interest_tags": [
+            "food",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-14-1-sharing-grouping",
+            "math-14-2-fact-families-missing-factor"
+          ],
+          "spark": {
+            "hook": "Three different questions about 4 bags of 6 oranges: How many oranges? How many bags? How many in each bag? Same picture, three different unknowns!",
+            "concept": "Every equal-groups problem has three numbers: **number of groups**, **size of each group**, and **total**. One is missing. Draw a **bar model**: a long bar for the total, cut into equal parts. If the **total** is missing, **multiply**. If the **number of groups** or **size of each group** is missing, **divide**. Comparison problems work too: \"Max has **3 times as many** stickers as Lily\" means Max's bar is 3 of Lily's bars.",
+            "narration": "Three different questions about 4 bags of 6 oranges: How many oranges? How many bags? How many in each bag? Same picture, three different unknowns! Every equal-groups problem has three numbers: number of groups, size of each group, and total. One is missing. Draw a bar model: a long bar for the total, cut into equal parts. If the total is missing, multiply. If the number of groups or size of each group is missing, divide. Comparison problems work too: \"Max has 3 times as many stickers as Lily\" means Max's bar is 3 of Lily's bars.",
+            "parent_tip": "Insist on the bar model even when he 'just knows'. It pays off hugely in Grade 4 two-step and fraction problems. CCSS 3.OA.A.3.",
+            "cpa": {
+              "concrete": "Act out problems with bags and counters, covering the unknown with a sticky note.",
+              "pictorial": "Draw bar models: total on top, equal parts below, ? on the unknown.",
+              "abstract": "groups × size = total; total ÷ groups = size; total ÷ size = groups."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "4 bags hold 6 oranges each. How many oranges?",
+                "answer": 24,
+                "explain": "Total missing: 4 × 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "24 oranges are packed 6 in a bag. How many bags?",
+                "answer": 4,
+                "explain": "Number of groups missing: 24 ÷ 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "24 oranges are shared equally in 4 bags. How many in each?",
+                "answer": 6,
+                "explain": "Group size missing: 24 ÷ 4."
+              },
+              {
+                "kind": "number",
+                "prompt": "Lily has 7 stickers. Max has 3 times as many. How many does Max have?",
+                "answer": 21,
+                "explain": "3 bars of 7."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Ana has 36 beads and makes bracelets with 9 beads each. Which number sentence fits?",
+                "choices": [
+                  "36 × 9 = ?",
+                  "36 ÷ 9 = ?",
+                  "36 + 9 = ?"
+                ],
+                "answer": 1,
+                "hint": "Which number is the total?",
+                "explain": "Number of bracelets is missing."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write your own word problem for 5 × 8 = 40 and draw its bar model.",
+                "look_for": [
+                  "Story has equal groups",
+                  "Bar shows 5 equal parts of 8",
+                  "Total 40 is labelled"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "42 children sit in 6 equal rows. How many in each row?",
+                "answer": 7,
+                "explain": "42 ÷ 6 = 7."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every equal-groups problem has three numbers. One is hiding!"
+            },
+            {
+              "kind": "say",
+              "text": "The three numbers are: how many groups, how many in each group, and the total."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a long bar cut into 4 equal parts. Write 6 in each part. What is the total?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now the total is 24 and there are 6 in each bag. Which number is hiding? Multiply or divide?"
+            },
+            {
+              "kind": "do",
+              "text": "Cover one number in each problem with a sticky note. Find it using your bar model."
+            }
+          ]
+        },
+        {
+          "slug": "math-14-6-division-riddles",
           "title": "Division Riddles",
           "difficulty": 4,
           "is_core": false,
@@ -651,7 +1722,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-13-3-remainders-that-matter"
+            "math-14-5-equal-groups-word-problems"
           ],
           "spark": {
             "hook": "I'm a number less than 50. Divide me by 5 and you get a remainder of 4. Divide me by 7 and there's no remainder. Who am I?",
@@ -697,12 +1768,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Riddles have clues. Use one clue at a time and make a list!"
+            },
+            {
+              "kind": "do",
+              "text": "Riddle: \"I am a number between 20 and 40. I divide by 7 with nothing left.\" List every number that fits."
+            },
+            {
+              "kind": "ask",
+              "text": "Now add a clue: \"I am odd.\" Which numbers on your list survive?"
+            },
+            {
+              "kind": "say",
+              "text": "Organised lists beat guessing every time."
+            },
+            {
+              "kind": "do",
+              "text": "Write your own riddle with two clues and test it on your grown-up."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-13-osce-field-trip-planner",
+          "slug": "math-14-osce-field-trip-planner",
           "title": "The Field Trip Planner",
           "minutes": 10,
           "xp": 25,
@@ -753,7 +1846,7 @@
       ]
     },
     {
-      "slug": "math-14-big-numbers",
+      "slug": "math-15-big-numbers",
       "title": "Numbers to 10,000 & Estimation",
       "summary": "Thousands Make the World. Rounding to Landmarks. Estimate, Then Check.",
       "big_idea": "Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.",
@@ -782,7 +1875,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-14-1-thousands-make-world",
+          "slug": "math-15-1-thousands-make-world",
           "title": "Thousands Make the World",
           "difficulty": 2,
           "is_core": true,
@@ -855,10 +1948,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Ten hundreds make a thousand. Let's build one!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw or stack 10 hundred-squares. How many little squares altogether?"
+            },
+            {
+              "kind": "ask",
+              "text": "In 2,574, what does the 2 stand for? What does the 5 stand for?"
+            },
+            {
+              "kind": "do",
+              "text": "Write 2,574 in expanded form: 2,000 + 500 + 70 + 4."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we put a comma in big numbers?"
+            }
+          ]
         },
         {
-          "slug": "math-14-2-rounding-landmarks",
+          "slug": "math-15-2-rounding-landmarks",
           "title": "Rounding to Landmarks",
           "difficulty": 3,
           "is_core": true,
@@ -871,7 +1986,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-14-1-thousands-make-world"
+            "math-15-1-thousands-make-world"
           ],
           "spark": {
             "hook": "Is 347 closer to 300 or 400? Picture it on a number line and the answer jumps out.",
@@ -925,10 +2040,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Rounding finds the nearest landmark number!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a number line from 300 to 400. Mark 347 on it."
+            },
+            {
+              "kind": "ask",
+              "text": "Is 347 closer to 300 or to 400? How do you know?"
+            },
+            {
+              "kind": "ask",
+              "text": "Where is the halfway point? What do we do with a number exactly halfway?"
+            },
+            {
+              "kind": "say",
+              "text": "Halfway numbers round up. So 350 rounds to 400!"
+            },
+            {
+              "kind": "do",
+              "text": "Round 347 to the nearest ten. Which two tens is it between?"
+            }
+          ]
         },
         {
-          "slug": "math-14-3-estimate-then-check",
+          "slug": "math-15-3-estimate-then-check",
           "title": "Estimate, Then Check",
           "difficulty": 3,
           "is_core": true,
@@ -944,7 +2085,7 @@
             "markets"
           ],
           "prerequisites": [
-            "math-14-2-rounding-landmarks"
+            "math-15-2-rounding-landmarks"
           ],
           "spark": {
             "hook": "The grocery bill says $412, but you bought things costing $98, $203 and $47. Without a calculator, does $412 look right?",
@@ -1008,12 +2149,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Estimating first is your mistake detector!"
+            },
+            {
+              "kind": "ask",
+              "text": "98 + 203 + 47. Before you add exactly, about how much is it?"
+            },
+            {
+              "kind": "say",
+              "text": "Round to friendly numbers: 100 + 200 + 50 is about 350."
+            },
+            {
+              "kind": "do",
+              "text": "Now add exactly. Is your answer close to your estimate?"
+            },
+            {
+              "kind": "ask",
+              "text": "If you got 3,480, how would your estimate tell you something went wrong?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-14-osce-mountain-ranking-board",
+          "slug": "math-15-osce-mountain-ranking-board",
           "title": "The Mountain Ranking Board",
           "minutes": 10,
           "xp": 25,
@@ -1063,7 +2226,7 @@
       ]
     },
     {
-      "slug": "math-15-multi-digit",
+      "slug": "math-16-multi-digit",
       "title": "Multi-Digit Operations",
       "summary": "Regrouping Across Zeros. The Area Model. From Area Model to Algorithm.",
       "big_idea": "Algorithms are shortcuts for place value. The area model shows why multiplication by a one-digit number works.",
@@ -1092,7 +2255,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-15-1-regrouping-across-zeros",
+          "slug": "math-16-1-regrouping-across-zeros",
           "title": "Regrouping Across Zeros",
           "difficulty": 3,
           "is_core": true,
@@ -1157,10 +2320,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Zeros in subtraction look scary, but they're just empty places!"
+            },
+            {
+              "kind": "do",
+              "text": "Use play money: $1,003. Take away $457. You need to break bigger bills!"
+            },
+            {
+              "kind": "ask",
+              "text": "There are no tens or hundreds to borrow from. What do you break first?"
+            },
+            {
+              "kind": "say",
+              "text": "1,003 is the same as 9 hundreds, 9 tens and 13 ones. Now subtract each place!"
+            },
+            {
+              "kind": "do",
+              "text": "Try a second way: count up from 457 to 1,003 in friendly jumps."
+            },
+            {
+              "kind": "ask",
+              "text": "Did both ways give the same answer? Which way do you like better?"
+            }
+          ]
         },
         {
-          "slug": "math-15-2-area-model",
+          "slug": "math-16-2-area-model",
           "title": "The Area Model",
           "difficulty": 3,
           "is_core": true,
@@ -1173,7 +2362,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-15-1-regrouping-across-zeros"
+            "math-16-1-regrouping-across-zeros"
           ],
           "spark": {
             "hook": "How big is a 7-by-23 rug? Cut it into a 7-by-20 piece and a 7-by-3 piece and the problem shrinks.",
@@ -1227,10 +2416,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big multiplication is just two easier ones stuck together!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a rectangle for 7 × 23. Split the long side into 20 and 3."
+            },
+            {
+              "kind": "ask",
+              "text": "What's 7 × 20? What's 7 × 3?"
+            },
+            {
+              "kind": "say",
+              "text": "Add the parts: 140 + 21 = 161. It's the distributive property again!"
+            },
+            {
+              "kind": "do",
+              "text": "Try 6 × 34 with your own area model."
+            }
+          ]
         },
         {
-          "slug": "math-15-3-from-area-model-algorithm",
+          "slug": "math-16-3-from-area-model-algorithm",
           "title": "From Area Model to Algorithm",
           "difficulty": 4,
           "is_core": true,
@@ -1243,7 +2454,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-15-2-area-model"
+            "math-16-2-area-model"
           ],
           "spark": {
             "hook": "The short multiplication algorithm looks like magic. It's really the area model, written in a tiny space.",
@@ -1295,12 +2506,34 @@
             ]
           },
           "depth": "full",
-          "extension": "Find the missing digits — 2□ × 4 = 9□. How many answers are there?"
+          "extension": "Find the missing digits — 2□ × 4 = 9□. How many answers are there?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The standard method is just the area model, written in a short way!"
+            },
+            {
+              "kind": "do",
+              "text": "Do 47 × 6 with an area model first: 6 × 40 and 6 × 7."
+            },
+            {
+              "kind": "do",
+              "text": "Now write it as the algorithm: 6 × 7 = 42. Write 2, carry the 4 tens."
+            },
+            {
+              "kind": "ask",
+              "text": "Where did the carried 4 come from in your area model?"
+            },
+            {
+              "kind": "ask",
+              "text": "Then 6 × 4 tens is 24 tens, plus the 4 tens you carried. How many tens altogether?"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-15-osce-garden-center-order",
+          "slug": "math-16-osce-garden-center-order",
           "title": "The Garden Center Order",
           "minutes": 10,
           "xp": 25,
@@ -1350,9 +2583,9 @@
       ]
     },
     {
-      "slug": "math-16-fractions",
+      "slug": "math-17-fractions",
       "title": "Fractions as Numbers",
-      "summary": "Unit Fractions & Fair Shares. Fractions on the Number Line. Equivalent Fractions. Comparing Fractions Cleverly.",
+      "summary": "Unit Fractions & Fair Shares. Fractions on the Number Line. Whole Numbers and Fractions Greater Than 1. Equivalent Fractions. Comparing Fractions Cleverly. Fractions of a Group.",
       "big_idea": "A fraction is a number. It lives on the number line between whole numbers, made by cutting one whole into equal parts.",
       "quarter": 3,
       "standards": [
@@ -1379,7 +2612,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-16-1-unit-fractions-fair-shares",
+          "slug": "math-17-1-unit-fractions-fair-shares",
           "title": "Unit Fractions & Fair Shares",
           "difficulty": 2,
           "is_core": true,
@@ -1458,10 +2691,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A fraction is one equal part. Let's fold some!"
+            },
+            {
+              "kind": "do",
+              "text": "Fold one paper strip in half, another in quarters, and another in eighths."
+            },
+            {
+              "kind": "ask",
+              "text": "Which is bigger: 1/4 or 1/8? Why do more pieces make each piece smaller?"
+            },
+            {
+              "kind": "do",
+              "text": "Now cut a sandwich into 4 pieces that are NOT equal."
+            },
+            {
+              "kind": "ask",
+              "text": "Is each piece a quarter? Why must the parts be equal?"
+            }
+          ]
         },
         {
-          "slug": "math-16-2-fractions-number-line",
+          "slug": "math-17-2-fractions-number-line",
           "title": "Fractions on the Number Line",
           "difficulty": 3,
           "is_core": true,
@@ -1473,7 +2728,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-16-1-unit-fractions-fair-shares"
+            "math-17-1-unit-fractions-fair-shares"
           ],
           "spark": {
             "hook": "Between 0 and 1 there's a whole hidden world of numbers. Let's map it.",
@@ -1533,10 +2788,164 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Fractions are numbers, so they live on the number line!"
+            },
+            {
+              "kind": "do",
+              "text": "Tape a line on the floor from 0 to 1. Split it into 4 equal hops."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the name of each hop? Where do 2/4 and 3/4 land?"
+            },
+            {
+              "kind": "say",
+              "text": "4/4 lands right on 1!"
+            },
+            {
+              "kind": "do",
+              "text": "Keep hopping past 1. What would you call the next hop?"
+            }
+          ]
         },
         {
-          "slug": "math-16-3-equivalent-fractions",
+          "slug": "math-17-3-fractions-greater-than-one",
+          "title": "Whole Numbers and Fractions Greater Than 1",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "fractions",
+            "whole_numbers",
+            "number_line",
+            "improper_fractions"
+          ],
+          "interest_tags": [
+            "food",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-17-2-fractions-number-line"
+          ],
+          "spark": {
+            "hook": "Is 4/4 a fraction or a whole number? What about 6/3? And can a fraction be bigger than 1?",
+            "concept": "When the top and bottom numbers match, you have **one whole**: `4/4 = 1`, `8/8 = 1`. Any whole number can be written as a fraction: `3 = 3/1` (3 wholes, each cut into 1 piece), and `2 = 6/3` (2 wholes each cut into thirds is 6 thirds). Fractions can be **greater than 1**: `5/4` is 4 quarters (one whole) plus 1 more quarter. On a number line, keep counting the same-sized jumps past 1: 1/4, 2/4, 3/4, **4/4**, 5/4, 6/4…",
+            "narration": "Is 4/4 a fraction or a whole number? What about 6/3? And can a fraction be bigger than 1? When the top and bottom numbers match, you have one whole: 4/4 = 1, 8/8 = 1. Any whole number can be written as a fraction: 3 = 3/1 (3 wholes, each cut into 1 piece), and 2 = 6/3 (2 wholes each cut into thirds is 6 thirds). Fractions can be greater than 1: 5/4 is 4 quarters (one whole) plus 1 more quarter. On a number line, keep counting the same-sized jumps past 1: 1/4, 2/4, 3/4, 4/4, 5/4, 6/4…",
+            "parent_tip": "Keep the language 'five quarters' alongside '5/4'. Saying units out loud makes fractions bigger than 1 feel natural. CCSS 3.NF.A.3c.",
+            "cpa": {
+              "concrete": "Cut two paper strips into quarters; count 1/4, 2/4… up to 8/4.",
+              "pictorial": "Draw a number line from 0 to 2 in quarters, labelling 4/4 = 1 and 8/4 = 2.",
+              "abstract": "4/4 = 1; 6/3 = 2; 5/4 = 1 and 1/4."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which fraction equals 1 whole?",
+                "choices": [
+                  "3/4",
+                  "6/6",
+                  "1/6"
+                ],
+                "answer": 1,
+                "explain": "Top and bottom match."
+              },
+              {
+                "kind": "choice",
+                "prompt": "3 as a fraction is…",
+                "choices": [
+                  "1/3",
+                  "3/1",
+                  "3/3"
+                ],
+                "answer": 1,
+                "explain": "3 wholes, each 1 piece."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many thirds make 2 wholes?",
+                "answer": 6,
+                "explain": "3 thirds per whole × 2."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where is 5/4 on the number line?",
+                "choices": [
+                  "Between 0 and 1",
+                  "Between 1 and 2",
+                  "Past 2"
+                ],
+                "answer": 1,
+                "hint": "Where is 4/4?",
+                "explain": "4/4 is 1; one more quarter."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is greater than 1?",
+                "choices": [
+                  "3/4",
+                  "4/4",
+                  "7/4"
+                ],
+                "answer": 2,
+                "explain": "7 quarters is more than 4 quarters."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 8/4 equals 2.",
+                "look_for": [
+                  "4 quarters make 1 whole",
+                  "8 quarters make 2 wholes",
+                  "Shows a strip or number line"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "10/5 = ? wholes",
+                "answer": 2,
+                "explain": "5 fifths per whole."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Can a fraction be bigger than 1? Let's find out!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut two paper strips into quarters. Count them: 1/4, 2/4, 3/4, 4/4..."
+            },
+            {
+              "kind": "ask",
+              "text": "When you reach 4/4, how much do you have? What comes next?"
+            },
+            {
+              "kind": "say",
+              "text": "5/4 is one whole and one more quarter. Fractions can be greater than 1!"
+            },
+            {
+              "kind": "ask",
+              "text": "How many thirds make 2 wholes? How would you write 3 as a fraction?"
+            }
+          ]
+        },
+        {
+          "slug": "math-17-4-equivalent-fractions",
           "title": "Equivalent Fractions",
           "difficulty": 3,
           "is_core": true,
@@ -1548,7 +2957,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-16-2-fractions-number-line"
+            "math-17-3-fractions-greater-than-one"
           ],
           "spark": {
             "hook": "Cut a cake in half, then cut each half in half again. You still have the same amount of cake, just more slices.",
@@ -1608,10 +3017,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Different fractions can name the same amount!"
+            },
+            {
+              "kind": "do",
+              "text": "Fold a strip in half. Then fold it again into quarters. Then eighths."
+            },
+            {
+              "kind": "ask",
+              "text": "Line up the folds. Which fractions land on the same crease as 1/2?"
+            },
+            {
+              "kind": "say",
+              "text": "1/2 = 2/4 = 4/8. Same size, different names!"
+            },
+            {
+              "kind": "ask",
+              "text": "If you multiply the top and bottom of 1/3 by 2, what do you get? Is it the same size?"
+            }
+          ]
         },
         {
-          "slug": "math-16-4-comparing-fractions-cleverly",
+          "slug": "math-17-5-comparing-fractions-cleverly",
           "title": "Comparing Fractions Cleverly",
           "difficulty": 4,
           "is_core": false,
@@ -1624,7 +3055,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-16-3-equivalent-fractions"
+            "math-17-4-equivalent-fractions"
           ],
           "spark": {
             "hook": "Which is bigger, 5/6 or 7/8? Both are one piece short of a whole. Which missing piece is smaller?",
@@ -1691,12 +3122,154 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You don't always need to draw to compare fractions. Here are three tricks!"
+            },
+            {
+              "kind": "ask",
+              "text": "3/5 and 3/8 have the same top number. Which pieces are bigger?"
+            },
+            {
+              "kind": "say",
+              "text": "Trick 2: compare with 1/2. Is 5/8 more or less than a half? Is 2/5?"
+            },
+            {
+              "kind": "ask",
+              "text": "7/8 and 5/6 are both one piece away from 1. Which missing piece is smaller?"
+            },
+            {
+              "kind": "say",
+              "text": "1/8 is smaller than 1/6, so 7/8 is closer to 1. It's bigger!"
+            },
+            {
+              "kind": "do",
+              "text": "Make up two fractions and challenge your grown-up to compare them using a trick."
+            }
+          ]
+        },
+        {
+          "slug": "math-17-6-fractions-of-a-group",
+          "title": "Fractions of a Group",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 13,
+          "xp": 15,
+          "concept_tags": [
+            "fractions",
+            "division",
+            "sets",
+            "multiplication"
+          ],
+          "interest_tags": [
+            "food",
+            "games"
+          ],
+          "prerequisites": [
+            "math-17-1-unit-fractions-fair-shares",
+            "math-14-1-sharing-grouping"
+          ],
+          "spark": {
+            "hook": "A bag has 12 marbles and 1/3 of them are blue. How many blue marbles? You don't need to cut any marbles!",
+            "concept": "A fraction can describe part of a **group**, not just part of one shape. To find `1/3 of 12`, split the 12 into **3 equal groups** and take **one** group: 12 ÷ 3 = **4**. To find `2/3 of 12`, take **two** of those groups: 4 × 2 = **8**. The bottom number says how many equal groups to make; the top says how many groups you take. This links fractions to **division** and **multiplication**.",
+            "narration": "A bag has 12 marbles and 1/3 of them are blue. How many blue marbles? You don't need to cut any marbles! A fraction can describe part of a group, not just part of one shape. To find 1/3 of 12, split the 12 into 3 equal groups and take one group: 12 ÷ 3 = 4. To find 2/3 of 12, take two of those groups: 4 × 2 = 8. The bottom number says how many equal groups to make; the top says how many groups you take. This links fractions to division and multiplication.",
+            "parent_tip": "This is enrichment toward Grade 4 (4.NF.B.4). Always find the unit fraction first (1/3), then scale up.",
+            "cpa": {
+              "concrete": "Share 12 counters into 3 equal groups; take 1 group, then 2 groups.",
+              "pictorial": "Draw a bar of 12 split into thirds; shade 2 parts.",
+              "abstract": "2/3 of 12 = (12 ÷ 3) × 2 = 8."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What is 1/4 of 20?",
+                "answer": 5,
+                "explain": "20 ÷ 4 = 5."
+              },
+              {
+                "kind": "number",
+                "prompt": "What is 3/4 of 20?",
+                "answer": 15,
+                "explain": "One quarter is 5; three quarters is 15."
+              },
+              {
+                "kind": "number",
+                "prompt": "A class of 24 children: 1/2 like football. How many is that?",
+                "answer": 12,
+                "explain": "24 ÷ 2."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To find 2/5 of 15, first…",
+                "choices": [
+                  "Split 15 into 5 equal groups",
+                  "Split 15 into 2 groups",
+                  "Add 2 and 5"
+                ],
+                "answer": 0,
+                "hint": "How many equal groups does fifths mean?",
+                "explain": "The bottom number makes the groups."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Show how to find 2/3 of 18 with counters or a bar.",
+                "look_for": [
+                  "Makes 3 equal groups of 6",
+                  "Takes 2 groups",
+                  "Gets 12"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "1/5 of 30 = ?",
+                "answer": 6,
+                "explain": "30 ÷ 5."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A fraction can be part of a group, not just part of one shape!"
+            },
+            {
+              "kind": "do",
+              "text": "Put 12 counters out. Split them into 3 equal groups."
+            },
+            {
+              "kind": "ask",
+              "text": "How many in one group? That's 1/3 of 12!"
+            },
+            {
+              "kind": "ask",
+              "text": "How many in two groups? That's 2/3 of 12."
+            },
+            {
+              "kind": "say",
+              "text": "The bottom number tells you how many groups. The top tells you how many to take!"
+            },
+            {
+              "kind": "do",
+              "text": "Find 3/4 of 20 with counters."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-16-osce-fair-pizza-judge",
+          "slug": "math-17-osce-fair-pizza-judge",
           "title": "The Fair Pizza Judge",
           "minutes": 10,
           "xp": 25,
@@ -1747,9 +3320,9 @@
       ]
     },
     {
-      "slug": "math-17-measurement",
+      "slug": "math-18-measurement",
       "title": "Measurement, Area & Perimeter",
-      "summary": "Elapsed Time on a Timeline. Area Is Rows Times Columns. Same Perimeter, Different Area. Grams, Kilograms & Liters.",
+      "summary": "Time to the Minute. Elapsed Time on a Timeline. Area Is Rows Times Columns. Area of Combined Rectangles. Same Perimeter, Different Area. Perimeter Puzzles & Missing Sides. Grams, Kilograms & Liters. Measurement Word Problems.",
       "big_idea": "Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.",
       "quarter": 3,
       "standards": [
@@ -1780,7 +3353,132 @@
       ],
       "pearls": [
         {
-          "slug": "math-17-1-elapsed-time-timeline",
+          "slug": "math-18-1-time-to-the-minute",
+          "title": "Time to the Minute",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "time",
+            "clocks",
+            "minutes",
+            "analog_digital"
+          ],
+          "interest_tags": [
+            "sports",
+            "travel"
+          ],
+          "prerequisites": [
+            "math-5-2-five-minute-jumps"
+          ],
+          "spark": {
+            "hook": "Your train leaves at 3:47. If you can only read clocks to 5 minutes, you might miss it!",
+            "concept": "Each number on a clock face marks **5 minutes**, and the small marks between them are **single minutes**. To read `3:47`: the hour hand is just before the 4, so it's **3 o'clock-something**. The minute hand is 2 marks past the 9: 9 × 5 = 45, plus 2 = **47 minutes**. **Digital** clocks show the same time as numbers. Minutes before the hour can be said as \"**13 minutes to 4**\", because 60 − 47 = 13.",
+            "narration": "Your train leaves at 3:47. If you can only read clocks to 5 minutes, you might miss it! Each number on a clock face marks 5 minutes, and the small marks between them are single minutes. To read 3:47: the hour hand is just before the 4, so it's 3 o'clock-something. The minute hand is 2 marks past the 9: 9 × 5 = 45, plus 2 = 47 minutes. Digital clocks show the same time as numbers. Minutes before the hour can be said as \"13 minutes to 4\", because 60 − 47 = 13.",
+            "parent_tip": "Skip-count by 5s to the last number, then count on by 1s. Builds on Grade 2 time to 5 minutes. CCSS 3.MD.A.1.",
+            "cpa": {
+              "concrete": "Set a geared clock to times like 3:47 and 8:12; skip-count by 5s and then count on by 1s.",
+              "pictorial": "Draw clock faces and the matching digital time.",
+              "abstract": "Minutes = (number × 5) + extra marks."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The minute hand points 3 marks after the 7. How many minutes past the hour?",
+                "choices": [
+                  "37",
+                  "38",
+                  "73"
+                ],
+                "answer": 1,
+                "hint": "Skip-count by 5s to the 7.",
+                "explain": "7 × 5 = 35, plus 3 = 38."
+              },
+              {
+                "kind": "number",
+                "prompt": "The minute hand is 1 mark before the 12. How many minutes past the hour?",
+                "answer": 59,
+                "explain": "60 − 1."
+              },
+              {
+                "kind": "choice",
+                "prompt": "6:52 can also be said as…",
+                "choices": [
+                  "8 minutes to 7",
+                  "8 minutes to 6",
+                  "52 minutes to 7"
+                ],
+                "answer": 0,
+                "explain": "60 − 52 = 8, and the next hour is 7."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The hour hand is just past the 2 and the minute hand is on the 1st mark after the 4. What time is it?",
+                "choices": [
+                  "2:21",
+                  "4:12",
+                  "2:41"
+                ],
+                "answer": 0,
+                "explain": "4 × 5 = 20, plus 1."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you read a clock to the exact minute.",
+                "look_for": [
+                  "Hour hand first",
+                  "Skip-counts by 5s",
+                  "Counts on single minute marks"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many minutes are in an hour?",
+                "answer": 60,
+                "explain": "12 numbers × 5."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's read the clock to the exact minute!"
+            },
+            {
+              "kind": "do",
+              "text": "Set a toy clock to 3:47. Skip count by 5s along the numbers to the 9."
+            },
+            {
+              "kind": "ask",
+              "text": "9 numbers is 45 minutes. How many little marks more to reach the minute hand?"
+            },
+            {
+              "kind": "say",
+              "text": "45 + 2 = 47. It's 3:47!"
+            },
+            {
+              "kind": "ask",
+              "text": "How many minutes until 4:00? You could also say it's 13 minutes to 4."
+            },
+            {
+              "kind": "do",
+              "text": "Set the clock to a time and ask your grown-up to read it."
+            }
+          ]
+        },
+        {
+          "slug": "math-18-2-elapsed-time-timeline",
           "title": "Elapsed Time on a Timeline",
           "difficulty": 3,
           "is_core": true,
@@ -1795,7 +3493,9 @@
             "sports",
             "travel"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "math-18-1-time-to-the-minute"
+          ],
           "spark": {
             "hook": "Soccer practice starts at 3:45 and ends at 5:20. How long is it? The clock makes it confusing, but a timeline makes it easy.",
             "concept": "Draw an **open timeline** and hop to friendly times: 3:45 → 4:00 (15 min) → 5:00 (1 h) → 5:20 (20 min). Total: **1 h 35 min**.",
@@ -1848,10 +3548,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "How long did it take? A timeline makes it easy!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a line. Write 3:45 at the start and 5:20 at the end."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the first friendly time after 3:45? How many minutes to get there?"
+            },
+            {
+              "kind": "do",
+              "text": "Hop 3:45 to 4:00, then 4:00 to 5:00, then 5:00 to 5:20. Write each jump."
+            },
+            {
+              "kind": "ask",
+              "text": "Add up your jumps. How long was it altogether?"
+            }
+          ]
         },
         {
-          "slug": "math-17-2-area-is-rows-times",
+          "slug": "math-18-3-area-is-rows-times",
           "title": "Area Is Rows Times Columns",
           "difficulty": 2,
           "is_core": true,
@@ -1864,7 +3586,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-17-1-elapsed-time-timeline"
+            "math-18-2-elapsed-time-timeline"
           ],
           "spark": {
             "hook": "How many floor tiles cover a 6-by-8 room? You could count all of them... or be clever.",
@@ -1912,10 +3634,148 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Area is how many squares cover a shape!"
+            },
+            {
+              "kind": "do",
+              "text": "Cover a rectangle (like a book) with sticky notes. Count the rows and columns."
+            },
+            {
+              "kind": "ask",
+              "text": "Do you need to count every single note? What faster way could you use?"
+            },
+            {
+              "kind": "say",
+              "text": "Area is rows × columns. It's an array of squares!"
+            },
+            {
+              "kind": "do",
+              "text": "Measure a rectangle on grid paper and find its area by multiplying."
+            }
+          ]
         },
         {
-          "slug": "math-17-3-same-perimeter-different-area",
+          "slug": "math-18-4-area-combined-rectangles",
+          "title": "Area of Combined Rectangles",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "area",
+            "decomposition",
+            "rectilinear_shapes",
+            "distributive_property"
+          ],
+          "interest_tags": [
+            "building",
+            "home"
+          ],
+          "prerequisites": [
+            "math-18-3-area-is-rows-times",
+            "math-12-2-distributive-breakup"
+          ],
+          "spark": {
+            "hook": "Your bedroom is shaped like an L. How do you find how much carpet you need when it isn't a rectangle?",
+            "concept": "An **L-shape** (or any shape made of rectangles, called **rectilinear**) can be **cut into rectangles**. Find each rectangle's area (rows × columns), then **add** them. There's often more than one way to cut, and every correct cut gives the **same total**. Another trick: find the area of the **big rectangle around it** and **subtract** the missing corner. Remember to find missing side lengths first using the sides you know.",
+            "narration": "Your bedroom is shaped like an L. How do you find how much carpet you need when it isn't a rectangle? An L-shape (or any shape made of rectangles, called rectilinear) can be cut into rectangles. Find each rectangle's area (rows × columns), then add them. There's often more than one way to cut, and every correct cut gives the same total. Another trick: find the area of the big rectangle around it and subtract the missing corner. Remember to find missing side lengths first using the sides you know.",
+            "parent_tip": "Ask him to cut it a second way to check. Getting the same answer twice is the proof. CCSS 3.MD.C.7d.",
+            "cpa": {
+              "concrete": "Cut an L-shape from grid paper; slice it into two rectangles two different ways.",
+              "pictorial": "Draw the L-shape, mark the cut, and label each rectangle with its dimensions.",
+              "abstract": "Area = (6 × 4) + (3 × 2) = 24 + 6 = 30 square units."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "An L-shape is cut into a 5 × 3 rectangle and a 2 × 4 rectangle. What is the total area in square units?",
+                "answer": 23,
+                "explain": "15 + 8 = 23."
+              },
+              {
+                "kind": "number",
+                "prompt": "A 6 × 5 rectangle has a 2 × 2 corner cut away. What area is left?",
+                "answer": 26,
+                "explain": "30 − 4 = 26."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If you cut an L-shape a different way, the total area…",
+                "choices": [
+                  "Stays the same",
+                  "Gets bigger",
+                  "Gets smaller"
+                ],
+                "answer": 0,
+                "hint": "Does cutting add or remove floor?",
+                "explain": "Same floor, same area."
+              },
+              {
+                "kind": "number",
+                "prompt": "A room is an 8 m by 3 m rectangle joined to a 4 m by 2 m rectangle. How many square metres of carpet?",
+                "answer": 32,
+                "explain": "24 + 8 = 32."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain two ways to find the area of an L-shaped garden.",
+                "look_for": [
+                  "Cut into two rectangles and add",
+                  "Big rectangle minus missing corner",
+                  "Both give the same answer"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A 4 × 4 square plus a 4 × 2 rectangle. Total area?",
+                "answer": 24,
+                "explain": "16 + 8."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some rooms are L-shaped. Let's find their area!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut an L-shape from grid paper. Draw a line to cut it into two rectangles."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the area of each rectangle? What's the total?"
+            },
+            {
+              "kind": "do",
+              "text": "Now cut a fresh L-shape a different way. Find the area again."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you get the same total? Why does that make sense?"
+            },
+            {
+              "kind": "say",
+              "text": "Trick: you can also find the big rectangle around it and subtract the missing corner!"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-5-same-perimeter-different-area",
           "title": "Same Perimeter, Different Area",
           "difficulty": 4,
           "is_core": true,
@@ -1931,7 +3791,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-17-2-area-is-rows-times"
+            "math-18-4-area-combined-rectangles"
           ],
           "spark": {
             "hook": "You have 20 m of fence for a rabbit pen. Which rectangle gives the rabbit the most room?",
@@ -1992,10 +3852,147 @@
             ]
           },
           "depth": "full",
-          "extension": "With 24 m of fence and a wall on one side (no fence needed), what's the largest pen?"
+          "extension": "With 24 m of fence and a wall on one side (no fence needed), what's the largest pen?",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Same fence, different gardens. Which is biggest?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a loop of string 20 squares long. Lay it on grid paper as different rectangles."
+            },
+            {
+              "kind": "ask",
+              "text": "Try 1 × 9, 3 × 7 and 5 × 5. Count the squares inside each."
+            },
+            {
+              "kind": "ask",
+              "text": "All have the same fence. Which one holds the most squares?"
+            },
+            {
+              "kind": "say",
+              "text": "Perimeter is the distance around. Area is the space inside. They aren't the same!"
+            }
+          ]
         },
         {
-          "slug": "math-17-4-grams-kilograms-liters",
+          "slug": "math-18-6-perimeter-missing-sides",
+          "title": "Perimeter Puzzles & Missing Sides",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "perimeter",
+            "missing_sides",
+            "reasoning",
+            "rectilinear_shapes"
+          ],
+          "interest_tags": [
+            "building",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-18-5-same-perimeter-different-area"
+          ],
+          "spark": {
+            "hook": "A fence goes all the way around a garden, but one side's measurement got smudged. Can you still find how long it is?",
+            "concept": "**Perimeter** is the distance **all the way around** a shape: add every side. If you know the perimeter but **one side is missing**, add the sides you know and **subtract** from the perimeter. In a **rectangle**, opposite sides are equal, so `perimeter = 2 × (length + width)`. For an **L-shape**, the missing sides can be found from opposite sides: the total going right must equal the total going left, and the total up must equal the total down.",
+            "narration": "A fence goes all the way around a garden, but one side's measurement got smudged. Can you still find how long it is? Perimeter is the distance all the way around a shape: add every side. If you know the perimeter but one side is missing, add the sides you know and subtract from the perimeter. In a rectangle, opposite sides are equal, so perimeter = 2 × (length + width). For an L-shape, the missing sides can be found from opposite sides: the total going right must equal the total going left, and the total up must equal the total down.",
+            "parent_tip": "Kids often mix area and perimeter. Ask 'Are we covering it (area) or walking around it (perimeter)?' CCSS 3.MD.D.8.",
+            "cpa": {
+              "concrete": "Make a rectangle from string; measure and add all four sides.",
+              "pictorial": "Draw a shape with one unknown side marked ?, and write the equation.",
+              "abstract": "Missing side = perimeter − sum of known sides."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A rectangle is 7 cm long and 3 cm wide. What is its perimeter in cm?",
+                "answer": 20,
+                "explain": "7 + 3 + 7 + 3 = 20."
+              },
+              {
+                "kind": "number",
+                "prompt": "A triangle has a perimeter of 24 cm. Two sides are 8 cm and 9 cm. How long is the third side in cm?",
+                "answer": 7,
+                "explain": "24 − 17 = 7."
+              },
+              {
+                "kind": "number",
+                "prompt": "A square has a perimeter of 36 m. How long is each side in m?",
+                "answer": 9,
+                "explain": "36 ÷ 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A rectangle has a perimeter of 18 cm and a length of 6 cm. What is its width?",
+                "choices": [
+                  "3 cm",
+                  "12 cm",
+                  "6 cm"
+                ],
+                "answer": 0,
+                "hint": "Two lengths and two widths.",
+                "explain": "6 + 6 = 12; 18 − 12 = 6 for both widths; 6 ÷ 2 = 3."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between area and perimeter with an example.",
+                "look_for": [
+                  "Perimeter is distance around",
+                  "Area is space covered",
+                  "Gives correct units for each"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Perimeter of a 5 × 5 square?",
+                "answer": 20,
+                "explain": "4 × 5."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A side's measurement got smudged! Can we still find it?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a rectangle 7 cm by 3 cm. Add all four sides."
+            },
+            {
+              "kind": "ask",
+              "text": "The perimeter is 20 cm. Do rectangles have matching opposite sides?"
+            },
+            {
+              "kind": "do",
+              "text": "Now a triangle has a perimeter of 24 cm, with sides of 8 cm and 9 cm. Find the third side."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you add or subtract? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "Ask yourself: are we walking around it (perimeter) or covering it (area)?"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-7-grams-kilograms-liters",
           "title": "Grams, Kilograms & Liters",
           "difficulty": 2,
           "is_core": true,
@@ -2012,7 +4009,7 @@
             "cooking"
           ],
           "prerequisites": [
-            "math-17-3-same-perimeter-different-area"
+            "math-18-6-perimeter-missing-sides"
           ],
           "spark": {
             "hook": "A paperclip weighs about 1 gram. A big bottle of water is about 1 kilogram. How heavy is a watermelon?",
@@ -2072,12 +4069,162 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's measure how heavy things are and how much they hold!"
+            },
+            {
+              "kind": "do",
+              "text": "Use a kitchen scale. Weigh an apple, then a bag of flour."
+            },
+            {
+              "kind": "ask",
+              "text": "Which one is in grams? Which is closer to a kilogram?"
+            },
+            {
+              "kind": "say",
+              "text": "1 kilogram is 1,000 grams. 1 litre is 1,000 millilitres."
+            },
+            {
+              "kind": "do",
+              "text": "Fill a 1-litre jug using a cup. How many cups did it take?"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-8-measurement-word-problems",
+          "title": "Measurement Word Problems",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "measurement",
+            "mass",
+            "volume",
+            "word_problems",
+            "four_operations"
+          ],
+          "interest_tags": [
+            "food",
+            "science"
+          ],
+          "prerequisites": [
+            "math-18-7-grams-kilograms-liters",
+            "math-14-5-equal-groups-word-problems"
+          ],
+          "spark": {
+            "hook": "A recipe needs 3 bags of flour that weigh 2 kg each, and you have 5 kg. Do you have enough?",
+            "concept": "Measurement problems use the same thinking as other word problems, but the numbers have **units** (g, kg, mL, L, cm, m). Steps: (1) **Read** and underline the units. (2) **Draw** a bar model or a scale. (3) Choose **add, subtract, multiply or divide**. (4) **Answer with units** and check it makes sense. Keep units the same before you calculate: don't add kilograms to grams without converting (`1 kg = 1,000 g`, `1 L = 1,000 mL`).",
+            "narration": "A recipe needs 3 bags of flour that weigh 2 kg each, and you have 5 kg. Do you have enough? Measurement problems use the same thinking as other word problems, but the numbers have units (g, kg, mL, L, cm, m). Steps: (1) Read and underline the units. (2) Draw a bar model or a scale. (3) Choose add, subtract, multiply or divide. (4) Answer with units and check it makes sense. Keep units the same before you calculate: don't add kilograms to grams without converting (1 kg = 1,000 g, 1 L = 1,000 mL).",
+            "parent_tip": "A kitchen scale and measuring jug make this real. CCSS 3.MD.A.2 asks for all four operations with mass and volume.",
+            "cpa": {
+              "concrete": "Weigh and pour real things: three apples on a kitchen scale, three cups of water in a jug.",
+              "pictorial": "Draw a bar model with units labelled on each part.",
+              "abstract": "Answer = number + unit."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "3 bags of flour weigh 2 kg each. How many kg altogether?",
+                "answer": 6,
+                "unit": "kg",
+                "explain": "3 × 2 = 6 kg."
+              },
+              {
+                "kind": "number",
+                "prompt": "A jug holds 8 L. You pour out 3 L. How many litres are left?",
+                "answer": 5,
+                "unit": "L",
+                "explain": "8 − 3."
+              },
+              {
+                "kind": "number",
+                "prompt": "20 L of juice is poured equally into 4 bottles. How many litres in each?",
+                "answer": 5,
+                "unit": "L",
+                "explain": "20 ÷ 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A pumpkin weighs 4 kg and a melon weighs 900 g. Before adding, you should…",
+                "choices": [
+                  "Change them to the same unit",
+                  "Just add 4 + 900",
+                  "Ignore the units"
+                ],
+                "answer": 0,
+                "hint": "Are kilograms and grams the same size?",
+                "explain": "4 kg = 4,000 g."
+              },
+              {
+                "kind": "number",
+                "prompt": "A dog weighs 12 kg. A cat weighs 4 kg. How much heavier is the dog in kg?",
+                "answer": 8,
+                "unit": "kg",
+                "explain": "12 − 4."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Make up a word problem using litres or kilograms and solve it.",
+                "look_for": [
+                  "Uses a unit",
+                  "Correct operation",
+                  "Answer includes the unit"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "5 cups each hold 200 mL. How many mL altogether?",
+                "answer": 1000,
+                "unit": "mL",
+                "explain": "5 × 200."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Measurement problems are word problems with units!"
+            },
+            {
+              "kind": "ask",
+              "text": "3 bags of flour weigh 2 kg each. Which operation do you need?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a bar model for the problem. Label each part with kg."
+            },
+            {
+              "kind": "ask",
+              "text": "A pumpkin is 4 kg and a melon is 900 g. What must you do before you add them?"
+            },
+            {
+              "kind": "say",
+              "text": "Change to the same unit first! 4 kg = 4,000 g."
+            },
+            {
+              "kind": "say",
+              "text": "Always give your answer with a unit, and check it makes sense."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-17-osce-backyard-planner",
+          "slug": "math-18-osce-backyard-planner",
           "title": "The Backyard Planner",
           "minutes": 10,
           "xp": 25,
@@ -2128,9 +4275,9 @@
       ]
     },
     {
-      "slug": "math-18-data-shapes",
+      "slug": "math-19-data-shapes",
       "title": "Data & Shapes",
-      "summary": "Scaled Bar Graphs. Quadrilateral Family Tree. Line Plots & Measuring Data.",
+      "summary": "Scaled Picture Graphs. Scaled Bar Graphs. Quadrilateral Family Tree. Line Plots & Measuring Data.",
       "big_idea": "Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.",
       "quarter": 4,
       "standards": [
@@ -2157,31 +4304,34 @@
       ],
       "pearls": [
         {
-          "slug": "math-18-1-scaled-bar-graphs",
-          "title": "Scaled Bar Graphs",
+          "slug": "math-19-1-scaled-picture-graphs",
+          "title": "Scaled Picture Graphs",
           "difficulty": 3,
           "is_core": true,
-          "minutes": 15,
+          "minutes": 12,
           "xp": 10,
           "concept_tags": [
             "data",
-            "graphs",
-            "scale"
+            "picture_graphs",
+            "scale",
+            "multiplication"
           ],
           "interest_tags": [
             "animals",
-            "sports"
+            "nature"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "math-7-3-picture-graphs"
+          ],
           "spark": {
-            "hook": "A graph shows 3 dog icons for 'beagles', but each icon means 5 dogs. How many beagles really came to the park?",
-            "concept": "On a **scaled graph**, each mark stands for more than one. Read the **key** first. With 1 icon = 5, three icons = 15. Half an icon = 2 or 3? Look for half-icons meaning half the scale.",
-            "narration": "A graph shows 3 dog icons for 'beagles', but each icon means 5 dogs. How many beagles really came to the park? On a scaled graph, each mark stands for more than one. Read the key first. With 1 icon = 5, three icons = 15. Half an icon = 2 or 3? Look for half-icons meaning half the scale.",
-            "parent_tip": "Collect real data (cars by colour on a walk). Your own data is always more interesting.",
+            "hook": "You counted 40 sparrows. Drawing 40 little birds would take forever. What if one picture stood for 5 birds?",
+            "concept": "In a **scaled picture graph**, each picture stands for **more than one**. The **key** tells you how many: if 🐦 = 5 birds, then 4 pictures = 4 × 5 = **20** birds. A **half picture** means half the amount: half of 5 is 2 and a half, so scales of **2 or 10** make halves easier. Choose a scale that fits your data: big numbers need a bigger scale. Always read the key first!",
+            "narration": "You counted 40 sparrows. Drawing 40 little birds would take forever. What if one picture stood for 5 birds? In a scaled picture graph, each picture stands for more than one. The key tells you how many: if 🐦 = 5 birds, then 4 pictures = 4 × 5 = 20 birds. A half picture means half the amount: half of 5 is 2 and a half, so scales of 2 or 10 make halves easier. Choose a scale that fits your data: big numbers need a bigger scale. Always read the key first!",
+            "parent_tip": "Compare with Grade 2 picture graphs where 1 picture = 1. Ask 'Why did we change the key?' CCSS 3.MD.B.3.",
             "cpa": {
-              "concrete": "Survey the family's favourite fruits and make a pictograph with stickers.",
-              "pictorial": "Redraw it as a bar graph with a scale of 2.",
-              "abstract": "Compare: 'how many more' = subtract bar heights."
+              "concrete": "Count objects into groups of 5 and replace each group with one sticker.",
+              "pictorial": "Draw a picture graph with a key where each symbol = 2.",
+              "abstract": "Total = number of symbols × key value."
             }
           },
           "check": {
@@ -2190,10 +4340,116 @@
             "items": [
               {
                 "kind": "number",
-                "prompt": "Each ★ = 4 votes. Pizza got ★★★★★. How many votes?",
-                "answer": 20,
-                "explain": "5 × 4."
+                "prompt": "In a graph, ⭐ = 10 votes. Pizza has 6 stars. How many votes?",
+                "answer": 60,
+                "explain": "6 × 10."
               },
+              {
+                "kind": "number",
+                "prompt": "⭐ = 4 apples. Half a star means how many apples?",
+                "answer": 2,
+                "explain": "Half of 4."
+              },
+              {
+                "kind": "number",
+                "prompt": "🐦 = 5. Sparrows: 7 birds pictured. Robins: 3 birds pictured. How many more sparrows than robins?",
+                "answer": 20,
+                "explain": "(7 − 3) × 5 = 20."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You counted 80 cars. Which key is the best choice?",
+                "choices": [
+                  "Each picture = 1 car",
+                  "Each picture = 10 cars",
+                  "Each picture = 3 cars"
+                ],
+                "answer": 1,
+                "hint": "How many pictures would each key need?",
+                "explain": "8 pictures is easy to draw and read."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why you must read the key before reading a picture graph.",
+                "look_for": [
+                  "Each picture may stand for more than one",
+                  "Multiply by the key",
+                  "Gives an example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "● = 2. Five dots show how many?",
+                "answer": 10,
+                "explain": "5 × 2."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Drawing 40 birds would take forever. Let's use a key!"
+            },
+            {
+              "kind": "do",
+              "text": "Count 20 objects. Make groups of 5. Put one sticker for each group."
+            },
+            {
+              "kind": "ask",
+              "text": "How many stickers did you use? What does each sticker stand for?"
+            },
+            {
+              "kind": "say",
+              "text": "In a scaled picture graph, one picture stands for more than one. Read the key first!"
+            },
+            {
+              "kind": "ask",
+              "text": "If each picture is 4, what does half a picture mean?"
+            }
+          ]
+        },
+        {
+          "slug": "math-19-2-scaled-bar-graphs",
+          "title": "Scaled Bar Graphs",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "data",
+            "bar_graphs",
+            "scale",
+            "comparison"
+          ],
+          "interest_tags": [
+            "animals",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-19-1-scaled-picture-graphs",
+            "math-7-4-bar-graphs"
+          ],
+          "spark": {
+            "hook": "Your class counted 35 dogs at the park and 20 cats. A bar graph with squares of 1 would need 35 squares. How can a graph go up by 5s instead?",
+            "concept": "A **scaled bar graph** has a number line up the side (the **scale**) that counts by 2s, 5s, 10s or more. Read a bar by looking straight across from its top to the scale. If the top lands **between** two lines, find the halfway value: halfway between 30 and 40 is **35**. To compare, **subtract** bar values: \"how many more\" or \"how many fewer\". Choose a scale so the tallest bar fits and the lines are easy to read. Always give a graph a **title** and **labels**.",
+            "narration": "Your class counted 35 dogs at the park and 20 cats. A bar graph with squares of 1 would need 35 squares. How can a graph go up by 5s instead? A scaled bar graph has a number line up the side (the scale) that counts by 2s, 5s, 10s or more. Read a bar by looking straight across from its top to the scale. If the top lands between two lines, find the halfway value: halfway between 30 and 40 is 35. To compare, subtract bar values: \"how many more\" or \"how many fewer\". Choose a scale so the tallest bar fits and the lines are easy to read. Always give a graph a title and labels.",
+            "parent_tip": "Collect real data (car colours on a walk). Ask him to choose the scale and defend it.",
+            "cpa": {
+              "concrete": "Survey family favourites; redraw your picture graph as a bar graph with a scale of 2, then 5.",
+              "pictorial": "Draw bars on grid paper; label the scale, title and categories.",
+              "abstract": "How many more = taller bar − shorter bar."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
               {
                 "kind": "number",
                 "prompt": "A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer?",
@@ -2206,11 +4462,37 @@
                 "choices": [
                   "30",
                   "35",
-                  "40",
-                  "3.5"
+                  "40"
                 ],
                 "answer": 1,
+                "hint": "What number is in the middle of 30 and 40?",
                 "explain": "Halfway between 30 and 40."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Your biggest count is 48. Which scale fits best?",
+                "choices": [
+                  "Count by 1s",
+                  "Count by 5s or 10s",
+                  "Count by 100s"
+                ],
+                "answer": 1,
+                "explain": "The bar fits without being tiny."
+              },
+              {
+                "kind": "number",
+                "prompt": "Bars show 15 apples, 25 bananas and 10 pears. How many fruits altogether?",
+                "answer": 50,
+                "explain": "15 + 25 + 10."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Make a bar graph of four favourites in your family and say two things it shows.",
+                "look_for": [
+                  "Has title, labels and a scale",
+                  "Bars match the data",
+                  "States a comparison"
+                ]
               }
             ]
           },
@@ -2219,16 +4501,38 @@
             "items": [
               {
                 "kind": "number",
-                "prompt": "Each 🍎 = 2. Row has 7 apples. How many?",
-                "answer": 14,
-                "explain": "7 × 2."
+                "prompt": "Scale counts by 2s. A bar ends one line above 8. What is it?",
+                "answer": 10,
+                "explain": "8 + 2."
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Bar graphs can count by 2s, 5s or 10s up the side!"
+            },
+            {
+              "kind": "do",
+              "text": "Survey your family's favourite fruit. Make a bar graph that counts by 2s."
+            },
+            {
+              "kind": "ask",
+              "text": "A bar ends halfway between 30 and 40. What number is that?"
+            },
+            {
+              "kind": "ask",
+              "text": "How many more people chose the top fruit than the bottom one? Did you add or subtract?"
+            },
+            {
+              "kind": "do",
+              "text": "Give your graph a title and labels so anyone can read it."
+            }
+          ]
         },
         {
-          "slug": "math-18-2-quadrilateral-family-tree",
+          "slug": "math-19-3-quadrilateral-family-tree",
           "title": "Quadrilateral Family Tree",
           "difficulty": 3,
           "is_core": true,
@@ -2244,7 +4548,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-18-1-scaled-bar-graphs"
+            "math-19-2-scaled-bar-graphs"
           ],
           "spark": {
             "hook": "Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.",
@@ -2326,10 +4630,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Four-sided shapes are a big family with cousins and twins!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a square from 4 straws and pipe cleaner corners. Gently squish it."
+            },
+            {
+              "kind": "ask",
+              "text": "Is it still a four-sided shape? Are all sides still equal? What shape is it now?"
+            },
+            {
+              "kind": "say",
+              "text": "You made a rhombus! A square is a special rhombus AND a special rectangle."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a family tree: quadrilateral at the top, then parallelogram, then rectangle and rhombus, then square."
+            },
+            {
+              "kind": "ask",
+              "text": "Is every square a rectangle? Is every rectangle a square?"
+            }
+          ]
         },
         {
-          "slug": "math-18-3-line-plots-measuring-data",
+          "slug": "math-19-4-line-plots-measuring-data",
           "title": "Line Plots & Measuring Data",
           "difficulty": 3,
           "is_core": false,
@@ -2344,7 +4674,7 @@
             "nature"
           ],
           "prerequisites": [
-            "math-18-2-quadrilateral-family-tree"
+            "math-19-3-quadrilateral-family-tree"
           ],
           "spark": {
             "hook": "Measure 10 leaves from the backyard to the nearest half inch. What size is most common?",
@@ -2390,12 +4720,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's measure things and show them on a line plot!"
+            },
+            {
+              "kind": "do",
+              "text": "Measure 10 pencils or crayons to the nearest centimetre. Write each length."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a number line. Put an X above the number for each measurement."
+            },
+            {
+              "kind": "ask",
+              "text": "Which length has the most Xs? What's the longest minus the shortest?"
+            },
+            {
+              "kind": "say",
+              "text": "That difference is called the range!"
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-18-osce-backyard-bird-survey",
+          "slug": "math-19-osce-backyard-bird-survey",
           "title": "The Backyard Bird Survey",
           "minutes": 10,
           "xp": 25,
@@ -2446,7 +4798,7 @@
       ]
     },
     {
-      "slug": "math-19-problem-solving",
+      "slug": "math-20-problem-solving",
       "title": "Problem-Solving Strategies",
       "summary": "Two-Step Problems with Bar Models. Patterns & Function Machines. Work Backwards. Logic Grids.",
       "big_idea": "Good problem solvers have a toolkit — draw it, make a table, work backwards, look for a pattern — and they choose the right tool.",
@@ -2479,7 +4831,7 @@
       ],
       "pearls": [
         {
-          "slug": "math-19-1-two-step-problems-bar",
+          "slug": "math-20-1-two-step-problems-bar",
           "title": "Two-Step Problems with Bar Models",
           "difficulty": 3,
           "is_core": true,
@@ -2547,10 +4899,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some problems have two steps. A bar model shows both!"
+            },
+            {
+              "kind": "ask",
+              "text": "You have $50 and buy 3 books for $8 each. What do you need to find first?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a bar for $50. Draw 3 small bars for the books, and a mystery bar for what's left."
+            },
+            {
+              "kind": "ask",
+              "text": "Step 1: how much did the books cost? Step 2: how much is left?"
+            },
+            {
+              "kind": "say",
+              "text": "Estimate to check: about $25 for books, so about $25 left. Does your answer match?"
+            }
+          ]
         },
         {
-          "slug": "math-19-2-patterns-function-machines",
+          "slug": "math-20-2-patterns-function-machines",
           "title": "Patterns & Function Machines",
           "difficulty": 3,
           "is_core": true,
@@ -2566,7 +4940,7 @@
             "robots"
           ],
           "prerequisites": [
-            "math-19-1-two-step-problems-bar"
+            "math-20-1-two-step-problems-bar"
           ],
           "spark": {
             "hook": "A robot takes in 3 and spits out 10. It takes in 5 and spits out 16. What is the robot doing?",
@@ -2620,10 +4994,32 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A function machine has a secret rule. Can you crack it?"
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up is the machine. Give it a number, and it gives one back using a secret rule."
+            },
+            {
+              "kind": "ask",
+              "text": "Write the ins and outs in a table. What pattern do you see?"
+            },
+            {
+              "kind": "do",
+              "text": "Test your guess with a new number before you say the rule."
+            },
+            {
+              "kind": "ask",
+              "text": "Now you be the machine. Can your grown-up crack your rule?"
+            }
+          ]
         },
         {
-          "slug": "math-19-3-work-backwards",
+          "slug": "math-20-3-work-backwards",
           "title": "Work Backwards",
           "difficulty": 4,
           "is_core": true,
@@ -2638,7 +5034,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-19-2-patterns-function-machines"
+            "math-20-2-patterns-function-machines"
           ],
           "spark": {
             "hook": "I'm thinking of a number. I doubled it, added 6, and got 20. What was my number? Rewind the tape!",
@@ -2689,10 +5085,36 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "When you know the ending, you can rewind to the start!"
+            },
+            {
+              "kind": "say",
+              "text": "\"I think of a number, double it, then add 6. I get 20.\" What was my number?"
+            },
+            {
+              "kind": "ask",
+              "text": "What's the last thing that happened? How do you undo adding 6?"
+            },
+            {
+              "kind": "do",
+              "text": "Go backwards: 20 − 6 = 14. Now undo doubling."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the opposite of doubling? So what was the start number?"
+            },
+            {
+              "kind": "say",
+              "text": "Every operation has an undo button, called its inverse!"
+            }
+          ]
         },
         {
-          "slug": "math-19-4-logic-grids",
+          "slug": "math-20-4-logic-grids",
           "title": "Logic Grids",
           "difficulty": 4,
           "is_core": false,
@@ -2708,7 +5130,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "math-19-3-work-backwards"
+            "math-20-3-work-backwards"
           ],
           "spark": {
             "hook": "Three friends, three pets, three clues. Who owns the parrot? A grid will crack the case.",
@@ -2772,12 +5194,34 @@
               }
             ]
           },
-          "depth": "full"
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Logic grids help you solve tricky who-has-what puzzles!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 3 × 3 grid with three names down the side and three pets across the top."
+            },
+            {
+              "kind": "say",
+              "text": "Clue: \"Ava doesn't have the cat.\" Put an X where Ava meets cat."
+            },
+            {
+              "kind": "ask",
+              "text": "When you put a tick in a box, what can you do with the rest of that row and column?"
+            },
+            {
+              "kind": "do",
+              "text": "Keep using the clues until each person has exactly one pet."
+            }
+          ]
         }
       ],
       "osce_stations": [
         {
-          "slug": "math-19-osce-treasure-map-code",
+          "slug": "math-20-osce-treasure-map-code",
           "title": "The Treasure Map Code",
           "minutes": 10,
           "xp": 25,

@@ -10,6 +10,7 @@ p:
   hook: 1,000 − 1 is easy. But 1,003 − 457 makes people panic about borrowing across zeros. Let's make it calm.
   idea: 'When a place is empty, **unbundle** from the next bigger place: 1,003 = 9 hundreds + 9 tens + 13 ones. Or **count up** from 457 to 1,003. Same answer, two roads.'
   cpa: ['Use play money: break a $1,000 bill into hundreds, tens and ones.', Draw place-value discs and trade across the zeros., '1,003 − 457 = 546.']
+  k: ["Zeros in subtraction look scary, but they're just empty places!", "do: Use play money: $1,003. Take away $457. You need to break bigger bills!", "ask: There are no tens or hundreds to borrow from. What do you break first?", "1,003 is the same as 9 hundreds, 9 tens and 13 ones. Now subtract each place!", "do: Try a second way: count up from 457 to 1,003 in friendly jumps.", "ask: Did both ways give the same answer? Which way do you like better?"]
   tip: If he panics at zeros, switch to counting up. Then show the algorithm does the same trades.
   q: ['# 600 − 247 = ? = 353 :: Count up: 247 → 250 (3) → 300 (50) → 600 (300).', '# 1,003 − 457 = ? = 546 :: Trade 1 thousand → 9 hundreds, 9 tens, 10 ones.', '? Which is the same as 500 − 128? | *499 − 127 | 500 − 127 | 501 − 128 | 400 − 28 :: Subtract 1 from both: the gap is unchanged, and 499 needs no regrouping.']
   r: ['# 300 − 165 = ? = 135 :: 165 → 200 (35) → 300 (100).']
@@ -20,6 +21,7 @@ p:
   hook: How big is a 7-by-23 rug? Cut it into a 7-by-20 piece and a 7-by-3 piece and the problem shrinks.
   idea: 'The **area model** draws a rectangle and splits the long side by place value: `7 × 23 = 7 × 20 + 7 × 3 = 140 + 21 = 161`. It''s the distributive property you already know, made bigger.'
   cpa: ['Build 7 × 23 with base-ten blocks: 7 rows of 2 tens and 3 ones.', Draw the rectangle with parts 7×20 and 7×3., 7 × 23 = 140 + 21 = 161.]
+  k: ["Big multiplication is just two easier ones stuck together!", "do: Draw a rectangle for 7 × 23. Split the long side into 20 and 3.", "ask: What's 7 × 20? What's 7 × 3?", "Add the parts: 140 + 21 = 161. It's the distributive property again!", "do: Try 6 × 34 with your own area model."]
   tip: Let him draw boxes freely; they don't need to be to scale. The split is what matters.
   q: ['# 6 × 34 = ? = 204 :: 6 × 30 = 180, 6 × 4 = 24.', '# 4 × 125 = ? = 500 :: 4 × 100 + 4 × 25 = 400 + 100.', '? Which parts make 8 × 52? | 8 × 50 and 8 × 5 | *8 × 50 and 8 × 2 | 8 × 5 and 8 × 2 | 80 × 52 :: Split 52 into 50 + 2.']
   r: ['# 3 × 47 = ? = 141 :: 120 + 21.']
@@ -30,6 +32,7 @@ p:
   hook: The short multiplication algorithm looks like magic. It's really the area model, written in a tiny space.
   idea: In `47 × 6`, the algorithm does 6 × 7 = 42 (write 2, carry 4 tens), then 6 × 4 tens = 24 tens, plus 4 = 28 tens. The **carry** is just regrouping from the area model.
   cpa: [Do 47 × 6 with place-value discs and trade 42 ones., Write the area model beside the algorithm and match each number., 47 × 6 = 282.]
+  k: ["The standard method is just the area model, written in a short way!", "do: Do 47 × 6 with an area model first: 6 × 40 and 6 × 7.", "do: Now write it as the algorithm: 6 × 7 = 42. Write 2, carry the 4 tens.", "ask: Where did the carried 4 come from in your area model?", "ask: Then 6 × 4 tens is 24 tens, plus the 4 tens you carried. How many tens altogether?"]
   tip: Have him point to where each carried digit 'lives' in the area model.
   q: ['# 58 × 7 = ? = 406 :: 7 × 8 = 56 (carry 5), 7 × 5 = 35 + 5 = 40.', '# 236 × 4 = ? = 944 :: 800 + 120 + 24.', '@ In 47 × 6, what does the little 4 carried above mean? | 4 tens | Came from 42 ones | Added after multiplying the tens']
   r: ['# 39 × 5 = ? = 195 :: 150 + 45.']

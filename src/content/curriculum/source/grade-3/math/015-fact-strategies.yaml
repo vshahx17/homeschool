@@ -1,0 +1,76 @@
+t: Fact Strategies & Fluency
+id: fact-strategies
+qtr: 1
+idea: Every hard fact is built from an easy one. Doubling, using friendly neighbours and spotting square numbers make all 100 facts quick and reliable.
+std: ['CCSS: 3.OA.C.7 Fluently multiply and divide within 100 using strategies', 'CCSS: 3.OA.B.5 Apply properties of operations as strategies to multiply', 'CCSS: 3.OA.D.9 Identify arithmetic patterns', 'Singapore Dimensions (approach): 3A Multiplication tables of 6, 7, 8 and 9 through derived facts', 'Cambridge Primary Mathematics: Stage 3–4 Number — multiplication facts', 'Beast Academy (approach): Strategy over memorisation']
+sum: Learn the times tables through strategies, not rote drill, so every fact can be rebuilt in seconds even if it's forgotten.
+p:
+- t: Doubling Facts: 2s, 4s and 8s
+  id: doubling-facts
+  d: 2
+  m: 12
+  tags: [multiplication, fact_fluency, doubling]
+  int: [puzzles, food]
+  hook: If you know 2 × 7, you secretly already know 4 × 7 and 8 × 7. Want to see the trick?
+  idea: '**×2 is doubling.** **×4 is double, then double again** (4 = 2 × 2). **×8 is double, double, double** (8 = 2 × 2 × 2). So `8 × 7`: double 7 = 14, double 14 = 28, double 28 = **56**. Each doubling is a small, easy step, and it works for every number. This is the associative property hiding inside the times table.'
+  cpa: ['Build 7 with cubes, then keep doubling the pile: 7, 14, 28, 56.', 'Draw a doubling ladder: ×2 → ×4 → ×8.', '8 × 7 = 2 × 2 × 2 × 7 = 56.']
+  k: ["If you can double, you can do the 2s, 4s and 8s!", "×2 is doubling. ×4 is double, then double again. ×8 is double, double, double.", "do: Make a pile of 7 counters. Double it. Double it again. Double it again.", "ask: What did you get after one double? Two? Three? So what are 2 × 7, 4 × 7 and 8 × 7?", "do: Try the doubling ladder for 6: 6, 12, 24, 48. Say it out loud!"]
+  tip: 'Doubling is fast for kids who know doubles from Grade 2. Say the ladder out loud: ''7, 14, 28, 56''.'
+  pre: ['grouping-factors']
+  q: ['# Double, double: 4 × 9 = ? = 36 :: 9 → 18 → 36.', '# Double three times: 8 × 6 = ? = 48 :: 6 → 12 → 24 → 48.', '? Why does ×4 mean "double, then double again"? | *Because 4 = 2 × 2 | Because 4 is even | Because 4 + 4 = 8 :: Two doublings make ×4. ;; What is 2 × 2?', '# You know 4 × 7 = 28. What is 8 × 7? = 56 :: Double 28.', '@ Explain how to find 8 × 9 by doubling. | Doubles 9 to 18 | Doubles to 36 | Doubles to 72']
+  r: ['# 4 × 8 = ? = 32 :: 8 → 16 → 32.']
+- t: Building from Friends: 3s, 6s and 9s
+  id: building-from-friends
+  d: 3
+  m: 13
+  tags: [multiplication, fact_fluency, derived_facts, distributive_property]
+  int: [puzzles]
+  hook: 9 × 7 looks scary. But 10 × 7 is easy. How far is 9 × 7 from 10 × 7?
+  idea: 'Use a **friendly fact** next door. **×3 = ×2 + one more group**: `3 × 8 = 16 + 8 = 24`. **×6 = double the ×3 fact**: `6 × 8 = 2 × 24 = 48`, or **×5 plus one more group**: `6 × 8 = 40 + 8 = 48`. **×9 = ×10 minus one group**: `9 × 7 = 70 − 7 = 63`. Check 9s with the pattern: the digits add to 9, and the tens digit is one less than the number you multiplied by.'
+  cpa: ['Make a 10 × 7 array of cubes, then remove one row to show 9 × 7.', 'Draw the ''×10 minus one group'' bar.', '9 × 7 = 10 × 7 − 7 = 63; 6 × 8 = 5 × 8 + 8 = 48.']
+  k: ["Every tricky fact has a friendly fact living right next door!", "ask: You know 10 × 7 = 70. How is 9 × 7 different from 10 × 7?", "9 × 7 is one group of 7 less: 70 − 7 = 63.", "do: Find 6 × 8 using 5 × 8 = 40, plus one more 8.", "do: Find 3 × 9 using 2 × 9 = 18, plus one more 9.", "ask: Which friend fact helped the most? Can you find another way to get 6 × 8?"]
+  tip: 'Ask ''Which friend fact is next door?'' instead of ''Do you remember?'' This turns forgetting into problem solving.'
+  pre: ['doubling-facts', 'distributive-breakup']
+  q: ['# Use 10 × 6 to find 9 × 6. = 54 :: 60 − 6 = 54.', '# Use 5 × 7 to find 6 × 7. = 42 :: 35 + 7 = 42.', '# Use 2 × 9 to find 3 × 9. = 27 :: 18 + 9 = 27.', '? Which is a 9s fact? | 9 × 4 = 38 | *9 × 4 = 36 | 9 × 4 = 34 :: 40 − 4 = 36, and 3 + 6 = 9. ;; Try ×10 minus one group.', '@ Explain two different ways to find 6 × 8. | Uses 5 × 8 + 8 | Uses double 3 × 8 | Both reach 48']
+  r: ['# 9 × 8 = ? = 72 :: 80 − 8 = 72.']
+- t: Zero, One & Square Numbers
+  id: zero-one-squares
+  d: 2
+  m: 12
+  tags: [multiplication, identity, zero_property, square_numbers, patterns]
+  int: [puzzles, art]
+  hook: Multiply any number by 1 and nothing happens. Multiply by 0 and everything vanishes. And some numbers make perfect squares. Why?
+  idea: '**Anything × 1 = itself** (1 group of 7 is 7). **Anything × 0 = 0** (0 groups of 7, or 7 empty groups, is nothing). A **square number** comes from a number times itself: `3 × 3 = 9`, and its array is a perfect **square**. The square numbers up to 100 are **1, 4, 9, 16, 25, 36, 49, 64, 81, 100**. Squares are great anchors: `7 × 8` is one more 7 than `7 × 7 = 49`, so it''s 56.'
+  cpa: ['Build squares from tiles: 1 × 1, 2 × 2, up to 6 × 6.', 'Shade the square numbers on a times table: they make a diagonal.', 'n × n; 7 × 8 = 7 × 7 + 7.']
+  k: ["Some numbers have superpowers in multiplication!", "ask: What is one group of 846? What is zero groups of 846?", "Anything times 1 stays the same. Anything times 0 is 0!", "do: Build squares with tiles: 2 by 2, 3 by 3, 4 by 4. Count each one.", "ask: What do you notice about 4, 9 and 16? What shape do their arrays make?", "Square numbers are great anchors: 7 × 8 is just 7 × 7 plus one more 7!"]
+  tip: 'Square numbers along the diagonal of a times table are a lovely surprise. Let him discover it.'
+  pre: ['patterns-times-table']
+  q: ['# 846 × 1 = ? = 846 :: One group of 846.', '# 999 × 0 = ? = 0 :: Zero groups is zero.', '? Which is a square number? | 12 | *49 | 50 :: 7 × 7 = 49.', '# Use 6 × 6 = 36 to find 6 × 7. = 42 :: 36 + 6 = 42.', '> Put the square numbers in order. | 4 | 9 | 16 | 25 | 36 :: 2×2, 3×3, 4×4, 5×5, 6×6.', '@ Explain why any number times 0 is 0. | Talks about zero groups or empty groups | Gives an example | Says nothing is left to count']
+  r: ['# 8 × 8 = ? = 64 :: A square number.']
+- t: Taming the Last Facts (7s and Friends)
+  id: taming-last-facts
+  d: 3
+  m: 13
+  tags: [multiplication, fact_fluency, strategies, self_assessment]
+  int: [games, puzzles]
+  hook: Once you know 2s, 3s, 4s, 5s, 6s, 8s, 9s, 10s, 0s, 1s and squares, how many facts are left to learn? Fewer than you think!
+  idea: 'Because `3 × 7 = 7 × 3`, every fact you know works **both ways**. After using all the strategies, only a few facts are left, mostly with 7: `7 × 7 = 49`, `7 × 8 = 56` (remember **5, 6, 7, 8**: 56 = 7 × 8). For any stubborn fact, use a **ladder**: start from a fact you know and add or subtract groups. Then practise in **short, spaced bursts** (a few minutes a day) and track only the facts that still feel slow.'
+  cpa: ['Colour every fact you know on a times table; count the blank squares left.', 'Make a personal ''tricky five'' card with a strategy written next to each fact.', '7 × 8 = 7 × 5 + 7 × 3 = 35 + 21 = 56.']
+  k: ["With all your strategies, only a few facts are left. Let's tame them!", "do: Colour every fact you know on a times table. Count how many squares are still blank.", "ask: Were there fewer left than you expected? Why does knowing 3 × 7 also give you 7 × 3?", "Here's a trick: 5, 6, 7, 8 means 56 = 7 × 8.", "do: Make a \"tricky five\" card. Write each tricky fact with the strategy that helps you rebuild it.", "Practise a few minutes every day. Little and often beats one long drill!"]
+  tip: 'Lumi revisits slow facts in later reviews. Two minutes of spaced practice beats twenty minutes of drilling.'
+  pre: ['building-from-friends', 'zero-one-squares']
+  q: ['# 7 × 8 = ? = 56 :: 5, 6, 7, 8: 56 = 7 × 8.', '# 7 × 7 = ? = 49 :: A square number.', '# 7 × 6 = ? = 42 :: 7 × 5 + 7 = 42.', '? You forgot 7 × 9. Which is the best plan? | Guess | *Find 7 × 10 = 70, then take away 7 | Count by 1s :: Use a friendly fact. ;; Which ×10 fact is next door?', '# 3 × 7 × 2 = ? = 42 :: 3 × 2 = 6, and 6 × 7 = 42.']
+  r: ['# 8 × 7 = ? = 56 :: Same as 7 × 8.']
+o:
+- t: The Times-Table Detective Agency
+  id: times-table-detective
+  m: 10
+  set: A blank 10 × 10 multiplication grid, coloured pencils, and a timer (optional, not for speed but for spaced checks).
+  ask: 'Say: ''You''re a detective. Fill in the whole times table, but you may only use strategies (doubling, friendly facts, squares, ×0 and ×1). For each colour, explain the strategy you used. Then find three patterns the table is hiding.'''
+  mat: [Blank 10 × 10 grid, Coloured pencils]
+  tw: '''A suspect claims 8 × 7 = 54. Prove them wrong two different ways.'''
+  r:
+  - {prompt: 'Did they fill the table using named strategies instead of guessing?', '0': Guesses or skips many., '1': Uses one or two strategies., '2': Uses several strategies and names each.}
+  - {prompt: 'Did they find real patterns (even products, 9s digit sums, square diagonal, symmetry)?', '0': None., '1': One pattern., '2': Three patterns explained.}
+  - {prompt: 'Could they disprove 8 × 7 = 54 two ways?', '0': Accepts it., '1': One method., '2': 'Two methods, e.g. doubling 7 three times and noting even × anything is even but 54 ≠ 56.'}
+  ext: Build a 12 × 12 table and find which new facts can be derived from known ones.

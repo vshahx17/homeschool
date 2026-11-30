@@ -11,6 +11,7 @@ p:
   hook: A baker packs muffins in trays of 6. Four trays are on the counter. Counting one by one is slow. Is there a faster way?
   idea: '**Multiplication** counts equal groups. `4 × 6` means 4 groups of 6. An **array** lines the groups up in rows, so you can see the total at a glance: 4 rows of 6 = 24.'
   cpa: [Build 4 rows of 6 with LEGO studs or coins., Draw the array as dots in a grid and circle each row., Write 4 × 6 = 6 + 6 + 6 + 6 = 24.]
+  k: ["Counting one by one is slow. Let's find a faster way!", "do: Make 4 rows with 6 coins in each row.", "ask: How many rows? How many in each row? Say both numbers before you count.", "4 rows of 6 is written 4 × 6. Multiplication counts equal groups!", "do: Turn your array sideways. Now it's 6 rows of 4.", "ask: Did the total change? So what do you know about 4 × 6 and 6 × 4?"]
   tip: Ask 'How many groups? How many in each group?' before he multiplies. Saying both numbers out loud prevents mix-ups later.
   q: ['? Which picture shows 3 × 5? | 3 rows of 5 dots | *3 rows of 5 dots, or 5 rows of 3 dots | 3 dots and 5 dots | 8 dots :: Both arrays hold 15 dots; turning an array doesn''t change it.', '# A garden has 7 rows with 4 carrots in each row. How many carrots? = 28 :: 7 groups of 4 is 28.', '@ Explain why 6 × 3 and 3 × 6 have the same answer. | Turns the array sideways | Same number of dots | Rows and columns swap']
   r: ['# 5 boxes hold 8 crayons each. How many crayons? = 40 :: 5 × 8 = 40.']
@@ -22,10 +23,25 @@ p:
   hook: Nobody remembers 7 × 8 forever. But everybody knows 7 × 5 and 7 × 3. Can two easy facts build a hard one?
   idea: Cut an array into two smaller arrays. `7 × 8 = 7 × 5 + 7 × 3 = 35 + 21 = 56`. This is the **distributive property**, and it's the secret engine behind all big multiplication.
   cpa: [Make a 7 × 8 array of square tiles and slide a ruler between columns 5 and 6., Draw the rectangle split into 7 × 5 and 7 × 3 and label each part., 7 × 8 = (7 × 5) + (7 × 3) = 56.]
+  k: ["Hard facts can be built from two easy ones!", "do: Draw a 7 by 8 array on grid paper. Draw a line after the 5th column.", "ask: What are the two smaller arrays? Can you find each one?", "7 × 5 is 35 and 7 × 3 is 21. Add them: 56. So 7 × 8 = 56!", "ask: Could you cut it somewhere else? Try it. Do you get the same total?"]
   tip: Let him choose where to cut. There are many right splits; asking 'Why did you cut there?' builds number sense.
   q: ['? Which split equals 6 × 9? | 6 × 4 + 6 × 4 | *6 × 5 + 6 × 4 | 6 × 9 + 6 × 1 | 5 × 9 + 1 × 4 :: 5 + 4 = 9, so 6 × 5 + 6 × 4 covers all 9 columns.', '# Use 8 × 10 to find 8 × 9. = 72 :: 8 × 10 = 80, take away one group of 8: 72.', '# 4 × 13 = 4 × 10 + 4 × 3 = ? = 52 :: 40 + 12 = 52.']
   r: ['# Split 7 × 6 into 7 × 5 + 7 × 1. What is it? = 42 :: 35 + 7 = 42.']
   id: distributive-breakup
+- t: Grouping Factors (The Associative Trick)
+  id: grouping-factors
+  d: 3
+  m: 13
+  tags: [multiplication, associative_property, mental_math, properties]
+  int: [building, puzzles]
+  hook: A box holds 2 layers of chocolates. Each layer has 3 rows of 5. Some people find 2 × 3 first, some find 3 × 5 first. Who gets the right answer?
+  idea: 'When you multiply three numbers, you can **group** them any way you like and the product stays the same: `(2 × 3) × 5 = 2 × (3 × 5) = 30`. This is the **associative property**. Smart multipliers pick the grouping that makes friendly numbers: `5 × 7 × 2` is easiest as `(5 × 2) × 7 = 10 × 7 = 70`. Combine it with the **commutative property** (order doesn''t matter) to move factors next to their best friends.'
+  cpa: [Build a box of 2 layers × 3 rows × 5 cubes; count it two different ways., Draw the layers as two 3 × 5 arrays side by side., (2 × 3) × 5 = 2 × (3 × 5) = 30.]
+  k: ["When you multiply three numbers, you get to choose which two go first!", "do: Build a box with cubes: 2 layers, each with 3 rows of 5.", "ask: Count it two ways: first 2 × 3 and then × 5, or first 3 × 5 and then × 2. Same total?", "Grouping doesn't change the answer. So pick the grouping that's easiest!", "ask: For 5 × 7 × 2, which two numbers make a friendly 10?", "do: Solve 4 × 9 × 25 by finding the friendly pair first."]
+  tip: Ask 'Which two numbers make a 10?' before every three-factor problem. Finding 5 × 2 first becomes a habit.
+  pre: [equal-groups-arrays]
+  q: ['# Find 5 × 9 × 2 the smart way. = 90 :: 5 × 2 = 10, and 10 × 9 = 90.', '? Which grouping makes 4 × 7 × 25 easiest? | (4 × 7) × 25 | *(4 × 25) × 7 | 4 × (7 × 25) :: 4 × 25 = 100, then 100 × 7 = 700. ;; Which two numbers make 100?', '? Is (3 × 4) × 2 equal to 3 × (4 × 2)? | *Yes, both are 24 | No, the first is bigger | No, the second is bigger :: Grouping doesn''t change the product.', '# A crate has 3 layers. Each layer is 4 rows of 6 apples. How many apples? = 72 :: 3 × 4 × 6 = 12 × 6 = 72.', '@ Explain why 2 × 8 × 5 is easy to do in your head. | Groups 2 and 5 to make 10 | Then multiplies 10 × 8 | Says grouping or order doesn''t change the answer']
+  r: ['# 5 × 6 × 2 = ? = 60 :: (5 × 2) × 6 = 60.']
 - t: Patterns in the Times Table
   d: 3
   tags: [multiplication, patterns, even_odd]
@@ -33,6 +49,7 @@ p:
   hook: The times table hides secret patterns. Some columns are always even. One column's digits always add to 9. Detectives, find them!
   idea: A multiplication table is full of **patterns**. Even × anything is even. The 9s digits add to 9 (18, 27, 36). The 5s end in 0 or 5. Patterns let you check answers without recalculating.
   cpa: ['Colour a 10 × 10 times table: even products one colour, odd another.', Shade the 9s row and write the digit sums underneath., 'Rule: odd × odd = odd; anything with an even factor is even.']
+  k: ["The times table is full of secret patterns. Let's be detectives!", "do: Fill in a times table. Colour every even product one colour and every odd product another.", "ask: Which rows are all even? Why do you think that happens?", "do: Look at the 9s: 18, 27, 36, 45. Add the two digits of each one.", "ask: What do you notice? How could this pattern help you check your answers?"]
   tip: Print a blank 10 × 10 grid. Filling it while hunting patterns is more memorable than flashcards.
   q: ['? Which product must be odd? | 4 × 7 | 6 × 5 | *7 × 9 | 8 × 3 :: Only odd × odd gives an odd product.', '? Is 6 × 7 = 43 possible? | Yes | *No, it must be even | No, it must end in 5 | Only sometimes :: 6 is even, so 6 × 7 must be even. 43 is odd.', '# The digits of 9 × 7 add up to what? = 9 :: 63 → 6 + 3 = 9.']
   r: ['? Which is a 9s fact? | 46 | *54 | 56 | 64 :: 5 + 4 = 9, and 54 = 9 × 6.']
@@ -44,6 +61,7 @@ p:
   hook: If 3 × 4 = 12, what is 30 × 4? What about 300 × 4? Every place-value bundle gets multiplied too.
   idea: '`30 × 4` is 3 tens × 4 = 12 tens = **120**. Multiplying by tens shifts every digit one place left. It''s not ''adding a zero''; it''s bundles getting bigger.'
   cpa: ['Use 10-rods: 4 groups of 3 rods = 12 rods = 120.', Draw place-value columns and slide 12 into the tens., 30 × 4 = 3 × 4 × 10 = 120.]
+  k: ["If you know 3 × 4, you secretly know 30 × 4 and 300 × 4!", "do: Make 4 groups of 3 ten-rods (or 3 bundles of 10 sticks).", "ask: How many tens do you have? So what is 30 × 4?", "12 tens is 120. The digits move one place to the left because the bundles are ten times bigger.", "ask: What would 300 × 4 be? How many hundreds is that?"]
   tip: Avoid 'just add a zero'. It breaks with decimals later. Say 'twelve tens' instead.
   q: ['# 60 × 7 = ? = 420 :: 6 × 7 = 42, so 6 tens × 7 = 42 tens = 420.', '# 200 × 5 = ? = 1000 :: 2 hundreds × 5 = 10 hundreds = 1,000.', '? 40 × 50 = ? | 200 | *2,000 | 20,000 | 90 :: 4 × 5 = 20; tens × tens = hundreds, so 20 hundreds.']
   r: ['# 80 × 3 = ? = 240 :: 8 tens × 3 = 24 tens.']
