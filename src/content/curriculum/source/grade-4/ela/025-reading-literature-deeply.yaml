@@ -1,0 +1,71 @@
+t: Reading Literature Deeply
+id: reading-literature-deeply
+qtr: 1
+idea: Deep readers infer what characters think and want, summarise without losing the meaning, and notice the same big themes appearing in stories from every culture.
+std: ['CCSS: RL.4.1 Refer to details and examples when inferring', 'CCSS: RL.4.2 Determine theme and summarise', 'CCSS: RL.4.3 Describe character, setting or event in depth', 'CCSS: RL.4.9 Compare themes and patterns across cultures', 'Cambridge Primary English: Stage 5 Reading — inference and themes', 'IB PYP: Language — responding to literature', 'Gifted: Junior Great Books shared inquiry']
+p:
+- t: Inferring Character from Evidence
+  id: character-inference-evidence
+  d: 4
+  m: 13
+  tags: [comprehension, inference, character, evidence]
+  int: [stories, people, mysteries]
+  hook: An author never says 'Maya was jealous.' But by page 10 you're sure she is. How did the author get that idea into your head without saying it?
+  idea: 'Authors **show** character through four kinds of clues: what a character **says**, **does**, **thinks**, and how **others react** to them. An **inference** = text clues + what you already know. Strong readers back each inference with **at least two pieces of evidence** and explain how the evidence proves the trait. Traits are deeper than feelings: *jealous* is a feeling in one scene; *insecure* might be a trait across the whole book. Characters can have **mixed** traits, and traits can **change**.'
+  cpa: ['Make a STEAL chart (Speech, Thoughts, Effect on others, Actions, Looks) for a character in your book.', 'Write ''Trait: ___. Evidence 1: ___. Evidence 2: ___. This shows… ''.', 'Clue + what I know = inference.']
+  k: ["Authors hide a character's personality in clues. Let's be detectives!", "do: Pick a character from a book you're reading. Make a chart: what they say, think, do, and how others react.", "ask: From your clues, what one word describes this character? Not a feeling, a trait.", "do: Find two pieces of evidence that prove your trait. Write the page numbers.", "ask: Is there any evidence that shows a different side of them?", "Real characters, like real people, can be brave AND scared, kind AND stubborn."]
+  tip: Grade 3 tracked how characters change; now he must defend a trait with two pieces of evidence (RL.4.3). Ask 'What in the text makes you say that?'
+  pre: ['ela:character-change', 'ela:questions-while-reading']
+  q: ['? An inference is | *a conclusion from text clues plus what you know | a sentence copied from the book | a guess with no reason | the title :: Clues + knowledge.', '? ''Leo looked away and mumbled when the teacher called his name.'' Leo is most likely | *shy or nervous | angry | proud | bored :: Actions are clues. ;; What do looking away and mumbling suggest?', '? Which is a character TRAIT rather than a feeling in one moment? | upset | surprised | *generous | tired :: Traits last.', '? How many pieces of evidence should support a strong inference? | none | *at least two | exactly ten | only your opinion :: More evidence, stronger claim.', '@ Name a trait for a character you know and prove it with two pieces of evidence. | Names a trait | Two pieces of evidence | Explains the link']
+  r: ['? Which is NOT one of the ways authors show character? | what they say | what they do | how others react | *the page number :: Speech, actions, thoughts, others.']
+- t: Theme & a Summary That Keeps the Meaning
+  id: theme-summary-meaning
+  d: 4
+  m: 13
+  tags: [comprehension, theme, summary, central_message]
+  int: [stories]
+  hook: '"A boy finds a dog, loses it, and finds it again." That''s what happens. But what is the story really about?'
+  idea: 'A **summary** tells the key events; a **theme** tells the **big idea about life** the story shows. Themes are **statements**, not single words: not just *friendship* but *true friends stand by you when things go wrong*. Find a theme by asking: *What does the main character learn? How do they change? What does the ending suggest?* A strong Grade 4 summary includes the main events **and** the theme in one or two final sentences, all in your own words.'
+  cpa: ['Write a topic word for three stories (e.g., courage), then turn each into a full theme statement.', 'Draw a ladder: event → what the character learns → theme.', 'Theme = topic + what the story says about it.']
+  k: ["A story has what happens, and what it means. Let's find both!", "do: Tell what happens in a story you know in 3 sentences.", "ask: What did the main character learn by the end?", "do: Turn a topic word into a theme sentence. Not just 'courage' but 'Courage means ___.'", "ask: What clues from the ending support your theme?", "do: Add your theme as the last sentence of your summary."]
+  tip: Grade 3 found themes; now themes must be statements and be woven into summaries (RL.4.2). Accept different themes if they're supported.
+  pre: [character-inference-evidence, 'ela:finding-theme', 'ela:summarizing-fiction']
+  q: ['? Which is a THEME, not just a topic? | friendship | *Real friends stick together when things are hard. | dogs | the forest :: A theme is a full statement about life.', '? To find a theme, ask | *what the main character learns | how many pages there are | who the author is | what colour the cover is :: Lessons reveal themes. ;; What changes in the character by the end?', '? A strong Grade 4 summary includes | *key events and the theme, in your own words | every event | your favourite quote only | the author''s biography :: Events + meaning.', '@ State a theme from a story you know and support it with one event. | Theme is a full sentence | Supported by an event | Explains the link']
+  r: ['? ''Honesty'' is a | *topic | theme statement | summary | setting :: Make it a sentence to make it a theme.']
+- t: The Hero's Journey Around the World
+  id: heros-journey-cultures
+  d: 4
+  m: 14
+  tags: [literature, myths, theme, compare_cultures]
+  int: [myths, adventure, movies]
+  hook: A Greek hero, a Japanese folk hero and a movie hero from a galaxy far away all follow the same story map. Is that a coincidence?
+  idea: 'Many stories around the world share a pattern called the **hero''s journey**: an ordinary **call to adventure**, a **mentor** who helps, **trials**, a big **challenge**, and a **return home changed**. Heroes like Odysseus (Greece), Momotaro (Japan), Sundiata (Mali) and many movie heroes follow it. Comparing them shows **shared themes** (courage, loyalty, home) and **cultural differences** in what counts as heroic: cleverness, strength, kindness or wisdom.'
+  cpa: [Map a movie you know onto the hero's journey steps on a big circle., 'Make a comparison chart for two heroes from different cultures: call, mentor, trials, return, what they value.', 'Same pattern, different values.']
+  k: ["Stories from all over the world share a secret map! Let's trace it.", "do: Draw a big circle. Label the steps: ordinary world, call to adventure, mentor, trials, big challenge, return home changed.", "do: Map a movie or book you love onto the circle.", "ask: Now read or listen to a folk tale from another culture, like Momotaro or Sundiata. Does it follow the map too?", "do: Compare the two heroes. What does each culture admire most?", "ask: Why do you think people everywhere tell stories like this?"]
+  tip: RL.4.9. Grade 3 compared tricksters and the same tale across cultures. Keep the hero's journey simple: 6 steps.
+  pre: [theme-summary-meaning, 'ela:same-tale-different-cultures', 'ela:allusions-myth']
+  q: ['> Put the hero''s journey in order | Ordinary world | Call to adventure | Trials and a mentor | The biggest challenge | Return home changed', '? A mentor in a hero''s journey is | *someone who helps or teaches the hero | the villain | the hero''s home | the ending :: A guide.', '? Comparing heroes from different cultures can show | *shared themes and different values | that only one culture tells stories | nothing useful | that all heroes are the same person :: Same pattern, different values. ;; What might one culture admire more than another?', '@ Compare two heroes from different cultures. | Names both | One similarity in their journeys | One difference in what makes them heroic']
+  r: ['? At the end of a hero''s journey, the hero usually | *returns home changed | stays exactly the same | forgets everything | never returns :: Transformation.']
+- t: Reading a Whole Novel
+  id: novel-study-tracking
+  d: 4
+  m: 14
+  tags: [comprehension, novels, stamina, tracking]
+  int: [stories, adventure]
+  hook: A 200-page novel has dozens of characters and hundreds of events. How do strong readers keep it all straight in their heads for weeks?
+  idea: 'Reading a whole novel takes **stamina** and **tools**. Keep a **character list** with one-line notes, a **plot map** after each chapter (one sentence per chapter), and a **questions page** for things you wonder. Notice **subplots** (smaller stories inside the big one) and **foreshadowing** (hints about what''s coming). Before each session, **reread your notes** to pick up the thread. At the end, look back: how did the beginning set up the ending?'
+  cpa: [Choose a novel and set up a reading journal with three sections: characters, chapter-by-chapter plot, questions., 'After each chapter, write one sentence and one prediction.', 'Notes → reread notes → read on.']
+  k: ["Let's set up a reading journal so you can keep track of a whole novel!", "do: Pick a novel. Set up three pages: characters, one sentence per chapter, and questions.", "do: After each chapter, add a sentence and one prediction.", "ask: Did anything in an early chapter hint at what happened later? That's foreshadowing!", "ask: Is there a smaller story running alongside the main one?", "do: When you finish, read your journal from the start. How did the beginning set up the ending?"]
+  tip: Choose a novel slightly above his independent level and read some aloud together. Check the journal weekly, not daily.
+  pre: [heros-journey-cultures, 'ela:chapter-books-build']
+  q: ['? Foreshadowing is | *a hint about what will happen later | the last chapter | a list of characters | a summary :: A clue planted early.', '? A subplot is | *a smaller story inside the main story | the title | the main problem | the author''s name :: A secondary storyline.', '? Before starting a new reading session, it helps to | *reread your notes from last time | skip a chapter | start the book over | read only the last page :: Pick up the thread. ;; How can you remember where the story was?', '@ Explain how a reading journal helps you understand a long book. | Tracks characters | Tracks plot | Helps with predictions or questions']
+  r: ['? One sentence per chapter in your journal helps you | *remember the plot | read faster | skip chapters | avoid thinking :: A plot map.']
+o:
+- t: The Book Award Judge
+  id: book-award-judge
+  m: 25
+  set: Choose two short stories or picture books from different cultures that he has read.
+  ask: You're on the judging panel for a children's book award. Write a 1-page recommendation choosing one winner. Describe a main character's trait with evidence, state each book's theme, and explain why your winner's theme matters most.
+  mat: [Two short stories, Paper or a document, Sticky notes for evidence]
+  tw: Another judge says, 'The other book has more action, so it should win.' Write a 3-sentence reply that answers this fairly.
+  r: [Character trait supported with two pieces of evidence., Themes stated as full sentences and supported., 'Fair, reasoned judgement that answers the other judge.']

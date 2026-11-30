@@ -2,14 +2,35 @@ t: The Argument Essay
 id: argument-essay
 qtr: 4
 idea: An argument essay organises a claim, reasons, evidence and counterclaims into paragraphs that lead the reader to a conclusion.
-std: ['CCSS: W.4.1 Opinion with logically ordered reasons', 'CCSS: W.5.1 (extension) Reasons supported by facts and details', 'CCSS: W.4.9 Draw evidence from texts', 'Cambridge Primary English: Stage 5 Persuasive writing', 'IB PYP: Communication skills — writing', 'Gifted: Junior Great Books evaluative writing']
+std: ['CCSS: W.4.9 Draw evidence from literary texts', 'CCSS: W.4.1 Opinion with logically ordered reasons', 'CCSS: W.5.1 (extension) Reasons supported by facts and details', 'CCSS: W.4.9 Draw evidence from texts', 'Cambridge Primary English: Stage 5 Persuasive writing', 'IB PYP: Communication skills — writing', 'Gifted: Junior Great Books evaluative writing']
 p:
+- t: Writing About Reading
+  id: literary-response-paragraph
+  d: 4
+  m: 14
+  tags: [writing, literary_analysis, evidence, paragraph]
+  int: [stories]
+  hook: '"How does the main character change in this story?" Your answer could be one lazy sentence or one powerful paragraph. What makes the difference?'
+  idea: 'A **literary response paragraph** answers a question about a text with a **claim**, **evidence** and **explanation**. Use **RACE**: **R**estate the question, **A**nswer it (your claim), **C**ite evidence (quote or paraphrase, with the page), and **E**xplain how the evidence proves your answer. Strong paragraphs cite **two** pieces of evidence and explain each. Explanations use phrases like *This shows… / This suggests… / This proves…*. End by linking back to the question.'
+  cpa:
+  - Answer a question about a short story aloud using RACE with four fingers
+  - one per step.
+  - {Colour-code a model paragraph: restate}
+  - answer
+  - cite
+  - explain.
+  - RACE + a second CE.
+  k: [Let's turn a lazy answer into a powerful paragraph!, 'ask: How did a character you know change in their story? Say your answer in one sentence.', 'do: Write it as RACE: Restate the question, Answer it, Cite evidence with a page number, Explain how it proves your answer.', 'do: Add a second piece of evidence and explain it too.', 'ask: Does your explanation say WHY the evidence proves your answer, or does it just repeat the quote?', 'do: Read it aloud. Underline your claim and circle your evidence.']
+  tip: W.4.9. Same claim-evidence-reasoning logic as his science CER and Grade 2 persuasion paragraph. Insist on 'This shows…' explanations.
+  pre: ['ela:character-inference-evidence', 'ela:cer-paragraph']
+  q: ['> Put RACE in order | Restate the question | Answer it with a claim | Cite evidence from the text | Explain how the evidence proves it', '? Which is the strongest explanation of evidence? | That''s what it said. | *This shows Maya is brave because she faced her fear to help her brother. | The end. | I liked this part. :: Explains how and why. ;; Which one connects the quote back to the claim?', '? Citing evidence means | *quoting or paraphrasing the text and saying where it is | giving your opinion | copying the whole page | summarising the movie :: Proof from the text.', '@ Answer in a short RACE paragraph: How does the setting affect a character in a story you know? | Restates and answers | Cites evidence | Explains it']
+  r: ['? In RACE, E stands for | *Explain | End | Example | Edit :: Explain how the evidence proves the answer.']
 - t: Thesis & Outline
   d: 3
   tags: [writing, thesis, outline]
   hook: A building needs blueprints. An essay needs an outline.
   idea: 'A **thesis** states your claim and previews reasons: `Schools should start later because students sleep better, learn more and are safer.` The **outline**: intro + thesis, one body paragraph per reason, counterclaim paragraph, conclusion.'
-  k: ["A strong essay is built from a strong thesis and a clear plan!", "ask: What do you think: should schools start later? That's your claim!", "do: Write a thesis with your claim and three reasons: \"Schools should start later because...\"", "do: Make an outline: intro, one paragraph per reason, a counterclaim paragraph, and a conclusion.", "ask: Does every body paragraph support your thesis?"]
+  k: [A strong essay is built from a strong thesis and a clear plan!, 'ask: What do you think: should schools start later? That''s your claim!', 'do: Write a thesis with your claim and three reasons: "Schools should start later because..."', 'do: Make an outline: intro, one paragraph per reason, a counterclaim paragraph, and a conclusion.', 'ask: Does every body paragraph support your thesis?']
   tip: Use a graphic organiser — a 'hamburger' or five boxes — before drafting.
   q: ['? A strong thesis | *makes a clear claim and previews reasons | asks a question | states a fact everyone agrees with | is the title :: Claim + roadmap.', '> Order the essay | Introduction with thesis | Reason 1 paragraph | Reason 2 paragraph | Counterclaim and rebuttal | Conclusion :: Five-paragraph argument.', '@ Write a thesis for ''Should kids have homework?'' | Clear position | Two or three reasons | One sentence']
   r: ['? Each body paragraph should focus on | *one reason with evidence | every reason | the conclusion | a story only :: One idea per paragraph.']
@@ -19,7 +40,7 @@ p:
   tags: [writing, evidence, citation, quotation]
   hook: '"Scientists say kids need 9–12 hours of sleep." Which scientists? Where? Evidence is only strong if readers can trust it.'
   idea: 'Use **quotations** (exact words in quotes) and **paraphrases**, then **explain** how the evidence supports your reason (the ''reasoning bridge''). **Cite** the source: `According to the American Academy of Pediatrics, …`'
-  k: ["Strong arguments use evidence from real sources!", "do: Find one fact from a source that supports one of your reasons.", "do: Write it as a quotation, then as a paraphrase.", "ask: After the evidence, explain how it supports your reason. That's the reasoning bridge!", "do: Name your source: \"According to...\""]
+  k: [Strong arguments use evidence from real sources!, 'do: Find one fact from a source that supports one of your reasons.', 'do: Write it as a quotation, then as a paraphrase.', 'ask: After the evidence, explain how it supports your reason. That''s the reasoning bridge!', 'do: Name your source: "According to..."']
   tip: For every piece of evidence, he must write a 'This shows that…' sentence.
   q: ['? Which introduces evidence best? | I think | *According to NASA, | Everyone knows | Maybe :: Attribution.', '? After a quotation, you should | move on | *explain how it supports your reason | add another quote | end the essay :: Reasoning bridge.', '? Paraphrasing means | copying exactly | *restating in your own words and crediting the source | ignoring sources | inventing facts :: Own words + credit.']
   r: ['? ''This shows that...'' is a | *reasoning bridge | thesis | title | counterclaim :: Explains evidence.']
@@ -30,7 +51,7 @@ p:
   tags: [writing, revision, transitions]
   hook: A first draft is getting it down. A great essay is made in revision.
   idea: 'Revise for **logic** (does each reason support the thesis?), **flow** (transitions: furthermore, in contrast, consequently), **precision** (strong verbs, specific nouns), then **edit** for spelling and punctuation.'
-  k: ["Revising makes good writing great!", "do: Read your essay aloud. Does every reason support your thesis?", "ask: Where do ideas jump without a connection? Add a transition like furthermore or as a result.", "do: Circle three weak words and replace them with precise ones.", "Then edit for spelling and punctuation last!"]
+  k: [Revising makes good writing great!, 'do: Read your essay aloud. Does every reason support your thesis?', 'ask: Where do ideas jump without a connection? Add a transition like furthermore or as a result.', 'do: Circle three weak words and replace them with precise ones.', Then edit for spelling and punctuation last!]
   tip: Read the essay aloud. Ears catch what eyes miss.
   q: ['? Which transition adds a similar point? | *Furthermore | However | Although | Instead :: Addition.', '? Revising is mainly about | spelling only | *improving ideas, organisation and clarity | font | length :: Content first.', '@ Improve: ''Recess is good. It is good because it is fun.'' | Specific reason | Stronger words | Better flow']
   r: ['? ''In contrast'' signals | *a difference | an example | a conclusion | a sequence :: Contrast.']

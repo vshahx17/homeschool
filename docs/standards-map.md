@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 125 of 130 |
-| IB PYP / MYP | 74 of 130 |
-| Common Core (CCSS) | 68 of 130 |
-| Singapore (Dimensions, MOE syllabi) | 54 of 130 |
-| Gifted programs | 43 of 130 |
-| Teaching approach notes | 28 of 130 |
-| NGSS | 28 of 130 |
-| C3 Social Studies | 26 of 130 |
-| California HSS | 25 of 130 |
-| ISTE | 21 of 130 |
-| CSTA Computer Science | 18 of 130 |
-| Cross-curricular | 2 of 130 |
-| Common Sense Media | 2 of 130 |
-| AI4K12 | 2 of 130 |
-| William & Mary | 1 of 130 |
-| Digital literacy | 1 of 130 |
-| Jump$tart Financial Literacy | 1 of 130 |
+| Cambridge Primary / Lower Secondary | 127 of 132 |
+| IB PYP / MYP | 76 of 132 |
+| Common Core (CCSS) | 70 of 132 |
+| Singapore (Dimensions, MOE syllabi) | 55 of 132 |
+| Gifted programs | 44 of 132 |
+| Teaching approach notes | 28 of 132 |
+| NGSS | 28 of 132 |
+| C3 Social Studies | 26 of 132 |
+| California HSS | 25 of 132 |
+| ISTE | 21 of 132 |
+| CSTA Computer Science | 18 of 132 |
+| Cross-curricular | 2 of 132 |
+| Common Sense Media | 2 of 132 |
+| AI4K12 | 2 of 132 |
+| William & Mary | 1 of 132 |
+| Digital literacy | 1 of 132 |
+| Jump$tart Financial Literacy | 1 of 132 |
 
 ## Math
 
@@ -572,6 +572,9 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 4 · Grammar Power-Ups (`ela-26-grammar-power-ups`)
 
+- **CCSS**: L.4.1a Relative pronouns and adverbs
+- **CCSS**: L.4.1f Fragments and run-ons
+- **CCSS**: L.4.2b–c Commas and quotation marks
 - **CCSS**: L.4.1.B Form and use the progressive verb tenses
 - **CCSS**: L.4.1.C Use modal auxiliaries to convey various conditions
 - **CCSS**: L.4.1.D Order adjectives within sentences according to conventional patterns
@@ -586,8 +589,20 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Reading — viewpoint
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · Academic Roots & Allusions (`ela-28-academic-roots`)
+### Grade 4 · Reading Literature Deeply (`ela-28-reading-literature-deeply`)
 
+- **CCSS**: RL.4.1 Refer to details and examples when inferring
+- **CCSS**: RL.4.2 Determine theme and summarise
+- **CCSS**: RL.4.3 Describe character, setting or event in depth
+- **CCSS**: RL.4.9 Compare themes and patterns across cultures
+- **Cambridge Primary English**: Stage 5 Reading — inference and themes
+- **IB PYP**: Language — responding to literature
+- **Gifted**: Junior Great Books shared inquiry
+
+### Grade 4 · Academic Roots & Allusions (`ela-29-academic-roots`)
+
+- **CCSS**: L.4.5a Similes, metaphors and figurative language in context
+- **CCSS**: L.4.5c Synonyms and antonyms (connotation preview)
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
 - **CCSS**: L.4.5.B Idioms, adages and proverbs
 - **CCSS**: RL.4.4 Allusions to mythology
@@ -595,14 +610,14 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Vocabulary — word origins and figurative language
 - **IB PYP**: Language — word study
 
-### Grade 4 · Narrative Craft (`ela-29-narrative-craft`)
+### Grade 4 · Narrative Craft (`ela-30-narrative-craft`)
 
 - **CCSS**: W.4.3 Narratives with technique and description
 - **CCSS**: W.5.3.B (extension) Dialogue and pacing
 - **Cambridge Primary English**: Stage 5 Writing — narrative
 - **IB PYP**: Communication — writing
 
-### Grade 4 · Text Structures in Nonfiction (`ela-30-text-structures`)
+### Grade 4 · Text Structures in Nonfiction (`ela-31-text-structures`)
 
 - **CCSS**: RI.4.5 Text structure
 - **CCSS**: RI.4.3 Explain events and ideas
@@ -611,14 +626,24 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Singapore EL Syllabus**: Primary 4 Reading — text types and features
 - **IB PYP**: Research skills
 
-### Grade 4 · Drama & Shakespeare for Young Readers (`ela-31-drama`)
+### Grade 4 · Reading Nonfiction Deeply (`ela-32-reading-nonfiction-deeply`)
 
+- **CCSS**: RI.4.2 Main idea and summary of informational text
+- **CCSS**: RI.4.3 Explain events, procedures, ideas or concepts
+- **CCSS**: RI.4.8 How an author uses reasons and evidence
+- **Cambridge Primary English**: Stage 5 Reading — non-fiction
+- **IB PYP**: Language — critical reading
+- **Singapore English Language Syllabus**: Primary 4 reading for information
+
+### Grade 4 · Drama & Shakespeare for Young Readers (`ela-33-drama`)
+
+- **CCSS**: RL.4.5 Structural elements of poems: verse, rhythm, meter
 - **CCSS**: RL.4.5 Structural elements of drama
 - **CCSS**: RL.5.7 (extension) Visual and multimedia elements
 - **Cambridge Primary English**: Stage 5 Plays
 - **IB PYP**: Arts — drama
 
-### Grade 4 · Research & Informative Writing (`ela-32-research-writing`)
+### Grade 4 · Research & Informative Writing (`ela-34-research-writing`)
 
 - **CCSS**: W.4.2 Write informative/explanatory texts to examine a topic and convey ideas clearly
 - **CCSS**: W.4.7 Conduct short research projects that build knowledge through investigation of different aspects of a topic
@@ -627,8 +652,9 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary English**: Stage 5 Writing — non-fiction
 - **IB PYP**: Research skills
 
-### Grade 4 · The Argument Essay (`ela-33-argument-essay`)
+### Grade 4 · The Argument Essay (`ela-35-argument-essay`)
 
+- **CCSS**: W.4.9 Draw evidence from literary texts
 - **CCSS**: W.4.1 Opinion with logically ordered reasons
 - **CCSS**: W.5.1 (extension) Reasons supported by facts and details
 - **CCSS**: W.4.9 Draw evidence from texts
@@ -636,8 +662,9 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: Communication skills — writing
 - **Gifted**: Junior Great Books evaluative writing
 
-### Grade 4 · Formal Debate (`ela-34-debate`)
+### Grade 4 · Formal Debate (`ela-36-debate`)
 
+- **CCSS**: SL.4.4–5 Report on a topic with multimedia
 - **CCSS**: SL.4.1 Collaborative discussions
 - **CCSS**: SL.4.3 Identify reasons and evidence a speaker provides
 - **CCSS**: SL.5.4 (extension) Report on a topic sequencing ideas logically

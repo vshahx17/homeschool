@@ -2,7 +2,7 @@ t: Formal Debate
 id: debate
 qtr: 4
 idea: Debate tests ideas in public. Speakers build cases, listen carefully, rebut respectfully and adapt in real time.
-std: ['CCSS: SL.4.1 Collaborative discussions', 'CCSS: SL.4.3 Identify reasons and evidence a speaker provides', 'CCSS: SL.5.4 (extension) Report on a topic sequencing ideas logically', 'Cambridge Primary English: Stage 5 Speaking and Listening', 'IB PYP: Communication and social skills']
+std: ['CCSS: SL.4.4–5 Report on a topic with multimedia', 'CCSS: SL.4.1 Collaborative discussions', 'CCSS: SL.4.3 Identify reasons and evidence a speaker provides', 'CCSS: SL.5.4 (extension) Report on a topic sequencing ideas logically', 'Cambridge Primary English: Stage 5 Speaking and Listening', 'IB PYP: Communication and social skills']
 p:
 - t: Building a Case
   d: 3
@@ -10,7 +10,7 @@ p:
   int: [performing]
   hook: In a debate you might have to argue a side you don't agree with. Why would that make you a better thinker?
   idea: A **debate case** has a clear **resolution** (the statement debated), **contentions** (main arguments) with evidence, and anticipated **rebuttals**. Arguing both sides builds understanding.
-  k: ["Debaters build a case like lawyers!", "ask: Resolution: \"Kids should have homework.\" Which side would you argue?", "do: Write two main arguments (contentions) with evidence for your side.", "do: Now write the best argument for the OTHER side.", "ask: How would you answer that argument? Arguing both sides makes you stronger!"]
+  k: [Debaters build a case like lawyers!, 'ask: Resolution: "Kids should have homework." Which side would you argue?', 'do: Write two main arguments (contentions) with evidence for your side.', 'do: Now write the best argument for the OTHER side.', 'ask: How would you answer that argument? Arguing both sides makes you stronger!']
   tip: Pick light topics first ('Cats are better than dogs') so he can focus on structure.
   q: ['? A resolution is | *the statement being debated | the winner | the timer | a rebuttal :: Topic statement.', '? Contentions are | *the main arguments | questions | insults | judges :: Case pillars.', '@ Give two contentions for ''Every kid should learn an instrument.'' | Two distinct arguments | Each with a reason | Clear']
   r: ['? Arguing the other side helps you | *understand the issue deeply | lose | get confused | nothing :: Perspective-taking.']
@@ -20,7 +20,7 @@ p:
   tags: [debate, listening, rebuttal]
   hook: The best debaters are the best listeners. You can't answer an argument you didn't hear.
   idea: '**Flow** the debate: take notes of each opponent''s point. **Rebut** by naming the point, explaining the flaw (weak evidence, doesn''t follow, missing factor), and giving your counter-evidence. Attack ideas, never people.'
-  k: ["Great debaters listen carefully before they answer!", "do: Your grown-up makes an argument. Take notes of each point as they speak.", "ask: Which point is weakest? Is the evidence weak, or does it not follow?", "do: Rebut it: name the point, explain the flaw, give your counter-evidence.", "Remember: attack ideas, never people!"]
+  k: [Great debaters listen carefully before they answer!, 'do: Your grown-up makes an argument. Take notes of each point as they speak.', 'ask: Which point is weakest? Is the evidence weak, or does it not follow?', 'do: Rebut it: name the point, explain the flaw, give your counter-evidence.', 'Remember: attack ideas, never people!']
   tip: Practise 'say back' — before rebutting, he must restate your point accurately.
   q: ['? A respectful rebuttal starts with | *''My opponent argued that…, but…'' | ''You''re wrong!'' | ignoring them | laughing :: Name, then answer.', '? Attacking the person instead of the argument is | *a logical fallacy (ad hominem) | a strong rebuttal | evidence | allowed :: Address ideas.', '@ Rebut: ''Kids shouldn''t have phones because they''re distracting.'' | Names the point | Gives a flaw or counter | Evidence or example']
   r: ['? Flowing a debate means | *taking notes on each argument | arguing fast | singing | timing only :: Tracking points.']
@@ -32,11 +32,25 @@ p:
   int: [puzzles]
   hook: '"Everyone is doing it, so it must be right." Sounds convincing... but is it logical?'
   idea: '**Fallacies** are faulty reasoning: **bandwagon** (everyone does it), **ad hominem** (attack the person), **false choice** (only two options), **slippery slope** (one step leads to disaster), **hasty generalisation** (one example → all).'
-  k: ["Some arguments sound good but have a hidden flaw!", "ask: \"Everyone has this game, so you should buy it for me.\" What's wrong with that reasoning?", "That's the bandwagon fallacy: just because everyone does it doesn't make it right.", "do: Look at three ads. Can you spot any fallacies?", "ask: \"If we let you stay up 10 minutes later, soon you'll never sleep!\" Which fallacy is that?"]
+  k: [Some arguments sound good but have a hidden flaw!, 'ask: "Everyone has this game, so you should buy it for me." What''s wrong with that reasoning?', 'That''s the bandwagon fallacy: just because everyone does it doesn''t make it right.', 'do: Look at three ads. Can you spot any fallacies?', 'ask: "If we let you stay up 10 minutes later, soon you''ll never sleep!" Which fallacy is that?']
   tip: Spot fallacies in adverts together. Make it a game with points.
   q: ['? ''Everybody has this toy, so you need it too'' is | *bandwagon | ad hominem | slippery slope | false choice :: Popularity ≠ proof.', '? ''If we let you stay up 10 minutes, soon you''ll never sleep!'' is | bandwagon | *slippery slope | hasty generalisation | evidence :: Exaggerated chain.', '? ''I met one rude tourist, so all tourists are rude'' is | *hasty generalisation | false choice | ad hominem | valid :: One example.']
   r: ['? ''Either you love math or you hate it'' is | *false choice | bandwagon | slippery slope | valid :: Ignores other options.']
   id: logical-fallacies
+- t: Presenting with Slides & Media
+  id: multimedia-presentation
+  d: 4
+  m: 14
+  tags: [speaking, presentation, multimedia, audience]
+  int: [technology, science, art]
+  hook: Some slide shows put the audience to sleep. Others make people lean forward. What's the difference?
+  idea: A strong presentation is **organised** (hook, 3 main points, conclusion), **spoken** to the audience (not read from the slide), and **supported** by media. Good slides have **few words**, one big **image** or graph each, and a clear title. Media like a short **audio clip** or **diagram** should **add** to what you say, not repeat it. Speak at a **clear pace**, make **eye contact**, and **practise** with a timer. End by inviting **questions**.
+  cpa: [Make a 5-slide presentation about a topic you've researched; rehearse twice with a timer., 'Sketch slides on paper first: title, one image, five words maximum.', Say it; show it; don't read it.]
+  k: [Let's make a presentation people actually want to watch!, 'do: Choose a topic you know well. Plan a hook, 3 main points and an ending.', 'do: Sketch 5 slides on paper. Each gets one picture and no more than 5 words.', 'ask: Why shouldn''t you put everything you want to say on the slide?', 'do: Build the slides, then practise out loud twice with a timer. Look up at your audience.', 'ask: What question do you think your audience will ask? Be ready!']
+  tip: SL.4.4–5. Pair with a digital-making or science topic. Record a practice run so he can watch himself.
+  pre: [building-case, 'ela:publishing']
+  q: ['? A good slide has | *a clear title, one image and few words | every word of your speech | tiny text and ten pictures | no title :: Simple and visual.', '? While presenting you should | *speak to the audience and glance at slides | read every slide word for word | face the screen | speak as fast as you can :: Eye contact and pace. ;; Who are you talking to?', '? Media in a presentation should | *add to what you say | repeat your words exactly | be as long as possible | replace your talk :: Support, not repeat.', '@ Plan a 3-point presentation on a topic you know. | Has a hook | Three clear points | A conclusion or question invitation']
+  r: ['? Practising with a timer helps you | *fit your time and stay calm | read faster | skip parts | use more slides :: Rehearsal.']
 o:
 - t: The Junior Parliament
   set: Resolution card — 'This house would ban single-use plastic at school.' Timer for 2-minute speeches.
