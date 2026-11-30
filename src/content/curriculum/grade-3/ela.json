@@ -20,8 +20,16 @@
           "ref": "L.3.1.I Simple, compound and complex sentences"
         },
         {
-          "framework": "MCT-style",
+          "framework": "MCT (approach)",
           "ref": "Grammar Town clauses"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Grammar — complex sentences"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Language — written language conventions"
         }
       ],
       "pearls": [
@@ -349,6 +357,18 @@
         {
           "framework": "CCSS",
           "ref": "RL.3.5 Parts of a story"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Reading — fiction structure and character"
+        },
+        {
+          "framework": "Singapore EL Syllabus",
+          "ref": "Primary 3 Reading — narrative texts"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Junior Great Books shared inquiry"
         }
       ],
       "pearls": [
@@ -669,8 +689,16 @@
           "ref": "L.4.4.B Greek and Latin affixes and roots"
         },
         {
-          "framework": "MCT-style",
+          "framework": "MCT (approach)",
           "ref": "Caesar's English roots"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Vocabulary — word origins"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Language — word study"
         }
       ],
       "pearls": [
@@ -1004,6 +1032,14 @@
         {
           "framework": "IB PYP",
           "ref": "Who We Are"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Reading — traditional tales from different cultures"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Junior Great Books folktale series"
         }
       ],
       "pearls": [
@@ -1319,8 +1355,16 @@
           "ref": "L.3.2.C Commas and quotation marks in dialogue"
         },
         {
-          "framework": "MCT-style",
+          "framework": "MCT (approach)",
           "ref": "Music of poetry"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Reading — poetry"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Express Ourselves"
         }
       ],
       "pearls": [
@@ -1626,6 +1670,18 @@
         {
           "framework": "CCSS",
           "ref": "W.3.8 Take brief notes and sort evidence"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Writing — non-fiction"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Research skills"
+        },
+        {
+          "framework": "C3",
+          "ref": "D1.5.3-5 (applied) Determine sources for a question"
         }
       ],
       "pearls": [
@@ -1945,6 +2001,14 @@
         {
           "framework": "IB PYP",
           "ref": "Communication skills"
+        },
+        {
+          "framework": "Cambridge Primary English",
+          "ref": "Stage 4 Speaking and listening — persuasive talk"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "National Speech & Debate elementary habits"
         }
       ],
       "pearls": [

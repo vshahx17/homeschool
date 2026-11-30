@@ -1,0 +1,563 @@
+subject: digital
+title: Digital Making & Technology
+approach: >-
+  Year 3 of the path (advanced Grade 4–6 scope). The leap from blocks to typed Python, from
+  following algorithms to analysing them, from simple circuits to Ohm's law and
+  microcontrollers, and from measured shapes to parametric CAD and printed mechanisms.
+  Networks, cybersecurity and AI literacy prepare him to be a creator, not just a user.
+  Aligned to CSTA 1B and early 2 (grades 3–8), ISTE Student Standards, the Cambridge Primary
+  and Lower Secondary Computing frameworks, AI4K12 Big Ideas and the IB design cycle, with
+  gifted stretch from the USACO Bronze and Bebras challenge styles.
+chapters:
+  - t: Typing Real Code in Python
+    id: python-basics
+    qtr: 1
+    idea: Text languages like Python give exact instructions with precise syntax. Programs use variables, input and output, and the turtle module turns code into drawings he can see.
+    std: ["CSTA: 1B-AP-09 Variables", "CSTA: 1B-AP-10 Sequences, events, loops and conditionals", "CSTA: 2-AP-11 (extension) Clearly named variables of different data types", "Cambridge Lower Secondary Computing: Stage 7 Programming — text-based languages", "ISTE: 5d Computational Thinker — automation", "Gifted: Bebras computational thinking challenge"]
+    p:
+      - t: From Blocks to Text
+        d: 3
+        tags: [python, syntax, print, sequence]
+        int: [coding, games]
+        hook: In Scratch you snap blocks together. Professional programmers type code. What changes when a single typo can stop the whole program?
+        idea: "**Python** is a text language used by scientists, game makers and NASA. Each line is an instruction, run top to bottom. `print('Hello')` shows text. **Syntax** is the grammar: quotes, brackets and spelling must be exact. Error messages are clues, not failures."
+        cpa: ["Write the same program in Scratch and in Python side by side.", "Circle the syntax parts in a printed program: brackets, quotes, colons.", "Exact text, top-to-bottom order."]
+        tip: Use a kid-friendly editor (trinket.io, Thonny or Code with Mu). Make a deliberate typo and read the error together.
+        q:
+          - "? What does print('Hi') do? | *Shows Hi on the screen | Prints on paper | Saves a file | Deletes Hi :: print shows output."
+          - "? print('Hello) causes an error because | *the closing quote is missing | Hello is a bad word | print is misspelled | Python can't print :: Quotes come in pairs."
+          - "> Put the program in order to greet, then count | print('Hi!') | print('Let us count') | print(1) | print(2) :: Lines run top to bottom."
+        r:
+          - "? Python programs run | *line by line from top to bottom | randomly | bottom to top | all at once :: Sequence."
+      - t: Variables & Input
+        d: 3
+        tags: [variables, input, data_types]
+        int: [coding, games]
+        hook: A game remembers your name and score. Where does a program keep things it needs to remember?
+        idea: "A **variable** is a named box holding a value: `score = 0`. You can change it: `score = score + 10`. `input()` asks the user a question. Values have **types**: text (strings like 'Ava'), whole numbers (integers like 7) and decimals (floats like 3.5)."
+        cpa: ["Label paper cups as variables and put number cards inside; 'run' the code by swapping cards.", "Trace a table showing each variable's value after each line.", "name = value."]
+        tip: The trace table habit is gold. Professionals still do it when debugging.
+        q:
+          - "# After these lines run, what is score? score = 5, then score = score + 3, then score = score * 2 = 16 :: (5 + 3) × 2."
+          - "~ Sort by data type | String: 'Hello', 'Ava' / Integer: 7, 42 / Float: 3.5, 0.25 :: Text, whole, decimal."
+          - "? name = input('Your name? ') stores | *whatever the user types | the word name | nothing | a number always :: input returns the typed text."
+        r:
+          - "? In score = 10, score is | *a variable | a function | an error | a loop :: A named box."
+      - t: Turtle Graphics & Loops
+        d: 3
+        tags: [turtle, loops, geometry]
+        int: [art, coding]
+        hook: With just four lines of code, a turtle can draw a perfect square. With five, it can draw a star. How?
+        idea: "The **turtle** module moves a pen: `forward(100)`, `left(90)`. A **for loop** repeats: `for i in range(4):` runs the indented lines 4 times. To draw any regular polygon, turn **360 ÷ sides** degrees each time. **Indentation** shows what's inside the loop."
+        cpa: ["Walk a square on the floor following turtle commands.", "Sketch the shape before running the code; compare.", "Turn angle = 360 ÷ number of sides."]
+        tip: Connects to G4 math angles. Challenge him to predict the shape before running.
+        q:
+          - "# To draw a regular hexagon, how many degrees should the turtle turn each time? = 60 degrees :: 360 ÷ 6."
+          - "? for i in range(5): forward(50) then left(72) draws a | *pentagon | square | circle | triangle :: 5 sides, 72° each."
+          - "? Indented lines under a for loop | *repeat each time the loop runs | run once | are ignored | run first :: Indentation = inside the loop."
+        r:
+          - "? range(4) makes a loop run | *4 times | 3 times | 5 times | forever :: Counting 0, 1, 2, 3."
+      - t: Spirograph Art
+        d: 4
+        x: 1
+        tags: [nested_loops, turtle, generative_art]
+        int: [art, coding]
+        hook: Spin a square a little after drawing it, again and again, and a beautiful flower appears. Can loops make art?
+        idea: "A **nested loop** is a loop inside a loop. The inner loop draws a shape; the outer loop rotates and repeats. Changing one number changes the whole pattern. This is **generative art**."
+        tip: Print his best spirograph and frame it. Ask him to explain the code to a grandparent.
+        q:
+          - "# An outer loop runs 36 times and the inner loop draws a 4-sided square. How many lines are drawn? = 144 :: 36 × 4."
+          - "? To make a full circle of 36 repeated shapes, rotate each time by | *10 degrees | 36 degrees | 90 degrees | 1 degree :: 360 ÷ 36."
+          - "@ Explain how your spirograph code works. | Inner loop draws a shape | Outer loop rotates and repeats | How a number change affects it"
+        r:
+          - "? A loop inside another loop is a | *nested loop | variable | function | bug :: Nested."
+    o:
+      - t: The Polygon Machine
+        set: Open a Python turtle editor (trinket.io or Thonny). Have a blank program ready.
+        ask: Write a program that asks the user how many sides they want and draws that regular polygon. Test it with 3, 5 and 8 sides.
+        mat: ["Computer with a Python turtle editor", "Scratch paper for planning", "Protractor (optional)"]
+        tw: A user types 'five' instead of 5 and the program crashes. Explain why, and how you'd make the program handle it or warn them.
+        r: ["Program uses input, int(), a loop and 360 ÷ sides to draw correct polygons.", "Explains string vs. integer types and proposes a check or friendly message.", "Explains each line of the code in their own words."]
+  - t: Decisions, Functions & Debugging
+    id: functions-debugging
+    qtr: 1
+    idea: Programs make choices with conditionals, reuse code with functions, and get better through systematic debugging. Good programmers break big problems into small named pieces.
+    std: ["CSTA: 1B-AP-11 Decompose problems into subproblems", "CSTA: 1B-AP-15 Test and debug a program", "CSTA: 2-AP-14 (extension) Procedures with parameters", "Cambridge Lower Secondary Computing: Stage 7 Selection and subroutines", "ISTE: 5c Computational Thinker — decomposition", "Gifted: USACO Bronze problem-solving style"]
+    p:
+      - t: If, Elif & Else
+        d: 3
+        tags: [conditionals, boolean_logic, comparison]
+        int: [games, coding]
+        hook: A game says 'Too high!' or 'Too low!' or 'You got it!' How does code decide which one to say?
+        idea: "**Conditionals** let code choose: `if guess > secret:` runs one block, `elif guess < secret:` another, `else:` the last. Comparisons (`>`, `<`, `==`, `!=`) are **True** or **False**. `and` / `or` combine conditions."
+        cpa: ["Play a 'guess my number' game out loud with if/else rules.", "Draw a flowchart with diamond decision shapes.", "== means 'is equal to'; = means 'store'."]
+        tip: The = vs. == mix-up is the #1 beginner bug. Make it a family joke.
+        q:
+          - "? if age >= 10 is True when age is | *10 | 9 | 5 | 0 :: >= includes equal."
+          - "? Which checks if x equals 5? | *x == 5 | x = 5 | x => 5 | x is five :: == compares."
+          - "? temp = 30. if temp > 25 print 'hot', elif temp > 15 print 'warm', else 'cold'. Output? | *hot | warm | cold | hot and warm :: The first True branch wins."
+        r:
+          - "? if raining and cold is True only when | *both are True | either is True | neither is True | it's Tuesday :: and needs both."
+      - t: Functions with Parameters
+        d: 4
+        tags: [functions, parameters, decomposition]
+        int: [coding, art]
+        hook: Instead of writing the house-drawing code ten times for a whole street, what if you could just say 'house' ten times?
+        idea: "A **function** is a named mini-program: `def square(size):` ... then call `square(50)`. A **parameter** (size) lets the same function do slightly different jobs. Functions make code shorter, clearer and easier to fix: **decomposition** in action."
+        cpa: ["Write a 'recipe card' for making a sandwich with a filling parameter.", "Draw a function as a machine: input → process → output.", "def name(parameter):"]
+        tip: Have him build a 'street' program from house(), tree() and car() functions.
+        q:
+          - "? def greet(name): print('Hi ' + name). What does greet('Leo') show? | *Hi Leo | Hi name | greet Leo | nothing :: The parameter becomes 'Leo'."
+          - "? Why use functions? | *Reuse code and make it easier to fix | Make code longer | Make it slower | Hide bugs :: Write once, use many times."
+          - "# def double(n): return n * 2. What is double(double(3))? = 12 :: double(3) = 6, double(6) = 12."
+        r:
+          - "? In def tree(height):, height is a | *parameter | loop | string | bug :: Input to the function."
+      - t: Debugging Like a Detective
+        d: 4
+        tags: [debugging, testing, error_types]
+        int: [detective, coding]
+        hook: The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them?
+        idea: "Bugs come in types: **syntax errors** (Python can't read it), **runtime errors** (crashes while running, like dividing by zero) and **logic errors** (runs but gives wrong answers). Debug with a plan: **reproduce** it, **read the error**, **print** values, change **one thing**, **retest**."
+        cpa: ["Fix 5 'buggy' programs with one bug each.", "Keep a bug journal: bug, clue, fix.", "Reproduce, isolate, fix, retest."]
+        tip: Rubber-duck debugging is real. Have him explain the code line by line to a toy.
+        q:
+          - "~ Sort the bugs | Syntax error: missing colon after if, unclosed bracket / Runtime error: dividing by zero, using an undefined variable / Logic error: average adds but forgets to divide :: Three bug types."
+          - "> Order the debugging steps | Reproduce the bug | Read the error message | Print variable values | Change one thing | Retest :: The detective method."
+          - "? A program for area prints width + height instead of width * height. This is a | *logic error | syntax error | runtime error | feature :: It runs but is wrong."
+        r:
+          - "? Adding print() lines while debugging helps you | *see variable values as the program runs | speed it up | delete bugs automatically | draw :: Look inside."
+      - t: Number Guessing Game
+        d: 4
+        x: 1
+        tags: [while_loop, random, game_design]
+        int: [games, coding]
+        hook: Can you write a game that picks a secret number and tells you 'higher' or 'lower' until you win, counting your guesses?
+        idea: "A **while loop** repeats *until* a condition changes: `while guess != secret:`. `random.randint(1, 100)` picks a number. A counter variable tracks guesses. Combining loops, conditionals and variables makes a real game."
+        tip: Ask him the best guessing strategy. It leads straight into the binary search Pearl.
+        q:
+          - "? A while loop keeps running | *while its condition is True | exactly 10 times | until the screen is full | once :: Condition-controlled."
+          - "? random.randint(1, 6) acts like | *rolling a die | flipping a coin | counting to 6 | drawing a hexagon :: Random 1 to 6."
+          - "@ Describe the best strategy to guess a number from 1 to 100 in the fewest tries. | Guess the middle | Halve the range each time | About 7 guesses"
+        r:
+          - "? while lives > 0: stops when | *lives reaches 0 | lives is 10 | the user types stop | never :: The condition becomes False."
+    o:
+      - t: The Bug Hunt
+        set: Prepare a 15-line Python quiz program with 3 hidden bugs (one syntax, one runtime, one logic).
+        ask: The quiz app is broken. Find and fix all three bugs, keep a bug journal, and explain what type each bug was.
+        mat: ["Computer with the buggy program", "Bug journal sheet", "Pencil"]
+        tw: The quiz now runs, but a friend says the score is wrong when they get every question right. Find the edge case and fix it.
+        r: ["Fixes all three bugs with correct bug types identified.", "Tests the all-correct edge case and fixes the off-by-one or logic flaw.", "Explains the debugging steps used, clearly and in order."]
+  - t: Algorithms: Search & Sort
+    id: algorithms
+    qtr: 2
+    idea: Different algorithms can solve the same problem at very different speeds. Computer scientists compare algorithms by counting steps, and smart strategies like binary search make huge problems small.
+    std: ["CSTA: 1B-AP-08 Compare and refine algorithms", "CSTA: 2-AP-10 (extension) Flowcharts and pseudocode for complex problems", "Cambridge Lower Secondary Computing: Stage 7–8 Searching and sorting algorithms", "CCSS: 4.OA.C.5 Generate and analyse patterns (applied)", "ISTE: 5b Computational Thinker — collect and analyse data", "Gifted: USACO Bronze and CS Unplugged"]
+    p:
+      - t: Linear vs. Binary Search
+        d: 3
+        tags: [linear_search, binary_search, efficiency]
+        int: [games, detective]
+        hook: Finding a word in a dictionary by reading every page would take hours. How do you find it in under a minute?
+        idea: "**Linear search** checks items one by one: simple but slow. **Binary search** works on **sorted** lists: check the middle, throw away the wrong half, repeat. For 1,000 items, linear could take 1,000 checks; binary takes at most **10**."
+        cpa: ["Hide a number behind one of 16 sorted cards; find it by halving.", "Draw a halving tree: 16 → 8 → 4 → 2 → 1.", "Each step halves the problem."]
+        tip: The 'guess my number' game from last chapter is binary search. Make the connection explicit.
+        q:
+          - "# With binary search on 32 sorted items, what is the most number of checks needed? = 6 :: Halving 32 down to 1 takes 5 steps, plus one last check: 6."
+          - "? Binary search only works if the list is | *sorted | short | numbers only | random :: You need order to throw away half."
+          - "? Searching an unsorted pile of 50 photos for one picture, you'd use | *linear search | binary search | no search | bubble sort :: No order means check each."
+        r:
+          - "? Binary search first checks | *the middle item | the first item | the last item | a random item :: Middle, then halve."
+      - t: Sorting Algorithms
+        d: 4
+        tags: [sorting, bubble_sort, selection_sort, algorithms]
+        int: [games, sports]
+        hook: Line up 8 friends by height using only one rule at a time. How many swaps does it take?
+        idea: "**Bubble sort** compares neighbours and swaps if they're out of order, repeating until sorted. **Selection sort** finds the smallest, moves it to the front, then repeats. Both are slow for big lists; **merge sort** (split, sort halves, merge) is much faster."
+        cpa: ["Sort 8 playing cards with bubble sort, counting swaps.", "Record each pass in a table.", "Compare step counts for each method."]
+        tip: Search for 'sorting algorithms visualised' and watch them race. Kids love the merge sort finish.
+        q:
+          - "? Bubble sort works by | *swapping neighbouring items that are out of order | picking random items | splitting in half | not moving items :: Biggest items bubble to the end."
+          - "? Selection sort repeatedly | *finds the smallest remaining item and moves it to the front | swaps neighbours | merges lists | deletes items :: Select the minimum."
+          - "> Sort these numbers smallest to largest | 3 | 8 | 15 | 27 | 42 :: Result of any sort."
+        r:
+          - "? Which is fastest for a huge list? | *Merge sort | Bubble sort | Selection sort | Random shuffle :: Divide and conquer."
+      - t: Counting Steps
+        d: 4
+        tags: [algorithm_efficiency, growth, patterns]
+        int: [math, coding]
+        hook: Two programs both work. One takes 1 second, the other takes 3 years for the same big list. How can we tell before running them?
+        idea: "Computer scientists count **steps** as the input grows. If doubling the list doubles the steps, the algorithm is **linear**. If doubling it adds just one step, it's **logarithmic** (like binary search). If doubling it **quadruples** the steps, it's **quadratic** (like bubble sort). Small differences become huge at scale."
+        cpa: ["Time yourself bubble-sorting 4, 8 and 16 cards.", "Make a table and graph: list size vs. steps.", "Pattern in the table → growth type."]
+        tip: The graph is the lesson. Plot both curves on the same axes.
+        q:
+          - "# A linear search takes 10 steps for 10 items. About how many steps for 1,000 items? = 1000 :: Steps grow with size."
+          - "? If doubling the input adds only one more step, the algorithm grows | *very slowly, like binary search | very fast | not at all | randomly :: Logarithmic."
+          - "@ Explain why a faster algorithm matters more for big lists than small ones. | Small lists are fast either way | Differences grow with size | An example with numbers"
+        r:
+          - "? Bubble sort on a list twice as long takes about | *4 times as many steps | 2 times | the same | half :: Quadratic."
+      - t: Sorting Networks & Parallel Thinking
+        d: 5
+        x: 1
+        tags: [sorting_networks, parallel_computing, unplugged]
+        int: [games, sports]
+        hook: Six people can sort themselves by birthday in just a few rounds by following chalk lines on the ground, with many swaps happening at once. How?
+        idea: "A **sorting network** uses fixed comparisons that happen **in parallel** (at the same time). Modern computers have many processor cores working in parallel, so splitting work cleverly makes things faster."
+        tip: Draw a 6-person sorting network in chalk on the driveway (search 'CS Unplugged sorting network').
+        q:
+          - "? 'Parallel' computing means | *many steps happen at the same time | one step at a time | steps go backwards | computers side by side only :: Work shared at once."
+          - "? A sorting network compares | *fixed pairs at each stage | random pairs | only the first two | nothing :: The wiring is fixed."
+          - "@ Explain why 4 people can sort a deck of cards faster than 1 person. | Split the work | Each sorts a pile | Merge at the end"
+        r:
+          - "? Multi-core processors are an example of | *parallel computing | linear search | binary | syntax :: Many cores, at once."
+    o:
+      - t: The Algorithm Race
+        set: Provide two shuffled decks of 16 numbered cards, a stopwatch, a swap tally sheet and graph paper.
+        ask: Sort one deck with bubble sort and one with selection sort, counting comparisons and swaps. Graph the results and recommend which to use and why.
+        mat: ["2 sets of 16 numbered cards", "Stopwatch", "Tally sheet", "Graph paper"]
+        tw: Your decks are already almost sorted. Which algorithm now wins, and why does the starting order matter?
+        r: ["Executes both sorts correctly with accurate counts.", "Explains bubble sort finishes early on nearly sorted data.", "Recommends with evidence from the graph and step counts."]
+  - t: How Computers Think in Binary
+    id: binary-computers
+    qtr: 2
+    idea: Computers store everything, from numbers to text, pictures and sound, as patterns of 1s and 0s. Bits are grouped into bytes, and logic gates combine bits to make decisions.
+    std: ["CSTA: 1B-DA-05 (extension) Data storage and representation", "CSTA: 2-DA-07 Represent data using multiple encoding schemes", "CSTA: 1B-CS-02 Hardware and software model", "Cambridge Lower Secondary Computing: Stage 7 Data representation — binary", "CCSS: 4.NBT.A.1 Place value (applied to base 2)", "ISTE: 1c Empowered Learner", "Gifted: CS Unplugged binary activities"]
+    p:
+      - t: Counting in Binary
+        d: 4
+        tags: [binary, place_value, bits]
+        int: [math, coding, spy]
+        hook: You count with 10 digits because you have 10 fingers. Computers only have 'on' and 'off'. How can they count to a million?
+        idea: "**Binary** uses only **0** and **1**. Each place is worth **double** the one to its right: 1, 2, 4, 8, 16, 32, 64, 128. So 1011 = 8 + 0 + 2 + 1 = **11**. Each 0 or 1 is a **bit**; 8 bits make a **byte**, which can count from 0 to 255."
+        cpa: ["Make 5 dot cards (1, 2, 4, 8, 16) and flip them face up or down to make numbers.", "Write binary place value charts like base-10 charts.", "Double each place; add the 1s."]
+        tip: The CS Unplugged binary cards are the best way in. Connect to place value from math.
+        q:
+          - "# What is binary 101 in ordinary numbers? = 5 :: 4 + 0 + 1."
+          - "# What is binary 11010 in ordinary numbers? = 26 :: 16 + 8 + 0 + 2 + 0."
+          - "? How many bits are in a byte? | *8 | 2 | 10 | 16 :: A byte is 8 bits."
+        r:
+          - "# What is the largest number 4 bits can show (1111)? = 15 :: 8 + 4 + 2 + 1."
+      - t: Text, Pixels & Sound as Numbers
+        d: 4
+        tags: [data_representation, ascii, pixels, rgb]
+        int: [art, music, coding]
+        hook: Every emoji, photo and song on your tablet is secretly just numbers. How can a picture be a number?
+        idea: "**Text**: each character has a code (A = 65 in ASCII; Unicode covers emojis). **Images**: a grid of **pixels**, each with **red, green and blue** values from 0 to 255. **Sound**: thousands of measurements of a wave every second. More bits = more detail = bigger files."
+        cpa: ["Colour a 8×8 grid from a list of 1s and 0s to reveal a picture.", "Mix RGB values in a colour picker; find pure yellow.", "Everything digital = numbers."]
+        tip: Open a photo in an editor and zoom all the way in until the pixels show.
+        q:
+          - "? In RGB, (255, 0, 0) is | *pure red | pure blue | black | white :: Full red, no green or blue."
+          - "? A higher-resolution photo has | *more pixels and a bigger file | fewer pixels | no colours | the same size :: More detail = more data."
+          - "# An image is 10 pixels wide and 10 pixels tall. How many pixels in total? = 100 :: 10 × 10."
+        r:
+          - "? RGB (0, 0, 0) shows | *black | white | red | green :: No light."
+      - t: Logic Gates
+        d: 4
+        tags: [logic_gates, boolean_logic, hardware]
+        int: [inventing, coding]
+        hook: Inside every chip are billions of tiny switches. How can switches 'decide' anything?
+        idea: "A **logic gate** takes bits in and gives a bit out. **AND** outputs 1 only if both inputs are 1. **OR** outputs 1 if either is 1. **NOT** flips the input. Combining billions of gates lets computers add, compare and decide."
+        cpa: ["Build AND and OR circuits with two switches and a bulb (series vs. parallel!).", "Fill in truth tables for AND, OR and NOT.", "AND = both; OR = either; NOT = flip."]
+        tip: Connect to the series and parallel circuits in Science: AND is series, OR is parallel.
+        q:
+          - "? An AND gate with inputs 1 and 0 outputs | *0 | 1 | 2 | 10 :: Both must be 1."
+          - "? An OR gate with inputs 0 and 1 outputs | *1 | 0 | 2 | nothing :: Either one."
+          - "? Two switches in series that both must be on to light a bulb act like a(n) | *AND gate | OR gate | NOT gate | battery :: Series = AND."
+        r:
+          - "? A NOT gate given 1 outputs | *0 | 1 | 2 | 11 :: NOT flips it."
+      - t: Inside the Computer
+        d: 3
+        x: 1
+        tags: [hardware, cpu, memory, storage]
+        int: [inventing, building]
+        hook: If you opened up a computer, what would you find, and what does each part do?
+        idea: "The **CPU** follows instructions (the brain). **RAM** is short-term memory, wiped when power is off. **Storage** (SSD) keeps files long-term. **Input** devices (keyboard, mic) and **output** devices (screen, speaker) connect us to the computer. The **operating system** manages it all."
+        tip: An old computer or a Raspberry Pi is great to take apart or build. Label each part with sticky notes.
+        q:
+          - "~ Sort the parts | Input: keyboard, microphone, mouse / Output: screen, speaker, printer / Processing and memory: CPU, RAM :: Input, output, inside."
+          - "? RAM is different from storage because RAM | *is cleared when power turns off | is permanent | is slower | is a screen :: Short-term memory."
+          - "@ Explain what happens inside the computer when you type a letter and it appears on screen. | Keyboard input | CPU processes | Screen output"
+        r:
+          - "? The part of the computer that follows instructions is the | *CPU | monitor | keyboard | mouse :: Central Processing Unit."
+    o:
+      - t: The Binary Bracelet Code
+        set: Provide pony beads in two colours, string, and an ASCII chart of capital letters with 8-bit binary codes.
+        ask: Encode your initials in binary as a bracelet (one colour = 0, the other = 1). Then decode a mystery bracelet a parent made.
+        mat: ["Pony beads in 2 colours", "String", "ASCII binary chart", "Mystery bracelet"]
+        tw: Your bracelet uses 8 beads per letter. How many letters could you code with only 5 beads each, and why might that be enough for the alphabet?
+        r: ["Encodes and decodes letters correctly.", "Reasons 5 bits give 32 codes, enough for 26 letters.", "Explains bits, bytes and encoding clearly."]
+  - t: Electronics: Ohm's Law & Microcontrollers
+    id: electronics-ohms-law
+    qtr: 3
+    idea: Voltage pushes current through a circuit, and resistance limits it. Ohm's law (V = I × R) lets engineers choose parts so components work safely. Microcontrollers read sensors and control outputs with code.
+    std: ["CSTA: 1B-CS-01 Devices that integrate hardware and software", "CSTA: 2-CS-02 (extension) Design projects combining hardware and software", "NGSS: 4-PS3-2 Energy transfer by electric currents", "NGSS: MS-PS2-3 (extension) Factors affecting electric forces", "Cambridge Lower Secondary Computing: Stage 7 Physical computing", "ISTE: 4a Innovative Designer", "Gifted: Raspberry Pi Foundation physical computing pathway"]
+    p:
+      - t: Voltage, Current & Resistance
+        d: 4
+        tags: [voltage, current, resistance, water_analogy]
+        int: [inventing, building]
+        hook: An LED connected straight to a battery can burn out in a flash. Why does adding a tiny resistor save it?
+        idea: "Think of water in pipes. **Voltage** (volts, V) is the **push**, like water pressure. **Current** (amps, A) is the **flow**. **Resistance** (ohms, Ω) **slows** the flow, like a narrow pipe. Without a resistor, too much current flows and the LED overheats."
+        cpa: ["Squeeze water through a wide and a narrow straw.", "Draw a circuit with a battery, resistor and LED, labelled V, I, R.", "Push, flow, slow."]
+        tip: Use a multimeter if you have one. Measuring real volts is a thrill.
+        q:
+          - "? Resistance in a circuit | *limits the current | increases the voltage | makes electricity | is the battery :: Like a narrow pipe."
+          - "? A 9 V battery pushes harder than a 1.5 V battery because it has more | *voltage | resistance | wires | amps always :: Voltage = push."
+          - "~ Match the unit | Voltage: volts / Current: amps / Resistance: ohms :: Three units."
+        r:
+          - "? An LED without a resistor may | *burn out from too much current | glow forever | stop the battery | turn blue :: Resistors protect LEDs."
+      - t: Ohm's Law
+        d: 5
+        tags: [ohms_law, formulas, calculation]
+        int: [math, inventing]
+        hook: Engineers don't guess which resistor to use. They calculate it. Can you?
+        idea: "**Ohm's law**: **V = I × R**. Rearranged: **I = V ÷ R** and **R = V ÷ I**. Example: a 6 V battery and a 300 Ω resistor give I = 6 ÷ 300 = 0.02 A (20 milliamps), a safe current for an LED."
+        cpa: ["Build the circuit with 3 different resistors; compare LED brightness.", "Use the triangle: V on top, I and R on the bottom.", "V = I × R."]
+        tip: The V-I-R triangle trick (cover what you want to find) works well for 9-year-olds.
+        q:
+          - "# A 2 A current flows through a 5 Ω resistor. What is the voltage? = 10 V :: V = 2 × 5."
+          - "# A 12 V battery is connected across a 4 Ω resistor. What is the current in amps? = 3 A :: I = 12 ÷ 4."
+          - "# 9 V pushes 0.03 A through a resistor. What is the resistance in ohms? = 300 :: R = 9 ÷ 0.03."
+        r:
+          - "? A bigger resistor with the same battery gives | *less current | more current | the same current | more voltage :: I = V ÷ R."
+      - t: Microcontrollers & Sensors
+        d: 4
+        tags: [microcontroller, sensors, input_output, microbit]
+        int: [inventing, coding, nature]
+        hook: A plant pot that texts you when the soil is dry. A doorbell that knows who's there. What tiny computer makes them smart?
+        idea: "A **microcontroller** (micro:bit, Arduino, Raspberry Pi Pico) is a tiny computer that runs one program. **Sensors** are inputs (light, temperature, moisture, buttons). **Actuators** are outputs (LEDs, motors, buzzers). The loop is: **read** sensor → **decide** with code → **act**."
+        cpa: ["Program a micro:bit to show a sad face when it's dark.", "Draw an input → process → output diagram for a smart device.", "Sensor → code → actuator."]
+        tip: A micro:bit plus a soil moisture probe makes a perfect weekend project.
+        q:
+          - "~ Sort the parts | Sensor (input): light sensor, button, thermometer / Actuator (output): motor, LED, buzzer :: Inputs and outputs."
+          - "? A night light that turns on when it's dark needs | *a light sensor and an LED controlled by code | only a battery | a speaker | a motor :: Sense, decide, act."
+          - "@ Design a smart device for your house: name its sensor, decision and output. | A sensor | A rule (if...) | An output"
+        r:
+          - "? A microcontroller is | *a small computer that controls a device | a big monitor | a battery | a kind of wire :: Tiny brain."
+      - t: Smart Plant Monitor
+        d: 5
+        x: 1
+        tags: [physical_computing, data_logging, engineering]
+        int: [nature, inventing]
+        hook: Can you build a device that measures your plant's soil every hour and shows a graph of when it gets thirsty?
+        idea: "**Data logging** means a device records sensor readings over time. With a moisture sensor and a microcontroller, you collect real data, graph it, and set a **threshold** for alerts."
+        tip: Run it for a week. Graph the results and compare with when he watered the plant.
+        q:
+          - "? A 'threshold' in a monitor is | *the value where an alert is triggered | the door | the battery | a type of sensor :: The trigger point."
+          - "# A sensor reads every hour for 3 days. How many readings? = 72 :: 24 × 3."
+          - "@ Explain how you'd decide the right moisture threshold for your plant. | Collect data first | Compare with plant health | Test and adjust"
+        r:
+          - "? Recording sensor readings over time is called | *data logging | debugging | coding | sorting :: Logging data."
+    o:
+      - t: The Safe LED Challenge
+        set: Provide a 5 V USB battery pack or 3×AA holder, LEDs, assorted resistors (100 Ω, 220 Ω, 1 kΩ), a breadboard and jumper wires. Note the LED's safe current (about 20 mA) and forward voltage (about 2 V).
+        ask: Calculate the resistor needed to safely light an LED from the battery, choose the closest one, build the circuit and test it.
+        mat: ["Battery pack", "LEDs", "Assorted resistors", "Breadboard", "Jumper wires", "Calculator"]
+        tw: You only have a 1 kΩ resistor. Will the LED light? Calculate the current and explain what you'll see.
+        r: ["Calculates R ≈ (5 − 2) ÷ 0.02 = 150 Ω and picks 220 Ω safely.", "Calculates 3 mA with 1 kΩ and predicts a dim but safe LED.", "Explains V, I and R and why the resistor protects the LED."]
+  - t: Robotics: Sense, Think, Act
+    id: robotics
+    qtr: 3
+    idea: Robots are machines that sense their surroundings, think with code, and act with motors. Engineers use feedback loops so robots can correct themselves, and they test robots in the real world, where things are messy.
+    std: ["CSTA: 1B-AP-12 Modify and remix programs", "CSTA: 2-CS-03 (extension) Systematically troubleshoot", "NGSS: 3-5-ETS1-2 Compare multiple solutions", "Cambridge Lower Secondary Computing: Stage 8 Physical computing and control", "ISTE: 4d Innovative Designer — tolerance for ambiguity", "Gifted: FIRST LEGO League challenge format"]
+    p:
+      - t: What Makes a Robot?
+        d: 3
+        tags: [robotics, sense_think_act, automation]
+        int: [robots, inventing]
+        hook: Is a dishwasher a robot? Is a self-driving car? Where's the line?
+        idea: "A **robot** **senses** (cameras, distance sensors), **thinks** (a program decides) and **acts** (motors, grippers) by itself. Robots help in factories, hospitals, homes, farms and on Mars. Some are controlled by people; autonomous robots make their own decisions."
+        cpa: ["Play 'robot': one person gives exact commands to a blindfolded 'robot'.", "Sort pictures into robot / not robot and argue each.", "Sense → think → act."]
+        tip: The blindfolded robot game shows why precise instructions matter.
+        q:
+          - "? A robot vacuum that turns when it bumps a wall is | *sensing, thinking and acting | only acting | only sensing | not a robot :: It uses all three."
+          - "~ Sort the parts | Sense: camera, bump sensor / Think: program, microcontroller / Act: wheels, gripper :: Sense, think, act."
+          - "? An autonomous robot | *makes decisions on its own | is always remote controlled | can't move | has no sensors :: Self-directed."
+        r:
+          - "? The Mars rovers are robots because they | *sense, decide and move on their own | are on TV | are made of metal | are small :: Robot = sense, think, act."
+      - t: Motors & Gears
+        d: 4
+        tags: [motors, gears, gear_ratio, mechanisms]
+        int: [building, cars]
+        hook: A small motor can't lift a heavy robot arm directly, but with the right gears it can. What trade-off do gears make?
+        idea: "**Gears** trade **speed** for **strength** (torque). A small gear driving a big gear turns the big gear **slower but stronger**. The **gear ratio** compares teeth: an 8-tooth gear driving a 24-tooth gear is a **3:1** ratio. Servos rotate to exact angles; DC motors spin continuously."
+        cpa: ["Turn two LEGO gears of different sizes and count turns.", "Draw gear trains and label the ratio.", "Small drives big → slower, stronger."]
+        tip: A bike's gears are the perfect real example. Try climbing a hill in different gears.
+        q:
+          - "# An 8-tooth gear drives a 40-tooth gear. What is the gear ratio (driven ÷ driver)? = 5 :: 40 ÷ 8."
+          - "? A small gear driving a large gear makes the large gear turn | *slower but with more force | faster with more force | faster with less force | not at all :: Speed for strength."
+          - "? To rotate a robot arm to exactly 90°, you'd use a | *servo motor | DC motor that spins freely | light sensor | speaker :: Servos hold exact angles."
+        r:
+          - "? Gears that touch turn in | *opposite directions | the same direction | random directions | no direction :: Meshing gears reverse."
+      - t: Feedback & Line Following
+        d: 5
+        tags: [feedback_loop, control, line_following]
+        int: [robots, cars, games]
+        hook: A robot follows a black line around a curvy track, wiggling as it goes. How does it 'know' to steer back?
+        idea: "A **feedback loop** measures, compares and corrects again and again. A line follower's light sensor sees black (on the line) or white (off). If it drifts off, it turns back. Smarter robots turn **more** the farther they drift (**proportional** control), so they wiggle less."
+        cpa: ["Walk a tape line with eyes closed, with a partner saying 'left' or 'right'.", "Draw the loop: sense → compare → correct → repeat.", "Bigger error → bigger correction."]
+        tip: Thermostats and cruise control use the same idea. Spot feedback loops in daily life.
+        q:
+          - "> Order the feedback loop | Sense the line | Compare to the goal | Steer to correct | Repeat :: Continuous loop."
+          - "? A robot that turns harder when it drifts farther off the line uses | *proportional control | no feedback | random steering | binary search :: Correction matches error."
+          - "? Which is a feedback loop at home? | *A thermostat turning the heater on and off | A light switch | A book | A spoon :: Measures and corrects."
+        r:
+          - "? Feedback loops help systems | *correct themselves | break | go faster only | stay random :: Self-correction."
+      - t: Rescue Robot Challenge
+        d: 5
+        x: 1
+        tags: [engineering, robotics, iteration]
+        int: [robots, adventure]
+        hook: After an earthquake, a robot must drive through a maze to deliver supplies. Can you program one to do it?
+        idea: "Real-world robotics is messy: wheels slip, batteries fade and sensors misread. Engineers **iterate**: test, measure where it fails, fix one thing, retest. Using sensors to react beats fixed timing."
+        tip: A cardboard maze and any coding robot (Sphero, LEGO Spike, micro:bit buggy) work. Record each trial.
+        q:
+          - "? A robot that drives 'forward for 2 seconds' ends in different places each time because | *wheels slip and batteries vary | code is random | robots are bored | mazes move :: Sensors beat timing."
+          - "? Iteration means | *repeating test, improve, retest | building once | giving up | copying :: Get better each round."
+          - "@ Your robot keeps hitting the same wall. Describe your plan to fix it. | Observe where it fails | Change one thing | Retest and record"
+        r:
+          - "? Using a distance sensor to stop before walls is better than timing because | *it reacts to the real world | it's slower | it's cheaper | it looks cool :: Sense and react."
+    o:
+      - t: The Delivery Bot
+        set: Build a 2 m tape course with one turn and a 'drop zone'. Provide a coding robot or micro:bit buggy with a distance or line sensor.
+        ask: Program the robot to drive the course and stop within 10 cm of the drop zone. Run 3 trials and improve your code between trials.
+        mat: ["Coding robot or buggy", "Masking tape course", "Tape measure", "Trial log sheet"]
+        tw: You move the course to a carpet and the robot overshoots. What changed, and how would you make your code work on any floor?
+        r: ["Robot completes the course and stops in the zone in at least 2 of 3 trials.", "Identifies friction change and switches to sensor-based stopping.", "Explains sense, think, act and the feedback loop with trial data."]
+  - t: Parametric CAD & Engineered Prints
+    id: parametric-cad
+    qtr: 4
+    idea: Parametric design uses dimensions and variables so a model can be resized or changed by editing numbers. Engineers design for printing with tolerances, wall thickness and orientation, then test parts that move and fit together.
+    std: ["ISTE: 4b Innovative Designer — design process with constraints", "ISTE: 4c Develop, test and refine prototypes", "CSTA: 2-AP-13 (extension) Decompose into parts", "CCSS: 5.MD.C.5 Volume of rectangular prisms (applied)", "CCSS: 4.MD.C.5 Angles (applied)", "Cambridge Lower Secondary Computing: Stage 8 Design and modelling", "IB MYP Design: Design cycle criteria A–D"]
+    p:
+      - t: Parametric Thinking
+        d: 4
+        tags: [parametric_design, variables, cad]
+        int: [building, coding, inventing]
+        hook: You designed a phone stand. Your friend's phone is wider. Do you start over, or can you change one number?
+        idea: "In **parametric CAD** (Tinkercad Codeblocks, Onshape, OpenSCAD) shapes are defined by **parameters**: named numbers like `width = 70`. Change the parameter and the whole model updates. This connects coding variables with 3D design."
+        cpa: ["Build a box in Tinkercad Codeblocks with width, depth and height variables.", "Sketch the design with dimension labels.", "Change the parameter → the model updates."]
+        tip: OpenSCAD is free and literally code. Tinkercad Codeblocks is the friendlier on-ramp.
+        q:
+          - "? A parameter in CAD is | *a named number that controls part of the design | a colour | a printer | a file name :: A design variable."
+          - "# A box has width = 40, depth = 30 and height = 10 mm. What is its volume in cubic millimetres? = 12000 mm³ :: 40 × 30 × 10."
+          - "? Why are parametric models useful? | *You can resize them by changing a number | They print faster | They're always red | They can't change :: Flexible designs."
+        r:
+          - "? In OpenSCAD, cube([20, 20, 20]) makes a cube with sides of | *20 mm | 60 mm | 8 mm | 20 cm :: Dimensions in mm."
+      - t: Tolerances & Fit
+        d: 4
+        tags: [tolerance, fit, precision, measurement]
+        int: [building, inventing]
+        hook: You print a peg exactly 10 mm wide and a hole exactly 10 mm wide. The peg won't go in. Why not?
+        idea: "Printers aren't perfect: plastic spreads slightly. **Tolerance** is the extra gap you design so parts fit. A **clearance fit** (about 0.3–0.5 mm gap) slides; a **press fit** (about 0.1 mm) holds tight. Engineers print a **test piece** to find the right gap."
+        cpa: ["Print a tolerance test: pegs with 0.1, 0.2, 0.3, 0.4 and 0.5 mm gaps.", "Record which fit slides, holds or won't go.", "Gap = hole − peg."]
+        tip: A tolerance test print is a rite of passage for makers. Keep it as a reference.
+        q:
+          - "# A hole is 10.4 mm and a peg is 10 mm. What is the gap in mm? = 0.4 mm :: 10.4 − 10."
+          - "? For a lid that slides off easily, you need a | *clearance fit | press fit | zero gap | glue :: Bigger gap."
+          - "? Why print a tolerance test first? | *Every printer is slightly different | It's pretty | To waste plastic | Rules say so :: Measure your machine."
+        r:
+          - "? Tolerance is | *the allowed difference so parts fit | the print colour | the speed | the nozzle :: Designed-in gap."
+      - t: Print Settings & Strength
+        d: 4
+        tags: [3d_printing, infill, orientation, slicing]
+        int: [building, inventing]
+        hook: Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside?
+        idea: "A **slicer** turns a model into layers. **Infill** (10–100%) is the inside pattern: more is stronger but slower. **Orientation** matters: prints are weakest **between layers**, so lay parts so force doesn't pull layers apart. **Supports** hold up overhangs steeper than about 45°."
+        cpa: ["Print two hooks, one standing and one lying flat; test with weights.", "Sketch layer lines and show where the force pulls.", "Strong along layers, weak between."]
+        tip: Break test parts on purpose. Look closely at where they snapped.
+        q:
+          - "? 3D prints are usually weakest | *between layers | along each layer | in the middle | never :: Layer adhesion is the weak spot."
+          - "? An overhang at 70° from vertical will probably need | *supports | more infill | a hotter bed | nothing :: Past about 45° needs support."
+          - "# A part prints in 2 hours at 20% infill. If 40% infill takes 50% longer, how many minutes? = 180 minutes :: 120 + 60."
+        r:
+          - "? Infill is | *the pattern inside a print | the outside colour | the nozzle | the file type :: Internal structure."
+      - t: Print-in-Place Mechanisms
+        d: 5
+        x: 1
+        tags: [mechanisms, hinges, print_in_place]
+        int: [inventing, building, games]
+        hook: Some 3D printers can make a hinge, a chain or a moving toy that comes off the printer already assembled. How?
+        idea: "**Print-in-place** designs leave a clearance gap between moving parts so they never fuse. Hinges, gears and articulated toys combine **tolerance**, **orientation** and **parametric** design. Test small first, then scale."
+        tip: Download a print-in-place articulated dragon or a flexi fish, then try designing his own simple hinge.
+        q:
+          - "? Print-in-place parts move because | *a gap was designed between them | they're glued | the printer is magic | they're metal :: Clearance between parts."
+          - "? If a print-in-place hinge fuses solid, you should | *increase the clearance gap | add infill | print faster | use more glue :: More gap."
+          - "@ Describe a print-in-place toy you'd design and the moving parts it would need. | A clear design | Moving joints | Tolerance planning"
+        r:
+          - "? A hinge needs | *a clearance gap so it can rotate | zero gap | supports inside | 100% infill :: Gap lets it move."
+    o:
+      - t: The Custom Phone Stand
+        set: Measure 2 different phones (or tablets). Open Tinkercad or OpenSCAD with a blank project.
+        ask: Design a parametric phone stand that fits any phone by changing two parameters (phone thickness and width). Print or prepare it for printing with a tolerance that fits.
+        mat: ["Ruler or calipers", "2 phones", "Computer with CAD", "3D printer (if available)"]
+        tw: Your stand tips over with the bigger tablet. Which parameter would you add, and how would you calculate a safe base size?
+        r: ["Stand uses parameters correctly and fits both devices with sensible tolerance.", "Adds a base-depth parameter and reasons about centre of mass or tipping.", "Explains design decisions, tolerance and print orientation clearly."]
+  - t: Networks, Cybersecurity & AI
+    id: networks-security-ai
+    qtr: 4
+    idea: The internet is a network of networks that sends information in packets using agreed protocols. Strong passwords, encryption and careful thinking keep us safe. AI systems learn patterns from data, so they can be helpful, biased or wrong.
+    std: ["CSTA: 1B-NI-04 Model how information is broken into packets", "CSTA: 1B-NI-05 Protect personal information", "CSTA: 2-NI-05 (extension) Encryption and cybersecurity", "AI4K12: Big Idea 3 Learning; Big Idea 5 Societal Impact", "Cambridge Lower Secondary Computing: Stage 7 Networks and digital communication", "ISTE: 2d Digital Citizen — manage personal data", "Gifted: CyberPatriot elementary and picoCTF-style puzzles"]
+    p:
+      - t: How the Internet Works
+        d: 4
+        tags: [internet, packets, ip_address, protocols]
+        int: [coding, games]
+        hook: When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly?
+        idea: "The **internet** connects billions of devices. Data is split into **packets**, each labelled with a destination **IP address** and sequence number. **Routers** pass packets along the best path; at the end, they're reassembled in order. **Protocols** (like TCP/IP and HTTPS) are the agreed rules."
+        cpa: ["Write a message on 6 numbered cards; send them via different family members; reassemble.", "Draw a network map with routers and paths.", "Split, address, route, reassemble."]
+        tip: Run a 'traceroute' together on a computer to see the real hops to a website.
+        q:
+          - "> Order how a message travels | Split into packets | Each packet gets an address | Routers forward packets | Packets reassembled in order :: Packet switching."
+          - "? An IP address is like | *a home address for a device on the internet | a password | a website name | a cable :: It identifies the destination."
+          - "? Packets have sequence numbers so | *they can be put back in order | they go faster | they look nice | they never get lost :: Order on arrival."
+        r:
+          - "? Devices that pass packets along the internet are | *routers | printers | monitors | keyboards :: Routing."
+      - t: Passwords, Encryption & Scams
+        d: 4
+        tags: [cybersecurity, encryption, passwords, phishing]
+        int: [spy, detective, coding]
+        hook: Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you?
+        idea: "**Encryption** scrambles a message so only someone with the **key** can read it. A **Caesar cipher** shifts letters; modern encryption uses huge numbers. **Strong passwords** are long passphrases, unique per site, with two-factor authentication. **Phishing** tricks people into giving away information; check senders and never share passwords."
+        cpa: ["Make a cipher wheel and encode a secret message with shift 3.", "Rate 5 passwords from weak to strong and explain why.", "Long, unique, secret."]
+        tip: Have him spot the clues in a fake phishing email: urgency, odd sender, a strange link.
+        q:
+          - "? With a Caesar shift of 3, the letter A becomes | *D | C | B | Z :: A → B → C → D."
+          - "? The strongest password is | *purple-tiger-jumps-42-rivers | password123 | his birthday | 1234 :: Long passphrases win."
+          - "? An email says 'Your game account will be deleted in 1 hour! Click here and enter your password.' This is probably | *phishing | a real warning | a prize | a friend :: Urgency plus password request."
+        r:
+          - "? Encryption makes a message readable only by someone with | *the key | the internet | a bigger screen | Wi-Fi :: Key unlocks it."
+      - t: How AI Learns
+        d: 4
+        tags: [machine_learning, training_data, classification]
+        int: [animals, coding, games]
+        hook: Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn?
+        idea: "**Machine learning** finds patterns in **training data** instead of following hand-written rules. A classifier is trained on labelled examples, then **tested** on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. **Generative AI** (like chatbots) predicts likely next words or pixels."
+        cpa: ["Train a free classifier (Teachable Machine) on two hand gestures.", "Chart accuracy before and after adding more examples.", "Data → patterns → predictions."]
+        tip: Google's Teachable Machine runs in the browser and is instantly understandable.
+        q:
+          - "? Machine learning systems learn mainly from | *examples in training data | magic | a single rule | the user's mood :: Patterns from data."
+          - "# An AI got 45 of 50 test photos right. What percent is that? = 90 :: 45 ÷ 50 = 0.9."
+          - "? A chatbot can give a confident wrong answer because it | *predicts likely words, not checked facts | is lying on purpose | is broken | is a person :: Prediction ≠ truth."
+        r:
+          - "? Testing an AI on new examples checks whether it | *works on data it hasn't seen | memorised the answers | is fast | is friendly :: Generalisation."
+      - t: AI Bias & Responsible Tech
+        d: 4
+        x: 1
+        tags: [ai_ethics, bias, digital_citizenship]
+        int: [debate, community]
+        hook: A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong?
+        idea: "**AI bias** happens when training data doesn't represent everyone, so the AI works worse for some groups. Responsible technologists test with diverse data, explain how systems work, protect privacy and keep humans in charge of big decisions."
+        tip: Discuss: when should a human always make the decision instead of an AI?
+        q:
+          - "? AI bias most often comes from | *training data that leaves some groups out | evil robots | slow computers | too much electricity :: Data shapes the model."
+          - "? A fair way to test an AI is to | *check it with diverse examples | test only on one person | never test it | trust it :: Diverse testing."
+          - "@ Should an AI decide who gets into a school? Argue your view. | Clear position | Mentions bias or fairness | A role for humans"
+        r:
+          - "? Keeping 'a human in the loop' means | *people review important AI decisions | AI controls humans | no one checks | robots vote :: Human oversight."
+    o:
+      - t: The Teachable Machine Fairness Test
+        set: Open Google Teachable Machine (image project) on a computer with a webcam. Prepare 3 objects or gestures to classify.
+        ask: Train a model to recognise your 3 classes. Test it on 10 new examples and report its accuracy. Then improve it and test again.
+        mat: ["Computer with webcam", "Teachable Machine (browser)", "3 objects or gestures", "Results table"]
+        tw: Your model fails when your brother tries it, or under different lighting. What does that teach you about AI bias, and how would you fix it?
+        r: ["Trains a working model and calculates accuracy correctly.", "Explains narrow training data as the cause and adds diverse examples.", "Communicates how ML learns from data, its limits and responsible use."]

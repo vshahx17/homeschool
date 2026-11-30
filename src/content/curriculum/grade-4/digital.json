@@ -1,0 +1,3543 @@
+{
+  "subject": "digital",
+  "grade_level": "4",
+  "title": "Digital Making & Technology",
+  "approach": "Year 3 of the path (advanced Grade 4–6 scope). The leap from blocks to typed Python, from following algorithms to analysing them, from simple circuits to Ohm's law and microcontrollers, and from measured shapes to parametric CAD and printed mechanisms. Networks, cybersecurity and AI literacy prepare him to be a creator, not just a user. Aligned to CSTA 1B and early 2 (grades 3–8), ISTE Student Standards, the Cambridge Primary and Lower Secondary Computing frameworks, AI4K12 Big Ideas and the IB design cycle, with gifted stretch from the USACO Bronze and Bebras challenge styles.",
+  "chapters": [
+    {
+      "slug": "digital-13-python-basics",
+      "title": "Typing Real Code in Python",
+      "summary": "From Blocks to Text. Variables & Input. Turtle Graphics & Loops. Spirograph Art.",
+      "big_idea": "Text languages like Python give exact instructions with precise syntax. Programs use variables, input and output, and the turtle module turns code into drawings he can see.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-09 Variables"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-10 Sequences, events, loops and conditionals"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-AP-11 (extension) Clearly named variables of different data types"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7 Programming — text-based languages"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5d Computational Thinker — automation"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Bebras computational thinking challenge"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-13-1-from-blocks-text",
+          "title": "From Blocks to Text",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "python",
+            "syntax",
+            "print",
+            "sequence"
+          ],
+          "interest_tags": [
+            "coding",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In Scratch you snap blocks together. Professional programmers type code. What changes when a single typo can stop the whole program?",
+            "concept": "**Python** is a text language used by scientists, game makers and NASA. Each line is an instruction, run top to bottom. `print('Hello')` shows text. **Syntax** is the grammar: quotes, brackets and spelling must be exact. Error messages are clues, not failures.",
+            "narration": "In Scratch you snap blocks together. Professional programmers type code. What changes when a single typo can stop the whole program? Python is a text language used by scientists, game makers and NASA. Each line is an instruction, run top to bottom. print('Hello') shows text. Syntax is the grammar: quotes, brackets and spelling must be exact. Error messages are clues, not failures.",
+            "parent_tip": "Use a kid-friendly editor (trinket.io, Thonny or Code with Mu). Make a deliberate typo and read the error together.",
+            "cpa": {
+              "concrete": "Write the same program in Scratch and in Python side by side.",
+              "pictorial": "Circle the syntax parts in a printed program: brackets, quotes, colons.",
+              "abstract": "Exact text, top-to-bottom order."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What does print('Hi') do?",
+                "choices": [
+                  "Shows Hi on the screen",
+                  "Prints on paper",
+                  "Saves a file",
+                  "Deletes Hi"
+                ],
+                "answer": 0,
+                "explain": "print shows output."
+              },
+              {
+                "kind": "choice",
+                "prompt": "print('Hello) causes an error because",
+                "choices": [
+                  "the closing quote is missing",
+                  "Hello is a bad word",
+                  "print is misspelled",
+                  "Python can't print"
+                ],
+                "answer": 0,
+                "explain": "Quotes come in pairs."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the program in order to greet, then count",
+                "items": [
+                  "print('Hi!')",
+                  "print('Let us count')",
+                  "print(1)",
+                  "print(2)"
+                ],
+                "explain": "Lines run top to bottom."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Python programs run",
+                "choices": [
+                  "line by line from top to bottom",
+                  "randomly",
+                  "bottom to top",
+                  "all at once"
+                ],
+                "answer": 0,
+                "explain": "Sequence."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-13-2-variables-input",
+          "title": "Variables & Input",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "variables",
+            "input",
+            "data_types"
+          ],
+          "interest_tags": [
+            "coding",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-13-1-from-blocks-text"
+          ],
+          "spark": {
+            "hook": "A game remembers your name and score. Where does a program keep things it needs to remember?",
+            "concept": "A **variable** is a named box holding a value: `score = 0`. You can change it: `score = score + 10`. `input()` asks the user a question. Values have **types**: text (strings like 'Ava'), whole numbers (integers like 7) and decimals (floats like 3.5).",
+            "narration": "A game remembers your name and score. Where does a program keep things it needs to remember? A variable is a named box holding a value: score = 0. You can change it: score = score + 10. input() asks the user a question. Values have types: text (strings like 'Ava'), whole numbers (integers like 7) and decimals (floats like 3.5).",
+            "parent_tip": "The trace table habit is gold. Professionals still do it when debugging.",
+            "cpa": {
+              "concrete": "Label paper cups as variables and put number cards inside; 'run' the code by swapping cards.",
+              "pictorial": "Trace a table showing each variable's value after each line.",
+              "abstract": "name = value."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "After these lines run, what is score? score = 5, then score = score + 3, then score = score * 2",
+                "answer": 16,
+                "explain": "(5 + 3) × 2."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort by data type",
+                "buckets": [
+                  {
+                    "label": "String",
+                    "items": [
+                      "'Hello'",
+                      "'Ava'"
+                    ]
+                  },
+                  {
+                    "label": "Integer",
+                    "items": [
+                      "7",
+                      "42"
+                    ]
+                  },
+                  {
+                    "label": "Float",
+                    "items": [
+                      "3.5",
+                      "0.25"
+                    ]
+                  }
+                ],
+                "explain": "Text, whole, decimal."
+              },
+              {
+                "kind": "choice",
+                "prompt": "name = input('Your name? ') stores",
+                "choices": [
+                  "whatever the user types",
+                  "the word name",
+                  "nothing",
+                  "a number always"
+                ],
+                "answer": 0,
+                "explain": "input returns the typed text."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In score = 10, score is",
+                "choices": [
+                  "a variable",
+                  "a function",
+                  "an error",
+                  "a loop"
+                ],
+                "answer": 0,
+                "explain": "A named box."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-13-3-turtle-graphics-loops",
+          "title": "Turtle Graphics & Loops",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "turtle",
+            "loops",
+            "geometry"
+          ],
+          "interest_tags": [
+            "art",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-13-2-variables-input"
+          ],
+          "spark": {
+            "hook": "With just four lines of code, a turtle can draw a perfect square. With five, it can draw a star. How?",
+            "concept": "The **turtle** module moves a pen: `forward(100)`, `left(90)`. A **for loop** repeats: `for i in range(4):` runs the indented lines 4 times. To draw any regular polygon, turn **360 ÷ sides** degrees each time. **Indentation** shows what's inside the loop.",
+            "narration": "With just four lines of code, a turtle can draw a perfect square. With five, it can draw a star. How? The turtle module moves a pen: forward(100), left(90). A for loop repeats: for i in range(4): runs the indented lines 4 times. To draw any regular polygon, turn 360 ÷ sides degrees each time. Indentation shows what's inside the loop.",
+            "parent_tip": "Connects to G4 math angles. Challenge him to predict the shape before running.",
+            "cpa": {
+              "concrete": "Walk a square on the floor following turtle commands.",
+              "pictorial": "Sketch the shape before running the code; compare.",
+              "abstract": "Turn angle = 360 ÷ number of sides."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "To draw a regular hexagon, how many degrees should the turtle turn each time?",
+                "answer": 60,
+                "unit": "degrees",
+                "explain": "360 ÷ 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "for i in range(5): forward(50) then left(72) draws a",
+                "choices": [
+                  "pentagon",
+                  "square",
+                  "circle",
+                  "triangle"
+                ],
+                "answer": 0,
+                "explain": "5 sides, 72° each."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Indented lines under a for loop",
+                "choices": [
+                  "repeat each time the loop runs",
+                  "run once",
+                  "are ignored",
+                  "run first"
+                ],
+                "answer": 0,
+                "explain": "Indentation = inside the loop."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "range(4) makes a loop run",
+                "choices": [
+                  "4 times",
+                  "3 times",
+                  "5 times",
+                  "forever"
+                ],
+                "answer": 0,
+                "explain": "Counting 0, 1, 2, 3."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-13-4-spirograph-art",
+          "title": "Spirograph Art",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "nested_loops",
+            "turtle",
+            "generative_art"
+          ],
+          "interest_tags": [
+            "art",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-13-3-turtle-graphics-loops"
+          ],
+          "spark": {
+            "hook": "Spin a square a little after drawing it, again and again, and a beautiful flower appears. Can loops make art?",
+            "concept": "A **nested loop** is a loop inside a loop. The inner loop draws a shape; the outer loop rotates and repeats. Changing one number changes the whole pattern. This is **generative art**.",
+            "narration": "Spin a square a little after drawing it, again and again, and a beautiful flower appears. Can loops make art? A nested loop is a loop inside a loop. The inner loop draws a shape; the outer loop rotates and repeats. Changing one number changes the whole pattern. This is generative art.",
+            "parent_tip": "Print his best spirograph and frame it. Ask him to explain the code to a grandparent."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "An outer loop runs 36 times and the inner loop draws a 4-sided square. How many lines are drawn?",
+                "answer": 144,
+                "explain": "36 × 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To make a full circle of 36 repeated shapes, rotate each time by",
+                "choices": [
+                  "10 degrees",
+                  "36 degrees",
+                  "90 degrees",
+                  "1 degree"
+                ],
+                "answer": 0,
+                "explain": "360 ÷ 36."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how your spirograph code works.",
+                "look_for": [
+                  "Inner loop draws a shape",
+                  "Outer loop rotates and repeats",
+                  "How a number change affects it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A loop inside another loop is a",
+                "choices": [
+                  "nested loop",
+                  "variable",
+                  "function",
+                  "bug"
+                ],
+                "answer": 0,
+                "explain": "Nested."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-13-osce-polygon-machine",
+          "title": "The Polygon Machine",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Open a Python turtle editor (trinket.io or Thonny). Have a blank program ready.",
+          "scenario_prompt": "Write a program that asks the user how many sides they want and draws that regular polygon. Test it with 3, 5 and 8 sides.",
+          "materials": [
+            "Computer with a Python turtle editor",
+            "Scratch paper for planning",
+            "Protractor (optional)"
+          ],
+          "twist_question": "A user types 'five' instead of 5 and the program crashes. Explain why, and how you'd make the program handle it or warn them.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Program uses input, int(), a loop and 360 ÷ sides to draw correct polygons."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains string vs. integer types and proposes a check or friendly message."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains each line of the code in their own words."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-14-functions-debugging",
+      "title": "Decisions, Functions & Debugging",
+      "summary": "If, Elif & Else. Functions with Parameters. Debugging Like a Detective. Number Guessing Game.",
+      "big_idea": "Programs make choices with conditionals, reuse code with functions, and get better through systematic debugging. Good programmers break big problems into small named pieces.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-11 Decompose problems into subproblems"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-15 Test and debug a program"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-AP-14 (extension) Procedures with parameters"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7 Selection and subroutines"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5c Computational Thinker — decomposition"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "USACO Bronze problem-solving style"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-14-1-if-elif-else",
+          "title": "If, Elif & Else",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "conditionals",
+            "boolean_logic",
+            "comparison"
+          ],
+          "interest_tags": [
+            "games",
+            "coding"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A game says 'Too high!' or 'Too low!' or 'You got it!' How does code decide which one to say?",
+            "concept": "**Conditionals** let code choose: `if guess > secret:` runs one block, `elif guess < secret:` another, `else:` the last. Comparisons (`>`, `<`, `==`, `!=`) are **True** or **False**. `and` / `or` combine conditions.",
+            "narration": "A game says 'Too high!' or 'Too low!' or 'You got it!' How does code decide which one to say? Conditionals let code choose: if guess > secret: runs one block, elif guess < secret: another, else: the last. Comparisons (>, <, ==, !=) are True or False. and / or combine conditions.",
+            "parent_tip": "The = vs. == mix-up is the #1 beginner bug. Make it a family joke.",
+            "cpa": {
+              "concrete": "Play a 'guess my number' game out loud with if/else rules.",
+              "pictorial": "Draw a flowchart with diamond decision shapes.",
+              "abstract": "== means 'is equal to'; = means 'store'."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "if age >= 10 is True when age is",
+                "choices": [
+                  "10",
+                  "9",
+                  "5",
+                  "0"
+                ],
+                "answer": 0,
+                "explain": ">= includes equal."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which checks if x equals 5?",
+                "choices": [
+                  "x == 5",
+                  "x = 5",
+                  "x => 5",
+                  "x is five"
+                ],
+                "answer": 0,
+                "explain": "== compares."
+              },
+              {
+                "kind": "choice",
+                "prompt": "temp = 30. if temp > 25 print 'hot', elif temp > 15 print 'warm', else 'cold'. Output?",
+                "choices": [
+                  "hot",
+                  "warm",
+                  "cold",
+                  "hot and warm"
+                ],
+                "answer": 0,
+                "explain": "The first True branch wins."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "if raining and cold is True only when",
+                "choices": [
+                  "both are True",
+                  "either is True",
+                  "neither is True",
+                  "it's Tuesday"
+                ],
+                "answer": 0,
+                "explain": "and needs both."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-14-2-functions-parameters",
+          "title": "Functions with Parameters",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "functions",
+            "parameters",
+            "decomposition"
+          ],
+          "interest_tags": [
+            "coding",
+            "art"
+          ],
+          "prerequisites": [
+            "digital-14-1-if-elif-else"
+          ],
+          "spark": {
+            "hook": "Instead of writing the house-drawing code ten times for a whole street, what if you could just say 'house' ten times?",
+            "concept": "A **function** is a named mini-program: `def square(size):` ... then call `square(50)`. A **parameter** (size) lets the same function do slightly different jobs. Functions make code shorter, clearer and easier to fix: **decomposition** in action.",
+            "narration": "Instead of writing the house-drawing code ten times for a whole street, what if you could just say 'house' ten times? A function is a named mini-program: def square(size): ... then call square(50). A parameter (size) lets the same function do slightly different jobs. Functions make code shorter, clearer and easier to fix: decomposition in action.",
+            "parent_tip": "Have him build a 'street' program from house(), tree() and car() functions.",
+            "cpa": {
+              "concrete": "Write a 'recipe card' for making a sandwich with a filling parameter.",
+              "pictorial": "Draw a function as a machine: input → process → output.",
+              "abstract": "def name(parameter):"
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "def greet(name): print('Hi ' + name). What does greet('Leo') show?",
+                "choices": [
+                  "Hi Leo",
+                  "Hi name",
+                  "greet Leo",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "The parameter becomes 'Leo'."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why use functions?",
+                "choices": [
+                  "Reuse code and make it easier to fix",
+                  "Make code longer",
+                  "Make it slower",
+                  "Hide bugs"
+                ],
+                "answer": 0,
+                "explain": "Write once, use many times."
+              },
+              {
+                "kind": "number",
+                "prompt": "def double(n): return n * 2. What is double(double(3))?",
+                "answer": 12,
+                "explain": "double(3) = 6, double(6) = 12."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In def tree(height):, height is a",
+                "choices": [
+                  "parameter",
+                  "loop",
+                  "string",
+                  "bug"
+                ],
+                "answer": 0,
+                "explain": "Input to the function."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-14-3-debugging-like-detective",
+          "title": "Debugging Like a Detective",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "debugging",
+            "testing",
+            "error_types"
+          ],
+          "interest_tags": [
+            "detective",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-14-2-functions-parameters"
+          ],
+          "spark": {
+            "hook": "The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them?",
+            "concept": "Bugs come in types: **syntax errors** (Python can't read it), **runtime errors** (crashes while running, like dividing by zero) and **logic errors** (runs but gives wrong answers). Debug with a plan: **reproduce** it, **read the error**, **print** values, change **one thing**, **retest**.",
+            "narration": "The first computer 'bug' was a real moth stuck in a 1947 computer. Today bugs are mistakes in code. How do professionals find them? Bugs come in types: syntax errors (Python can't read it), runtime errors (crashes while running, like dividing by zero) and logic errors (runs but gives wrong answers). Debug with a plan: reproduce it, read the error, print values, change one thing, retest.",
+            "parent_tip": "Rubber-duck debugging is real. Have him explain the code line by line to a toy.",
+            "cpa": {
+              "concrete": "Fix 5 'buggy' programs with one bug each.",
+              "pictorial": "Keep a bug journal: bug, clue, fix.",
+              "abstract": "Reproduce, isolate, fix, retest."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the bugs",
+                "buckets": [
+                  {
+                    "label": "Syntax error",
+                    "items": [
+                      "missing colon after if",
+                      "unclosed bracket"
+                    ]
+                  },
+                  {
+                    "label": "Runtime error",
+                    "items": [
+                      "dividing by zero",
+                      "using an undefined variable"
+                    ]
+                  },
+                  {
+                    "label": "Logic error",
+                    "items": [
+                      "average adds but forgets to divide"
+                    ]
+                  }
+                ],
+                "explain": "Three bug types."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the debugging steps",
+                "items": [
+                  "Reproduce the bug",
+                  "Read the error message",
+                  "Print variable values",
+                  "Change one thing",
+                  "Retest"
+                ],
+                "explain": "The detective method."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A program for area prints width + height instead of width * height. This is a",
+                "choices": [
+                  "logic error",
+                  "syntax error",
+                  "runtime error",
+                  "feature"
+                ],
+                "answer": 0,
+                "explain": "It runs but is wrong."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Adding print() lines while debugging helps you",
+                "choices": [
+                  "see variable values as the program runs",
+                  "speed it up",
+                  "delete bugs automatically",
+                  "draw"
+                ],
+                "answer": 0,
+                "explain": "Look inside."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-14-4-number-guessing-game",
+          "title": "Number Guessing Game",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "while_loop",
+            "random",
+            "game_design"
+          ],
+          "interest_tags": [
+            "games",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-14-3-debugging-like-detective"
+          ],
+          "spark": {
+            "hook": "Can you write a game that picks a secret number and tells you 'higher' or 'lower' until you win, counting your guesses?",
+            "concept": "A **while loop** repeats *until* a condition changes: `while guess != secret:`. `random.randint(1, 100)` picks a number. A counter variable tracks guesses. Combining loops, conditionals and variables makes a real game.",
+            "narration": "Can you write a game that picks a secret number and tells you 'higher' or 'lower' until you win, counting your guesses? A while loop repeats until a condition changes: while guess != secret:. random.randint(1, 100) picks a number. A counter variable tracks guesses. Combining loops, conditionals and variables makes a real game.",
+            "parent_tip": "Ask him the best guessing strategy. It leads straight into the binary search Pearl."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A while loop keeps running",
+                "choices": [
+                  "while its condition is True",
+                  "exactly 10 times",
+                  "until the screen is full",
+                  "once"
+                ],
+                "answer": 0,
+                "explain": "Condition-controlled."
+              },
+              {
+                "kind": "choice",
+                "prompt": "random.randint(1, 6) acts like",
+                "choices": [
+                  "rolling a die",
+                  "flipping a coin",
+                  "counting to 6",
+                  "drawing a hexagon"
+                ],
+                "answer": 0,
+                "explain": "Random 1 to 6."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe the best strategy to guess a number from 1 to 100 in the fewest tries.",
+                "look_for": [
+                  "Guess the middle",
+                  "Halve the range each time",
+                  "About 7 guesses"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "while lives > 0: stops when",
+                "choices": [
+                  "lives reaches 0",
+                  "lives is 10",
+                  "the user types stop",
+                  "never"
+                ],
+                "answer": 0,
+                "explain": "The condition becomes False."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-14-osce-bug-hunt",
+          "title": "The Bug Hunt",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a 15-line Python quiz program with 3 hidden bugs (one syntax, one runtime, one logic).",
+          "scenario_prompt": "The quiz app is broken. Find and fix all three bugs, keep a bug journal, and explain what type each bug was.",
+          "materials": [
+            "Computer with the buggy program",
+            "Bug journal sheet",
+            "Pencil"
+          ],
+          "twist_question": "The quiz now runs, but a friend says the score is wrong when they get every question right. Find the edge case and fix it.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Fixes all three bugs with correct bug types identified."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Tests the all-correct edge case and fixes the off-by-one or logic flaw."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains the debugging steps used, clearly and in order."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-15-algorithms",
+      "title": "Algorithms: Search & Sort",
+      "summary": "Linear vs. Binary Search. Sorting Algorithms. Counting Steps. Sorting Networks & Parallel Thinking.",
+      "big_idea": "Different algorithms can solve the same problem at very different speeds. Computer scientists compare algorithms by counting steps, and smart strategies like binary search make huge problems small.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-08 Compare and refine algorithms"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-AP-10 (extension) Flowcharts and pseudocode for complex problems"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7–8 Searching and sorting algorithms"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.OA.C.5 Generate and analyse patterns (applied)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5b Computational Thinker — collect and analyse data"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "USACO Bronze and CS Unplugged"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-15-1-linear-binary-search",
+          "title": "Linear vs. Binary Search",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "linear_search",
+            "binary_search",
+            "efficiency"
+          ],
+          "interest_tags": [
+            "games",
+            "detective"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Finding a word in a dictionary by reading every page would take hours. How do you find it in under a minute?",
+            "concept": "**Linear search** checks items one by one: simple but slow. **Binary search** works on **sorted** lists: check the middle, throw away the wrong half, repeat. For 1,000 items, linear could take 1,000 checks; binary takes at most **10**.",
+            "narration": "Finding a word in a dictionary by reading every page would take hours. How do you find it in under a minute? Linear search checks items one by one: simple but slow. Binary search works on sorted lists: check the middle, throw away the wrong half, repeat. For 1,000 items, linear could take 1,000 checks; binary takes at most 10.",
+            "parent_tip": "The 'guess my number' game from last chapter is binary search. Make the connection explicit.",
+            "cpa": {
+              "concrete": "Hide a number behind one of 16 sorted cards; find it by halving.",
+              "pictorial": "Draw a halving tree: 16 → 8 → 4 → 2 → 1.",
+              "abstract": "Each step halves the problem."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "With binary search on 32 sorted items, what is the most number of checks needed?",
+                "answer": 6,
+                "explain": "Halving 32 down to 1 takes 5 steps, plus one last check: 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Binary search only works if the list is",
+                "choices": [
+                  "sorted",
+                  "short",
+                  "numbers only",
+                  "random"
+                ],
+                "answer": 0,
+                "explain": "You need order to throw away half."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Searching an unsorted pile of 50 photos for one picture, you'd use",
+                "choices": [
+                  "linear search",
+                  "binary search",
+                  "no search",
+                  "bubble sort"
+                ],
+                "answer": 0,
+                "explain": "No order means check each."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Binary search first checks",
+                "choices": [
+                  "the middle item",
+                  "the first item",
+                  "the last item",
+                  "a random item"
+                ],
+                "answer": 0,
+                "explain": "Middle, then halve."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-15-2-sorting-algorithms",
+          "title": "Sorting Algorithms",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "sorting",
+            "bubble_sort",
+            "selection_sort",
+            "algorithms"
+          ],
+          "interest_tags": [
+            "games",
+            "sports"
+          ],
+          "prerequisites": [
+            "digital-15-1-linear-binary-search"
+          ],
+          "spark": {
+            "hook": "Line up 8 friends by height using only one rule at a time. How many swaps does it take?",
+            "concept": "**Bubble sort** compares neighbours and swaps if they're out of order, repeating until sorted. **Selection sort** finds the smallest, moves it to the front, then repeats. Both are slow for big lists; **merge sort** (split, sort halves, merge) is much faster.",
+            "narration": "Line up 8 friends by height using only one rule at a time. How many swaps does it take? Bubble sort compares neighbours and swaps if they're out of order, repeating until sorted. Selection sort finds the smallest, moves it to the front, then repeats. Both are slow for big lists; merge sort (split, sort halves, merge) is much faster.",
+            "parent_tip": "Search for 'sorting algorithms visualised' and watch them race. Kids love the merge sort finish.",
+            "cpa": {
+              "concrete": "Sort 8 playing cards with bubble sort, counting swaps.",
+              "pictorial": "Record each pass in a table.",
+              "abstract": "Compare step counts for each method."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Bubble sort works by",
+                "choices": [
+                  "swapping neighbouring items that are out of order",
+                  "picking random items",
+                  "splitting in half",
+                  "not moving items"
+                ],
+                "answer": 0,
+                "explain": "Biggest items bubble to the end."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Selection sort repeatedly",
+                "choices": [
+                  "finds the smallest remaining item and moves it to the front",
+                  "swaps neighbours",
+                  "merges lists",
+                  "deletes items"
+                ],
+                "answer": 0,
+                "explain": "Select the minimum."
+              },
+              {
+                "kind": "order",
+                "prompt": "Sort these numbers smallest to largest",
+                "items": [
+                  "3",
+                  "8",
+                  "15",
+                  "27",
+                  "42"
+                ],
+                "explain": "Result of any sort."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is fastest for a huge list?",
+                "choices": [
+                  "Merge sort",
+                  "Bubble sort",
+                  "Selection sort",
+                  "Random shuffle"
+                ],
+                "answer": 0,
+                "explain": "Divide and conquer."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-15-3-counting-steps",
+          "title": "Counting Steps",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "algorithm_efficiency",
+            "growth",
+            "patterns"
+          ],
+          "interest_tags": [
+            "math",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-15-2-sorting-algorithms"
+          ],
+          "spark": {
+            "hook": "Two programs both work. One takes 1 second, the other takes 3 years for the same big list. How can we tell before running them?",
+            "concept": "Computer scientists count **steps** as the input grows. If doubling the list doubles the steps, the algorithm is **linear**. If doubling it adds just one step, it's **logarithmic** (like binary search). If doubling it **quadruples** the steps, it's **quadratic** (like bubble sort). Small differences become huge at scale.",
+            "narration": "Two programs both work. One takes 1 second, the other takes 3 years for the same big list. How can we tell before running them? Computer scientists count steps as the input grows. If doubling the list doubles the steps, the algorithm is linear. If doubling it adds just one step, it's logarithmic (like binary search). If doubling it quadruples the steps, it's quadratic (like bubble sort). Small differences become huge at scale.",
+            "parent_tip": "The graph is the lesson. Plot both curves on the same axes.",
+            "cpa": {
+              "concrete": "Time yourself bubble-sorting 4, 8 and 16 cards.",
+              "pictorial": "Make a table and graph: list size vs. steps.",
+              "abstract": "Pattern in the table → growth type."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A linear search takes 10 steps for 10 items. About how many steps for 1,000 items?",
+                "answer": 1000,
+                "explain": "Steps grow with size."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If doubling the input adds only one more step, the algorithm grows",
+                "choices": [
+                  "very slowly, like binary search",
+                  "very fast",
+                  "not at all",
+                  "randomly"
+                ],
+                "answer": 0,
+                "explain": "Logarithmic."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why a faster algorithm matters more for big lists than small ones.",
+                "look_for": [
+                  "Small lists are fast either way",
+                  "Differences grow with size",
+                  "An example with numbers"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Bubble sort on a list twice as long takes about",
+                "choices": [
+                  "4 times as many steps",
+                  "2 times",
+                  "the same",
+                  "half"
+                ],
+                "answer": 0,
+                "explain": "Quadratic."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-15-4-sorting-networks-parallel-thinking",
+          "title": "Sorting Networks & Parallel Thinking",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "sorting_networks",
+            "parallel_computing",
+            "unplugged"
+          ],
+          "interest_tags": [
+            "games",
+            "sports"
+          ],
+          "prerequisites": [
+            "digital-15-3-counting-steps"
+          ],
+          "spark": {
+            "hook": "Six people can sort themselves by birthday in just a few rounds by following chalk lines on the ground, with many swaps happening at once. How?",
+            "concept": "A **sorting network** uses fixed comparisons that happen **in parallel** (at the same time). Modern computers have many processor cores working in parallel, so splitting work cleverly makes things faster.",
+            "narration": "Six people can sort themselves by birthday in just a few rounds by following chalk lines on the ground, with many swaps happening at once. How? A sorting network uses fixed comparisons that happen in parallel (at the same time). Modern computers have many processor cores working in parallel, so splitting work cleverly makes things faster.",
+            "parent_tip": "Draw a 6-person sorting network in chalk on the driveway (search 'CS Unplugged sorting network')."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Parallel' computing means",
+                "choices": [
+                  "many steps happen at the same time",
+                  "one step at a time",
+                  "steps go backwards",
+                  "computers side by side only"
+                ],
+                "answer": 0,
+                "explain": "Work shared at once."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A sorting network compares",
+                "choices": [
+                  "fixed pairs at each stage",
+                  "random pairs",
+                  "only the first two",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "The wiring is fixed."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 4 people can sort a deck of cards faster than 1 person.",
+                "look_for": [
+                  "Split the work",
+                  "Each sorts a pile",
+                  "Merge at the end"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Multi-core processors are an example of",
+                "choices": [
+                  "parallel computing",
+                  "linear search",
+                  "binary",
+                  "syntax"
+                ],
+                "answer": 0,
+                "explain": "Many cores, at once."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-15-osce-algorithm-race",
+          "title": "The Algorithm Race",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide two shuffled decks of 16 numbered cards, a stopwatch, a swap tally sheet and graph paper.",
+          "scenario_prompt": "Sort one deck with bubble sort and one with selection sort, counting comparisons and swaps. Graph the results and recommend which to use and why.",
+          "materials": [
+            "2 sets of 16 numbered cards",
+            "Stopwatch",
+            "Tally sheet",
+            "Graph paper"
+          ],
+          "twist_question": "Your decks are already almost sorted. Which algorithm now wins, and why does the starting order matter?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Executes both sorts correctly with accurate counts."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains bubble sort finishes early on nearly sorted data."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Recommends with evidence from the graph and step counts."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-16-binary-computers",
+      "title": "How Computers Think in Binary",
+      "summary": "Counting in Binary. Text, Pixels & Sound as Numbers. Logic Gates. Inside the Computer.",
+      "big_idea": "Computers store everything, from numbers to text, pictures and sound, as patterns of 1s and 0s. Bits are grouped into bytes, and logic gates combine bits to make decisions.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-DA-05 (extension) Data storage and representation"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-DA-07 Represent data using multiple encoding schemes"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-CS-02 Hardware and software model"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7 Data representation — binary"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.NBT.A.1 Place value (applied to base 2)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "1c Empowered Learner"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "CS Unplugged binary activities"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-16-1-counting-binary",
+          "title": "Counting in Binary",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "binary",
+            "place_value",
+            "bits"
+          ],
+          "interest_tags": [
+            "math",
+            "coding",
+            "spy"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You count with 10 digits because you have 10 fingers. Computers only have 'on' and 'off'. How can they count to a million?",
+            "concept": "**Binary** uses only **0** and **1**. Each place is worth **double** the one to its right: 1, 2, 4, 8, 16, 32, 64, 128. So 1011 = 8 + 0 + 2 + 1 = **11**. Each 0 or 1 is a **bit**; 8 bits make a **byte**, which can count from 0 to 255.",
+            "narration": "You count with 10 digits because you have 10 fingers. Computers only have 'on' and 'off'. How can they count to a million? Binary uses only 0 and 1. Each place is worth double the one to its right: 1, 2, 4, 8, 16, 32, 64, 128. So 1011 = 8 + 0 + 2 + 1 = 11. Each 0 or 1 is a bit; 8 bits make a byte, which can count from 0 to 255.",
+            "parent_tip": "The CS Unplugged binary cards are the best way in. Connect to place value from math.",
+            "cpa": {
+              "concrete": "Make 5 dot cards (1, 2, 4, 8, 16) and flip them face up or down to make numbers.",
+              "pictorial": "Write binary place value charts like base-10 charts.",
+              "abstract": "Double each place; add the 1s."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What is binary 101 in ordinary numbers?",
+                "answer": 5,
+                "explain": "4 + 0 + 1."
+              },
+              {
+                "kind": "number",
+                "prompt": "What is binary 11010 in ordinary numbers?",
+                "answer": 26,
+                "explain": "16 + 8 + 0 + 2 + 0."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How many bits are in a byte?",
+                "choices": [
+                  "8",
+                  "2",
+                  "10",
+                  "16"
+                ],
+                "answer": 0,
+                "explain": "A byte is 8 bits."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What is the largest number 4 bits can show (1111)?",
+                "answer": 15,
+                "explain": "8 + 4 + 2 + 1."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-16-2-text-pixels-sound-as",
+          "title": "Text, Pixels & Sound as Numbers",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "data_representation",
+            "ascii",
+            "pixels",
+            "rgb"
+          ],
+          "interest_tags": [
+            "art",
+            "music",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-16-1-counting-binary"
+          ],
+          "spark": {
+            "hook": "Every emoji, photo and song on your tablet is secretly just numbers. How can a picture be a number?",
+            "concept": "**Text**: each character has a code (A = 65 in ASCII; Unicode covers emojis). **Images**: a grid of **pixels**, each with **red, green and blue** values from 0 to 255. **Sound**: thousands of measurements of a wave every second. More bits = more detail = bigger files.",
+            "narration": "Every emoji, photo and song on your tablet is secretly just numbers. How can a picture be a number? Text: each character has a code (A = 65 in ASCII; Unicode covers emojis). Images: a grid of pixels, each with red, green and blue values from 0 to 255. Sound: thousands of measurements of a wave every second. More bits = more detail = bigger files.",
+            "parent_tip": "Open a photo in an editor and zoom all the way in until the pixels show.",
+            "cpa": {
+              "concrete": "Colour a 8×8 grid from a list of 1s and 0s to reveal a picture.",
+              "pictorial": "Mix RGB values in a colour picker; find pure yellow.",
+              "abstract": "Everything digital = numbers."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In RGB, (255, 0, 0) is",
+                "choices": [
+                  "pure red",
+                  "pure blue",
+                  "black",
+                  "white"
+                ],
+                "answer": 0,
+                "explain": "Full red, no green or blue."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A higher-resolution photo has",
+                "choices": [
+                  "more pixels and a bigger file",
+                  "fewer pixels",
+                  "no colours",
+                  "the same size"
+                ],
+                "answer": 0,
+                "explain": "More detail = more data."
+              },
+              {
+                "kind": "number",
+                "prompt": "An image is 10 pixels wide and 10 pixels tall. How many pixels in total?",
+                "answer": 100,
+                "explain": "10 × 10."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "RGB (0, 0, 0) shows",
+                "choices": [
+                  "black",
+                  "white",
+                  "red",
+                  "green"
+                ],
+                "answer": 0,
+                "explain": "No light."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-16-3-logic-gates",
+          "title": "Logic Gates",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "logic_gates",
+            "boolean_logic",
+            "hardware"
+          ],
+          "interest_tags": [
+            "inventing",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-16-2-text-pixels-sound-as"
+          ],
+          "spark": {
+            "hook": "Inside every chip are billions of tiny switches. How can switches 'decide' anything?",
+            "concept": "A **logic gate** takes bits in and gives a bit out. **AND** outputs 1 only if both inputs are 1. **OR** outputs 1 if either is 1. **NOT** flips the input. Combining billions of gates lets computers add, compare and decide.",
+            "narration": "Inside every chip are billions of tiny switches. How can switches 'decide' anything? A logic gate takes bits in and gives a bit out. AND outputs 1 only if both inputs are 1. OR outputs 1 if either is 1. NOT flips the input. Combining billions of gates lets computers add, compare and decide.",
+            "parent_tip": "Connect to the series and parallel circuits in Science: AND is series, OR is parallel.",
+            "cpa": {
+              "concrete": "Build AND and OR circuits with two switches and a bulb (series vs. parallel!).",
+              "pictorial": "Fill in truth tables for AND, OR and NOT.",
+              "abstract": "AND = both; OR = either; NOT = flip."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An AND gate with inputs 1 and 0 outputs",
+                "choices": [
+                  "0",
+                  "1",
+                  "2",
+                  "10"
+                ],
+                "answer": 0,
+                "explain": "Both must be 1."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An OR gate with inputs 0 and 1 outputs",
+                "choices": [
+                  "1",
+                  "0",
+                  "2",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Either one."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two switches in series that both must be on to light a bulb act like a(n)",
+                "choices": [
+                  "AND gate",
+                  "OR gate",
+                  "NOT gate",
+                  "battery"
+                ],
+                "answer": 0,
+                "explain": "Series = AND."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A NOT gate given 1 outputs",
+                "choices": [
+                  "0",
+                  "1",
+                  "2",
+                  "11"
+                ],
+                "answer": 0,
+                "explain": "NOT flips it."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-16-4-inside-computer",
+          "title": "Inside the Computer",
+          "difficulty": 3,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "hardware",
+            "cpu",
+            "memory",
+            "storage"
+          ],
+          "interest_tags": [
+            "inventing",
+            "building"
+          ],
+          "prerequisites": [
+            "digital-16-3-logic-gates"
+          ],
+          "spark": {
+            "hook": "If you opened up a computer, what would you find, and what does each part do?",
+            "concept": "The **CPU** follows instructions (the brain). **RAM** is short-term memory, wiped when power is off. **Storage** (SSD) keeps files long-term. **Input** devices (keyboard, mic) and **output** devices (screen, speaker) connect us to the computer. The **operating system** manages it all.",
+            "narration": "If you opened up a computer, what would you find, and what does each part do? The CPU follows instructions (the brain). RAM is short-term memory, wiped when power is off. Storage (SSD) keeps files long-term. Input devices (keyboard, mic) and output devices (screen, speaker) connect us to the computer. The operating system manages it all.",
+            "parent_tip": "An old computer or a Raspberry Pi is great to take apart or build. Label each part with sticky notes."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the parts",
+                "buckets": [
+                  {
+                    "label": "Input",
+                    "items": [
+                      "keyboard",
+                      "microphone",
+                      "mouse"
+                    ]
+                  },
+                  {
+                    "label": "Output",
+                    "items": [
+                      "screen",
+                      "speaker",
+                      "printer"
+                    ]
+                  },
+                  {
+                    "label": "Processing and memory",
+                    "items": [
+                      "CPU",
+                      "RAM"
+                    ]
+                  }
+                ],
+                "explain": "Input, output, inside."
+              },
+              {
+                "kind": "choice",
+                "prompt": "RAM is different from storage because RAM",
+                "choices": [
+                  "is cleared when power turns off",
+                  "is permanent",
+                  "is slower",
+                  "is a screen"
+                ],
+                "answer": 0,
+                "explain": "Short-term memory."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain what happens inside the computer when you type a letter and it appears on screen.",
+                "look_for": [
+                  "Keyboard input",
+                  "CPU processes",
+                  "Screen output"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The part of the computer that follows instructions is the",
+                "choices": [
+                  "CPU",
+                  "monitor",
+                  "keyboard",
+                  "mouse"
+                ],
+                "answer": 0,
+                "explain": "Central Processing Unit."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-16-osce-binary-bracelet-code",
+          "title": "The Binary Bracelet Code",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide pony beads in two colours, string, and an ASCII chart of capital letters with 8-bit binary codes.",
+          "scenario_prompt": "Encode your initials in binary as a bracelet (one colour = 0, the other = 1). Then decode a mystery bracelet a parent made.",
+          "materials": [
+            "Pony beads in 2 colours",
+            "String",
+            "ASCII binary chart",
+            "Mystery bracelet"
+          ],
+          "twist_question": "Your bracelet uses 8 beads per letter. How many letters could you code with only 5 beads each, and why might that be enough for the alphabet?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Encodes and decodes letters correctly."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Reasons 5 bits give 32 codes, enough for 26 letters."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains bits, bytes and encoding clearly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-17-electronics-ohms-law",
+      "title": "Electronics: Ohm's Law & Microcontrollers",
+      "summary": "Voltage, Current & Resistance. Ohm's Law. Microcontrollers & Sensors. Smart Plant Monitor.",
+      "big_idea": "Voltage pushes current through a circuit, and resistance limits it. Ohm's law (V = I × R) lets engineers choose parts so components work safely. Microcontrollers read sensors and control outputs with code.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-CS-01 Devices that integrate hardware and software"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-CS-02 (extension) Design projects combining hardware and software"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-2 Energy transfer by electric currents"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "MS-PS2-3 (extension) Factors affecting electric forces"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7 Physical computing"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "4a Innovative Designer"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Raspberry Pi Foundation physical computing pathway"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-17-1-voltage-current-resistance",
+          "title": "Voltage, Current & Resistance",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "voltage",
+            "current",
+            "resistance",
+            "water_analogy"
+          ],
+          "interest_tags": [
+            "inventing",
+            "building"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "An LED connected straight to a battery can burn out in a flash. Why does adding a tiny resistor save it?",
+            "concept": "Think of water in pipes. **Voltage** (volts, V) is the **push**, like water pressure. **Current** (amps, A) is the **flow**. **Resistance** (ohms, Ω) **slows** the flow, like a narrow pipe. Without a resistor, too much current flows and the LED overheats.",
+            "narration": "An LED connected straight to a battery can burn out in a flash. Why does adding a tiny resistor save it? Think of water in pipes. Voltage (volts, V) is the push, like water pressure. Current (amps, A) is the flow. Resistance (ohms, Ω) slows the flow, like a narrow pipe. Without a resistor, too much current flows and the LED overheats.",
+            "parent_tip": "Use a multimeter if you have one. Measuring real volts is a thrill.",
+            "cpa": {
+              "concrete": "Squeeze water through a wide and a narrow straw.",
+              "pictorial": "Draw a circuit with a battery, resistor and LED, labelled V, I, R.",
+              "abstract": "Push, flow, slow."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Resistance in a circuit",
+                "choices": [
+                  "limits the current",
+                  "increases the voltage",
+                  "makes electricity",
+                  "is the battery"
+                ],
+                "answer": 0,
+                "explain": "Like a narrow pipe."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A 9 V battery pushes harder than a 1.5 V battery because it has more",
+                "choices": [
+                  "voltage",
+                  "resistance",
+                  "wires",
+                  "amps always"
+                ],
+                "answer": 0,
+                "explain": "Voltage = push."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Match the unit",
+                "buckets": [
+                  {
+                    "label": "Voltage",
+                    "items": [
+                      "volts"
+                    ]
+                  },
+                  {
+                    "label": "Current",
+                    "items": [
+                      "amps"
+                    ]
+                  },
+                  {
+                    "label": "Resistance",
+                    "items": [
+                      "ohms"
+                    ]
+                  }
+                ],
+                "explain": "Three units."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An LED without a resistor may",
+                "choices": [
+                  "burn out from too much current",
+                  "glow forever",
+                  "stop the battery",
+                  "turn blue"
+                ],
+                "answer": 0,
+                "explain": "Resistors protect LEDs."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-17-2-ohms-law",
+          "title": "Ohm's Law",
+          "difficulty": 5,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "ohms_law",
+            "formulas",
+            "calculation"
+          ],
+          "interest_tags": [
+            "math",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-17-1-voltage-current-resistance"
+          ],
+          "spark": {
+            "hook": "Engineers don't guess which resistor to use. They calculate it. Can you?",
+            "concept": "**Ohm's law**: **V = I × R**. Rearranged: **I = V ÷ R** and **R = V ÷ I**. Example: a 6 V battery and a 300 Ω resistor give I = 6 ÷ 300 = 0.02 A (20 milliamps), a safe current for an LED.",
+            "narration": "Engineers don't guess which resistor to use. They calculate it. Can you? Ohm's law: V = I × R. Rearranged: I = V ÷ R and R = V ÷ I. Example: a 6 V battery and a 300 Ω resistor give I = 6 ÷ 300 = 0.02 A (20 milliamps), a safe current for an LED.",
+            "parent_tip": "The V-I-R triangle trick (cover what you want to find) works well for 9-year-olds.",
+            "cpa": {
+              "concrete": "Build the circuit with 3 different resistors; compare LED brightness.",
+              "pictorial": "Use the triangle: V on top, I and R on the bottom.",
+              "abstract": "V = I × R."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A 2 A current flows through a 5 Ω resistor. What is the voltage?",
+                "answer": 10,
+                "unit": "V",
+                "explain": "V = 2 × 5."
+              },
+              {
+                "kind": "number",
+                "prompt": "A 12 V battery is connected across a 4 Ω resistor. What is the current in amps?",
+                "answer": 3,
+                "unit": "A",
+                "explain": "I = 12 ÷ 4."
+              },
+              {
+                "kind": "number",
+                "prompt": "9 V pushes 0.03 A through a resistor. What is the resistance in ohms?",
+                "answer": 300,
+                "explain": "R = 9 ÷ 0.03."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A bigger resistor with the same battery gives",
+                "choices": [
+                  "less current",
+                  "more current",
+                  "the same current",
+                  "more voltage"
+                ],
+                "answer": 0,
+                "explain": "I = V ÷ R."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-17-3-microcontrollers-sensors",
+          "title": "Microcontrollers & Sensors",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "microcontroller",
+            "sensors",
+            "input_output",
+            "microbit"
+          ],
+          "interest_tags": [
+            "inventing",
+            "coding",
+            "nature"
+          ],
+          "prerequisites": [
+            "digital-17-2-ohms-law"
+          ],
+          "spark": {
+            "hook": "A plant pot that texts you when the soil is dry. A doorbell that knows who's there. What tiny computer makes them smart?",
+            "concept": "A **microcontroller** (micro:bit, Arduino, Raspberry Pi Pico) is a tiny computer that runs one program. **Sensors** are inputs (light, temperature, moisture, buttons). **Actuators** are outputs (LEDs, motors, buzzers). The loop is: **read** sensor → **decide** with code → **act**.",
+            "narration": "A plant pot that texts you when the soil is dry. A doorbell that knows who's there. What tiny computer makes them smart? A microcontroller (micro:bit, Arduino, Raspberry Pi Pico) is a tiny computer that runs one program. Sensors are inputs (light, temperature, moisture, buttons). Actuators are outputs (LEDs, motors, buzzers). The loop is: read sensor → decide with code → act.",
+            "parent_tip": "A micro:bit plus a soil moisture probe makes a perfect weekend project.",
+            "cpa": {
+              "concrete": "Program a micro:bit to show a sad face when it's dark.",
+              "pictorial": "Draw an input → process → output diagram for a smart device.",
+              "abstract": "Sensor → code → actuator."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the parts",
+                "buckets": [
+                  {
+                    "label": "Sensor (input)",
+                    "items": [
+                      "light sensor",
+                      "button",
+                      "thermometer"
+                    ]
+                  },
+                  {
+                    "label": "Actuator (output)",
+                    "items": [
+                      "motor",
+                      "LED",
+                      "buzzer"
+                    ]
+                  }
+                ],
+                "explain": "Inputs and outputs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A night light that turns on when it's dark needs",
+                "choices": [
+                  "a light sensor and an LED controlled by code",
+                  "only a battery",
+                  "a speaker",
+                  "a motor"
+                ],
+                "answer": 0,
+                "explain": "Sense, decide, act."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Design a smart device for your house: name its sensor, decision and output.",
+                "look_for": [
+                  "A sensor",
+                  "A rule (if...)",
+                  "An output"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A microcontroller is",
+                "choices": [
+                  "a small computer that controls a device",
+                  "a big monitor",
+                  "a battery",
+                  "a kind of wire"
+                ],
+                "answer": 0,
+                "explain": "Tiny brain."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-17-4-smart-plant-monitor",
+          "title": "Smart Plant Monitor",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "physical_computing",
+            "data_logging",
+            "engineering"
+          ],
+          "interest_tags": [
+            "nature",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-17-3-microcontrollers-sensors"
+          ],
+          "spark": {
+            "hook": "Can you build a device that measures your plant's soil every hour and shows a graph of when it gets thirsty?",
+            "concept": "**Data logging** means a device records sensor readings over time. With a moisture sensor and a microcontroller, you collect real data, graph it, and set a **threshold** for alerts.",
+            "narration": "Can you build a device that measures your plant's soil every hour and shows a graph of when it gets thirsty? Data logging means a device records sensor readings over time. With a moisture sensor and a microcontroller, you collect real data, graph it, and set a threshold for alerts.",
+            "parent_tip": "Run it for a week. Graph the results and compare with when he watered the plant."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 'threshold' in a monitor is",
+                "choices": [
+                  "the value where an alert is triggered",
+                  "the door",
+                  "the battery",
+                  "a type of sensor"
+                ],
+                "answer": 0,
+                "explain": "The trigger point."
+              },
+              {
+                "kind": "number",
+                "prompt": "A sensor reads every hour for 3 days. How many readings?",
+                "answer": 72,
+                "explain": "24 × 3."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you'd decide the right moisture threshold for your plant.",
+                "look_for": [
+                  "Collect data first",
+                  "Compare with plant health",
+                  "Test and adjust"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Recording sensor readings over time is called",
+                "choices": [
+                  "data logging",
+                  "debugging",
+                  "coding",
+                  "sorting"
+                ],
+                "answer": 0,
+                "explain": "Logging data."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-17-osce-safe-led-challenge",
+          "title": "The Safe LED Challenge",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a 5 V USB battery pack or 3×AA holder, LEDs, assorted resistors (100 Ω, 220 Ω, 1 kΩ), a breadboard and jumper wires. Note the LED's safe current (about 20 mA) and forward voltage (about 2 V).",
+          "scenario_prompt": "Calculate the resistor needed to safely light an LED from the battery, choose the closest one, build the circuit and test it.",
+          "materials": [
+            "Battery pack",
+            "LEDs",
+            "Assorted resistors",
+            "Breadboard",
+            "Jumper wires",
+            "Calculator"
+          ],
+          "twist_question": "You only have a 1 kΩ resistor. Will the LED light? Calculate the current and explain what you'll see.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Calculates R ≈ (5 − 2) ÷ 0.02 = 150 Ω and picks 220 Ω safely."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Calculates 3 mA with 1 kΩ and predicts a dim but safe LED."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains V, I and R and why the resistor protects the LED."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-18-robotics",
+      "title": "Robotics: Sense, Think, Act",
+      "summary": "What Makes a Robot?. Motors & Gears. Feedback & Line Following. Rescue Robot Challenge.",
+      "big_idea": "Robots are machines that sense their surroundings, think with code, and act with motors. Engineers use feedback loops so robots can correct themselves, and they test robots in the real world, where things are messy.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-12 Modify and remix programs"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-CS-03 (extension) Systematically troubleshoot"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-2 Compare multiple solutions"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 8 Physical computing and control"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "4d Innovative Designer — tolerance for ambiguity"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "FIRST LEGO League challenge format"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-18-1-what-makes-robot",
+          "title": "What Makes a Robot?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "robotics",
+            "sense_think_act",
+            "automation"
+          ],
+          "interest_tags": [
+            "robots",
+            "inventing"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Is a dishwasher a robot? Is a self-driving car? Where's the line?",
+            "concept": "A **robot** **senses** (cameras, distance sensors), **thinks** (a program decides) and **acts** (motors, grippers) by itself. Robots help in factories, hospitals, homes, farms and on Mars. Some are controlled by people; autonomous robots make their own decisions.",
+            "narration": "Is a dishwasher a robot? Is a self-driving car? Where's the line? A robot senses (cameras, distance sensors), thinks (a program decides) and acts (motors, grippers) by itself. Robots help in factories, hospitals, homes, farms and on Mars. Some are controlled by people; autonomous robots make their own decisions.",
+            "parent_tip": "The blindfolded robot game shows why precise instructions matter.",
+            "cpa": {
+              "concrete": "Play 'robot': one person gives exact commands to a blindfolded 'robot'.",
+              "pictorial": "Sort pictures into robot / not robot and argue each.",
+              "abstract": "Sense → think → act."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A robot vacuum that turns when it bumps a wall is",
+                "choices": [
+                  "sensing, thinking and acting",
+                  "only acting",
+                  "only sensing",
+                  "not a robot"
+                ],
+                "answer": 0,
+                "explain": "It uses all three."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the parts",
+                "buckets": [
+                  {
+                    "label": "Sense",
+                    "items": [
+                      "camera",
+                      "bump sensor"
+                    ]
+                  },
+                  {
+                    "label": "Think",
+                    "items": [
+                      "program",
+                      "microcontroller"
+                    ]
+                  },
+                  {
+                    "label": "Act",
+                    "items": [
+                      "wheels",
+                      "gripper"
+                    ]
+                  }
+                ],
+                "explain": "Sense, think, act."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An autonomous robot",
+                "choices": [
+                  "makes decisions on its own",
+                  "is always remote controlled",
+                  "can't move",
+                  "has no sensors"
+                ],
+                "answer": 0,
+                "explain": "Self-directed."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Mars rovers are robots because they",
+                "choices": [
+                  "sense, decide and move on their own",
+                  "are on TV",
+                  "are made of metal",
+                  "are small"
+                ],
+                "answer": 0,
+                "explain": "Robot = sense, think, act."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-18-2-motors-gears",
+          "title": "Motors & Gears",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "motors",
+            "gears",
+            "gear_ratio",
+            "mechanisms"
+          ],
+          "interest_tags": [
+            "building",
+            "cars"
+          ],
+          "prerequisites": [
+            "digital-18-1-what-makes-robot"
+          ],
+          "spark": {
+            "hook": "A small motor can't lift a heavy robot arm directly, but with the right gears it can. What trade-off do gears make?",
+            "concept": "**Gears** trade **speed** for **strength** (torque). A small gear driving a big gear turns the big gear **slower but stronger**. The **gear ratio** compares teeth: an 8-tooth gear driving a 24-tooth gear is a **3:1** ratio. Servos rotate to exact angles; DC motors spin continuously.",
+            "narration": "A small motor can't lift a heavy robot arm directly, but with the right gears it can. What trade-off do gears make? Gears trade speed for strength (torque). A small gear driving a big gear turns the big gear slower but stronger. The gear ratio compares teeth: an 8-tooth gear driving a 24-tooth gear is a 3:1 ratio. Servos rotate to exact angles; DC motors spin continuously.",
+            "parent_tip": "A bike's gears are the perfect real example. Try climbing a hill in different gears.",
+            "cpa": {
+              "concrete": "Turn two LEGO gears of different sizes and count turns.",
+              "pictorial": "Draw gear trains and label the ratio.",
+              "abstract": "Small drives big → slower, stronger."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "An 8-tooth gear drives a 40-tooth gear. What is the gear ratio (driven ÷ driver)?",
+                "answer": 5,
+                "explain": "40 ÷ 8."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A small gear driving a large gear makes the large gear turn",
+                "choices": [
+                  "slower but with more force",
+                  "faster with more force",
+                  "faster with less force",
+                  "not at all"
+                ],
+                "answer": 0,
+                "explain": "Speed for strength."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To rotate a robot arm to exactly 90°, you'd use a",
+                "choices": [
+                  "servo motor",
+                  "DC motor that spins freely",
+                  "light sensor",
+                  "speaker"
+                ],
+                "answer": 0,
+                "explain": "Servos hold exact angles."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Gears that touch turn in",
+                "choices": [
+                  "opposite directions",
+                  "the same direction",
+                  "random directions",
+                  "no direction"
+                ],
+                "answer": 0,
+                "explain": "Meshing gears reverse."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-18-3-feedback-line-following",
+          "title": "Feedback & Line Following",
+          "difficulty": 5,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "feedback_loop",
+            "control",
+            "line_following"
+          ],
+          "interest_tags": [
+            "robots",
+            "cars",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-18-2-motors-gears"
+          ],
+          "spark": {
+            "hook": "A robot follows a black line around a curvy track, wiggling as it goes. How does it 'know' to steer back?",
+            "concept": "A **feedback loop** measures, compares and corrects again and again. A line follower's light sensor sees black (on the line) or white (off). If it drifts off, it turns back. Smarter robots turn **more** the farther they drift (**proportional** control), so they wiggle less.",
+            "narration": "A robot follows a black line around a curvy track, wiggling as it goes. How does it 'know' to steer back? A feedback loop measures, compares and corrects again and again. A line follower's light sensor sees black (on the line) or white (off). If it drifts off, it turns back. Smarter robots turn more the farther they drift (proportional control), so they wiggle less.",
+            "parent_tip": "Thermostats and cruise control use the same idea. Spot feedback loops in daily life.",
+            "cpa": {
+              "concrete": "Walk a tape line with eyes closed, with a partner saying 'left' or 'right'.",
+              "pictorial": "Draw the loop: sense → compare → correct → repeat.",
+              "abstract": "Bigger error → bigger correction."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the feedback loop",
+                "items": [
+                  "Sense the line",
+                  "Compare to the goal",
+                  "Steer to correct",
+                  "Repeat"
+                ],
+                "explain": "Continuous loop."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot that turns harder when it drifts farther off the line uses",
+                "choices": [
+                  "proportional control",
+                  "no feedback",
+                  "random steering",
+                  "binary search"
+                ],
+                "answer": 0,
+                "explain": "Correction matches error."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a feedback loop at home?",
+                "choices": [
+                  "A thermostat turning the heater on and off",
+                  "A light switch",
+                  "A book",
+                  "A spoon"
+                ],
+                "answer": 0,
+                "explain": "Measures and corrects."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Feedback loops help systems",
+                "choices": [
+                  "correct themselves",
+                  "break",
+                  "go faster only",
+                  "stay random"
+                ],
+                "answer": 0,
+                "explain": "Self-correction."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-18-4-rescue-robot-challenge",
+          "title": "Rescue Robot Challenge",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering",
+            "robotics",
+            "iteration"
+          ],
+          "interest_tags": [
+            "robots",
+            "adventure"
+          ],
+          "prerequisites": [
+            "digital-18-3-feedback-line-following"
+          ],
+          "spark": {
+            "hook": "After an earthquake, a robot must drive through a maze to deliver supplies. Can you program one to do it?",
+            "concept": "Real-world robotics is messy: wheels slip, batteries fade and sensors misread. Engineers **iterate**: test, measure where it fails, fix one thing, retest. Using sensors to react beats fixed timing.",
+            "narration": "After an earthquake, a robot must drive through a maze to deliver supplies. Can you program one to do it? Real-world robotics is messy: wheels slip, batteries fade and sensors misread. Engineers iterate: test, measure where it fails, fix one thing, retest. Using sensors to react beats fixed timing.",
+            "parent_tip": "A cardboard maze and any coding robot (Sphero, LEGO Spike, micro:bit buggy) work. Record each trial."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A robot that drives 'forward for 2 seconds' ends in different places each time because",
+                "choices": [
+                  "wheels slip and batteries vary",
+                  "code is random",
+                  "robots are bored",
+                  "mazes move"
+                ],
+                "answer": 0,
+                "explain": "Sensors beat timing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Iteration means",
+                "choices": [
+                  "repeating test, improve, retest",
+                  "building once",
+                  "giving up",
+                  "copying"
+                ],
+                "answer": 0,
+                "explain": "Get better each round."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Your robot keeps hitting the same wall. Describe your plan to fix it.",
+                "look_for": [
+                  "Observe where it fails",
+                  "Change one thing",
+                  "Retest and record"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Using a distance sensor to stop before walls is better than timing because",
+                "choices": [
+                  "it reacts to the real world",
+                  "it's slower",
+                  "it's cheaper",
+                  "it looks cool"
+                ],
+                "answer": 0,
+                "explain": "Sense and react."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-18-osce-delivery-bot",
+          "title": "The Delivery Bot",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Build a 2 m tape course with one turn and a 'drop zone'. Provide a coding robot or micro:bit buggy with a distance or line sensor.",
+          "scenario_prompt": "Program the robot to drive the course and stop within 10 cm of the drop zone. Run 3 trials and improve your code between trials.",
+          "materials": [
+            "Coding robot or buggy",
+            "Masking tape course",
+            "Tape measure",
+            "Trial log sheet"
+          ],
+          "twist_question": "You move the course to a carpet and the robot overshoots. What changed, and how would you make your code work on any floor?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Robot completes the course and stops in the zone in at least 2 of 3 trials."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Identifies friction change and switches to sensor-based stopping."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains sense, think, act and the feedback loop with trial data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-19-parametric-cad",
+      "title": "Parametric CAD & Engineered Prints",
+      "summary": "Parametric Thinking. Tolerances & Fit. Print Settings & Strength. Print-in-Place Mechanisms.",
+      "big_idea": "Parametric design uses dimensions and variables so a model can be resized or changed by editing numbers. Engineers design for printing with tolerances, wall thickness and orientation, then test parts that move and fit together.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "ISTE",
+          "ref": "4b Innovative Designer — design process with constraints"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "4c Develop, test and refine prototypes"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-AP-13 (extension) Decompose into parts"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "5.MD.C.5 Volume of rectangular prisms (applied)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "4.MD.C.5 Angles (applied)"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 8 Design and modelling"
+        },
+        {
+          "framework": "IB MYP Design",
+          "ref": "Design cycle criteria A–D"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-19-1-parametric-thinking",
+          "title": "Parametric Thinking",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "parametric_design",
+            "variables",
+            "cad"
+          ],
+          "interest_tags": [
+            "building",
+            "coding",
+            "inventing"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You designed a phone stand. Your friend's phone is wider. Do you start over, or can you change one number?",
+            "concept": "In **parametric CAD** (Tinkercad Codeblocks, Onshape, OpenSCAD) shapes are defined by **parameters**: named numbers like `width = 70`. Change the parameter and the whole model updates. This connects coding variables with 3D design.",
+            "narration": "You designed a phone stand. Your friend's phone is wider. Do you start over, or can you change one number? In parametric CAD (Tinkercad Codeblocks, Onshape, OpenSCAD) shapes are defined by parameters: named numbers like width = 70. Change the parameter and the whole model updates. This connects coding variables with 3D design.",
+            "parent_tip": "OpenSCAD is free and literally code. Tinkercad Codeblocks is the friendlier on-ramp.",
+            "cpa": {
+              "concrete": "Build a box in Tinkercad Codeblocks with width, depth and height variables.",
+              "pictorial": "Sketch the design with dimension labels.",
+              "abstract": "Change the parameter → the model updates."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A parameter in CAD is",
+                "choices": [
+                  "a named number that controls part of the design",
+                  "a colour",
+                  "a printer",
+                  "a file name"
+                ],
+                "answer": 0,
+                "explain": "A design variable."
+              },
+              {
+                "kind": "number",
+                "prompt": "A box has width = 40, depth = 30 and height = 10 mm. What is its volume in cubic millimetres?",
+                "answer": 12000,
+                "unit": "mm³",
+                "explain": "40 × 30 × 10."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why are parametric models useful?",
+                "choices": [
+                  "You can resize them by changing a number",
+                  "They print faster",
+                  "They're always red",
+                  "They can't change"
+                ],
+                "answer": 0,
+                "explain": "Flexible designs."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In OpenSCAD, cube([20, 20, 20]) makes a cube with sides of",
+                "choices": [
+                  "20 mm",
+                  "60 mm",
+                  "8 mm",
+                  "20 cm"
+                ],
+                "answer": 0,
+                "explain": "Dimensions in mm."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-19-2-tolerances-fit",
+          "title": "Tolerances & Fit",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "tolerance",
+            "fit",
+            "precision",
+            "measurement"
+          ],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-19-1-parametric-thinking"
+          ],
+          "spark": {
+            "hook": "You print a peg exactly 10 mm wide and a hole exactly 10 mm wide. The peg won't go in. Why not?",
+            "concept": "Printers aren't perfect: plastic spreads slightly. **Tolerance** is the extra gap you design so parts fit. A **clearance fit** (about 0.3–0.5 mm gap) slides; a **press fit** (about 0.1 mm) holds tight. Engineers print a **test piece** to find the right gap.",
+            "narration": "You print a peg exactly 10 mm wide and a hole exactly 10 mm wide. The peg won't go in. Why not? Printers aren't perfect: plastic spreads slightly. Tolerance is the extra gap you design so parts fit. A clearance fit (about 0.3–0.5 mm gap) slides; a press fit (about 0.1 mm) holds tight. Engineers print a test piece to find the right gap.",
+            "parent_tip": "A tolerance test print is a rite of passage for makers. Keep it as a reference.",
+            "cpa": {
+              "concrete": "Print a tolerance test: pegs with 0.1, 0.2, 0.3, 0.4 and 0.5 mm gaps.",
+              "pictorial": "Record which fit slides, holds or won't go.",
+              "abstract": "Gap = hole − peg."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A hole is 10.4 mm and a peg is 10 mm. What is the gap in mm?",
+                "answer": 0.4,
+                "unit": "mm",
+                "explain": "10.4 − 10."
+              },
+              {
+                "kind": "choice",
+                "prompt": "For a lid that slides off easily, you need a",
+                "choices": [
+                  "clearance fit",
+                  "press fit",
+                  "zero gap",
+                  "glue"
+                ],
+                "answer": 0,
+                "explain": "Bigger gap."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why print a tolerance test first?",
+                "choices": [
+                  "Every printer is slightly different",
+                  "It's pretty",
+                  "To waste plastic",
+                  "Rules say so"
+                ],
+                "answer": 0,
+                "explain": "Measure your machine."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Tolerance is",
+                "choices": [
+                  "the allowed difference so parts fit",
+                  "the print colour",
+                  "the speed",
+                  "the nozzle"
+                ],
+                "answer": 0,
+                "explain": "Designed-in gap."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-19-3-print-settings-strength",
+          "title": "Print Settings & Strength",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "3d_printing",
+            "infill",
+            "orientation",
+            "slicing"
+          ],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
+          "prerequisites": [
+            "digital-19-2-tolerances-fit"
+          ],
+          "spark": {
+            "hook": "Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside?",
+            "concept": "A **slicer** turns a model into layers. **Infill** (10–100%) is the inside pattern: more is stronger but slower. **Orientation** matters: prints are weakest **between layers**, so lay parts so force doesn't pull layers apart. **Supports** hold up overhangs steeper than about 45°.",
+            "narration": "Two printed hooks look identical. One holds a backpack, the other snaps. What's different inside? A slicer turns a model into layers. Infill (10–100%) is the inside pattern: more is stronger but slower. Orientation matters: prints are weakest between layers, so lay parts so force doesn't pull layers apart. Supports hold up overhangs steeper than about 45°.",
+            "parent_tip": "Break test parts on purpose. Look closely at where they snapped.",
+            "cpa": {
+              "concrete": "Print two hooks, one standing and one lying flat; test with weights.",
+              "pictorial": "Sketch layer lines and show where the force pulls.",
+              "abstract": "Strong along layers, weak between."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "3D prints are usually weakest",
+                "choices": [
+                  "between layers",
+                  "along each layer",
+                  "in the middle",
+                  "never"
+                ],
+                "answer": 0,
+                "explain": "Layer adhesion is the weak spot."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An overhang at 70° from vertical will probably need",
+                "choices": [
+                  "supports",
+                  "more infill",
+                  "a hotter bed",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Past about 45° needs support."
+              },
+              {
+                "kind": "number",
+                "prompt": "A part prints in 2 hours at 20% infill. If 40% infill takes 50% longer, how many minutes?",
+                "answer": 180,
+                "unit": "minutes",
+                "explain": "120 + 60."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Infill is",
+                "choices": [
+                  "the pattern inside a print",
+                  "the outside colour",
+                  "the nozzle",
+                  "the file type"
+                ],
+                "answer": 0,
+                "explain": "Internal structure."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-19-4-print-place-mechanisms",
+          "title": "Print-in-Place Mechanisms",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "mechanisms",
+            "hinges",
+            "print_in_place"
+          ],
+          "interest_tags": [
+            "inventing",
+            "building",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-19-3-print-settings-strength"
+          ],
+          "spark": {
+            "hook": "Some 3D printers can make a hinge, a chain or a moving toy that comes off the printer already assembled. How?",
+            "concept": "**Print-in-place** designs leave a clearance gap between moving parts so they never fuse. Hinges, gears and articulated toys combine **tolerance**, **orientation** and **parametric** design. Test small first, then scale.",
+            "narration": "Some 3D printers can make a hinge, a chain or a moving toy that comes off the printer already assembled. How? Print-in-place designs leave a clearance gap between moving parts so they never fuse. Hinges, gears and articulated toys combine tolerance, orientation and parametric design. Test small first, then scale.",
+            "parent_tip": "Download a print-in-place articulated dragon or a flexi fish, then try designing his own simple hinge."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Print-in-place parts move because",
+                "choices": [
+                  "a gap was designed between them",
+                  "they're glued",
+                  "the printer is magic",
+                  "they're metal"
+                ],
+                "answer": 0,
+                "explain": "Clearance between parts."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If a print-in-place hinge fuses solid, you should",
+                "choices": [
+                  "increase the clearance gap",
+                  "add infill",
+                  "print faster",
+                  "use more glue"
+                ],
+                "answer": 0,
+                "explain": "More gap."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a print-in-place toy you'd design and the moving parts it would need.",
+                "look_for": [
+                  "A clear design",
+                  "Moving joints",
+                  "Tolerance planning"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A hinge needs",
+                "choices": [
+                  "a clearance gap so it can rotate",
+                  "zero gap",
+                  "supports inside",
+                  "100% infill"
+                ],
+                "answer": 0,
+                "explain": "Gap lets it move."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-19-osce-custom-phone-stand",
+          "title": "The Custom Phone Stand",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Measure 2 different phones (or tablets). Open Tinkercad or OpenSCAD with a blank project.",
+          "scenario_prompt": "Design a parametric phone stand that fits any phone by changing two parameters (phone thickness and width). Print or prepare it for printing with a tolerance that fits.",
+          "materials": [
+            "Ruler or calipers",
+            "2 phones",
+            "Computer with CAD",
+            "3D printer (if available)"
+          ],
+          "twist_question": "Your stand tips over with the bigger tablet. Which parameter would you add, and how would you calculate a safe base size?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Stand uses parameters correctly and fits both devices with sensible tolerance."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Adds a base-depth parameter and reasons about centre of mass or tipping."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains design decisions, tolerance and print orientation clearly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-20-networks-security-ai",
+      "title": "Networks, Cybersecurity & AI",
+      "summary": "How the Internet Works. Passwords, Encryption & Scams. How AI Learns. AI Bias & Responsible Tech.",
+      "big_idea": "The internet is a network of networks that sends information in packets using agreed protocols. Strong passwords, encryption and careful thinking keep us safe. AI systems learn patterns from data, so they can be helpful, biased or wrong.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1B-NI-04 Model how information is broken into packets"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-NI-05 Protect personal information"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "2-NI-05 (extension) Encryption and cybersecurity"
+        },
+        {
+          "framework": "AI4K12",
+          "ref": "Big Idea 3 Learning; Big Idea 5 Societal Impact"
+        },
+        {
+          "framework": "Cambridge Lower Secondary Computing",
+          "ref": "Stage 7 Networks and digital communication"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "2d Digital Citizen — manage personal data"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "CyberPatriot elementary and picoCTF-style puzzles"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-20-1-how-internet-works",
+          "title": "How the Internet Works",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "internet",
+            "packets",
+            "ip_address",
+            "protocols"
+          ],
+          "interest_tags": [
+            "coding",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly?",
+            "concept": "The **internet** connects billions of devices. Data is split into **packets**, each labelled with a destination **IP address** and sequence number. **Routers** pass packets along the best path; at the end, they're reassembled in order. **Protocols** (like TCP/IP and HTTPS) are the agreed rules.",
+            "narration": "When you watch a video, it arrives in thousands of tiny pieces, sometimes by different routes. How does it come back together perfectly? The internet connects billions of devices. Data is split into packets, each labelled with a destination IP address and sequence number. Routers pass packets along the best path; at the end, they're reassembled in order. Protocols (like TCP/IP and HTTPS) are the agreed rules.",
+            "parent_tip": "Run a 'traceroute' together on a computer to see the real hops to a website.",
+            "cpa": {
+              "concrete": "Write a message on 6 numbered cards; send them via different family members; reassemble.",
+              "pictorial": "Draw a network map with routers and paths.",
+              "abstract": "Split, address, route, reassemble."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order how a message travels",
+                "items": [
+                  "Split into packets",
+                  "Each packet gets an address",
+                  "Routers forward packets",
+                  "Packets reassembled in order"
+                ],
+                "explain": "Packet switching."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An IP address is like",
+                "choices": [
+                  "a home address for a device on the internet",
+                  "a password",
+                  "a website name",
+                  "a cable"
+                ],
+                "answer": 0,
+                "explain": "It identifies the destination."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Packets have sequence numbers so",
+                "choices": [
+                  "they can be put back in order",
+                  "they go faster",
+                  "they look nice",
+                  "they never get lost"
+                ],
+                "answer": 0,
+                "explain": "Order on arrival."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Devices that pass packets along the internet are",
+                "choices": [
+                  "routers",
+                  "printers",
+                  "monitors",
+                  "keyboards"
+                ],
+                "answer": 0,
+                "explain": "Routing."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-20-2-passwords-encryption-scams",
+          "title": "Passwords, Encryption & Scams",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "cybersecurity",
+            "encryption",
+            "passwords",
+            "phishing"
+          ],
+          "interest_tags": [
+            "spy",
+            "detective",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-20-1-how-internet-works"
+          ],
+          "spark": {
+            "hook": "Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you?",
+            "concept": "**Encryption** scrambles a message so only someone with the **key** can read it. A **Caesar cipher** shifts letters; modern encryption uses huge numbers. **Strong passwords** are long passphrases, unique per site, with two-factor authentication. **Phishing** tricks people into giving away information; check senders and never share passwords.",
+            "narration": "Julius Caesar shifted every letter by 3 to send secret messages. Your bank does something far stronger every second. How does encryption protect you? Encryption scrambles a message so only someone with the key can read it. A Caesar cipher shifts letters; modern encryption uses huge numbers. Strong passwords are long passphrases, unique per site, with two-factor authentication. Phishing tricks people into giving away information; check senders and never share passwords.",
+            "parent_tip": "Have him spot the clues in a fake phishing email: urgency, odd sender, a strange link.",
+            "cpa": {
+              "concrete": "Make a cipher wheel and encode a secret message with shift 3.",
+              "pictorial": "Rate 5 passwords from weak to strong and explain why.",
+              "abstract": "Long, unique, secret."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "With a Caesar shift of 3, the letter A becomes",
+                "choices": [
+                  "D",
+                  "C",
+                  "B",
+                  "Z"
+                ],
+                "answer": 0,
+                "explain": "A → B → C → D."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The strongest password is",
+                "choices": [
+                  "purple-tiger-jumps-42-rivers",
+                  "password123",
+                  "his birthday",
+                  "1234"
+                ],
+                "answer": 0,
+                "explain": "Long passphrases win."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An email says 'Your game account will be deleted in 1 hour! Click here and enter your password.' This is probably",
+                "choices": [
+                  "phishing",
+                  "a real warning",
+                  "a prize",
+                  "a friend"
+                ],
+                "answer": 0,
+                "explain": "Urgency plus password request."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Encryption makes a message readable only by someone with",
+                "choices": [
+                  "the key",
+                  "the internet",
+                  "a bigger screen",
+                  "Wi-Fi"
+                ],
+                "answer": 0,
+                "explain": "Key unlocks it."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-20-3-how-ai-learns",
+          "title": "How AI Learns",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "machine_learning",
+            "training_data",
+            "classification"
+          ],
+          "interest_tags": [
+            "animals",
+            "coding",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-20-2-passwords-encryption-scams"
+          ],
+          "spark": {
+            "hook": "Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn?",
+            "concept": "**Machine learning** finds patterns in **training data** instead of following hand-written rules. A classifier is trained on labelled examples, then **tested** on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. **Generative AI** (like chatbots) predicts likely next words or pixels.",
+            "narration": "Show a computer 10,000 pictures of cats and dogs, and it can sort a new photo correctly. Nobody wrote a rule for 'pointy ears'. How did it learn? Machine learning finds patterns in training data instead of following hand-written rules. A classifier is trained on labelled examples, then tested on new ones. Good data = good AI; missing or unbalanced data leads to mistakes. Generative AI (like chatbots) predicts likely next words or pixels.",
+            "parent_tip": "Google's Teachable Machine runs in the browser and is instantly understandable.",
+            "cpa": {
+              "concrete": "Train a free classifier (Teachable Machine) on two hand gestures.",
+              "pictorial": "Chart accuracy before and after adding more examples.",
+              "abstract": "Data → patterns → predictions."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Machine learning systems learn mainly from",
+                "choices": [
+                  "examples in training data",
+                  "magic",
+                  "a single rule",
+                  "the user's mood"
+                ],
+                "answer": 0,
+                "explain": "Patterns from data."
+              },
+              {
+                "kind": "number",
+                "prompt": "An AI got 45 of 50 test photos right. What percent is that?",
+                "answer": 90,
+                "explain": "45 ÷ 50 = 0.9."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A chatbot can give a confident wrong answer because it",
+                "choices": [
+                  "predicts likely words, not checked facts",
+                  "is lying on purpose",
+                  "is broken",
+                  "is a person"
+                ],
+                "answer": 0,
+                "explain": "Prediction ≠ truth."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Testing an AI on new examples checks whether it",
+                "choices": [
+                  "works on data it hasn't seen",
+                  "memorised the answers",
+                  "is fast",
+                  "is friendly"
+                ],
+                "answer": 0,
+                "explain": "Generalisation."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "digital-20-4-ai-bias-responsible-tech",
+          "title": "AI Bias & Responsible Tech",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "ai_ethics",
+            "bias",
+            "digital_citizenship"
+          ],
+          "interest_tags": [
+            "debate",
+            "community"
+          ],
+          "prerequisites": [
+            "digital-20-3-how-ai-learns"
+          ],
+          "spark": {
+            "hook": "A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong?",
+            "concept": "**AI bias** happens when training data doesn't represent everyone, so the AI works worse for some groups. Responsible technologists test with diverse data, explain how systems work, protect privacy and keep humans in charge of big decisions.",
+            "narration": "A face-unlock system worked well for some people and poorly for others. The code had no bad intentions. What went wrong? AI bias happens when training data doesn't represent everyone, so the AI works worse for some groups. Responsible technologists test with diverse data, explain how systems work, protect privacy and keep humans in charge of big decisions.",
+            "parent_tip": "Discuss: when should a human always make the decision instead of an AI?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "AI bias most often comes from",
+                "choices": [
+                  "training data that leaves some groups out",
+                  "evil robots",
+                  "slow computers",
+                  "too much electricity"
+                ],
+                "answer": 0,
+                "explain": "Data shapes the model."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A fair way to test an AI is to",
+                "choices": [
+                  "check it with diverse examples",
+                  "test only on one person",
+                  "never test it",
+                  "trust it"
+                ],
+                "answer": 0,
+                "explain": "Diverse testing."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Should an AI decide who gets into a school? Argue your view.",
+                "look_for": [
+                  "Clear position",
+                  "Mentions bias or fairness",
+                  "A role for humans"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Keeping 'a human in the loop' means",
+                "choices": [
+                  "people review important AI decisions",
+                  "AI controls humans",
+                  "no one checks",
+                  "robots vote"
+                ],
+                "answer": 0,
+                "explain": "Human oversight."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-20-osce-teachable-machine-fairness-test",
+          "title": "The Teachable Machine Fairness Test",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Open Google Teachable Machine (image project) on a computer with a webcam. Prepare 3 objects or gestures to classify.",
+          "scenario_prompt": "Train a model to recognise your 3 classes. Test it on 10 new examples and report its accuracy. Then improve it and test again.",
+          "materials": [
+            "Computer with webcam",
+            "Teachable Machine (browser)",
+            "3 objects or gestures",
+            "Results table"
+          ],
+          "twist_question": "Your model fails when your brother tries it, or under different lighting. What does that teach you about AI bias, and how would you fix it?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Trains a working model and calculates accuracy correctly."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains narrow training data as the cause and adds diverse examples."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Communicates how ML learns from data, its limits and responsible use."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

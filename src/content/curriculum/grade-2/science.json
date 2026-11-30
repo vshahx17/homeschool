@@ -726,16 +726,24 @@
       "quarter": 2,
       "standards": [
         {
-          "framework": "Beast Academy",
-          "ref": "Science 3A Motion"
-        },
-        {
           "framework": "NGSS",
           "ref": "3-PS2-1"
         },
         {
           "framework": "Cambridge",
           "ref": "Stage 3 Pf"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-PS2-1 Effects of pushes and pulls"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions — frictional and gravitational force (enriched)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the World Works"
         }
       ],
       "pearls": [
@@ -2003,6 +2011,14 @@
         {
           "framework": "IB PYP",
           "ref": "Sharing the Planet"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS3-1 (stretch) Energy in animals' food was once energy from the Sun"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions — food chains and food webs"
         }
       ],
       "pearls": [
@@ -2272,6 +2288,18 @@
         {
           "framework": "IB PYP",
           "ref": "How the World Works"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 2–3 Thinking and Working Scientifically"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions (enriched)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "4 Innovative Designer"
         }
       ],
       "pearls": [

@@ -2,6 +2,10 @@
 
 The aim is a constant, comfortable level of challenge: never redundant, never overwhelming.
 
+## Where a child starts
+
+Each subject is one continuum across grades (see the README). `withGradeEntries` sets each subject's entry to the first chapter of the child's grade; everything before it is `before_start` and never gates prerequisites. The entry is saved on the first recorded result (`child_subject_pacing.entry_chapter_slug`), and a parent can move it per subject with `setEntry`. From there `currentChapterIndex` simply walks forward, so finishing Grade 3 rolls straight into Grade 4.
+
 ## Signals
 
 | Signal | Source | Scale |

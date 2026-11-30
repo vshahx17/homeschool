@@ -1,21 +1,25 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadContent, buildSql } from "../scripts/seed-curriculum.mts";
+import { buildContinuum } from "../src/lib/curriculum/continuum.ts";
 import { validateCurriculum } from "../src/lib/curriculum/validate.ts";
 import {
   applyPlacement, computePlacement, emptyLearningState, planDay, recordPearlResult, recordSessionMood,
-  reinforcementInterval, setOverride, updatePacing, type LearningState,
+  currentChapterIndex, gradeEntrySlug, pearlStatus, reinforcementInterval, setEntry, setOverride, updatePacing,
+  withGradeEntries, type LearningState,
 } from "../src/lib/learning/engine.ts";
 
-const { subjects, diagnostic } = loadContent();
+const { subjects: files, diagnostic } = loadContent();
+const subjects = buildContinuum(files);
 const monday = new Date(2026, 10, 30); // Mon 30 Nov 2026
 const thursday = new Date(2026, 11, 3);
 const saturday = new Date(2026, 11, 5);
 
 test("curriculum JSON is valid", () => {
-  assert.deepEqual(validateCurriculum(subjects, diagnostic), []);
+  assert.deepEqual(validateCurriculum(files, diagnostic), []);
+  assert.equal(files.length, 15); // 5 subjects × grades 2, 3, 4
   assert.equal(subjects.length, 5);
-  const { sql, counts } = buildSql(subjects);
+  const { sql, counts } = buildSql(files);
   assert.ok(counts.pearls >= 60 && sql.includes("on conflict (slug)"));
 });
 
@@ -92,4 +96,43 @@ test("placement: weak persistence lowers the starting level", () => {
   assert.equal(p.executive_low, true);
   assert.equal(p.subjects.math.tier, "tier_3_gifted");
   assert.equal(p.subjects.math.difficulty_target, 3);
+});
+
+test("each subject is one continuum numbered across grades", () => {
+  for (const s of subjects) {
+    assert.deepEqual([...new Set(s.chapters.map((c) => c.grade))], ["2", "3", "4"], s.subject);
+    s.chapters.forEach((c, i) => assert.ok(c.slug.startsWith(`${s.subject}-${i + 1}-`), `${c.slug} should be chapter ${i + 1}`));
+  }
+});
+
+test("grade sets the entry point; earlier chapters are before the start", () => {
+  const math = subjects.find((s) => s.subject === "math")!;
+  const g3 = withGradeEntries(emptyLearningState(), subjects, "3");
+  assert.equal(g3.entry.math, gradeEntrySlug(math, "3"));
+  assert.ok(g3.entry.math!.startsWith("math-9-"));
+  assert.equal(currentChapterIndex(math, g3), 8);
+  assert.equal(pearlStatus(math.chapters[0].pearls[0], 0, math, g3), "before_start");
+  const items = planDay(subjects, g3, monday).blocks.flatMap((b) => b.items);
+  const mathPearls = items.filter((i) => i.kind === "pearl" && i.subject === "math");
+  assert.ok(mathPearls.length && mathPearls.every((i) => i.slug.startsWith("math-9-")), JSON.stringify(mathPearls));
+});
+
+test("a parent can move one subject's start without touching the others", () => {
+  const math = subjects.find((s) => s.subject === "math")!;
+  let s = withGradeEntries(emptyLearningState(), subjects, "2");
+  s = setEntry(s, "math", math.chapters[16].slug); // jump math to Grade 4
+  s = withGradeEntries(s, subjects, "2");
+  assert.equal(currentChapterIndex(math, s), 16);
+  assert.ok(s.entry.ela!.startsWith("ela-1-"));
+  // Clearing the override falls back to the grade default.
+  s = withGradeEntries(setEntry(s, "math", null), subjects, "2");
+  assert.ok(s.entry.math!.startsWith("math-1-"));
+});
+
+test("finishing a grade carries straight on into the next one", () => {
+  const sci = subjects.find((s) => s.subject === "science")!;
+  let st: LearningState = emptyLearningState();
+  const lastG2 = sci.chapters.findLastIndex((c) => c.grade === "2");
+  for (const c of sci.chapters.slice(0, lastG2 + 1)) for (const p of c.pearls) st = recordPearlResult(st, { slug: p.slug, subject: "science", score: 100, at: monday });
+  assert.equal(sci.chapters[currentChapterIndex(sci, st)].grade, "3");
 });

@@ -20,12 +20,24 @@
           "ref": "3.OA.B.5 Properties of operations"
         },
         {
-          "framework": "Singapore-style",
+          "framework": "Singapore Dimensions (approach)",
           "ref": "Multiplication with arrays and bar models"
         },
         {
-          "framework": "Beast Academy-style",
+          "framework": "Beast Academy (approach)",
           "ref": "Skip-counting puzzles and array dissection"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3A Multiplication and division"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 3–4 Number — multiplication"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.C.7 Fluently multiply within 100"
         }
       ],
       "pearls": [
@@ -396,8 +408,16 @@
           "ref": "3.OA.B.6 Division as an unknown-factor problem"
         },
         {
-          "framework": "Singapore-style",
+          "framework": "Singapore Dimensions (approach)",
           "ref": "Sharing and grouping with bar models"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 3–4 Number — division"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3A Division"
         }
       ],
       "pearls": [
@@ -748,8 +768,16 @@
           "ref": "4.NBT.A.2 Read and compare multi-digit numbers"
         },
         {
-          "framework": "Singapore-style",
+          "framework": "Singapore Dimensions (approach)",
           "ref": "Numbers to 10,000"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 4 Number — place value to 10,000"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3A Numbers to 10,000"
         }
       ],
       "pearls": [
@@ -1050,8 +1078,16 @@
           "ref": "4.NBT.B.5 Multiply up to four digits by one digit"
         },
         {
-          "framework": "Singapore-style",
+          "framework": "Singapore Dimensions (approach)",
           "ref": "Regrouping with place-value discs"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 4 Calculation"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3A Addition and subtraction"
         }
       ],
       "pearls": [
@@ -1333,8 +1369,12 @@
           "ref": "3.NF.A.3 Equivalent fractions and comparison"
         },
         {
-          "framework": "Singapore-style",
+          "framework": "Singapore Dimensions (approach)",
           "ref": "Fraction bars"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 4 Fractions"
         }
       ],
       "pearls": [
@@ -1728,6 +1768,14 @@
         {
           "framework": "CCSS",
           "ref": "3.MD.D.8 Perimeter"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 4 Measure — area, perimeter and time"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3B Area and perimeter"
         }
       ],
       "pearls": [
@@ -2097,6 +2145,14 @@
         {
           "framework": "Cambridge Primary",
           "ref": "Stage 4 Statistics"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3B Graphs and geometry"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Mathematics — data handling"
         }
       ],
       "pearls": [
@@ -2405,8 +2461,20 @@
           "ref": "3.OA.D.9 Arithmetic patterns"
         },
         {
-          "framework": "Beast Academy-style",
+          "framework": "Beast Academy (approach)",
           "ref": "Strategy problems and logic"
+        },
+        {
+          "framework": "Singapore Dimensions",
+          "ref": "3A–3B Word problems with bar models"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 4 Thinking and Working Mathematically"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "MOEMS Division E"
         }
       ],
       "pearls": [

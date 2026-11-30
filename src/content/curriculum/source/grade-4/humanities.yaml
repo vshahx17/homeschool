@@ -1,0 +1,549 @@
+subject: humanities
+title: Global Humanities
+approach: >-
+  Year 3 of the path (advanced Grade 4–5 scope). From the Renaissance and the Age of
+  Exploration to California's story and the founding of the United States, read through
+  primary sources, maps and multiple perspectives; civics and economics become working
+  systems he can model. Aligned to the California History–Social Science framework
+  (Grades 4–5), the C3 inquiry arc, Cambridge Primary Global Perspectives and IB PYP
+  transdisciplinary themes, with gifted extensions from National History Day, Junior Great
+  Books discussion and Model UN.
+chapters:
+  - t: The Renaissance & the Printing Press
+    id: renaissance
+    qtr: 1
+    idea: After the medieval period, Europeans rediscovered Greek and Roman learning, mixed it with ideas from the Islamic world, and asked new questions. The printing press spread those ideas faster than ever before.
+    std: ["CA HSS: 7.8 (enriched) The Renaissance", "C3: D2.His.1.3-5 Events in historical context", "C3: D2.His.14.3-5 Causes and effects", "Cambridge Primary Global Perspectives: Stage 5 Communication and innovation", "IB PYP: How We Express Ourselves", "Gifted: Junior Great Books shared inquiry"]
+    p:
+      - t: A Rebirth of Ideas
+        d: 3
+        tags: [renaissance, humanism, cause_effect]
+        int: [art, history]
+        hook: Around 1400, artists in Florence suddenly began painting people who looked real enough to step off the wall. What changed?
+        idea: "The **Renaissance** ('rebirth') began in Italian city-states like **Florence** around 1400. Rich merchant families such as the **Medici** paid artists and scholars. **Humanism** celebrated human ability and studied Greek and Roman texts, many preserved and translated by scholars in the Islamic world."
+        cpa: ["Compare a medieval painting with a Renaissance one; list 3 differences.", "Draw a cause-and-effect web: trade wealth → patrons → art and learning.", "Rebirth of classical learning."]
+        tip: Google Arts & Culture lets you zoom into the actual paintings. Look for perspective lines together.
+        q:
+          - "? 'Renaissance' means | *rebirth | revolution | ruler | religion :: From the French word for rebirth."
+          - "? Why did the Renaissance start in Italian cities? | *Trade made them rich and they had Roman ruins and texts | They had no money | It was cold | They had no art :: Wealth plus classical roots."
+          - "? Many ancient Greek texts reached Europe through | *scholars in the Islamic world who preserved and translated them | the Vikings | China only | they were never lost :: Baghdad and Córdoba were centres of learning."
+        r:
+          - "? A wealthy person who pays for art is a | *patron | peasant | knight | monk :: The Medici were patrons."
+      - t: Leonardo, Michelangelo & Perspective
+        d: 3
+        tags: [renaissance_art, perspective, observation]
+        int: [art, inventing]
+        hook: Leonardo da Vinci filled thousands of notebook pages with flying machines, anatomy and mirror writing. Was he an artist or a scientist?
+        idea: "Renaissance thinkers didn't separate art and science. **Leonardo da Vinci** studied anatomy and engineering to paint better. **Michelangelo** sculpted *David* and painted the Sistine Chapel ceiling. **Linear perspective** uses a vanishing point to make flat paintings look deep."
+        cpa: ["Draw a road with one vanishing point.", "Sketch a hand from life, like Leonardo's notebooks.", "Parallel lines meet at a vanishing point."]
+        tip: Try writing his name in mirror writing like Leonardo did. Then ask why someone might do that.
+        q:
+          - "? A 'vanishing point' makes a painting look | *deep and 3D | colourful | old | flat :: Lines meet to show distance."
+          - "? Leonardo studied human bodies so he could | *paint them more accurately | become a doctor only | build ships | write poems :: Art and science together."
+          - "@ Why might someone call Leonardo a 'Renaissance man'? | Many fields of knowledge | Examples from art and science | Uses evidence"
+        r:
+          - "? Michelangelo painted the ceiling of the | *Sistine Chapel | Great Wall | Colosseum | Taj Mahal :: In Vatican City."
+      - t: Gutenberg Changes Everything
+        d: 3
+        tags: [printing_press, technology, information]
+        int: [inventing, reading]
+        hook: Before 1450, a single book could take a monk a year to copy by hand. What happens to the world when books suddenly cost far less?
+        idea: "Around **1450**, **Johannes Gutenberg** built a printing press with **movable metal type** (movable type had earlier been invented in China and Korea). Books became cheaper, more people learned to read, and new ideas in science and religion spread across Europe in years instead of centuries."
+        cpa: ["Carve letters into a potato and print a word. Notice they print backwards!", "Make a timeline of information tech: scrolls → press → newspapers → internet.", "More copies → more readers → faster ideas."]
+        tip: Compare it with the internet: what spreads faster now, and what are the risks?
+        q:
+          - "? The printing press caused | *books to become cheaper and ideas to spread faster | fewer books | the end of reading | handwriting to improve :: More copies, more readers."
+          - "> Order the history of information | Hand-copied manuscripts | Printing press | Newspapers | The internet :: Faster each time."
+          - "? Movable type was first invented in | *East Asia (China and Korea) | Germany | Rome | America :: Bi Sheng in China, then Korea's metal type."
+        r:
+          - "# Gutenberg's press was around 1450. How many years before 2000 is that? = 550 years :: 2000 − 1450."
+      - t: Science Revolution Begins
+        d: 4
+        x: 1
+        tags: [scientific_revolution, evidence, galileo]
+        int: [space, debate]
+        hook: For centuries people believed the Sun circled the Earth. Then Galileo pointed a telescope at Jupiter and saw moons orbiting it. Why was that dangerous?
+        idea: "**Copernicus** argued the Earth orbits the Sun. **Galileo** used a telescope to gather **evidence** and was put on trial for it. This era started the **scientific method**: trust observation and experiment over tradition."
+        tip: Discuss: is it brave or reckless to share an idea that powerful people don't like?
+        q:
+          - "? Galileo's moons of Jupiter were evidence that | *not everything orbits the Earth | the Moon is cheese | stars are close | Earth is flat :: Something orbited another planet."
+          - "? The scientific method relies on | *observation and experiments | old books only | voting | guessing :: Evidence first."
+          - "@ Should scientists share ideas that go against what most people believe? Explain. | A position | Galileo as an example | A reason about evidence"
+        r:
+          - "? The idea that Earth orbits the Sun is the | *heliocentric model | geocentric model | flat model | moon model :: Helios = Sun."
+    o:
+      - t: The Renaissance Museum Curator
+        set: Print or display 4 artworks or inventions (Mona Lisa, David, a Gutenberg Bible page, Leonardo's flying machine sketch).
+        ask: You are the curator of a new museum room on the Renaissance. Choose the 3 objects that best explain why it was a 'rebirth', write a label for each, and give a 2-minute tour.
+        mat: ["4 printed images", "Index cards for labels", "Timeline strip"]
+        tw: A visitor says the Renaissance was only about Europe. Use what you learned to give a fuller answer.
+        r: ["Labels connect each object to humanism, classical learning or new technology.", "Explains contributions from the Islamic world and East Asian printing.", "Gives a clear, organised tour with dates and causes."]
+  - t: The Age of Exploration
+    id: age-of-exploration
+    qtr: 1
+    idea: From the 1400s, European sailors searched for sea routes to Asian trade. Their voyages connected the world, causing the Columbian Exchange of plants, animals and ideas, and devastating consequences for Indigenous peoples through disease, conquest and enslavement.
+    std: ["CA HSS: 5.2 Early explorations of the Americas", "CA HSS: 4.2.3 Spanish exploration and colonisation of California", "C3: D2.His.4.3-5 Perspectives of people in different times", "C3: D2.Geo.7.3-5 Cultural and environmental characteristics spread", "Cambridge Primary Global Perspectives: Stage 5 Trade and globalisation", "IB PYP: Where We Are in Place and Time"]
+    p:
+      - t: Why Explore?
+        d: 3
+        tags: [exploration, trade_routes, motivation]
+        int: [ocean, maps]
+        hook: Pepper was once so valuable it was used as money. Why would sailors risk death crossing unknown oceans for spices?
+        idea: "Europeans wanted Asian **spices, silk and gold**, but land routes were long and controlled by others. Explorers had three main motives, sometimes called **God, gold and glory**: spreading Christianity, wealth, and fame for their country. New tools like the **caravel**, **compass** and **astrolabe** made long voyages possible."
+        cpa: ["Smell real spices (cinnamon, pepper, cloves, nutmeg) and find where they grow on a map.", "Draw a motives chart with an example of each.", "Trade + technology + competition → exploration."]
+        tip: Ask whose perspective each motive reflects. The people already living there had very different views.
+        q:
+          - "? A main reason Europeans explored by sea was to | *reach Asian trade goods like spices | find snow | escape storms | visit the Moon :: Trade routes."
+          - "~ Sort the tools and motives | Tools: compass, astrolabe, caravel / Motives: wealth, spreading religion, fame :: How and why."
+          - "? Prince Henry the Navigator's country, which led early voyages down Africa's coast, was | *Portugal | China | Russia | Egypt :: Portugal led early exploration."
+        r:
+          - "? An astrolabe helped sailors | *find their latitude using the stars | cook | fight | swim :: Measuring star angles."
+      - t: Voyages That Connected the World
+        d: 3
+        tags: [explorers, routes, maps]
+        int: [ocean, maps, adventure]
+        hook: Columbus thought he had reached Asia. He died believing it. How could someone be so wrong about where they were?
+        idea: "**Zheng He** of China sailed huge fleets to Africa in the early 1400s. **Vasco da Gama** reached India around Africa (1498). **Columbus** reached the Caribbean in **1492**, believing it was Asia. **Magellan's** expedition first sailed around the world (1519–1522). Each voyage changed what people knew about the world's shape and size."
+        cpa: ["Trace 4 routes on a world map in different colours.", "Make a timeline of the voyages.", "Compare the size of Zheng He's ships with Columbus's."]
+        tip: Zheng He's treasure ships were far larger than Columbus's. Ask why China chose to stop exploring.
+        q:
+          - "? Columbus reached the Caribbean in | *1492 | 1066 | 1776 | 1849 :: In fourteen hundred ninety-two."
+          - "> Order the voyages | Zheng He sails to East Africa | Columbus reaches the Caribbean | Vasco da Gama reaches India | Magellan's crew circles the globe :: 1400s to 1522."
+          - "? Magellan's expedition was the first to | *sail all the way around the world | reach India | find Australia | land on Antarctica :: Circumnavigation (Magellan died on the way)."
+        r:
+          - "? Columbus thought he had reached | *Asia | Africa | Antarctica | Europe :: He called the people 'Indians'."
+      - t: The Columbian Exchange
+        d: 4
+        tags: [columbian_exchange, cause_effect, perspectives]
+        int: [cooking, animals]
+        hook: Italian food without tomatoes, Irish food without potatoes, and Mexico without horses. Before 1492, all were true. Why?
+        idea: "The **Columbian Exchange** moved plants, animals, people and germs between the Americas and Afro-Eurasia. Americas → world: potatoes, corn, tomatoes, chocolate. World → Americas: horses, cattle, wheat, and diseases like **smallpox**, which killed most Indigenous people. Millions of Africans were enslaved and forced across the Atlantic."
+        cpa: ["Sort food cards by where they first grew.", "Draw a two-way arrow map across the Atlantic.", "Benefits and terrible costs."]
+        tip: This is heavy history. Keep it honest and age-appropriate, and focus on perspective-taking.
+        q:
+          - "~ Sort by origin | From the Americas: potato, tomato, corn, cacao / From Afro-Eurasia: wheat, horse, cattle, coffee :: The exchange went both ways."
+          - "? The biggest cause of Indigenous deaths after 1492 was | *diseases like smallpox | horses | farming | weather :: They had no immunity."
+          - "@ Explain how the Columbian Exchange helped some people and harmed others. | A benefit with an example | A harm with an example | Names whose perspective"
+        r:
+          - "? Chocolate (cacao) first came from | *the Americas | Europe | Africa | Asia :: Mesoamerica."
+      - t: Perspectives on Encounter
+        d: 4
+        x: 1
+        tags: [perspectives, primary_sources, indigenous_peoples]
+        int: [debate, history]
+        hook: The same day can be called 'discovery' by one group and 'invasion' by another. Who gets to name history?
+        idea: "Historians compare **multiple perspectives**. European accounts often celebrated conquest; Indigenous accounts, like Aztec writings recorded after the fall of Tenochtitlan, describe loss and resistance. Reading both gives a truer picture."
+        tip: Read a short excerpt from each side together. Ask what each author wanted readers to feel.
+        q:
+          - "? Why read sources from more than one group? | *Each side saw events differently | Only one is true | It's faster | Sources never disagree :: Multiple perspectives."
+          - "? Calling Columbus's arrival a 'discovery' ignores that | *millions of people already lived there | it was empty | it was in Europe | no one noticed :: The land was home to many nations."
+          - "@ Retell the arrival of Spanish ships from the point of view of a Taíno person. | First impressions | Feelings | What happened next"
+        r:
+          - "? A source written by someone who was there is a | *primary source | secondary source | map | opinion poll :: First-hand."
+    o:
+      - t: The Explorer's Pitch
+        set: Provide a blank world map, a list of 1490s technology, and a 'royal budget' of 100 coins.
+        ask: It is 1495 and you are pitching a voyage to a king or queen. Plan a route, choose supplies and tools from the budget, and explain your motives and risks.
+        mat: ["Blank world map", "Technology list", "Budget sheet", "Coloured pencils"]
+        tw: An advisor to the monarch asks what will happen to the people who already live in the land you reach. Answer honestly, using what history shows.
+        r: ["Plans a realistic route with tools and supplies justified within the budget.", "Addresses consequences for Indigenous peoples with historical accuracy.", "Persuasive pitch with motives, risks and evidence."]
+  - t: Native California
+    id: native-california
+    qtr: 2
+    idea: California's first peoples formed over a hundred distinct nations, speaking dozens of languages, each adapted to its region, from coast to desert to mountains. They built rich cultures through trade, skilled crafts and careful use of the land, and their communities continue today.
+    std: ["CA HSS: 4.1 Physical and human geography of California", "CA HSS: 4.2.1 Major nations of California Indians and their use of resources", "C3: D2.Geo.4.3-5 Environment shapes culture", "C3: D2.His.2.3-5 Change and continuity", "Cambridge Primary Global Perspectives: Stage 5 Culture and diversity", "IB PYP: Sharing the Planet"]
+    p:
+      - t: California's Regions
+        d: 3
+        tags: [california_geography, regions, physical_maps]
+        int: [maps, nature]
+        hook: In one day in California you can surf in the ocean, drive through desert, and throw snowballs in the mountains. How does one state hold so many worlds?
+        idea: "California has four main regions: the **coast**, the **mountains** (Sierra Nevada, Cascades), the **Central Valley** and the **deserts** (Mojave, Colorado). Each has different **climate, landforms and resources**, which shaped how people lived there."
+        cpa: ["Make a salt-dough relief map of California.", "Colour-code the four regions on an outline map.", "Region → climate → resources → way of life."]
+        tip: If you've visited any of these places, pull out the photos and place them on the map.
+        q:
+          - "~ Sort features by region | Coast: beaches, redwoods / Mountains: Sierra Nevada, Lake Tahoe / Desert: Mojave, Death Valley / Central Valley: farmland, Sacramento River :: Four regions."
+          - "? Most of California's fruit and vegetables are grown in the | *Central Valley | Mojave Desert | Sierra Nevada | ocean :: Flat, fertile land with river water."
+          - "? Death Valley is famous for being | *extremely hot and dry | snowy | full of redwoods | under the ocean :: Desert region."
+        r:
+          - "? The Sierra Nevada is a | *mountain range | desert | valley | river :: Mountains on the east side."
+      - t: Peoples of the Land
+        d: 3
+        tags: [california_indians, culture, adaptation]
+        int: [nature, history]
+        hook: The Chumash built plank canoes for the ocean, while the Miwok gathered acorns in the foothills. How did the land decide what people built?
+        idea: "California's Indigenous nations include the **Chumash** (coast, plank canoes called *tomols*), **Ohlone** (Bay Area), **Miwok** and **Maidu** (foothills), **Yurok** and **Hupa** (redwood rivers, salmon), and **Mojave** (desert, Colorado River farming). **Acorns** were a key food, carefully leached to remove bitter tannins."
+        cpa: ["Look at a map of California nations; find the one where you live.", "Make a chart: nation, region, homes, food, tools.", "Adapt to the environment."]
+        tip: Many nations have websites or cultural centres today. Visit one or read their own descriptions of their history.
+        q:
+          - "? The Chumash used plank canoes because they lived | *on the coast and islands | in the desert | on mountains | far from water :: Ocean resources."
+          - "? Acorns had to be soaked or leached before eating to | *remove bitter tannins | make them sweet like candy | grow them | dye them :: A sophisticated food technology."
+          - "@ Choose one California nation and explain how its environment shaped its way of life. | Names the nation and region | Food or homes | Cause-and-effect link"
+        r:
+          - "? California Indian nations | *still exist and keep their cultures today | all disappeared | lived only in the desert | spoke one language :: Living communities."
+      - t: Trade, Baskets & Knowledge
+        d: 3
+        tags: [trade, craft, land_management]
+        int: [art, nature]
+        hook: Pomo baskets are woven so tightly they can hold water, and some are smaller than a fingernail. What does that tell you about the people who made them?
+        idea: "California nations **traded** shells, obsidian, salt and acorns across long distances; shell beads served as money. They made world-famous **baskets** and managed the land with **controlled burns** to clear brush and help plants grow. Today, fire agencies learn from these practices."
+        cpa: ["Weave a small paper or yarn basket.", "Draw a trade-route map with goods moving between regions.", "Traditional knowledge = science from long observation."]
+        tip: Look up the connection between cultural burning and modern wildfire prevention. It's a powerful real-world link.
+        q:
+          - "? Shell beads in Native California were often used as | *money for trade | decorations only | tools for fishing | roof tiles :: A currency."
+          - "? Controlled burns helped by | *clearing brush and encouraging new plant growth | destroying villages | making smoke signals | cooling the land :: Careful land management."
+          - "? A coastal nation might trade shells for | *obsidian from the mountains | ocean water | sand | seaweed only :: Different regions, different resources."
+        r:
+          - "? Obsidian is a volcanic glass used to make | *sharp tools and arrowheads | baskets | food | canoes :: Igneous rock again!"
+    o:
+      - t: The Living Map
+        set: Provide an outline map of California, regional resource cards (acorns, salmon, shells, obsidian, tule reeds, mesquite) and a list of 6 nations.
+        ask: Place each nation and its key resources on the map, then explain how two nations from different regions might have traded and why.
+        mat: ["Outline map of California", "Resource cards", "Nation list", "Markers"]
+        tw: A textbook from the 1950s describes California Indians only in the past tense. What's wrong with that, and how would you rewrite it?
+        r: ["Places nations and resources in correct regions.", "Explains living cultures today and the problem with past-tense-only accounts.", "Clear trade explanation using resources and geography."]
+  - t: Missions, Ranchos & the Gold Rush
+    id: gold-rush
+    qtr: 2
+    idea: Spain built missions and presidios in California, changing Indigenous life profoundly. Mexico's rancho era followed, then the 1848 Gold Rush brought people from around the world and led quickly to statehood in 1850.
+    std: ["CA HSS: 4.2.4–4.2.8 Missions, presidios, pueblos and the Mexican rancho era", "CA HSS: 4.3 Gold Rush and statehood", "CA HSS: 4.4 Growth of California (railroad, immigration)", "C3: D2.His.3.3-5 Significant people and events", "C3: D2.Eco.3.3-5 Resources and production", "Cambridge Primary Global Perspectives: Stage 5 Migration", "IB PYP: Where We Are in Place and Time"]
+    p:
+      - t: Missions & Their Impact
+        d: 4
+        tags: [missions, colonization, perspectives]
+        int: [history, buildings]
+        hook: Twenty-one Spanish missions stretch along El Camino Real, about a day's walk apart. What were they for, and who built them?
+        idea: "From **1769**, Spain founded **21 missions**, plus **presidios** (forts) and **pueblos** (towns). Missions aimed to convert Indigenous people to Christianity and make them Spanish subjects. Many Indigenous people were forced to labour and live there, and disease and harsh conditions caused enormous loss of life and culture."
+        cpa: ["Map the 21 missions along El Camino Real.", "Make a chart of mission goals vs. effects on Indigenous people.", "Mission, presidio, pueblo."]
+        tip: The old 'build a sugar-cube mission' project skips the hard history. Focus on perspectives instead.
+        q:
+          - "? A presidio was a | *military fort | church | farm | ship :: Soldiers protected Spain's claim."
+          - "? Spain built missions mainly to | *spread Christianity and claim the land | find gold | start schools for Spaniards | trade with China :: Religion and empire."
+          - "@ Describe the missions from two perspectives: a Spanish priest and an Ohlone person. | Priest's goals | Ohlone experience | Shows the difference"
+        r:
+          - "# The first mission was founded in 1769. How many years before 1850 statehood? = 81 years :: 1850 − 1769."
+      - t: Mexican California & Ranchos
+        d: 3
+        tags: [mexican_california, ranchos, economy]
+        int: [animals, history]
+        hook: In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money?
+        idea: "Mexico won independence from Spain in **1821**, and California became part of Mexico. The missions were closed and land was given out as huge **ranchos** for raising cattle. Hides and tallow were traded with ships. After the **Mexican-American War** (1846–1848), California became US territory."
+        cpa: ["Make a flow chart of the hide-and-tallow trade.", "Timeline: Spanish, Mexican, then American California.", "Three flags over California."]
+        tip: Ask which flag flew over your city in 1800, 1830 and 1860.
+        q:
+          - "> Order who governed California | Indigenous nations | Spain | Mexico | United States :: Change over time."
+          - "? Ranchos mainly raised | *cattle for hides and tallow | rice | gold | fish :: Cowhides were traded."
+          - "? California became part of the US after the | *Mexican-American War | Civil War | Revolutionary War | Gold Rush :: Treaty of Guadalupe Hidalgo, 1848."
+        r:
+          - "? Mexico gained independence from Spain in | *1821 | 1492 | 1776 | 1850 :: Early 1800s."
+      - t: Gold!
+        d: 3
+        tags: [gold_rush, migration, economics]
+        int: [adventure, money]
+        hook: In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened?
+        idea: "**James Marshall** found gold at **Sutter's Mill** in **1848**. By **1849**, 'forty-niners' arrived from across the US, Latin America, China and Europe. Few got rich from mining; many merchants (like **Levi Strauss**) did, by selling supplies. Prices soared, towns boomed, and Native Californians suffered violence and loss of land."
+        cpa: ["Pan for 'gold' (painted gravel) in a tub of sand.", "Graph San Francisco's population, 1848–1852.", "Supply and demand: few shovels, many miners → high prices."]
+        tip: Compare a miner's earnings with a shopkeeper's using simple numbers. It's a great economics lesson.
+        q:
+          - "? 'Forty-niners' were | *people who came to California for gold in 1849 | a football team | 49 soldiers | farmers :: Named for the year."
+          - "? Who was most likely to get rich in the Gold Rush? | *Merchants selling supplies to miners | Every miner | No one | Only children :: Selling shovels and jeans."
+          - "# A shovel cost $1 back East and $36 in a gold town. How many times more expensive was it? = 36 :: Huge demand, little supply."
+        r:
+          - "? Gold was discovered at Sutter's Mill in | *1848 | 1776 | 1906 | 1621 :: Just before the rush."
+      - t: Statehood, Railroads & Immigrants
+        d: 4
+        x: 1
+        tags: [statehood, transcontinental_railroad, immigration]
+        int: [trains, history]
+        hook: In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it?
+        idea: "California became the **31st state** in **1850**, as a free state. The **Transcontinental Railroad** (completed 1869) was built largely by **Chinese immigrants** in the Sierra Nevada, doing the most dangerous work for less pay. Later, the **Chinese Exclusion Act** (1882) unfairly banned Chinese immigration."
+        tip: Visit or look up the California State Railroad Museum in Sacramento. Connect it to fairness and civil rights.
+        q:
+          - "? California became a state in | *1850 | 1776 | 1900 | 1848 :: Two years after gold was found."
+          - "? Most workers who blasted the railroad through the Sierra Nevada were | *Chinese immigrants | Spanish soldiers | British sailors | robots :: About 15,000 Chinese workers."
+          - "@ Was the Chinese Exclusion Act fair? Use evidence. | Clear position | Railroad contribution as evidence | Fairness reasoning"
+        r:
+          - "? The Transcontinental Railroad was completed in | *1869 | 1492 | 1950 | 1812 :: The golden spike."
+    o:
+      - t: The Gold Rush Ledger
+        set: Provide a price list from an 1849 gold town (eggs $1 each, shovel $36, boots $40, meal $5) and a 'miner's diary' saying he found $20 of gold a day for a week.
+        ask: You are a forty-niner. Using the ledger, figure out if you made a profit after one week of living expenses and supplies. Then compare with a store owner's week.
+        mat: ["1849 price list", "Miner's diary card", "Ledger sheet", "Pencil"]
+        tw: The store owner raises prices even more because miners have no choice. Is that fair? What would happen if a new store opened next door?
+        r: ["Calculates income, expenses and profit correctly.", "Explains supply, demand and how competition lowers prices.", "Connects to the bigger picture of who benefited and who was harmed."]
+  - t: Revolution & a New Nation
+    id: american-revolution
+    qtr: 3
+    idea: Thirteen British colonies protested taxation without representation, declared independence in 1776 with a statement of universal rights, and won a revolutionary war. The ideals were bold, though they did not yet apply to everyone.
+    std: ["CA HSS: 5.4 Colonial life", "CA HSS: 5.5 Causes of the American Revolution", "CA HSS: 5.6 The course and consequences of the Revolution", "C3: D2.His.4.3-5 Perspectives", "C3: D2.Civ.2.3-5 Origins of democratic ideals", "Cambridge Primary Global Perspectives: Stage 6 Rights and responsibilities", "IB PYP: How We Organise Ourselves", "Gifted: National History Day research process"]
+    p:
+      - t: Thirteen Colonies
+        d: 3
+        tags: [colonies, colonial_regions, economy]
+        int: [maps, history]
+        hook: The thirteen colonies were all British, but a Boston merchant, a Virginia tobacco planter and a Pennsylvania farmer lived very differently. Why?
+        idea: "The colonies formed three regions: **New England** (fishing, shipbuilding, town meetings), **Middle** (farming grain, diverse religions, cities like Philadelphia) and **Southern** (plantations growing tobacco and rice using **enslaved Africans**). Geography and climate shaped each economy."
+        cpa: ["Colour the three regions on a map.", "Chart region, climate, economy and way of life.", "Geography → economy → society."]
+        tip: Connect it to the regions chapter. The same geography-first thinking applies everywhere.
+        q:
+          - "~ Sort the economies | New England: fishing, shipbuilding / Middle: wheat farming, trade in Philadelphia / Southern: tobacco plantations, rice :: Three regions."
+          - "? The Southern colonies relied heavily on | *enslaved people for plantation labour | fishing | factories | gold mines :: A grave injustice at the heart of the economy."
+          - "? The Middle colonies were called the 'breadbasket' because they | *grew lots of grain | baked bread for Britain | had bakeries | had no farms :: Wheat and corn."
+        r:
+          - "# How many original British colonies became the first US states? = 13 :: Thirteen stripes on the flag."
+      - t: No Taxation Without Representation
+        d: 4
+        tags: [causes_of_revolution, taxation, representation]
+        int: [debate, money]
+        hook: Colonists dumped 342 chests of tea into Boston Harbor. They weren't against tea. What were they really protesting?
+        idea: "Britain taxed the colonies to pay for war debts (the **Stamp Act** 1765, the **Tea Act** 1773). Colonists had **no representatives** in Parliament, so they protested: 'No taxation without representation!' Events like the **Boston Massacre** (1770) and **Boston Tea Party** (1773) pushed both sides toward war."
+        cpa: ["Role-play: a 'parent parliament' sets a snack tax without asking him.", "Make a cause-and-effect chain from tax to war.", "Representation = having a voice in decisions."]
+        tip: The snack-tax role-play makes the idea of representation click instantly.
+        q:
+          - "? 'No taxation without representation' meant | *colonists shouldn't be taxed by a government they couldn't vote in | no taxes ever | only Britain pays taxes | taxes are illegal :: The key idea is voice."
+          - "> Order the events | Stamp Act | Boston Massacre | Boston Tea Party | Battles of Lexington and Concord :: 1765 to 1775."
+          - "? Britain taxed the colonies mainly to | *pay war debts from the French and Indian War | punish them for no reason | build schools | buy tea :: Expensive war."
+        r:
+          - "? The Boston Tea Party was a | *protest against a tax | real party | battle | treaty :: Colonists destroyed taxed tea."
+      - t: The Declaration of Independence
+        d: 4
+        tags: [declaration_of_independence, rights, primary_sources]
+        int: [debate, reading]
+        hook: "'All men are created equal.' When Thomas Jefferson wrote those words in 1776, he enslaved more than 600 people over his lifetime. How do we make sense of that?"
+        idea: "On **July 4, 1776**, the Continental Congress adopted the **Declaration of Independence**, written mainly by **Thomas Jefferson**. It claimed everyone has **unalienable rights** to 'life, liberty and the pursuit of happiness' and that governments get power from the **consent of the governed**. These ideals were later used by abolitionists, women's rights activists and civil rights leaders to demand they apply to all."
+        cpa: ["Read the famous sentence aloud and rewrite it in your own words.", "Make a T-chart: the ideal vs. the reality in 1776.", "Ideals can be a promise to keep."]
+        tip: Read Frederick Douglass's 'What to the Slave Is the Fourth of July?' excerpts together when he's ready.
+        q:
+          - "? 'Consent of the governed' means | *government power comes from the people | kings rule by birth | only soldiers vote | there are no laws :: The people decide."
+          - "? The Declaration was adopted on | *July 4, 1776 | December 25, 1800 | January 1, 1700 | July 4, 1850 :: Independence Day."
+          - "@ How can the Declaration's ideals be true and broken at the same time? | The ideal stated | Who was excluded | How later people used it"
+        r:
+          - "? The main author of the Declaration was | *Thomas Jefferson | George Washington | Benjamin Franklin | King George III :: Jefferson drafted it."
+      - t: Winning the War
+        d: 4
+        x: 1
+        tags: [revolutionary_war, strategy, alliances]
+        int: [strategy, history]
+        hook: Britain had the world's strongest navy and army. How did a group of colonies with a brand-new army win?
+        idea: "**George Washington** led the Continental Army through hard winters like **Valley Forge**. The victory at **Saratoga** (1777) convinced **France** to join as an ally. The colonists knew the land and had a cause, while Britain fought far from home. The war ended after **Yorktown** (1781) with the **Treaty of Paris** (1783)."
+        tip: Play a simple strategy game and discuss home advantage, allies and supply lines.
+        q:
+          - "? Saratoga was a turning point because | *it convinced France to become an ally | the war ended there | Britain won | it was in Paris :: Alliances matter."
+          - "> Order the events | Declaration of Independence | Saratoga | Yorktown | Treaty of Paris :: 1776 to 1783."
+          - "? An advantage the Patriots had was | *fighting on home ground | a bigger navy | more money | more soldiers at the start :: Home advantage."
+        r:
+          - "? The army that won at Yorktown was led by | *George Washington | Napoleon | King George | Jefferson :: With French help."
+    o:
+      - t: The Town Meeting of 1774
+        set: Provide role cards (Patriot merchant, Loyalist shopkeeper, enslaved person, woman farmer, Indigenous leader) and a debate prompt card.
+        ask: Hold a town meeting debate on 'Should we break from Britain?' Argue from two different role cards, using evidence about taxes, rights and safety.
+        mat: ["5 role cards", "Debate prompt card", "Timer", "Notes sheet"]
+        tw: Your enslaved-person role card asks, 'Whose liberty are we fighting for?' Answer as that person, then as a Patriot leader.
+        r: ["Argues two roles accurately with historical evidence.", "Addresses whose rights were excluded and how ideals and reality differed.", "Speaks persuasively and responds to counter-arguments."]
+  - t: How the Constitution Works
+    id: constitution
+    qtr: 3
+    idea: The Constitution created a government that gets its power from the people and splits that power into three branches that check each other. The Bill of Rights protects individual freedoms, and amendments let the system change.
+    std: ["CA HSS: 5.7 The US Constitution and Bill of Rights", "C3: D2.Civ.3.3-5 Purposes of rules and laws", "C3: D2.Civ.4.3-5 How groups make decisions", "C3: D2.Civ.5.3-5 Origins, functions and structure of government", "Cambridge Primary Global Perspectives: Stage 6 Governance", "IB PYP: How We Organise Ourselves", "Gifted: Model UN and mock trial skills"]
+    p:
+      - t: Three Branches
+        d: 3
+        tags: [three_branches, government_structure]
+        int: [debate, games]
+        hook: If one person could make laws, enforce them and judge them, what could go wrong?
+        idea: "The **Constitution** (1787) set up three **branches**. The **legislative** branch (Congress: Senate and House) **makes** laws. The **executive** branch (the President) **carries out** laws. The **judicial** branch (the Supreme Court) **interprets** laws. Splitting power is called **separation of powers**."
+        cpa: ["Make a family 'government' with three jobs for a bedtime rule.", "Draw a three-pillar diagram labelled make, carry out, interpret.", "Legislative, executive, judicial."]
+        tip: A song or mnemonic helps: 'Congress Creates, President Performs, Court Checks.'
+        q:
+          - "~ Sort by branch | Legislative: Senate, House of Representatives / Executive: President, Vice President / Judicial: Supreme Court :: Three branches."
+          - "? The branch that makes laws is the | *legislative | executive | judicial | military :: Congress."
+          - "# The House has 435 members and the Senate has 100. How many members of Congress in total? = 535 :: 435 + 100."
+        r:
+          - "? The Supreme Court belongs to the | *judicial branch | executive branch | legislative branch | states only :: Interprets laws."
+      - t: Checks & Balances
+        d: 4
+        tags: [checks_and_balances, veto, systems_thinking]
+        int: [games, strategy]
+        hook: The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself?
+        idea: "**Checks and balances** let each branch limit the others. The President can **veto** a bill; Congress can **override** with a two-thirds vote. The Senate confirms judges; courts can strike down unconstitutional laws. The goal is that no branch becomes too powerful."
+        cpa: ["Play rock-paper-scissors and discuss how each beats one and loses to another.", "Draw arrows between the three branches labelled with each check.", "Every branch can be checked."]
+        tip: Make a 'how a bill becomes a law' board game with chance cards for veto and override.
+        q:
+          - "? A veto is when | *the President rejects a bill | Congress writes a law | a judge retires | citizens vote :: The executive check."
+          - "# Congress overrides a veto with two-thirds of 100 senators. At least how many senators must agree (round up)? = 67 :: Two-thirds of 100 is 66.67."
+          - "@ Explain why checks and balances protect people's freedom. | No branch has all power | An example of a check | Connects to the Revolution"
+        r:
+          - "? A court declaring a law unconstitutional is a check on | *Congress | the moon | the Supreme Court itself | citizens :: Judicial review."
+      - t: The Bill of Rights
+        d: 3
+        tags: [bill_of_rights, amendments, civil_rights]
+        int: [debate, reading]
+        hook: Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down?
+        idea: "The first **10 amendments** are the **Bill of Rights** (1791). The **First Amendment** protects freedom of **speech, religion, press, assembly** and **petition**. Others protect fair trials and against unreasonable searches. Later amendments ended slavery (13th) and expanded voting (15th, 19th, 26th)."
+        cpa: ["Sort rights cards into 'First Amendment' or 'other'.", "Write a 'class bill of rights' for your homeschool.", "Rights protect people from government overreach."]
+        tip: Discuss a real case kids care about, like Tinker v. Des Moines (students' armbands protest).
+        q:
+          - "? The First Amendment protects | *freedom of speech, religion and press | the right to drive | free candy | the President's power :: Five freedoms."
+          - "# How many amendments are in the Bill of Rights? = 10 :: The first ten."
+          - "? The 19th Amendment (1920) gave | *women the right to vote | 18-year-olds the vote | freedom of religion | free speech :: Women's suffrage."
+        r:
+          - "? An amendment is | *a change or addition to the Constitution | a law about food | a court | a president :: Amend = change."
+      - t: Federalism & Your Government
+        d: 3
+        x: 1
+        tags: [federalism, local_government, civic_participation]
+        int: [community, debate]
+        hook: Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs?
+        idea: "**Federalism** shares power between the **national**, **state** and **local** governments. California has its own constitution, governor and legislature in **Sacramento**. Citizens participate by voting, contacting representatives, serving on juries and speaking at meetings."
+        tip: Look up your actual representatives together and write one a polite letter on an issue he cares about.
+        q:
+          - "~ Sort by level | National: printing money, passports / State: driver's licences, state parks / Local: stop signs, libraries :: Three levels."
+          - "? California's capital city is | *Sacramento | Los Angeles | San Francisco | San Diego :: The state government meets there."
+          - "@ Name an issue in your community and the level of government that should handle it. | A real issue | Correct level | Why that level"
+        r:
+          - "? Sharing power between national and state governments is called | *federalism | monarchy | tax | veto :: Shared levels."
+    o:
+      - t: The Constitution Convention
+        set: Provide a scenario card describing a fictional island nation with three towns of very different sizes, plus blank 'constitution' paper.
+        ask: Write a short constitution for the island. Include branches of government, one check and balance, and three rights. Explain how you balanced the big town against the small ones.
+        mat: ["Scenario card", "Constitution template", "Pencil", "US Constitution summary card"]
+        tw: The biggest town wants votes by population; the smallest towns want equal votes. Find a compromise like the 1787 Great Compromise.
+        r: ["Constitution has branches, a working check and three relevant rights.", "Proposes a two-house compromise and explains why both sides accept it.", "Explains choices clearly using separation of powers and rights vocabulary."]
+  - t: Markets, Money & Entrepreneurs
+    id: markets-money
+    qtr: 4
+    idea: Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.
+    std: ["C3: D2.Eco.1.3-5 Choices and opportunity costs", "C3: D2.Eco.4.3-5 Markets and prices", "C3: D2.Eco.5.3-5 Role of banks", "C3: D2.Eco.7.3-5 Entrepreneurs and innovation", "CA HSS: 4.4.6 (enriched) California's economy", "Jump$tart National Standards: Grade 4 spending, saving and credit", "Cambridge Primary Global Perspectives: Stage 6 Trade and economics", "IB PYP: How We Organise Ourselves"]
+    p:
+      - t: Supply & Demand
+        d: 4
+        tags: [supply_demand, prices, markets]
+        int: [money, games]
+        hook: Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices?
+        idea: "**Demand** is how much people want something; **supply** is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A **market** is anywhere buyers and sellers meet."
+        cpa: ["Run a family auction for 3 cookies with 5 bidders, then with 10 cookies.", "Draw arrows: demand up → price up; supply up → price down.", "Price depends on supply and demand."]
+        tip: Connect it back to the Gold Rush shovel price. Same idea!
+        q:
+          - "? A hot new toy sells out everywhere. Its price will probably | *go up | go down | stay the same | become free :: High demand, low supply."
+          - "? After Halloween, pumpkin prices drop because | *demand falls | supply runs out | pumpkins get bigger | people want more :: Fewer buyers."
+          - "@ Explain why concert tickets for a famous band cost so much. | High demand | Limited seats | Uses 'supply' and 'demand'"
+        r:
+          - "? If many farmers grow extra strawberries, the price will likely | *fall | rise | double | stay fixed :: More supply."
+      - t: Banks, Saving & Interest
+        d: 4
+        tags: [banks, interest, saving, compound_interest]
+        int: [money, math]
+        hook: A bank will pay you to keep your money there. Why would a bank give you free money?
+        idea: "Banks keep savings safe and **lend** money to others. Borrowers pay **interest** (a fee for borrowing); the bank shares some with savers. **Compound interest** means you earn interest on your interest, so money grows faster over time. Borrowing on a credit card works the same way, but against you."
+        cpa: ["Keep a 'family bank' ledger for his savings with 10% monthly interest for 3 months.", "Make a table showing $100 growing at 10% a year for 5 years.", "Interest on interest = compounding."]
+        tip: A real family bank with generous interest is one of the best financial lessons a child can get.
+        q:
+          - "# You save $100 at 10% interest per year. How much interest do you earn in the first year? = 10 :: 10% of 100."
+          - "# With compound interest, $100 becomes $110 after year one. What do you have after year two at 10%? = 121 :: 110 + 11."
+          - "? Banks can pay savers interest because they | *lend money to borrowers who pay more interest | print money | keep it in a vault | get gifts :: The interest gap."
+        r:
+          - "? Interest you pay when you borrow is | *a cost of borrowing | free money | a type of tax | a refund :: Borrowing costs money."
+      - t: Entrepreneurs & Business Plans
+        d: 4
+        tags: [entrepreneurship, profit, business_plan]
+        int: [money, inventing]
+        hook: Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?
+        idea: "An **entrepreneur** spots a need and takes a **risk** to meet it. **Revenue** is money coming in; **costs** are money going out; **profit** = revenue − costs. A simple business plan answers: Who is the customer? What's the problem? What will it cost? What's the price?"
+        cpa: ["Plan a lemonade stand: list every cost.", "Make a profit table for selling 10, 20 and 30 cups.", "Profit = revenue − costs."]
+        tip: Actually run the stand or bake sale. Real money teaches profit faster than any worksheet.
+        q:
+          - "# Lemonade costs $6 to make 20 cups. Each cup sells for $1. What is the profit if all sell? = 14 :: 20 − 6."
+          - "? An entrepreneur is someone who | *starts a business and takes a risk | works for the government | only saves money | never fails :: Risk and innovation."
+          - "@ Pitch a business idea for kids in your neighbourhood. | A clear customer and need | Costs and price | How you'd make a profit"
+        r:
+          - "? Profit is | *revenue minus costs | costs plus revenue | price only | money borrowed :: What's left over."
+      - t: Trade & the Global Economy
+        d: 4
+        x: 1
+        tags: [global_trade, specialization, interdependence]
+        int: [maps, money]
+        hook: Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?
+        idea: "Countries **specialise** in what they produce best, then **trade**. This makes goods cheaper and creates **interdependence**: a problem in one country (a storm, a blocked canal) can cause shortages everywhere. **Exports** leave a country; **imports** come in."
+        tip: Check labels on 10 household items and plot where they were made on a world map.
+        q:
+          - "? Specialisation means a country | *focuses on producing what it does best | makes everything itself | stops trading | only imports :: Focus, then trade."
+          - "? Goods sold to another country are | *exports | imports | taxes | loans :: Exit = export."
+          - "@ What happened when the Suez Canal was blocked in 2021, and what does it show about trade? | A delay in shipping | Shortages elsewhere | Interdependence"
+        r:
+          - "? California exports a lot of | *almonds and technology | penguins | glaciers | ice :: Agriculture and tech."
+    o:
+      - t: The Market Day Simulation
+        set: Give the student $20 play money, a list of 3 product ideas, supply costs, and a 'customer survey' showing demand at different prices.
+        ask: Choose a product, set a price using the survey, calculate your expected profit, and present a one-minute pitch to an 'investor' (parent).
+        mat: ["Play money", "Product idea cards", "Cost sheet", "Customer demand survey", "Calculator"]
+        tw: A competitor opens next to you and sells the same product for $1 less. What three options do you have, and which would you choose?
+        r: ["Calculates costs, revenue and profit correctly at a chosen price.", "Reasons about competition: lower price, differentiate, or improve quality.", "Clear, persuasive pitch using supply, demand and profit vocabulary."]
+  - t: People, Places & the Environment
+    id: human-environment
+    qtr: 4
+    idea: Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.
+    std: ["C3: D2.Geo.2.3-5 Maps and spatial patterns", "C3: D2.Geo.5.3-5 Human-environment interaction", "C3: D2.Geo.10.3-5 Regional and global connections", "CA HSS: 4.1.5 Human and physical geography of California (water)", "Cambridge Primary Global Perspectives: Stage 6 Sustainability", "IB PYP: Sharing the Planet", "Gifted: National Geographic GeoBee skills"]
+    p:
+      - t: Latitude, Longitude & Map Projections
+        d: 4
+        tags: [latitude_longitude, projections, map_skills]
+        int: [maps, space]
+        hook: On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying?
+        idea: "**Latitude** lines run east-west and measure north or south of the **Equator** (0° to 90°). **Longitude** lines run north-south and measure east or west of the **Prime Meridian**. Together they give an exact address on Earth. Flattening a globe always **distorts** something; the Mercator map stretches lands near the poles."
+        cpa: ["Peel an orange and try to flatten the skin.", "Find your home's latitude and longitude on a map app.", "Lat = flat (east-west lines); long = long (pole to pole)."]
+        tip: Play 'coordinates treasure hunt': give him coordinates, and he finds the place on a globe.
+        q:
+          - "? Lines of latitude measure distance | *north or south of the Equator | east or west of London | above sea level | in kilometres :: The Equator is 0°."
+          - "? Greenland looks huge on a Mercator map because | *the map stretches areas near the poles | Greenland is huge | it's closer | ice is big :: Distortion."
+          - "# The Equator is 0° and the North Pole is 90° N. About halfway, in degrees? = 45 :: Midway."
+        r:
+          - "? The Prime Meridian is at | *0° longitude | 0° latitude | 90° N | 180° :: Passes through Greenwich."
+      - t: California's Water Story
+        d: 4
+        tags: [water_resources, human_environment, systems]
+        int: [nature, engineering]
+        hook: Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?
+        idea: "California moves water huge distances through **aqueducts**, dams and canals (the State Water Project, the Los Angeles Aqueduct). The **Sierra snowpack** acts like a frozen reservoir. Droughts, farming needs and growing cities create hard **trade-offs**, and diverting water has damaged places like Owens Lake."
+        cpa: ["Trace water from the Sierra to your tap on a map.", "Make a pie chart of California water use (environment, farms, cities).", "Snowpack → rivers → aqueducts → cities and farms."]
+        tip: Look up your local water district's 'where your water comes from' page together.
+        q:
+          - "? An aqueduct is | *a channel or pipe that carries water long distances | a type of fish | a dam for electricity | a water slide :: Roman invention, California scale."
+          - "? The Sierra Nevada snowpack is important because | *it melts and fills rivers in spring and summer | it's pretty | skiers need it only | it stops earthquakes :: A natural reservoir."
+          - "@ A drought hits. Should farms or cities get water first? Argue with evidence. | Takes a position | Considers food and people | Suggests a compromise"
+        r:
+          - "? Most of California's precipitation falls in the | *north | south | desert | ocean :: Northern mountains get the most."
+      - t: Changing the Land
+        d: 3
+        tags: [human_impact, urbanization, sustainability]
+        int: [nature, cities]
+        hook: Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?
+        idea: "People **modify** environments: farming, cities, roads, dams. This helps people but can cause habitat loss, pollution and **urban heat islands**. People also **adapt** (terraced farms, levees) and **restore** (wetlands, wildlife corridors). Geographers use maps and data to plan better."
+        cpa: ["Compare old and new satellite images of your town (Google Earth timelapse).", "Make a T-chart: modifications and their effects.", "Modify, adapt, restore."]
+        tip: Google Earth timelapse is free and mesmerising. Pick a fast-growing city like Las Vegas.
+        q:
+          - "~ Sort by type | Modify: building a dam, paving roads / Adapt: wearing warm clothes, building on stilts / Restore: replanting wetlands, wildlife bridges :: Three relationships."
+          - "? Cities are often hotter than nearby countryside because | *pavement and buildings absorb heat | they're closer to the Sun | people breathe | there are clouds :: Urban heat island."
+          - "? A wildlife bridge over a highway helps | *animals cross safely between habitats | cars go faster | build houses | grow crops :: Reconnecting habitats."
+        r:
+          - "? Replanting a wetland is an example of | *restoring the environment | modifying | adapting | polluting :: Restoration."
+      - t: Global Goals Project
+        d: 4
+        x: 1
+        tags: [sustainability, global_citizenship, research]
+        int: [nature, debate, community]
+        hook: World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?
+        idea: "The **UN Sustainable Development Goals** set targets for 2030. **Global citizens** research a problem, find reliable data, and take local action. Good projects are specific, measurable and share results."
+        tip: Pick a goal he cares about and do a small, real project. Present it to family like a Model UN delegate.
+        q:
+          - "? The UN Sustainable Development Goals number | *17 | 5 | 50 | 3 :: Seventeen goals for 2030."
+          - "? A good action plan is | *specific and measurable | vague | secret | impossible :: You can track it."
+          - "@ Choose one Global Goal and propose a local action. | Names the goal | A specific action | How you'd measure success"
+        r:
+          - "? A global citizen | *thinks about how actions affect people worldwide | never travels | only votes | ignores news :: Thinking beyond borders."
+    o:
+      - t: The Town Planner's Map
+        set: Provide a large blank map of a fictional valley with a river, hills, forest and coastline, plus cut-out pieces for houses, farms, a factory, a park, a dam and a road.
+        ask: Plan where to build a new town of 5,000 people. Place each piece, and explain how your plan uses the land well and protects the environment.
+        mat: ["Fictional valley map", "Cut-out land-use pieces", "Glue or tape", "Coloured pencils", "Grid coordinates"]
+        tw: A flood hits the river once every 20 years. Which pieces would you move, and why?
+        r: ["Places land uses logically with reasons tied to geography.", "Moves homes from the floodplain and adds adaptation such as levees or parks.", "Explains with modify, adapt, restore and map vocabulary."]

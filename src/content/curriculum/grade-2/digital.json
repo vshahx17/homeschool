@@ -30,6 +30,18 @@
         {
           "framework": "IB PYP",
           "ref": "How the world works: technology"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2 Computational thinking"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5 Computational Thinker"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Bebras challenge (Mini level)"
         }
       ],
       "pearls": [
@@ -446,6 +458,18 @@
         {
           "framework": "ISTE",
           "ref": "1.2 Digital citizen"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2 Computer systems"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Common Sense Media",
+          "ref": "Digital Citizenship Grade 2"
         }
       ],
       "pearls": [
@@ -841,6 +865,18 @@
         {
           "framework": "Cross-curricular",
           "ref": "Scratch / Python Readiness"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2–3 Programming"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5d Computational Thinker — automation"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Express Ourselves"
         }
       ],
       "pearls": [
@@ -1236,6 +1272,18 @@
         {
           "framework": "ISTE",
           "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-CS-02 Computing device components"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Physics — electricity (stretch)"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Energy — electrical systems (enriched)"
         }
       ],
       "pearls": [
@@ -1593,6 +1641,14 @@
         {
           "framework": "ISTE",
           "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 2 Geometry — 3D shapes"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
         }
       ],
       "pearls": [
@@ -1932,6 +1988,18 @@
         {
           "framework": "ISTE",
           "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-13 Iterative development with feedback (stretch)"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 2–3 Thinking and Working Scientifically"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
         }
       ],
       "pearls": [

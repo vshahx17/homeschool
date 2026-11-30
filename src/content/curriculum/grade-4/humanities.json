@@ -1,0 +1,3501 @@
+{
+  "subject": "humanities",
+  "grade_level": "4",
+  "title": "Global Humanities",
+  "approach": "Year 3 of the path (advanced Grade 4–5 scope). From the Renaissance and the Age of Exploration to California's story and the founding of the United States, read through primary sources, maps and multiple perspectives; civics and economics become working systems he can model. Aligned to the California History–Social Science framework (Grades 4–5), the C3 inquiry arc, Cambridge Primary Global Perspectives and IB PYP transdisciplinary themes, with gifted extensions from National History Day, Junior Great Books discussion and Model UN.",
+  "chapters": [
+    {
+      "slug": "humanities-15-renaissance",
+      "title": "The Renaissance & the Printing Press",
+      "summary": "A Rebirth of Ideas. Leonardo, Michelangelo & Perspective. Gutenberg Changes Everything. Science Revolution Begins.",
+      "big_idea": "After the medieval period, Europeans rediscovered Greek and Roman learning, mixed it with ideas from the Islamic world, and asked new questions. The printing press spread those ideas faster than ever before.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "7.8 (enriched) The Renaissance"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.1.3-5 Events in historical context"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.14.3-5 Causes and effects"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 5 Communication and innovation"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Express Ourselves"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Junior Great Books shared inquiry"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-15-1-rebirth-ideas",
+          "title": "A Rebirth of Ideas",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "renaissance",
+            "humanism",
+            "cause_effect"
+          ],
+          "interest_tags": [
+            "art",
+            "history"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Around 1400, artists in Florence suddenly began painting people who looked real enough to step off the wall. What changed?",
+            "concept": "The **Renaissance** ('rebirth') began in Italian city-states like **Florence** around 1400. Rich merchant families such as the **Medici** paid artists and scholars. **Humanism** celebrated human ability and studied Greek and Roman texts, many preserved and translated by scholars in the Islamic world.",
+            "narration": "Around 1400, artists in Florence suddenly began painting people who looked real enough to step off the wall. What changed? The Renaissance ('rebirth') began in Italian city-states like Florence around 1400. Rich merchant families such as the Medici paid artists and scholars. Humanism celebrated human ability and studied Greek and Roman texts, many preserved and translated by scholars in the Islamic world.",
+            "parent_tip": "Google Arts & Culture lets you zoom into the actual paintings. Look for perspective lines together.",
+            "cpa": {
+              "concrete": "Compare a medieval painting with a Renaissance one; list 3 differences.",
+              "pictorial": "Draw a cause-and-effect web: trade wealth → patrons → art and learning.",
+              "abstract": "Rebirth of classical learning."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Renaissance' means",
+                "choices": [
+                  "rebirth",
+                  "revolution",
+                  "ruler",
+                  "religion"
+                ],
+                "answer": 0,
+                "explain": "From the French word for rebirth."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did the Renaissance start in Italian cities?",
+                "choices": [
+                  "Trade made them rich and they had Roman ruins and texts",
+                  "They had no money",
+                  "It was cold",
+                  "They had no art"
+                ],
+                "answer": 0,
+                "explain": "Wealth plus classical roots."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Many ancient Greek texts reached Europe through",
+                "choices": [
+                  "scholars in the Islamic world who preserved and translated them",
+                  "the Vikings",
+                  "China only",
+                  "they were never lost"
+                ],
+                "answer": 0,
+                "explain": "Baghdad and Córdoba were centres of learning."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A wealthy person who pays for art is a",
+                "choices": [
+                  "patron",
+                  "peasant",
+                  "knight",
+                  "monk"
+                ],
+                "answer": 0,
+                "explain": "The Medici were patrons."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-15-2-leonardo-michelangelo-perspective",
+          "title": "Leonardo, Michelangelo & Perspective",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "renaissance_art",
+            "perspective",
+            "observation"
+          ],
+          "interest_tags": [
+            "art",
+            "inventing"
+          ],
+          "prerequisites": [
+            "humanities-15-1-rebirth-ideas"
+          ],
+          "spark": {
+            "hook": "Leonardo da Vinci filled thousands of notebook pages with flying machines, anatomy and mirror writing. Was he an artist or a scientist?",
+            "concept": "Renaissance thinkers didn't separate art and science. **Leonardo da Vinci** studied anatomy and engineering to paint better. **Michelangelo** sculpted *David* and painted the Sistine Chapel ceiling. **Linear perspective** uses a vanishing point to make flat paintings look deep.",
+            "narration": "Leonardo da Vinci filled thousands of notebook pages with flying machines, anatomy and mirror writing. Was he an artist or a scientist? Renaissance thinkers didn't separate art and science. Leonardo da Vinci studied anatomy and engineering to paint better. Michelangelo sculpted David and painted the Sistine Chapel ceiling. Linear perspective uses a vanishing point to make flat paintings look deep.",
+            "parent_tip": "Try writing his name in mirror writing like Leonardo did. Then ask why someone might do that.",
+            "cpa": {
+              "concrete": "Draw a road with one vanishing point.",
+              "pictorial": "Sketch a hand from life, like Leonardo's notebooks.",
+              "abstract": "Parallel lines meet at a vanishing point."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 'vanishing point' makes a painting look",
+                "choices": [
+                  "deep and 3D",
+                  "colourful",
+                  "old",
+                  "flat"
+                ],
+                "answer": 0,
+                "explain": "Lines meet to show distance."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Leonardo studied human bodies so he could",
+                "choices": [
+                  "paint them more accurately",
+                  "become a doctor only",
+                  "build ships",
+                  "write poems"
+                ],
+                "answer": 0,
+                "explain": "Art and science together."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why might someone call Leonardo a 'Renaissance man'?",
+                "look_for": [
+                  "Many fields of knowledge",
+                  "Examples from art and science",
+                  "Uses evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Michelangelo painted the ceiling of the",
+                "choices": [
+                  "Sistine Chapel",
+                  "Great Wall",
+                  "Colosseum",
+                  "Taj Mahal"
+                ],
+                "answer": 0,
+                "explain": "In Vatican City."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-15-3-gutenberg-changes-everything",
+          "title": "Gutenberg Changes Everything",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "printing_press",
+            "technology",
+            "information"
+          ],
+          "interest_tags": [
+            "inventing",
+            "reading"
+          ],
+          "prerequisites": [
+            "humanities-15-2-leonardo-michelangelo-perspective"
+          ],
+          "spark": {
+            "hook": "Before 1450, a single book could take a monk a year to copy by hand. What happens to the world when books suddenly cost far less?",
+            "concept": "Around **1450**, **Johannes Gutenberg** built a printing press with **movable metal type** (movable type had earlier been invented in China and Korea). Books became cheaper, more people learned to read, and new ideas in science and religion spread across Europe in years instead of centuries.",
+            "narration": "Before 1450, a single book could take a monk a year to copy by hand. What happens to the world when books suddenly cost far less? Around 1450, Johannes Gutenberg built a printing press with movable metal type (movable type had earlier been invented in China and Korea). Books became cheaper, more people learned to read, and new ideas in science and religion spread across Europe in years instead of centuries.",
+            "parent_tip": "Compare it with the internet: what spreads faster now, and what are the risks?",
+            "cpa": {
+              "concrete": "Carve letters into a potato and print a word. Notice they print backwards!",
+              "pictorial": "Make a timeline of information tech: scrolls → press → newspapers → internet.",
+              "abstract": "More copies → more readers → faster ideas."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The printing press caused",
+                "choices": [
+                  "books to become cheaper and ideas to spread faster",
+                  "fewer books",
+                  "the end of reading",
+                  "handwriting to improve"
+                ],
+                "answer": 0,
+                "explain": "More copies, more readers."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the history of information",
+                "items": [
+                  "Hand-copied manuscripts",
+                  "Printing press",
+                  "Newspapers",
+                  "The internet"
+                ],
+                "explain": "Faster each time."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Movable type was first invented in",
+                "choices": [
+                  "East Asia (China and Korea)",
+                  "Germany",
+                  "Rome",
+                  "America"
+                ],
+                "answer": 0,
+                "explain": "Bi Sheng in China, then Korea's metal type."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Gutenberg's press was around 1450. How many years before 2000 is that?",
+                "answer": 550,
+                "unit": "years",
+                "explain": "2000 − 1450."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-15-4-science-revolution-begins",
+          "title": "Science Revolution Begins",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "scientific_revolution",
+            "evidence",
+            "galileo"
+          ],
+          "interest_tags": [
+            "space",
+            "debate"
+          ],
+          "prerequisites": [
+            "humanities-15-3-gutenberg-changes-everything"
+          ],
+          "spark": {
+            "hook": "For centuries people believed the Sun circled the Earth. Then Galileo pointed a telescope at Jupiter and saw moons orbiting it. Why was that dangerous?",
+            "concept": "**Copernicus** argued the Earth orbits the Sun. **Galileo** used a telescope to gather **evidence** and was put on trial for it. This era started the **scientific method**: trust observation and experiment over tradition.",
+            "narration": "For centuries people believed the Sun circled the Earth. Then Galileo pointed a telescope at Jupiter and saw moons orbiting it. Why was that dangerous? Copernicus argued the Earth orbits the Sun. Galileo used a telescope to gather evidence and was put on trial for it. This era started the scientific method: trust observation and experiment over tradition.",
+            "parent_tip": "Discuss: is it brave or reckless to share an idea that powerful people don't like?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Galileo's moons of Jupiter were evidence that",
+                "choices": [
+                  "not everything orbits the Earth",
+                  "the Moon is cheese",
+                  "stars are close",
+                  "Earth is flat"
+                ],
+                "answer": 0,
+                "explain": "Something orbited another planet."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The scientific method relies on",
+                "choices": [
+                  "observation and experiments",
+                  "old books only",
+                  "voting",
+                  "guessing"
+                ],
+                "answer": 0,
+                "explain": "Evidence first."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Should scientists share ideas that go against what most people believe? Explain.",
+                "look_for": [
+                  "A position",
+                  "Galileo as an example",
+                  "A reason about evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The idea that Earth orbits the Sun is the",
+                "choices": [
+                  "heliocentric model",
+                  "geocentric model",
+                  "flat model",
+                  "moon model"
+                ],
+                "answer": 0,
+                "explain": "Helios = Sun."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-15-osce-renaissance-museum-curator",
+          "title": "The Renaissance Museum Curator",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Print or display 4 artworks or inventions (Mona Lisa, David, a Gutenberg Bible page, Leonardo's flying machine sketch).",
+          "scenario_prompt": "You are the curator of a new museum room on the Renaissance. Choose the 3 objects that best explain why it was a 'rebirth', write a label for each, and give a 2-minute tour.",
+          "materials": [
+            "4 printed images",
+            "Index cards for labels",
+            "Timeline strip"
+          ],
+          "twist_question": "A visitor says the Renaissance was only about Europe. Use what you learned to give a fuller answer.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Labels connect each object to humanism, classical learning or new technology."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains contributions from the Islamic world and East Asian printing."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Gives a clear, organised tour with dates and causes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-16-age-of-exploration",
+      "title": "The Age of Exploration",
+      "summary": "Why Explore?. Voyages That Connected the World. The Columbian Exchange. Perspectives on Encounter.",
+      "big_idea": "From the 1400s, European sailors searched for sea routes to Asian trade. Their voyages connected the world, causing the Columbian Exchange of plants, animals and ideas, and devastating consequences for Indigenous peoples through disease, conquest and enslavement.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "5.2 Early explorations of the Americas"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.2.3 Spanish exploration and colonisation of California"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.4.3-5 Perspectives of people in different times"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.7.3-5 Cultural and environmental characteristics spread"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 5 Trade and globalisation"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-16-1-why-explore",
+          "title": "Why Explore?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "exploration",
+            "trade_routes",
+            "motivation"
+          ],
+          "interest_tags": [
+            "ocean",
+            "maps"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Pepper was once so valuable it was used as money. Why would sailors risk death crossing unknown oceans for spices?",
+            "concept": "Europeans wanted Asian **spices, silk and gold**, but land routes were long and controlled by others. Explorers had three main motives, sometimes called **God, gold and glory**: spreading Christianity, wealth, and fame for their country. New tools like the **caravel**, **compass** and **astrolabe** made long voyages possible.",
+            "narration": "Pepper was once so valuable it was used as money. Why would sailors risk death crossing unknown oceans for spices? Europeans wanted Asian spices, silk and gold, but land routes were long and controlled by others. Explorers had three main motives, sometimes called God, gold and glory: spreading Christianity, wealth, and fame for their country. New tools like the caravel, compass and astrolabe made long voyages possible.",
+            "parent_tip": "Ask whose perspective each motive reflects. The people already living there had very different views.",
+            "cpa": {
+              "concrete": "Smell real spices (cinnamon, pepper, cloves, nutmeg) and find where they grow on a map.",
+              "pictorial": "Draw a motives chart with an example of each.",
+              "abstract": "Trade + technology + competition → exploration."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A main reason Europeans explored by sea was to",
+                "choices": [
+                  "reach Asian trade goods like spices",
+                  "find snow",
+                  "escape storms",
+                  "visit the Moon"
+                ],
+                "answer": 0,
+                "explain": "Trade routes."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the tools and motives",
+                "buckets": [
+                  {
+                    "label": "Tools",
+                    "items": [
+                      "compass",
+                      "astrolabe",
+                      "caravel"
+                    ]
+                  },
+                  {
+                    "label": "Motives",
+                    "items": [
+                      "wealth",
+                      "spreading religion",
+                      "fame"
+                    ]
+                  }
+                ],
+                "explain": "How and why."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Prince Henry the Navigator's country, which led early voyages down Africa's coast, was",
+                "choices": [
+                  "Portugal",
+                  "China",
+                  "Russia",
+                  "Egypt"
+                ],
+                "answer": 0,
+                "explain": "Portugal led early exploration."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An astrolabe helped sailors",
+                "choices": [
+                  "find their latitude using the stars",
+                  "cook",
+                  "fight",
+                  "swim"
+                ],
+                "answer": 0,
+                "explain": "Measuring star angles."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-16-2-voyages-that-connected-world",
+          "title": "Voyages That Connected the World",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "explorers",
+            "routes",
+            "maps"
+          ],
+          "interest_tags": [
+            "ocean",
+            "maps",
+            "adventure"
+          ],
+          "prerequisites": [
+            "humanities-16-1-why-explore"
+          ],
+          "spark": {
+            "hook": "Columbus thought he had reached Asia. He died believing it. How could someone be so wrong about where they were?",
+            "concept": "**Zheng He** of China sailed huge fleets to Africa in the early 1400s. **Vasco da Gama** reached India around Africa (1498). **Columbus** reached the Caribbean in **1492**, believing it was Asia. **Magellan's** expedition first sailed around the world (1519–1522). Each voyage changed what people knew about the world's shape and size.",
+            "narration": "Columbus thought he had reached Asia. He died believing it. How could someone be so wrong about where they were? Zheng He of China sailed huge fleets to Africa in the early 1400s. Vasco da Gama reached India around Africa (1498). Columbus reached the Caribbean in 1492, believing it was Asia. Magellan's expedition first sailed around the world (1519–1522). Each voyage changed what people knew about the world's shape and size.",
+            "parent_tip": "Zheng He's treasure ships were far larger than Columbus's. Ask why China chose to stop exploring.",
+            "cpa": {
+              "concrete": "Trace 4 routes on a world map in different colours.",
+              "pictorial": "Make a timeline of the voyages.",
+              "abstract": "Compare the size of Zheng He's ships with Columbus's."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Columbus reached the Caribbean in",
+                "choices": [
+                  "1492",
+                  "1066",
+                  "1776",
+                  "1849"
+                ],
+                "answer": 0,
+                "explain": "In fourteen hundred ninety-two."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the voyages",
+                "items": [
+                  "Zheng He sails to East Africa",
+                  "Columbus reaches the Caribbean",
+                  "Vasco da Gama reaches India",
+                  "Magellan's crew circles the globe"
+                ],
+                "explain": "1400s to 1522."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Magellan's expedition was the first to",
+                "choices": [
+                  "sail all the way around the world",
+                  "reach India",
+                  "find Australia",
+                  "land on Antarctica"
+                ],
+                "answer": 0,
+                "explain": "Circumnavigation (Magellan died on the way)."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Columbus thought he had reached",
+                "choices": [
+                  "Asia",
+                  "Africa",
+                  "Antarctica",
+                  "Europe"
+                ],
+                "answer": 0,
+                "explain": "He called the people 'Indians'."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-16-3-columbian-exchange",
+          "title": "The Columbian Exchange",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "columbian_exchange",
+            "cause_effect",
+            "perspectives"
+          ],
+          "interest_tags": [
+            "cooking",
+            "animals"
+          ],
+          "prerequisites": [
+            "humanities-16-2-voyages-that-connected-world"
+          ],
+          "spark": {
+            "hook": "Italian food without tomatoes, Irish food without potatoes, and Mexico without horses. Before 1492, all were true. Why?",
+            "concept": "The **Columbian Exchange** moved plants, animals, people and germs between the Americas and Afro-Eurasia. Americas → world: potatoes, corn, tomatoes, chocolate. World → Americas: horses, cattle, wheat, and diseases like **smallpox**, which killed most Indigenous people. Millions of Africans were enslaved and forced across the Atlantic.",
+            "narration": "Italian food without tomatoes, Irish food without potatoes, and Mexico without horses. Before 1492, all were true. Why? The Columbian Exchange moved plants, animals, people and germs between the Americas and Afro-Eurasia. Americas → world: potatoes, corn, tomatoes, chocolate. World → Americas: horses, cattle, wheat, and diseases like smallpox, which killed most Indigenous people. Millions of Africans were enslaved and forced across the Atlantic.",
+            "parent_tip": "This is heavy history. Keep it honest and age-appropriate, and focus on perspective-taking.",
+            "cpa": {
+              "concrete": "Sort food cards by where they first grew.",
+              "pictorial": "Draw a two-way arrow map across the Atlantic.",
+              "abstract": "Benefits and terrible costs."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort by origin",
+                "buckets": [
+                  {
+                    "label": "From the Americas",
+                    "items": [
+                      "potato",
+                      "tomato",
+                      "corn",
+                      "cacao"
+                    ]
+                  },
+                  {
+                    "label": "From Afro-Eurasia",
+                    "items": [
+                      "wheat",
+                      "horse",
+                      "cattle",
+                      "coffee"
+                    ]
+                  }
+                ],
+                "explain": "The exchange went both ways."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The biggest cause of Indigenous deaths after 1492 was",
+                "choices": [
+                  "diseases like smallpox",
+                  "horses",
+                  "farming",
+                  "weather"
+                ],
+                "answer": 0,
+                "explain": "They had no immunity."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how the Columbian Exchange helped some people and harmed others.",
+                "look_for": [
+                  "A benefit with an example",
+                  "A harm with an example",
+                  "Names whose perspective"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Chocolate (cacao) first came from",
+                "choices": [
+                  "the Americas",
+                  "Europe",
+                  "Africa",
+                  "Asia"
+                ],
+                "answer": 0,
+                "explain": "Mesoamerica."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-16-4-perspectives-encounter",
+          "title": "Perspectives on Encounter",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "perspectives",
+            "primary_sources",
+            "indigenous_peoples"
+          ],
+          "interest_tags": [
+            "debate",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-16-3-columbian-exchange"
+          ],
+          "spark": {
+            "hook": "The same day can be called 'discovery' by one group and 'invasion' by another. Who gets to name history?",
+            "concept": "Historians compare **multiple perspectives**. European accounts often celebrated conquest; Indigenous accounts, like Aztec writings recorded after the fall of Tenochtitlan, describe loss and resistance. Reading both gives a truer picture.",
+            "narration": "The same day can be called 'discovery' by one group and 'invasion' by another. Who gets to name history? Historians compare multiple perspectives. European accounts often celebrated conquest; Indigenous accounts, like Aztec writings recorded after the fall of Tenochtitlan, describe loss and resistance. Reading both gives a truer picture.",
+            "parent_tip": "Read a short excerpt from each side together. Ask what each author wanted readers to feel."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why read sources from more than one group?",
+                "choices": [
+                  "Each side saw events differently",
+                  "Only one is true",
+                  "It's faster",
+                  "Sources never disagree"
+                ],
+                "answer": 0,
+                "explain": "Multiple perspectives."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Calling Columbus's arrival a 'discovery' ignores that",
+                "choices": [
+                  "millions of people already lived there",
+                  "it was empty",
+                  "it was in Europe",
+                  "no one noticed"
+                ],
+                "answer": 0,
+                "explain": "The land was home to many nations."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Retell the arrival of Spanish ships from the point of view of a Taíno person.",
+                "look_for": [
+                  "First impressions",
+                  "Feelings",
+                  "What happened next"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A source written by someone who was there is a",
+                "choices": [
+                  "primary source",
+                  "secondary source",
+                  "map",
+                  "opinion poll"
+                ],
+                "answer": 0,
+                "explain": "First-hand."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-16-osce-explorers-pitch",
+          "title": "The Explorer's Pitch",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a blank world map, a list of 1490s technology, and a 'royal budget' of 100 coins.",
+          "scenario_prompt": "It is 1495 and you are pitching a voyage to a king or queen. Plan a route, choose supplies and tools from the budget, and explain your motives and risks.",
+          "materials": [
+            "Blank world map",
+            "Technology list",
+            "Budget sheet",
+            "Coloured pencils"
+          ],
+          "twist_question": "An advisor to the monarch asks what will happen to the people who already live in the land you reach. Answer honestly, using what history shows.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Plans a realistic route with tools and supplies justified within the budget."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Addresses consequences for Indigenous peoples with historical accuracy."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Persuasive pitch with motives, risks and evidence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-17-native-california",
+      "title": "Native California",
+      "summary": "California's Regions. Peoples of the Land. Trade, Baskets & Knowledge.",
+      "big_idea": "California's first peoples formed over a hundred distinct nations, speaking dozens of languages, each adapted to its region, from coast to desert to mountains. They built rich cultures through trade, skilled crafts and careful use of the land, and their communities continue today.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "4.1 Physical and human geography of California"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.2.1 Major nations of California Indians and their use of resources"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.4.3-5 Environment shapes culture"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.2.3-5 Change and continuity"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 5 Culture and diversity"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-17-1-californias-regions",
+          "title": "California's Regions",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "california_geography",
+            "regions",
+            "physical_maps"
+          ],
+          "interest_tags": [
+            "maps",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In one day in California you can surf in the ocean, drive through desert, and throw snowballs in the mountains. How does one state hold so many worlds?",
+            "concept": "California has four main regions: the **coast**, the **mountains** (Sierra Nevada, Cascades), the **Central Valley** and the **deserts** (Mojave, Colorado). Each has different **climate, landforms and resources**, which shaped how people lived there.",
+            "narration": "In one day in California you can surf in the ocean, drive through desert, and throw snowballs in the mountains. How does one state hold so many worlds? California has four main regions: the coast, the mountains (Sierra Nevada, Cascades), the Central Valley and the deserts (Mojave, Colorado). Each has different climate, landforms and resources, which shaped how people lived there.",
+            "parent_tip": "If you've visited any of these places, pull out the photos and place them on the map.",
+            "cpa": {
+              "concrete": "Make a salt-dough relief map of California.",
+              "pictorial": "Colour-code the four regions on an outline map.",
+              "abstract": "Region → climate → resources → way of life."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort features by region",
+                "buckets": [
+                  {
+                    "label": "Coast",
+                    "items": [
+                      "beaches",
+                      "redwoods"
+                    ]
+                  },
+                  {
+                    "label": "Mountains",
+                    "items": [
+                      "Sierra Nevada",
+                      "Lake Tahoe"
+                    ]
+                  },
+                  {
+                    "label": "Desert",
+                    "items": [
+                      "Mojave",
+                      "Death Valley"
+                    ]
+                  },
+                  {
+                    "label": "Central Valley",
+                    "items": [
+                      "farmland",
+                      "Sacramento River"
+                    ]
+                  }
+                ],
+                "explain": "Four regions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Most of California's fruit and vegetables are grown in the",
+                "choices": [
+                  "Central Valley",
+                  "Mojave Desert",
+                  "Sierra Nevada",
+                  "ocean"
+                ],
+                "answer": 0,
+                "explain": "Flat, fertile land with river water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Death Valley is famous for being",
+                "choices": [
+                  "extremely hot and dry",
+                  "snowy",
+                  "full of redwoods",
+                  "under the ocean"
+                ],
+                "answer": 0,
+                "explain": "Desert region."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Sierra Nevada is a",
+                "choices": [
+                  "mountain range",
+                  "desert",
+                  "valley",
+                  "river"
+                ],
+                "answer": 0,
+                "explain": "Mountains on the east side."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-17-2-peoples-land",
+          "title": "Peoples of the Land",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "california_indians",
+            "culture",
+            "adaptation"
+          ],
+          "interest_tags": [
+            "nature",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-17-1-californias-regions"
+          ],
+          "spark": {
+            "hook": "The Chumash built plank canoes for the ocean, while the Miwok gathered acorns in the foothills. How did the land decide what people built?",
+            "concept": "California's Indigenous nations include the **Chumash** (coast, plank canoes called *tomols*), **Ohlone** (Bay Area), **Miwok** and **Maidu** (foothills), **Yurok** and **Hupa** (redwood rivers, salmon), and **Mojave** (desert, Colorado River farming). **Acorns** were a key food, carefully leached to remove bitter tannins.",
+            "narration": "The Chumash built plank canoes for the ocean, while the Miwok gathered acorns in the foothills. How did the land decide what people built? California's Indigenous nations include the Chumash (coast, plank canoes called tomols), Ohlone (Bay Area), Miwok and Maidu (foothills), Yurok and Hupa (redwood rivers, salmon), and Mojave (desert, Colorado River farming). Acorns were a key food, carefully leached to remove bitter tannins.",
+            "parent_tip": "Many nations have websites or cultural centres today. Visit one or read their own descriptions of their history.",
+            "cpa": {
+              "concrete": "Look at a map of California nations; find the one where you live.",
+              "pictorial": "Make a chart: nation, region, homes, food, tools.",
+              "abstract": "Adapt to the environment."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Chumash used plank canoes because they lived",
+                "choices": [
+                  "on the coast and islands",
+                  "in the desert",
+                  "on mountains",
+                  "far from water"
+                ],
+                "answer": 0,
+                "explain": "Ocean resources."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Acorns had to be soaked or leached before eating to",
+                "choices": [
+                  "remove bitter tannins",
+                  "make them sweet like candy",
+                  "grow them",
+                  "dye them"
+                ],
+                "answer": 0,
+                "explain": "A sophisticated food technology."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose one California nation and explain how its environment shaped its way of life.",
+                "look_for": [
+                  "Names the nation and region",
+                  "Food or homes",
+                  "Cause-and-effect link"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "California Indian nations",
+                "choices": [
+                  "still exist and keep their cultures today",
+                  "all disappeared",
+                  "lived only in the desert",
+                  "spoke one language"
+                ],
+                "answer": 0,
+                "explain": "Living communities."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-17-3-trade-baskets-knowledge",
+          "title": "Trade, Baskets & Knowledge",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "trade",
+            "craft",
+            "land_management"
+          ],
+          "interest_tags": [
+            "art",
+            "nature"
+          ],
+          "prerequisites": [
+            "humanities-17-2-peoples-land"
+          ],
+          "spark": {
+            "hook": "Pomo baskets are woven so tightly they can hold water, and some are smaller than a fingernail. What does that tell you about the people who made them?",
+            "concept": "California nations **traded** shells, obsidian, salt and acorns across long distances; shell beads served as money. They made world-famous **baskets** and managed the land with **controlled burns** to clear brush and help plants grow. Today, fire agencies learn from these practices.",
+            "narration": "Pomo baskets are woven so tightly they can hold water, and some are smaller than a fingernail. What does that tell you about the people who made them? California nations traded shells, obsidian, salt and acorns across long distances; shell beads served as money. They made world-famous baskets and managed the land with controlled burns to clear brush and help plants grow. Today, fire agencies learn from these practices.",
+            "parent_tip": "Look up the connection between cultural burning and modern wildfire prevention. It's a powerful real-world link.",
+            "cpa": {
+              "concrete": "Weave a small paper or yarn basket.",
+              "pictorial": "Draw a trade-route map with goods moving between regions.",
+              "abstract": "Traditional knowledge = science from long observation."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Shell beads in Native California were often used as",
+                "choices": [
+                  "money for trade",
+                  "decorations only",
+                  "tools for fishing",
+                  "roof tiles"
+                ],
+                "answer": 0,
+                "explain": "A currency."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Controlled burns helped by",
+                "choices": [
+                  "clearing brush and encouraging new plant growth",
+                  "destroying villages",
+                  "making smoke signals",
+                  "cooling the land"
+                ],
+                "answer": 0,
+                "explain": "Careful land management."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A coastal nation might trade shells for",
+                "choices": [
+                  "obsidian from the mountains",
+                  "ocean water",
+                  "sand",
+                  "seaweed only"
+                ],
+                "answer": 0,
+                "explain": "Different regions, different resources."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Obsidian is a volcanic glass used to make",
+                "choices": [
+                  "sharp tools and arrowheads",
+                  "baskets",
+                  "food",
+                  "canoes"
+                ],
+                "answer": 0,
+                "explain": "Igneous rock again!"
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-17-osce-living-map",
+          "title": "The Living Map",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide an outline map of California, regional resource cards (acorns, salmon, shells, obsidian, tule reeds, mesquite) and a list of 6 nations.",
+          "scenario_prompt": "Place each nation and its key resources on the map, then explain how two nations from different regions might have traded and why.",
+          "materials": [
+            "Outline map of California",
+            "Resource cards",
+            "Nation list",
+            "Markers"
+          ],
+          "twist_question": "A textbook from the 1950s describes California Indians only in the past tense. What's wrong with that, and how would you rewrite it?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Places nations and resources in correct regions."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains living cultures today and the problem with past-tense-only accounts."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear trade explanation using resources and geography."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-18-gold-rush",
+      "title": "Missions, Ranchos & the Gold Rush",
+      "summary": "Missions & Their Impact. Mexican California & Ranchos. Gold!. Statehood, Railroads & Immigrants.",
+      "big_idea": "Spain built missions and presidios in California, changing Indigenous life profoundly. Mexico's rancho era followed, then the 1848 Gold Rush brought people from around the world and led quickly to statehood in 1850.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "4.2.4–4.2.8 Missions, presidios, pueblos and the Mexican rancho era"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.3 Gold Rush and statehood"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.4 Growth of California (railroad, immigration)"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.3.3-5 Significant people and events"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.3.3-5 Resources and production"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 5 Migration"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where We Are in Place and Time"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-18-1-missions-their-impact",
+          "title": "Missions & Their Impact",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "missions",
+            "colonization",
+            "perspectives"
+          ],
+          "interest_tags": [
+            "history",
+            "buildings"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Twenty-one Spanish missions stretch along El Camino Real, about a day's walk apart. What were they for, and who built them?",
+            "concept": "From **1769**, Spain founded **21 missions**, plus **presidios** (forts) and **pueblos** (towns). Missions aimed to convert Indigenous people to Christianity and make them Spanish subjects. Many Indigenous people were forced to labour and live there, and disease and harsh conditions caused enormous loss of life and culture.",
+            "narration": "Twenty-one Spanish missions stretch along El Camino Real, about a day's walk apart. What were they for, and who built them? From 1769, Spain founded 21 missions, plus presidios (forts) and pueblos (towns). Missions aimed to convert Indigenous people to Christianity and make them Spanish subjects. Many Indigenous people were forced to labour and live there, and disease and harsh conditions caused enormous loss of life and culture.",
+            "parent_tip": "The old 'build a sugar-cube mission' project skips the hard history. Focus on perspectives instead.",
+            "cpa": {
+              "concrete": "Map the 21 missions along El Camino Real.",
+              "pictorial": "Make a chart of mission goals vs. effects on Indigenous people.",
+              "abstract": "Mission, presidio, pueblo."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A presidio was a",
+                "choices": [
+                  "military fort",
+                  "church",
+                  "farm",
+                  "ship"
+                ],
+                "answer": 0,
+                "explain": "Soldiers protected Spain's claim."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Spain built missions mainly to",
+                "choices": [
+                  "spread Christianity and claim the land",
+                  "find gold",
+                  "start schools for Spaniards",
+                  "trade with China"
+                ],
+                "answer": 0,
+                "explain": "Religion and empire."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe the missions from two perspectives: a Spanish priest and an Ohlone person.",
+                "look_for": [
+                  "Priest's goals",
+                  "Ohlone experience",
+                  "Shows the difference"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "The first mission was founded in 1769. How many years before 1850 statehood?",
+                "answer": 81,
+                "unit": "years",
+                "explain": "1850 − 1769."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-18-2-mexican-california-ranchos",
+          "title": "Mexican California & Ranchos",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "mexican_california",
+            "ranchos",
+            "economy"
+          ],
+          "interest_tags": [
+            "animals",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-18-1-missions-their-impact"
+          ],
+          "spark": {
+            "hook": "In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money?",
+            "concept": "Mexico won independence from Spain in **1821**, and California became part of Mexico. The missions were closed and land was given out as huge **ranchos** for raising cattle. Hides and tallow were traded with ships. After the **Mexican-American War** (1846–1848), California became US territory.",
+            "narration": "In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money? Mexico won independence from Spain in 1821, and California became part of Mexico. The missions were closed and land was given out as huge ranchos for raising cattle. Hides and tallow were traded with ships. After the Mexican-American War (1846–1848), California became US territory.",
+            "parent_tip": "Ask which flag flew over your city in 1800, 1830 and 1860.",
+            "cpa": {
+              "concrete": "Make a flow chart of the hide-and-tallow trade.",
+              "pictorial": "Timeline: Spanish, Mexican, then American California.",
+              "abstract": "Three flags over California."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order who governed California",
+                "items": [
+                  "Indigenous nations",
+                  "Spain",
+                  "Mexico",
+                  "United States"
+                ],
+                "explain": "Change over time."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Ranchos mainly raised",
+                "choices": [
+                  "cattle for hides and tallow",
+                  "rice",
+                  "gold",
+                  "fish"
+                ],
+                "answer": 0,
+                "explain": "Cowhides were traded."
+              },
+              {
+                "kind": "choice",
+                "prompt": "California became part of the US after the",
+                "choices": [
+                  "Mexican-American War",
+                  "Civil War",
+                  "Revolutionary War",
+                  "Gold Rush"
+                ],
+                "answer": 0,
+                "explain": "Treaty of Guadalupe Hidalgo, 1848."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Mexico gained independence from Spain in",
+                "choices": [
+                  "1821",
+                  "1492",
+                  "1776",
+                  "1850"
+                ],
+                "answer": 0,
+                "explain": "Early 1800s."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-18-3-gold",
+          "title": "Gold!",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "gold_rush",
+            "migration",
+            "economics"
+          ],
+          "interest_tags": [
+            "adventure",
+            "money"
+          ],
+          "prerequisites": [
+            "humanities-18-2-mexican-california-ranchos"
+          ],
+          "spark": {
+            "hook": "In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened?",
+            "concept": "**James Marshall** found gold at **Sutter's Mill** in **1848**. By **1849**, 'forty-niners' arrived from across the US, Latin America, China and Europe. Few got rich from mining; many merchants (like **Levi Strauss**) did, by selling supplies. Prices soared, towns boomed, and Native Californians suffered violence and loss of land.",
+            "narration": "In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened? James Marshall found gold at Sutter's Mill in 1848. By 1849, 'forty-niners' arrived from across the US, Latin America, China and Europe. Few got rich from mining; many merchants (like Levi Strauss) did, by selling supplies. Prices soared, towns boomed, and Native Californians suffered violence and loss of land.",
+            "parent_tip": "Compare a miner's earnings with a shopkeeper's using simple numbers. It's a great economics lesson.",
+            "cpa": {
+              "concrete": "Pan for 'gold' (painted gravel) in a tub of sand.",
+              "pictorial": "Graph San Francisco's population, 1848–1852.",
+              "abstract": "Supply and demand: few shovels, many miners → high prices."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Forty-niners' were",
+                "choices": [
+                  "people who came to California for gold in 1849",
+                  "a football team",
+                  "49 soldiers",
+                  "farmers"
+                ],
+                "answer": 0,
+                "explain": "Named for the year."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Who was most likely to get rich in the Gold Rush?",
+                "choices": [
+                  "Merchants selling supplies to miners",
+                  "Every miner",
+                  "No one",
+                  "Only children"
+                ],
+                "answer": 0,
+                "explain": "Selling shovels and jeans."
+              },
+              {
+                "kind": "number",
+                "prompt": "A shovel cost $1 back East and $36 in a gold town. How many times more expensive was it?",
+                "answer": 36,
+                "explain": "Huge demand, little supply."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Gold was discovered at Sutter's Mill in",
+                "choices": [
+                  "1848",
+                  "1776",
+                  "1906",
+                  "1621"
+                ],
+                "answer": 0,
+                "explain": "Just before the rush."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-18-4-statehood-railroads-immigrants",
+          "title": "Statehood, Railroads & Immigrants",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "statehood",
+            "transcontinental_railroad",
+            "immigration"
+          ],
+          "interest_tags": [
+            "trains",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-18-3-gold"
+          ],
+          "spark": {
+            "hook": "In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it?",
+            "concept": "California became the **31st state** in **1850**, as a free state. The **Transcontinental Railroad** (completed 1869) was built largely by **Chinese immigrants** in the Sierra Nevada, doing the most dangerous work for less pay. Later, the **Chinese Exclusion Act** (1882) unfairly banned Chinese immigration.",
+            "narration": "In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it? California became the 31st state in 1850, as a free state. The Transcontinental Railroad (completed 1869) was built largely by Chinese immigrants in the Sierra Nevada, doing the most dangerous work for less pay. Later, the Chinese Exclusion Act (1882) unfairly banned Chinese immigration.",
+            "parent_tip": "Visit or look up the California State Railroad Museum in Sacramento. Connect it to fairness and civil rights."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "California became a state in",
+                "choices": [
+                  "1850",
+                  "1776",
+                  "1900",
+                  "1848"
+                ],
+                "answer": 0,
+                "explain": "Two years after gold was found."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Most workers who blasted the railroad through the Sierra Nevada were",
+                "choices": [
+                  "Chinese immigrants",
+                  "Spanish soldiers",
+                  "British sailors",
+                  "robots"
+                ],
+                "answer": 0,
+                "explain": "About 15,000 Chinese workers."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Was the Chinese Exclusion Act fair? Use evidence.",
+                "look_for": [
+                  "Clear position",
+                  "Railroad contribution as evidence",
+                  "Fairness reasoning"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Transcontinental Railroad was completed in",
+                "choices": [
+                  "1869",
+                  "1492",
+                  "1950",
+                  "1812"
+                ],
+                "answer": 0,
+                "explain": "The golden spike."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-18-osce-gold-rush-ledger",
+          "title": "The Gold Rush Ledger",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a price list from an 1849 gold town (eggs $1 each, shovel $36, boots $40, meal $5) and a 'miner's diary' saying he found $20 of gold a day for a week.",
+          "scenario_prompt": "You are a forty-niner. Using the ledger, figure out if you made a profit after one week of living expenses and supplies. Then compare with a store owner's week.",
+          "materials": [
+            "1849 price list",
+            "Miner's diary card",
+            "Ledger sheet",
+            "Pencil"
+          ],
+          "twist_question": "The store owner raises prices even more because miners have no choice. Is that fair? What would happen if a new store opened next door?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Calculates income, expenses and profit correctly."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains supply, demand and how competition lowers prices."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Connects to the bigger picture of who benefited and who was harmed."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-19-american-revolution",
+      "title": "Revolution & a New Nation",
+      "summary": "Thirteen Colonies. No Taxation Without Representation. The Declaration of Independence. Winning the War.",
+      "big_idea": "Thirteen British colonies protested taxation without representation, declared independence in 1776 with a statement of universal rights, and won a revolutionary war. The ideals were bold, though they did not yet apply to everyone.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "5.4 Colonial life"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "5.5 Causes of the American Revolution"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "5.6 The course and consequences of the Revolution"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.His.4.3-5 Perspectives"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.2.3-5 Origins of democratic ideals"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 6 Rights and responsibilities"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "National History Day research process"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-19-1-thirteen-colonies",
+          "title": "Thirteen Colonies",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "colonies",
+            "colonial_regions",
+            "economy"
+          ],
+          "interest_tags": [
+            "maps",
+            "history"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "The thirteen colonies were all British, but a Boston merchant, a Virginia tobacco planter and a Pennsylvania farmer lived very differently. Why?",
+            "concept": "The colonies formed three regions: **New England** (fishing, shipbuilding, town meetings), **Middle** (farming grain, diverse religions, cities like Philadelphia) and **Southern** (plantations growing tobacco and rice using **enslaved Africans**). Geography and climate shaped each economy.",
+            "narration": "The thirteen colonies were all British, but a Boston merchant, a Virginia tobacco planter and a Pennsylvania farmer lived very differently. Why? The colonies formed three regions: New England (fishing, shipbuilding, town meetings), Middle (farming grain, diverse religions, cities like Philadelphia) and Southern (plantations growing tobacco and rice using enslaved Africans). Geography and climate shaped each economy.",
+            "parent_tip": "Connect it to the regions chapter. The same geography-first thinking applies everywhere.",
+            "cpa": {
+              "concrete": "Colour the three regions on a map.",
+              "pictorial": "Chart region, climate, economy and way of life.",
+              "abstract": "Geography → economy → society."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the economies",
+                "buckets": [
+                  {
+                    "label": "New England",
+                    "items": [
+                      "fishing",
+                      "shipbuilding"
+                    ]
+                  },
+                  {
+                    "label": "Middle",
+                    "items": [
+                      "wheat farming",
+                      "trade in Philadelphia"
+                    ]
+                  },
+                  {
+                    "label": "Southern",
+                    "items": [
+                      "tobacco plantations",
+                      "rice"
+                    ]
+                  }
+                ],
+                "explain": "Three regions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Southern colonies relied heavily on",
+                "choices": [
+                  "enslaved people for plantation labour",
+                  "fishing",
+                  "factories",
+                  "gold mines"
+                ],
+                "answer": 0,
+                "explain": "A grave injustice at the heart of the economy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Middle colonies were called the 'breadbasket' because they",
+                "choices": [
+                  "grew lots of grain",
+                  "baked bread for Britain",
+                  "had bakeries",
+                  "had no farms"
+                ],
+                "answer": 0,
+                "explain": "Wheat and corn."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many original British colonies became the first US states?",
+                "answer": 13,
+                "explain": "Thirteen stripes on the flag."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-19-2-no-taxation-without-representation",
+          "title": "No Taxation Without Representation",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "causes_of_revolution",
+            "taxation",
+            "representation"
+          ],
+          "interest_tags": [
+            "debate",
+            "money"
+          ],
+          "prerequisites": [
+            "humanities-19-1-thirteen-colonies"
+          ],
+          "spark": {
+            "hook": "Colonists dumped 342 chests of tea into Boston Harbor. They weren't against tea. What were they really protesting?",
+            "concept": "Britain taxed the colonies to pay for war debts (the **Stamp Act** 1765, the **Tea Act** 1773). Colonists had **no representatives** in Parliament, so they protested: 'No taxation without representation!' Events like the **Boston Massacre** (1770) and **Boston Tea Party** (1773) pushed both sides toward war.",
+            "narration": "Colonists dumped 342 chests of tea into Boston Harbor. They weren't against tea. What were they really protesting? Britain taxed the colonies to pay for war debts (the Stamp Act 1765, the Tea Act 1773). Colonists had no representatives in Parliament, so they protested: 'No taxation without representation!' Events like the Boston Massacre (1770) and Boston Tea Party (1773) pushed both sides toward war.",
+            "parent_tip": "The snack-tax role-play makes the idea of representation click instantly.",
+            "cpa": {
+              "concrete": "Role-play: a 'parent parliament' sets a snack tax without asking him.",
+              "pictorial": "Make a cause-and-effect chain from tax to war.",
+              "abstract": "Representation = having a voice in decisions."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'No taxation without representation' meant",
+                "choices": [
+                  "colonists shouldn't be taxed by a government they couldn't vote in",
+                  "no taxes ever",
+                  "only Britain pays taxes",
+                  "taxes are illegal"
+                ],
+                "answer": 0,
+                "explain": "The key idea is voice."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the events",
+                "items": [
+                  "Stamp Act",
+                  "Boston Massacre",
+                  "Boston Tea Party",
+                  "Battles of Lexington and Concord"
+                ],
+                "explain": "1765 to 1775."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Britain taxed the colonies mainly to",
+                "choices": [
+                  "pay war debts from the French and Indian War",
+                  "punish them for no reason",
+                  "build schools",
+                  "buy tea"
+                ],
+                "answer": 0,
+                "explain": "Expensive war."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Boston Tea Party was a",
+                "choices": [
+                  "protest against a tax",
+                  "real party",
+                  "battle",
+                  "treaty"
+                ],
+                "answer": 0,
+                "explain": "Colonists destroyed taxed tea."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-19-3-declaration-independence",
+          "title": "The Declaration of Independence",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "declaration_of_independence",
+            "rights",
+            "primary_sources"
+          ],
+          "interest_tags": [
+            "debate",
+            "reading"
+          ],
+          "prerequisites": [
+            "humanities-19-2-no-taxation-without-representation"
+          ],
+          "spark": {
+            "hook": "'All men are created equal.' When Thomas Jefferson wrote those words in 1776, he enslaved more than 600 people over his lifetime. How do we make sense of that?",
+            "concept": "On **July 4, 1776**, the Continental Congress adopted the **Declaration of Independence**, written mainly by **Thomas Jefferson**. It claimed everyone has **unalienable rights** to 'life, liberty and the pursuit of happiness' and that governments get power from the **consent of the governed**. These ideals were later used by abolitionists, women's rights activists and civil rights leaders to demand they apply to all.",
+            "narration": "'All men are created equal.' When Thomas Jefferson wrote those words in 1776, he enslaved more than 600 people over his lifetime. How do we make sense of that? On July 4, 1776, the Continental Congress adopted the Declaration of Independence, written mainly by Thomas Jefferson. It claimed everyone has unalienable rights to 'life, liberty and the pursuit of happiness' and that governments get power from the consent of the governed. These ideals were later used by abolitionists, women's rights activists and civil rights leaders to demand they apply to all.",
+            "parent_tip": "Read Frederick Douglass's 'What to the Slave Is the Fourth of July?' excerpts together when he's ready.",
+            "cpa": {
+              "concrete": "Read the famous sentence aloud and rewrite it in your own words.",
+              "pictorial": "Make a T-chart: the ideal vs. the reality in 1776.",
+              "abstract": "Ideals can be a promise to keep."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Consent of the governed' means",
+                "choices": [
+                  "government power comes from the people",
+                  "kings rule by birth",
+                  "only soldiers vote",
+                  "there are no laws"
+                ],
+                "answer": 0,
+                "explain": "The people decide."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Declaration was adopted on",
+                "choices": [
+                  "July 4, 1776",
+                  "December 25, 1800",
+                  "January 1, 1700",
+                  "July 4, 1850"
+                ],
+                "answer": 0,
+                "explain": "Independence Day."
+              },
+              {
+                "kind": "voice",
+                "prompt": "How can the Declaration's ideals be true and broken at the same time?",
+                "look_for": [
+                  "The ideal stated",
+                  "Who was excluded",
+                  "How later people used it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The main author of the Declaration was",
+                "choices": [
+                  "Thomas Jefferson",
+                  "George Washington",
+                  "Benjamin Franklin",
+                  "King George III"
+                ],
+                "answer": 0,
+                "explain": "Jefferson drafted it."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-19-4-winning-war",
+          "title": "Winning the War",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "revolutionary_war",
+            "strategy",
+            "alliances"
+          ],
+          "interest_tags": [
+            "strategy",
+            "history"
+          ],
+          "prerequisites": [
+            "humanities-19-3-declaration-independence"
+          ],
+          "spark": {
+            "hook": "Britain had the world's strongest navy and army. How did a group of colonies with a brand-new army win?",
+            "concept": "**George Washington** led the Continental Army through hard winters like **Valley Forge**. The victory at **Saratoga** (1777) convinced **France** to join as an ally. The colonists knew the land and had a cause, while Britain fought far from home. The war ended after **Yorktown** (1781) with the **Treaty of Paris** (1783).",
+            "narration": "Britain had the world's strongest navy and army. How did a group of colonies with a brand-new army win? George Washington led the Continental Army through hard winters like Valley Forge. The victory at Saratoga (1777) convinced France to join as an ally. The colonists knew the land and had a cause, while Britain fought far from home. The war ended after Yorktown (1781) with the Treaty of Paris (1783).",
+            "parent_tip": "Play a simple strategy game and discuss home advantage, allies and supply lines."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Saratoga was a turning point because",
+                "choices": [
+                  "it convinced France to become an ally",
+                  "the war ended there",
+                  "Britain won",
+                  "it was in Paris"
+                ],
+                "answer": 0,
+                "explain": "Alliances matter."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the events",
+                "items": [
+                  "Declaration of Independence",
+                  "Saratoga",
+                  "Yorktown",
+                  "Treaty of Paris"
+                ],
+                "explain": "1776 to 1783."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An advantage the Patriots had was",
+                "choices": [
+                  "fighting on home ground",
+                  "a bigger navy",
+                  "more money",
+                  "more soldiers at the start"
+                ],
+                "answer": 0,
+                "explain": "Home advantage."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The army that won at Yorktown was led by",
+                "choices": [
+                  "George Washington",
+                  "Napoleon",
+                  "King George",
+                  "Jefferson"
+                ],
+                "answer": 0,
+                "explain": "With French help."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-19-osce-town-meeting-1774",
+          "title": "The Town Meeting of 1774",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide role cards (Patriot merchant, Loyalist shopkeeper, enslaved person, woman farmer, Indigenous leader) and a debate prompt card.",
+          "scenario_prompt": "Hold a town meeting debate on 'Should we break from Britain?' Argue from two different role cards, using evidence about taxes, rights and safety.",
+          "materials": [
+            "5 role cards",
+            "Debate prompt card",
+            "Timer",
+            "Notes sheet"
+          ],
+          "twist_question": "Your enslaved-person role card asks, 'Whose liberty are we fighting for?' Answer as that person, then as a Patriot leader.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Argues two roles accurately with historical evidence."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Addresses whose rights were excluded and how ideals and reality differed."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Speaks persuasively and responds to counter-arguments."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-20-constitution",
+      "title": "How the Constitution Works",
+      "summary": "Three Branches. Checks & Balances. The Bill of Rights. Federalism & Your Government.",
+      "big_idea": "The Constitution created a government that gets its power from the people and splits that power into three branches that check each other. The Bill of Rights protects individual freedoms, and amendments let the system change.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "5.7 The US Constitution and Bill of Rights"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.3.3-5 Purposes of rules and laws"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.4.3-5 How groups make decisions"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Civ.5.3-5 Origins, functions and structure of government"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 6 Governance"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Model UN and mock trial skills"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-20-1-three-branches",
+          "title": "Three Branches",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "three_branches",
+            "government_structure"
+          ],
+          "interest_tags": [
+            "debate",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "If one person could make laws, enforce them and judge them, what could go wrong?",
+            "concept": "The **Constitution** (1787) set up three **branches**. The **legislative** branch (Congress: Senate and House) **makes** laws. The **executive** branch (the President) **carries out** laws. The **judicial** branch (the Supreme Court) **interprets** laws. Splitting power is called **separation of powers**.",
+            "narration": "If one person could make laws, enforce them and judge them, what could go wrong? The Constitution (1787) set up three branches. The legislative branch (Congress: Senate and House) makes laws. The executive branch (the President) carries out laws. The judicial branch (the Supreme Court) interprets laws. Splitting power is called separation of powers.",
+            "parent_tip": "A song or mnemonic helps: 'Congress Creates, President Performs, Court Checks.'",
+            "cpa": {
+              "concrete": "Make a family 'government' with three jobs for a bedtime rule.",
+              "pictorial": "Draw a three-pillar diagram labelled make, carry out, interpret.",
+              "abstract": "Legislative, executive, judicial."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort by branch",
+                "buckets": [
+                  {
+                    "label": "Legislative",
+                    "items": [
+                      "Senate",
+                      "House of Representatives"
+                    ]
+                  },
+                  {
+                    "label": "Executive",
+                    "items": [
+                      "President",
+                      "Vice President"
+                    ]
+                  },
+                  {
+                    "label": "Judicial",
+                    "items": [
+                      "Supreme Court"
+                    ]
+                  }
+                ],
+                "explain": "Three branches."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The branch that makes laws is the",
+                "choices": [
+                  "legislative",
+                  "executive",
+                  "judicial",
+                  "military"
+                ],
+                "answer": 0,
+                "explain": "Congress."
+              },
+              {
+                "kind": "number",
+                "prompt": "The House has 435 members and the Senate has 100. How many members of Congress in total?",
+                "answer": 535,
+                "explain": "435 + 100."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Supreme Court belongs to the",
+                "choices": [
+                  "judicial branch",
+                  "executive branch",
+                  "legislative branch",
+                  "states only"
+                ],
+                "answer": 0,
+                "explain": "Interprets laws."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-20-2-checks-balances",
+          "title": "Checks & Balances",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "checks_and_balances",
+            "veto",
+            "systems_thinking"
+          ],
+          "interest_tags": [
+            "games",
+            "strategy"
+          ],
+          "prerequisites": [
+            "humanities-20-1-three-branches"
+          ],
+          "spark": {
+            "hook": "The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself?",
+            "concept": "**Checks and balances** let each branch limit the others. The President can **veto** a bill; Congress can **override** with a two-thirds vote. The Senate confirms judges; courts can strike down unconstitutional laws. The goal is that no branch becomes too powerful.",
+            "narration": "The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself? Checks and balances let each branch limit the others. The President can veto a bill; Congress can override with a two-thirds vote. The Senate confirms judges; courts can strike down unconstitutional laws. The goal is that no branch becomes too powerful.",
+            "parent_tip": "Make a 'how a bill becomes a law' board game with chance cards for veto and override.",
+            "cpa": {
+              "concrete": "Play rock-paper-scissors and discuss how each beats one and loses to another.",
+              "pictorial": "Draw arrows between the three branches labelled with each check.",
+              "abstract": "Every branch can be checked."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A veto is when",
+                "choices": [
+                  "the President rejects a bill",
+                  "Congress writes a law",
+                  "a judge retires",
+                  "citizens vote"
+                ],
+                "answer": 0,
+                "explain": "The executive check."
+              },
+              {
+                "kind": "number",
+                "prompt": "Congress overrides a veto with two-thirds of 100 senators. At least how many senators must agree (round up)?",
+                "answer": 67,
+                "explain": "Two-thirds of 100 is 66.67."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why checks and balances protect people's freedom.",
+                "look_for": [
+                  "No branch has all power",
+                  "An example of a check",
+                  "Connects to the Revolution"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A court declaring a law unconstitutional is a check on",
+                "choices": [
+                  "Congress",
+                  "the moon",
+                  "the Supreme Court itself",
+                  "citizens"
+                ],
+                "answer": 0,
+                "explain": "Judicial review."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-20-3-bill-rights",
+          "title": "The Bill of Rights",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "bill_of_rights",
+            "amendments",
+            "civil_rights"
+          ],
+          "interest_tags": [
+            "debate",
+            "reading"
+          ],
+          "prerequisites": [
+            "humanities-20-2-checks-balances"
+          ],
+          "spark": {
+            "hook": "Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down?",
+            "concept": "The first **10 amendments** are the **Bill of Rights** (1791). The **First Amendment** protects freedom of **speech, religion, press, assembly** and **petition**. Others protect fair trials and against unreasonable searches. Later amendments ended slavery (13th) and expanded voting (15th, 19th, 26th).",
+            "narration": "Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down? The first 10 amendments are the Bill of Rights (1791). The First Amendment protects freedom of speech, religion, press, assembly and petition. Others protect fair trials and against unreasonable searches. Later amendments ended slavery (13th) and expanded voting (15th, 19th, 26th).",
+            "parent_tip": "Discuss a real case kids care about, like Tinker v. Des Moines (students' armbands protest).",
+            "cpa": {
+              "concrete": "Sort rights cards into 'First Amendment' or 'other'.",
+              "pictorial": "Write a 'class bill of rights' for your homeschool.",
+              "abstract": "Rights protect people from government overreach."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The First Amendment protects",
+                "choices": [
+                  "freedom of speech, religion and press",
+                  "the right to drive",
+                  "free candy",
+                  "the President's power"
+                ],
+                "answer": 0,
+                "explain": "Five freedoms."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many amendments are in the Bill of Rights?",
+                "answer": 10,
+                "explain": "The first ten."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The 19th Amendment (1920) gave",
+                "choices": [
+                  "women the right to vote",
+                  "18-year-olds the vote",
+                  "freedom of religion",
+                  "free speech"
+                ],
+                "answer": 0,
+                "explain": "Women's suffrage."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An amendment is",
+                "choices": [
+                  "a change or addition to the Constitution",
+                  "a law about food",
+                  "a court",
+                  "a president"
+                ],
+                "answer": 0,
+                "explain": "Amend = change."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-20-4-federalism-your-government",
+          "title": "Federalism & Your Government",
+          "difficulty": 3,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "federalism",
+            "local_government",
+            "civic_participation"
+          ],
+          "interest_tags": [
+            "community",
+            "debate"
+          ],
+          "prerequisites": [
+            "humanities-20-3-bill-rights"
+          ],
+          "spark": {
+            "hook": "Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs?",
+            "concept": "**Federalism** shares power between the **national**, **state** and **local** governments. California has its own constitution, governor and legislature in **Sacramento**. Citizens participate by voting, contacting representatives, serving on juries and speaking at meetings.",
+            "narration": "Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs? Federalism shares power between the national, state and local governments. California has its own constitution, governor and legislature in Sacramento. Citizens participate by voting, contacting representatives, serving on juries and speaking at meetings.",
+            "parent_tip": "Look up your actual representatives together and write one a polite letter on an issue he cares about."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort by level",
+                "buckets": [
+                  {
+                    "label": "National",
+                    "items": [
+                      "printing money",
+                      "passports"
+                    ]
+                  },
+                  {
+                    "label": "State",
+                    "items": [
+                      "driver's licences",
+                      "state parks"
+                    ]
+                  },
+                  {
+                    "label": "Local",
+                    "items": [
+                      "stop signs",
+                      "libraries"
+                    ]
+                  }
+                ],
+                "explain": "Three levels."
+              },
+              {
+                "kind": "choice",
+                "prompt": "California's capital city is",
+                "choices": [
+                  "Sacramento",
+                  "Los Angeles",
+                  "San Francisco",
+                  "San Diego"
+                ],
+                "answer": 0,
+                "explain": "The state government meets there."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name an issue in your community and the level of government that should handle it.",
+                "look_for": [
+                  "A real issue",
+                  "Correct level",
+                  "Why that level"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Sharing power between national and state governments is called",
+                "choices": [
+                  "federalism",
+                  "monarchy",
+                  "tax",
+                  "veto"
+                ],
+                "answer": 0,
+                "explain": "Shared levels."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-20-osce-constitution-convention",
+          "title": "The Constitution Convention",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a scenario card describing a fictional island nation with three towns of very different sizes, plus blank 'constitution' paper.",
+          "scenario_prompt": "Write a short constitution for the island. Include branches of government, one check and balance, and three rights. Explain how you balanced the big town against the small ones.",
+          "materials": [
+            "Scenario card",
+            "Constitution template",
+            "Pencil",
+            "US Constitution summary card"
+          ],
+          "twist_question": "The biggest town wants votes by population; the smallest towns want equal votes. Find a compromise like the 1787 Great Compromise.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Constitution has branches, a working check and three relevant rights."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Proposes a two-house compromise and explains why both sides accept it."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains choices clearly using separation of powers and rights vocabulary."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-21-markets-money",
+      "title": "Markets, Money & Entrepreneurs",
+      "summary": "Supply & Demand. Banks, Saving & Interest. Entrepreneurs & Business Plans. Trade & the Global Economy.",
+      "big_idea": "Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.1.3-5 Choices and opportunity costs"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.4.3-5 Markets and prices"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.5.3-5 Role of banks"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.7.3-5 Entrepreneurs and innovation"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.4.6 (enriched) California's economy"
+        },
+        {
+          "framework": "Jump$tart National Standards",
+          "ref": "Grade 4 spending, saving and credit"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 6 Trade and economics"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-21-1-supply-demand",
+          "title": "Supply & Demand",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "supply_demand",
+            "prices",
+            "markets"
+          ],
+          "interest_tags": [
+            "money",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices?",
+            "concept": "**Demand** is how much people want something; **supply** is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A **market** is anywhere buyers and sellers meet.",
+            "narration": "Umbrellas cost more on a rainy day at a theme park, and pumpkins are cheap the day after Halloween. Who decides prices? Demand is how much people want something; supply is how much is available. When demand goes up or supply goes down, prices rise. When supply goes up or demand drops, prices fall. A market is anywhere buyers and sellers meet.",
+            "parent_tip": "Connect it back to the Gold Rush shovel price. Same idea!",
+            "cpa": {
+              "concrete": "Run a family auction for 3 cookies with 5 bidders, then with 10 cookies.",
+              "pictorial": "Draw arrows: demand up → price up; supply up → price down.",
+              "abstract": "Price depends on supply and demand."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A hot new toy sells out everywhere. Its price will probably",
+                "choices": [
+                  "go up",
+                  "go down",
+                  "stay the same",
+                  "become free"
+                ],
+                "answer": 0,
+                "explain": "High demand, low supply."
+              },
+              {
+                "kind": "choice",
+                "prompt": "After Halloween, pumpkin prices drop because",
+                "choices": [
+                  "demand falls",
+                  "supply runs out",
+                  "pumpkins get bigger",
+                  "people want more"
+                ],
+                "answer": 0,
+                "explain": "Fewer buyers."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why concert tickets for a famous band cost so much.",
+                "look_for": [
+                  "High demand",
+                  "Limited seats",
+                  "Uses 'supply' and 'demand'"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "If many farmers grow extra strawberries, the price will likely",
+                "choices": [
+                  "fall",
+                  "rise",
+                  "double",
+                  "stay fixed"
+                ],
+                "answer": 0,
+                "explain": "More supply."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-21-2-banks-saving-interest",
+          "title": "Banks, Saving & Interest",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "banks",
+            "interest",
+            "saving",
+            "compound_interest"
+          ],
+          "interest_tags": [
+            "money",
+            "math"
+          ],
+          "prerequisites": [
+            "humanities-21-1-supply-demand"
+          ],
+          "spark": {
+            "hook": "A bank will pay you to keep your money there. Why would a bank give you free money?",
+            "concept": "Banks keep savings safe and **lend** money to others. Borrowers pay **interest** (a fee for borrowing); the bank shares some with savers. **Compound interest** means you earn interest on your interest, so money grows faster over time. Borrowing on a credit card works the same way, but against you.",
+            "narration": "A bank will pay you to keep your money there. Why would a bank give you free money? Banks keep savings safe and lend money to others. Borrowers pay interest (a fee for borrowing); the bank shares some with savers. Compound interest means you earn interest on your interest, so money grows faster over time. Borrowing on a credit card works the same way, but against you.",
+            "parent_tip": "A real family bank with generous interest is one of the best financial lessons a child can get.",
+            "cpa": {
+              "concrete": "Keep a 'family bank' ledger for his savings with 10% monthly interest for 3 months.",
+              "pictorial": "Make a table showing $100 growing at 10% a year for 5 years.",
+              "abstract": "Interest on interest = compounding."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "You save $100 at 10% interest per year. How much interest do you earn in the first year?",
+                "answer": 10,
+                "explain": "10% of 100."
+              },
+              {
+                "kind": "number",
+                "prompt": "With compound interest, $100 becomes $110 after year one. What do you have after year two at 10%?",
+                "answer": 121,
+                "explain": "110 + 11."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Banks can pay savers interest because they",
+                "choices": [
+                  "lend money to borrowers who pay more interest",
+                  "print money",
+                  "keep it in a vault",
+                  "get gifts"
+                ],
+                "answer": 0,
+                "explain": "The interest gap."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Interest you pay when you borrow is",
+                "choices": [
+                  "a cost of borrowing",
+                  "free money",
+                  "a type of tax",
+                  "a refund"
+                ],
+                "answer": 0,
+                "explain": "Borrowing costs money."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-21-3-entrepreneurs-business-plans",
+          "title": "Entrepreneurs & Business Plans",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "entrepreneurship",
+            "profit",
+            "business_plan"
+          ],
+          "interest_tags": [
+            "money",
+            "inventing"
+          ],
+          "prerequisites": [
+            "humanities-21-2-banks-saving-interest"
+          ],
+          "spark": {
+            "hook": "Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?",
+            "concept": "An **entrepreneur** spots a need and takes a **risk** to meet it. **Revenue** is money coming in; **costs** are money going out; **profit** = revenue − costs. A simple business plan answers: Who is the customer? What's the problem? What will it cost? What's the price?",
+            "narration": "Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work? An entrepreneur spots a need and takes a risk to meet it. Revenue is money coming in; costs are money going out; profit = revenue − costs. A simple business plan answers: Who is the customer? What's the problem? What will it cost? What's the price?",
+            "parent_tip": "Actually run the stand or bake sale. Real money teaches profit faster than any worksheet.",
+            "cpa": {
+              "concrete": "Plan a lemonade stand: list every cost.",
+              "pictorial": "Make a profit table for selling 10, 20 and 30 cups.",
+              "abstract": "Profit = revenue − costs."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Lemonade costs $6 to make 20 cups. Each cup sells for $1. What is the profit if all sell?",
+                "answer": 14,
+                "explain": "20 − 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An entrepreneur is someone who",
+                "choices": [
+                  "starts a business and takes a risk",
+                  "works for the government",
+                  "only saves money",
+                  "never fails"
+                ],
+                "answer": 0,
+                "explain": "Risk and innovation."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pitch a business idea for kids in your neighbourhood.",
+                "look_for": [
+                  "A clear customer and need",
+                  "Costs and price",
+                  "How you'd make a profit"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Profit is",
+                "choices": [
+                  "revenue minus costs",
+                  "costs plus revenue",
+                  "price only",
+                  "money borrowed"
+                ],
+                "answer": 0,
+                "explain": "What's left over."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-21-4-trade-global-economy",
+          "title": "Trade & the Global Economy",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "global_trade",
+            "specialization",
+            "interdependence"
+          ],
+          "interest_tags": [
+            "maps",
+            "money"
+          ],
+          "prerequisites": [
+            "humanities-21-3-entrepreneurs-business-plans"
+          ],
+          "spark": {
+            "hook": "Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?",
+            "concept": "Countries **specialise** in what they produce best, then **trade**. This makes goods cheaper and creates **interdependence**: a problem in one country (a storm, a blocked canal) can cause shortages everywhere. **Exports** leave a country; **imports** come in.",
+            "narration": "Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place? Countries specialise in what they produce best, then trade. This makes goods cheaper and creates interdependence: a problem in one country (a storm, a blocked canal) can cause shortages everywhere. Exports leave a country; imports come in.",
+            "parent_tip": "Check labels on 10 household items and plot where they were made on a world map."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Specialisation means a country",
+                "choices": [
+                  "focuses on producing what it does best",
+                  "makes everything itself",
+                  "stops trading",
+                  "only imports"
+                ],
+                "answer": 0,
+                "explain": "Focus, then trade."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Goods sold to another country are",
+                "choices": [
+                  "exports",
+                  "imports",
+                  "taxes",
+                  "loans"
+                ],
+                "answer": 0,
+                "explain": "Exit = export."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What happened when the Suez Canal was blocked in 2021, and what does it show about trade?",
+                "look_for": [
+                  "A delay in shipping",
+                  "Shortages elsewhere",
+                  "Interdependence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "California exports a lot of",
+                "choices": [
+                  "almonds and technology",
+                  "penguins",
+                  "glaciers",
+                  "ice"
+                ],
+                "answer": 0,
+                "explain": "Agriculture and tech."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-21-osce-market-day-simulation",
+          "title": "The Market Day Simulation",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Give the student $20 play money, a list of 3 product ideas, supply costs, and a 'customer survey' showing demand at different prices.",
+          "scenario_prompt": "Choose a product, set a price using the survey, calculate your expected profit, and present a one-minute pitch to an 'investor' (parent).",
+          "materials": [
+            "Play money",
+            "Product idea cards",
+            "Cost sheet",
+            "Customer demand survey",
+            "Calculator"
+          ],
+          "twist_question": "A competitor opens next to you and sells the same product for $1 less. What three options do you have, and which would you choose?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Calculates costs, revenue and profit correctly at a chosen price."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Reasons about competition: lower price, differentiate, or improve quality."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Clear, persuasive pitch using supply, demand and profit vocabulary."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-22-human-environment",
+      "title": "People, Places & the Environment",
+      "summary": "Latitude, Longitude & Map Projections. California's Water Story. Changing the Land. Global Goals Project.",
+      "big_idea": "Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.2.3-5 Maps and spatial patterns"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.5.3-5 Human-environment interaction"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.10.3-5 Regional and global connections"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "4.1.5 Human and physical geography of California (water)"
+        },
+        {
+          "framework": "Cambridge Primary Global Perspectives",
+          "ref": "Stage 6 Sustainability"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "National Geographic GeoBee skills"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-22-1-latitude-longitude-map-projections",
+          "title": "Latitude, Longitude & Map Projections",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "latitude_longitude",
+            "projections",
+            "map_skills"
+          ],
+          "interest_tags": [
+            "maps",
+            "space"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying?",
+            "concept": "**Latitude** lines run east-west and measure north or south of the **Equator** (0° to 90°). **Longitude** lines run north-south and measure east or west of the **Prime Meridian**. Together they give an exact address on Earth. Flattening a globe always **distorts** something; the Mercator map stretches lands near the poles.",
+            "narration": "On most maps Greenland looks as big as Africa, but Africa is about 14 times larger. Is the map lying? Latitude lines run east-west and measure north or south of the Equator (0° to 90°). Longitude lines run north-south and measure east or west of the Prime Meridian. Together they give an exact address on Earth. Flattening a globe always distorts something; the Mercator map stretches lands near the poles.",
+            "parent_tip": "Play 'coordinates treasure hunt': give him coordinates, and he finds the place on a globe.",
+            "cpa": {
+              "concrete": "Peel an orange and try to flatten the skin.",
+              "pictorial": "Find your home's latitude and longitude on a map app.",
+              "abstract": "Lat = flat (east-west lines); long = long (pole to pole)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Lines of latitude measure distance",
+                "choices": [
+                  "north or south of the Equator",
+                  "east or west of London",
+                  "above sea level",
+                  "in kilometres"
+                ],
+                "answer": 0,
+                "explain": "The Equator is 0°."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Greenland looks huge on a Mercator map because",
+                "choices": [
+                  "the map stretches areas near the poles",
+                  "Greenland is huge",
+                  "it's closer",
+                  "ice is big"
+                ],
+                "answer": 0,
+                "explain": "Distortion."
+              },
+              {
+                "kind": "number",
+                "prompt": "The Equator is 0° and the North Pole is 90° N. About halfway, in degrees?",
+                "answer": 45,
+                "explain": "Midway."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Prime Meridian is at",
+                "choices": [
+                  "0° longitude",
+                  "0° latitude",
+                  "90° N",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "Passes through Greenwich."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-22-2-californias-water-story",
+          "title": "California's Water Story",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "water_resources",
+            "human_environment",
+            "systems"
+          ],
+          "interest_tags": [
+            "nature",
+            "engineering"
+          ],
+          "prerequisites": [
+            "humanities-22-1-latitude-longitude-map-projections"
+          ],
+          "spark": {
+            "hook": "Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?",
+            "concept": "California moves water huge distances through **aqueducts**, dams and canals (the State Water Project, the Los Angeles Aqueduct). The **Sierra snowpack** acts like a frozen reservoir. Droughts, farming needs and growing cities create hard **trade-offs**, and diverting water has damaged places like Owens Lake.",
+            "narration": "Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles? California moves water huge distances through aqueducts, dams and canals (the State Water Project, the Los Angeles Aqueduct). The Sierra snowpack acts like a frozen reservoir. Droughts, farming needs and growing cities create hard trade-offs, and diverting water has damaged places like Owens Lake.",
+            "parent_tip": "Look up your local water district's 'where your water comes from' page together.",
+            "cpa": {
+              "concrete": "Trace water from the Sierra to your tap on a map.",
+              "pictorial": "Make a pie chart of California water use (environment, farms, cities).",
+              "abstract": "Snowpack → rivers → aqueducts → cities and farms."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An aqueduct is",
+                "choices": [
+                  "a channel or pipe that carries water long distances",
+                  "a type of fish",
+                  "a dam for electricity",
+                  "a water slide"
+                ],
+                "answer": 0,
+                "explain": "Roman invention, California scale."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Sierra Nevada snowpack is important because",
+                "choices": [
+                  "it melts and fills rivers in spring and summer",
+                  "it's pretty",
+                  "skiers need it only",
+                  "it stops earthquakes"
+                ],
+                "answer": 0,
+                "explain": "A natural reservoir."
+              },
+              {
+                "kind": "voice",
+                "prompt": "A drought hits. Should farms or cities get water first? Argue with evidence.",
+                "look_for": [
+                  "Takes a position",
+                  "Considers food and people",
+                  "Suggests a compromise"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most of California's precipitation falls in the",
+                "choices": [
+                  "north",
+                  "south",
+                  "desert",
+                  "ocean"
+                ],
+                "answer": 0,
+                "explain": "Northern mountains get the most."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-22-3-changing-land",
+          "title": "Changing the Land",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "human_impact",
+            "urbanization",
+            "sustainability"
+          ],
+          "interest_tags": [
+            "nature",
+            "cities"
+          ],
+          "prerequisites": [
+            "humanities-22-2-californias-water-story"
+          ],
+          "spark": {
+            "hook": "Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?",
+            "concept": "People **modify** environments: farming, cities, roads, dams. This helps people but can cause habitat loss, pollution and **urban heat islands**. People also **adapt** (terraced farms, levees) and **restore** (wetlands, wildlife corridors). Geographers use maps and data to plan better.",
+            "narration": "Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows? People modify environments: farming, cities, roads, dams. This helps people but can cause habitat loss, pollution and urban heat islands. People also adapt (terraced farms, levees) and restore (wetlands, wildlife corridors). Geographers use maps and data to plan better.",
+            "parent_tip": "Google Earth timelapse is free and mesmerising. Pick a fast-growing city like Las Vegas.",
+            "cpa": {
+              "concrete": "Compare old and new satellite images of your town (Google Earth timelapse).",
+              "pictorial": "Make a T-chart: modifications and their effects.",
+              "abstract": "Modify, adapt, restore."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort by type",
+                "buckets": [
+                  {
+                    "label": "Modify",
+                    "items": [
+                      "building a dam",
+                      "paving roads"
+                    ]
+                  },
+                  {
+                    "label": "Adapt",
+                    "items": [
+                      "wearing warm clothes",
+                      "building on stilts"
+                    ]
+                  },
+                  {
+                    "label": "Restore",
+                    "items": [
+                      "replanting wetlands",
+                      "wildlife bridges"
+                    ]
+                  }
+                ],
+                "explain": "Three relationships."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Cities are often hotter than nearby countryside because",
+                "choices": [
+                  "pavement and buildings absorb heat",
+                  "they're closer to the Sun",
+                  "people breathe",
+                  "there are clouds"
+                ],
+                "answer": 0,
+                "explain": "Urban heat island."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A wildlife bridge over a highway helps",
+                "choices": [
+                  "animals cross safely between habitats",
+                  "cars go faster",
+                  "build houses",
+                  "grow crops"
+                ],
+                "answer": 0,
+                "explain": "Reconnecting habitats."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Replanting a wetland is an example of",
+                "choices": [
+                  "restoring the environment",
+                  "modifying",
+                  "adapting",
+                  "polluting"
+                ],
+                "answer": 0,
+                "explain": "Restoration."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "humanities-22-4-global-goals-project",
+          "title": "Global Goals Project",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "sustainability",
+            "global_citizenship",
+            "research"
+          ],
+          "interest_tags": [
+            "nature",
+            "debate",
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-22-3-changing-land"
+          ],
+          "spark": {
+            "hook": "World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?",
+            "concept": "The **UN Sustainable Development Goals** set targets for 2030. **Global citizens** research a problem, find reliable data, and take local action. Good projects are specific, measurable and share results.",
+            "narration": "World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one? The UN Sustainable Development Goals set targets for 2030. Global citizens research a problem, find reliable data, and take local action. Good projects are specific, measurable and share results.",
+            "parent_tip": "Pick a goal he cares about and do a small, real project. Present it to family like a Model UN delegate."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The UN Sustainable Development Goals number",
+                "choices": [
+                  "17",
+                  "5",
+                  "50",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "Seventeen goals for 2030."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A good action plan is",
+                "choices": [
+                  "specific and measurable",
+                  "vague",
+                  "secret",
+                  "impossible"
+                ],
+                "answer": 0,
+                "explain": "You can track it."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose one Global Goal and propose a local action.",
+                "look_for": [
+                  "Names the goal",
+                  "A specific action",
+                  "How you'd measure success"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A global citizen",
+                "choices": [
+                  "thinks about how actions affect people worldwide",
+                  "never travels",
+                  "only votes",
+                  "ignores news"
+                ],
+                "answer": 0,
+                "explain": "Thinking beyond borders."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-22-osce-town-planners-map",
+          "title": "The Town Planner's Map",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a large blank map of a fictional valley with a river, hills, forest and coastline, plus cut-out pieces for houses, farms, a factory, a park, a dam and a road.",
+          "scenario_prompt": "Plan where to build a new town of 5,000 people. Place each piece, and explain how your plan uses the land well and protects the environment.",
+          "materials": [
+            "Fictional valley map",
+            "Cut-out land-use pieces",
+            "Glue or tape",
+            "Coloured pencils",
+            "Grid coordinates"
+          ],
+          "twist_question": "A flood hits the river once every 20 years. Which pieces would you move, and why?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Places land uses logically with reasons tied to geography."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Moves homes from the floodplain and adds adaptation such as levees or parks."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains with modify, adapt, restore and map vocabulary."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

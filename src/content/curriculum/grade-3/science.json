@@ -26,6 +26,18 @@
         {
           "framework": "NGSS",
           "ref": "3-PS2-4 Design with magnets"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 3–4 Physics — forces and magnets"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions — magnets"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the World Works"
         }
       ],
       "pearls": [
@@ -453,6 +465,18 @@
         {
           "framework": "NGSS",
           "ref": "3-LS3-2 Environment affects traits"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Biology — life cycles"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Cycles — life cycles of plants and animals"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who We Are"
         }
       ],
       "pearls": [
@@ -799,6 +823,18 @@
         {
           "framework": "NGSS",
           "ref": "3-LS2-1 Animals in groups"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Biology — habitats and adaptations"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Diversity and Interactions"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
         }
       ],
       "pearls": [
@@ -1208,6 +1244,18 @@
         {
           "framework": "NGSS",
           "ref": "3-ESS3-1 Reduce weather hazards"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Earth and Space — weather and climate"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Cycles — water cycle"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the Planet"
         }
       ],
       "pearls": [
@@ -1532,6 +1580,14 @@
         {
           "framework": "Cambridge Primary",
           "ref": "Stage 4 Light and Sound"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Energy — light"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Express Ourselves"
         }
       ],
       "pearls": [
@@ -1881,6 +1937,22 @@
         {
           "framework": "NGSS",
           "ref": "3-5-ETS1-3 Fair tests and failure points"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Thinking and Working Scientifically"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "4 Innovative Designer"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Future Problem Solving Program"
         }
       ],
       "pearls": [

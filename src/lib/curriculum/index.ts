@@ -14,8 +14,8 @@ import g4ela from "@/content/curriculum/grade-4/ela.json";
 import g4humanities from "@/content/curriculum/grade-4/humanities.json";
 import g4math from "@/content/curriculum/grade-4/math.json";
 import g4science from "@/content/curriculum/grade-4/science.json";
+import { buildContinuum, GRADE_ORDER } from "./continuum.ts";
 import type { Chapter, Diagnostic, OsceStation, Pearl, SubjectCurriculum, SubjectSlug } from "./types";
-import { SUBJECT_SLUGS } from "./types";
 
 export * from "./types";
 
@@ -31,25 +31,9 @@ export const DIAGNOSTIC = diagnosticJson as Diagnostic;
 /** Grades that have content, in order. */
 export const CONTENT_GRADES = Object.keys(BY_GRADE);
 
-const ORDER = ["pre_k", "k", "1", "2", "3", "4", "5", "6", "7", "8"];
+const ORDER = GRADE_ORDER;
 
-/**
- * One continuous path per subject: Grade 2's chapters, then Grade 3's, then Grade 4's.
- * The child's grade only decides where they enter (see engine `gradeEntrySlug`);
- * after that they keep going, across grade lines, at their own pace.
- */
-const CONTINUUM: SubjectCurriculum[] = SUBJECT_SLUGS.map((slug) => {
-  const parts = [...CONTENT_GRADES]
-    .sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b))
-    .map((g) => ({ g, s: BY_GRADE[g].find((x) => x.subject === slug)! }))
-    .filter((x) => x.s);
-  const first = parts[0].s;
-  return {
-    ...first,
-    grade_level: parts.map((p) => p.g).join("–"),
-    chapters: parts.flatMap(({ g, s }) => s.chapters.map((c) => ({ ...c, grade: g }) as Chapter)),
-  };
-});
+const CONTINUUM: SubjectCurriculum[] = buildContinuum(Object.values(BY_GRADE).flat());
 
 export function contentGradeFor(grade: string): string {
   if (BY_GRADE[grade]) return grade;

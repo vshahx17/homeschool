@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-One-off import: rebuild src/content/curriculum/grade-2/*.json around Varun's full
+One-off import (already run; do not re-run, it would drop later edits such as the
+standards mapping): rebuild src/content/curriculum/grade-2/*.json around Varun's full
 Q1–Q4 curriculum file, keeping the richer hand-written Pearls where topics match.
 
   python3 -I scripts/import/build_full.py <full_curriculum_seeder.json>

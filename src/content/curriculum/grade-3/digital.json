@@ -1376,6 +1376,14 @@
         {
           "framework": "NGSS",
           "ref": "3-5-ETS1-3 Fair tests and failure points"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Design and iteration"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
         }
       ],
       "pearls": [
@@ -1704,6 +1712,14 @@
         {
           "framework": "AI4K12",
           "ref": "Big Idea 3 Learning"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 4 Connected world"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who We Are"
         }
       ],
       "pearls": [

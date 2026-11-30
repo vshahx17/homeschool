@@ -29,6 +29,11 @@ export function validateCurriculum(subjects: SubjectCurriculum[], diagnostic?: D
       if (!ch.pearls.length) errors.push(`${at}: no pearls`);
       if (!ch.pearls.some((p) => p.is_core)) errors.push(`${at}: needs at least one core pearl`);
       if (!ch.osce_stations?.length) errors.push(`${at}: needs at least one OSCE station`);
+      const families = new Set((ch.standards ?? []).map((st) => frameworkFamily(st.framework)));
+      if ((ch.standards ?? []).length < 4 || families.size < 3)
+        errors.push(`${at}: map at least 4 standards from 3 framework families (has ${(ch.standards ?? []).length} from ${families.size})`);
+      if (![...families].some((f) => INTERNATIONAL.includes(f)))
+        errors.push(`${at}: map at least one international framework (Cambridge, Singapore or IB)`);
       for (const p of ch.pearls) {
         const pat = `${p.slug}`;
         claim(p.slug, pat);
@@ -84,6 +89,16 @@ export function validateCurriculum(subjects: SubjectCurriculum[], diagnostic?: D
     if (diagnostic.placement.tracks.length !== 3) errors.push("diagnostic: needs three placement tracks");
   }
   return errors;
+}
+
+/** "Cambridge Primary Science" and "Cambridge" count as one family; an "(approach)" note is grouped on its own. */
+const INTERNATIONAL = ["cambridge", "singapore", "ib"];
+
+export function frameworkFamily(framework: string) {
+  const f = framework.trim();
+  if (/\(approach\)$/.test(f)) return "approach";
+  if (/^cross-curricular$/i.test(f)) return "cross";
+  return f.split(/[\s:]/)[0].toLowerCase();
 }
 
 function pearlSlugsOf(s: SubjectCurriculum) {

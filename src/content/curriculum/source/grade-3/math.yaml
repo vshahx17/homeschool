@@ -10,7 +10,7 @@ chapters:
     id: multiplication-structure
     qtr: 1
     idea: Multiplication counts equal groups. Arrays show why the order doesn't matter and why big facts break into easy ones.
-    std: ["CCSS: 3.OA.A.1 Interpret products as equal groups", "CCSS: 3.OA.B.5 Properties of operations", "Singapore-style: Multiplication with arrays and bar models", "Beast Academy-style: Skip-counting puzzles and array dissection"]
+    std: ["CCSS: 3.OA.A.1 Interpret products as equal groups", "CCSS: 3.OA.B.5 Properties of operations", "Singapore Dimensions (approach): Multiplication with arrays and bar models", "Beast Academy (approach): Skip-counting puzzles and array dissection", "Singapore Dimensions: 3A Multiplication and division", "Cambridge Primary Mathematics: Stage 3–4 Number — multiplication", "CCSS: 3.OA.C.7 Fluently multiply within 100"]
     p:
       - t: Equal Groups & Arrays
         d: 2
@@ -79,7 +79,7 @@ chapters:
     id: division
     qtr: 1
     idea: Division undoes multiplication. Sharing and grouping are two ways to see the same question.
-    std: ["CCSS: 3.OA.A.2 Interpret quotients", "CCSS: 3.OA.B.6 Division as an unknown-factor problem", "Singapore-style: Sharing and grouping with bar models"]
+    std: ["CCSS: 3.OA.A.2 Interpret quotients", "CCSS: 3.OA.B.6 Division as an unknown-factor problem", "Singapore Dimensions (approach): Sharing and grouping with bar models", "Cambridge Primary Mathematics: Stage 3–4 Number — division", "Singapore Dimensions: 3A Division"]
     p:
       - t: Sharing vs. Grouping
         d: 2
@@ -148,7 +148,7 @@ chapters:
     id: big-numbers
     qtr: 2
     idea: Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.
-    std: ["CCSS: 3.NBT.A.1 Round to the nearest 10 or 100", "CCSS: 4.NBT.A.2 Read and compare multi-digit numbers", "Singapore-style: Numbers to 10,000"]
+    std: ["CCSS: 3.NBT.A.1 Round to the nearest 10 or 100", "CCSS: 4.NBT.A.2 Read and compare multi-digit numbers", "Singapore Dimensions (approach): Numbers to 10,000", "Cambridge Primary Mathematics: Stage 4 Number — place value to 10,000", "Singapore Dimensions: 3A Numbers to 10,000"]
     p:
       - t: Thousands Make the World
         d: 2
@@ -201,7 +201,7 @@ chapters:
     id: multi-digit
     qtr: 2
     idea: Algorithms are shortcuts for place value. The area model shows why multiplication by a one-digit number works.
-    std: ["CCSS: 3.NBT.A.2 Add and subtract within 1,000", "CCSS: 4.NBT.B.5 Multiply up to four digits by one digit", "Singapore-style: Regrouping with place-value discs"]
+    std: ["CCSS: 3.NBT.A.2 Add and subtract within 1,000", "CCSS: 4.NBT.B.5 Multiply up to four digits by one digit", "Singapore Dimensions (approach): Regrouping with place-value discs", "Cambridge Primary Mathematics: Stage 4 Calculation", "Singapore Dimensions: 3A Addition and subtraction"]
     p:
       - t: Regrouping Across Zeros
         d: 3
@@ -254,7 +254,7 @@ chapters:
     id: fractions
     qtr: 3
     idea: A fraction is a number. It lives on the number line between whole numbers, made by cutting one whole into equal parts.
-    std: ["CCSS: 3.NF.A.1 Unit fractions", "CCSS: 3.NF.A.2 Fractions on a number line", "CCSS: 3.NF.A.3 Equivalent fractions and comparison", "Singapore-style: Fraction bars"]
+    std: ["CCSS: 3.NF.A.1 Unit fractions", "CCSS: 3.NF.A.2 Fractions on a number line", "CCSS: 3.NF.A.3 Equivalent fractions and comparison", "Singapore Dimensions (approach): Fraction bars", "Cambridge Primary Mathematics: Stage 4 Fractions"]
     p:
       - t: Unit Fractions & Fair Shares
         d: 2
@@ -320,7 +320,7 @@ chapters:
     id: measurement
     qtr: 3
     idea: Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.
-    std: ["CCSS: 3.MD.A.1 Time to the minute and elapsed time", "CCSS: 3.MD.A.2 Mass and liquid volume", "CCSS: 3.MD.C.7 Area by multiplying", "CCSS: 3.MD.D.8 Perimeter"]
+    std: ["CCSS: 3.MD.A.1 Time to the minute and elapsed time", "CCSS: 3.MD.A.2 Mass and liquid volume", "CCSS: 3.MD.C.7 Area by multiplying", "CCSS: 3.MD.D.8 Perimeter", "Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time", "Singapore Dimensions: 3B Area and perimeter"]
     p:
       - t: Elapsed Time on a Timeline
         d: 3
@@ -389,7 +389,7 @@ chapters:
     id: data-shapes
     qtr: 4
     idea: Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.
-    std: ["CCSS: 3.MD.B.3 Scaled picture and bar graphs", "CCSS: 3.G.A.1 Quadrilateral categories", "Cambridge Primary: Stage 4 Statistics"]
+    std: ["CCSS: 3.MD.B.3 Scaled picture and bar graphs", "CCSS: 3.G.A.1 Quadrilateral categories", "Cambridge Primary: Stage 4 Statistics", "Singapore Dimensions: 3B Graphs and geometry", "IB PYP: Mathematics — data handling"]
     p:
       - t: Scaled Bar Graphs
         d: 3
@@ -444,7 +444,7 @@ chapters:
     id: problem-solving
     qtr: 4
     idea: Good problem solvers have a toolkit — draw it, make a table, work backwards, look for a pattern — and they choose the right tool.
-    std: ["CCSS: 3.OA.D.8 Two-step word problems", "CCSS: 3.OA.D.9 Arithmetic patterns", "Beast Academy-style: Strategy problems and logic"]
+    std: ["CCSS: 3.OA.D.8 Two-step word problems", "CCSS: 3.OA.D.9 Arithmetic patterns", "Beast Academy (approach): Strategy problems and logic", "Singapore Dimensions: 3A–3B Word problems with bar models", "Cambridge Primary Mathematics: Stage 4 Thinking and Working Mathematically", "Gifted: MOEMS Division E"]
     p:
       - t: Two-Step Problems with Bar Models
         d: 3

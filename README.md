@@ -37,18 +37,45 @@ Row Level Security is on for every table: a family only ever sees its own childr
 
 ## Curriculum
 
-Content is JSON in `src/content/curriculum/` (types in `src/lib/curriculum/types.ts`). The app bundles it, so Mission Control works offline and before Supabase is wired; the seeder loads the same files into the database.
+Content lives in `src/content/curriculum/` (types in `src/lib/curriculum/types.ts`). The app bundles it, so Mission Control works offline and before Supabase is wired; the seeder loads the same files into the database.
 
-```bash
-npm run seed:check   # validate every subject + the diagnostic, print totals
-npm run seed:sql     # write supabase/seed.sql (idempotent upsert by slug; run after the migrations)
-npm test             # engine + planner + content tests
+### One continuum, not separate years
+
+Each subject is a single path: Grade 2's chapters, then Grade 3's, then Grade 4's, numbered straight through (Grade 2 math is chapters 1–8, Grade 3 math starts at chapter 9). The child's grade only sets the **entry point** for each subject; after that they keep going across grade lines at their own pace. The entry is saved the first time a subject is worked on, so changing the child's grade later never skips work. A parent can move one subject's start from the roadmap (**Start here**), for example to run math a year ahead.
+
+| Grade band (advanced scope) | Chapters | Pearls | OSCE stations |
+| --- | ---: | ---: | ---: |
+| Grade 2 (2–3) | 36 | 121 | 50 |
+| Grade 3 (3–4) | 33 | 108 | 33 |
+| Grade 4 (4–5) | 40 | 147 | 40 |
+
+### Standards
+
+Every chapter maps at least 4 standards from at least 3 framework families, including an international one (Cambridge, Singapore or IB): CCSS, NGSS, C3 and California HSS, CSTA and ISTE as the national core, plus gifted programs (Beast Academy, MCT, MathCounts, Junior Great Books, William & Mary and others) where they apply. `npm run seed:check` enforces it. The full audit is [docs/standards-map.md](docs/standards-map.md).
+
+### Authoring
+
+Grades 3 and up are written as compact YAML in `src/content/curriculum/source/grade-<g>/<subject>.yaml` and compiled to JSON. One line per question:
+
+```
+"? prompt | choice | *correct | choice :: explanation ;; hint"   multiple choice
+"# prompt = 42 cm :: explanation"                                  number (unit optional)
+"> prompt | first | second | third"                                put in order
+"~ prompt | Bucket A: x, y / Bucket B: z"                          sort into buckets
+"@ prompt | look for | look for"                                   say it aloud
 ```
 
-- Year 1 (advanced Grade 2–3): 36 chapters, 121 Pearls, 50 OSCE stations, Q1–Q4.
+```bash
+python3 -I scripts/content/compile_yaml.py   # YAML → JSON for every grade under source/
+python3 -I scripts/content/standards_map.py  # rewrite docs/standards-map.md
+npm run seed:check   # validate every subject + the diagnostic, print totals
+npm run seed:sql     # write supabase/seed.sql (idempotent upsert by slug; run after the migrations)
+npm test             # engine, planner, continuum and content tests
+```
+
 - Each Pearl: hook, concept spark, Concrete → Pictorial → Abstract steps, parent tip, AV check (pass at 75%), 5-minute review set, optional extension. Pearls marked `depth: "outline"` come straight from the year plan with its questions and are deepened before their quarter.
 - Each chapter ends with an OSCE station (setup, materials, scenario, twist, 3 × 0–2 rubric); later stations are alternates used for 7-day OSCE reviews.
-- `scripts/import/build_full.py` rebuilt the year from the full Q1–Q4 plan, merging it with the hand-written Pearls. It's kept for reference; edit the JSON directly from now on.
+- Grade 2 is edited as JSON directly. `scripts/import/build_full.py` rebuilt it from the full Q1–Q4 plan and is kept for reference only: re-running it would drop later edits.
 
 ## Install on iPhone
 

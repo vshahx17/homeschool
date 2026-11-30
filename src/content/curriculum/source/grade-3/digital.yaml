@@ -235,7 +235,7 @@ chapters:
     id: print-iterate
     qtr: 4
     idea: A 3D printer turns a design into an object layer by layer. Testing printed parts reveals problems that only appear in the real world.
-    std: ["ISTE: 4c Develop, test and refine prototypes", "CSTA: 1B-AP-13 Iterative development with user feedback", "NGSS: 3-5-ETS1-3 Fair tests and failure points"]
+    std: ["ISTE: 4c Develop, test and refine prototypes", "CSTA: 1B-AP-13 Iterative development with user feedback", "NGSS: 3-5-ETS1-3 Fair tests and failure points", "Cambridge Primary Computing: Stage 4 Design and iteration", "IB PYP: Design cycle"]
     p:
       - t: Slicing Settings
         d: 3
@@ -287,7 +287,7 @@ chapters:
     id: citizenship-ai
     qtr: 4
     idea: Being online is like being in a city — there are kind people, tricksters and rules. Smart citizens protect privacy, check facts and understand how AI works.
-    std: ["ISTE: 2 Digital Citizen", "CSTA: 1B-NI-05 Protect personal information", "CSTA: 1B-IC-18 Computing's effects on society", "Common Sense Media: Digital Citizenship Grade 3–4", "AI4K12: Big Idea 3 Learning"]
+    std: ["ISTE: 2 Digital Citizen", "CSTA: 1B-NI-05 Protect personal information", "CSTA: 1B-IC-18 Computing's effects on society", "Common Sense Media: Digital Citizenship Grade 3–4", "AI4K12: Big Idea 3 Learning", "Cambridge Primary Computing: Stage 4 Connected world", "IB PYP: Who We Are"]
     p:
       - t: Privacy & Passwords
         d: 2

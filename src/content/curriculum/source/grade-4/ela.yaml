@@ -1,0 +1,413 @@
+subject: ela
+title: Language Arts & Rhetoric
+approach: >-
+  Year 3 of the path (advanced Grade 4–5 scope). Four-level sentence analysis with phrases
+  and clauses, reading for point of view, text structure and allusion, Greek and Latin
+  academic vocabulary, and writing that moves from crafted narrative to the multi-paragraph
+  argument and formal debate. Benchmarked to Common Core 4–5, Cambridge Primary English
+  Stage 5, IB PYP language scope and gifted programs (MCT Town level, Junior Great Books).
+chapters:
+  - t: Phrases & Four-Level Analysis
+    id: phrases-analysis
+    qtr: 1
+    idea: Sentences have layers — parts of speech, parts of the sentence, phrases and clauses. Seeing all four levels lets you build any sentence you want.
+    std: ["CCSS: L.4.1.E Prepositional phrases", "CCSS: L.5.1.A (extension) Conjunctions, prepositions, interjections", "MCT (approach): Four-level analysis (Town level)", "Cambridge Primary English: Stage 5 Grammar"]
+    p:
+      - t: Prepositional Phrases
+        d: 3
+        tags: [grammar, prepositional_phrases, modifiers]
+        hook: '"The cat on the roof stared at the dog under the car." Three nouns, two phrases — and every phrase starts with a tiny word.'
+        idea: "A **prepositional phrase** begins with a preposition (on, under, after, through, with) and ends with a noun or pronoun (its **object**). It works like an adjective (`the cat on the roof`) or an adverb (`stared at the dog`)."
+        tip: Prepositions are 'anywhere a squirrel can go' words — around the tree, under the log. Silly but sticky.
+        q:
+          - "? Which is a prepositional phrase? | the big dog | *across the river | ran quickly | and then | :: Preposition + object."
+          - "? In 'The box under the bed is mine,' the phrase describes | *the box (adjective) | is (adverb) | mine | nothing :: Which box?"
+          - "~ Sort | Preposition: through, beneath, during / Not a preposition: quickly, happy, jump :: Prepositions show relationships."
+        r:
+          - "? The object of 'with my sister' is | with | my | *sister | the whole phrase :: The noun ending the phrase."
+      - t: Appositives & Clauses in Action
+        d: 4
+        tags: [grammar, appositives, clauses, commas]
+        hook: '"Marie Curie, a brilliant scientist, won two Nobel Prizes." The middle part renames her. It''s called an appositive.'
+        idea: "An **appositive** renames a noun and is set off by commas. **Relative clauses** (who, which, that) add information: `The robot, which I built, can dance.` Commas mark extra (nonessential) information."
+        tip: Have him add an appositive to a family member's name ('Grandma, the best cook in California, ...').
+        q:
+          - "? Which sentence has an appositive? | I like pie. | *Leo, my cousin, plays chess. | We ran fast. | The dog barked. :: 'my cousin' renames Leo."
+          - "? Correct punctuation: | My dog Max who is old sleeps a lot. | *My dog, Max, who is old, sleeps a lot. | My dog Max, who is old sleeps. | My, dog Max who is old sleeps. :: Commas around extra info."
+          - "@ Combine 'Paris is in France. Paris is the city of lights.' with an appositive. | Uses an appositive | Correct commas | One sentence"
+        r:
+          - "? 'who won the race' is a | phrase | *relative clause | appositive | verb :: Has a subject and verb, starts with who."
+      - t: Four-Level Sentence X-Ray
+        d: 4
+        tags: [grammar, sentence_analysis, mct]
+        hook: Doctors use X-rays to see bones. Grammarians use four-level analysis to see a sentence's skeleton.
+        idea: "Analyse every word on **four levels**: (1) part of speech, (2) part of sentence (subject, predicate, object, complement), (3) phrases, (4) clauses. `The knight [with the red shield] / rode [toward the castle].`"
+        tip: Do one rich sentence per day from his reading book. Ten minutes, big payoff.
+        q:
+          - "? In 'The fox jumped over the fence,' the simple subject is | The | *fox | jumped | fence :: Who did it."
+          - "? In the same sentence, 'over the fence' is | a clause | *a prepositional phrase acting as an adverb | the subject | a verb :: Tells where it jumped."
+          - "? 'Because it rained, the game stopped' has how many clauses? | 1 | *2 | 3 | 0 :: One dependent, one independent."
+        r:
+          - "? The direct object in 'Ana threw the ball' is | Ana | threw | *ball | the :: What was thrown."
+        ext: Find a sentence in a classic novel with at least two phrases and two clauses, and X-ray it.
+    o:
+      - t: The Sentence Surgeon General
+        set: Write one long, clumsy sentence on a card (e.g., 'The dog ran. The dog was brown. It ran into the garden. The garden had roses.').
+        ask: Perform surgery — combine the four sentences into one elegant sentence using at least one prepositional phrase, one appositive or relative clause, and correct commas. Then X-ray your sentence on four levels.
+        mat: ["Card with the clumsy sentences", "Coloured pencils for labelling"]
+        tw: A patient says, 'Short sentences are always better.' When is that right, and when is it wrong?
+        r: ["Elegant, correctly punctuated combined sentence.", "Explains when short sentences add punch vs. when combining adds flow.", "Accurate four-level labels."]
+  - t: Point of View & Narration
+    id: point-of-view
+    qtr: 1
+    idea: Who tells a story changes what we know and how we feel. Readers compare narrators, and writers choose them on purpose.
+    std: ["CCSS: RL.4.6 Compare points of view, first and third person", "CCSS: RL.5.6 (extension) Narrator's perspective influences description", "Cambridge Primary English: Stage 5 Reading — viewpoint", "Gifted: Junior Great Books shared inquiry"]
+    p:
+      - t: First, Second & Third Person
+        d: 3
+        tags: [reading, point_of_view, narration]
+        hook: '"I opened the door." "You open the door." "She opened the door." Same action, three different experiences.'
+        idea: "**First person** (I, we): the narrator is in the story. **Second person** (you): rare, puts the reader inside. **Third person** (he, she, they): an outside narrator — **limited** (one character's thoughts) or **omniscient** (everyone's thoughts)."
+        tip: Rewrite a paragraph from a favourite book in a different person and compare how it feels.
+        q:
+          - "? 'I couldn't believe my eyes' is | *first person | second person | third person | omniscient :: I."
+          - "? A narrator who knows every character's thoughts is | first person | *third-person omniscient | third-person limited | second person :: All-knowing."
+          - "? 'You walk into a dark cave' is | first | *second | third | none :: You."
+        r:
+          - "? 'He wondered if anyone noticed' (only his thoughts shown) is | *third-person limited | omniscient | first person | second person :: One character's mind."
+      - t: Unreliable & Biased Narrators
+        d: 4
+        tags: [reading, narrator, inference, bias]
+        int: [mystery]
+        hook: 'The wolf in "The True Story of the Three Little Pigs" claims he just had a cold. Do you believe him?'
+        idea: "A narrator can be **unreliable** — mistaken, biased or lying. Readers look for **clues**: contradictions, what others say, and actions that don't match the narrator's claims."
+        tip: Ask 'What would the pigs say?' Hearing the other side reveals the bias.
+        q:
+          - "? A clue that a narrator is unreliable | *their actions contradict their words | they use 'I' | the story is long | it has pictures :: Contradictions."
+          - "? Why might an author use an unreliable narrator? | *to make the reader think and question | to confuse on purpose for no reason | to save words | by accident :: Engagement and inference."
+          - "@ Retell a fairy tale's event as a biased villain. | First person villain | Shows bias | Reader can spot the spin"
+        r:
+          - "? A biased narrator | *tells events from a one-sided view | always lies | is the author | is a robot :: One-sided."
+      - t: Firsthand vs. Secondhand Accounts
+        d: 4
+        tags: [reading, informational, accounts, compare]
+        hook: An astronaut's diary of the Moon landing vs. a history book's description. Which tells you how it felt? Which tells you more facts?
+        idea: "A **firsthand account** is by someone who was there (feelings, details, limited view). A **secondhand account** is by someone who researched it (broader facts, less emotion). Comparing both gives the fullest picture."
+        tip: Pair a news article with an interview or diary entry on the same event.
+        q:
+          - "? A firsthand account usually includes | *personal feelings and sensory details | only statistics | many sources | footnotes :: Lived experience."
+          - "? A secondhand account is better for | *the big picture and multiple sources | how it smelled | personal emotions | nothing :: Research overview."
+          - "@ Compare what you'd learn from a soldier's letter vs. a textbook about the same battle. | One thing from each | Strength of each | Limitation"
+        r:
+          - "? A grandparent describing their own childhood is | *firsthand | secondhand | fiction | a myth :: They were there."
+    o:
+      - t: The Two-Witness Reporter
+        set: Prepare two short accounts of the same event (e.g., a soccer game) — one from a player's diary, one from a newspaper.
+        ask: You're a reporter. Read both accounts, identify each type and point of view, and write a short news brief that uses the best of both.
+        mat: ["Two prepared accounts", "Paper"]
+        tw: The two accounts disagree on the final score. How do you decide what to print?
+        r: ["Correctly identifies firsthand/secondhand and POV.", "Proposes verification (third source, official record).", "Brief blends facts and quotes appropriately."]
+  - t: Academic Roots & Allusions
+    id: academic-roots
+    qtr: 2
+    idea: Academic words are built from Greek and Latin parts, and many everyday expressions allude to myths and literature.
+    std: ["CCSS: L.4.4.B Greek and Latin affixes and roots", "CCSS: L.4.5.B Idioms, adages and proverbs", "CCSS: RL.4.4 Allusions to mythology", "MCT (approach): Caesar's English II", "Cambridge Primary English: Stage 5 Vocabulary — word origins and figurative language", "IB PYP: Language — word study"]
+    p:
+      - t: Roots of Thinking & Speaking
+        d: 3
+        tags: [etymology, roots, academic_vocabulary]
+        hook: Dictate, predict, contradict, verdict — what do they share? They all 'say' something.
+        idea: "**dict** (say), **cred** (believe), **spec/spect** (look), **ject** (throw), **rupt** (break), **vers/vert** (turn), **mit/miss** (send), **duc/duct** (lead). `Inspect` = look into; `interrupt` = break between; `incredible` = not believable."
+        tip: Build a 'root wall' and add every new word he meets.
+        q:
+          - "? 'Spectator' means someone who | *watches | throws | believes | breaks :: Spect = look."
+          - "? 'Eject' means to | lead out | *throw out | break out | look out :: Ject = throw."
+          - "? 'Credible' means | *believable | breakable | visible | talkative :: Cred = believe."
+        r:
+          - "? 'Rupture' means a | *break | look | turn | send :: Rupt = break."
+      - t: Allusions to Myth
+        d: 3
+        tags: [allusion, mythology, figurative_language]
+        int: [mythology]
+        hook: '"That homework was my Achilles'' heel." "Opening that box was a Pandora''s box." What do these mean — and where do they come from?'
+        idea: "An **allusion** refers to a famous story to make a point quickly: `Achilles' heel` (a weakness), `Herculean task` (enormous effort), `Midas touch` (everything succeeds), `Trojan horse` (a hidden trick)."
+        tip: Read the original myths, then hunt for allusions in news headlines and brand names (Nike!).
+        q:
+          - "? A 'Herculean task' is | *extremely difficult | tiny | magical | quick :: Hercules' twelve labours."
+          - "? Someone with 'the Midas touch' | *succeeds at everything | ruins things | is greedy only | is gold :: King Midas."
+          - "? A computer virus called a 'Trojan horse' | *hides inside something harmless | is very fast | is a game | is wooden :: The hidden soldiers."
+        r:
+          - "? 'Opening Pandora's box' means | *starting many unexpected troubles | getting a gift | cleaning | finding hope only :: Unleashing problems."
+      - t: Idioms, Adages & Proverbs
+        d: 2
+        tags: [idioms, proverbs, figurative_language]
+        hook: '"It''s raining cats and dogs." Nobody has ever seen a falling poodle. So why do we say it?'
+        idea: "**Idioms** mean something different from their words (`break the ice`). **Adages** and **proverbs** are short sayings of wisdom (`The early bird catches the worm`). They often come from history and vary by culture."
+        tip: Collect proverbs from your family's languages and compare their meanings.
+        q:
+          - "? 'Break the ice' means | *start a conversation in an awkward situation | smash ice | be cold | leave :: Easing tension."
+          - "? 'Don't count your chickens before they hatch' advises | *don't assume success too early | buy eggs | count carefully | farm :: Patience."
+          - "@ Explain a proverb from your family's culture. | States the proverb | Explains meaning | Gives an example"
+        r:
+          - "? 'Piece of cake' means | *very easy | dessert | sharing | hungry :: Idiom for easy."
+    o:
+      - t: The Myth Museum Curator
+        set: Gather 4 objects or pictures (a heel bandage, a gold coin, a toy horse, a box).
+        ask: Curate a mini-exhibit — label each object with the allusion it represents, the myth behind it, and a modern sentence using the allusion correctly.
+        mat: ["4 objects or pictures", "Label cards"]
+        tw: A visitor uses 'Achilles' heel' to mean 'a strong point'. Correct them kindly using the myth.
+        r: ["Accurate myth summaries and allusion meanings.", "Corrects the misuse with story evidence.", "Modern sentences use each allusion naturally."]
+  - t: Narrative Craft
+    id: narrative-craft
+    qtr: 2
+    idea: Great stories show instead of tell, use dialogue to reveal character, and control pacing so readers feel each moment.
+    std: ["CCSS: W.4.3 Narratives with technique and description", "CCSS: W.5.3.B (extension) Dialogue and pacing", "Cambridge Primary English: Stage 5 Writing — narrative", "IB PYP: Communication — writing"]
+    p:
+      - t: Show, Don't Tell
+        d: 3
+        tags: [writing, show_dont_tell, description]
+        hook: '"Mia was nervous." vs. "Mia''s hands shook as she smoothed her paper for the third time." Which one lets you feel it?'
+        idea: "**Showing** uses actions, senses, dialogue and thoughts so readers infer the feeling. **Telling** names it. Strong writers mostly show, and tell only to move quickly."
+        tip: Play 'charades writing' — he writes an emotion without naming it; you guess.
+        q:
+          - "? Which shows anger? | He was angry. | *He slammed the door so hard the pictures rattled. | He felt mad. | Anger happened. :: Action reveals the feeling."
+          - "? Showing makes writing | *more vivid and engaging | shorter always | less clear | boring :: Reader experiences it."
+          - "@ Show 'the room was spooky' without the word spooky. | Sensory details | No 'spooky' | Creates mood"
+        r:
+          - "? 'Her eyes sparkled as she tore open the gift' shows | anger | *excitement | boredom | fear :: Actions and details."
+      - t: Dialogue That Reveals Character
+        d: 3
+        tags: [writing, dialogue, characterization]
+        hook: '"Whatever," muttered Jake. One word, and you already know a lot about Jake.'
+        idea: "Good **dialogue** sounds natural, moves the plot, and reveals **personality** through word choice and tags (whispered, snapped). Use **action beats** instead of 'said' every time: `\"Fine.\" Jake crossed his arms.`"
+        tip: Eavesdrop (politely) on real conversations and notice how people really talk.
+        q:
+          - "? Which dialogue shows a shy character? | \"Get out of my way!\" | *\"Um... sorry, is this seat taken?\" | \"I'm the best!\" | \"Hurry up!\" :: Hesitation and politeness."
+          - "? An action beat is | *an action next to dialogue that shows who's speaking and how | a drum | a new chapter | a comma :: Replaces tags."
+          - "@ Write two lines of dialogue between a brave knight and a nervous squire. | Distinct voices | Correct punctuation | Reveals character"
+        r:
+          - "? 'said' can be replaced to show emotion with | *whispered or snapped | went | is | the :: Precise verbs."
+      - t: Pacing & Story Arcs
+        d: 4
+        x: 1
+        tags: [writing, pacing, structure]
+        hook: In a great action scene, time seems to slow down. In a boring part, writers skip ahead. How do they control time?
+        idea: "**Slow down** important moments with detail, short sentences and senses. **Speed up** transitions with summary (`Three days later…`). Build tension toward the **climax**, then resolve."
+        tip: Have him slow down a 1-second moment (catching a ball) into a full paragraph.
+        q:
+          - "? To slow down a dramatic moment, writers | *add sensory detail and short sentences | skip it | summarise | end the chapter :: Stretch time."
+          - "? 'Three weeks passed' is a way to | slow down | *speed up | add dialogue | describe :: Summary."
+          - "@ Slow down the moment of opening a mysterious letter in 3–4 sentences. | Sensory detail | Short punchy sentences | Builds suspense"
+        r:
+          - "? The climax should be | *the most intense moment | the first page | skipped | summarised :: Peak tension."
+    o:
+      - t: The Short Story Studio
+        set: Provide a story prompt card — 'A kid finds a door in the school library that wasn't there yesterday.'
+        ask: Write a one-page story with a clear arc, at least one slowed-down moment, dialogue that reveals character, and a satisfying resolution. Read it aloud.
+        mat: ["Prompt card", "Paper or word processor"]
+        tw: An editor says the opening is slow. Rewrite only the first two sentences to hook the reader.
+        r: ["Complete arc with showing and dialogue.", "Stronger hook in the revision.", "Expressive reading and can name the techniques used."]
+  - t: Text Structures in Nonfiction
+    id: text-structures
+    qtr: 3
+    idea: Informational writers organise ideas in patterns — chronology, cause and effect, compare and contrast, problem and solution. Spotting the pattern unlocks the text.
+    std: ["CCSS: RI.4.5 Text structure", "CCSS: RI.4.3 Explain events and ideas", "CCSS: RI.5.3 (extension) Relationships between ideas", "Cambridge Primary English: Stage 5 Non-fiction", "Singapore EL Syllabus: Primary 4 Reading — text types and features", "IB PYP: Research skills"]
+    p:
+      - t: Five Text Structures
+        d: 3
+        tags: [reading, text_structure, informational]
+        hook: Articles have hidden skeletons. Find the skeleton and the whole article makes sense.
+        idea: "Five common **structures**: description, **sequence/chronology** (first, then), **cause–effect** (because, as a result), **compare–contrast** (however, similarly), **problem–solution** (one answer is). Signal words give them away."
+        tip: Highlight signal words in a news article with different colours.
+        q:
+          - "? 'As a result, the river flooded' signals | sequence | *cause and effect | compare | description :: As a result."
+          - "? An article explaining how frogs and toads differ is | *compare and contrast | sequence | problem–solution | cause–effect :: Differences and similarities."
+          - "~ Sort signal words | Sequence: first, next, finally / Cause–effect: because, therefore, so / Compare: however, similarly, both :: Clue words."
+        r:
+          - "? 'The town lacked water. Engineers built a reservoir.' is | *problem–solution | description | compare | sequence :: Problem then fix."
+      - t: Main Idea with Multiple Details
+        d: 3
+        tags: [reading, main_idea, summarizing]
+        hook: A paragraph has 6 facts about bees. What's the one sentence that holds them all together?
+        idea: "The **main idea** is what the whole text is mostly about; **key details** support it. Texts can have **more than one** main idea. A **summary** states the main ideas briefly, in your own words, without opinions."
+        tip: The 'tweet test' — summarise a page in 25 words or fewer.
+        q:
+          - "? A main idea is | a small fact | *what the text is mostly about | the title only | an opinion :: The big point."
+          - "? A good summary | *is brief, accurate and in your own words | includes every detail | adds opinions | copies sentences :: Concise."
+          - "@ Summarise a news story you heard this week in two sentences. | Main idea | Key detail | No opinion"
+        r:
+          - "? Which is a detail, not a main idea? | Bees help plants grow. | *A bee visits about 50 flowers per trip. | Pollinators matter. | Insects are important. :: Specific fact."
+      - t: Reading Diagrams, Maps & Timelines
+        d: 3
+        x: 1
+        tags: [reading, visual_information, text_features]
+        int: [science, maps]
+        hook: Sometimes one diagram explains more than a page of words. Can you read pictures like text?
+        idea: "**Visual information** — diagrams, charts, timelines, maps — adds or clarifies information. Read titles, labels, keys and captions. Ask: what does this show that the words don't?"
+        tip: Choose a diagram from a science book and have him explain it to you as the teacher.
+        q:
+          - "? First thing to read on a chart | the smallest label | *the title and key | the colours only | nothing :: Orientation."
+          - "? A timeline best shows | *the order of events | parts of a whole | a location | a recipe :: Chronology."
+          - "@ Explain what a labelled diagram of the water cycle adds to the text. | Shows process visually | Labels steps | Makes it clearer"
+        r:
+          - "? A map key | *explains symbols | is a password | shows time | is the title :: Legend."
+    o:
+      - t: The Science Magazine Editor
+        set: Choose a short kid-friendly science article (e.g., about coral reefs).
+        ask: As editor, identify the text structure, write a 3-sentence summary, and design one diagram or timeline that would help readers understand it better.
+        mat: ["Short article", "Paper for the diagram"]
+        tw: The writer wants to change the article into a problem–solution structure. Rearrange its main ideas to fit.
+        r: ["Correct structure and accurate summary.", "Reorganises ideas into problem–solution logically.", "Diagram clarifies a key idea."]
+  - t: Drama & Shakespeare for Young Readers
+    id: drama
+    qtr: 3
+    idea: Plays tell stories through dialogue and stage directions. Shakespeare's stories and phrases still shape how we speak.
+    std: ["CCSS: RL.4.5 Structural elements of drama", "CCSS: RL.5.7 (extension) Visual and multimedia elements", "Cambridge Primary English: Stage 5 Plays", "IB PYP: Arts — drama"]
+    p:
+      - t: How a Script Works
+        d: 2
+        tags: [drama, scripts, stage_directions]
+        int: [performing]
+        hook: A novel describes everything. A script only gives you the words and a few hints. Actors and directors fill in the rest.
+        idea: "A **script** has a **cast of characters**, **dialogue** (character name + lines), **stage directions** in italics or brackets (how to move or speak), and is divided into **acts** and **scenes**."
+        tip: Read a short script aloud with the family, each taking a role.
+        q:
+          - "? Stage directions tell actors | *how to move or speak | what to eat | the audience's names | the price :: Performance instructions."
+          - "? A play is divided into | chapters | *acts and scenes | stanzas | paragraphs :: Drama structure."
+          - "? '[whispering] Don't move.' The bracket part is | dialogue | *a stage direction | a scene | a title :: How to say it."
+        r:
+          - "? The cast list shows | *the characters | the setting | the ending | the author's life :: Who's in it."
+      - t: Shakespeare's Stories
+        d: 4
+        tags: [shakespeare, drama, theme]
+        hook: A shipwrecked duke with a magic staff, a fairy king who meddles with lovers, a king who divides his kingdom foolishly — Shakespeare wrote them 400 years ago.
+        idea: "Shakespeare wrote **comedies** (mix-ups, happy endings: *A Midsummer Night's Dream*), **tragedies** (a hero's flaw leads to downfall: *Macbeth*), and **histories**. His plays explore ambition, love, jealousy and forgiveness."
+        tip: Use a kids' retelling (Lamb's Tales or a graphic novel), then read one famous scene in the original together.
+        q:
+          - "? A tragedy usually ends | happily | *with the hero's downfall | with a wedding | with a joke :: Tragic flaw."
+          - "? In Macbeth, ambition leads to | *disaster | friendship | wealth | a party :: Tragic flaw."
+          - "@ What is a 'tragic flaw' in your own words, with an example? | Character weakness | Leads to downfall | Example"
+        r:
+          - "? A Midsummer Night's Dream is a | tragedy | *comedy | history | poem only :: Mix-ups and a happy ending."
+      - t: Words Shakespeare Gave Us
+        d: 3
+        x: 1
+        tags: [etymology, shakespeare, language_history]
+        hook: '"Break the ice," "wild-goose chase," "fair play," "in a pickle" — all from Shakespeare. You quote him without knowing it!'
+        idea: "Shakespeare coined or popularised hundreds of **words** (bedroom, lonely, eyeball, swagger) and **phrases**. Language grows when writers invent and people adopt."
+        tip: Challenge him to invent a word this week and use it until the family adopts it.
+        q:
+          - "? Which phrase came from Shakespeare? | *a wild-goose chase | cool beans | LOL | rock and roll :: Romeo and Juliet."
+          - "? Languages grow when | *people invent and adopt new words | dictionaries ban words | nobody writes | words never change :: Living language."
+          - "@ Invent a new word, define it and use it in a sentence. | New word | Clear meaning | Used correctly"
+        r:
+          - "? 'In a pickle' means | *in trouble | hungry | sour | at lunch :: The Tempest."
+    o:
+      - t: The Director's Chair
+        set: Choose a short scene (an adapted Shakespeare scene or a family-friendly script), 1–2 pages.
+        ask: Direct the scene — mark stage directions for tone and movement, cast family members, rehearse once, and explain the scene's conflict and how your choices show it.
+        mat: ["Short script", "Pencil for annotations", "Simple props"]
+        tw: An actor says the line 'I am not what I am' makes no sense. Explain what it reveals about the character.
+        r: ["Annotations reflect conflict and character.", "Interprets the line as hidden identity/deception.", "Confident direction and clear explanation."]
+  - t: The Argument Essay
+    id: argument-essay
+    qtr: 4
+    idea: An argument essay organises a claim, reasons, evidence and counterclaims into paragraphs that lead the reader to a conclusion.
+    std: ["CCSS: W.4.1 Opinion with logically ordered reasons", "CCSS: W.5.1 (extension) Reasons supported by facts and details", "CCSS: W.4.9 Draw evidence from texts", "Cambridge Primary English: Stage 5 Persuasive writing", "IB PYP: Communication skills — writing", "Gifted: Junior Great Books evaluative writing"]
+    p:
+      - t: Thesis & Outline
+        d: 3
+        tags: [writing, thesis, outline]
+        hook: A building needs blueprints. An essay needs an outline.
+        idea: "A **thesis** states your claim and previews reasons: `Schools should start later because students sleep better, learn more and are safer.` The **outline**: intro + thesis, one body paragraph per reason, counterclaim paragraph, conclusion."
+        tip: Use a graphic organiser — a 'hamburger' or five boxes — before drafting.
+        q:
+          - "? A strong thesis | *makes a clear claim and previews reasons | asks a question | states a fact everyone agrees with | is the title :: Claim + roadmap."
+          - "> Order the essay | Introduction with thesis | Reason 1 paragraph | Reason 2 paragraph | Counterclaim and rebuttal | Conclusion :: Five-paragraph argument."
+          - "@ Write a thesis for 'Should kids have homework?' | Clear position | Two or three reasons | One sentence"
+        r:
+          - "? Each body paragraph should focus on | *one reason with evidence | every reason | the conclusion | a story only :: One idea per paragraph."
+      - t: Evidence from Sources
+        d: 4
+        tags: [writing, evidence, citation, quotation]
+        hook: '"Scientists say kids need 9–12 hours of sleep." Which scientists? Where? Evidence is only strong if readers can trust it.'
+        idea: "Use **quotations** (exact words in quotes) and **paraphrases**, then **explain** how the evidence supports your reason (the 'reasoning bridge'). **Cite** the source: `According to the American Academy of Pediatrics, …`"
+        tip: For every piece of evidence, he must write a 'This shows that…' sentence.
+        q:
+          - "? Which introduces evidence best? | I think | *According to NASA, | Everyone knows | Maybe :: Attribution."
+          - "? After a quotation, you should | move on | *explain how it supports your reason | add another quote | end the essay :: Reasoning bridge."
+          - "? Paraphrasing means | copying exactly | *restating in your own words and crediting the source | ignoring sources | inventing facts :: Own words + credit."
+        r:
+          - "? 'This shows that...' is a | *reasoning bridge | thesis | title | counterclaim :: Explains evidence."
+      - t: Revising for Logic & Flow
+        d: 4
+        x: 1
+        tags: [writing, revision, transitions]
+        hook: A first draft is getting it down. A great essay is made in revision.
+        idea: "Revise for **logic** (does each reason support the thesis?), **flow** (transitions: furthermore, in contrast, consequently), **precision** (strong verbs, specific nouns), then **edit** for spelling and punctuation."
+        tip: Read the essay aloud. Ears catch what eyes miss.
+        q:
+          - "? Which transition adds a similar point? | *Furthermore | However | Although | Instead :: Addition."
+          - "? Revising is mainly about | spelling only | *improving ideas, organisation and clarity | font | length :: Content first."
+          - "@ Improve: 'Recess is good. It is good because it is fun.' | Specific reason | Stronger words | Better flow"
+        r:
+          - "? 'In contrast' signals | *a difference | an example | a conclusion | a sequence :: Contrast."
+    o:
+      - t: The Op-Ed Desk
+        set: Provide two short sources with facts on one issue (e.g., later school start times).
+        ask: Write a 5-paragraph op-ed for the school newspaper with a thesis, two evidence-backed reasons citing the sources, a counterclaim with rebuttal, and a conclusion.
+        mat: ["Two sources", "Graphic organiser", "Paper or word processor"]
+        tw: The editor has space for only 150 words. Cut it down without losing the argument. What stays, what goes?
+        r: ["Complete structure with cited evidence and reasoning.", "Condenses while keeping thesis, best evidence and rebuttal.", "Clear transitions and precise language."]
+  - t: Formal Debate
+    id: debate
+    qtr: 4
+    idea: Debate tests ideas in public. Speakers build cases, listen carefully, rebut respectfully and adapt in real time.
+    std: ["CCSS: SL.4.1 Collaborative discussions", "CCSS: SL.4.3 Identify reasons and evidence a speaker provides", "CCSS: SL.5.4 (extension) Report on a topic sequencing ideas logically", "Cambridge Primary English: Stage 5 Speaking and Listening", "IB PYP: Communication and social skills"]
+    p:
+      - t: Building a Case
+        d: 3
+        tags: [debate, argument, speaking]
+        int: [performing]
+        hook: In a debate you might have to argue a side you don't agree with. Why would that make you a better thinker?
+        idea: "A **debate case** has a clear **resolution** (the statement debated), **contentions** (main arguments) with evidence, and anticipated **rebuttals**. Arguing both sides builds understanding."
+        tip: Pick light topics first ('Cats are better than dogs') so he can focus on structure.
+        q:
+          - "? A resolution is | *the statement being debated | the winner | the timer | a rebuttal :: Topic statement."
+          - "? Contentions are | *the main arguments | questions | insults | judges :: Case pillars."
+          - "@ Give two contentions for 'Every kid should learn an instrument.' | Two distinct arguments | Each with a reason | Clear"
+        r:
+          - "? Arguing the other side helps you | *understand the issue deeply | lose | get confused | nothing :: Perspective-taking."
+      - t: Listening & Rebuttal
+        d: 4
+        tags: [debate, listening, rebuttal]
+        hook: The best debaters are the best listeners. You can't answer an argument you didn't hear.
+        idea: "**Flow** the debate: take notes of each opponent's point. **Rebut** by naming the point, explaining the flaw (weak evidence, doesn't follow, missing factor), and giving your counter-evidence. Attack ideas, never people."
+        tip: Practise 'say back' — before rebutting, he must restate your point accurately.
+        q:
+          - "? A respectful rebuttal starts with | *'My opponent argued that…, but…' | 'You're wrong!' | ignoring them | laughing :: Name, then answer."
+          - "? Attacking the person instead of the argument is | *a logical fallacy (ad hominem) | a strong rebuttal | evidence | allowed :: Address ideas."
+          - "@ Rebut: 'Kids shouldn't have phones because they're distracting.' | Names the point | Gives a flaw or counter | Evidence or example"
+        r:
+          - "? Flowing a debate means | *taking notes on each argument | arguing fast | singing | timing only :: Tracking points."
+      - t: Logical Fallacies
+        d: 5
+        x: 1
+        tags: [logic, fallacies, critical_thinking]
+        int: [puzzles]
+        hook: '"Everyone is doing it, so it must be right." Sounds convincing... but is it logical?'
+        idea: "**Fallacies** are faulty reasoning: **bandwagon** (everyone does it), **ad hominem** (attack the person), **false choice** (only two options), **slippery slope** (one step leads to disaster), **hasty generalisation** (one example → all)."
+        tip: Spot fallacies in adverts together. Make it a game with points.
+        q:
+          - "? 'Everybody has this toy, so you need it too' is | *bandwagon | ad hominem | slippery slope | false choice :: Popularity ≠ proof."
+          - "? 'If we let you stay up 10 minutes, soon you'll never sleep!' is | bandwagon | *slippery slope | hasty generalisation | evidence :: Exaggerated chain."
+          - "? 'I met one rude tourist, so all tourists are rude' is | *hasty generalisation | false choice | ad hominem | valid :: One example."
+        r:
+          - "? 'Either you love math or you hate it' is | *false choice | bandwagon | slippery slope | valid :: Ignores other options."
+    o:
+      - t: The Junior Parliament
+        set: Resolution card — 'This house would ban single-use plastic at school.' Timer for 2-minute speeches.
+        ask: Give a 2-minute opening speech for your assigned side, listen to the opposing speech, take flow notes, and deliver a 1-minute rebuttal.
+        mat: ["Resolution card", "Timer", "Paper for flow notes"]
+        tw: Switch sides — give 30 seconds for the other side. What's the strongest argument you had to answer?
+        r: ["Structured case with evidence.", "Argues the other side fairly and identifies the strongest point.", "Accurate rebuttal of the opponent's actual points; respectful delivery."]

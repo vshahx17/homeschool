@@ -10,7 +10,7 @@ chapters:
     id: forces-magnets
     qtr: 1
     idea: Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.
-    std: ["NGSS: 3-PS2-1 Balanced and unbalanced forces", "NGSS: 3-PS2-2 Patterns of motion", "NGSS: 3-PS2-3 Magnetic and electric interactions", "NGSS: 3-PS2-4 Design with magnets"]
+    std: ["NGSS: 3-PS2-1 Balanced and unbalanced forces", "NGSS: 3-PS2-2 Patterns of motion", "NGSS: 3-PS2-3 Magnetic and electric interactions", "NGSS: 3-PS2-4 Design with magnets", "Cambridge Primary Science: Stage 3–4 Physics — forces and magnets", "Singapore Primary Science: Interactions — magnets", "IB PYP: How the World Works"]
     p:
       - t: Push, Pull & Net Force
         d: 2
@@ -79,7 +79,7 @@ chapters:
     id: life-cycles
     qtr: 1
     idea: Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.
-    std: ["NGSS: 3-LS1-1 Life cycles", "NGSS: 3-LS3-1 Inherited traits", "NGSS: 3-LS3-2 Environment affects traits"]
+    std: ["NGSS: 3-LS1-1 Life cycles", "NGSS: 3-LS3-1 Inherited traits", "NGSS: 3-LS3-2 Environment affects traits", "Cambridge Primary Science: Stage 4 Biology — life cycles", "Singapore Primary Science: Cycles — life cycles of plants and animals", "IB PYP: Who We Are"]
     p:
       - t: Life Cycles Compared
         d: 2
@@ -133,7 +133,7 @@ chapters:
     id: adaptations
     qtr: 2
     idea: Organisms survive where their traits fit the environment. When environments change, some survive, some move, and some go extinct — fossils tell the story.
-    std: ["NGSS: 3-LS4-1 Fossils and past environments", "NGSS: 3-LS4-3 Survival in habitats", "NGSS: 3-LS4-4 Environmental change", "NGSS: 3-LS2-1 Animals in groups"]
+    std: ["NGSS: 3-LS4-1 Fossils and past environments", "NGSS: 3-LS4-3 Survival in habitats", "NGSS: 3-LS4-4 Environmental change", "NGSS: 3-LS2-1 Animals in groups", "Cambridge Primary Science: Stage 4 Biology — habitats and adaptations", "Singapore Primary Science: Diversity and Interactions", "IB PYP: Sharing the Planet"]
     p:
       - t: Adaptations for Survival
         d: 2
@@ -200,7 +200,7 @@ chapters:
     id: weather-climate
     qtr: 2
     idea: Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.
-    std: ["NGSS: 3-ESS2-1 Weather data", "NGSS: 3-ESS2-2 Climate around the world", "NGSS: 3-ESS3-1 Reduce weather hazards"]
+    std: ["NGSS: 3-ESS2-1 Weather data", "NGSS: 3-ESS2-2 Climate around the world", "NGSS: 3-ESS3-1 Reduce weather hazards", "Cambridge Primary Science: Stage 4 Earth and Space — weather and climate", "Singapore Primary Science: Cycles — water cycle", "IB PYP: Sharing the Planet"]
     p:
       - t: Weather vs. Climate
         d: 2
@@ -253,7 +253,7 @@ chapters:
     id: light-sound
     qtr: 3
     idea: Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.
-    std: ["NGSS: 1-PS4-1 Sound and vibration", "NGSS: 4-PS4-1 Wave patterns", "NGSS: 4-PS4-2 Light reflects into the eye", "Cambridge Primary: Stage 4 Light and Sound"]
+    std: ["NGSS: 1-PS4-1 Sound and vibration", "NGSS: 4-PS4-1 Wave patterns", "NGSS: 4-PS4-2 Light reflects into the eye", "Cambridge Primary: Stage 4 Light and Sound", "Singapore Primary Science: Energy — light", "IB PYP: How We Express Ourselves"]
     p:
       - t: Sound Is Vibration
         d: 2
@@ -307,7 +307,7 @@ chapters:
     id: design-studio
     qtr: 4
     idea: Engineers define problems precisely, compare solutions against criteria, and improve designs through testing.
-    std: ["NGSS: 3-5-ETS1-1 Define a problem", "NGSS: 3-5-ETS1-2 Compare solutions", "NGSS: 3-5-ETS1-3 Fair tests and failure points"]
+    std: ["NGSS: 3-5-ETS1-1 Define a problem", "NGSS: 3-5-ETS1-2 Compare solutions", "NGSS: 3-5-ETS1-3 Fair tests and failure points", "Cambridge Primary Science: Stage 4 Thinking and Working Scientifically", "ISTE: 4 Innovative Designer", "IB PYP: Design cycle", "Gifted: Future Problem Solving Program"]
     p:
       - t: Criteria & Constraints
         d: 3

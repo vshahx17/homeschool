@@ -1,0 +1,483 @@
+subject: math
+title: Mathematics & Logic
+approach: >-
+  Year 3 of the path (advanced Grade 4–5 scope). Multi-digit multiplication and division
+  understood through place value, number theory (factors, primes, divisibility), fractions
+  and decimals as one number system, angle geometry, and early algebra and counting.
+  Benchmarked to Common Core 4 with Grade 5 extensions, Singapore Dimensions 4, Cambridge
+  Primary Stage 5 and gifted programs (Beast Academy 4, MathCounts-style problem solving).
+chapters:
+  - t: Multiplying Big Numbers
+    id: multi-digit-multiplication
+    qtr: 1
+    idea: Every multi-digit product is a sum of place-value pieces. The area model and the standard algorithm are the same idea written two ways.
+    std: ["CCSS: 4.NBT.B.5 Multiply 4-digit by 1-digit and 2-digit by 2-digit", "CCSS: 5.NBT.B.5 (extension) Fluent standard algorithm", "Singapore Dimensions: 4A Multiplication", "Cambridge Primary: Stage 5 Number — multiplication", "Beast Academy: 4A Multiplication"]
+    p:
+      - t: Two-Digit by Two-Digit Area Models
+        d: 3
+        tags: [multiplication, area_model, place_value]
+        hook: A stadium section has 23 rows of 47 seats. Count every seat? No — draw a rectangle and cut it into four friendly pieces.
+        idea: "Split both factors by place value: `23 × 47 = (20 + 3) × (40 + 7)`. The area model has **four partial products**: 800 + 140 + 120 + 21 = **981**."
+        cpa: ["Build 23 × 47 on grid paper and cut it into four rectangles.", "Draw the 2 × 2 box and fill each partial product.", "23 × 47 = 800 + 140 + 120 + 21 = 981."]
+        tip: Insist on labelling each box with its own multiplication. Mistakes hide in unlabelled boxes.
+        q:
+          - "# 34 × 26 = ? = 884 :: 600 + 120 + 180 + 24."
+          - "? The partial products of 52 × 18 are | 50, 2, 10, 8 | *500, 400, 20, 16 | 520, 18 | 52, 18, 10, 8 :: 50×10, 50×8, 2×10, 2×8."
+          - "# 45 × 45 = ? = 2025 :: 1600 + 200 + 200 + 25."
+        r:
+          - "# 21 × 32 = ? = 672 :: 600 + 40 + 30 + 2."
+      - t: The Standard Algorithm, Explained
+        d: 4
+        tags: [multiplication, algorithm, regrouping]
+        hook: The algorithm squeezes four boxes into two lines. Can you see the boxes hiding inside?
+        idea: "In `47 × 23`, line 1 is `47 × 3 = 141`; line 2 is `47 × 20 = 940` (that's why we write a 0 placeholder). Add: **1,081**. Each line is a row of the area model."
+        tip: Have him write the area model beside the algorithm and colour-match the pieces.
+        q:
+          - "# 68 × 35 = ? = 2380 :: 68 × 5 = 340; 68 × 30 = 2,040; total 2,380."
+          - "? Why is there a 0 at the start of the second line in 47 × 23? | It's a mistake | *We're multiplying by 20, not 2 | for neatness | to make it longer :: Tens place."
+          - "# 312 × 24 = ? = 7488 :: 1,248 + 6,240."
+        r:
+          - "# 56 × 14 = ? = 784 :: 224 + 560."
+      - t: Estimate and Check Products
+        d: 3
+        tags: [estimation, multiplication, reasonableness]
+        int: [markets]
+        hook: A calculator says 49 × 51 = 24,990. Your brain should shout 'impossible!' within two seconds. Why?
+        idea: "Round to **compatible numbers** first: `49 × 51 ≈ 50 × 50 = 2,500`. If the exact answer is wildly off, recheck. The last digit also checks: 9 × 1 ends in 9, so the answer must end in 9 (2,499)."
+        tip: Make 'estimate first' automatic — it prevents most careless errors.
+        q:
+          - "? 38 × 62 is about | 180 | *2,400 | 24,000 | 240 :: 40 × 60 = 2,400."
+          - "? Which could be 27 × 33? | 8,910 | *891 | 900 | 89 :: About 30 × 30 = 900; last digit 7×3 = 21 → ends in 1."
+          - "@ How can the last digit catch a wrong answer? | Multiply the ones digits | Compare to the answer's ones digit | Quick check"
+        r:
+          - "? 19 × 21 is about | 40 | *400 | 4,000 | 200 :: 20 × 20."
+      - t: Mental Multiplication Tricks
+        d: 4
+        x: 1
+        tags: [mental_math, multiplication, algebraic_patterns]
+        int: [puzzles]
+        hook: 'Some people multiply 25 × 48 in their heads instantly. Their secret: 25 × 4 = 100.'
+        idea: "Use structure: **halve and double** (`25 × 48 = 50 × 24 = 100 × 12 = 1,200`), **near squares** (`19 × 21 = 20² − 1 = 399`), and ×11 (`43 × 11 = 473`)."
+        tip: Learn one trick per week and use it at the grocery store.
+        q:
+          - "# 25 × 36 = ? = 900 :: 100 × 9."
+          - "# 29 × 31 = ? = 899 :: 30² − 1."
+          - "# 52 × 11 = ? = 572 :: 5, 5+2, 2."
+        r:
+          - "# 50 × 64 = ? = 3200 :: 100 × 32."
+    o:
+      - t: The Stadium Seating Consultant
+        set: Write a stadium plan card — Section A 28 rows × 36 seats, Section B 42 rows × 25 seats, Section C 31 rows × 19 seats.
+        ask: The stadium owner needs total capacity for a fire inspection. Estimate first, then calculate exactly, and present your method for one section with an area model.
+        mat: ["Stadium plan card", "Grid paper", "Pencil"]
+        tw: The fire marshal says no section may exceed 1,000 seats. Which sections must change, and propose a fix that keeps total capacity as high as possible.
+        r: ["1,008 + 1,050 + 589 = 2,647 with a reasonable estimate.", "Identifies A and B as over 1,000 and proposes removing rows.", "Explains the area model and the estimate check."]
+  - t: Factors, Multiples & Primes
+    id: number-theory
+    qtr: 1
+    idea: Every whole number is built from primes in exactly one way. Factors and multiples reveal how numbers fit together.
+    std: ["CCSS: 4.OA.B.4 Factors, multiples, prime and composite", "CCSS: 6.NS.B.4 (extension) GCF and LCM", "Singapore Dimensions: 4A Factors and multiples", "Cambridge Primary: Stage 5 Number properties", "Beast Academy: 4B Factors"]
+    p:
+      - t: Factor Pairs & Rectangles
+        d: 3
+        tags: [factors, arrays, divisibility]
+        hook: How many different rectangles can you make with exactly 24 square tiles? Each one reveals a factor pair.
+        idea: "**Factors** divide a number evenly. Find them in **pairs**: 24 = 1×24, 2×12, 3×8, 4×6. Stop when the pairs meet (around the square root)."
+        cpa: ["Build every rectangle of 24 tiles.", "List factor pairs in a 'rainbow' (connect pairs with arcs).", "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24."]
+        tip: The rainbow method makes it easy to see you haven't missed a pair.
+        q:
+          - "# How many factors does 36 have? = 9 :: 1, 2, 3, 4, 6, 9, 12, 18, 36."
+          - "? Which is NOT a factor of 48? | 6 | 8 | 16 | *18 :: 48 ÷ 18 isn't whole."
+          - "@ Why does a square number have an odd number of factors? | One pair repeats | e.g. 6 × 6 | The middle factor counts once"
+        r:
+          - "# How many factors does 20 have? = 6 :: 1, 2, 4, 5, 10, 20."
+      - t: Primes, Composites & the Sieve
+        d: 3
+        tags: [primes, composites, sieve]
+        int: [puzzles, codes]
+        hook: Some numbers can't be broken into smaller factors at all. They're the atoms of arithmetic.
+        idea: "A **prime** has exactly two factors (1 and itself): 2, 3, 5, 7, 11, 13… A **composite** has more. 1 is neither. The **Sieve of Eratosthenes** finds primes by crossing out multiples."
+        cpa: ["Run the sieve on a 1–100 chart with coloured pencils.", "Circle primes, cross out multiples of 2, 3, 5, 7.", "There are 25 primes below 100."]
+        tip: The sieve is a 20-minute activity he'll remember for years.
+        q:
+          - "? Which is prime? | 21 | 27 | *29 | 33 :: 29 has only 1 and 29."
+          - "? Why is 2 the only even prime? | *Every other even number has 2 as a factor | it's small | it's odd | it isn't :: Even numbers divide by 2."
+          - "? Is 1 prime? | Yes | *No — it has only one factor | Sometimes | Only on Tuesdays :: Primes need exactly two."
+        r:
+          - "? Which is composite? | 13 | 17 | *51 | 19 :: 51 = 3 × 17."
+      - t: Prime Factorization Trees
+        d: 4
+        tags: [prime_factorization, factor_trees]
+        hook: Every number has a unique 'prime fingerprint'. 60 is always 2 × 2 × 3 × 5, no matter how you start.
+        idea: "Break a number into factors until every branch is prime: `60 → 6 × 10 → 2 × 3 × 2 × 5`. Write it as `2² × 3 × 5`. This is the **Fundamental Theorem of Arithmetic**."
+        cpa: ["Build factor trees with sticky notes.", "Start 60 two different ways and compare the leaves.", "60 = 2 × 2 × 3 × 5."]
+        tip: Let him start trees differently and discover the same primes appear — that's a theorem!
+        q:
+          - "? Prime factorization of 36 | 6 × 6 | 4 × 9 | *2 × 2 × 3 × 3 | 2 × 18 :: All primes."
+          - "# 2 × 2 × 2 × 5 = ? = 40 :: 8 × 5."
+          - "? 84 = 2 × 2 × 3 × ? | 5 | *7 | 11 | 9 :: 84 ÷ 12 = 7."
+        r:
+          - "? Prime factorization of 18 | *2 × 3 × 3 | 2 × 9 | 3 × 6 | 1 × 18 :: Primes only."
+      - t: Common Multiples & Cycles
+        d: 4
+        x: 1
+        tags: [lcm, gcf, multiples, cycles]
+        int: [space, music]
+        hook: One lighthouse flashes every 6 seconds, another every 8. They just flashed together. When will they next flash together?
+        idea: "The **least common multiple** (LCM) is the first number in both skip-count lists: 6, 12, 18, **24**; 8, 16, **24**. The **greatest common factor** (GCF) is the biggest shared factor. Cycles, gears and schedules use LCM."
+        tip: Clap rhythms in 2s and 3s together to hear the LCM of 6.
+        q:
+          - "# LCM of 4 and 6? = 12 :: 4, 8, 12; 6, 12."
+          - "# GCF of 18 and 24? = 6 :: Biggest shared factor."
+          - "# Buses leave every 10 and 15 minutes, both at 8:00. Minutes until they leave together again? = 30 :: LCM(10, 15)."
+        r:
+          - "# LCM of 3 and 5? = 15 :: No smaller common multiple."
+    o:
+      - t: The Gear Train Engineer
+        set: Draw or cut out two gears with 12 and 18 teeth (or use LEGO gears).
+        ask: A clockmaker joins a 12-tooth gear to an 18-tooth gear. Both start with a red mark at the top. How many turns of each until both marks are at the top together? Prove it.
+        mat: ["Paper or LEGO gears", "Markers"]
+        tw: The clockmaker swaps in a 13-tooth gear for the 12. Why does it now take so much longer?
+        r: ["LCM 36 teeth → 3 turns and 2 turns.", "13 and 18 share no factors, so LCM = 234.", "Explains with multiples and prime factors."]
+  - t: Division with Big Numbers
+    id: long-division
+    qtr: 2
+    idea: Division asks how many groups fit. Partial quotients take away big friendly chunks; the long-division algorithm is the same process, tidied up.
+    std: ["CCSS: 4.NBT.B.6 Divide up to 4-digit by 1-digit", "CCSS: 5.NBT.B.6 (extension) Divide by 2-digit divisors", "CCSS: 4.OA.A.3 Interpret remainders", "Singapore Dimensions: 4A Division", "Cambridge Primary: Stage 5 Division"]
+    p:
+      - t: Partial Quotients
+        d: 3
+        tags: [division, partial_quotients, place_value]
+        hook: 'How many 7s are in 952? You don''t need to know at once — start with a big guess like 100 sevens and keep going.'
+        idea: "Subtract **friendly chunks** of the divisor: 100 × 7 = 700 (252 left), 30 × 7 = 210 (42 left), 6 × 7 = 42 (0 left). Quotient = 100 + 30 + 6 = **136**."
+        cpa: ["Share 952 'dollars' among 7 using play money bundles.", "Write the chunks in a ladder.", "952 ÷ 7 = 136."]
+        tip: Any chunk is fine, big or small. Efficiency comes with practice.
+        q:
+          - "# 864 ÷ 6 = ? = 144 :: 100 × 6, 40 × 6, 4 × 6."
+          - "# 1,000 ÷ 8 = ? = 125 :: 8 × 125 = 1,000."
+          - "? First good chunk for 735 ÷ 5 | 10 × 5 | *100 × 5 | 1000 × 5 | 2 × 5 :: 500 fits in 735."
+        r:
+          - "# 456 ÷ 4 = ? = 114 :: 400 ÷ 4 + 56 ÷ 4."
+      - t: The Long Division Algorithm
+        d: 4
+        tags: [division, algorithm, place_value]
+        hook: '"Divide, multiply, subtract, bring down." Here''s why those four steps actually work.'
+        idea: "Long division works place by place: divide the **hundreds**, then trade leftovers into tens, then ones. `957 ÷ 4`: 9 hundreds ÷ 4 = 2 hundreds (1 left → 15 tens), 15 ÷ 4 = 3 tens (3 left → 37 ones), 37 ÷ 4 = 9 R1 → **239 R1**."
+        tip: Use place-value discs once to show 'bring down' is really 'trade remainders down'.
+        q:
+          - "# 738 ÷ 3 = ? = 246 :: 7÷3 = 2 r1; 13÷3 = 4 r1; 18÷3 = 6."
+          - "? 957 ÷ 4 = | 239 | *239 R1 | 240 | 238 R5 :: 4 × 239 = 956."
+          - "# 2,016 ÷ 8 = ? = 252 :: 20÷8 = 2 r4; 41÷8 = 5 r1; 16÷8 = 2."
+        r:
+          - "# 525 ÷ 5 = ? = 105 :: Watch the 0 in the tens."
+      - t: Remainders in Real Problems
+        d: 4
+        tags: [division, remainders, word_problems]
+        int: [travel, food]
+        hook: 'The same calculation — 100 ÷ 8 = 12 R4 — can mean 12, 13, 12½ or "4 left over". The story decides.'
+        idea: "Interpret remainders: **round up** (13 boxes needed), **ignore** (12 full boxes), **use the remainder** (4 leftover), or **share it** as a fraction (12½ pizzas each)."
+        tip: For each answer ask 'does the remainder make sense in the story?'
+        q:
+          - "# 100 students, 8 per table. Tables needed? = 13 :: 12 R4 → one more table."
+          - "# Ribbon 100 cm, cut 8 cm bows. Full bows? = 12 :: Leftover 4 cm can't make a bow."
+          - "? 9 kids share 30 cookies, cutting leftovers. Each gets | 3 | 4 | *3 and 1/3 | 3 R3 :: 30 ÷ 9 = 3 3/9 = 3 1/3."
+        r:
+          - "# 50 eggs, cartons of 12. Full cartons? = 4 :: 2 eggs left."
+    o:
+      - t: The Food Bank Logistics Manager
+        set: Card — 1,284 cans arrive; boxes hold 12 cans; trucks hold 25 boxes.
+        ask: Plan how many boxes and trucks the food bank needs. Show your division and explain every remainder decision.
+        mat: ["Logistics card", "Paper"]
+        tw: Volunteers want each of 9 shelters to get the same number of boxes. How many boxes each, and what happens to the extras?
+        r: ["107 boxes, 5 trucks (rounding up).", "107 ÷ 9 = 11 R8 and proposes a fair use for 8 extra boxes.", "Explains why each remainder is handled differently."]
+  - t: Fraction Operations
+    id: fraction-operations
+    qtr: 2
+    idea: Fractions with the same unit add like apples. Equivalent fractions let you change units, and multiplying a fraction by a whole number is repeated addition.
+    std: ["CCSS: 4.NF.A.1-2 Equivalence and comparison", "CCSS: 4.NF.B.3 Add and subtract with like denominators", "CCSS: 4.NF.B.4 Multiply a fraction by a whole number", "CCSS: 5.NF.A.1 (extension) Unlike denominators", "Singapore Dimensions: 4B Fractions", "Cambridge Primary: Stage 5 Fractions"]
+    p:
+      - t: Adding Fractions with Like Units
+        d: 3
+        tags: [fractions, addition, units]
+        int: [cooking]
+        hook: 3 eighths of a pizza plus 2 eighths of a pizza. Is that 5/16? Your stomach knows the answer is 5/8.
+        idea: "The denominator is the **unit** (eighths). Add the numerators and keep the unit: `3/8 + 2/8 = 5/8`. Just as 3 apples + 2 apples = 5 apples, never 5 'double-apples'."
+        cpa: ["Combine paper eighths of a circle.", "Draw a fraction bar and shade 3 then 2 more eighths.", "3/8 + 2/8 = 5/8."]
+        tip: Say the unit as a word ('three eighths plus two eighths'). The mistake vanishes.
+        q:
+          - "? 4/9 + 3/9 = | 7/18 | *7/9 | 1/9 | 12/9 :: Same unit, add counts."
+          - "? 7/10 − 4/10 = | *3/10 | 3/0 | 11/10 | 3/20 :: Subtract the counts."
+          - "? 5/6 + 4/6 = | 9/12 | *1 3/6 (= 1 1/2) | 9/36 | 1/6 :: 9/6 is more than a whole."
+        r:
+          - "? 2/5 + 2/5 = | 4/10 | *4/5 | 2/5 | 1 :: Fifths."
+      - t: Mixed Numbers
+        d: 3
+        tags: [fractions, mixed_numbers, improper_fractions]
+        hook: A recipe needs 1 3/4 cups of flour, and you only have a 1/4 cup scoop. How many scoops?
+        idea: "A **mixed number** has a whole part and a fraction: `1 3/4 = 4/4 + 3/4 = 7/4`. Convert either way. Add mixed numbers by adding wholes and fractions, then regroup."
+        cpa: ["Count quarter-cup scoops of rice into a 1¾ cup measure.", "Draw 1 whole + 3 quarters as a bar.", "1 3/4 = 7/4."]
+        tip: Real measuring cups. Cooking makes mixed numbers concrete.
+        q:
+          - "# 2 1/3 as an improper fraction has numerator ? (over 3) = 7 :: 6/3 + 1/3."
+          - "? 11/4 as a mixed number | 2 1/4 | *2 3/4 | 3 1/4 | 1 3/4 :: 8/4 = 2, plus 3/4."
+          - "? 1 2/5 + 2 4/5 = | 3 6/5 only | *4 1/5 | 3 2/5 | 4 6/10 :: 3 + 6/5 = 4 1/5."
+        r:
+          - "# How many 1/4 scoops make 1 3/4 cups? = 7 :: 7/4."
+      - t: Fraction × Whole Number
+        d: 3
+        tags: [fractions, multiplication]
+        int: [food]
+        hook: Each kid drinks 2/3 of a cup of juice. Six kids. How many cups?
+        idea: "`6 × 2/3` means six groups of 2/3: `2/3 + 2/3 + … = 12/3 = 4` cups. Shortcut: multiply the numerator by the whole number and keep the unit."
+        cpa: ["Pour 2/3 cups six times into a measuring jug.", "Draw 6 bars each with 2 of 3 parts shaded.", "6 × 2/3 = 12/3 = 4."]
+        tip: Connect it back to 'groups of' from Grade 3 multiplication.
+        q:
+          - "? 4 × 3/5 = | 12/20 | *12/5 = 2 2/5 | 7/5 | 3/20 :: Four groups of 3 fifths."
+          - "# 9 × 1/3 = ? = 3 :: 9/3."
+          - "? 5 × 3/4 lies between | 2 and 3 | *3 and 4 | 4 and 5 | 1 and 2 :: 15/4 = 3 3/4."
+        r:
+          - "# 8 × 3/4 = ? = 6 :: 24/4."
+      - t: Unlike Denominators (Common Units)
+        d: 5
+        x: 1
+        tags: [fractions, common_denominators]
+        hook: 1/2 + 1/3 — you can't add halves and thirds directly. But you can turn them both into sixths.
+        idea: "Rename with a **common denominator** (a common multiple): `1/2 = 3/6`, `1/3 = 2/6`, so `1/2 + 1/3 = 5/6`. This links fractions to LCM."
+        tip: Fraction bars stacked under each other show why sixths work for both.
+        q:
+          - "? 1/4 + 1/2 = | 2/6 | *3/4 | 2/4 | 1/8 :: 1/4 + 2/4."
+          - "? 2/3 + 1/6 = | 3/9 | *5/6 | 3/6 | 1/2 :: 4/6 + 1/6."
+          - "? 3/4 − 1/3 = | 2/1 | *5/12 | 2/12 | 1/2 :: 9/12 − 4/12."
+        r:
+          - "? 1/2 + 1/4 = | *3/4 | 2/6 | 1/6 | 2/4 :: 2/4 + 1/4."
+    o:
+      - t: The Recipe Scaler
+        set: Recipe card for 4 people — 1 3/4 cups flour, 2/3 cup milk, 1/2 cup sugar, 3/4 tsp salt.
+        ask: Your family is hosting 12 people. Scale every ingredient, show your work with mixed numbers, and say which measuring cups you'd use.
+        mat: ["Recipe card", "Measuring cups (optional)"]
+        tw: You only have 4 1/2 cups of flour. Is that enough? If not, how many people can you actually serve?
+        r: ["Triples correctly (5 1/4, 2, 1 1/2, 2 1/4).", "Determines flour is short and reasons about serving fewer people.", "Explains with units and mixed numbers."]
+  - t: Decimals & Money
+    id: decimals
+    qtr: 3
+    idea: Decimals are fractions with tenths and hundredths units, written in place-value columns to the right of the ones.
+    std: ["CCSS: 4.NF.C.5-7 Decimal notation and comparison", "CCSS: 5.NBT.A.3 (extension) Thousandths", "CCSS: 5.NBT.B.7 (extension) Add and subtract decimals", "Singapore Dimensions: 4B Decimals", "Cambridge Primary: Stage 5 Decimals"]
+    p:
+      - t: Tenths & Hundredths
+        d: 3
+        tags: [decimals, place_value, fractions]
+        int: [sports]
+        hook: Olympic sprinters win by 0.01 seconds — one hundredth. How tiny is that?
+        idea: "Place value continues right of the decimal point: **tenths**, then **hundredths**. `0.7 = 7/10`, `0.07 = 7/100`, `0.70 = 70/100 = 7/10`."
+        cpa: ["Shade a 10 × 10 grid: one column = 0.1, one square = 0.01.", "Write the place-value chart with ones . tenths hundredths.", "0.35 = 35/100 = 3 tenths + 5 hundredths."]
+        tip: Money is the best decimal model — dimes are tenths, pennies are hundredths of a dollar.
+        q:
+          - "? 0.6 = | 6/100 | *6/10 | 60/10 | 6 :: Six tenths."
+          - "? Which equals 0.40? | *0.4 | 0.04 | 4.0 | 40 :: Trailing zero adds nothing."
+          - "? 3/100 as a decimal | 0.3 | *0.03 | 3.00 | 0.300 :: Hundredths place."
+        r:
+          - "? 0.25 means | 25 tenths | *25 hundredths | 2.5 | 25 ones :: Hundredths."
+      - t: Comparing & Ordering Decimals
+        d: 3
+        tags: [decimals, comparison, number_line]
+        hook: Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.
+        idea: "Line up the decimal points and compare place by place, or rewrite with the same number of digits: `0.50 vs 0.45` → 50 hundredths > 45 hundredths. More digits doesn't mean bigger."
+        tip: Use money: 50 cents vs 45 cents. The misconception disappears.
+        q:
+          - "? Biggest? | 0.45 | *0.5 | 0.405 | 0.09 :: 0.50 is greatest."
+          - "> Order smallest to largest | 0.09 | 0.2 | 0.25 | 0.3 :: Compare tenths first."
+          - "? 1.07 vs 1.7 | 1.07 is bigger | *1.7 is bigger | equal | can't tell :: 1.70 > 1.07."
+        r:
+          - "? Smallest? | 0.8 | *0.08 | 0.18 | 0.81 :: 8 hundredths."
+      - t: Adding & Subtracting Decimals
+        d: 4
+        tags: [decimals, addition, subtraction, money]
+        int: [markets]
+        hook: Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?
+        idea: "Line up the **decimal points** so tenths add to tenths and hundredths to hundredths. Fill empty places with zeros: `12.4 = 12.40`. `3.75 + 12.40 + 0.99 = 17.14`."
+        tip: Real receipts make great practice — check the store's maths!
+        q:
+          - "# 3.75 + 12.40 + 0.99 = ? = 17.14 :: Line up the points."
+          - "# 10 − 3.45 = ? = 6.55 :: 10.00 − 3.45."
+          - "? 2.5 + 0.35 = | 0.60 | 2.40 | *2.85 | 5.85 :: 2.50 + 0.35."
+        r:
+          - "# 5.2 − 1.75 = ? = 3.45 :: 5.20 − 1.75."
+    o:
+      - t: The Corner Store Cashier
+        set: Make a price list — milk $3.49, bread $2.75, apples $4.20, juice $1.99 — and play money.
+        ask: A customer buys one of each and pays with a $20 bill. Ring it up, count back the change using the fewest coins and bills, and explain your method.
+        mat: ["Price list", "Play money including coins"]
+        tw: The customer has a coupon for $0.75 off any item over $4. Recalculate the change.
+        r: ["Total $12.43, change $7.57.", "Applies coupon to apples → change $8.32.", "Counts up change efficiently and explains place value."]
+  - t: Angles & Geometry
+    id: angles
+    qtr: 3
+    idea: An angle measures turn. Angles add, lines have relationships, and shapes are classified by their angles and sides.
+    std: ["CCSS: 4.MD.C.5-7 Angle concepts and measurement", "CCSS: 4.G.A.1-3 Lines, angles, symmetry", "Singapore Dimensions: 4B Geometry", "Cambridge Primary: Stage 5 Geometry", "Beast Academy: 4C Geometry"]
+    p:
+      - t: Angles Measure Turn
+        d: 3
+        tags: [angles, degrees, protractor]
+        int: [sports, skateboarding]
+        hook: Skateboarders talk about a '180' and a '360'. They're talking about angles!
+        idea: "An **angle** measures turn in **degrees**: a full turn is 360°, a straight line 180°, a right angle 90°. Angles less than 90° are **acute**, more than 90° (but under 180°) are **obtuse**. Use a **protractor** to measure."
+        cpa: ["Turn your body 90°, 180°, 360°.", "Draw angles and measure with a protractor.", "Acute < 90° = right < obtuse < 180° = straight."]
+        tip: Practice lining up the protractor's centre on the vertex. That's where most errors come from.
+        q:
+          - "? A 120° angle is | acute | right | *obtuse | straight :: Between 90 and 180."
+          - "# A quarter turn is how many degrees? = 90 :: 360 ÷ 4."
+          - "# The hands of a clock at 3:00 make what angle? = 90 :: A quarter of the face."
+        r:
+          - "? 45° is | *acute | obtuse | right | reflex :: Less than 90."
+      - t: Angle Arithmetic
+        d: 4
+        tags: [angles, missing_angles, reasoning]
+        int: [puzzles]
+        hook: Two angles sit side by side on a straight line. One is 65°. You can find the other without a protractor.
+        idea: "Angles **add**. Angles on a straight line sum to **180°**; around a point to **360°**. In any triangle, angles sum to **180°**. Use these facts to find missing angles."
+        cpa: ["Tear the corners off a paper triangle and line them up on a straight edge.", "Draw diagrams and label known angles.", "Missing = 180 − known."]
+        tip: The torn-triangle demo proves the 180° fact without words.
+        q:
+          - "# Angles on a straight line: 65° and ?° = 115 :: 180 − 65."
+          - "# A triangle has angles 50° and 60°. The third? = 70 :: 180 − 110."
+          - "# Around a point: 90°, 120°, ?° = 150 :: 360 − 210."
+        r:
+          - "# A right triangle has one angle of 35°. The other acute angle? = 55 :: 180 − 90 − 35."
+      - t: Lines, Symmetry & Classifying Triangles
+        d: 3
+        tags: [geometry, parallel, perpendicular, symmetry, triangles]
+        int: [art]
+        hook: Railway tracks never meet. A plus sign makes perfect corners. A butterfly is the same on both sides. Geometry is everywhere.
+        idea: "**Parallel** lines never meet; **perpendicular** lines meet at 90°. A **line of symmetry** folds a shape into matching halves. Triangles are classified by sides (equilateral, isosceles, scalene) and angles (acute, right, obtuse)."
+        tip: Hunt for parallel and perpendicular lines in your house and street.
+        q:
+          - "? A triangle with sides 5, 5, 8 is | equilateral | *isosceles | scalene | right always :: Two equal sides."
+          - "# How many lines of symmetry does a square have? = 4 :: 2 diagonals + 2 midlines."
+          - "? Can a triangle have two right angles? | Yes | *No — angles would already total 180° | Sometimes | Only big ones :: 90 + 90 leaves 0."
+        r:
+          - "? Perpendicular lines meet at | 45° | *90° | 180° | never :: Right angles."
+    o:
+      - t: The Skate Park Ramp Designer
+        set: Grid paper, protractor and ruler.
+        ask: Design a skate park layout with at least one ramp at an acute angle, two parallel rails, a perpendicular crossing path and one symmetrical feature. Label every angle and explain why each is safe or fun.
+        mat: ["Grid paper", "Protractor", "Ruler"]
+        tw: Safety rules say no ramp may be steeper than 30°. A ramp's base angle is 35°. What changes, and what happens to the angle at the top of its triangular side?
+        r: ["Correct use of geometric vocabulary and labelled angles.", "Adjusts ramp to ≤ 30° and computes the new top angle with 180° sum.", "Justifies design choices clearly."]
+  - t: Measurement & Data
+    id: measurement-data
+    qtr: 4
+    idea: Converting units is multiplying or dividing by the conversion factor. Data with fractions can be plotted and analysed to answer real questions.
+    std: ["CCSS: 4.MD.A.1-2 Conversions and word problems", "CCSS: 4.MD.A.3 Area and perimeter formulas", "CCSS: 4.MD.B.4 Line plots with fractions", "Singapore Dimensions: 4B Measurement", "Cambridge Primary: Stage 5 Measure and Statistics"]
+    p:
+      - t: Converting Units
+        d: 3
+        tags: [measurement, conversion, ratios]
+        int: [sports, travel]
+        hook: A marathon is about 42 kilometres. How many metres is that? How many football fields?
+        idea: "Bigger unit → smaller unit: **multiply** (1 km = 1,000 m, so 42 km = 42,000 m). Smaller → bigger: **divide**. Make a **conversion table**: 1 ft = 12 in, 1 yd = 3 ft, 1 hr = 60 min, 1 kg = 1,000 g."
+        tip: Use real contexts: his height in cm and mm, trip distances in km and m.
+        q:
+          - "# 5 ft = ? in = 60 :: 5 × 12."
+          - "# 3,500 m = ? km (decimal) = 3.5 :: 3,500 ÷ 1,000."
+          - "# 2 h 15 min = ? min = 135 :: 120 + 15."
+        r:
+          - "# 4 kg = ? g = 4000 :: × 1,000."
+      - t: Area & Perimeter Formulas
+        d: 3
+        tags: [area, perimeter, formulas]
+        hook: A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.
+        idea: "Rectangles: **A = l × w**, **P = 2l + 2w** (or 2 × (l + w)). Use them backwards to find a missing side, and split composite shapes into rectangles."
+        q:
+          - "# Area 48, length 8. Perimeter? = 28 :: w = 6, P = 2(8 + 6)."
+          - "# A square has perimeter 36. Its area? = 81 :: Side 9."
+          - "# An L-shape: 10 × 4 rectangle plus a 3 × 3 square attached. Total area? = 49 :: 40 + 9."
+        tip: Have him sketch every problem, even when the picture seems obvious.
+        r:
+          - "# Rectangle 7 × 5. Perimeter? = 24 :: 2 × 12."
+      - t: Line Plots with Fractions
+        d: 4
+        tags: [data, line_plot, fractions]
+        int: [nature, science]
+        hook: You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?
+        idea: "**Line plots** with fraction scales (0, 1/4, 1/2, 3/4, 1…) show measurement data. Use fraction operations to find totals, differences and the **range**."
+        tip: Real measuring (leaf lengths, pencil stubs) gives authentic messy data.
+        q:
+          - "? Data: 1/4, 1/2, 1/2, 3/4, 1/2. Most common? | 1/4 | *1/2 | 3/4 | 1 :: Three times."
+          - "? Range of 1/4 to 1 1/4 | 1/4 | *1 | 1 1/2 | 5/4 only :: 1 1/4 − 1/4."
+          - "? Total of 1/2, 1/2, 3/4, 1/4 | 1 | 1 1/2 | *2 | 2 1/4 :: 2/4 + 2/4 + 3/4 + 1/4 = 8/4."
+        r:
+          - "? Difference between longest 1 and shortest 1/4 | *3/4 | 1/2 | 1 1/4 | 1/4 :: 1 − 1/4."
+    o:
+      - t: The Garden Bed Contractor
+        set: Grid paper. A client brief — 'Two raised beds, total area 60 sq ft, using at most 40 ft of edging boards.'
+        ask: Design two rectangular beds that meet the brief. Show the formulas, check both constraints, and convert the edging length to inches for the lumber store.
+        mat: ["Grid paper", "Ruler"]
+        tw: The lumber store sells edging only in 8-foot boards. How many boards do you buy, and how much is wasted?
+        r: ["Beds meet both constraints with correct A and P.", "Divides and rounds up boards; computes waste.", "Explains formulas and unit conversion."]
+  - t: Algebraic Thinking & Counting
+    id: algebra-counting
+    qtr: 4
+    idea: Letters stand for unknown numbers, equations are balances, and organised counting reveals how many possibilities exist.
+    std: ["CCSS: 4.OA.A.3 Multistep problems with a letter for the unknown", "CCSS: 4.OA.C.5 Generate and analyse patterns", "CCSS: 6.EE.A.2 (extension) Expressions with variables", "Beast Academy: 4D Counting", "Gifted: MathCounts counting principle", "Cambridge Primary Mathematics: Stage 5–6 Algebra — sequences and expressions"]
+    p:
+      - t: Variables & Expressions
+        d: 3
+        tags: [algebra, variables, expressions]
+        int: [games]
+        hook: A video game gives 5 points per coin plus a 20-point bonus. Write one rule that works for any number of coins.
+        idea: "A **variable** (like n) stands for a number that can change. An **expression** combines numbers and variables: `5n + 20`. **Evaluate** it by substituting: n = 7 → 5 × 7 + 20 = 55."
+        tip: Write expressions for real family situations (allowance + chores).
+        q:
+          - "# Evaluate 5n + 20 when n = 7. = 55 :: 35 + 20."
+          - "? 'Three more than twice a number' is | 3n + 2 | *2n + 3 | 2(n + 3) | n + 5 :: Twice the number, then add 3."
+          - "# Evaluate 4(x − 2) when x = 10. = 32 :: 4 × 8."
+        r:
+          - "# Evaluate 3k − 1 when k = 6. = 17 :: 18 − 1."
+      - t: Solving Equations as Balances
+        d: 4
+        tags: [algebra, equations, balance]
+        hook: '3 mystery bags and 4 marbles balance 19 marbles. How many marbles are in each bag?'
+        idea: "An **equation** is a balance: `3b + 4 = 19`. Do the same to both sides: subtract 4 → `3b = 15`; divide by 3 → `b = 5`. **Check** by substituting back."
+        cpa: ["Use paper bags and marbles on a real or drawn balance.", "Draw the balance and cross out equal items from both sides.", "3b + 4 = 19 → b = 5."]
+        tip: Always check by substituting. Make it a habit, not an afterthought.
+        q:
+          - "# 3b + 4 = 19. b = ? = 5 :: Subtract 4, divide by 3."
+          - "# 2x − 7 = 15. x = ? = 11 :: Add 7, divide by 2."
+          - "# 5(y + 1) = 40. y = ? = 7 :: Divide by 5, then subtract 1."
+        r:
+          - "# 4m + 2 = 30. m = ? = 7 :: 28 ÷ 4."
+      - t: The Counting Principle
+        d: 4
+        tags: [combinatorics, counting_principle, tree_diagrams]
+        int: [food, games]
+        hook: An ice cream shop has 5 flavours, 3 cones and 4 toppings. How many different single-scoop orders are possible?
+        idea: "If one choice has **a** options and the next has **b**, together there are **a × b**. A **tree diagram** shows why. 5 × 3 × 4 = **60** orders."
+        cpa: ["List outfits from 3 shirts and 2 pants with real clothes.", "Draw the tree diagram.", "Total = 3 × 2 = 6."]
+        tip: Draw the tree for small cases until the multiplication rule feels obvious.
+        q:
+          - "# 4 shirts, 3 pants, 2 hats. Outfits? = 24 :: 4 × 3 × 2."
+          - "# How many 3-digit codes use digits 1–5 if digits may repeat? = 125 :: 5 × 5 × 5."
+          - "# How many ways can 4 runners finish 1st, 2nd and 3rd? = 24 :: 4 × 3 × 2."
+        r:
+          - "# 3 breads, 4 fillings. Sandwiches? = 12 :: 3 × 4."
+      - t: Handshakes & Hidden Patterns
+        d: 5
+        x: 1
+        tags: [combinatorics, patterns, triangular_numbers]
+        int: [puzzles]
+        hook: At a party of 10 people, everyone shakes hands with everyone once. How many handshakes?
+        idea: "Each of 10 people shakes 9 hands → 90, but each handshake is counted twice → **45**. The handshake numbers (1, 3, 6, 10, 15…) are **triangular numbers**: n(n − 1) ÷ 2."
+        tip: Act it out with 3, 4 and 5 people (or toys) and record the pattern.
+        q:
+          - "# Handshakes among 6 people? = 15 :: 6 × 5 ÷ 2."
+          - "# A round-robin chess tournament has 8 players. Games? = 28 :: 8 × 7 ÷ 2."
+          - "@ Why do we divide by 2 in the handshake problem? | Each shake counted twice | A–B same as B–A | Avoid double counting"
+        r:
+          - "# Handshakes among 4 people? = 6 :: 4 × 3 ÷ 2."
+    o:
+      - t: The Pizza Shop Menu Mathematician
+        set: Menu card — 3 crusts, 4 sauces, 6 toppings (choose any 1 topping).
+        ask: The owner claims the shop offers 'over 100 different pizzas'. Check the claim, show your counting method, and write an expression for the total if she adds t more toppings.
+        mat: ["Menu card", "Paper"]
+        tw: Customers can now choose two different toppings (order doesn't matter). How many pizzas now?
+        r: ["3 × 4 × 6 = 72, claim false; expression 12(6 + t).", "Two toppings: 15 pairs → 3 × 4 × 15 = 180.", "Explains the counting principle and avoiding double counting."]

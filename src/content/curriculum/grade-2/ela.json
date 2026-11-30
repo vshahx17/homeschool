@@ -24,7 +24,7 @@
           "ref": "L.2.6 Use adjectives and adverbs to describe"
         },
         {
-          "framework": "MCT-style",
+          "framework": "MCT (approach)",
           "ref": "Parts of speech and parts of sentence, taught conceptually"
         },
         {
@@ -1073,7 +1073,7 @@
           "ref": "L.4.4b Use Greek and Latin affixes and roots (stretch)"
         },
         {
-          "framework": "MCT-style",
+          "framework": "MCT (approach)",
           "ref": "Latin and Greek stems as vocabulary foundation"
         },
         {
@@ -1649,6 +1649,18 @@
         {
           "framework": "Cambridge",
           "ref": "Stage 3 Gp"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.2.1.F Produce and expand simple and compound sentences"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1.A (stretch) Function of nouns, pronouns, verbs, adjectives and adverbs"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Language — written language conventions"
         }
       ],
       "pearls": [
@@ -2384,6 +2396,18 @@
         {
           "framework": "Cambridge",
           "ref": "Stage 3 Ri"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RI.2.5 Use text features to locate information"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RI.2.7 Explain how images contribute to a text"
+        },
+        {
+          "framework": "Singapore EL Syllabus",
+          "ref": "Primary 2 Reading and viewing — information texts"
         }
       ],
       "pearls": [
@@ -2581,6 +2605,18 @@
         {
           "framework": "Cambridge",
           "ref": "Stage 3-4 Gp"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.2.1 Command of grammar and usage"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1.A (stretch) Explain the function of parts of speech"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Language — written language conventions"
         }
       ],
       "pearls": [

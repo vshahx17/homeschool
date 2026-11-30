@@ -1,0 +1,3618 @@
+{
+  "subject": "science",
+  "grade_level": "4",
+  "title": "Applied Science & Engineering",
+  "approach": "Year 3 of the path (advanced Grade 4–5 scope). Every chapter opens with a puzzling phenomenon, builds an explanatory model, and ends in an engineering or investigation challenge. Benchmarked to NGSS 4–5, Cambridge Primary Science Stage 5–6 and the Singapore Primary Science themes (Diversity, Cycles, Systems, Energy, Interactions), with IB PYP inquiry and William & Mary gifted-unit habits: claims from evidence, fair tests, and models that predict.",
+  "chapters": [
+    {
+      "slug": "science-13-energy-collisions",
+      "title": "Energy, Speed & Collisions",
+      "summary": "What Is Energy?. Speed & Energy. Collisions Transfer Energy. Design an Egg-Safe Crash Car.",
+      "big_idea": "Energy is the ability to cause change. It moves from place to place and changes form, but it is never used up. Faster objects carry more energy, and collisions transfer it.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-1 Speed relates to energy"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-3 Energy changes in collisions"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-4 Design a device that converts energy"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 5 Physics — energy transfer"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Energy — forms and conversion"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the world works — energy"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "William & Mary 'Energy Quest' inquiry habits"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-13-1-what-is-energy",
+          "title": "What Is Energy?",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "energy",
+            "energy_forms"
+          ],
+          "interest_tags": [
+            "sports",
+            "cooking"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A rolling bowling ball knocks down pins, a hot stove boils water, and a battery runs a toy. What do they all have in common?",
+            "concept": "**Energy** is what makes things change or move. It comes in forms: **motion** (kinetic), **stored** (in a stretched spring, a raised book, food, fuel), **heat**, **light**, **sound** and **electrical**. Energy can change form but is never destroyed.",
+            "narration": "A rolling bowling ball knocks down pins, a hot stove boils water, and a battery runs a toy. What do they all have in common? Energy is what makes things change or move. It comes in forms: motion (kinetic), stored (in a stretched spring, a raised book, food, fuel), heat, light, sound and electrical. Energy can change form but is never destroyed.",
+            "parent_tip": "Ask 'where did the energy come from, and where did it go?' about everyday things. That question is the whole chapter.",
+            "cpa": {
+              "concrete": "Wind a toy car, then let it go: stored energy becomes motion.",
+              "pictorial": "Draw an energy chain with arrows, such as food → muscles → motion → heat.",
+              "abstract": "Energy in = energy out (some always turns into heat)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A stretched rubber band has",
+                "choices": [
+                  "stored energy",
+                  "no energy",
+                  "only heat energy",
+                  "sound energy"
+                ],
+                "answer": 0,
+                "explain": "Stretching stores energy that becomes motion."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the energy chain for a flashlight",
+                "items": [
+                  "Chemical energy in the battery",
+                  "Electrical energy in the wire",
+                  "Light and heat from the bulb"
+                ],
+                "explain": "Battery → electricity → light."
+              },
+              {
+                "kind": "choice",
+                "prompt": "When a car brakes, its motion energy mostly becomes",
+                "choices": [
+                  "heat in the brakes",
+                  "nothing",
+                  "stored energy",
+                  "light"
+                ],
+                "answer": 0,
+                "explain": "Feel warm brakes after a stop."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Energy can be",
+                "choices": [
+                  "changed from one form to another",
+                  "destroyed",
+                  "created from nothing",
+                  "only motion"
+                ],
+                "answer": 0,
+                "explain": "Energy changes form."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-13-2-speed-energy",
+          "title": "Speed & Energy",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "kinetic_energy",
+            "speed",
+            "fair_test"
+          ],
+          "interest_tags": [
+            "sports",
+            "cars"
+          ],
+          "prerequisites": [
+            "science-13-1-what-is-energy"
+          ],
+          "spark": {
+            "hook": "Rolling a marble gently barely moves a paper cup. Flick it hard and the cup flies. Why does speed matter so much?",
+            "concept": "The **faster** an object moves, the **more motion energy** it has. Doubling speed gives *four times* the energy. A heavier object at the same speed also carries more energy. We measure speed as **distance ÷ time**.",
+            "narration": "Rolling a marble gently barely moves a paper cup. Flick it hard and the cup flies. Why does speed matter so much? The faster an object moves, the more motion energy it has. Doubling speed gives four times the energy. A heavier object at the same speed also carries more energy. We measure speed as distance ÷ time.",
+            "parent_tip": "Insist on 3 trials per height and an average. That's real data practice.",
+            "cpa": {
+              "concrete": "Roll a marble down a ramp from 3 heights into a cup; measure how far the cup slides.",
+              "pictorial": "Make a table and bar graph: ramp height vs. cup distance.",
+              "abstract": "speed = distance ÷ time."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A toy car travels 120 cm in 4 seconds. What is its speed in cm per second?",
+                "answer": 30,
+                "unit": "cm/s",
+                "explain": "120 ÷ 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A marble from a higher ramp pushes a cup farther because",
+                "choices": [
+                  "it is moving faster so has more energy",
+                  "it is heavier",
+                  "the cup is lighter",
+                  "gravity stops"
+                ],
+                "answer": 0,
+                "explain": "Higher start → faster → more energy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "For a fair ramp test you change only",
+                "choices": [
+                  "the marble, cup and ramp",
+                  "the ramp height",
+                  "everything",
+                  "nothing"
+                ],
+                "answer": 1,
+                "explain": "One variable at a time."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A truck and a bike both go 30 km/h. Which has more motion energy?",
+                "choices": [
+                  "The truck",
+                  "The bike",
+                  "Same",
+                  "Neither"
+                ],
+                "answer": 0,
+                "explain": "More mass at the same speed means more energy."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-13-3-collisions-transfer-energy",
+          "title": "Collisions Transfer Energy",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "collisions",
+            "energy_transfer",
+            "sound"
+          ],
+          "interest_tags": [
+            "sports",
+            "cars"
+          ],
+          "prerequisites": [
+            "science-13-2-speed-energy"
+          ],
+          "spark": {
+            "hook": "When two cars bump, there's a crunch, a bang, and both move. Where does all the energy go in a crash?",
+            "concept": "In a **collision**, energy **transfers** from one object to another, and some changes into **sound**, **heat** and changing the shape of objects. Crumple zones in cars are designed to absorb collision energy so people are safer.",
+            "narration": "When two cars bump, there's a crunch, a bang, and both move. Where does all the energy go in a crash? In a collision, energy transfers from one object to another, and some changes into sound, heat and changing the shape of objects. Crumple zones in cars are designed to absorb collision energy so people are safer.",
+            "parent_tip": "Newton's cradle videos are great, but the coin line works on any kitchen table.",
+            "cpa": {
+              "concrete": "Line up 5 coins; flick one into the line and watch the last one move.",
+              "pictorial": "Draw before/after energy arrows for a pool ball collision.",
+              "abstract": "Energy before = energy after (some becomes sound and heat)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A bat hits a ball. Energy moves from",
+                "choices": [
+                  "the bat to the ball",
+                  "the ball to the bat only",
+                  "nowhere",
+                  "the ground"
+                ],
+                "answer": 0,
+                "explain": "The moving bat transfers energy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The 'crack' you hear in a collision shows energy turned into",
+                "choices": [
+                  "sound",
+                  "light",
+                  "stored energy",
+                  "mass"
+                ],
+                "answer": 0,
+                "explain": "Some energy becomes sound."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why a car's crumple zone makes a crash safer.",
+                "look_for": [
+                  "Absorbs energy by bending",
+                  "Less energy reaches passengers",
+                  "Uses 'transfer'"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "After a collision, the total energy",
+                "choices": [
+                  "is the same but spread into other forms",
+                  "disappears",
+                  "doubles",
+                  "is created"
+                ],
+                "answer": 0,
+                "explain": "Energy is conserved."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-13-4-design-egg-safe-crash",
+          "title": "Design an Egg-Safe Crash Car",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering",
+            "energy_transfer",
+            "design"
+          ],
+          "interest_tags": [
+            "building",
+            "cars"
+          ],
+          "prerequisites": [
+            "science-13-3-collisions-transfer-energy"
+          ],
+          "spark": {
+            "hook": "Your mission is to roll a raw egg down a ramp into a wall without cracking it. Can you engineer a crumple zone?",
+            "concept": "Engineers use **criteria** (the egg survives) and **constraints** (only paper, tape and straws). A good bumper **spreads the collision over more time**, so less force hits the egg at once.",
+            "narration": "Your mission is to roll a raw egg down a ramp into a wall without cracking it. Can you engineer a crumple zone? Engineers use criteria (the egg survives) and constraints (only paper, tape and straws). A good bumper spreads the collision over more time, so less force hits the egg at once.",
+            "parent_tip": "Use a hard-boiled egg or a water balloon first. Celebrate the failed tests; they produce the best redesigns."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A good bumper protects the egg by",
+                "choices": [
+                  "making the stop take longer",
+                  "being as hard as possible",
+                  "adding weight",
+                  "going faster"
+                ],
+                "answer": 0,
+                "explain": "Slower stop → gentler force."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a constraint?",
+                "choices": [
+                  "The egg must survive",
+                  "Only 10 straws allowed",
+                  "It must look cool",
+                  "Test 3 times"
+                ],
+                "answer": 1,
+                "explain": "Constraints are limits."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Your first design failed. Describe how you'd use the result to improve it.",
+                "look_for": [
+                  "Identifies where it broke",
+                  "One change at a time",
+                  "Retests"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the engineering cycle",
+                "items": [
+                  "Define the problem",
+                  "Brainstorm",
+                  "Build",
+                  "Test",
+                  "Improve"
+                ],
+                "explain": "The design cycle."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-13-osce-ramp-investigation",
+          "title": "The Ramp Investigation",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Set up a ramp (a book and a board), a marble, a paper cup with a door cut in it, and a ruler.",
+          "scenario_prompt": "Show, with data, how the height of the ramp affects how far the marble pushes the cup. Make a claim and back it with your measurements.",
+          "materials": [
+            "Board or stiff cardboard ramp",
+            "Books to stack",
+            "Marble",
+            "Paper cup with doorway",
+            "Ruler",
+            "Data table"
+          ],
+          "twist_question": "Your friend uses a heavier marble on the low ramp and gets the same result as your light marble on the high ramp. Does that disprove your claim? Explain.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Runs at least 3 heights with repeated trials and reports a correct pattern."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains mass also affects energy, so the friend's test changed two variables."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "States a claim, cites the data, and uses 'speed', 'energy' and 'transfer'."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-14-waves-light-sound",
+      "title": "Waves, Light & Sound",
+      "summary": "Making Waves. Sound Is Vibration. Light, Reflection & Seeing. Codes & Signals.",
+      "big_idea": "Waves carry energy from place to place without carrying matter. Sound is a wave of vibrations; light travels in straight lines and lets us see when it reflects into our eyes.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-1 Wave patterns of amplitude and wavelength"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-2 Light reflecting into the eye allows seeing"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-3 Use patterns to transfer information"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 5 Physics — light and shadows; Stage 6 sound"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Energy — light and heat"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How we express ourselves — sound and signals"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-14-1-making-waves",
+          "title": "Making Waves",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "waves",
+            "amplitude",
+            "wavelength"
+          ],
+          "interest_tags": [
+            "ocean",
+            "music"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A floating duck bobs up and down as waves pass, but it doesn't travel to shore. So what is actually moving?",
+            "concept": "A **wave** moves **energy**, not stuff. Its **amplitude** is how tall it is (more energy). Its **wavelength** is the distance from one peak to the next. **Frequency** is how many waves pass each second.",
+            "narration": "A floating duck bobs up and down as waves pass, but it doesn't travel to shore. So what is actually moving? A wave moves energy, not stuff. Its amplitude is how tall it is (more energy). Its wavelength is the distance from one peak to the next. Frequency is how many waves pass each second.",
+            "parent_tip": "A slinky stretched across the floor shows both side-to-side and push-pull waves.",
+            "cpa": {
+              "concrete": "Shake a jump rope tied to a chair: slow and big, then fast and small.",
+              "pictorial": "Draw a wave and label crest, trough, amplitude and wavelength.",
+              "abstract": "Higher frequency → shorter wavelength."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A wave mainly carries",
+                "choices": [
+                  "energy",
+                  "water to shore",
+                  "air",
+                  "the duck"
+                ],
+                "answer": 0,
+                "explain": "The duck bobs in place."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A bigger amplitude means",
+                "choices": [
+                  "more energy",
+                  "shorter wavelength",
+                  "slower wave",
+                  "less energy"
+                ],
+                "answer": 0,
+                "explain": "Taller wave = more energy."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort into labels",
+                "buckets": [
+                  {
+                    "label": "Height of a wave",
+                    "items": [
+                      "amplitude"
+                    ]
+                  },
+                  {
+                    "label": "Peak to peak distance",
+                    "items": [
+                      "wavelength"
+                    ]
+                  },
+                  {
+                    "label": "Waves per second",
+                    "items": [
+                      "frequency"
+                    ]
+                  }
+                ],
+                "explain": "The three wave measures."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The top of a wave is the",
+                "choices": [
+                  "crest",
+                  "trough",
+                  "amplitude",
+                  "frequency"
+                ],
+                "answer": 0,
+                "explain": "Crest is the peak."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-14-2-sound-is-vibration",
+          "title": "Sound Is Vibration",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "sound",
+            "vibration",
+            "pitch"
+          ],
+          "interest_tags": [
+            "music"
+          ],
+          "prerequisites": [
+            "science-14-1-making-waves"
+          ],
+          "spark": {
+            "hook": "Put your hand on your throat and hum. What do you feel, and what does it have to do with the sound?",
+            "concept": "Sound is made by **vibrations** that push air particles, forming a wave. Faster vibrations make a **higher pitch**; bigger vibrations make a **louder** sound. Sound needs a medium: it can't travel through empty space.",
+            "narration": "Put your hand on your throat and hum. What do you feel, and what does it have to do with the sound? Sound is made by vibrations that push air particles, forming a wave. Faster vibrations make a higher pitch; bigger vibrations make a louder sound. Sound needs a medium: it can't travel through empty space.",
+            "parent_tip": "Make a string telephone with cups. Ask why it works better when the string is tight.",
+            "cpa": {
+              "concrete": "Stretch rubber bands of different thickness across a box and pluck them.",
+              "pictorial": "Fill glasses with different water levels and tap; order them by pitch.",
+              "abstract": "Fast vibration → high pitch; big vibration → loud."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A thinner, tighter guitar string makes a",
+                "choices": [
+                  "higher pitch",
+                  "lower pitch",
+                  "louder sound only",
+                  "no sound"
+                ],
+                "answer": 0,
+                "explain": "It vibrates faster."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Astronauts on a spacewalk can't hear each other directly because",
+                "choices": [
+                  "there's no air to carry sound",
+                  "helmets block light",
+                  "space is cold",
+                  "sound is too slow"
+                ],
+                "answer": 0,
+                "explain": "Sound needs a medium."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Hitting a drum harder makes a sound that is",
+                "choices": [
+                  "louder",
+                  "higher",
+                  "lower",
+                  "quieter"
+                ],
+                "answer": 0,
+                "explain": "Bigger vibration, bigger amplitude."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "All sound comes from",
+                "choices": [
+                  "vibrations",
+                  "light",
+                  "heat",
+                  "magnets"
+                ],
+                "answer": 0,
+                "explain": "Vibrations make sound."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-14-3-light-reflection-seeing",
+          "title": "Light, Reflection & Seeing",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "light",
+            "reflection",
+            "vision"
+          ],
+          "interest_tags": [
+            "space",
+            "art"
+          ],
+          "prerequisites": [
+            "science-14-2-sound-is-vibration"
+          ],
+          "spark": {
+            "hook": "You can't see anything in a pitch-black room, even with your eyes wide open. So what does seeing actually need?",
+            "concept": "Light travels in **straight lines**. We see an object when light **reflects** off it **into our eyes**. Mirrors reflect at the same angle light comes in. Light can also be **absorbed** (dark things) or **bent** (refraction), like a straw that looks broken in water.",
+            "narration": "You can't see anything in a pitch-black room, even with your eyes wide open. So what does seeing actually need? Light travels in straight lines. We see an object when light reflects off it into our eyes. Mirrors reflect at the same angle light comes in. Light can also be absorbed (dark things) or bent (refraction), like a straw that looks broken in water.",
+            "parent_tip": "The common misconception is that light comes out of our eyes. Keep asking where the light starts.",
+            "cpa": {
+              "concrete": "Bounce a flashlight beam off a mirror to hit a target.",
+              "pictorial": "Draw ray diagrams: light source → object → eye.",
+              "abstract": "Angle in = angle out for a mirror."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order how you see a book",
+                "items": [
+                  "Light leaves the lamp",
+                  "Light hits the book",
+                  "Light reflects into your eye",
+                  "Your brain makes the image"
+                ],
+                "explain": "Light source → object → eye."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A straw looks bent in a glass of water because light",
+                "choices": [
+                  "bends as it moves from water to air",
+                  "is absorbed",
+                  "reflects off the glass only",
+                  "stops"
+                ],
+                "answer": 0,
+                "explain": "That's refraction."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Dark clothes feel hotter in sunlight because they",
+                "choices": [
+                  "absorb more light",
+                  "reflect more light",
+                  "make light",
+                  "are heavier"
+                ],
+                "answer": 0,
+                "explain": "Absorbed light becomes heat."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "We see objects because light",
+                "choices": [
+                  "reflects from them into our eyes",
+                  "leaves our eyes",
+                  "stays inside objects",
+                  "is sound"
+                ],
+                "answer": 0,
+                "explain": "Light enters the eye."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-14-4-codes-signals",
+          "title": "Codes & Signals",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "signals",
+            "information",
+            "patterns",
+            "binary"
+          ],
+          "interest_tags": [
+            "coding",
+            "spy",
+            "space"
+          ],
+          "prerequisites": [
+            "science-14-3-light-reflection-seeing"
+          ],
+          "spark": {
+            "hook": "Ships used flashing lights to talk at night, and today your Wi-Fi sends movies through the air. How can a pattern of waves carry a message?",
+            "concept": "Information can be sent as **patterns**: Morse code (dots and dashes), drum signals, or **digital** signals of on/off (1s and 0s). Digital signals are reliable because a little noise can't turn a 1 into a 0 easily.",
+            "narration": "Ships used flashing lights to talk at night, and today your Wi-Fi sends movies through the air. How can a pattern of waves carry a message? Information can be sent as patterns: Morse code (dots and dashes), drum signals, or digital signals of on/off (1s and 0s). Digital signals are reliable because a little noise can't turn a 1 into a 0 easily.",
+            "parent_tip": "Send each other messages with a flashlight in Morse. Connects directly to the binary Pearl in Digital Making."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Morse code 'SOS' is ... --- ... It uses",
+                "choices": [
+                  "patterns of short and long signals",
+                  "colors",
+                  "words",
+                  "numbers only"
+                ],
+                "answer": 0,
+                "explain": "Dots and dashes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A digital signal uses",
+                "choices": [
+                  "two states, like on and off",
+                  "smooth changing waves only",
+                  "colors",
+                  "smells"
+                ],
+                "answer": 0,
+                "explain": "1s and 0s."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a 3-flash code for 'yes', 'no' and 'help', and explain why it won't get mixed up.",
+                "look_for": [
+                  "Three distinct patterns",
+                  "Explains clarity",
+                  "Mentions noise or errors"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Wi-Fi sends information using",
+                "choices": [
+                  "radio waves carrying digital patterns",
+                  "wires only",
+                  "sound",
+                  "magnets"
+                ],
+                "answer": 0,
+                "explain": "Patterns on waves."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-14-osce-periscope-challenge",
+          "title": "The Periscope Challenge",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide two small mirrors, a long cardboard tube or milk carton, tape and scissors.",
+          "scenario_prompt": "Build a periscope that lets you see over a wall (the couch). Draw a ray diagram that shows how the light reaches your eye.",
+          "materials": [
+            "2 small mirrors",
+            "Milk carton or tube",
+            "Tape",
+            "Scissors",
+            "Paper for ray diagram"
+          ],
+          "twist_question": "A friend says your periscope works because your eye sends out a beam that bounces off the mirrors. How would you prove them wrong?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds a working periscope with mirrors at matching angles."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses the dark-room idea: no light source, no image, so light comes into the eye."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Ray diagram shows straight lines and equal reflection angles, explained aloud."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-15-earths-surface",
+      "title": "Earth's Changing Surface",
+      "summary": "Rocks & the Rock Cycle. Weathering, Erosion & Deposition. Reading Rock Layers. Earthquakes, Volcanoes & Maps.",
+      "big_idea": "Earth's surface is shaped by slow forces (weathering, erosion, deposition) and fast ones (earthquakes, volcanoes, floods). Rock layers and fossils record its history.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-ESS1-1 Rock layers and fossils show change over time"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-ESS2-1 Weathering and erosion"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-ESS2-2 Patterns in Earth features using maps"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-ESS3-2 Reduce impacts of natural hazards"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4–5 Earth and Space — rocks and soils, planet Earth"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Cycles — rock and water"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the planet — natural hazards"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-15-1-rocks-rock-cycle",
+          "title": "Rocks & the Rock Cycle",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rocks",
+            "rock_cycle"
+          ],
+          "interest_tags": [
+            "nature",
+            "collecting"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "The rock in your garden may once have been melted lava, or the bottom of an ancient sea. How can a rock change from one kind to another?",
+            "concept": "There are three rock families. **Igneous** rocks form from cooled melted rock (granite, basalt). **Sedimentary** rocks form from layers of pressed sediment (sandstone, limestone). **Metamorphic** rocks form when heat and pressure change rocks (marble). The **rock cycle** turns each into the others over millions of years.",
+            "narration": "The rock in your garden may once have been melted lava, or the bottom of an ancient sea. How can a rock change from one kind to another? There are three rock families. Igneous rocks form from cooled melted rock (granite, basalt). Sedimentary rocks form from layers of pressed sediment (sandstone, limestone). Metamorphic rocks form when heat and pressure change rocks (marble). The rock cycle turns each into the others over millions of years.",
+            "parent_tip": "A rock-collecting walk plus a cheap streak plate makes this tangible.",
+            "cpa": {
+              "concrete": "Make 'sedimentary' layers with sand, gravel and soil in a jar.",
+              "pictorial": "Draw the rock cycle as a loop with arrows labelled melt, cool, erode, press, heat.",
+              "abstract": "Igneous, sedimentary, metamorphic."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Rock formed from cooled lava is",
+                "choices": [
+                  "igneous",
+                  "sedimentary",
+                  "metamorphic",
+                  "fossil"
+                ],
+                "answer": 0,
+                "explain": "Fire-formed."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the rocks",
+                "buckets": [
+                  {
+                    "label": "Igneous",
+                    "items": [
+                      "granite",
+                      "basalt"
+                    ]
+                  },
+                  {
+                    "label": "Sedimentary",
+                    "items": [
+                      "sandstone",
+                      "limestone"
+                    ]
+                  },
+                  {
+                    "label": "Metamorphic",
+                    "items": [
+                      "marble",
+                      "slate"
+                    ]
+                  }
+                ],
+                "explain": "Three rock families."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Fossils are most often found in",
+                "choices": [
+                  "sedimentary rock",
+                  "igneous rock",
+                  "lava",
+                  "metamorphic rock only"
+                ],
+                "answer": 0,
+                "explain": "Layers bury and preserve them."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Heat and pressure turn limestone into",
+                "choices": [
+                  "marble",
+                  "granite",
+                  "sand",
+                  "lava"
+                ],
+                "answer": 0,
+                "explain": "Metamorphic change."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-15-2-weathering-erosion-deposition",
+          "title": "Weathering, Erosion & Deposition",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "weathering",
+            "erosion",
+            "deposition"
+          ],
+          "interest_tags": [
+            "nature",
+            "ocean"
+          ],
+          "prerequisites": [
+            "science-15-1-rocks-rock-cycle"
+          ],
+          "spark": {
+            "hook": "The Grand Canyon is over a kilometre deep. A river carved it. How can water cut through solid rock?",
+            "concept": "**Weathering** breaks rock into pieces (ice, roots, rain, wind). **Erosion** carries the pieces away (water, wind, ice, gravity). **Deposition** drops them somewhere new, building deltas, beaches and sand dunes. Slow processes over long time make huge changes.",
+            "narration": "The Grand Canyon is over a kilometre deep. A river carved it. How can water cut through solid rock? Weathering breaks rock into pieces (ice, roots, rain, wind). Erosion carries the pieces away (water, wind, ice, gravity). Deposition drops them somewhere new, building deltas, beaches and sand dunes. Slow processes over long time make huge changes.",
+            "parent_tip": "Do the tray twice, once with plants (moss or grass) holding the sand. Ask what changed.",
+            "cpa": {
+              "concrete": "Build a sand hill on a tray and pour water from a cup; watch channels form.",
+              "pictorial": "Sketch before/after and label where sand was removed and dropped.",
+              "abstract": "Weather → erode → deposit."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order what happens to a mountain rock",
+                "items": [
+                  "Weathering breaks it",
+                  "Erosion carries it",
+                  "Deposition drops it",
+                  "It becomes layers of sediment"
+                ],
+                "explain": "The sequence."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Plant roots holding soil on a hill help prevent",
+                "choices": [
+                  "erosion",
+                  "weathering of air",
+                  "earthquakes",
+                  "deposition in space"
+                ],
+                "answer": 0,
+                "explain": "Roots hold soil."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A river delta forms by",
+                "choices": [
+                  "deposition of sediment",
+                  "erosion only",
+                  "volcanoes",
+                  "earthquakes"
+                ],
+                "answer": 0,
+                "explain": "The river drops its load."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Wind carrying sand away is an example of",
+                "choices": [
+                  "erosion",
+                  "deposition",
+                  "igneous rock",
+                  "weathering only"
+                ],
+                "answer": 0,
+                "explain": "Carrying away = erosion."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-15-3-reading-rock-layers",
+          "title": "Reading Rock Layers",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rock_layers",
+            "fossils",
+            "superposition",
+            "deep_time"
+          ],
+          "interest_tags": [
+            "dinosaurs",
+            "detective"
+          ],
+          "prerequisites": [
+            "science-15-2-weathering-erosion-deposition"
+          ],
+          "spark": {
+            "hook": "Scientists found seashell fossils near the top of a mountain. How did sea creatures get up there?",
+            "concept": "In undisturbed rock, **lower layers are older** (superposition). **Fossils** tell what lived there: shells mean an ancient sea, ferns mean a forest. Layers show the land **changed** over time, sometimes rising from the sea floor to become mountains.",
+            "narration": "Scientists found seashell fossils near the top of a mountain. How did sea creatures get up there? In undisturbed rock, lower layers are older (superposition). Fossils tell what lived there: shells mean an ancient sea, ferns mean a forest. Layers show the land changed over time, sometimes rising from the sea floor to become mountains.",
+            "parent_tip": "Treat this as a detective story. Every layer is a clue about a past environment.",
+            "cpa": {
+              "concrete": "Stack coloured clay layers with a toy 'fossil' in each; cut a slice to read it.",
+              "pictorial": "Draw a rock column and label oldest and youngest layers.",
+              "abstract": "Bottom = oldest (unless layers were flipped)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a rock column, the oldest layer is usually",
+                "choices": [
+                  "at the bottom",
+                  "at the top",
+                  "in the middle",
+                  "anywhere"
+                ],
+                "answer": 0,
+                "explain": "Superposition."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Fish fossils in a desert rock layer suggest",
+                "choices": [
+                  "the area was once underwater",
+                  "fish lived in sand",
+                  "fossils move",
+                  "it rained fish"
+                ],
+                "answer": 0,
+                "explain": "Environments change."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how seashells could end up on a mountaintop.",
+                "look_for": [
+                  "Ancient sea floor",
+                  "Layers lifted up over time",
+                  "Uses fossil evidence"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A layer with fern fossils above a layer with shell fossils shows",
+                "choices": [
+                  "sea became land with plants",
+                  "land became sea",
+                  "nothing changed",
+                  "shells grew ferns"
+                ],
+                "answer": 0,
+                "explain": "Read bottom to top."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-15-4-earthquakes-volcanoes-maps",
+          "title": "Earthquakes, Volcanoes & Maps",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "plate_tectonics",
+            "natural_hazards",
+            "maps"
+          ],
+          "interest_tags": [
+            "maps",
+            "disasters",
+            "ocean"
+          ],
+          "prerequisites": [
+            "science-15-3-reading-rock-layers"
+          ],
+          "spark": {
+            "hook": "On a world map, earthquakes and volcanoes line up along the edges of the Pacific Ocean, the 'Ring of Fire'. Why there?",
+            "concept": "Earth's crust is broken into huge **plates** that slowly move. Most **earthquakes** and **volcanoes** happen where plates meet. Maps of these patterns help engineers design safer buildings and warning systems.",
+            "narration": "On a world map, earthquakes and volcanoes line up along the edges of the Pacific Ocean, the 'Ring of Fire'. Why there? Earth's crust is broken into huge plates that slowly move. Most earthquakes and volcanoes happen where plates meet. Maps of these patterns help engineers design safer buildings and warning systems.",
+            "parent_tip": "Plot recent earthquakes from a free USGS map together. Seeing the pattern emerge is the lesson."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most volcanoes are found",
+                "choices": [
+                  "along plate boundaries",
+                  "in the middle of plates",
+                  "only in hot places",
+                  "randomly"
+                ],
+                "answer": 0,
+                "explain": "Plates meet at edges."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which helps reduce earthquake damage?",
+                "choices": [
+                  "Buildings that sway and flex",
+                  "Taller brick walls",
+                  "Building on sand",
+                  "Nothing works"
+                ],
+                "answer": 0,
+                "explain": "Flexible designs absorb shaking."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe one way people can prepare for a natural hazard where you live.",
+                "look_for": [
+                  "Names the hazard",
+                  "A specific plan or design",
+                  "Why it helps"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The 'Ring of Fire' surrounds the",
+                "choices": [
+                  "Pacific Ocean",
+                  "Atlantic Ocean",
+                  "Sahara",
+                  "Arctic"
+                ],
+                "answer": 0,
+                "explain": "Pacific plate edges."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-15-osce-erosion-engineer",
+          "title": "The Erosion Engineer",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a tray with a sloped sand-and-soil hill and a cup of water with holes in the bottom (rain maker). Provide craft sticks, gravel, moss or grass clippings, and foil.",
+          "scenario_prompt": "A town sits at the bottom of this hill. Design a way to protect it from erosion during a storm. Test your design and compare it to a hill with no protection.",
+          "materials": [
+            "Tray with sand-and-soil hill",
+            "Cup with holes",
+            "Craft sticks",
+            "Gravel",
+            "Grass or moss",
+            "Ruler"
+          ],
+          "twist_question": "Your design stopped erosion completely, but now the water pools and floods the town. What trade-off did you make, and how would you fix it?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds a barrier or plants that measurably reduce erosion vs. the control."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Recognises the trade-off and redirects water rather than just blocking it."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains with weathering, erosion and deposition vocabulary and the data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-16-body-systems",
+      "title": "Body Systems & Senses",
+      "summary": "Systems Working Together. Senses & the Brain. Plant & Animal Structures. Healthy Body Choices.",
+      "big_idea": "Plants and animals have internal and external structures that work together as systems to help them survive, grow, behave and reproduce. Senses send information to the brain, which decides how to respond.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-LS1-1 Structures support survival, growth, behavior and reproduction"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-LS1-2 Senses process information"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-LS1-1 (extension) Plants get materials mainly from air and water"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 5–6 Biology — human body systems, circulation, digestion"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Systems — human digestive, respiratory and circulatory systems"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who we are — body systems and health"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-16-1-systems-working-together",
+          "title": "Systems Working Together",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "body_systems",
+            "organs",
+            "systems_thinking"
+          ],
+          "interest_tags": [
+            "sports",
+            "health"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "When you sprint, your heart pounds and you breathe hard. Why do your heart and lungs speed up together?",
+            "concept": "Your body has **systems**: groups of organs working together. The **respiratory** system brings in oxygen, the **circulatory** system (heart, blood vessels) delivers it, the **digestive** system breaks down food for energy, and the **skeletal** and **muscular** systems move you. They depend on each other.",
+            "narration": "When you sprint, your heart pounds and you breathe hard. Why do your heart and lungs speed up together? Your body has systems: groups of organs working together. The respiratory system brings in oxygen, the circulatory system (heart, blood vessels) delivers it, the digestive system breaks down food for energy, and the skeletal and muscular systems move you. They depend on each other.",
+            "parent_tip": "The pulse experiment is great graphing practice. Repeat it on three different days.",
+            "cpa": {
+              "concrete": "Count your pulse at rest, then after 1 minute of jumping jacks.",
+              "pictorial": "Draw a body outline and label the organs of 3 systems.",
+              "abstract": "Lungs → blood → muscles."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Match organs to systems",
+                "buckets": [
+                  {
+                    "label": "Respiratory",
+                    "items": [
+                      "lungs",
+                      "windpipe"
+                    ]
+                  },
+                  {
+                    "label": "Circulatory",
+                    "items": [
+                      "heart",
+                      "blood vessels"
+                    ]
+                  },
+                  {
+                    "label": "Digestive",
+                    "items": [
+                      "stomach",
+                      "intestines"
+                    ]
+                  }
+                ],
+                "explain": "Organs group into systems."
+              },
+              {
+                "kind": "choice",
+                "prompt": "During exercise your breathing speeds up to",
+                "choices": [
+                  "bring in more oxygen for your muscles",
+                  "cool your lungs",
+                  "slow your heart",
+                  "digest faster"
+                ],
+                "answer": 0,
+                "explain": "Muscles need more oxygen."
+              },
+              {
+                "kind": "number",
+                "prompt": "Resting pulse is 18 beats in 15 seconds. How many beats per minute?",
+                "answer": 72,
+                "explain": "18 × 4."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The heart belongs to the",
+                "choices": [
+                  "circulatory system",
+                  "digestive system",
+                  "skeletal system",
+                  "nervous system"
+                ],
+                "answer": 0,
+                "explain": "It pumps blood."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-16-2-senses-brain",
+          "title": "Senses & the Brain",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "senses",
+            "nervous_system",
+            "reaction_time"
+          ],
+          "interest_tags": [
+            "sports",
+            "games"
+          ],
+          "prerequisites": [
+            "science-16-1-systems-working-together"
+          ],
+          "spark": {
+            "hook": "You touch a hot pan and yank your hand back before you even think 'ouch!' How did your hand know?",
+            "concept": "**Sense organs** (eyes, ears, skin, nose, tongue) gather information and send signals along **nerves** to the **brain**, which decides how to respond. Some responses are **reflexes** that skip thinking to keep you safe. Memory lets the brain use past experiences.",
+            "narration": "You touch a hot pan and yank your hand back before you even think 'ouch!' How did your hand know? Sense organs (eyes, ears, skin, nose, tongue) gather information and send signals along nerves to the brain, which decides how to respond. Some responses are reflexes that skip thinking to keep you safe. Memory lets the brain use past experiences.",
+            "parent_tip": "Graph reaction times across trials. Practice makes him faster, which shows the brain learning.",
+            "cpa": {
+              "concrete": "Do the ruler-drop reaction test 5 times each hand.",
+              "pictorial": "Draw the path: sense organ → nerve → brain → muscle.",
+              "abstract": "Stimulus → signal → response."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order what happens when you catch a ball",
+                "items": [
+                  "Eyes see the ball",
+                  "Nerves send a signal",
+                  "Brain decides",
+                  "Muscles move your hands"
+                ],
+                "explain": "Sense → brain → response."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Pulling your hand from a hot stove before thinking is a",
+                "choices": [
+                  "reflex",
+                  "memory",
+                  "choice",
+                  "dream"
+                ],
+                "answer": 0,
+                "explain": "Reflexes are fast and automatic."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An owl's huge eyes help it",
+                "choices": [
+                  "see in dim light to hunt",
+                  "smell prey",
+                  "hear better",
+                  "fly faster"
+                ],
+                "answer": 0,
+                "explain": "Structure fits function."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Nerves carry signals between the",
+                "choices": [
+                  "senses and the brain",
+                  "stomach and lungs",
+                  "bones",
+                  "blood"
+                ],
+                "answer": 0,
+                "explain": "The nervous system."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-16-3-plant-animal-structures",
+          "title": "Plant & Animal Structures",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "adaptations",
+            "structure_function",
+            "plants"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-16-2-senses-brain"
+          ],
+          "spark": {
+            "hook": "A cactus has spines instead of leaves, and a duck has webbed feet. How does each body part help them survive?",
+            "concept": "Every structure has a **function**. Plants have roots (water), stems (support and transport), leaves (make food from light) and flowers (reproduce). Animals have structures for eating, moving, protection and reproduction. Plants build their bodies mostly from **air and water**, not soil.",
+            "narration": "A cactus has spines instead of leaves, and a duck has webbed feet. How does each body part help them survive? Every structure has a function. Plants have roots (water), stems (support and transport), leaves (make food from light) and flowers (reproduce). Animals have structures for eating, moving, protection and reproduction. Plants build their bodies mostly from air and water, not soil.",
+            "parent_tip": "The 'plants are made from air' fact amazes most adults. Discuss the famous willow tree experiment.",
+            "cpa": {
+              "concrete": "Put a celery stalk in coloured water and watch it travel up.",
+              "pictorial": "Make a structure → function table for 4 animals.",
+              "abstract": "Structure fits function."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A cactus's spines help it",
+                "choices": [
+                  "protect itself and lose less water",
+                  "make food",
+                  "drink faster",
+                  "grow taller"
+                ],
+                "answer": 0,
+                "explain": "Spines are leaves adapted for dry places."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Match structure to function",
+                "buckets": [
+                  {
+                    "label": "Protection",
+                    "items": [
+                      "turtle shell",
+                      "porcupine quills"
+                    ]
+                  },
+                  {
+                    "label": "Movement",
+                    "items": [
+                      "fish fins",
+                      "bird wings"
+                    ]
+                  },
+                  {
+                    "label": "Getting food",
+                    "items": [
+                      "eagle beak",
+                      "anteater tongue"
+                    ]
+                  }
+                ],
+                "explain": "Structures and functions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Most of a tree's mass comes from",
+                "choices": [
+                  "air (carbon dioxide) and water",
+                  "soil",
+                  "sunlight itself",
+                  "fertilizer"
+                ],
+                "answer": 0,
+                "explain": "Photosynthesis builds sugar from air and water."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Coloured water rising in celery shows the stem",
+                "choices": [
+                  "transports water",
+                  "makes food",
+                  "stores seeds",
+                  "is a root"
+                ],
+                "answer": 0,
+                "explain": "Stems transport."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-16-4-healthy-body-choices",
+          "title": "Healthy Body Choices",
+          "difficulty": 2,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "health",
+            "nutrition",
+            "data"
+          ],
+          "interest_tags": [
+            "cooking",
+            "sports"
+          ],
+          "prerequisites": [
+            "science-16-3-plant-animal-structures"
+          ],
+          "spark": {
+            "hook": "Athletes plan what they eat and how they sleep. Can choices like these change how well your systems work?",
+            "concept": "Your systems need **nutrients** (carbohydrates for energy, proteins for growth, fats, vitamins, minerals), **water**, **sleep** and **exercise**. Scientists test claims about health with careful studies, not just opinions.",
+            "narration": "Athletes plan what they eat and how they sleep. Can choices like these change how well your systems work? Your systems need nutrients (carbohydrates for energy, proteins for growth, fats, vitamins, minerals), water, sleep and exercise. Scientists test claims about health with careful studies, not just opinions.",
+            "parent_tip": "Read a cereal nutrition label together. Compare two cereals' sugar per serving."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Proteins mainly help the body",
+                "choices": [
+                  "grow and repair",
+                  "see in the dark",
+                  "breathe",
+                  "store water"
+                ],
+                "answer": 0,
+                "explain": "Building blocks."
+              },
+              {
+                "kind": "number",
+                "prompt": "One cereal has 12 g of sugar per serving. How much in 3 servings?",
+                "answer": 36,
+                "unit": "g",
+                "explain": "12 × 3."
+              },
+              {
+                "kind": "voice",
+                "prompt": "An ad says a drink makes you run faster. How could you test it fairly?",
+                "look_for": [
+                  "Compare with and without the drink",
+                  "Same runner and track",
+                  "Many trials"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which gives quick energy?",
+                "choices": [
+                  "Carbohydrates",
+                  "Vitamins",
+                  "Water",
+                  "Fiber only"
+                ],
+                "answer": 0,
+                "explain": "Carbs are fuel."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-16-osce-reaction-time-lab",
+          "title": "The Reaction Time Lab",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a 30 cm ruler, a data table, and a timer. A partner drops the ruler between the student's thumb and finger.",
+          "scenario_prompt": "Investigate a question about reaction time (for example, dominant vs. non-dominant hand, or seeing vs. hearing a signal). Run a fair test and present your result.",
+          "materials": [
+            "30 cm ruler",
+            "Data table",
+            "Pencil",
+            "Partner"
+          ],
+          "twist_question": "Your results got better every trial no matter which hand you used. What might be going on, and how would you redesign the test?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "States a testable question and runs at least 5 trials per condition."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Identifies practice or learning as a confounding variable and proposes alternating trials."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains the sense → nerve → brain → muscle path using the data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-17-electricity-circuits",
+      "title": "Electricity & Circuits",
+      "summary": "Complete Circuits. Conductors & Insulators. Series & Parallel. Build an Alarm.",
+      "big_idea": "Electric current is a flow of energy around a complete loop. Switches open and close the loop, and conductors and insulators control where it can go. Electricity converts into light, heat, sound and motion.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-2 Energy transferred by electric currents"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-4 Design a device that converts energy"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-3 Plan and carry out fair tests of a prototype"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 6 Physics — electrical circuits, conductors and insulators"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Systems — electrical systems and circuits"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the world works — energy systems"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-17-1-complete-circuits",
+          "title": "Complete Circuits",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "circuits",
+            "current",
+            "battery"
+          ],
+          "interest_tags": [
+            "building",
+            "inventing"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "A flashlight has a battery, a bulb and a switch. Why does the bulb only light when the switch is on?",
+            "concept": "A **circuit** is a complete loop from one end of a battery, through a device, back to the other end. If there's a **gap** (an open switch or broken wire), current stops. Circuit diagrams use symbols for cells, bulbs, wires and switches.",
+            "narration": "A flashlight has a battery, a bulb and a switch. Why does the bulb only light when the switch is on? A circuit is a complete loop from one end of a battery, through a device, back to the other end. If there's a gap (an open switch or broken wire), current stops. Circuit diagrams use symbols for cells, bulbs, wires and switches.",
+            "parent_tip": "Use a 2xAA holder and LEDs with resistors, or a snap circuits kit. Never use mains power.",
+            "cpa": {
+              "concrete": "Light a bulb with one battery and one wire (it can be done!).",
+              "pictorial": "Draw the circuit using standard symbols.",
+              "abstract": "Closed loop = current flows."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A bulb won't light. The most likely reason is",
+                "choices": [
+                  "the circuit has a gap",
+                  "the battery is too heavy",
+                  "the wire is too long",
+                  "it's daytime"
+                ],
+                "answer": 0,
+                "explain": "Check for an open loop."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A switch works by",
+                "choices": [
+                  "opening or closing the loop",
+                  "storing energy",
+                  "making electricity",
+                  "cooling wires"
+                ],
+                "answer": 0,
+                "explain": "It breaks or completes the circuit."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the path of current in a simple circuit",
+                "items": [
+                  "Leaves the battery",
+                  "Through the wire",
+                  "Through the bulb",
+                  "Back to the battery"
+                ],
+                "explain": "A complete loop."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Current flows only in a",
+                "choices": [
+                  "closed circuit",
+                  "open circuit",
+                  "broken wire",
+                  "battery alone"
+                ],
+                "answer": 0,
+                "explain": "Closed loop."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-17-2-conductors-insulators",
+          "title": "Conductors & Insulators",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "conductors",
+            "insulators",
+            "materials"
+          ],
+          "interest_tags": [
+            "building",
+            "safety"
+          ],
+          "prerequisites": [
+            "science-17-1-complete-circuits"
+          ],
+          "spark": {
+            "hook": "Electric wires are copper inside but covered in plastic. Why use two different materials?",
+            "concept": "**Conductors** let current flow easily (most metals, graphite, salty water). **Insulators** block it (plastic, rubber, wood, glass). Wires use a conductor to carry current and an insulator to keep it safely inside.",
+            "narration": "Electric wires are copper inside but covered in plastic. Why use two different materials? Conductors let current flow easily (most metals, graphite, salty water). Insulators block it (plastic, rubber, wood, glass). Wires use a conductor to carry current and an insulator to keep it safely inside.",
+            "parent_tip": "Pencil 'lead' (graphite) conducts, which surprises kids. Try it.",
+            "cpa": {
+              "concrete": "Build a tester circuit with a gap; touch the ends to 10 objects.",
+              "pictorial": "Record results in a two-column table.",
+              "abstract": "Metals conduct; plastic insulates."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort with a circuit tester",
+                "buckets": [
+                  {
+                    "label": "Conductor",
+                    "items": [
+                      "steel spoon",
+                      "aluminium foil",
+                      "pencil graphite"
+                    ]
+                  },
+                  {
+                    "label": "Insulator",
+                    "items": [
+                      "rubber band",
+                      "plastic ruler",
+                      "wooden stick"
+                    ]
+                  }
+                ],
+                "explain": "Test results."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Electricians wear rubber gloves because rubber is",
+                "choices": [
+                  "an insulator",
+                  "a conductor",
+                  "magnetic",
+                  "heavy"
+                ],
+                "answer": 0,
+                "explain": "It blocks current."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why are you never supposed to touch electrical outlets with wet hands?",
+                "choices": [
+                  "Water with salts conducts electricity",
+                  "Water is an insulator",
+                  "It's only a rule",
+                  "Outlets get wet"
+                ],
+                "answer": 0,
+                "explain": "Impure water conducts."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Copper is used inside wires because it is a good",
+                "choices": [
+                  "conductor",
+                  "insulator",
+                  "magnet",
+                  "battery"
+                ],
+                "answer": 0,
+                "explain": "Conductors carry current."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-17-3-series-parallel",
+          "title": "Series & Parallel",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "series_circuit",
+            "parallel_circuit",
+            "circuit_design"
+          ],
+          "interest_tags": [
+            "building",
+            "holidays"
+          ],
+          "prerequisites": [
+            "science-17-2-conductors-insulators"
+          ],
+          "spark": {
+            "hook": "In old holiday lights, one dead bulb made the whole string go dark. Newer ones don't. What changed?",
+            "concept": "In a **series** circuit, there's only one path, so one break stops everything and bulbs share the energy (dimmer). In a **parallel** circuit, each bulb has its own path, so one can fail and the rest stay lit at full brightness.",
+            "narration": "In old holiday lights, one dead bulb made the whole string go dark. Newer ones don't. What changed? In a series circuit, there's only one path, so one break stops everything and bulbs share the energy (dimmer). In a parallel circuit, each bulb has its own path, so one can fail and the rest stay lit at full brightness.",
+            "parent_tip": "Unscrew one bulb in each version. The difference is the lesson.",
+            "cpa": {
+              "concrete": "Build two bulbs in series, then in parallel; compare brightness.",
+              "pictorial": "Draw both with circuit symbols.",
+              "abstract": "Series = one path; parallel = many paths."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Your house lights are wired in",
+                "choices": [
+                  "parallel",
+                  "series",
+                  "a single loop",
+                  "no circuit"
+                ],
+                "answer": 0,
+                "explain": "Each light works independently."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Adding more bulbs in series makes each bulb",
+                "choices": [
+                  "dimmer",
+                  "brighter",
+                  "the same",
+                  "explode"
+                ],
+                "answer": 0,
+                "explain": "They share the energy."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why parallel wiring is safer for a house.",
+                "look_for": [
+                  "One failure doesn't stop others",
+                  "Each path gets full voltage",
+                  "Uses 'path'"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a series circuit, if one bulb breaks",
+                "choices": [
+                  "all go out",
+                  "only it goes out",
+                  "the others brighten",
+                  "nothing happens"
+                ],
+                "answer": 0,
+                "explain": "One path only."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-17-4-build-alarm",
+          "title": "Build an Alarm",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering",
+            "circuits",
+            "switches",
+            "inventing"
+          ],
+          "interest_tags": [
+            "inventing",
+            "spy"
+          ],
+          "prerequisites": [
+            "science-17-3-series-parallel"
+          ],
+          "spark": {
+            "hook": "Could you build a buzzer that goes off when someone opens your bedroom door?",
+            "concept": "Inventors combine **switches**, **sensors** and **outputs**. A pressure pad switch (two foil sheets separated by a sponge) closes a circuit when stepped on, making a buzzer sound. Electrical energy becomes **sound** energy.",
+            "narration": "Could you build a buzzer that goes off when someone opens your bedroom door? Inventors combine switches, sensors and outputs. A pressure pad switch (two foil sheets separated by a sponge) closes a circuit when stepped on, making a buzzer sound. Electrical energy becomes sound energy.",
+            "parent_tip": "A cheap piezo buzzer and foil make this a one-afternoon build. Let him demo it to the family."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A buzzer alarm converts electrical energy into",
+                "choices": [
+                  "sound energy",
+                  "light energy",
+                  "stored energy",
+                  "heat only"
+                ],
+                "answer": 0,
+                "explain": "Output = sound."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A foil pressure pad works as a",
+                "choices": [
+                  "switch",
+                  "battery",
+                  "bulb",
+                  "conductor only"
+                ],
+                "answer": 0,
+                "explain": "Stepping closes the gap."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how your alarm turns a footstep into a sound.",
+                "look_for": [
+                  "Pressure closes the switch",
+                  "Current flows through the circuit",
+                  "Buzzer converts energy"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A sensor in a circuit",
+                "choices": [
+                  "detects a change and controls the circuit",
+                  "stores energy",
+                  "is always on",
+                  "makes light"
+                ],
+                "answer": 0,
+                "explain": "Sensors trigger outputs."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-17-osce-mystery-box-circuit",
+          "title": "The Mystery Box Circuit",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Prepare a shoebox with a battery, bulb, switch and hidden wires, plus a separate kit of 2 batteries, 3 bulbs, wires and a switch.",
+          "scenario_prompt": "Build a circuit that lights two bulbs so that if one is removed, the other stays lit. Draw your circuit diagram and explain how it works.",
+          "materials": [
+            "2 AA batteries in holders",
+            "3 small bulbs or LEDs with resistors",
+            "Insulated wires with clips",
+            "Switch",
+            "Paper"
+          ],
+          "twist_question": "Now make one switch that turns both bulbs off together, and a second switch that controls just one. Where do the switches go?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds a working parallel circuit and a correct diagram with symbols."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Places a main switch in the shared path and a branch switch on one bulb."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains paths, open and closed circuits, and energy conversion clearly."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-18-earth-moon-stars",
+      "title": "Earth, Moon & Stars",
+      "summary": "Day, Night & Shadows. Seasons & Orbits. Stars, Distance & Brightness. Gravity Pulls Down.",
+      "big_idea": "Earth spins on its axis and orbits the Sun, producing day and night, shadows, seasons and changing star patterns. The Sun is a star that looks brighter because it is much closer than the others. Gravity pulls everything toward Earth's center.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "5-ESS1-1 Apparent brightness of stars depends on distance"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-ESS1-2 Patterns of shadows, day and night, and stars"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS2-1 Gravity pulls objects down"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 5 Earth and Space — the Earth, Sun and Moon; Stage 6 the solar system"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions — gravitational force"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where we are in place and time — our place in space"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Johns Hopkins CTY 'Exploring the Universe' scope"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-18-1-day-night-shadows",
+          "title": "Day, Night & Shadows",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rotation",
+            "shadows",
+            "day_night"
+          ],
+          "interest_tags": [
+            "space",
+            "outdoors"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Your shadow is short at lunch and very long before sunset. Is the Sun moving or are you?",
+            "concept": "Earth **rotates** on its axis once every 24 hours, so the Sun appears to rise in the east and set in the west. Shadows point away from the Sun and change length and direction through the day: shortest at midday, longest at sunrise and sunset.",
+            "narration": "Your shadow is short at lunch and very long before sunset. Is the Sun moving or are you? Earth rotates on its axis once every 24 hours, so the Sun appears to rise in the east and set in the west. Shadows point away from the Sun and change length and direction through the day: shortest at midday, longest at sunrise and sunset.",
+            "parent_tip": "The shadow-stick experiment is the best data collection of the year. Do it on a weekend morning.",
+            "cpa": {
+              "concrete": "Mark the tip of a stick's shadow every hour on a sunny day.",
+              "pictorial": "Shine a flashlight on a globe and spin it slowly.",
+              "abstract": "Rotation → day and night."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Day and night happen because Earth",
+                "choices": [
+                  "spins on its axis",
+                  "orbits the Sun",
+                  "is tilted",
+                  "the Sun turns off"
+                ],
+                "answer": 0,
+                "explain": "One rotation = one day."
+              },
+              {
+                "kind": "choice",
+                "prompt": "At noon your shadow is",
+                "choices": [
+                  "shortest",
+                  "longest",
+                  "gone forever",
+                  "pointing at the Sun"
+                ],
+                "answer": 0,
+                "explain": "The Sun is highest."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In the morning the Sun is in the east, so shadows point",
+                "choices": [
+                  "west",
+                  "east",
+                  "north only",
+                  "up"
+                ],
+                "answer": 0,
+                "explain": "Shadows point away from the light."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many hours does one rotation of Earth take?",
+                "answer": 24,
+                "unit": "hours",
+                "explain": "One day."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-18-2-seasons-orbits",
+          "title": "Seasons & Orbits",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "orbit",
+            "seasons",
+            "axial_tilt"
+          ],
+          "interest_tags": [
+            "space",
+            "weather"
+          ],
+          "prerequisites": [
+            "science-18-1-day-night-shadows"
+          ],
+          "spark": {
+            "hook": "Australia has summer in December. If seasons came from being closer to the Sun, how could that be?",
+            "concept": "Earth **orbits** the Sun once a year. Its axis is **tilted**, so for part of the orbit one half leans toward the Sun, getting more direct sunlight and longer days (summer), while the other half has winter. Distance from the Sun barely changes.",
+            "narration": "Australia has summer in December. If seasons came from being closer to the Sun, how could that be? Earth orbits the Sun once a year. Its axis is tilted, so for part of the orbit one half leans toward the Sun, getting more direct sunlight and longer days (summer), while the other half has winter. Distance from the Sun barely changes.",
+            "parent_tip": "The 'closer means summer' idea is one of the most common adult misconceptions. Use the Australia example to break it.",
+            "cpa": {
+              "concrete": "Walk a tilted globe around a lamp, keeping the tilt pointing the same way.",
+              "pictorial": "Shine a flashlight straight down and at a slant on graph paper; count squares lit.",
+              "abstract": "Tilt → direct light → summer."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Seasons are caused mainly by",
+                "choices": [
+                  "Earth's tilted axis",
+                  "distance from the Sun",
+                  "the Moon",
+                  "clouds"
+                ],
+                "answer": 0,
+                "explain": "Tilt changes how direct the sunlight is."
+              },
+              {
+                "kind": "choice",
+                "prompt": "When it's summer in North America, the Southern Hemisphere has",
+                "choices": [
+                  "winter",
+                  "summer",
+                  "spring",
+                  "no season"
+                ],
+                "answer": 0,
+                "explain": "Opposite hemispheres, opposite seasons."
+              },
+              {
+                "kind": "number",
+                "prompt": "Earth orbits the Sun once every how many days (to the nearest whole day)?",
+                "answer": 365,
+                "unit": "days",
+                "explain": "One year."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A flashlight shining straight down makes a spot that is",
+                "choices": [
+                  "smaller and brighter",
+                  "bigger and dimmer",
+                  "the same",
+                  "invisible"
+                ],
+                "answer": 0,
+                "explain": "Direct light is concentrated."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-18-3-stars-distance-brightness",
+          "title": "Stars, Distance & Brightness",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "stars",
+            "brightness",
+            "distance",
+            "constellations"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "science-18-2-seasons-orbits"
+          ],
+          "spark": {
+            "hook": "The Sun is a medium-sized star, yet it looks far bigger and brighter than any other star. Why?",
+            "concept": "Stars look brighter or dimmer because of their **size** and **distance**. The Sun is the **closest** star, about 150 million km away; the next nearest is about 40 trillion km. **Constellations** appear to move across the night sky and change with the seasons because Earth moves.",
+            "narration": "The Sun is a medium-sized star, yet it looks far bigger and brighter than any other star. Why? Stars look brighter or dimmer because of their size and distance. The Sun is the closest star, about 150 million km away; the next nearest is about 40 trillion km. Constellations appear to move across the night sky and change with the seasons because Earth moves.",
+            "parent_tip": "Download a free star chart app and find Orion together on a clear night.",
+            "cpa": {
+              "concrete": "Hold two identical flashlights, one near and one across the room.",
+              "pictorial": "Map 3 constellations on paper and track one over 2 hours.",
+              "abstract": "Closer looks brighter."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Sun looks bigger than other stars because it is",
+                "choices": [
+                  "much closer",
+                  "the biggest star",
+                  "the only star",
+                  "hotter than all"
+                ],
+                "answer": 0,
+                "explain": "Distance changes brightness."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Constellations seem to move across the night sky because",
+                "choices": [
+                  "Earth rotates",
+                  "the stars spin",
+                  "the Moon moves them",
+                  "clouds"
+                ],
+                "answer": 0,
+                "explain": "Same reason the Sun moves."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why a big, bright star can look dimmer than a small one.",
+                "look_for": [
+                  "Distance matters",
+                  "Compares near and far",
+                  "Uses evidence or a model"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The Sun is",
+                "choices": [
+                  "a star",
+                  "a planet",
+                  "a moon",
+                  "a comet"
+                ],
+                "answer": 0,
+                "explain": "It's our nearest star."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-18-4-gravity-pulls-down",
+          "title": "Gravity Pulls Down",
+          "difficulty": 3,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "gravity",
+            "forces",
+            "space"
+          ],
+          "interest_tags": [
+            "space",
+            "sports"
+          ],
+          "prerequisites": [
+            "science-18-3-stars-distance-brightness"
+          ],
+          "spark": {
+            "hook": "People in Australia don't fall off the 'bottom' of the Earth. Which way is 'down' for them?",
+            "concept": "**Gravity** is a force that pulls objects toward the **center of Earth**, so 'down' always means toward the center. Gravity also keeps the Moon orbiting Earth and Earth orbiting the Sun. The Moon's gravity is weaker, so you'd weigh about 1/6 as much there.",
+            "narration": "People in Australia don't fall off the 'bottom' of the Earth. Which way is 'down' for them? Gravity is a force that pulls objects toward the center of Earth, so 'down' always means toward the center. Gravity also keeps the Moon orbiting Earth and Earth orbiting the Sun. The Moon's gravity is weaker, so you'd weigh about 1/6 as much there.",
+            "parent_tip": "Drop a crumpled and a flat sheet of paper, then two balls of different weights. Air resistance vs. gravity."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Down' for a person in Australia points",
+                "choices": [
+                  "toward Earth's center",
+                  "toward the North Pole",
+                  "into space",
+                  "to the Sun"
+                ],
+                "answer": 0,
+                "explain": "Gravity pulls to the center."
+              },
+              {
+                "kind": "number",
+                "prompt": "A dog weighs 30 kg-force on Earth. About how much on the Moon (1/6)?",
+                "answer": 5,
+                "explain": "30 ÷ 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Moon stays in orbit around Earth because of",
+                "choices": [
+                  "gravity",
+                  "magnetism",
+                  "wind",
+                  "light"
+                ],
+                "answer": 0,
+                "explain": "Gravity holds orbits."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Two balls of different weights dropped together",
+                "choices": [
+                  "land at almost the same time",
+                  "heavy lands much sooner",
+                  "light lands sooner",
+                  "float"
+                ],
+                "answer": 0,
+                "explain": "Gravity accelerates both equally."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-18-osce-shadow-clock",
+          "title": "The Shadow Clock",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "On a sunny day, place a stick in a lump of clay on a large paper sheet outdoors. Provide a compass, markers and a timer.",
+          "scenario_prompt": "Build a shadow clock. Mark the shadow every hour for at least 3 hours, then use it to predict where the shadow will be at the next hour.",
+          "materials": [
+            "Stick or pencil",
+            "Clay",
+            "Large paper",
+            "Compass",
+            "Markers",
+            "Timer"
+          ],
+          "twist_question": "You bring the same shadow clock back in 3 months and it gives the wrong time. Explain why.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Records accurate shadow positions and makes a reasonable prediction."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains the Sun's path changes with seasons because of Earth's tilt and orbit."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Uses rotation, orbit and direction vocabulary with the data."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-19-matter-changes",
+      "title": "Matter & Its Changes",
+      "summary": "Particles & States of Matter. Properties & Identifying Materials. Conservation of Mass. Chemical vs. Physical Changes.",
+      "big_idea": "All matter is made of particles too small to see. Matter has measurable properties, and its total weight is conserved in any change. Some changes are reversible (melting, dissolving) and some make new substances (rusting, baking).",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "5-PS1-1 Matter is made of particles too small to be seen"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS1-2 Weight is conserved in changes"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS1-3 Identify materials by properties"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS1-4 Mixing substances can form new substances"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 5–6 Chemistry — states of matter, reversible and irreversible changes, solutions"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Diversity of materials; Cycles — changes of state"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the world works — materials and change"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-19-1-particles-states-matter",
+          "title": "Particles & States of Matter",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "particles",
+            "states_of_matter",
+            "solids_liquids_gases"
+          ],
+          "interest_tags": [
+            "cooking",
+            "science_magic"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You can smell cookies baking from another room. How did the smell travel to your nose?",
+            "concept": "All matter is made of tiny **particles** always moving. In a **solid** they're packed and vibrate in place; in a **liquid** they slide past each other; in a **gas** they zoom apart and spread out. Heating makes particles move faster, causing melting and evaporating.",
+            "narration": "You can smell cookies baking from another room. How did the smell travel to your nose? All matter is made of tiny particles always moving. In a solid they're packed and vibrate in place; in a liquid they slide past each other; in a gas they zoom apart and spread out. Heating makes particles move faster, causing melting and evaporating.",
+            "parent_tip": "Play 'be the particles': stand close and wiggle (solid), shuffle around (liquid), run around the room (gas).",
+            "cpa": {
+              "concrete": "Put food colouring in hot and cold water; compare how fast it spreads.",
+              "pictorial": "Draw particle diagrams for ice, water and steam.",
+              "abstract": "Heat → faster particles → change of state."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Food colouring spreads faster in hot water because the particles",
+                "choices": [
+                  "move faster",
+                  "are bigger",
+                  "stop moving",
+                  "sink"
+                ],
+                "answer": 0,
+                "explain": "Heat speeds particles."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order from most tightly packed to most spread out",
+                "items": [
+                  "Solid",
+                  "Liquid",
+                  "Gas"
+                ],
+                "explain": "Particle spacing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You smell cookies from far away because",
+                "choices": [
+                  "gas particles spread through the air",
+                  "smells are light waves",
+                  "your nose is strong",
+                  "air is solid"
+                ],
+                "answer": 0,
+                "explain": "Gas spreads."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Water boiling into steam is a change from",
+                "choices": [
+                  "liquid to gas",
+                  "solid to liquid",
+                  "gas to liquid",
+                  "liquid to solid"
+                ],
+                "answer": 0,
+                "explain": "Evaporating or boiling."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-19-2-properties-identifying-materials",
+          "title": "Properties & Identifying Materials",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "properties",
+            "density",
+            "solubility",
+            "materials"
+          ],
+          "interest_tags": [
+            "detective",
+            "cooking"
+          ],
+          "prerequisites": [
+            "science-19-1-particles-states-matter"
+          ],
+          "spark": {
+            "hook": "Salt and sugar both look like white crystals. Without tasting, how could a scientist tell them apart?",
+            "concept": "Materials can be identified by **properties**: colour, hardness, **magnetism**, **conductivity**, **solubility** (does it dissolve?), how it reacts, and **density** (does it float or sink?). Scientists measure properties instead of guessing.",
+            "narration": "Salt and sugar both look like white crystals. Without tasting, how could a scientist tell them apart? Materials can be identified by properties: colour, hardness, magnetism, conductivity, solubility (does it dissolve?), how it reacts, and density (does it float or sink?). Scientists measure properties instead of guessing.",
+            "parent_tip": "Turn it into a 'mystery powder' case. He gets a sample and the evidence table, and must name it.",
+            "cpa": {
+              "concrete": "Test 5 white powders (salt, sugar, baking soda, flour, cornstarch) with water, vinegar and iodine.",
+              "pictorial": "Build a properties table with tick marks.",
+              "abstract": "Properties are clues; tests are evidence."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Baking soda fizzes in vinegar but flour doesn't. This is a",
+                "choices": [
+                  "property that helps identify it",
+                  "coincidence",
+                  "colour property",
+                  "magnetic property"
+                ],
+                "answer": 0,
+                "explain": "Reactions are properties."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort by test result",
+                "buckets": [
+                  {
+                    "label": "Dissolves in water",
+                    "items": [
+                      "salt",
+                      "sugar"
+                    ]
+                  },
+                  {
+                    "label": "Does not dissolve",
+                    "items": [
+                      "sand",
+                      "flour"
+                    ]
+                  }
+                ],
+                "explain": "Solubility."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An ice cube floats in water because ice is",
+                "choices": [
+                  "less dense than water",
+                  "heavier",
+                  "magnetic",
+                  "hot"
+                ],
+                "answer": 0,
+                "explain": "Less dense floats."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which property would separate iron filings from sand?",
+                "choices": [
+                  "Magnetism",
+                  "Colour",
+                  "Smell",
+                  "Taste"
+                ],
+                "answer": 0,
+                "explain": "A magnet pulls iron."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-19-3-conservation-mass",
+          "title": "Conservation of Mass",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "conservation_of_mass",
+            "measurement",
+            "chemical_change"
+          ],
+          "interest_tags": [
+            "cooking",
+            "science_magic"
+          ],
+          "prerequisites": [
+            "science-19-2-properties-identifying-materials"
+          ],
+          "spark": {
+            "hook": "When sugar dissolves in tea, it seems to vanish. Did the sugar's weight disappear too?",
+            "concept": "In any change, **mass is conserved**: the total weight before equals the total weight after, as long as nothing escapes. Dissolved sugar is still there, spread as particles. If a gas escapes (fizzing), the open container weighs less, but a sealed one doesn't.",
+            "narration": "When sugar dissolves in tea, it seems to vanish. Did the sugar's weight disappear too? In any change, mass is conserved: the total weight before equals the total weight after, as long as nothing escapes. Dissolved sugar is still there, spread as particles. If a gas escapes (fizzing), the open container weighs less, but a sealed one doesn't.",
+            "parent_tip": "The sealed vs. open fizz test is a powerful 'aha'. Use a kitchen scale in grams.",
+            "cpa": {
+              "concrete": "Weigh water and salt separately, then mixed.",
+              "pictorial": "Seal baking soda and vinegar in a bottle with a balloon; weigh before and after.",
+              "abstract": "Mass before = mass after."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "200 g of water and 30 g of salt are mixed. What is the total mass?",
+                "answer": 230,
+                "unit": "g",
+                "explain": "Mass is conserved."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An open cup of fizzing baking soda and vinegar weighs less afterward because",
+                "choices": [
+                  "gas escaped into the air",
+                  "mass was destroyed",
+                  "it got colder",
+                  "the scale broke"
+                ],
+                "answer": 0,
+                "explain": "Seal it and the mass stays."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain where the sugar 'went' when it dissolved.",
+                "look_for": [
+                  "Still there as tiny particles",
+                  "Mass is the same",
+                  "Evidence such as taste or weight"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a sealed container, a reaction's total mass",
+                "choices": [
+                  "stays the same",
+                  "increases",
+                  "decreases",
+                  "vanishes"
+                ],
+                "answer": 0,
+                "explain": "Conservation of mass."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-19-4-chemical-physical-changes",
+          "title": "Chemical vs. Physical Changes",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "chemical_change",
+            "physical_change",
+            "reactions"
+          ],
+          "interest_tags": [
+            "cooking",
+            "science_magic"
+          ],
+          "prerequisites": [
+            "science-19-3-conservation-mass"
+          ],
+          "spark": {
+            "hook": "You can melt chocolate and let it go solid again, but you can never un-bake a cake. What's the difference?",
+            "concept": "In a **physical change**, the substance stays the same (melting, freezing, cutting, dissolving) and can often be reversed. In a **chemical change**, **new substances** form (burning, rusting, baking, fizzing). Clues: gas bubbles, colour change, light or heat, a new smell.",
+            "narration": "You can melt chocolate and let it go solid again, but you can never un-bake a cake. What's the difference? In a physical change, the substance stays the same (melting, freezing, cutting, dissolving) and can often be reversed. In a chemical change, new substances form (burning, rusting, baking, fizzing). Clues: gas bubbles, colour change, light or heat, a new smell.",
+            "parent_tip": "The kitchen is the best chemistry lab. Point out chemical changes while cooking dinner.",
+            "cpa": {
+              "concrete": "Compare melting butter with toasting bread.",
+              "pictorial": "Make a two-column chart of clues for each change.",
+              "abstract": "Physical = same stuff; chemical = new stuff."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the changes",
+                "buckets": [
+                  {
+                    "label": "Physical",
+                    "items": [
+                      "ice melting",
+                      "tearing paper",
+                      "dissolving salt"
+                    ]
+                  },
+                  {
+                    "label": "Chemical",
+                    "items": [
+                      "iron rusting",
+                      "wood burning",
+                      "baking a cake"
+                    ]
+                  }
+                ],
+                "explain": "New substance or not."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a clue for a chemical change?",
+                "choices": [
+                  "Shape change",
+                  "New gas bubbles forming",
+                  "Melting",
+                  "Cutting"
+                ],
+                "answer": 1,
+                "explain": "New substances often make gas."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Rust forming on a bike is a chemical change because",
+                "choices": [
+                  "a new substance (iron oxide) forms",
+                  "it's red",
+                  "it's slow",
+                  "it's outdoors"
+                ],
+                "answer": 0,
+                "explain": "New substance."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Freezing juice into an ice pop is",
+                "choices": [
+                  "physical",
+                  "chemical",
+                  "both",
+                  "neither"
+                ],
+                "answer": 0,
+                "explain": "Same substance, new state."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-19-osce-mystery-powder-case",
+          "title": "The Mystery Powder Case",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Label 3 cups A, B and C with salt, baking soda and cornstarch (unknown to the student). Provide water, vinegar, a dropper, magnifying glass and a properties chart.",
+          "scenario_prompt": "Identify the three mystery powders using tests, not taste. Record the evidence and explain each conclusion.",
+          "materials": [
+            "3 labelled cups of white powders",
+            "Water",
+            "Vinegar",
+            "Droppers",
+            "Magnifying glass",
+            "Properties chart"
+          ],
+          "twist_question": "A new powder D fizzes in vinegar and dissolves in water. Your chart says that's baking soda, but a friend thinks it's a mixture of two powders. How would you test that?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly identifies all three with a recorded test for each."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Designs a test that separates mixtures, such as adding water first then vinegar."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains with properties, physical vs. chemical, and evidence."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-20-energy-resources",
+      "title": "Energy Resources & Engineering Design",
+      "summary": "Renewable & Non-renewable. Trade-offs & Impacts. Solar Oven Design Challenge. Conservation Engineering.",
+      "big_idea": "People get energy from natural resources. Some are renewable (sun, wind, water) and some are not (coal, oil, gas). Every choice has trade-offs, and engineers design solutions that balance criteria, constraints and impacts.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-ESS3-1 Energy and fuels from natural resources affect the environment"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-ESS3-1 Communities protect Earth's resources"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-1 Define a design problem with criteria and constraints"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-2 Generate and compare solutions"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 6 Science in Context — energy sources and environmental impact"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Interactions — man's impact on the environment"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the planet — resources and sustainability"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Future Problem Solving Program process"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-20-1-renewable-non-renewable",
+          "title": "Renewable & Non-renewable",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "energy_resources",
+            "renewable",
+            "fossil_fuels"
+          ],
+          "interest_tags": [
+            "nature",
+            "cars"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Coal formed from plants that lived 300 million years ago. If we burn it all, how long until there's more?",
+            "concept": "**Non-renewable** resources (coal, oil, natural gas, uranium) take millions of years to form and will run out. **Renewable** resources (sunlight, wind, flowing water, geothermal) are replaced naturally. Burning fossil fuels releases carbon dioxide and pollution.",
+            "narration": "Coal formed from plants that lived 300 million years ago. If we burn it all, how long until there's more? Non-renewable resources (coal, oil, natural gas, uranium) take millions of years to form and will run out. Renewable resources (sunlight, wind, flowing water, geothermal) are replaced naturally. Burning fossil fuels releases carbon dioxide and pollution.",
+            "parent_tip": "Look at your family's electric bill or utility website; many show where the energy comes from.",
+            "cpa": {
+              "concrete": "Sort picture cards of energy sources.",
+              "pictorial": "Draw an energy-source map of your home: what powers what?",
+              "abstract": "Renewable = replaced naturally."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the resources",
+                "buckets": [
+                  {
+                    "label": "Renewable",
+                    "items": [
+                      "solar",
+                      "wind",
+                      "hydroelectric"
+                    ]
+                  },
+                  {
+                    "label": "Non-renewable",
+                    "items": [
+                      "coal",
+                      "oil",
+                      "natural gas"
+                    ]
+                  }
+                ],
+                "explain": "Replaced quickly or not."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Fossil fuels are called non-renewable because",
+                "choices": [
+                  "they take millions of years to form",
+                  "they're expensive",
+                  "they're solid",
+                  "plants are renewable"
+                ],
+                "answer": 0,
+                "explain": "Formation is far slower than use."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A drawback of wind power is",
+                "choices": [
+                  "it doesn't work when the wind stops",
+                  "it pollutes the air",
+                  "it runs out",
+                  "it uses coal"
+                ],
+                "answer": 0,
+                "explain": "Every source has trade-offs."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Sunlight is a",
+                "choices": [
+                  "renewable resource",
+                  "non-renewable resource",
+                  "fossil fuel",
+                  "mineral"
+                ],
+                "answer": 0,
+                "explain": "It keeps coming."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-20-2-trade-offs-impacts",
+          "title": "Trade-offs & Impacts",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "trade_offs",
+            "environmental_impact",
+            "decision_making"
+          ],
+          "interest_tags": [
+            "nature",
+            "debate"
+          ],
+          "prerequisites": [
+            "science-20-1-renewable-non-renewable"
+          ],
+          "spark": {
+            "hook": "A dam makes clean electricity but floods a valley where animals live. Is it a good idea?",
+            "concept": "Every energy choice has **trade-offs**: benefits and costs to people, wildlife, money and the climate. Scientists compare options with **criteria** (cost, reliability, pollution, land use) and data, then make the best decision for the situation.",
+            "narration": "A dam makes clean electricity but floods a valley where animals live. Is it a good idea? Every energy choice has trade-offs: benefits and costs to people, wildlife, money and the climate. Scientists compare options with criteria (cost, reliability, pollution, land use) and data, then make the best decision for the situation.",
+            "parent_tip": "Disagreeing respectfully is the skill. Ask him to argue the side he didn't pick.",
+            "cpa": {
+              "concrete": "Make a decision matrix: 3 energy options rated on 4 criteria.",
+              "pictorial": "Score each 1–3 and total them.",
+              "abstract": "Best choice depends on the criteria."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A trade-off means",
+                "choices": [
+                  "gaining one benefit while giving up another",
+                  "getting everything",
+                  "trading money",
+                  "a type of fuel"
+                ],
+                "answer": 0,
+                "explain": "Pros and cons."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A sunny desert town should most likely choose",
+                "choices": [
+                  "solar power",
+                  "wind on a calm day",
+                  "coal",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "Match resource to place."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Argue for or against building a wind farm near a town.",
+                "look_for": [
+                  "States a position",
+                  "Gives a benefit and a cost",
+                  "Uses a criterion or data"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Comparing options with a scored table is called a",
+                "choices": [
+                  "decision matrix",
+                  "rock cycle",
+                  "circuit",
+                  "constellation"
+                ],
+                "answer": 0,
+                "explain": "A structured comparison."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-20-3-solar-oven-design-challenge",
+          "title": "Solar Oven Design Challenge",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "engineering",
+            "solar_energy",
+            "heat_transfer",
+            "design"
+          ],
+          "interest_tags": [
+            "cooking",
+            "building",
+            "outdoors"
+          ],
+          "prerequisites": [
+            "science-20-2-trade-offs-impacts"
+          ],
+          "spark": {
+            "hook": "Can you cook a s'more using only sunlight and a pizza box?",
+            "concept": "A **solar oven** traps sunlight: **reflectors** (foil) bounce light in, a **dark** surface absorbs it as heat, and a **clear cover** (plastic wrap) traps the warm air. Engineers test, measure temperature and improve one feature at a time.",
+            "narration": "Can you cook a s'more using only sunlight and a pizza box? A solar oven traps sunlight: reflectors (foil) bounce light in, a dark surface absorbs it as heat, and a clear cover (plastic wrap) traps the warm air. Engineers test, measure temperature and improve one feature at a time.",
+            "parent_tip": "A cheap oven thermometer turns this into real data. Compare with and without the foil flap.",
+            "cpa": {
+              "concrete": "Build a pizza-box oven with foil flap, black paper and plastic wrap.",
+              "pictorial": "Record temperature every 5 minutes in a table and line graph.",
+              "abstract": "Reflect + absorb + trap = hotter."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The black paper inside a solar oven",
+                "choices": [
+                  "absorbs light and turns it into heat",
+                  "reflects light away",
+                  "makes it lighter",
+                  "is decoration"
+                ],
+                "answer": 0,
+                "explain": "Dark absorbs."
+              },
+              {
+                "kind": "number",
+                "prompt": "The oven was 22 °C and rose to 58 °C. By how many degrees did it heat up?",
+                "answer": 36,
+                "unit": "°C",
+                "explain": "58 − 22."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To test whether the foil flap helps, you should",
+                "choices": [
+                  "compare ovens with and without the flap, all else the same",
+                  "change everything",
+                  "test at night",
+                  "use one oven once"
+                ],
+                "answer": 0,
+                "explain": "Control variables."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The plastic wrap cover helps by",
+                "choices": [
+                  "trapping warm air",
+                  "adding colour",
+                  "blocking all light",
+                  "cooling the box"
+                ],
+                "answer": 0,
+                "explain": "It reduces heat loss."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "science-20-4-conservation-engineering",
+          "title": "Conservation Engineering",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "conservation",
+            "engineering",
+            "systems_thinking"
+          ],
+          "interest_tags": [
+            "nature",
+            "inventing"
+          ],
+          "prerequisites": [
+            "science-20-3-solar-oven-design-challenge"
+          ],
+          "spark": {
+            "hook": "A dripping tap wastes about 20 litres a day. Could you invent a way to stop waste in your house?",
+            "concept": "Communities protect resources by **reducing** use, **reusing**, **recycling** and inventing better technology. A good solution is measured: estimate the waste, design a fix, and calculate the savings.",
+            "narration": "A dripping tap wastes about 20 litres a day. Could you invent a way to stop waste in your house? Communities protect resources by reducing use, reusing, recycling and inventing better technology. A good solution is measured: estimate the waste, design a fix, and calculate the savings.",
+            "parent_tip": "Do a home energy and water audit together. He can present findings at dinner."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A tap wastes 20 litres a day. How many litres in a week?",
+                "answer": 140,
+                "unit": "litres",
+                "explain": "20 × 7."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Turning off lights in empty rooms saves energy by",
+                "choices": [
+                  "reducing use",
+                  "recycling",
+                  "renewing coal",
+                  "making more electricity"
+                ],
+                "answer": 0,
+                "explain": "Reduce first."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Propose one invention or habit to save water at home and estimate its savings.",
+                "look_for": [
+                  "A specific idea",
+                  "A number estimate",
+                  "How you'd measure it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order from most to least helpful for the environment",
+                "items": [
+                  "Reduce",
+                  "Reuse",
+                  "Recycle"
+                ],
+                "explain": "The waste hierarchy."
+              }
+            ]
+          },
+          "depth": "full"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-20-osce-solar-oven-showdown",
+          "title": "The Solar Oven Showdown",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Provide a pizza box, foil, black paper, plastic wrap, tape, a thermometer, and a chocolate square on a plate. Run on a sunny day.",
+          "scenario_prompt": "Build a solar oven, then improve it once based on your data. Present a temperature graph for both versions and explain which design change helped most.",
+          "materials": [
+            "Pizza box",
+            "Aluminium foil",
+            "Black paper",
+            "Plastic wrap",
+            "Tape",
+            "Oven thermometer",
+            "Timer",
+            "Graph paper"
+          ],
+          "twist_question": "Clouds roll in halfway through your test. Your improved oven now looks worse than the first one. What should you conclude, and what should you do next?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Builds a working oven and records temperatures for two versions."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Recognises the uncontrolled variable (clouds) and plans to retest in equal conditions."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Explains reflection, absorption and trapping heat using the graph as evidence."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
