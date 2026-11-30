@@ -1,0 +1,63 @@
+t: Poetics, Rhythm & Figurative Language
+id: poetics
+qtr: 3
+idea: Writers choose every word on purpose. Good readers ask why, and prove their answer with evidence.
+std: ['CCSS: RL.2.3 Describe how characters respond to major events and challenges', 'CCSS: RL.2.4 Describe how words and phrases supply rhythm and meaning', 'CCSS: L.5.5a Interpret similes and metaphors (stretch)', 'CCSS: RL.3.1 Ask and answer questions, referring explicitly to the text (stretch)', 'MCT: Music of the Hemispheres', 'Cambridge: Stage 3 Rv']
+p:
+- t: The Music of Words
+  id: rhythm-alliteration
+  d: 2
+  m: 11
+  tags: [poetry, rhythm, alliteration, rhyme, syllables]
+  int: [music]
+  hook: Poems are songs without instruments. The music comes from beats, rhymes and repeated sounds.
+  idea: 'Rhythm is the beat of a line, made by stressed and unstressed syllables: TWIN-kle TWIN-kle LIT-tle STAR. Rhyme is matching end sounds (light, bright). Alliteration is repeating the first sound of nearby words: silly snakes slide south. Syllables are the beats in a word: but-ter-fly has three.'
+  k: ["Poems have music hidden in their words: a beat and rhymes!", "do: Clap along as you say 'Twinkle, twinkle, little star'. Clap louder on the strong beats.", "ask: Which words rhyme at the ends of the lines?", "do: Say 'Silly snakes slide slowly.' What sound repeats? That's alliteration!"]
+  narr: 'Clap with me: TWIN-kle, TWIN-kle, LIT-tle STAR. That''s rhythm! And when words start with the same sound, like silly snakes slide south, that''s alliteration.'
+  tip: Clap and stomp the rhythms. Body movement locks in stressed syllables.
+  q: ['? Which line has alliteration? | *Silly snakes slide south | The cat sat on a mat :: Four words start with the s sound. (The second line rhymes instead.)', '# How many syllables are in ''butterfly''? = 3 :: But-ter-fly.', '? Which pair rhymes? | *light / bright | moon / mine :: Both end in the -ight sound.', '@ Say four words that alliterate with your name, then clap the beats in your full name. | Four words with the same starting sound as his name | Correct syllable count when clapping', '? Which line uses BOTH alliteration and onomatopoeia? | *Sudden storms sizzled and snapped across the sky. | The rain fell on the roof. | I walked to school with my umbrella. | Clouds are made of tiny water drops. :: Listen for repeating ''S'' sounds AND sound-effect words! ;; Listen for repeating ''S'' sounds AND sound-effect words!']
+  r: ['# How many syllables in ''elephant''? = 3 :: El-e-phant.', '? ''Peter picked peppers'' shows… | *Alliteration | Rhyme :: Repeated p sounds at the start.']
+- t: 'Word Pictures: Simile & Metaphor'
+  id: metaphor-simile
+  m: 12
+  tags: [figurative_language, simile, metaphor]
+  int: [space, animals]
+  hook: '''The moon is a silver coin.'' The moon isn''t money, so why does that sentence feel so right?'
+  idea: 'A simile compares two different things using ''like'' or ''as'': ''She ran like the wind.'' A metaphor says one thing IS another: ''The moon is a silver coin.'' Both help the reader see something in a new way. To understand one, ask: what do the two things have in common?'
+  k: ["Writers paint pictures with words by comparing things.", "ask: 'She ran like the wind.' Did she really turn into wind? What does it tell you about her?", "do: Finish this: 'My dog is as fluffy as ___.' That's a simile, using 'like' or 'as'.", "A metaphor says one thing IS another: 'The moon is a silver coin.' Can you make one?"]
+  narr: A simile says something is like something else. A metaphor is bolder. It says one thing is another! Let's paint some word pictures.
+  tip: Collect similes and metaphors from his current read-aloud book; he'll start spotting them everywhere.
+  pre: []
+  q: ['? ''The moon is a silver coin'' is a… | Simile | *Metaphor :: It says the moon IS a coin, without ''like'' or ''as''.', '? ''She ran like the wind'' is a… | *Simile | Metaphor :: It uses ''like''.', '? What does ''The classroom was a zoo'' really mean? | *It was noisy and wild | There were animals in it :: The class shares the wild noise of a zoo.', '? In ''His voice was as soft as a cat''s paw,'' what two things are compared? | *Voice and a cat''s paw | Voice and a cat''s meow :: Both are gentle and soft.', '@ Make a simile about something in the room. Then turn it into a metaphor. | Simile uses ''like'' or ''as'' | Metaphor drops ''like/as'' and says one thing is the other | The comparison makes sense (a shared quality)', '? Which sentence is a METAPHOR (not a simile)? | *The classroom was a buzzing beehive of inventors. | The classroom sounded like a beehive. | He ran as fast as a cheetah. | Her smile was bright like the sun. :: Metaphors drop ''like'' and ''as'' and say X IS Y! ;; Metaphors drop ''like'' and ''as'' and say X IS Y!']
+  r: ['? ''Her smile was sunshine'' is a… | Simile | *Metaphor :: No ''like'' or ''as''.', '? ''As busy as a bee'' is a… | *Simile | Metaphor :: It uses ''as''.']
+- t: Rhythm, Meter & Rhyme Schemes (AABB / ABAB)
+  id: rhythm-meter-rhyme-schemes
+  d: 3
+  tags: [poetry, rhyme_scheme, meter]
+  int: [music, reading]
+  hook: Clap along to 'Twinkle, twinkle, little star.' Your hands are finding the poem's heartbeat!
+  idea: 'A poem has a **beat** called **meter**: strong and weak syllables in a pattern (TWIN-kle TWIN-kle LIT-tle STAR). End rhymes follow a **rhyme scheme**, named with letters. Lines that rhyme get the **same letter**: star/are/high/sky is **AABB**; a poem where lines 1 and 3 rhyme and 2 and 4 rhyme is **ABAB**.'
+  cpa: [Clap and stomp the beat of a nursery rhyme; loud for strong beats., 'Write a short poem and letter each line''s end sound A, B, C.', Same end sound = same letter.]
+  k: [Poems have a heartbeat! Let's find it with our hands., 'do: Say ''Twinkle, twinkle, little star'' and clap on the loud parts: TWIN-kle TWIN-kle.', 'ask: Which words at the ends of the lines rhyme? Give the first rhyme the letter A and the next new sound B.', 'do: Write two lines that rhyme (A, A) and two more that rhyme with each other (B, B). You made an AABB poem!']
+  tip: Read lots of poems aloud before labelling. The ear should lead; letters just name what the ear hears.
+  q: ['? ''The cat / sat on the mat / the dog / jumped over the log.'' Rhyme scheme? | ABAB | *AABB | ABCD :: cat/mat, dog/log.', '? Lines ending sun, tree, fun, sea. Rhyme scheme? | AABB | *ABAB | AAAA :: sun/fun are A, tree/sea are B.', '# How many strong beats in ''TWIN-kle TWIN-kle LIT-tle STAR''? = 4 :: TWIN, TWIN, LIT, STAR.', '@ Clap the beat of a nursery rhyme and say its rhyme scheme. | Claps the strong beats | Finds the rhyming end words | Names the scheme with letters']
+  r: ['? Lines ending day, play, night, light. Scheme? | *AABB | ABAB :: day/play, night/light.']
+o:
+- t: The Spoken-Word Poet
+  id: spoken-word-poet
+  set: 'Lay out: Paper and pencil; App audio recorder. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Compose and perform a 6-to-8 line poem about a science or history topic you studied (e.g., an Egyptian pyramid, friction, or San Francisco Bay fog). Include at least ONE metaphor and TWO examples of alliteration.
+  mat: [Paper and pencil, App audio recorder]
+  tw: Pick one line in your poem that has a metaphor and convert it on the spot into a simile. Which version sounds stronger to you and why?
+  r: [Includes genuine metaphor and clear alliteration., Smoothly converts metaphor to simile and evaluates impact., 'Performs with rhythm, clear pacing, and expression.']
+- t: The Poetry Café Open Mic
+  id: poetry-cafe
+  m: 6
+  set: Set up a 'stage' (a cushion) and a 'microphone' (a wooden spoon). Give him 10 minutes beforehand to write or dictate a 4-line poem on a topic he loves.
+  ask: 'Say: ''Welcome to the Poetry Café! Tonight''s poet must include a simile, a metaphor and some alliteration.'' He performs, then points out each device in his poem.'
+  mat: [A cushion stage and a spoon microphone, 'Paper and pencil, or you take dictation']
+  tw: '''Perform it again as if the speaker is scared. Now as if they''re proud. What changed in your voice and rhythm, and why?'''
+  r:
+  - {prompt: 'Did the poem contain a correct simile, metaphor and alliteration?', '0': None or mislabelled., '1': Two of the three correct., '2': All three present and correctly identified.}
+  - {prompt: 'Could he change the performance''s mood on request?', '0': Performed the same way., '1': Changed volume only., '2': 'Changed pace, volume and emphasis to fit the mood.'}
+  - {prompt: 'Could he explain why a device makes the poem better?', '0': No explanation., '1': '''It sounds nice.''', '2': '''The simile helps you picture it'' or ''alliteration makes it fun to say.'''}

@@ -1,0 +1,63 @@
+t: Four-Level Sentence Analysis
+id: four-level-analysis
+qtr: 4
+idea: 'Any sentence can be X-rayed on four levels: words, sentence parts, phrases and clauses.'
+std: ['MCT: Practice Island', 'Cambridge: Stage 3-4 Gp', 'CCSS: L.2.1 Command of grammar and usage', 'CCSS: L.3.1.A (stretch) Explain the function of parts of speech', 'IB PYP: Language — written language conventions']
+p:
+- t: 'Stretch: Sentence X-Ray'
+  id: sentence-xray
+  d: 5
+  xp: 20
+  tags: [sentence_analysis, direct_object, phrases, clauses]
+  int: [castles]
+  hook: Doctors use X-rays to see bones. Grammarians use four X-ray layers to see how a sentence is built.
+  idea: 'Layer 1: parts of speech (each word''s job). Layer 2: parts of the sentence (subject, predicate, and the direct object, which receives the action: ''Lena painted a rainbow''). Layer 3: phrases, groups of words without their own subject and verb (''from the old oak''). Layer 4: clauses, groups with a subject and verb. ''I sang, and Dad danced'' has two clauses.'
+  k: ["Grammar X-ray vision lets you see four layers inside a sentence!", "do: Write 'Lena painted a rainbow on the wall.' Label each word's job: noun, verb and so on.", "ask: Who is the subject? What did Lena paint? Which group of words tells where?", "Words, sentence parts, phrases, clauses. Four layers, one sentence!"]
+  narr: Let's X-ray a sentence! First we see each word's job. Then the subject and predicate. Then phrases, and finally clauses. Four layers, one sentence.
+  tip: Offered when ELA is accelerating. Do it on a whiteboard with four coloured markers, one per layer.
+  pre: [active-passive]
+  q:
+  - '? In ''Lena painted a rainbow,'' what is the direct object? | Lena | painted | *rainbow :: The rainbow receives the action of painting.'
+  - '? Which is a prepositional phrase in ''The owl hooted from the old oak''? | The owl | hooted | *from the old oak :: It starts with the preposition ''from''.'
+  - '? How many clauses are in ''I sang, and Dad danced''? | 1 | *2 | 3 :: ''I sang'' and ''Dad danced'' each have a subject and verb.'
+  - '@ X-ray this sentence out loud: ''The brave knight crossed the bridge.'' | Names parts of speech (the/brave adjectives, knight noun, crossed verb, bridge noun) | Subject ''the brave knight'', predicate ''crossed the bridge'' | Direct object ''bridge'' | One clause'
+  - kind: choice
+    prompt: In 'The agile cat caught the moth,' what is 'cat' on Level 1 (Part of Speech) and Level 2 (Part of Sentence)?
+    choices: ['Level 1: Noun | Level 2: Subject', 'Level 1: Verb | Level 2: Subject', 'Level 1: Noun | Level 2: Direct Object', 'Level 1: Adjective | Level 2: Predicate']
+    answer: 0
+    hint: '''cat'' is a thing (noun), and it is doing the catching (subject)!'
+    explain: '''cat'' is a thing (noun), and it is doing the catching (subject)!'
+  r: ['? Direct object in ''The puppy chewed my shoe''? | puppy | chewed | *shoe :: The shoe receives the chewing.']
+- t: 'Level 3: Spotting Prepositional Phrases'
+  id: level-3-spotting-prepositional
+  d: 3
+  tags: [grammar, prepositional_phrases, sentence_analysis]
+  int: [animals, nature]
+  hook: Where did the pelican dive? Into the bay. Under the waves. Past the boat. Those little 'where' teams are hiding in almost every sentence!
+  idea: 'A **preposition** shows a **position or relationship**: in, on, under, over, across, into, beneath, with, from. A **prepositional phrase** starts with a preposition and ends with a **noun**: **into the shimmering bay**. Put brackets around every phrase and the sentence''s **skeleton** (subject and verb) pops out.'
+  cpa: ['Move a toy around a box while saying the preposition: on the box, under the box, beside the box.', Write a sentence and put brackets around each prepositional phrase., Preposition … noun = phrase.]
+  k: [Prepositions are 'where' words. Let's act them out!, 'do: Take a toy and a box. Put the toy on the box, in the box, under the box, behind the box. Say each one.', 'ask: In ''The pelican dove into the bay,'' which words tell where it dove?', 'do: Put brackets around (into the bay). What''s left? The pelican dove. That''s the sentence''s skeleton!']
+  tip: The box-and-toy game makes prepositions physical. Ten minutes of it beats a worksheet.
+  q: ['? The prepositional phrase in ''The silver pelican dove into the shimmering bay'' is | *into the shimmering bay | The silver pelican | pelican dove :: Starts with ''into'', ends with ''bay''.', '? Which word is a preposition? | quickly | *under | jump :: It shows position.', '? Bracket the phrases: ''The cat (under the table) slept (on a rug).'' What is the skeleton? | under the table | *The cat slept | on a rug :: Subject and verb.']
+  r: ['? Phrase in ''We walked across the bridge''? | We walked | *across the bridge :: Preposition + noun.']
+- t: 'Level 4: Clauses & Compound Sentences'
+  id: level-4-clauses-compound
+  d: 4
+  x: 1
+  tags: [grammar, clauses, compound_sentences]
+  int: [nature, adventure]
+  hook: '"The wind howled. The lighthouse stood firm." Two sentences. Can you glue them into one without making a run-on?'
+  idea: 'A **clause** is a group of words with its own **subject and verb**. One clause makes a **simple sentence**. Two complete clauses joined by a **comma plus and, but, or so** make a **compound sentence**: ''The wind howled, **but** the lighthouse stood firm.'' The joining word shows how the ideas connect.'
+  cpa: ['Write two short sentences on cards and join them with an ''and'', ''but'' or ''so'' card plus a comma card.', Underline each subject once and each verb twice; count the pairs., 'Clause + , and/but/so + clause = compound.']
+  k: [Sentences can hold hands with a comma and a joining word. Let's glue two together!, 'do: Write ''The wind howled.'' on one card and ''The lighthouse stood firm.'' on another.', 'ask: Which joining word fits best between them: and, but, or so? Why?', Now put a comma before the joining word. You made a compound sentence with two clauses!]
+  tip: 'The joining word carries meaning: ''but'' shows contrast, ''so'' shows result. Ask why the child chose it.'
+  q: ['? Which is a compound sentence? | *The wind howled, but the lighthouse stood firm. | The wind howled all night. | Howling wind and waves. :: Two subject-verb pairs joined by '', but''.', '# How many clauses in ''I sang, and Dad danced''? = 2 :: I sang / Dad danced.', '? Best word: ''It was raining, ___ we took umbrellas.'' | but | *so | or :: The second part is a result.']
+  r: ['? ''Mia ran, and Leo jumped'' has how many clauses? | 1 | *2 :: Two subjects, two verbs.']
+o:
+- t: The Master X-Ray Grammarian
+  id: master-x-ray-grammarian
+  set: 'Lay out: Whiteboard and 4 colored markers (one per level). Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Perform a complete 4-Level Analysis on this sentence on the whiteboard: ''The brave explorer crossed the canyon before sunset.'' (L1: Parts of speech, L2: Subject/Pred/DO, L3: Prep phrase, L4: Simple sentence).'
+  mat: [Whiteboard and 4 colored markers (one per level)]
+  tw: Now turn this Simple sentence into a Compound sentence by adding ', and' + a second independent clause!
+  r: [Accurately completes all 4 levels (identifying 'canyon' as DO and 'before sunset' as prep phrase)., Correctly appends a second complete clause with comma + conjunction., Explains why 'before sunset' is a phrase rather than a clause.]

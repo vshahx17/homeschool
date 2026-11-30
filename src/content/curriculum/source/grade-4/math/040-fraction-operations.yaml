@@ -1,0 +1,115 @@
+t: Fraction Operations
+id: fraction-operations
+qtr: 2
+idea: Fractions with the same unit add like apples. Equivalent fractions let you change units, and multiplying a fraction by a whole number is repeated addition.
+std: ['CCSS: 4.NF.A.1-2 Equivalence and comparison', 'CCSS: 4.NF.B.3 Add and subtract with like denominators', 'CCSS: 4.NF.B.4 Multiply a fraction by a whole number', 'CCSS: 5.NF.A.1 (extension) Unlike denominators', 'Singapore Dimensions: 4B Fractions', 'Cambridge Primary: Stage 5 Fractions']
+p:
+- t: Why Equivalent Fractions Work
+  id: equivalent-fractions-why
+  d: 4
+  m: 13
+  tags: [fractions, equivalence, area_model, reasoning]
+  int: [food, art]
+  hook: 2/3 and 8/12 look nothing alike. How can you prove they're the same amount without a picture of pizza?
+  idea: 'Multiplying the top and bottom by the same number **splits every piece** into that many smaller pieces: cut each third into 4, and 2 thirds become **8 twelfths**. The amount doesn''t change; only the size of the pieces does. In symbols, `2/3 = (2 × 4)/(3 × 4) = 8/12`. Going backwards (dividing top and bottom by a common factor) gives **simplest form**: 8/12 = 2/3. This is the key to comparing and adding fractions with different denominators.'
+  cpa: ['Fold a paper strip into thirds, shade 2, then fold it in half twice more; count the new pieces.', 'Draw an area model: thirds one way, quarters across; count the shaded twelfths.', a/b = (n × a)/(n × b).]
+  k: [Two fractions can look different and still be the same amount. Let's prove it!, 'do: Fold a paper strip into thirds. Shade 2 of them.', 'do: Now fold the strip in half, and in half again. Open it up and count all the pieces, and the shaded ones.', 'ask: What fraction is shaded now? Did the shaded amount change?', Cutting each piece into 4 multiplies both the top and the bottom by 4., 'ask: How could you get from 8/12 back to 2/3? What''s that called?']
+  tip: Grade 3 found equivalent fractions on number lines. Now he should explain WHY multiplying top and bottom works (CCSS 4.NF.A.1).
+  pre: ['math:equivalent-fractions']
+  q: ['# 2/3 = ?/12 = 8 :: Multiply top and bottom by 4.', '# 15/20 in simplest form is 3/? = 4 :: Divide top and bottom by 5.', '? Why does multiplying top and bottom by 3 not change a fraction''s size? | *Each piece is split into 3 smaller pieces | It makes the fraction 3 times bigger | It changes the whole | It only works for halves :: Same amount, smaller pieces. ;; What happens to each piece?', '? Which is NOT equal to 3/4? | 6/8 | 9/12 | *6/12 | 75/100 :: 6/12 = 1/2.', '@ Use a drawing to prove 3/5 = 6/10. | Splits each fifth in two | Counts shaded tenths | Explains the amount is the same']
+  r: ['# 1/4 = ?/100 = 25 :: Multiply by 25.']
+- t: Comparing Unlike Fractions
+  id: comparing-unlike-fractions
+  d: 4
+  m: 13
+  tags: [fractions, comparison, benchmarks, common_denominator]
+  int: [food, sports]
+  hook: Is 5/8 of a cake more than 3/5 of the same cake? They're so close! What's a sure-fire way to tell?
+  idea: 'To compare fractions with **different denominators**, make them **the same size pieces**: 5/8 = 25/40 and 3/5 = 24/40, so **5/8 > 3/5**. Or make the **numerators** the same. Often a **benchmark** is faster: 3/7 < 1/2 < 4/7. Fractions can only be compared when they refer to the **same whole**: half of a big pizza can be more than three-quarters of a small one. Record with **>**, **<** or **=** and justify.'
+  cpa: [Fold equal paper strips into eighths and fifths and line them up., 'Rename both fractions with a common denominator, or place both on a number line with 1/2 marked.', 'Common denominator, common numerator, or benchmark.']
+  k: ['When fractions are really close, we need a sure-fire way to compare!', 'ask: Which is bigger, 5/8 or 3/5? What''s your guess?', 'do: Rename both to fortieths. Multiply top and bottom of 5/8 by 5, and of 3/5 by 8.', 'ask: Now which is bigger? Was your guess right?', 'do: Compare 3/7 and 4/9 using 1/2 as a benchmark. Is each more or less than half?', 'ask: Can a half be more than three-quarters? When?']
+  tip: Insist he names which strategy he used. Strategy choice is the real skill (CCSS 4.NF.A.2).
+  pre: [equivalent-fractions-why, 'math:comparing-fractions-cleverly']
+  q: ['? Which is greater? | *5/8 | 3/5 :: 25/40 > 24/40.', '? Compare 3/7 and 5/9 using 1/2. | *3/7 < 5/9 | 3/7 > 5/9 | They are equal :: 3/7 < 1/2 < 5/9. ;; Is each more or less than half?', '> Order from least to greatest | 1/3 | 5/12 | 1/2 | 2/3', '? Which pair is equal? | 2/5 and 4/12 | *3/4 and 9/12 | 1/3 and 3/6 | 5/6 and 10/18 :: Multiply 3/4 by 3/3.', '@ Explain why half of a big pizza might be more than 3/4 of a small pizza. | Different wholes | Fractions compare only with the same whole | Example']
+  r: ['? Which is bigger? | 4/10 | *1/2 :: 4/10 < 5/10.']
+- t: Adding Fractions with Like Units
+  d: 3
+  tags: [fractions, addition, units]
+  int: [cooking]
+  hook: 3 eighths of a pizza plus 2 eighths of a pizza. Is that 5/16? Your stomach knows the answer is 5/8.
+  idea: 'The denominator is the **unit** (eighths). Add the numerators and keep the unit: `3/8 + 2/8 = 5/8`. Just as 3 apples + 2 apples = 5 apples, never 5 ''double-apples''.'
+  cpa: [Combine paper eighths of a circle., Draw a fraction bar and shade 3 then 2 more eighths., 3/8 + 2/8 = 5/8.]
+  k: ['Adding fractions is like adding apples, as long as the units match!', 'ask: 3 apples plus 2 apples is how many apples? 3 eighths plus 2 eighths is how many eighths?', 'do: Use fraction strips to show 3/8 + 2/8.', 'ask: Why doesn''t the answer become 5/16?', 'The denominator is the unit. When you add, you count units, so the unit stays the same!']
+  tip: Say the unit as a word ('three eighths plus two eighths'). The mistake vanishes.
+  q: ['? 4/9 + 3/9 = | 7/18 | *7/9 | 1/9 | 12/9 :: Same unit, add counts.', '? 7/10 − 4/10 = | *3/10 | 3/0 | 11/10 | 3/20 :: Subtract the counts.', '? 5/6 + 4/6 = | 9/12 | *1 3/6 (= 1 1/2) | 9/36 | 1/6 :: 9/6 is more than a whole.']
+  r: ['? 2/5 + 2/5 = | 4/10 | *4/5 | 2/5 | 1 :: Fifths.']
+  id: adding-fractions-like-units
+- t: Mixed Numbers
+  d: 3
+  tags: [fractions, mixed_numbers, improper_fractions]
+  hook: A recipe needs 1 3/4 cups of flour, and you only have a 1/4 cup scoop. How many scoops?
+  idea: 'A **mixed number** has a whole part and a fraction: `1 3/4 = 4/4 + 3/4 = 7/4`. Convert either way. Add mixed numbers by adding wholes and fractions, then regroup.'
+  cpa: [Count quarter-cup scoops of rice into a 1¾ cup measure., Draw 1 whole + 3 quarters as a bar., 1 3/4 = 7/4.]
+  k: [A mixed number has wholes and a fraction together!, 'do: Draw 1 3/4 with circles: one whole circle and 3 quarters.', 'ask: How many quarters are there altogether?', 'do: Write it both ways: 1 3/4 and 7/4.', 'ask: How would you write 11/4 as a mixed number?']
+  tip: Real measuring cups. Cooking makes mixed numbers concrete.
+  q: ['# 2 1/3 as an improper fraction has numerator ? (over 3) = 7 :: 6/3 + 1/3.', '? 11/4 as a mixed number | 2 1/4 | *2 3/4 | 3 1/4 | 1 3/4 :: 8/4 = 2, plus 3/4.', '? 1 2/5 + 2 4/5 = | 3 6/5 only | *4 1/5 | 3 2/5 | 4 6/10 :: 3 + 6/5 = 4 1/5.']
+  r: ['# How many 1/4 scoops make 1 3/4 cups? = 7 :: 7/4.']
+  id: mixed-numbers
+- t: Breaking Apart & Taking Away Fractions
+  id: decompose-subtract-fractions
+  d: 3
+  m: 14
+  tags: [fractions, decomposition, subtraction, mixed_numbers, regrouping]
+  int: [food, building]
+  hook: You have 2 1/4 pizzas and eat 3/4 of a pizza. You can't take 3 quarters from just 1 quarter. What can you do?
+  idea: 'A fraction can be **broken apart** (decomposed) in many ways: `5/8 = 1/8 + 1/8 + 3/8 = 2/8 + 3/8`. Subtract like fractions by subtracting **numerators**: `7/8 − 3/8 = 4/8`. With **mixed numbers**, if the fraction part is too small, **regroup** one whole into fractions: `2 1/4 = 1 + 4/4 + 1/4 = 1 5/4`. Then `1 5/4 − 3/4 = 1 2/4`. Or turn both into improper fractions: `9/4 − 3/4 = 6/4 = 1 2/4`.'
+  k: [Sometimes you need to break a whole apart to subtract. Let's try with pizza!, 'do: Draw 2 whole pizzas and 1 extra quarter. Cut every pizza into quarters.', 'ask: How many quarters do you have altogether?', 'do: Now cross out 3 quarters. How much pizza is left?', 'ask: You had to cut a whole pizza into quarters first. That''s regrouping! When do you need to do it?', 'do: Break 5/8 apart three different ways using only eighths.']
+  cpa: ['Fraction circles: trade one whole for four quarters before taking away.', 'Number line from 0 to 3 in quarters, hopping back 3/4.', 2 1/4 = 1 5/4; 1 5/4 − 3/4 = 1 2/4.]
+  tip: Regrouping a whole into fractions is exactly like regrouping a ten into ones. Say that out loud. CCSS 4.NF.B.3.
+  pre: [adding-fractions-like-units, mixed-numbers]
+  q: ['? Which is a correct way to break apart 5/6? | *2/6 + 3/6 | 2/3 + 3/3 | 5/3 + 1/6 :: Same unit, numerators add to 5.', '? 7/8 − 3/8 = | 4/0 | *4/8 | 10/8 :: Subtract numerators; keep the unit.', '? 2 1/4 − 3/4 = | 2 2/4 | *1 2/4 | 1 3/4 :: Regroup a whole: 1 5/4 − 3/4. ;; Can you take 3 quarters from 1 quarter?', '? 3 − 1/3 = | *2 2/3 | 3 1/3 | 2 1/3 :: 3 = 2 3/3; take 1/3.', '@ Explain how to solve 3 1/5 − 4/5 with a drawing. | Regroups a whole into fifths | Gets 2 2/5 | Drawing matches the steps']
+  r: ['? 1 = how many eighths? | *8/8 | 1/8 :: A whole in eighths.']
+- t: Fraction × Whole Number
+  d: 3
+  tags: [fractions, multiplication]
+  int: [food]
+  hook: Each kid drinks 2/3 of a cup of juice. Six kids. How many cups?
+  idea: '`6 × 2/3` means six groups of 2/3: `2/3 + 2/3 + … = 12/3 = 4` cups. Shortcut: multiply the numerator by the whole number and keep the unit.'
+  cpa: [Pour 2/3 cups six times into a measuring jug., Draw 6 bars each with 2 of 3 parts shaded., 6 × 2/3 = 12/3 = 4.]
+  k: [Multiplying a fraction by a whole number is just repeated adding!, 'ask: A recipe needs 2/3 cup of flour. You make it 6 times. How much flour?', 'do: Draw 6 groups of 2/3. Count the thirds.', 'ask: 12 thirds is how many whole cups?', 'Shortcut: multiply the top number by the whole number, and keep the unit!']
+  tip: Connect it back to 'groups of' from Grade 3 multiplication.
+  q: ['? 4 × 3/5 = | 12/20 | *12/5 = 2 2/5 | 7/5 | 3/20 :: Four groups of 3 fifths.', '# 9 × 1/3 = ? = 3 :: 9/3.', '? 5 × 3/4 lies between | 2 and 3 | *3 and 4 | 4 and 5 | 1 and 2 :: 15/4 = 3 3/4.']
+  r: ['# 8 × 3/4 = ? = 6 :: 24/4.']
+  id: fraction-whole-number
+- t: Fraction Word Problems with Bar Models
+  id: fraction-bar-model-problems
+  d: 4
+  m: 14
+  tags: [fractions, word_problems, bar_models, fraction_of_quantity]
+  int: [money, food, games]
+  hook: Mia spent 3/8 of her $48 on a game and the rest on books. How much did the books cost? Draw it, and the answer appears.
+  idea: 'A **bar model** turns fraction stories into pictures. Draw the whole ($48) as a bar, split it into **8 equal units**, so 1 unit = 48 ÷ 8 = **$6**. The game is 3 units = $18; the books are the other 5 units = **$30**. Bar models also work backwards: if 2/5 of a number is 14, then 1 unit = 7 and the whole = 5 × 7 = **35**. Always ask: what is the whole, and how many equal units?'
+  cpa: ['Use 48 play-money dollars; deal them into 8 equal piles, then group 3 piles and 5 piles.', Draw a bar of 8 units and label the game and the books., Whole ÷ denominator = 1 unit; units × numerator = the part.]
+  k: [Bar models turn tricky fraction stories into pictures!, 'do: Draw a long bar and label it $48. Split it into 8 equal units.', 'ask: How much is 1 unit? How do you know?', 'do: Shade 3 units for the game. How much did the game cost? How much is left for books?', 'ask: Now backwards: 2/5 of a number is 14. Draw it. What''s 1 unit? What''s the whole?', 'ask: How did the picture help more than just using numbers?']
+  tip: Singapore 4B fraction problems. Grade 3 found fractions of a group; this adds the 'remaining' and 'backwards' types.
+  pre: [fraction-whole-number, 'math:fractions-of-a-group']
+  q: ['# 3/8 of $48 is spent on a game. How many dollars are left? = 30 :: 1 unit = 6, 5 units = 30.', '# 2/5 of a number is 14. What is the number? = 35 :: 1 unit = 7, whole = 5 units.', '# A class has 32 students and 3/4 like pizza. How many do NOT like pizza? = 8 :: 1/4 of 32.', '? Tom read 1/3 of a book on Monday and 1/3 of the rest on Tuesday. The book has 90 pages. How many pages are left? | 30 | *40 | 60 | 20 :: 90 − 30 = 60, 60 − 20 = 40. ;; What is ''the rest'' after Monday?', '@ Draw and explain a bar model for 3/4 of 20. | 4 equal units | 1 unit = 5 | 3 units = 15']
+  r: ['# 2/3 of 27 = ? = 18 :: 1 unit = 9.']
+- t: Unlike Denominators (Common Units)
+  d: 5
+  x: 1
+  tags: [fractions, common_denominators]
+  hook: 1/2 + 1/3 — you can't add halves and thirds directly. But you can turn them both into sixths.
+  idea: 'Rename with a **common denominator** (a common multiple): `1/2 = 3/6`, `1/3 = 2/6`, so `1/2 + 1/3 = 5/6`. This links fractions to LCM.'
+  k: [You can't add halves and thirds until they're the same unit!, 'do: Fold one strip into halves and another into thirds. Then fold both into sixths.', 'ask: How many sixths match one half? How many sixths match one third?', 'do: Now add 1/2 + 1/3 using sixths.', 'ask: How did you choose sixths? What do 2 and 3 have in common?']
+  tip: Fraction bars stacked under each other show why sixths work for both.
+  q: ['? 1/4 + 1/2 = | 2/6 | *3/4 | 2/4 | 1/8 :: 1/4 + 2/4.', '? 2/3 + 1/6 = | 3/9 | *5/6 | 3/6 | 1/2 :: 4/6 + 1/6.', '? 3/4 − 1/3 = | 2/1 | *5/12 | 2/12 | 1/2 :: 9/12 − 4/12.']
+  r: ['? 1/2 + 1/4 = | *3/4 | 2/6 | 1/6 | 2/4 :: 2/4 + 1/4.']
+  id: unlike-denominators
+o:
+- t: The Recipe Scaler
+  set: Recipe card for 4 people — 1 3/4 cups flour, 2/3 cup milk, 1/2 cup sugar, 3/4 tsp salt.
+  ask: Your family is hosting 12 people. Scale every ingredient, show your work with mixed numbers, and say which measuring cups you'd use.
+  mat: [Recipe card, Measuring cups (optional)]
+  tw: You only have 4 1/2 cups of flour. Is that enough? If not, how many people can you actually serve?
+  r: ['Triples correctly (5 1/4, 2, 1 1/2, 2 1/4).', Determines flour is short and reasons about serving fewer people., Explains with units and mixed numbers.]

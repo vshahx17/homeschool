@@ -1,0 +1,77 @@
+t: Latin & Greek Stems
+id: etymology
+qtr: 2
+idea: Big words are built from small meaningful parts. Know the parts, and you can work out the word.
+std: ['CCSS: L.2.4c Use a known root word as a clue to an unknown word', 'CCSS: L.4.4b Use Greek and Latin affixes and roots (stretch)', 'MCT (approach): Latin and Greek stems as vocabulary foundation', 'MCT: Building Language', 'Cambridge: Stage 3 Ww']
+sum: Greek and Latin roots are keys that unlock thousands of English words. Learn ten keys and start decoding big words alone.
+p:
+- t: 'Life and Earth: bio & geo'
+  id: bio-geo
+  d: 2
+  m: 11
+  tags: [etymology, greek_roots, vocabulary]
+  int: [nature, dinosaurs]
+  hook: Scientists named whole sciences using old Greek word-pieces. Learn two pieces and you'll understand a dozen jobs.
+  idea: Bio means life. Geo means earth. -logy means 'the study of', and graph means 'write' or 'draw'. So biology is the study of life, geology is the study of the earth (rocks, volcanoes), geography is drawing or describing the earth, and a biography is the written story of someone's life.
+  k: ["Old Greek word parts are hiding inside big science words!", "'Bio' means life and 'geo' means earth. '-logy' means the study of.", "ask: So what might 'biology' be? What about 'geology'?", "do: Find a word with 'geo' in it, like geography. What do you think it means?"]
+  narr: Bio means life. Geo means earth. Put them with logy, which means study, and you get biology and geology. Words are like Lego. Let's snap some together!
+  tip: Keep a 'root wall' on the fridge. Each new root gets a sticky note and every word he finds with it.
+  q: ['? ''Geo'' means… | *earth | life | water :: Geo is Greek for earth.', '? A ''biography'' is a written story of someone''s… | *life | rocks | map :: Bio (life) + graph (write).', '? What might a geologist study? | *Volcanoes and rocks | Insects | Music :: Geo-logy: study of the earth.', '? Which word means ''the study of life''? | Geology | *Biology | Geography :: Bio + logy.', '? If ''bio'' means life and ''graph'' means write, what is a ''biography''? | *The written story of someone''s life | A map of the Earth | A tiny water machine | A drawing of a planet :: Glue the two meanings together: life + writing! ;; Glue the two meanings together: life + writing!']
+  r: ['? ''Bio'' means… | *life | earth | far :: As in biology.', '? A paleontologist studies ancient life from fossils. Which part of ''paleontology'' means ''the study of''? | *-logy | paleo- :: -logy means the study of.']
+  ext: 'Invent a new science: what would ''dinology'' or ''aquabiology'' study?'
+- t: 'Far and Carry: tele & port'
+  id: tele-port
+  m: 12
+  tags: [etymology, greek_roots, latin_roots, vocabulary]
+  int: [space, vehicles]
+  hook: Every science-fiction story has a teleporter. The word was built from two ancient roots long before anyone imagined the machine.
+  idea: Tele (Greek) means far. Port (Latin) means carry. Scope means look, phone means sound, and trans means across. A telescope looks far; a telephone carries sound far; something portable can be carried; transport carries things across distances; a teleporter would carry you far away instantly.
+  k: ["'Tele' means far and 'port' means carry. Let's build words with them!", "ask: A telescope looks far. A telephone carries sound far. What might 'teleport' mean?", "do: Pretend to be a porter carrying a heavy bag. 'Port' is carrying!", "ask: What does 'transport' mean if 'trans' means across?"]
+  narr: Tele means far. Port means carry. So a telescope lets you look far, and something portable is easy to carry. What do you think a teleporter would do?
+  tip: 'Go on a ''port hunt'' through the house and a book: airport, report, passport, support, import.'
+  q: ['? Telescope = far + look. Telephone = far + … | *sound | carry | write :: Phone means sound.', '? A ''portable'' speaker is one you can… | *carry | hear from far away | break :: Port means carry.', '? Trans means ''across''. What does ''transport'' mean? | *To carry across | To look far | To write across :: Trans + port.', '? What would a ''teleporter'' do? | *Carry you far away instantly | Write far away | Look at sounds :: Tele (far) + port (carry).', '@ Name three words with ''port'' in them and what each means. | Gives at least three real ''port'' words | Connects each to the idea of carrying | Explains at least one clearly (e.g. airport: where planes carry people)']
+  r: ['? ''Tele'' means… | *far | carry | life :: As in television: seeing far.', '? ''Im'' can mean ''in''. To ''import'' toys means to… | *carry them into a country | throw them away :: In + carry.']
+- t: 'Builders and Lookers: struct, spect, graph, aqua'
+  id: struct-and-more
+  m: 13
+  xp: 12
+  tags: [etymology, latin_roots, greek_roots, prefixes, vocabulary]
+  int: [architecture, ocean]
+  hook: Inspectors, constructors and autograph hunters all have roots hiding in their names.
+  idea: 'Struct (Latin) means build: construct, structure, destruction. Spect (Latin) means look: inspect, spectator, spectacles. Graph (Greek) means write: autograph (auto = self), paragraph. Aqua (Latin) means water: aquarium, aquatic. Prefixes change meaning too: de- often means undo or down, so destruction is un-building.'
+  k: ["Word roots are building blocks. Learn one root and you unlock many words!", "do: Build a tower with blocks. 'Struct' means build, so you just made a structure!", "ask: 'Spect' means look. What does a spectator do? Why are glasses called spectacles?", "do: Find something with 'aqua' on it (it means water). Maybe an aquarium?"]
+  narr: Struct means build. Spect means look. Graph means write. And aqua means water! With these keys, big words like 'spectator' and 'destruction' are easy to unlock.
+  tip: 'Turn it into a game: you say a root, he races to say a word with it. Then swap.'
+  q: ['? ''Construct'' means to… | *build | look | say :: Struct means build.', '? What does an inspector do? | *Looks closely | Builds things | Writes songs :: In + spect: looks into.', '? Auto means self. An ''autograph'' is something you… | *write yourself | see far away | build yourself :: Auto + graph: self + write.', '? Which word has a root meaning ''water''? | *Aquarium | Structure | Spectator :: Aqua means water.', '? Destruction = de (undo) + struct (build). It means… | *Un-building, wrecking | Building again | Looking down :: Undoing what was built.', '? Using your stems, what does ''predict'' literally mean (pre = before, dict = say)? | *To say before it happens | To carry far away | To build again | To write underwater :: Pre (before) + dict (speak/say)! ;; Pre (before) + dict (speak/say)!']
+  r: ['? ''Spect'' means… | *look | build | carry :: As in spectacles.', '? An ''aquatic'' animal lives… | *in water | in trees :: Aqua means water.']
+  ext: Decode 'introspection' (intro = inside). What does it mean to be introspective?
+- t: Prefixes That Flip Meaning (Re-, Pre-, Un-, Sub-)
+  id: prefixes-that-flip-meaning
+  tags: [prefixes, etymology, vocabulary]
+  int: [ocean]
+  hook: Snap 'sub' onto 'marine' and you get a vessel that travels under the sea. Prefixes are switches that change a word's meaning.
+  idea: 'Prefixes attach to the front of a stem like a control switch: **re-** (again), **sub-** (under), **un-** (not). Snap `sub` + `marine` (sea) = under-the-sea vessel!'
+  k: ["Prefixes go at the front of a word and change its meaning, like a switch!", "do: Write 'happy', then add 'un' to the front. What does 'unhappy' mean?", "ask: 'Re' means again. What does 'redo' mean? 'Sub' means under. What's a submarine?", "Snap a prefix on, and the whole meaning flips or shifts!"]
+  narr: 'Flip a word''s meaning instantly by snapping on a Latin prefix! Prefixes attach to the front of a stem like a control switch: re- (again), sub- (under), un- (not). Snap sub + marine (sea) = under-the-sea vessel!'
+  tip: 'Collect prefix words on the fridge root wall: redo, preheat, unhappy, subway.'
+  q: ['@ Tap the mic and decode this giant word: ''reconstruct'' (re + con + struct). Then use it in a sentence! | Mentions build | Mentions again | Mentions together | Hint if stuck: ''re-'' means again, and ''struct'' means build!', '? ''Pre'' means before. To ''preheat'' the oven means to… | *Heat it before cooking | Heat it again | Not heat it :: Pre = before.', '? Which word means ''not able''? | *Unable | Reable | Subable :: Un = not.', '? A ''subway'' runs… | *Under the ground | Again and again | Before the road :: Sub = under.']
+  r: ['? ''Re'' means… | *Again | Under :: Redo, rewrite, rebuild.']
+o:
+- t: The Inventor's Patent Pitch
+  id: inventors-patent-pitch
+  set: 'Lay out: Blank paper; Stem reference cards; Markers. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Invent a brand-new futuristic gadget. Name it by fusing at least TWO real Greek/Latin stems (e.g., 'Hydro-porter' or 'Micro-structor'), sketch a quick blueprint, and pitch how it works in 4 complete sentences.
+  mat: [Blank paper, Stem reference cards, Markers]
+  tw: 'An investor asks: ''What happens if we add the prefix SUB- or TELE- to your gadget''s name? How would that Version 2.0 upgrade work?'''
+  r: [Accurately combines two real stems whose meanings match the gadget's function., Creatively adapts the gadget's function when adding the twist prefix., 'Delivers a confident, clear 4-sentence pitch.']
+- t: The Word Museum Curator
+  id: word-museum
+  m: 6
+  set: 'Give him sticky notes and 5 minutes to build a museum of root families: stick each word on a household object it relates to (telephone on the phone, aquarium on a fish bowl or water glass, structure on a bookshelf).'
+  ask: 'Say: ''Welcome, Curator! Give me a tour of your Word Museum. For each exhibit, tell me the root, what it means, and how it helps explain the word.'''
+  mat: [Sticky notes and a marker, The fridge 'root wall' if you made one]
+  tw: '''A visitor found a word no one has seen before: GEOSCOPE. What might it be?'' (Something that looks at the earth.) Then try ''aquaport'' or ''biostruct''.'
+  r:
+  - {prompt: 'Did he match roots to correct meanings?', '0': Most roots wrong., '1': 'Some roots right, some confused.', '2': At least five exhibits with correct roots and meanings.}
+  - {prompt: 'Could he define a made-up word from its roots?', '0': Couldn't attempt., '1': Defined it with a hint., '2': Combined both roots into a sensible definition on his own.}
+  - {prompt: 'Could he explain why knowing roots helps?', '0': No explanation., '1': '''It''s a trick.''', '2': '''If I know the pieces, I can figure out words I''ve never seen.'''}

@@ -1,0 +1,102 @@
+t: Forces, Magnets & Motion
+id: forces-magnets
+qtr: 1
+idea: Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.
+std: ['Cambridge Primary Science: Stage 4 Physics — measuring forces in newtons and friction', 'NGSS: 3-PS2-1 Balanced and unbalanced forces', 'NGSS: 3-PS2-2 Patterns of motion', 'NGSS: 3-PS2-3 Magnetic and electric interactions', 'NGSS: 3-PS2-4 Design with magnets', 'Cambridge Primary Science: Stage 3–4 Physics — forces and magnets', 'Singapore Primary Science: Interactions — magnets', 'IB PYP: How the World Works']
+p:
+- t: Observe or Infer? A Scientist's Notebook
+  id: observe-infer
+  d: 2
+  m: 13
+  tags: [science_practices, observation, inference, notebook, evidence]
+  int: [mystery, nature]
+  hook: You find wet footprints on the kitchen floor and an empty cookie jar. You SEE footprints. Do you SEE who took the cookies?
+  idea: 'An **observation** is what you notice directly with your senses or a tool: "The footprints are wet and small." An **inference** is an **explanation** you build from observations: "Someone small came in from the rain and took the cookies." Inferences can be **wrong**, so scientists keep them separate and look for **more evidence**. A **science notebook** records date, question, observations (with drawings, numbers and units), and inferences, clearly labelled.'
+  cpa: ['Mystery bag: describe an object by touch, then infer what it is.', 'Two-column notebook page: I observe | I infer.', Observation → inference → test with more evidence.]
+  k: ['Scientists have two kinds of thinking: what they SEE, and what they THINK it means. Let''s practise both!', 'do: Look closely at a leaf, rock or fruit. Write five things you observe: colour, size, texture, smell, marks.', 'ask: Did you write anything you can''t actually see or touch? That might be an inference!', 'do: Now write one inference: what do you think happened to it, or where did it come from?', 'ask: What extra evidence could prove your inference right or wrong?']
+  tip: 'Use this two-column notebook format all year. NGSS science practices: asking questions and constructing explanations.'
+  q: ['? Which is an observation? | The dog is hungry. | *The dog''s bowl is empty. | The dog ate too fast. :: You can see the empty bowl. ;; Which one can you see directly?', '? Which is an inference? | The grass is wet. | *It rained last night. | The sky is grey. :: An explanation from clues.', '~ Observe or infer? | Observe: The leaf has holes, The rock is 8 cm long / Infer: A caterpillar ate the leaf, The rock came from a river :: Seen or explained?', '? Why should scientists keep observations and inferences separate? | *Inferences can be wrong and need testing | Observations are boring | They are the same thing :: Test your explanations.', '@ Observe an object for one minute. Give three observations and one inference. | Three sense-based observations | One labelled inference | Suggests how to check it']
+  r: ['? "The ice melted because the room is warm" is… | *An inference | An observation :: It explains.']
+- t: Push, Pull & Net Force
+  d: 2
+  tags: [forces, balanced_forces, motion]
+  int: [sports]
+  hook: In tug-of-war, both teams pull as hard as they can and the rope doesn't move. Are no forces acting?
+  idea: Forces have a **size** and a **direction**. When forces are **balanced**, motion doesn't change. When they're **unbalanced**, the object speeds up, slows down or turns, in the direction of the stronger force.
+  cpa: [Play gentle tug-of-war with a towel., 'Draw force arrows: longer arrow = stronger force.', Net force = difference between opposite forces.]
+  k: ['Forces are pushes and pulls, and they can team up or fight!', 'do: Play gentle tug-of-war with a towel. Both pull equally hard.', 'ask: Did the towel move? Why not?', 'do: Now one person pulls harder. Which way does the towel go?', 'When forces are balanced, nothing changes. When one is stronger, things move toward the stronger force!', 'ask: Two kids push a box from the same side. What happens to the total push?']
+  tip: Arrows are the language of forces. Have him draw them for every situation.
+  q: ['? A book rests on a table. The forces are | *balanced | unbalanced | zero | only gravity :: Gravity down, table pushes up.', '# Team A pulls with 50 units left, Team B with 30 right. What''s the net force (units, toward A)? = 20 :: 50 − 30.', '? A soccer ball curves because | *a force changes its direction | it''s out of energy | balanced forces | it''s round :: Unbalanced forces change motion.']
+  r: ['? Balanced forces cause | speeding up | *no change in motion | turning | stopping always :: Motion stays the same.']
+  id: push-pull-net-force
+- t: Measuring Forces in Newtons
+  id: measuring-forces-newtons
+  d: 3
+  m: 13
+  tags: [forces, measurement, friction, fair_test]
+  int: [building, sports, science]
+  hook: Is it harder to drag a shoe across carpet or across a tiled floor? 'It feels harder' isn't science. How could you measure it?
+  idea: 'Forces are measured in **newtons (N)** with a **force meter** (spring scale): the harder the pull, the more the spring stretches. Lifting an apple takes about **1 N**. **Friction** is a force that **resists motion** between surfaces; rough surfaces usually create more friction. To compare surfaces fairly, change **only the surface**: same shoe, same pull speed, same direction, and measure **three times** to take a typical reading. Engineers increase friction for grip (tyres, shoe soles) and reduce it for smooth movement (oil, wheels, ice skates).'
+  cpa: [Pull a shoe with a spring scale (or a rubber band and ruler) across 4 surfaces; record 3 readings each., Make a results table and a bar graph of the typical force for each surface., More friction → bigger pull needed to slide.]
+  k: ['Let''s measure forces like real scientists, in newtons!', 'do: Hook a force meter (or a rubber band with a ruler beside it) to a shoe. Pull it slowly across carpet. Read the number as it slides.', 'do: Try tile, wood and a towel. Measure each surface 3 times.', 'ask: What did you keep the same so the test was fair?', 'ask: Which surface had the most friction? How do you know?', 'ask: Where would you WANT lots of friction? Where would you want very little?']
+  tip: A rubber band plus ruler works as a homemade force meter (measure stretch in cm). Cambridge Stage 4 forces; NGSS 3-PS2-1 investigation.
+  pre: [push-pull-net-force, 'science:gravity-friction', 'science:fair-test']
+  q: ['? Forces are measured in | metres | *newtons | grams | litres :: Named after Isaac Newton.', '? To compare surfaces fairly you should change | *only the surface | the shoe and the surface | the pull speed | everything :: One variable at a time. ;; What should stay the same?', '? Friction is a force that | *resists sliding between surfaces | always speeds things up | only happens in water | pulls toward Earth :: It slows or stops motion.', '# Readings for carpet: 4 N, 5 N, 4 N. Which reading appears most? = 4 N :: The typical reading.', '@ Explain why tyres have deep grooves. | More grip or friction | Safer on wet roads | Uses the word friction']
+  r: ['? Which surface usually has the LEAST friction? | sandpaper | carpet | *ice | gravel :: Very smooth.']
+- t: Magnets & Fields
+  d: 3
+  tags: [magnets, fields, poles]
+  int: [space, building]
+  hook: A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through?
+  idea: Magnets have **north and south poles**. Like poles repel, opposite poles attract. The invisible **magnetic field** acts at a distance and gets weaker farther away. Iron, nickel and cobalt are magnetic; most metals aren't.
+  cpa: [Test household objects with a magnet and sort them., Sprinkle iron filings over paper above a magnet and sketch the pattern., Like poles repel; opposite poles attract.]
+  k: [Magnets have invisible superpowers. Let's explore them!, 'do: Test 10 objects around the house with a magnet. Sort them: sticks or doesn''t stick.', 'ask: Do all metals stick? Which ones surprised you?', 'do: Push two magnets together end to end. Then flip one around.', 'ask: When do they pull together? When do they push apart?', 'do: Put a paper over a magnet and sprinkle a few paper clips or iron filings on top. What pattern do you see?']
+  tip: Let him predict before each test. Surprises (aluminium foil isn't magnetic!) make it stick.
+  q: ['? Two north poles brought together will | attract | *repel | do nothing | stick :: Like poles repel.', '~ Sort: attracted to a magnet? | Yes: iron nail, steel paperclip / No: aluminium can, copper coin, plastic spoon :: Iron and steel are magnetic.', '? A magnet pulls a clip from 1 cm but not 10 cm because | *the field weakens with distance | the clip got heavier | magnets run out | air blocks it :: Field strength drops with distance.']
+  r: ['? All metals are magnetic. | True | *False :: Only some, like iron.']
+  id: magnets-fields
+- t: 'Static Electricity: Invisible Pushes and Pulls'
+  id: static-electricity
+  d: 3
+  m: 14
+  tags: [static_electricity, electric_force, attraction, repulsion, forces]
+  int: [weather, mystery]
+  hook: Rub a balloon on your hair and it sticks to the wall like magic. No glue, no magnet. What invisible force is holding it?
+  idea: Everything is made of tiny particles, and some carry an **electric charge**. Rubbing two materials together can move charge from one to the other. Then objects have **static electricity**. Like magnets, **opposite charges attract** and **like charges repel**, and the force acts **without touching** and gets **weaker with distance**. A charged balloon can pick up paper bits, bend a thin stream of water, or make your hair stand up. **Lightning** is a giant static spark between clouds and the ground.
+  cpa: ['Balloon tests: paper bits, two hanging balloons, a stream of water.', Draw the balloons with + and − signs and arrows for push or pull., Opposite charges attract; like charges repel; force weakens with distance.]
+  k: [Let's make an invisible force with just a balloon!, 'do: Rub a balloon on your hair or a wool jumper for 10 seconds. Hold it near tiny bits of paper.', 'ask: What happened to the paper? Did the balloon have to touch it?', 'do: Rub two balloons on your hair. Hang them on strings next to each other.', 'ask: Do they pull together or push apart? How is that like magnets?']
+  tip: 'Works best on dry days. Pairs with ''Magnets & Fields'': both are forces that act at a distance. NGSS 3-PS2-3.'
+  pre: [magnets-fields]
+  q: ['? Two balloons both rubbed on hair are hung side by side. What happens? | They pull together | *They push apart | Nothing :: Like charges repel.', '? A charged balloon picks up paper bits without touching them. This shows the force… | *Acts at a distance | Needs glue | Only works on metal :: Non-contact force. ;; Did it touch the paper?', '? What happens to the static force as the balloon moves farther away? | Gets stronger | *Gets weaker | Stays the same :: Distance weakens it.', '? Lightning is… | *A giant static electricity spark | A kind of magnet | Sunlight bouncing :: Charge builds up in clouds.', '@ Plan a test to find which material (wool, cotton, plastic) charges a balloon best. | Changes only the material | Keeps rubbing time the same | Measures how many paper bits it lifts']
+  r: ['? Opposite charges… | *Attract | Repel :: Like magnets'' opposite poles.']
+- t: Patterns of Motion
+  d: 3
+  tags: [motion, patterns, prediction]
+  int: [sports, amusement_parks]
+  hook: A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds?
+  idea: 'Some motion repeats in **patterns**: pendulums, swings, a bouncing ball. Measuring the pattern lets you **predict** future motion. A pendulum''s swing time depends on its length, not its weight!'
+  cpa: [Make a pendulum from string and a washer; time 10 swings., Graph swing time against string length., Longer string → slower swings.]
+  k: [Some things move in repeating patterns. Let's predict them!, 'do: Make a pendulum: tie a washer to a string and hang it from a table edge.', 'do: Count how many swings it makes in 15 seconds. Do it three times.', 'ask: Is the number about the same each time? That''s a pattern!', 'do: Make the string shorter and count again. Then add a second washer instead.', 'ask: Which change made the swings faster: shorter string or more weight?']
+  tip: The weight-doesn't-matter result surprises adults too. Let him discover it with a fair test.
+  q: ['? To make a pendulum swing slower, you should | add weight | *make the string longer | push harder | shorten the string :: Length controls the period.', '? To test whether weight matters, keep the same | weight | *string length and starting height | number of trials only | nothing :: Change one variable at a time.', '@ Describe a motion pattern you see every day and how you could predict it. | A repeating motion | How to measure it | A prediction']
+  r: ['? A bouncing ball''s bounces get | higher | *lower each time | the same | random :: Energy is lost each bounce.']
+  id: patterns-motion
+- t: Design a Magnetic Latch
+  d: 4
+  x: 1
+  tags: [engineering, magnets, design]
+  int: [building, inventing]
+  hook: Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door?
+  idea: Engineers **define the problem** (criteria and constraints), **brainstorm**, build a prototype, **test** and **improve**. A good latch holds firmly but opens with an easy push.
+  k: [Let's design a door latch that uses magnets!, 'ask: What should a good latch do? What are your limits on materials and time?', 'do: Sketch two different latch ideas for a cupboard or a box lid.', 'do: Build your best idea with magnets, card and tape. Test it 10 times.', 'ask: Did it hold well and open easily? What will you change in Version 2?']
+  tip: A shoebox 'door' is plenty. Value the test data over the looks.
+  q: ['? A ''constraint'' is | *a limit, like size or cost | the best idea | the test result | a magnet :: Constraints limit designs.', '? To test latch strength fairly, you should | *pull with the same spring scale each time | use different doors | guess | test once :: Same measurement every trial.', '@ How would you improve a latch that''s too hard to open? | Weaker magnet or farther apart | Tests again | Uses data']
+  r: ['> Order the design steps | Define the problem | Brainstorm | Build a prototype | Test | Improve :: The design cycle.']
+  id: design-magnetic-latch
+o:
+- t: The Magnetic Sorting Machine
+  set: Mix 20 small items (paperclips, foil balls, buttons, steel washers, coins) in a bowl.
+  ask: A recycling center needs a machine that separates steel from everything else. Design and demonstrate a sorting method using a magnet, and explain why it works.
+  mat: [Bowl of mixed small items, Bar magnet, Two containers, Paper ramp (optional)]
+  tw: An aluminium can and a steel can look the same. A worker says the magnet is broken because it only picks up one. Explain.
+  r: [Separates steel items reliably with the magnet., Explains aluminium isn't magnetic though it is a metal., 'Uses ''attract'', ''field'' and evidence from testing.']

@@ -1,0 +1,53 @@
+t: Text Structures in Nonfiction
+id: text-structures
+qtr: 3
+idea: Informational writers organise ideas in patterns — chronology, cause and effect, compare and contrast, problem and solution. Spotting the pattern unlocks the text.
+std: ['CCSS: RI.4.5 Text structure', 'CCSS: RI.4.3 Explain events and ideas', 'CCSS: RI.5.3 (extension) Relationships between ideas', 'Cambridge Primary English: Stage 5 Non-fiction', 'Singapore EL Syllabus: Primary 4 Reading — text types and features', 'IB PYP: Research skills']
+p:
+- t: Comparing How Two Texts Are Built
+  id: compare-text-structures
+  d: 4
+  m: 15
+  tags: [reading, text_structure, compare_texts, author_choice]
+  int: [science, history]
+  hook: Two articles about the Titanic. One tells it minute by minute. The other explains why it sank and what changed afterwards. Same event, different blueprint. Why?
+  idea: 'You already know the five **text structures**. Now look at **whole texts**: many use a **main** structure with **mini-structures** inside (a cause-effect article with a sequence paragraph). Authors **choose** a structure to fit their **purpose**: **chronology** to tell what happened, **cause-effect** to explain why, **compare-contrast** to weigh options, **problem-solution** to persuade or inform about fixes. Comparing two texts on the same topic shows how **structure shapes** what readers learn.'
+  k: ['Two authors, one event, two different blueprints. Let''s compare!', 'do: Read two short texts about the same event or topic.', 'ask: What is the main structure of each one? What signal words gave it away?', 'do: Draw each text''s blueprint: a timeline, a cause-effect chain, a Venn diagram or a problem-solution box.', 'ask: Why might each author have chosen that structure? What did each one want you to learn?', 'ask: Which text helped you understand more? Why?']
+  cpa: [Two articles on one topic; draw each one's organiser side by side., Highlight signal words in two colours., Purpose → structure → what readers learn.]
+  tip: Builds on Grade 3 'How Is It Built?'. CCSS RI.4.5 asks students to compare the overall structure of events, ideas or information in two texts.
+  pre: ['ela:text-structures']
+  q: ['? An article tells the Titanic story hour by hour. Its structure is… | *Chronology (sequence) | Compare-contrast :: Time order.', '? An article explains why the Titanic sank and what safety laws followed. Its structure is… | Description | *Cause and effect :: Why and what followed. ;; Which signal words would it use?', '? Why might an author choose problem-solution? | *To explain a problem and ways to fix it | To list random facts :: Purpose drives structure.', '? Can one text use more than one structure? | *Yes, with smaller structures inside the main one | No, never :: Mini-structures.', '@ Compare the structures of two texts on the same topic and explain the authors'' choices. | Names both structures | Gives signal-word evidence | Links structure to purpose']
+  r: ['? An author who wants to weigh two options might use… | *Compare and contrast | Chronology :: Alike and different.']
+- t: 'Reading Like a Researcher: Combining Two Sources'
+  id: combine-two-sources
+  d: 4
+  m: 15
+  tags: [reading, synthesis, research, main_idea, multiple_sources]
+  int: [animals, science]
+  hook: One book says honeybees dance to share directions. A website explains how bees see colours we can't. Neither one tells the whole story. Can you put them together?
+  idea: 'Researchers **combine** (integrate) information from several sources to understand a topic fully. Steps: (1) Read each source and note its **main ideas** and **key details**. (2) Sort the notes by **sub-topic**, not by source. (3) Look for what sources **agree** on, what **only one** adds, and any **conflicts**. (4) Write or speak about the topic using **both**, **naming** each source ("According to…"). This is different from summarising one text: you''re building **new understanding** from several.'
+  k: [Real researchers never trust just one source. Let's combine two!, 'do: Read two short texts about one animal. Write each key fact on a sticky note, using a different colour for each source.', 'do: Now sort the notes into piles by sub-topic, like food, home and behaviour, not by source.', 'ask: Where do the sources agree? What does only one of them tell you? Do they disagree anywhere?', 'do: Write a paragraph that uses facts from both. Name each source: "According to..."', 'ask: What do you know now that neither source told you alone?']
+  cpa: [Two-colour sticky notes sorted by sub-topic., 'Synthesis chart: sub-topic | source A | source B | both.', Read → note → sort by topic → write with both.]
+  tip: Two-colour sticky notes make synthesis visible. CCSS RI.4.9 asks students to integrate information from two texts to write or speak knowledgeably.
+  pre: ['ela:two-authors-my-view']
+  q: ['? When combining sources, sort notes by… | *Sub-topic | Which book is longer | Colour only :: Organise by idea. ;; How would a reader want the facts grouped?', '? Two sources give different numbers for a fact. What should you do? | Pick the bigger number | *Check a third reliable source and note the difference | Ignore both :: Resolve conflicts.', '? Why name your sources when writing? | *So readers know where facts came from | To make it longer :: Credit and trust.', '? Integrating sources means… | Copying one source | *Combining ideas from several to explain a topic | Reading only titles :: Synthesis.', '@ Write three sentences about a topic using facts from two sources. | Facts from both sources | Names the sources | Facts grouped by idea']
+  r: ['? "According to National Geographic Kids…" shows… | *The source of a fact | An opinion :: Attribution.']
+- t: Reading Diagrams, Maps & Timelines
+  d: 3
+  x: 1
+  tags: [reading, visual_information, text_features]
+  int: [science, maps]
+  hook: Sometimes one diagram explains more than a page of words. Can you read pictures like text?
+  idea: '**Visual information** — diagrams, charts, timelines, maps — adds or clarifies information. Read titles, labels, keys and captions. Ask: what does this show that the words don''t?'
+  k: ["Pictures in nonfiction aren't decorations. They hold information the words leave out!", "do: Find a nonfiction page with a diagram, map or timeline. Read its title, labels, key and caption first.", "ask: What does the visual show that the words on the page don't?", "do: Explain the visual to your grown-up in your own words, without reading the text.", "ask: How do the words and the visual work together? Which helped you more, and why?", "do: Add your own labelled diagram or timeline to something you've written."]
+  tip: Choose a diagram from a science book and have him explain it to you as the teacher.
+  q: ['? First thing to read on a chart | the smallest label | *the title and key | the colours only | nothing :: Orientation.', '? A timeline best shows | *the order of events | parts of a whole | a location | a recipe :: Chronology.', '@ Explain what a labelled diagram of the water cycle adds to the text. | Shows process visually | Labels steps | Makes it clearer']
+  r: ['? A map key | *explains symbols | is a password | shows time | is the title :: Legend.']
+  id: reading-diagrams-maps-timelines
+o:
+- t: The Science Magazine Editor
+  set: Choose a short kid-friendly science article (e.g., about coral reefs).
+  ask: As editor, identify the text structure, write a 3-sentence summary, and design one diagram or timeline that would help readers understand it better.
+  mat: [Short article, Paper for the diagram]
+  tw: The writer wants to change the article into a problem–solution structure. Rearrange its main ideas to fit.
+  r: [Correct structure and accurate summary., Reorganises ideas into problem–solution logically., Diagram clarifies a key idea.]

@@ -1,0 +1,128 @@
+t: Writer's Workshop
+id: writers-workshop
+qtr: 4
+idea: Writers plan, draft, revise and edit. Stories need sequence and feelings; explanations need clear steps; every audience deserves your best.
+std: ['CCSS: W.2.2 Write informative/explanatory texts with a topic, facts and a conclusion', 'CCSS: W.2.3 Write narratives with a sequence of events, details, temporal words and closure', 'CCSS: W.2.5 Strengthen writing by revising and editing with guidance', 'CCSS: W.2.6 Use digital tools to produce and publish writing', 'CCSS: W.2.8 Recall information from experiences to answer a question', 'CCSS: SL.2.1 Participate in collaborative conversations, following agreed-upon rules', 'CCSS: SL.2.4 Tell a story or recount an experience with facts and details, speaking audibly', 'Cambridge Primary English: Stage 3 Writing (Wc, Ws) and Speaking and listening', 'Singapore EL Syllabus: Primary 2 Writing and representing', 'Writers Workshop (approach): Lucy Calkins–style mini-lessons with conferring']
+sum: Write a true story with a strong start and ending, a how-to with clear steps, revise to add detail, edit with a checklist, publish for a real audience, and talk like a good listener.
+p:
+- t: Small Moments: Writing a True Story
+  id: personal-narrative
+  d: 2
+  tags: [writing, narrative, sequence]
+  int: [family, adventure]
+  hook: '"I went to the beach. It was fun." versus "The freezing wave smacked my legs and I screamed, then laughed." Which one puts you right there?'
+  idea: "A **personal narrative** is a true story about **you**. Zoom in on a **small moment** (not the whole day). Tell events **in order** with **time words** (first, then, after that, finally), add **details** you saw, heard and felt, and end with how you **felt** or what you **learned**."
+  cpa: ["Tell the story aloud to a grown-up first, touching a finger for each event.", "Draw three boxes for beginning, middle, end, then write a sentence under each.", "Small moment + order + senses + feeling."]
+  k: ["Writers zoom in on one small moment, like a camera. Let's find yours!", "ask: Think of one moment that made you laugh, gasp or feel proud. Where were you? What happened first?", "do: Tell the story out loud, touching a finger for each thing that happened.", "do: Now write it. Add one thing you saw, one thing you heard, and how you felt at the end."]
+  tip: Oral rehearsal before writing roughly doubles the detail children get onto paper.
+  q:
+    - "? Which is a 'small moment'? | My whole summer | *The second my kite lifted off the ground | All my birthdays :: Zoom in on one moment."
+    - "> Put the time words in order | First | Then | After that | Finally :: They show the sequence."
+    - "? Which sentence has the best detail? | It was fun. | *The cold wave smacked my legs and I squealed. | I went there. :: Senses put the reader there."
+  r:
+    - "? A personal narrative is | made up | *a true story about you | a list of facts :: True and about you."
+- t: How-To Writing
+  id: how-to-writing
+  d: 2
+  tags: [writing, informative, procedural]
+  int: [cooking, building]
+  hook: Write instructions for making a jam sandwich. Then have a grown-up follow them EXACTLY. Will the sandwich survive?
+  idea: "**How-to** writing teaches someone to **do something**. Start with **what** they'll make and **what they need** (materials). Write **numbered steps** in order, each starting with an **action verb** (Spread, Fold, Put). Be **exact**: the reader can't read your mind! End with a closing sentence."
+  cpa: ["Write sandwich steps, then a grown-up follows them literally (and gets it wrong in funny ways).", "Draw a picture for each numbered step.", "Title, materials, numbered steps, ending."]
+  k: ["Let's write instructions so clear that anyone could follow them!", "do: Write the steps for making a jam sandwich. Number each step.", "do: Ask a grown-up to follow your steps EXACTLY, word for word. What happens?", "ask: Which step needed more detail? Fix it so nobody puts the jar on the bread!"]
+  tip: The 'exact instructions' game is hilarious and teaches precision better than any rule. Play it up.
+  q:
+    - "? How-to steps should start with | a question | *an action verb | the word 'the' :: Spread, Pour, Cut."
+    - "? What goes before the steps? | the ending | *a list of materials | a joke :: Readers need to gather things first."
+    - "> Order 'brushing your teeth' | Wet the brush | Squeeze on toothpaste | Brush every tooth | Rinse :: Each step in order."
+  r:
+    - "? Why number the steps? | it looks nice | *so the reader knows the order :: Order matters."
+- t: Writing to Teach: An All-About Book
+  id: informative-writing
+  d: 3
+  tags: [writing, informative, facts]
+  int: [animals, space]
+  hook: You're an expert at something. Dinosaurs? Football? Lego? Your knowledge could teach a younger kid. How do you organise it?
+  idea: "**Informative** writing teaches **facts** about a topic. Start with a sentence that **introduces the topic**. Group facts into **chapters** or **paragraphs** (what it looks like, what it eats, cool facts). Use **facts, not opinions**, and end with a **conclusion** sentence. Headings and labelled pictures help readers."
+  cpa: ["Fold paper into a little book: cover, 3 chapters, and an ending.", "Sort fact cards into piles by sub-topic.", "Introduce → grouped facts → conclude."]
+  k: ["You're an expert at something! Let's turn what you know into a real book.", "ask: What topic do you know lots about? Tell a grown-up five facts.", "do: Fold paper into a little book. Give each page a heading, like 'What It Eats', with facts underneath.", "Add a cover and a last page that wraps up. Now read it to someone younger!"]
+  tip: Let the child choose a passion topic. Expertise fuels writing volume.
+  q:
+    - "? Informative writing uses mostly | opinions | *facts | jokes :: It teaches."
+    - "? Grouping facts under headings helps the reader | *find information | read faster than possible | skip the book :: Organised by topic."
+    - "? A good conclusion | introduces a new topic | *wraps up the main idea | lists materials :: It ends the piece."
+  r:
+    - "? A heading like 'What Sharks Eat' tells | *what that section is about | the author | the ending :: It labels the section."
+- t: Revising: Make It Better
+  id: revising
+  d: 3
+  tags: [writing, revision, craft]
+  int: [art, building]
+  hook: Famous authors rewrite their stories many times. Roald Dahl said good writing is essentially rewriting. Why not get it right the first time?
+  idea: "**Revising** means making writing **clearer and more interesting**: **add** details, **cut** what doesn't belong, **swap** tired words for stronger ones, and **move** sentences into a better order. Revising is about **ideas**; editing (next) is about **spelling and punctuation**. First drafts are supposed to be messy!"
+  cpa: ["Revise with scissors and tape: cut a sentence out and move it.", "Use a coloured pen to add one detail and swap one tired word.", "Add, cut, swap, move."]
+  k: ["Real authors change their writing again and again. That's called revising!", "do: Take a story you wrote. Find the word 'good' or 'nice' and swap it for a stronger word.", "do: Add one sentence with a detail you saw or heard.", "ask: Read it out loud. Is it clearer and more fun now? What else could you add, cut or move?"]
+  tip: Praise the revisions, not just the final piece. Use a different coloured pen so changes are visible and celebrated.
+  q:
+    - "? Revising means | fixing only spelling | *improving ideas, details and words | copying neatly :: Bigger changes."
+    - "? Better revision of 'The dog was nice'? | The dog was very nice. | *The fluffy dog licked my hand and wagged its tail. | Dog nice. :: Specific details."
+    - "? 'Add, cut, swap, move' are ways to | *revise | spell | publish :: Revision moves."
+  r:
+    - "? Is a messy first draft okay? | *Yes, revising fixes it | No :: Drafts are meant to change."
+- t: Editing with a Checklist
+  id: editing-checklist
+  d: 2
+  tags: [writing, editing, conventions]
+  int: [detective]
+  hook: Even the best writers make typos. Professional editors catch them with a checklist. Can you be an editor?
+  idea: "**Editing** fixes **conventions**: **C**apitals, **U**sage (does it sound right?), **P**unctuation, and **S**pelling. That's the **CUPS** checklist. Read your writing **slowly, out loud**, once for each letter of CUPS. Fix what you find, then ask a buddy to check too."
+  cpa: ["Edit a sentence full of mistakes with a red pencil, one CUPS pass at a time.", "Make a CUPS bookmark.", "C-U-P-S, one pass each."]
+  k: ["Editors are mistake detectives. Let's use the CUPS checklist!", "do: Make a bookmark with C, U, P, S on it: Capitals, Usage, Punctuation, Spelling.", "do: Read a piece of your writing out loud, checking for one letter at a time.", "ask: What did you find and fix? Reading out loud catches mistakes your eyes miss!"]
+  tip: One pass per letter is slower but far more effective than 'check everything'.
+  q:
+    - "? In CUPS, the P stands for | paragraphs | *punctuation | pictures :: Periods, commas, question marks."
+    - "? Best way to catch mistakes? | read fast and silently | *read slowly out loud | don't reread :: Your ears catch errors."
+    - "? Edit: 'my dog's name are max.' The fixed sentence is | *My dog's name is Max. | My dogs name are Max. | my Dog's Name is max :: Capitals and usage."
+  r:
+    - "? Editing fixes | *capitals, usage, punctuation and spelling | the story idea | the title only :: Conventions."
+- t: Publishing for a Real Audience
+  id: publishing
+  d: 2
+  tags: [writing, publishing, digital_tools]
+  int: [family, computers]
+  hook: A story in a drawer is read by nobody. A story typed, illustrated and sent to Grandma is read again and again. Where will your writing go?
+  idea: "**Publishing** means sharing finished writing with **readers**. Make a **neat final copy** (handwritten or **typed**), add **pictures**, a **title** and your name as **author**. Think about your **audience**: a story for a little cousin needs big pictures; a letter to a museum needs your best manners. Digital tools let you **type, add images and send**."
+  cpa: ["Type a finished piece with a grown-up, add a picture, and email or print it for someone.", "Design a book cover with title and author.", "Final copy + pictures + audience."]
+  k: ["Writing is meant to be read! Let's publish something for a real reader.", "do: Choose one piece you've revised and edited. Type it with a grown-up's help, or copy it neatly.", "do: Add a title, your name as author and a picture.", "ask: Who will read it? Grandma, a cousin, a friend? Send it to them!"]
+  tip: A real audience transforms motivation. Arrange for a reply from the recipient.
+  q:
+    - "? Publishing means | throwing writing away | *sharing a finished piece with readers | starting a draft :: Readers see it."
+    - "? Writing for a 4-year-old cousin should have | tiny print and no pictures | *simple words and big pictures | long chapters :: Think of the audience."
+    - "? A book cover shows the title and | *the author's name | the last page | the index :: Who wrote it."
+  r:
+    - "? Who is your audience? | *the people who will read it | the pencil | the title :: Readers."
+- t: Talking and Listening Like a Pro
+  id: speaking-listening
+  d: 2
+  tags: [speaking, listening, conversation]
+  int: [family, theatre]
+  hook: Have you ever tried to talk while everyone else was talking too? Good conversations have rules, even if nobody writes them down.
+  idea: "Good **listeners** look at the speaker, **wait their turn**, and **build on** what others say ('I agree because…', 'I'd like to add…'). Good **speakers** talk **clearly**, at a good **volume**, and stay **on topic**. When you don't understand, **ask a question**. Retelling an experience? Use order words and details."
+  cpa: ["Hold a family 'talking object' conversation: only the holder speaks.", "Make a card of sentence starters: I agree because…, Can you tell me more about…?", "Look, wait, build on."]
+  k: ["Conversations are like playing catch: you take turns!", "do: Use a 'talking object' like a spoon at dinner. Only the person holding it talks.", "ask: When someone finishes, can you say 'I'd like to add…' or 'Can you tell me more about…'?", "Good listeners look, wait and build on ideas. Good speakers are clear and stay on topic."]
+  tip: Dinner-table conversations are the best practice ground. Model the sentence starters yourself.
+  q:
+    - "? A good listener | interrupts | *waits their turn and looks at the speaker | looks away :: Respect the speaker."
+    - "? Which builds on someone's idea? | 'That's dumb.' | *'I agree, and I'd add that…' | 'Anyway, my turn.' :: It connects."
+    - "@ Tell about something you did this week, clearly and in order. | Speaks clearly at a good volume | Uses order words | Includes details"
+  r:
+    - "? If you don't understand, you should | *ask a question | stop listening | guess :: Questions help."
+o:
+- t: The Young Authors' Book Launch
+  id: young-authors-launch
+  m: 20
+  set: Paper, pencils, crayons, and a device to type on if available. Over two sessions, the child writes; at the launch, family gathers as the audience.
+  ask: Write, revise, edit with CUPS, and publish either a true small-moment story or a how-to. Then read it aloud at a 'book launch' to the family and answer two audience questions.
+  mat: [Paper and pencils, Crayons, Typing device (optional), A family audience]
+  tw: An audience member says one part was confusing. Revise that part on the spot and explain what you changed.
+  r: ['Piece has clear structure (sequence or numbered steps), details and an ending; CUPS errors mostly fixed.', 'Revises the confusing part in response to feedback and explains the change.', 'Reads aloud clearly with expression and answers audience questions on topic.']

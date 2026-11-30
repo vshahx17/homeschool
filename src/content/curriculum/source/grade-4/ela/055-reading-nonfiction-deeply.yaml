@@ -1,0 +1,57 @@
+t: Reading Nonfiction Deeply
+id: reading-nonfiction-deeply
+qtr: 3
+idea: Nonfiction readers explain how and why things happen, judge whether an author's reasons and evidence hold up, and summarise long texts without losing the main ideas.
+std: ['CCSS: RI.4.2 Main idea and summary of informational text', 'CCSS: RI.4.3 Explain events, procedures, ideas or concepts', 'CCSS: RI.4.8 How an author uses reasons and evidence', 'Cambridge Primary English: Stage 5 Reading — non-fiction', 'IB PYP: Language — critical reading', 'Singapore English Language Syllabus: Primary 4 reading for information']
+p:
+- t: Explaining How & Why
+  id: explain-how-why
+  d: 4
+  m: 13
+  tags: [nonfiction, explanation, sequence, cause_effect]
+  int: [science, machines, history]
+  hook: Could you explain how a volcano erupts so clearly that a younger kid could draw it? Explaining is harder than knowing!
+  idea: 'Science and history texts explain **how** (a process or procedure, in **steps**) and **why** (causes and effects). To explain what you read, use the text''s **specific details** and **domain words** (*magma*, *pressure*, *vent*). Use **sequence words** for how (*first, next, then, finally*) and **cause words** for why (*because, as a result, which causes*). Test your explanation: could someone who hasn''t read the text understand it, or draw it?'
+  cpa: [Read about how a volcano erupts and draw a labelled 4-step diagram from the text alone., Explain it aloud to a younger child or a grown-up who must draw it from your words., 'How = steps in order; why = cause → effect.']
+  k: ["Knowing something and explaining it are different skills. Let's practise explaining!", "do: Read a short text about how something works, like how a volcano erupts or how bees make honey.", "do: Explain it to your grown-up. They must draw only what you say!", "ask: Did their drawing match? What was missing from your explanation?", "do: Explain again using sequence words and the special words from the text.", "ask: Did you explain how, why or both?"]
+  tip: RI.4.3. The 'draw what I say' test is brutal and brilliant. Grade 3 did cause and effect chains.
+  pre: ['ela:cause-effect-texts']
+  q: ['? To explain HOW a process works, use | *sequence words like first, next and finally | only opinion words | rhyming words | no details :: Steps in order.', '? Which sentence explains WHY? | First the magma rises. | *Pressure builds because gas is trapped, which causes the eruption. | Volcanoes are cool. | There are many volcanoes. :: Cause words. ;; Which sentence has because or causes?', '? A strong explanation uses | *specific details and domain words from the text | vague words like stuff and things | only pictures | made-up facts :: Precise and accurate.', '@ Explain how something works (a bike, a plant, a volcano) in four steps. | Steps in order | Uses specific words | Clear enough to draw']
+  r: ['? ''As a result'' signals | *an effect | a step | a definition | an example :: Cause and effect.']
+- t: Do the Author's Reasons Hold Up?
+  id: author-reasons-evidence
+  d: 4
+  m: 13
+  tags: [nonfiction, argument, evidence, critical_reading]
+  int: [animals, science, community]
+  hook: 'An article says: "Schools should start later because students are tired." Is that a strong argument? What would make you believe it?'
+  idea: 'Authors of nonfiction often make a **point** (a claim) and support it with **reasons** and **evidence**. Strong evidence is **specific** and **checkable**: numbers from studies, expert quotes, facts. Weak support is vague (*everyone knows*), only one example, or an **opinion** dressed as a fact. Map the argument: **point → reasons → evidence for each reason**. Then judge: *Is each reason supported? Is anything missing? What might the other side say?*'
+  cpa: [Highlight an article in three colours: point, reasons, evidence., 'Draw a table with point at the top, each reason in a column, and evidence below.', 'Point ← reasons ← evidence.']
+  k: ["Let's be judges. Does an author's argument hold up?", "do: Read a short opinion article for kids. Underline the author's main point.", "do: Use colours: one for each reason, another for the evidence that supports it.", "ask: Which reason has the strongest evidence? Which has the weakest?", "ask: Is there any 'everyone knows' or opinion pretending to be fact?", "do: Write one question you'd ask the author to make their argument stronger."]
+  tip: RI.4.8. This sets up the Grade 4 argument essay; he'll use the same lens on his own writing.
+  pre: [explain-how-why, 'ela:fact-opinion-reasoned-judgment']
+  q: ['? Which is the strongest evidence? | Everyone knows dogs are better. | My friend said so. | *A study of 2,000 families found dog owners walked 22 minutes more each day. | Dogs are cute. :: Specific and checkable.', '? An author''s main point is | *the claim the whole text supports | the first word | a fun fact | the title only :: The big claim.', '? ''Everyone knows homework is useless'' is | *weak support, because it is vague | strong evidence | a statistic | an expert quote :: Who is everyone? ;; Can you check it?', '@ Choose an article and judge whether one reason is well supported. | Names the point and a reason | Describes the evidence | Judges it with a reason']
+  r: ['? Strong evidence is | *specific and checkable | loud | repeated many times | always an opinion :: Can be verified.']
+- t: Summarising Long Nonfiction
+  id: nonfiction-summary
+  d: 4
+  m: 12
+  tags: [nonfiction, summary, main_idea, note_taking]
+  int: [science, history, animals]
+  hook: A 6-page article about octopuses is full of amazing facts. Your summary can only be 5 sentences. How do you choose?
+  idea: 'To summarise a long nonfiction text, find the **main idea of each section** (headings help), then the **main idea of the whole text**. Your summary starts with the **overall main idea**, then gives **one sentence per key section**, in your own words. Leave out examples, numbers and fun facts unless they''re essential. **Don''t** add opinions. A good test: if someone read only your summary, would they know what the whole text taught?'
+  cpa: ['Fold a paper into sections; write one main idea per section of the article, then the overall idea at the top.', 'Cross out details from your notes until only 5 sentences remain.', 'Overall idea + one sentence per section, own words.']
+  k: ["Long articles need short summaries. Let's squeeze out the big ideas!", "do: Read a long article with headings. For each section, write one sentence: what is this part mostly about?", "ask: Now look at all your sentences. What is the whole article mostly about?", "do: Write a summary: start with the big idea, then one sentence per section.", "ask: Did you include any fun facts that aren't needed? Any opinions? Cross them out.", "ask: If a friend read only your summary, would they know what the article taught?"]
+  tip: RI.4.2. Grade 3 did main idea of sections; now combine them into a whole-text summary.
+  pre: [author-reasons-evidence, 'ela:main-idea-sections']
+  q: ['? A nonfiction summary should start with | *the main idea of the whole text | a fun fact | your opinion | the last sentence :: Big picture first.', '? Which should usually be LEFT OUT of a summary? | the main idea | key points from each section | *a funny example about one octopus | the topic :: Small details go. ;; Is it essential to understanding the whole?', '? Headings help you summarise because they | *show what each section is about | are always the answer | are the longest part | contain opinions :: Signposts.', '@ Summarise an article you read in 3 to 5 sentences. | Starts with main idea | Covers key sections | Own words, no opinions']
+  r: ['? Summaries should be written | *in your own words | by copying sentences | with your opinions | as a list of every fact :: Paraphrase.']
+o:
+- t: The Science Museum Audio Guide
+  id: museum-audio-guide
+  m: 25
+  set: Choose a 2–4 page informational article about a natural process (such as a volcano, the water cycle or bird migration).
+  ask: A museum wants a 2-minute audio guide for kids. Record a script that summarises the article, explains how the process works in steps, and tells listeners one point the author makes and whether the evidence convinced you.
+  mat: [Informational article, Paper for the script, Device to record audio]
+  tw: The museum says your guide must be exactly 60 seconds. What will you cut, and why?
+  r: [Summary captures the main idea and key sections., 'Explanation uses sequence, cause words and domain vocabulary.', Evaluates an author's point using evidence and cuts wisely under time pressure.]

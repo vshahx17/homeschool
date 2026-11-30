@@ -1,0 +1,76 @@
+t: Academic Roots & Allusions
+id: academic-roots
+qtr: 2
+idea: Academic words are built from Greek and Latin parts, and many everyday expressions allude to myths and literature.
+std: ['CCSS: L.4.5a Similes, metaphors and figurative language in context', 'CCSS: L.4.5c Synonyms and antonyms (connotation preview)', 'CCSS: L.4.4.B Greek and Latin affixes and roots', 'CCSS: L.4.5.B Idioms, adages and proverbs', 'CCSS: RL.4.4 Allusions to mythology', 'MCT (approach): Caesar''s English II', 'Cambridge Primary English: Stage 5 Vocabulary — word origins and figurative language', 'IB PYP: Language — word study']
+p:
+- t: Roots of Thinking & Speaking
+  d: 3
+  tags: [etymology, roots, academic_vocabulary]
+  hook: Dictate, predict, contradict, verdict — what do they share? They all 'say' something.
+  idea: '**dict** (say), **cred** (believe), **spec/spect** (look), **ject** (throw), **rupt** (break), **vers/vert** (turn), **mit/miss** (send), **duc/duct** (lead). `Inspect` = look into; `interrupt` = break between; `incredible` = not believable.'
+  k: [Latin roots help you unlock hundreds of big words!, 'do: Write these roots: dict (say), rupt (break), spect (look), ject (throw).', 'ask: What do you think "interrupt" means? What about "inspect"?', 'do: Find three words with each root. Use a dictionary to check.', 'ask: Can you guess what "predict" means? Pre means before and dict means say!']
+  tip: Build a 'root wall' and add every new word he meets.
+  q: ['? ''Spectator'' means someone who | *watches | throws | believes | breaks :: Spect = look.', '? ''Eject'' means to | lead out | *throw out | break out | look out :: Ject = throw.', '? ''Credible'' means | *believable | breakable | visible | talkative :: Cred = believe.']
+  r: ['? ''Rupture'' means a | *break | look | turn | send :: Rupt = break.']
+  id: roots-thinking-speaking
+- t: Allusions to Myth
+  d: 3
+  tags: [allusion, mythology, figurative_language]
+  int: [mythology]
+  hook: '"That homework was my Achilles'' heel." "Opening that box was a Pandora''s box." What do these mean — and where do they come from?'
+  idea: 'An **allusion** refers to a famous story to make a point quickly: `Achilles'' heel` (a weakness), `Herculean task` (enormous effort), `Midas touch` (everything succeeds), `Trojan horse` (a hidden trick).'
+  k: [Some phrases borrow their meaning from ancient myths!, 'ask: Achilles was a hero who could only be hurt on his heel. What''s an "Achilles'' heel"?', 'do: Read the myth of King Midas. What happened to everything he touched?', 'ask: If someone has "the Midas touch", what does that mean?', 'do: Use one mythological allusion in a sentence about your own life.']
+  tip: Read the original myths, then hunt for allusions in news headlines and brand names (Nike!).
+  q: ['? A ''Herculean task'' is | *extremely difficult | tiny | magical | quick :: Hercules'' twelve labours.', '? Someone with ''the Midas touch'' | *succeeds at everything | ruins things | is greedy only | is gold :: King Midas.', '? A computer virus called a ''Trojan horse'' | *hides inside something harmless | is very fast | is a game | is wooden :: The hidden soldiers.']
+  r: ['? ''Opening Pandora''s box'' means | *starting many unexpected troubles | getting a gift | cleaning | finding hope only :: Unleashing problems.']
+  id: allusions-myth
+- t: Adages & Proverbs Around the World
+  id: adages-proverbs
+  d: 3
+  m: 13
+  tags: [vocabulary, proverbs, adages, culture, figurative_language]
+  int: [stories, travel]
+  hook: '"Don''t count your chickens before they hatch." There are no chickens in your life. So why do grandparents keep saying it?'
+  idea: 'You met **idioms** in Grade 3. **Adages** and **proverbs** are different: they are short, old sayings that give **advice** or state a **truth** about life. "**Look before you leap**" (think before acting). "**Actions speak louder than words**." "**Many hands make light work**." Every culture has its own, and many say the **same idea** in different ways: English "Rome wasn''t built in a day" and the Chinese proverb "A journey of a thousand miles begins with a single step" both mean big things take time and small steps. To understand one, ask: **What advice is it giving? When would someone say this?**'
+  k: [Proverbs are tiny packages of wisdom. Let's unwrap some!, 'ask: "Don''t count your chickens before they hatch." What advice is hiding in it?', 'do: Ask a grandparent or family member for a proverb they grew up with, maybe in another language. Write it and its meaning.', 'ask: When would someone say "Actions speak louder than words"? Think of a real situation.', 'do: Match two proverbs from different cultures that give the same advice.', 'ask: Which proverb do you think gives the best advice? Why?']
+  cpa: [Collect family proverbs and their meanings., 'Proverb card: saying, advice, a time you''d use it.', Proverb → advice → situation.]
+  tip: Family proverbs in heritage languages make this rich. Builds on Grade 3 idioms. CCSS L.4.5.B.
+  pre: ['ela:idioms-nonliteral']
+  q: ['? "Look before you leap" advises you to… | *Think before you act | Jump very high | Always look down :: Be careful first. ;; What could go wrong if you leap without looking?', '? Which is a proverb, not an idiom? | It''s raining cats and dogs | *Many hands make light work | Break a leg :: Proverbs give advice or truths.', '? "Rome wasn''t built in a day" means… | *Big things take time | Rome is old | Building is easy :: Patience.', '~ Match the proverb to its advice. | Be patient: Rome wasn''t built in a day / Work together: Many hands make light work / Do, don''t just say: Actions speak louder than words :: Same advice, different words.', '@ Explain a proverb and describe a real situation where it fits. | States the advice | Describes a fitting situation | Explains the connection']
+  r: ['? Proverbs usually give… | *Advice about life | Science facts :: Wisdom.']
+- t: Hyperbole, Personification & Imagery
+  id: figurative-language-deeper
+  d: 4
+  m: 12
+  tags: [figurative_language, hyperbole, personification, imagery]
+  int: [stories, poetry, humour]
+  hook: '"I''m so hungry I could eat a horse!" Nobody believes you will. So why do people say things like that?'
+  idea: '**Hyperbole** is exaggeration for effect: *I''ve told you a million times*. **Personification** gives human qualities to things: *the old house groaned*. **Imagery** paints pictures in the senses. **Similes** and **metaphors** compare. Writers choose figurative language to create **mood**, **humour** or **emphasis**. The skill at Grade 4 is not just naming it but explaining its **effect**: *The house groaned makes the house feel old, tired and a little scary.*'
+  cpa: [Collect 5 examples of figurative language from books or songs; name each and write its effect., 'Rewrite a plain sentence three ways: hyperbole, personification, simile.', Name it → explain the effect.]
+  k: [Writers stretch the truth on purpose. Let's figure out why!, 'ask: Why do people say ''I''m so hungry I could eat a horse''? What''s that called?', 'do: Find 3 examples of figurative language in a book or a song. Name each one.', 'ask: For each one, what feeling or picture does it create? That''s the effect.', 'do: Rewrite ''The car was old'' using personification, hyperbole and a simile.', 'ask: Which version creates the strongest mood? Why?']
+  tip: L.4.5a. Grade 3 met personification and imagery; Grade 4 must explain effect, not just identify.
+  pre: [adages-proverbs, 'ela:personification-imagery']
+  q: ['? ''This backpack weighs a ton!'' is | *hyperbole | personification | a simile | a fact :: Exaggeration.', '? ''The old floorboards groaned under our feet'' makes the house feel | *old and creepy | brand new | funny | hot :: Groaning is a tired, spooky sound. ;; What does groaning suggest?', '? Which is personification? | The night was as dark as ink. | *The moon peeked through the clouds. | I''ve walked a million miles. | The night was dark. :: The moon can''t really peek.', '@ Explain the effect of ''The thunder grumbled like an angry giant.'' | Names simile and personification | Describes the mood | Explains word choice']
+  r: ['? Hyperbole is | *exaggeration for effect | a true fact | a comparison with like | a kind of poem :: Over the top.']
+- t: Synonyms with Different Feelings
+  id: synonyms-connotation
+  d: 4
+  m: 12
+  tags: [vocabulary, connotation, synonyms, antonyms, word_choice]
+  int: [people, stories]
+  hook: Calling someone 'thrifty' is a compliment. Calling them 'stingy' is an insult. But both mean they don't like spending money!
+  idea: 'Synonyms have similar **meanings** (denotation) but can carry different **feelings** (connotation). *Thrifty* and *stingy*, *curious* and *nosy*, *confident* and *arrogant*: one is **positive**, the other **negative**. Writers choose connotation on purpose to make readers feel a certain way. **Antonyms** show opposites and help define words: *generous* vs. *stingy*. Use a **thesaurus** to find synonyms, then choose the one with the right shade of feeling.'
+  cpa: ['Make cards for word pairs (thrifty/stingy, curious/nosy, slim/skinny) and sort into positive, neutral and negative.', Draw a feelings thermometer and place synonyms on it., 'Same meaning, different feeling.']
+  k: [Some words mean nearly the same thing but feel totally different!, 'ask: Would you rather be called thrifty or stingy? Why? What do both mean?', 'do: Sort these into positive and negative: curious, nosy, confident, arrogant, slim, scrawny.', 'ask: Why would a writer choose ''nosy'' instead of ''curious'' to describe a character?', 'do: Use a thesaurus to find three synonyms for ''said''. Which feel happy, angry or sneaky?', 'do: Describe your pet or a friend in two sentences: once positively, once negatively, with similar meanings.']
+  tip: L.4.5c and L.5.5 preview. This is how persuasive writing and advertising work; point out examples in ads.
+  pre: [figurative-language-deeper, 'ela:synonyms-antonyms']
+  q: ['? Which word has a POSITIVE feeling? | stingy | nosy | *curious | arrogant :: Curious sounds interested.', '? ''Confident'' and ''arrogant'' are synonyms, but ''arrogant'' feels | *negative | positive | neutral | funny :: Too proud. ;; Would you like to be called arrogant?', '? An antonym of ''generous'' is | kind | *stingy | giving | thrifty :: Opposite.', '? A thesaurus helps you | *find synonyms and antonyms | find map locations | learn grammar rules | count syllables :: A word finder.', '@ Write the same idea about a character twice, once with a positive word and once with a negative word. | Similar meaning | Different connotation | Explains the effect']
+  r: ['? ''Slim'' and ''skinny'' — which sounds more positive? | *slim | skinny :: Connotation.']
+o:
+- t: The Myth Museum Curator
+  set: Gather 4 objects or pictures (a heel bandage, a gold coin, a toy horse, a box).
+  ask: Curate a mini-exhibit — label each object with the allusion it represents, the myth behind it, and a modern sentence using the allusion correctly.
+  mat: [4 objects or pictures, Label cards]
+  tw: A visitor uses 'Achilles' heel' to mean 'a strong point'. Correct them kindly using the myth.
+  r: [Accurate myth summaries and allusion meanings., Corrects the misuse with story evidence., Modern sentences use each allusion naturally.]

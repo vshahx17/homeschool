@@ -1,0 +1,57 @@
+t: California Grows Up
+id: modern-california
+qtr: 2
+idea: After statehood, California kept changing as new waves of people arrived. Drought refugees, wartime factories, hard injustices and bold inventors turned it into one of the world's biggest economies, and each change has winners, losers and lessons.
+std: ['CA HSS: 4.4.5 Effects of the Great Depression, Dust Bowl and World War II on California', 'CA HSS: 4.4.6 Development and location of new industries (aerospace, electronics)', 'CA HSS: 4.4.7 Development of California''s water and transportation systems', 'C3: D2.His.2.3-5 Change and continuity over time', 'C3: D2.His.14.3-5 Causes and effects', 'Cambridge Primary Global Perspectives: Stage 5 Migration and innovation', 'IB PYP: Where We Are in Place and Time']
+p:
+- t: Dust Bowl Dreams
+  id: dust-bowl-migrants
+  d: 4
+  m: 13
+  tags: [dust_bowl, great_depression, migration, primary_sources]
+  int: [stories, people, farming]
+  hook: In the 1930s, giant dust storms turned day into night across Oklahoma. Families tied everything they owned onto old cars and drove west. What were they hoping to find?
+  idea: 'In the **Great Depression** (the 1930s), many people lost their jobs and savings. At the same time, a long **drought** and poor farming turned the Great Plains into the **Dust Bowl**. About **300,000** people moved to California, many to pick crops in the **Central Valley**. Life there was hard: low pay, tent camps, and some Californians treated newcomers unkindly. Photographers like **Dorothea Lange** took pictures that made the country pay attention. Push factors (dust, no work) and pull factors (jobs, sunshine) explain why people migrate.'
+  cpa: [Look closely at Dorothea Lange's photo 'Migrant Mother' with a grown-up and list everything you notice before you guess anything., 'Make a push-and-pull chart for Dust Bowl families.', Push (why leave) + pull (why come) = migration.]
+  k: ["In the 1930s, giant dust storms swept the Great Plains. Many families packed up and drove to California.", "do: Look closely at the photo 'Migrant Mother' with your grown-up. Say only what you see first: people, faces, clothes, objects.", "ask: Now what do you think is happening? What do you wonder?", "That's how historians read a photo: see, then think, then wonder.", "do: Make a push-and-pull chart: what pushed families out of Oklahoma, and what pulled them to California?"]
+  tip: Use the See-Think-Wonder routine with a primary-source photo. Link to the Gold Rush and to his own family's moves to make push and pull concrete.
+  pre: [statehood-railroads-immigrants, 'humanities:artifacts-primary-sources']
+  q: ['? The Dust Bowl was caused by | *a long drought and farming that left soil bare | a volcano | the Gold Rush | a flood :: Dry years plus bare fields.', '~ Sort the reasons | Push (leave Oklahoma): dust storms, lost farms / Pull (come to California): farm jobs, mild weather :: Push sends you away, pull draws you in.', '? Dorothea Lange''s photographs mattered because | *they showed the country how hard life was for migrant families | they were the first colour photos | they sold for gold | they were cartoons :: Primary sources that changed minds.', '@ Look at a Dust Bowl photo and tell what you see, what you think, and what you wonder. | Describes details | Makes an inference from evidence | Asks a question']
+  r: ['? About how many people moved to California because of the Dust Bowl? | 300 | 3,000 | *about 300,000 | 3 billion :: Hundreds of thousands.']
+- t: California in World War II
+  id: wartime-california
+  d: 4
+  m: 14
+  tags: [world_war_two, industry, civil_rights, perspectives]
+  int: [ships, planes, people]
+  hook: In 1942 a shipyard in Richmond, near San Francisco, built a whole cargo ship in under five days. Who built it so fast?
+  idea: 'During **World War II** (1941–1945), California built ships and planes for the war. Factories hired workers they had often turned away before: **women** (''Rosie the Riveter''), **African American** workers who moved west, and **Mexican American** workers. California''s population and cities grew fast. The war also brought a deep **injustice**: the government forced about **120,000 Japanese Americans**, most of them **US citizens**, to leave their homes and live in guarded camps, only because of their family background. In **1988** the United States formally **apologised** and paid survivors. Historians study both the proud parts and the wrong parts.'
+  cpa: [Visit or look up the Rosie the Riveter park in Richmond and read one worker's story., 'Make a T-chart: ''What changed for the better'' and ''What was unfair''.', 'Same event, many perspectives: worker, soldier, family sent to a camp.']
+  k: ["During World War II, California built ships and planes faster than ever. A new team of workers made it happen.", "ask: If many men were away fighting, who do you think built the ships?", "Women, African American and Mexican American workers filled the factories. California grew fast.", "There was also something very unfair. About 120,000 Japanese Americans, most of them citizens, were forced into camps because of their family background.", "ask: In 1988 the country apologised. Why does saying sorry for history matter?"]
+  tip: Keep the camps part calm and factual. Fred Korematsu, who challenged the order in court, is a good example of standing up for rights. Ask how the Bill of Rights should have protected people.
+  pre: [bill-rights, dust-bowl-migrants]
+  q: ['? Why did California''s factories hire many women during the war? | *Many men were away fighting and factories needed workers | Women were not allowed to work before | It was a law to hire only women | Factories closed :: A worker shortage opened doors.', '? What happened to about 120,000 Japanese Americans? | *They were forced from their homes into camps | They all became soldiers | They moved to Japan by choice | Nothing changed :: A serious injustice. ;; Were most of them US citizens?', '? In 1988, the US government | *apologised and paid survivors of the camps | built more camps | ended World War II | made California a state :: Admitting a wrong.', '@ Explain one way the war changed California for the better and one way it was unfair. | Names a gain (jobs, new workers, growth) | Names the camps or another unfairness | Uses evidence']
+  r: ['? ''Rosie the Riveter'' stands for | *women who worked in wartime factories | a famous ship | a general | a camp :: Women building ships and planes.']
+- t: From Orchards to Silicon Valley
+  id: silicon-valley-innovation
+  d: 4
+  m: 13
+  tags: [innovation, technology, economy, change_over_time]
+  int: [computers, inventing, money]
+  hook: Seventy years ago the land around San José was covered in fruit orchards and called the 'Valley of Heart's Delight'. Today it's called Silicon Valley. What happened?
+  idea: 'After the war, California built **aerospace** (planes and rockets) and then **electronics**. Computer chips are made from **silicon**, so the area south of San Francisco became **Silicon Valley**. Universities, engineers, money from investors and people from all over the world created companies that made **computers, the internet and phones**. This changed land use (orchards became offices), brought jobs and wealth, but also **high housing costs** and long commutes. Every big change has **trade-offs**.'
+  cpa: [Look at a computer chip or an old circuit board through a magnifying glass., 'Compare two maps or photos of Santa Clara Valley: 1950 and today. List three changes.', 'Innovation → new jobs + new problems = trade-offs.']
+  k: ["Not long ago, the valley near San José was full of fruit trees. Now it's full of tech companies!", "do: Look at a computer chip or circuit board through a magnifying glass. What do you see?", "Chips are made from silicon, so the area got the name Silicon Valley.", "ask: What good things came from the new companies? What problems came too?", "do: Compare two photos of the valley, one old and one new. List 3 changes."]
+  tip: Connect to the digital subject (how chips and computers work). If you live nearby, find an old orchard that still stands among buildings.
+  pre: [wartime-california, entrepreneurs-business-plans, 'digital:inside-a-computer']
+  q: ['? Silicon Valley got its name from | *silicon, the material used to make computer chips | a silicon river | a famous person named Silicon | sand dunes :: Chips are made from silicon.', '? Before Silicon Valley, the land around San José was mostly | *fruit orchards | gold mines | oil fields | ice fields :: The Valley of Heart''s Delight.', '~ Sort the effects of Silicon Valley | Benefits: new jobs, new inventions / Costs: expensive homes, lost orchards and farmland :: Trade-offs.', '@ Would you rather the valley still had orchards, or have the technology? Give two reasons. | States a position | Gives reasons | Mentions a trade-off']
+  r: ['? Which came first in California''s growth after WWII? | *Aerospace and electronics factories | Smartphones | Social media | Electric cars :: Planes and electronics led to computers.']
+o:
+- t: The California Time Capsule
+  id: california-time-capsule
+  m: 25
+  set: Print three primary sources, one each from the Dust Bowl, World War II and early Silicon Valley (photos, a short letter or a poster). Prepare a shoebox as the 'capsule'.
+  ask: A museum wants a time capsule that shows how California changed from 1930 to today. Pick one object or source from each era, write a label that says what it shows and why it matters, and present the capsule in 2 minutes.
+  mat: [Three printed primary sources, Shoebox, Index cards for labels, Markers]
+  tw: A visitor says, 'California's story is all success!' Use one item from your capsule to give a fairer answer.
+  r: [Labels identify the era and explain the source accurately., Connects causes and effects across at least two eras., Includes multiple perspectives and the camps injustice or another hard truth.]

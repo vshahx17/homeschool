@@ -1,0 +1,185 @@
+t: Addition Strategies & Bar Models
+id: addition-strategies
+qtr: 1
+idea: Numbers can be moved, split and regrouped without changing the total, so pick the friendliest path.
+std: ['Beast Academy: 2A Ch.3', 'Singapore Dimensions: 2A Ch.2', 'CCSS: 2.OA.A.1 One- and two-step word problems within 100', 'CCSS: 2.NBT.B.5 Fluently add and subtract within 100', 'Cambridge Primary Mathematics: Stage 2 Number — addition and subtraction strategies']
+p:
+- t: Doubles & Near Doubles
+  id: doubles-near-doubles
+  d: 1
+  tags: [addition_facts, doubles, mental_math]
+  int: [games]
+  hook: Everyone knows 7 + 7 = 14. So why do so many people count on their fingers for 7 + 8?
+  idea: '**Doubles** (6 + 6, 25 + 25) are easy to remember. A **near double** is one more or one less: 7 + 8 = double 7 + 1 = **15**. Big doubles work too: 40 + 41 = 80 + 1 = 81. Using a fact you know to find one you don''t is real mathematical thinking.'
+  cpa: [Build 7 and 8 with cubes; snap off the extra 1 to show double 7 plus 1., 'Draw domino pairs: a double and its near-double neighbour.', 7 + 8 = 7 + 7 + 1.]
+  k: ["Doubles are numbers you already know, like 7 + 7 = 14. They can help you with new facts!", "do: Make a tower of 7 blocks and a tower of 8 blocks. Stand them side by side.", "ask: The towers are almost twins. What is double 7? So what is 7 + 8?", "Using a fact you know to find a new one is real math thinking."]
+  tip: Ask 'which double helps?' rather than 'what's the answer?'. The strategy is the lesson.
+  q: ['# Use a double: 9 + 8 = ? = 17 :: Double 8 is 16, plus 1.', '? Which double helps with 35 + 36? | 30 + 30 | *35 + 35 | 36 + 40 | 3 + 3 :: Double 35 is 70, plus 1 is 71.', '# 50 + 49 = ? = 99 :: Double 50 is 100, minus 1.']
+  r: ['# 6 + 7 = ? = 13 :: Double 6 plus 1.']
+- t: Make a Ten
+  id: make-a-ten
+  d: 2
+  tags: [addition_facts, bridging_ten, mental_math]
+  int: [games]
+  hook: The number 10 is the best friend of every adder. How can you turn 8 + 5 into a 'ten problem'?
+  idea: 'To **make a ten**, borrow from one number to fill the other up to 10. 8 + 5: take 2 from the 5 to make 8 into 10, leaving 3, so 10 + 3 = **13**. The same move bridges any ten: 38 + 5 = 40 + 3 = **43**.'
+  cpa: ['Fill a ten-frame with 8 counters, then add 5 more: watch 2 fill the frame.', Draw the ten-frame and split the 5 into 2 and 3., 8 + 5 = 8 + 2 + 3 = 10 + 3.]
+  k: ["Ten is the friendliest number. Let's turn a tricky sum into a ten problem!", "do: Draw a ten-frame (2 rows of 5 boxes). Put 8 beans in it. Now add 5 more beans one at a time.", "ask: How many of the 5 beans filled up the frame? How many spilled over?", "8 + 5 became 10 + 3. That's 13! You can do this with any number near a ten."]
+  tip: Ten-frames printed on paper with beans as counters are perfect. This strategy is a Singapore favourite.
+  q: ['# Make a ten: 9 + 6 = ? = 15 :: 9 + 1 = 10, then 10 + 5.', '? To make a ten in 7 + 6, split the 6 into | 4 and 2 | *3 and 3 | 5 and 1 | 6 and 0 :: 7 needs 3 to make 10.', '# 47 + 8 = ? = 55 :: 47 + 3 = 50, then 50 + 5.']
+  r: ['# 8 + 7 = ? = 15 :: 8 + 2 = 10, then 10 + 5.']
+- t: Friendly Numbers
+  id: mental-compensation
+  m: 14
+  xp: 12
+  tags: [mental_math, compensation, addition, subtraction]
+  int: []
+  hook: Some numbers are prickly, like 48 and 37. Some are friendly, like 50. Math wizards don't fight prickly numbers. They make them friendly first.
+  idea: 'Compensation means changing a problem into an easier one with the same answer. For adding, move some from one number to the other: 48 + 37 is the same as 50 + 35, because we moved 2 from the 37 to the 48. For subtracting, shift both numbers the same way: 62 − 29 is the same as 63 − 30, because the gap between them did not change.'
+  narr: 'Here''s a wizard trick. To add 48 and 37, give 2 to the 48 so it becomes 50. Now the 37 becomes 35. Fifty plus thirty-five is easy: eighty-five! The total didn''t change. We only moved things around.'
+  cpa: ['Make two piles, 48 and 37 beans. Move 2 beans from one pile to the other. Did the total change?', 'Draw a number line. Show 62 − 29 as a jump, then slide both ends one step right to 63 − 30. Same size jump!', '48 + 37 = 50 + 35 = 85, and 62 − 29 = 63 − 30 = 33.']
+  k: ["Some numbers are prickly, like 48. Some are friendly, like 50. Let's make prickly numbers friendly!", "do: Make a pile of 48 beans and a pile of 37. Move 2 beans from the 37 pile to the 48 pile.", "ask: Did the total change? Which sum is easier now, 48 + 37 or 50 + 35?", "Moving some from one number to the other keeps the total the same. Wizards call it compensation!"]
+  tip: 'For subtraction, many kids want to add to one number only. Act it out: two kids standing 29 steps apart both step forward once; the distance stays the same.'
+  pre: [base-ten-bundling]
+  q: ['? To add 48 + 37, Leo moves 2 from the 37 to the 48. What new problem does he get? | *50 + 35 | 50 + 37 | 46 + 39 | 48 + 40 :: 48 gains 2 (50) and 37 loses 2 (35).', '# Use a friendly number: 99 + 46 = ? = 145 :: 100 + 46 = 146, then take back the extra 1: 145. ;; 99 is almost 100.', '# 63 − 29 = ?  (Hint: add 1 to both numbers.) = 34 :: 64 − 30 = 34. The gap is the same.', '? Which is a fair swap for 198 + 75? | *200 + 73 | 200 + 75 | 198 + 80 | 190 + 75 :: Move 2 from 75 to 198: 200 + 73 = 273.', '@ Explain why 52 − 28 gives the same answer as 54 − 30. | Both numbers went up by the same amount (2) | The distance or gap between them stays the same | Uses a number line or a picture to show it', '? Which friendly problem has the exact same sum as 68 + 27? | *70 + 25 | 70 + 29 | 60 + 27 | 70 + 30 :: Give 2 from the 27 to the 68! 68 becomes 70, and 27 loses 2 to become 25. ;; Give 2 from the 27 to the 68! 68 becomes 70, and 27 loses 2 to become 25.', '? Solve 198 + 45 mentally using Give-and-Take. | *243 | 245 | 233 | 253 :: Move 2 from 45 over to 198 to make 200 + 43. ;; Move 2 from 45 over to 198 to make 200 + 43.']
+  r: ['# 38 + 27 = ? = 65 :: 40 + 25 = 65.', '# 81 − 19 = ? = 62 :: 82 − 20 = 62.']
+  ext: Invent your own friendly-number trick for 397 + 245, then for 503 − 198.
+- t: Radar for Friendly Pairs
+  id: friendly-pairs
+  m: 12
+  xp: 12
+  tags: [mental_math, commutative, associative, addition]
+  int: [space]
+  hook: A long chain like 17 + 26 + 13 + 4 looks like hard work. Turn on your radar and look for numbers that want to be partners.
+  idea: 'In addition, order doesn''t matter (we can swap and regroup). So scan a long chain for partners that make a ten or a hundred first: (17 + 13) + (26 + 4) = 30 + 30 = 60. This is the commutative and associative property, but you can call it the Partner Power.'
+  narr: Turn on your number radar! Scan for partners that make friendly tens. Seventeen and thirteen make thirty. Twenty-six and four make thirty. Thirty plus thirty is sixty. Easy!
+  cpa: [Write each number on a card. Physically slide partner cards together., Draw rainbow arcs connecting partners that make 10s., 14 + 29 + 16 + 11 = (14 + 16) + (29 + 11) = 30 + 40 = 70.]
+  k: ["When you add lots of numbers, turn on your partner radar. Some numbers want to make a ten together!", "do: Write 17, 26, 13 and 4 on four cards. Pair up the cards that make a ten or a twenty.", "ask: Which numbers are partners? Why does 7 love 3?", "You can add in any order you want. Partners first makes it easy!"]
+  tip: If he already does this instinctively, skip to the extension. No need to drill what he owns.
+  q: ['# Pair up 14 + 29 + 16 + 11 into friendly groups. What''s the total? = 70 :: (14 + 16) + (29 + 11) = 30 + 40 = 70. ;; Which ones digits add to 10?', '? Which pairs are best partners in 38 + 45 + 62 + 5? | *38 with 62, and 45 with 5 | 38 with 45, and 62 with 5 | 38 with 5, and 45 with 62 :: 38 + 62 = 100 and 45 + 5 = 50, so the total is 150.', '# 25 + 17 + 75 + 3 = ? = 120 :: (25 + 75) + (17 + 3) = 100 + 20 = 120.', '@ Why are you allowed to add numbers in a different order and still get the right answer? | Says order doesn''t change the total in addition | Gives an example (like 3 + 7 and 7 + 3) | Notices it doesn''t work the same for subtraction (stretch)', '# Pair the numbers in 14 + 29 + 16 + 11 into two friendly groups, then enter the total. = 70 :: 14 pairs with 16 to make 30. 29 pairs with 11 to make 40! ;; 14 pairs with 16 to make 30. 29 pairs with 11 to make 40!']
+  r: ['# 6 + 27 + 4 + 3 = ? = 40 :: (6 + 4) + (27 + 3) = 10 + 30 = 40.', '# 55 + 18 + 45 = ? = 118 :: (55 + 45) + 18 = 118.']
+  ext: 'Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?'
+- t: Split It! Tens and Ones
+  id: split-strategy
+  d: 2
+  tags: [addition, place_value, mental_math]
+  int: [sports]
+  hook: Two teams scored 46 and 37 points. Can you add them in your head by taking them apart?
+  idea: 'The **split strategy** adds tens to tens and ones to ones, then combines: 46 + 37 → 40 + 30 = 70 and 6 + 7 = 13, so 70 + 13 = **83**. It works because of place value: we''re just re-packaging the same amount.'
+  cpa: ['Build both numbers with rods and stones; push all rods together, then all stones.', 'Draw the split as a tree: 46 → 40 and 6.', (40 + 30) + (6 + 7) = 70 + 13 = 83.]
+  k: ["Big numbers can come apart into tens and ones, like a toy you take apart and put back together.", "do: Build 46 and 37 with cups of 10 beans and loose beans. Push all the cups together, then all the loose beans together.", "ask: How many tens? How many ones? Can some of the ones make another ten?", "Tens with tens, ones with ones, then put them together. 70 + 13 = 83!"]
+  tip: Insist he says the tens as 'forty plus thirty', not 'four plus three', so the value stays visible.
+  q: ['# 52 + 36 = ? = 88 :: 50 + 30 = 80, 2 + 6 = 8.', '# 68 + 25 = ? = 93 :: 60 + 20 = 80, 8 + 5 = 13, 80 + 13 = 93.', '? In 45 + 38, what are the tens added together? | 4 + 3 | *40 + 30 | 45 + 30 | 5 + 8 :: Tens are worth 40 and 30.']
+  r: ['# 34 + 45 = ? = 79 :: 70 + 9.']
+- t: Jumping on the Number Line
+  id: jump-strategy
+  d: 2
+  tags: [addition, number_line, mental_math]
+  int: [sports, animals]
+  hook: A kangaroo starts at 57 and makes a jump of 30, then a jump of 8. Where does it land?
+  idea: 'The **jump strategy** keeps the first number whole and jumps along the number line: first by tens, then by ones. 57 + 38: 57 → 87 (jump 30) → 95 (jump 8). You can also jump to a friendly ten first: 87 → 90 → 95.'
+  cpa: [Hop along a floor number line made of tape., Draw an empty number line with arcs for each jump., 57 + 30 + 8 = 95.]
+  k: ["Let's be a kangaroo on the number line! Big jumps first, then little hops.", "do: Make a number line with tape on the floor. Start at 57. Take 3 big jumps of 10.", "ask: Where did you land? Now hop 8 more. Where are you now?", "Keep the first number whole, jump the tens, then hop the ones."]
+  tip: Ask him to compare split and jump on the same problem. Which felt easier, and why?
+  q: ['# Start at 64, jump 20, then jump 7. Where do you land? = 91 :: 64 + 20 = 84, + 7 = 91.', '> Order the jumps for 45 + 27 | Start at 45 | Jump 20 to 65 | Jump 5 to 70 | Jump 2 to 72 :: Tens, then to a friendly ten, then the rest.', '# 238 + 50 = ? = 288 :: Five jumps of ten from 238.']
+  r: ['# 76 + 19 = ? = 95 :: Jump 20 to 96, back 1.']
+- t: Adding Three or More Numbers
+  id: adding-three-numbers
+  d: 2
+  tags: [addition, commutative, associative]
+  int: [shopping]
+  hook: A shopping basket has items costing 17, 25 and 3 dollars. Is there a smart order to add them?
+  idea: 'When adding several numbers, the **order and grouping don''t change the total**. So look for pairs that make friendly numbers: 17 + 25 + 3 → (17 + 3) + 25 = 20 + 25 = **45**. Mathematicians call these the **commutative** and **associative** properties.'
+  cpa: [Put three piles of beans on the table and combine them in different orders., Circle the pair that makes a ten or a hundred., a + b + c = (a + c) + b.]
+  k: ["When you add three numbers, you get to choose the order. Pick the easiest one!", "do: Make three piles: 17 beans, 25 beans and 3 beans. Which two piles would you push together first?", "ask: Why is 17 + 3 a good first step?", "The total stays the same in any order, so look for numbers that make friendly tens."]
+  tip: Ask him to explain why the total doesn't change when the order does. Moving piles around is the proof.
+  q: ['# 16 + 9 + 4 = ? = 29 :: 16 + 4 = 20, + 9.', '# 35 + 48 + 65 = ? = 148 :: 35 + 65 = 100, + 48.', '? Which pair should you add first in 27 + 14 + 13? | 27 + 14 | *27 + 13 | 14 + 13 | It doesn''t help :: 27 + 13 = 40, a friendly number.']
+  r: ['# 8 + 7 + 2 + 3 = ? = 20 :: Two pairs make 10 each.']
+- t: Column Addition
+  id: column-addition
+  d: 2
+  tags: [addition, written_method, place_value]
+  int: [puzzles]
+  hook: People have added numbers in neat columns for hundreds of years. Why line them up?
+  idea: 'In **column addition**, digits are lined up by place: ones under ones, tens under tens, hundreds under hundreds. Add each column, **starting with the ones**. Lining up matters: 324 + 51 means 4 + 1 ones, 2 + 5 tens and 3 hundreds, giving **375**.'
+  cpa: ['Build 324 and 51 with crates, rods and stones in a place-value mat.', 'Write the numbers in a grid with place headings H, T, O.', 'Add ones, then tens, then hundreds.']
+  k: ["Lining up numbers in columns keeps the ones with the ones and the tens with the tens.", "do: On squared paper, write 324 on top and 51 under it. Make sure the 1 sits right under the 4.", "ask: What happens if the 51 slides to the left by mistake?", "We add the ones first, then the tens, then the hundreds. Neat columns, no mix-ups!"]
+  tip: Squared paper keeps columns straight. The classic mistake is lining up on the left, so check that first.
+  q: ['# 432 + 215 = ? = 647 :: 2 + 5 = 7, 3 + 1 = 4, 4 + 2 = 6.', '? Why must the digits be lined up by place? | It looks tidy | *So we add ones to ones and tens to tens | So the answer is bigger | It doesn''t matter :: Each column is one place value.', '# 603 + 85 = ? = 688 :: 3 + 5 = 8, 0 + 8 = 8, 6 hundreds.']
+  r: ['# 251 + 437 = ? = 688 :: No regrouping needed.']
+- t: Column Addition with Regrouping
+  id: column-addition-regrouping
+  d: 3
+  tags: [addition, regrouping, written_method]
+  int: [puzzles]
+  hook: In 58 + 27 the ones make 15. You can't write 15 in one column. What happens to the extra ten?
+  idea: 'When a column adds up to **10 or more**, bundle ten of them and **carry** (regroup) one to the next column. 58 + 27: 8 + 7 = 15 ones → write 5, regroup 1 ten. Tens: 5 + 2 + 1 = 8 tens. Answer **85**. It''s Captain Bundle''s rule written on paper.'
+  cpa: [Add 58 and 27 with rods and stones; trade 10 stones for a rod., Draw the trade as a little 1 above the tens column., 15 ones = 1 ten + 5 ones.]
+  k: ["Sometimes the ones add up to 10 or more. Then Captain Bundle's rule comes back!", "do: Build 58 and 27 with cups of 10 and loose beans. Push the loose beans together and count them.", "ask: You have 15 loose beans. Can you make a new cup of 10? Where does that cup go?", "We write 5 in the ones and carry the new ten over to the tens column."]
+  tip: Always ask 'what does that little 1 mean?' The answer should be 'one ten', not just 'carry the one'.
+  q: ['# 67 + 26 = ? = 93 :: 7 + 6 = 13: write 3, regroup 1 ten. 6 + 2 + 1 = 9 tens.', '# 348 + 275 = ? = 623 :: Regroup in the ones and in the tens.', '? In 456 + 37, the small 1 written above the tens column stands for | one | *one ten | one hundred | a mistake :: 6 + 7 = 13 ones = 1 ten and 3 ones.']
+  r: ['# 129 + 64 = ? = 193 :: 9 + 4 = 13 ones.']
+- t: Adding Hundreds in Your Head
+  id: adding-hundreds
+  d: 3
+  tags: [addition, mental_math, place_value]
+  int: [space]
+  hook: A rocket climbs 400 km, then 350 km more. Can you add without paper?
+  idea: 'Mental addition with hundreds uses the same strategies: add hundreds first (400 + 300 = 700), then the rest (+ 50) to get **750**. For 298 + 145, use compensation: 300 + 145 = 445, then take back 2 to get **443**.'
+  cpa: [Use crates and rods to add 400 + 350., 'Draw jumps of 100 on a number line from 0 to 1,000.', 298 + 145 = 300 + 145 − 2.]
+  k: ["Big numbers can be easy if you start with the biggest part.", "Imagine a rocket flying 400 km, then 350 km more. Add the hundreds first: 400 + 300.", "ask: What's 400 + 300? Now add the 50 that's left. Where is the rocket?", "ask: How could you add 298 + 145 by pretending 298 is 300?"]
+  tip: Mix strategies on purpose. Ask him to choose the best strategy before solving.
+  q: ['# 500 + 270 = ? = 770 :: 5 hundreds + 2 hundreds + 70.', '# 399 + 226 = ? = 625 :: 400 + 226 = 626, minus 1.', '? Best first step for 450 + 350? | add the ones | *add 400 + 300 and 50 + 50 | count by ones | use fingers :: 700 + 100 = 800.']
+  r: ['# 600 + 125 = ? = 725 :: Hundreds first.']
+- t: Estimating Sums
+  id: estimating-sums
+  d: 3
+  tags: [estimation, rounding, addition]
+  int: [shopping]
+  hook: You have $100 and want items costing $38, $27 and $41. Before paying, can you tell if you have enough?
+  idea: 'An **estimate** is a quick, sensible answer. Round each number to a friendly ten, then add: 38 + 27 + 41 → 40 + 30 + 40 = **110**. That''s more than $100, so you may be short! Estimates also catch mistakes: if you calculate 38 + 27 = 155, the estimate 70 tells you something went wrong.'
+  cpa: ['Shop with price tags: estimate the total, then add exactly.', Write estimate and exact answer side by side., 'Round, add, compare.']
+  k: ["An estimate is a smart guess. It tells you if your answer makes sense.", "do: Pretend to shop! Write three prices: $38, $27, $41. Round each one to the nearest ten.", "ask: About how much is it all together? Do you have enough with $100?", "If you ever get a giant answer by mistake, your estimate will catch it!"]
+  tip: Make 'estimate first' a habit on every addition this week. It's the most useful skill in the chapter.
+  q: ['# Round each to the nearest ten and add: 42 + 37. Estimated total? = 80 :: 40 + 40.', '? Sam says 59 + 32 = 191. Which estimate shows he''s wrong? | *60 + 30 = 90 | 50 + 30 = 80 | 100 + 100 = 200 | 5 + 3 = 8 :: The real answer is about 90, not 191.', '? Items cost $48, $21 and $29. Is $100 enough? | *Yes, it''s about $100 and exactly $98 | No, it''s about $200 | No, it''s $110 | Can''t tell :: 50 + 20 + 30 = 100; exactly 98.']
+  r: ['# Estimate 71 + 18 by rounding to tens. = 90 :: 70 + 20.']
+- t: Bar-Model Builders
+  id: bar-models
+  xp: 12
+  tags: [bar_model, word_problems, comparison]
+  int: [animals, ocean]
+  hook: 'Word problems can be tangled like seaweed. Bar models untangle them: draw the story as bars, and the answer appears.'
+  idea: A part-whole bar shows a total split into parts. A comparison bar puts two bars side by side; the extra bit on the longer bar is the difference. Draw first, then decide whether to add, subtract or split. Equal parts are drawn as equal-length boxes.
+  narr: Let's draw the story! One bar for each thing. If one has more, its bar sticks out further. That extra piece is the difference.
+  cpa: ['Use Lego or paper strips: one strip for Sam''s stickers, a longer strip for Priya''s.', 'Draw two bars, label what you know with numbers and the unknown with a ?.', 'Write the number sentence the bar shows, like 34 + 18 = ?.']
+  k: ["Word problems can feel tangled. A bar model is a picture that untangles them.", "do: Cut a long paper strip for the whole. Cut two shorter strips for the parts and lay them under it.", "ask: If you know the whole and one part, how can you find the other part?", "Draw first, then decide: add, subtract, or split. The picture tells you!"]
+  tip: Insist on the drawing even when he can do it in his head. The bar model pays off hugely in harder problems later.
+  pre: []
+  q: ['# Sam has 34 stickers. Priya has 18 more than Sam. How many does Priya have? = 52 :: Priya''s bar is Sam''s bar plus 18: 34 + 18 = 52.', '# Ari and Bo have 50 shells together. Ari has 10 more than Bo. How many does Bo have? = 20 :: 50 − 10 = 40, shared into two equal bars is 20. Bo has 20, Ari has 30. ;; Take the extra 10 away first, then share equally.', '? Which bar model fits: ''A whale shark weighs 3 times as much as a dolphin''? | *One box for the dolphin, three equal boxes for the whale shark | Two equal bars | One long bar and one short bar of any size :: ''3 times as much'' means three copies of the dolphin''s box.', '# A 45 cm ribbon is cut into 3 equal pieces. How long is each piece? = 15 cm :: Three equal boxes make 45, so each box is 15.', '? Leo read 38 pages on Saturday and 25 MORE pages on Sunday than he did on Saturday. How many pages did he read on Sunday? | *63 pages | 13 pages | 53 pages | 101 pages :: Sunday''s bar is Saturday''s bar (38) PLUS an extra piece of 25. ;; Sunday''s bar is Saturday''s bar (38) PLUS an extra piece of 25.']
+  r: ['# Mo has 26 cards. He has 9 fewer than Lin. How many does Lin have? = 35 :: Lin''s bar is longer by 9: 26 + 9 = 35.', '# 40 marbles are split into two parts. One part is 17. What is the other? = 23 :: 40 − 17 = 23.']
+  type: interactive_svg
+  ext: A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight.
+- t: Magic Squares
+  id: magic-squares
+  d: 4
+  x: 1
+  tags: [addition, logic, puzzles]
+  int: [puzzles, history]
+  hook: A legend says a turtle came out of a Chinese river with a 3×3 grid of numbers on its shell. Every row, column and diagonal added up to 15!
+  idea: In a **magic square** every row, column and diagonal has the same **magic sum**. The Lo Shu square uses 1–9 with sum 15 and 5 in the centre. Solving one uses addition, reasoning and checking every line.
+  k: ["A legend says a turtle had a magic grid on its shell. Every line added up to 15!", "do: Draw a 3 by 3 grid. Put 5 in the middle square. Try placing 1 to 9 so each row adds to 15.", "ask: Which pairs of numbers make 10 so they can sit on opposite sides of the 5?", "Checking every row, column and diagonal is how real mathematicians test their ideas."]
+  tip: Give him nine numbered cards to slide around. Working out why 5 must be in the middle is a lovely proof.
+  q: ['# In a 3×3 magic square using 1 to 9, what is the magic sum? = 15 :: 1 + 2 + … + 9 = 45, shared by 3 rows.', '# A row has 8, 1 and ___. The magic sum is 15. Missing number? = 6 :: 15 − 9.', '? Which number belongs in the centre of the 1-to-9 magic square? | 1 | *5 | 9 | 7 :: It''s in four lines; 5 is the middle number.']
+  r: ['# Column: 4, 9, ___ with magic sum 15. = 2 :: 15 − 13.']
+o:
+- t: The Foster City Grocery Run
+  id: grocery-run
+  m: 6
+  set: 'Write a menu on price cards: Salmon $19, Pasta $8, Broccoli $6, Berries $9, Bread $7, Ice Cream $11. Give him paper for a bar model.'
+  ask: 'Say: ''You have a $50 budget to buy dinner for the family. Choose 3 items. Draw a bar model showing what you spent and how much money is left.'''
+  mat: [Paper or whiteboard, Menu price cards]
+  tw: '''Surprise! The store gives you a $3 coupon off your total. Without erasing your whole bar model, show how the Spent bar and the Leftover bar change.'''
+  r:
+  - {prompt: 'Did he add 3 items with mental strategies and find the correct change from $50?', '0': Sum or change incorrect., '1': Correct with help or by column method only., '2': 'Correct total and leftover, using a mental strategy.'}
+  - {prompt: 'Did he adjust the total down $3 and the leftover up $3?', '0': Couldn't apply the coupon., '1': Changed one bar but not the other., '2': Both bars adjusted correctly.}
+  - {prompt: 'Could he explain which trick made adding faster (e.g. making 20 from 19)?', '0': No explanation., '1': Named a step without why., '2': Explained his friendly-number strategy clearly.}

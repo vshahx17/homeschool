@@ -1,0 +1,63 @@
+t: Trade, Barter & Standardized Currency
+id: trade-currency
+qtr: 2
+idea: Money solved barter's problems, and trade routes carried ideas as well as goods.
+std: ['CA HSS: 2.4.3 How and why people trade and use money', 'CA HSS: 6.2.9 Development of writing (accelerated preview)', 'IB PYP: How we organize ourselves', 'CA Economics: 2.4', 'C3: D2.Eco.1.K-2 Choices people make when resources are limited', 'Cambridge Primary Global Perspectives: Stage 2 Trade']
+p:
+- t: Barter or Coins?
+  id: barter-currency
+  m: 13
+  xp: 12
+  tags: [economics, barter, money, trade]
+  int: [food, markets]
+  hook: You're a baker who needs new shoes. The shoemaker doesn't want bread. Now what?
+  idea: 'Barter means trading goods directly: 3 fish for a basket. It only works when both people want what the other has. Money solves this: everyone accepts it, it''s easy to carry and count, and it doesn''t rot like fish. Early money included shells, metal bars and finally coins stamped by kings. Today a lot of money is just numbers on a computer.'
+  k: ["Imagine a world with no money. How would you get what you need?", "do: Play a trading game with your grown-up. Trade toys or snacks, but only if you both want what the other has.", "ask: What happens if you want their apple but they don't want anything you have?", "That's the big problem with barter. Money fixes it because everyone accepts it!", "ask: Why would fish be a bad kind of money? What might happen after a few days?"]
+  narr: Before coins, people traded things directly. That's barter. But what if nobody wants your fish? Money fixed that problem!
+  tip: Play a 2-minute barter game with toys, then repeat with play coins. Which was easier?
+  q: ['? Barter means… | *Trading goods directly, like 3 fish for a basket | Paying with coins :: No money involved.', '? A baker wants shoes, but the shoemaker doesn''t want bread. What''s the problem? | *They can''t trade unless both want what the other has | Bread is too heavy :: Barter needs a double match.', '# At a market, 1 goat = 4 baskets and 1 basket = 3 fish. How many fish for 1 goat? = 12 :: 4 baskets × 3 fish = 12.', '? Why did coins help trade? | *Everyone accepts them and they''re easy to carry and count | They''re shiny :: Money is a shared tool.', '? You are a shoemaker who wants bread, but the baker only wants firewood. What makes barter hard here? | *The baker doesn''t want what you have to offer. | Bread is too heavy. | Shoes are invisible. | Firewood is free. :: You''d have to find a woodcutter who needs shoes FIRST, just to trade with the baker! ;; You''d have to find a woodcutter who needs shoes FIRST, just to trade with the baker!']
+  r: ['? Which doesn''t rot: fish or coins? | *Coins | Fish :: Money keeps its value.']
+- t: What Makes Good Money?
+  id: what-makes-good-money
+  tags: [money, economics, properties_of_money]
+  int: [markets, food]
+  hook: Could you use bananas as money? Boulders? Pebbles from the beach? Let's test each one like an economist.
+  idea: To fix barter, ancient kingdoms invented **currency** (like Lydian gold/silver coins). Great money must be **durable** (doesn't rot like bananas), **portable** (not heavy boulders), **divisible** (can make change), and **scarce** (not common pebbles).
+  k: ["Not everything makes good money. Let's test some!", "do: Line up a banana, a big rock, a toy coin and a pebble from outside.", "ask: Which would rot? Which is too heavy to carry? Which could anyone pick up for free?", "Good money lasts a long time, is easy to carry, can be split for change, and is hard to find or make.", "do: Give each item a thumbs up or down for each rule. Which one wins?", "ask: Why are coins made of metal and not chocolate?"]
+  narr: Test weird objects to see if they pass the 4 Rules of Great Money! To fix barter, ancient kingdoms invented currency (like Lydian gold/silver coins). Great money must be durable (doesn't rot like bananas), portable (not heavy boulders), divisible (can make change), and scarce (not common pebbles).
+  tip: Brainstorm silly 'money' (ice cubes, LEGO, leaves) and test each against the four rules.
+  q: ['? Why would fresh strawberries make TERRIBLE money? | *They rot quickly (not durable). | They are too rare. | They are too heavy to carry. | Nobody likes strawberries. :: Imagine saving your allowance in strawberries for 6 months! ;; Imagine saving your allowance in strawberries for 6 months!', '~ Which rule does each bad ''money'' break? | Not durable: Ice cubes / Not portable: Giant boulders / Not scarce: Beach pebbles :: Good money lasts, travels, divides and is limited.', '? Why is it useful that coins come in different sizes (1¢, 5¢, 25¢)? | *You can make exact change (divisible) | They look nicer :: Divisibility lets you pay any amount.', '? The first known coins came from… | *Lydia (in today''s Turkey) | Antarctica :: Lydian coins of gold and silver.']
+  r: ['? Good money should be durable, portable, divisible and… | *Scarce | Heavy :: If it''s everywhere, it''s worthless.']
+- t: Aqueducts, Pyramids & the Silk Road
+  id: wonders-silk-road
+  d: 4
+  xp: 15
+  tags: [engineering, trade_routes, cultural_exchange]
+  int: [architecture, ancient_civilizations]
+  hook: Roman water flowed for miles without a single pump. Chinese silk reached Rome without a single airplane. How?
+  idea: Roman aqueducts carried water downhill on a very gentle slope, so gravity did all the work. Egyptian pyramids were built with ramps, levers and thousands of organized workers. The Silk Road was a network of trade routes linking China to the Mediterranean. Along with silk and spices, it carried ideas, inventions like paper, religions and languages.
+  k: ["Ancient people built amazing things and travelled far to trade. Let's explore!", "do: Tape a straw to a stack of books so it slopes gently down to a cup. Pour a little water in the top.", "ask: Did the water need a pump? What made it flow? Roman aqueducts used this same trick!", "The Silk Road was a long chain of trade routes between China and Europe.", "do: On a map, trace a path from China to Italy with your finger.", "ask: Traders carried silk and spices. What else do you think travelled with them? Ideas? Stories? Inventions?"]
+  narr: The Romans used gravity to carry water for miles. And along the Silk Road, traders carried silk, spices and even ideas from China all the way to Europe!
+  tip: 'Link to science: aqueducts use gravity, pyramids use ramps and levers.'
+  pre: [barter-currency]
+  q: ['? Roman aqueducts carried… | *Water | Soldiers | Silk :: Fresh water for cities.', '? Aqueducts sloped gently downhill. Which force moved the water? | *Gravity | Wind | Magnets :: Water flows downhill.', '? The Silk Road was… | *A network of trade routes linking China to the Mediterranean | One road paved with silk :: Many routes, many traders.', '? Besides goods, what else traveled the Silk Road? | *Ideas, inventions like paper, religions and languages | Nothing else :: Trade spreads culture.', '@ Pick an ancient invention. What problem did it solve, and what do we use today that does the same job? | Names an invention | States the problem it solved | Names a modern equivalent', '@ Tap the mic and explain: Besides physical goods like silk and spices, what invisible treasures traveled along the Silk Road? | Mentions ideas | Mentions inventions | Mentions stories | Mentions math | Mentions language | Mentions recipes | Hint if stuck: Think about what merchants shared around campfires at night!']
+  r: ['? Which invention travelled from China on the Silk Road? | *Paper | Television :: Paper changed record-keeping everywhere.']
+o:
+- t: The Silk Road Trader
+  id: silk-road-trader
+  set: 'Lay out: Household tokens (spoons, cups, books); 10 pennies as standardized coins. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Play a 3-round trading game using household tokens (e.g., 3 spoons = silk, 3 cups = salt, 3 books = grain). Round 1: Barter only (parent plays a picky merchant who wants what you don''t have). Round 2: Introduce 10 ''gold coins'' (pennies). Afterward, explain why currency sped up trade.'
+  mat: ['Household tokens (spoons, cups, books)', 10 pennies as standardized coins]
+  tw: What if someone starts painting regular pebbles gold and pretending they are coins? How could the kingdom stop fake money?
+  r: [Explains the barter bottleneck and at least 3 properties of good currency., 'Proposes realistic anti-counterfeiting ideas (royal stamp, weight test, rare metal).', Clearly contrasts Round 1 (barter) vs. Round 2 (currency).]
+- t: The Silk Road Trading Post
+  id: silk-road-post
+  m: 7
+  set: 'Set up a market stall with ''goods'' (toy items or picture cards: silk, spices, paper, horses, jade). Start with barter, then hand out play coins.'
+  ask: 'Say: ''You run a trading post on the Silk Road. I''m a merchant from Rome. Let''s trade!'' Barter first, then switch to coins. Ask which system was easier and why.'
+  mat: [Toy goods or picture cards, Play coins]
+  tw: '''The camel caravan is three weeks late. Spices are suddenly rare! What happens to their price, and why?'''
+  r:
+  - {prompt: 'Did he explain barter vs. money correctly?', '0': Confused the two., '1': Correct with help., '2': Explains the double-match problem and how coins fix it.}
+  - {prompt: 'Did he reason that scarce spices cost more?', '0': No connection., '1': Raised the price without a reason., '2': Raised the price because few spices and many buyers.}
+  - {prompt: 'Could he explain how trade spreads ideas, not just goods?', '0': No., '1': Mentioned one idea., '2': 'Explains with an example (paper, numbers, stories).'}

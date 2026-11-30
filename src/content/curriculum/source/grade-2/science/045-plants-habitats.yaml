@@ -1,0 +1,75 @@
+t: Plants, Seeds & Pollinators
+id: plants-habitats
+qtr: 3
+idea: Plants need light and water to grow, and they depend on animals, wind and water to move their pollen and seeds.
+std: ['NGSS: 2-LS2-1 Plan and conduct an investigation to determine if plants need sunlight and water to grow', 'NGSS: 2-LS2-2 Develop a simple model that mimics the function of an animal in dispersing seeds or pollinating plants', 'NGSS: K-2-ETS1-2 Develop a simple sketch or physical model', 'Cambridge Primary Science: Stage 2-3 Biology: plants', 'NGSS: 2-LS2', 'IB PYP: Sharing the Planet (plants and pollinators)']
+sum: Run a real plant experiment, name the parts of a plant and their jobs, and model how seeds travel and how bees carry pollen.
+p:
+- t: What Do Plants Need? A Real Experiment
+  id: plants-need-light-water
+  d: 2
+  m: 15
+  tags: [plants, fair_test, experiment, light, water]
+  int: [nature, gardening]
+  hook: A plant forgotten in a dark cupboard turns pale and droopy. Was it the dark, or did nobody water it? Let's find out the scientist's way.
+  idea: 'Plants need **sunlight**, **water**, **air** and space to grow. Plants make their own food using light, so a plant in the dark turns pale and weak. To prove what a plant needs, run a **fair test**: use the **same kind of plant**, the **same soil** and the **same pot**, and change only **one** thing. Plant A gets light and water. Plant B gets water but no light. Plant C gets light but no water. **Measure** height and **observe** colour every few days, and record it.'
+  k: ['Today you''ll start a real science experiment that lasts two weeks!', 'do: Plant bean seeds in three cups with the same soil. Label them A, B and C.', 'do: Cup A goes on a sunny windowsill and gets water. Cup B gets water but lives in a dark cupboard. Cup C sits in the sun but gets NO water.', 'ask: What ONE thing is different for cup B? And for cup C? What stays the same for all three?', 'ask: Make a prediction! Which cup will grow best, and why?', 'do: Every two days, measure each plant with a ruler and write the height and colour in your science notebook.', 'Your measurements are your evidence. In two weeks you''ll know the answer, not just guess it!']
+  cpa: ['Grow three bean plants: light and water, water only, light only.', 'Keep a table: Day | Cup A height | Cup B height | Cup C height | colour notes.', 'Change one thing (light or water); measure height; compare.']
+  tip: 'Bean seeds sprout in 4 to 7 days. Soaking them overnight speeds things up. The dark-cupboard plant often grows tall and pale at first while it hunts for light: a great surprise to discuss.'
+  pre: ['fair-test']
+  q: ['? You want to test if plants need light. Plant A is in the sun. Plant B is in a dark cupboard. What must be the same? | *The water, soil, pot and kind of plant | Nothing needs to be the same | Only the pot :: Change only light. ;; If B also got less water, what would you not know?', '? A plant kept in the dark for two weeks is pale and weak. What does this show? | *Plants need light to grow healthy | Plants need darkness | Plants need music :: Light lets plants make food.', '? Which is the best evidence for your experiment? | *Measuring each plant''s height every two days | Guessing which looks happiest | Asking a friend :: Measurements are evidence.', '# Plant A grew from 3 cm to 11 cm. How many centimetres did it grow? = 8 cm :: 11 − 3 = 8.', '@ Explain how you would test whether a plant needs water. | Uses two identical plants | Gives water to one and not the other | Keeps light, soil and pot the same | Measures or observes over several days']
+  r: ['? In a fair plant test, how many things do you change? | *One | Three :: One variable.', '? What do plants use to make their own food? | *Sunlight | Rocks :: Light.']
+- t: Parts of a Plant and Their Jobs
+  id: plant-parts
+  d: 2
+  m: 12
+  tags: [plants, structure_function, roots, stems, leaves, flowers]
+  int: [nature, food]
+  hook: When you eat a carrot, you're eating a root. Celery? A stem. Spinach? Leaves. Broccoli? Tiny flowers! Every part of a plant has a job.
+  idea: 'Each plant part has a **job**. **Roots** hold the plant in the ground and drink up water. The **stem** holds the plant up and carries water to the leaves, like a straw. **Leaves** catch sunlight to make food. **Flowers** make **seeds**, and **fruits** protect the seeds. Shape matches job: wide flat leaves catch lots of light, long roots reach deep water.'
+  k: ['Let''s find out what each part of a plant does!', 'do: Put a stick of celery in a glass of water with a few drops of food colouring. Leave it for a day.', 'ask: Where did the colour go? What does that tell you about the stem''s job?', 'The stem is like a straw. It carries water up from the roots to the leaves!', 'do: Look at a carrot, celery, spinach and broccoli. Sort them: root, stem, leaf or flower.', 'ask: Why do you think leaves are wide and flat?']
+  cpa: ['Celery in coloured water; sort vegetables by plant part.', 'Draw a plant and label roots, stem, leaves, flower, seeds, with each job.', 'Part → job: roots drink, stem carries, leaves make food, flowers make seeds.']
+  tip: 'The celery test needs about 24 hours. Cut the bottom of the stalk fresh before standing it in the water.'
+  q: ['? Which part of the plant drinks water from the soil? | *Roots | Leaves | Flowers :: Roots soak up water.', '? The stem is like a… | *Straw that carries water up | Hat | Spoon :: It carries water to the leaves. ;; Remember the coloured celery.', '~ Which plant part do we eat? | Root: Carrot, Radish / Stem: Celery, Asparagus / Leaf: Lettuce, Spinach / Flower: Broccoli, Cauliflower :: We eat every plant part!', '? What is the job of a flower? | *To make seeds | To drink water | To hold the plant up :: Flowers make seeds.', '> Order the life of a bean plant. | Seed | Sprout | Young plant | Flowering plant | New seeds in a pod :: A life cycle starts and ends with seeds.']
+  r: ['? Leaves catch… | *Sunlight to make food | Water from the soil :: Leaves are food factories.']
+- t: How Seeds Travel
+  id: seed-dispersal
+  d: 3
+  m: 14
+  tags: [seeds, dispersal, models, animals, structure_function]
+  int: [nature, animals]
+  hook: A plant can't walk. So how does a dandelion get its babies all the way across the park?
+  idea: 'Plants need their seeds to move **away** from the parent plant, so the new plants get their own light, water and space. Seeds travel in different ways, and their **shape** tells you how. **Wind**: light seeds with fluffy parachutes (dandelion) or wings (maple helicopters). **Animals**: hooks and burrs stick to fur (burdock), and tasty fruits get eaten and the seeds come out later in a new place. **Water**: coconuts float. **Pop**: some pods burst and fling seeds.'
+  k: ['Plants can''t walk, but their seeds are amazing travellers!', 'ask: If all the seeds fell right under the parent tree, what problem would the baby plants have?', 'They''d have to share light and water, and fight for space! So seeds need to travel.', 'do: Make a model seed! Use a paper scrap and a paper clip. Make it fall slowly by adding wings or a parachute.', 'do: Drop your seed from the same height as a plain paper clip. Which lands farther from your feet?', 'ask: Now be a burr! Make a seed with tape sticky-side-out and walk it across a fuzzy sock. What animal does the sock pretend to be?']
+  cpa: ['Build a paper ''helicopter'' seed and a sticky ''burr'' seed; test them.', 'Draw four seeds and arrows showing how each travels: wind, animal fur, animal eating, water.', 'Shape → way of travelling.']
+  tip: 'This is the NGSS 2-LS2-2 model. If you can, collect real seeds on a walk (maple, dandelion, burrs on socks) and sort them.'
+  pre: ['plant-parts']
+  q: ['? A dandelion seed has a fluffy parachute. How does it travel? | *The wind blows it | It floats on a river | A squirrel buries it :: Light and fluffy = wind.', '? A burr has tiny hooks. How does it travel? | *It sticks to animal fur | It rolls downhill | It swims :: Hooks grab fur.', '~ How does each seed travel? | Wind: Dandelion, Maple helicopter / Animals: Burr, Berry / Water: Coconut :: Look at the shape.', '? Why is it good for seeds to travel away from the parent plant? | *So the new plant gets its own light, water and space | So the parent can rest | Seeds don''t like their parents :: Less crowding.', '@ Design a seed that travels by wind. Describe its shape and why it would work. | Light weight | A wing or parachute shape | Explains it falls slowly so wind carries it far']
+  r: ['? A berry seed often travels… | *Inside an animal that ate the berry | On the wind :: Animals eat fruit and drop the seeds elsewhere.']
+- t: Busy Pollinators
+  id: pollinators
+  d: 3
+  m: 14
+  tags: [pollination, bees, interdependence, models]
+  int: [animals, insects, nature]
+  hook: About one out of every three bites of food you eat exists thanks to a bee or another pollinator. What are they doing in those flowers?
+  idea: 'Flowers make a sticky powder called **pollen**. To make seeds, pollen has to move from **one flower to another** flower of the same kind. That''s **pollination**. Bees, butterflies, hummingbirds and even bats are **pollinators**: they visit flowers to drink sweet **nectar**, pollen sticks to their bodies, and they carry it to the next flower. The plant gets its pollen moved, and the animal gets food: they **help each other**. Bright colours and sweet smells invite pollinators in.'
+  k: ['Flowers and bees are a team. Let''s find out how they help each other!', 'do: Put a spoonful of cheese puff dust or cocoa powder in the middle of two paper flowers. That''s pollen.', 'do: Use a fuzzy pipe cleaner as your bee. Visit flower one to ''drink'', then fly to flower two.', 'ask: What happened to the pipe cleaner? What did your bee carry to flower two?', 'That''s pollination! The pollen moved from one flower to another, so the flower can make seeds.', 'ask: What does the bee get from the flower? And what does the flower get from the bee?']
+  cpa: ['Pipe-cleaner bee carries powdered ''pollen'' between two paper flowers.', 'Draw a bee''s trip with arrows: flower 1 → bee → flower 2, labelled pollen and nectar.', 'Pollen moves flower to flower → seeds. Bee gets nectar; flower gets pollinated.']
+  tip: 'This is the second NGSS 2-LS2-2 model. Watch real bees in a garden from a calm distance; they rarely sting when left alone.'
+  pre: ['plant-parts', 'producers-consumers-decomposers']
+  q: ['? What does a bee carry from one flower to another? | *Pollen | Seeds | Water :: Pollen sticks to its fuzzy body.', '? Why do bees visit flowers? | *To drink sweet nectar | To sleep | To lay eggs in the petals :: Nectar is bee food.', '? How do the bee and the flower help each other? | *The bee gets food and the flower''s pollen gets moved | Only the bee is helped | Only the flower is helped :: Both win. ;; What does each one get?', '? Which of these is NOT a pollinator? | Bee | Hummingbird | Butterfly | *Rock :: Pollinators are living animals that visit flowers.', '> Put the pollination steps in order. | A bee lands on a flower to drink nectar | Pollen sticks to the bee | The bee flies to another flower | Pollen rubs off on the new flower | The flower can make seeds :: Visit, stick, fly, rub off, seeds.', '@ What could happen to apple trees if there were no bees? Explain. | Says flowers would not get pollen moved | Says fewer apples or seeds | Mentions other pollinators or people helping']
+  r: ['? Pollination means moving pollen… | *From one flower to another | From the soil to the leaves :: Flower to flower.']
+o:
+- t: The Seed Travel Agency
+  id: seed-travel-agency
+  m: 10
+  set: Paper, tape, paper clips, cotton balls, pipe cleaners, a fuzzy sock or scarf, a fan or a gentle breeze, a tape measure.
+  ask: 'Say: ''You run a seed travel agency! Design a seed that travels as far as possible by wind OR by hitching a ride on an animal (the sock). Explain your design before you test it. Measure how far it went, then make Version 2.'''
+  mat: [Paper and tape, Paper clips (seed weight), Cotton balls, Pipe cleaners, Fuzzy sock or scarf, Fan, Tape measure]
+  tw: '''A new plant grows in a place with no wind but lots of rabbits. Which design should it use, and why?'''
+  r:
+  - {prompt: 'Did the design match the way of travelling (wings or parachute for wind, hooks for fur)?', '0': Shape doesn't match the travel method., '1': Partly matches but can't explain why., '2': Shape clearly matches and the reason is explained.}
+  - {prompt: 'Did they measure and use the result to improve Version 2?', '0': No measurement., '1': Measured but V2 isn't based on it., '2': Measured both and V2 fixes what they saw.}
+  - {prompt: 'Could they reason about the twist (no wind, lots of rabbits)?', '0': No idea., '1': Picks animal travel without a reason., '2': Picks hooks or tasty fruit and explains that rabbits carry it.}
+  ext: Collect five real seeds on a walk and sort them by how they travel.

@@ -1,79 +1,82 @@
 "use client";
 
 import { useState } from "react";
-import { Card, PageTitle, SprintTag } from "@/components/parent/Card";
+import { Card, PageTitle } from "@/components/parent/Card";
+import { Chip, LogOsceForm, OsceDetail } from "@/components/parent/ContentDetail";
+import { Modal } from "@/components/ui/Modal";
+import type { OsceStation, SubjectSlug } from "@/lib/curriculum";
+import { currentChapterIndex, OSCE_PASS } from "@/lib/learning/engine";
+import { useLearning } from "@/lib/learning/use-learning";
+import { SUBJECTS } from "@/lib/types";
 
-const CRITERIA = [
-  { key: "concept", label: "Conceptual Accuracy", prompt: "Did they use the underlying principle correctly?" },
-  { key: "transfer", label: "Real-World Transfer", prompt: "Could they adapt when you introduced the twist?" },
-  { key: "articulation", label: "Articulation", prompt: "Could they explain why it worked, in their own words?" },
-] as const;
-
-const STATIONS = [
-  { title: "The Foster City Café", subject: "Math", materials: "$20 play money, 4-item menu", twist: "What if one item is sold out?" },
-  { title: "The Bridge Inspector", subject: "Science", materials: "10 index cards, tape, pennies", twist: "What if the span grows to 8 inches?" },
-  { title: "60-Second Town Council Pitch", subject: "ELA / Humanities", materials: "Timer", twist: "The Mayor says it costs too much. Respond." },
-];
-
-/** Rubric preview: 3 criteria × 0–2 = 6 points, under 4 queues a 7-day review. */
+/** Every chapter's OSCE station, with what's ready now. Scores 3 × 0–2; under 4/6 queues an alternate in 7 days. */
 export default function Osce() {
-  const [scores, setScores] = useState<Record<string, number | null>>({ concept: null, transfer: null, articulation: null });
-  const total = Object.values(scores).reduce<number>((n, v) => n + (v ?? 0), 0);
-  const complete = Object.values(scores).every((v) => v !== null);
+  const L = useLearning();
+  const [open, setOpen] = useState<{ osce: OsceStation; subject: SubjectSlug; chapter: string } | null>(null);
+  const best = new Map<string, number>();
+  for (const h of L.state.history) if (h.kind === "osce" && h.slug) best.set(h.slug, Math.max(best.get(h.slug) ?? 0, h.score ?? 0));
 
   return (
     <>
-      <PageTitle title="Junior OSCE stations" subtitle="5-minute roleplay stations, one per chapter, graded on a 6-point rubric." />
-      <div className="grid gap-5 lg:grid-cols-[1fr_340px]">
-        <Card title="Rubric scorer (preview)" aside={<SprintTag sprint={4} />}>
-          <div className="space-y-4">
-            {CRITERIA.map((c) => (
-              <div key={c.key}>
-                <p className="font-medium">{c.label}</p>
-                <p className="text-sm text-ink-soft">{c.prompt}</p>
-                <div className="mt-2 grid grid-cols-3 gap-2" role="radiogroup" aria-label={c.label}>
-                  {[0, 1, 2].map((v) => (
-                    <button
-                      key={v}
-                      type="button"
-                      role="radio"
-                      aria-checked={scores[c.key] === v}
-                      onClick={() => setScores((s) => ({ ...s, [c.key]: v }))}
-                      className={`rounded-xl py-3 text-lg font-semibold ring-1 transition ${
-                        scores[c.key] === v ? "bg-accent text-white ring-accent" : "bg-white ring-line hover:bg-paper"
-                      }`}
-                    >
-                      {v}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-          <div className="mt-5 flex items-center justify-between rounded-xl bg-paper p-4">
-            <span className="text-sm text-ink-soft">Total</span>
-            <span className="text-2xl font-semibold">{total} / 6</span>
-          </div>
-          {complete && (
-            <p className={`mt-3 text-sm ${total < 4 ? "text-coral-island" : "text-teal-island"}`}>
-              {total < 4 ? "Under 4/6: this station would come back as a 5-minute review in 7 days." : "4/6 or more: station passed."}
-            </p>
-          )}
-          <p className="mt-3 text-xs text-ink-soft">Photo and audio capture plus saving to the child&apos;s record arrive in Sprint 4.</p>
-        </Card>
-        <Card title="Example stations">
-          <ul className="space-y-4">
-            {STATIONS.map((s) => (
-              <li key={s.title}>
-                <p className="font-medium">{s.title}</p>
-                <p className="text-xs uppercase tracking-wide text-ink-soft">{s.subject}</p>
-                <p className="mt-1 text-sm text-ink-soft">Materials: {s.materials}</p>
-                <p className="text-sm text-ink-soft">Twist: {s.twist}</p>
-              </li>
-            ))}
-          </ul>
-        </Card>
+      <PageTitle title="Junior OSCE stations" subtitle="A short role-play at the end of each chapter. He applies the idea to a real scenario, then you throw in a twist. Scored 0–2 on concept, transfer and articulation." />
+      <div className="grid gap-5 md:grid-cols-2">
+        {SUBJECTS.map((s) => {
+          const subject = L.subjects.find((x) => x.subject === s.slug)!;
+          const current = currentChapterIndex(subject, L.state);
+          return (
+            <Card key={s.slug} title={s.title}>
+              <ul className="space-y-1">
+                {subject.chapters.map((ch, i) => {
+                  const o = ch.osce_stations[0];
+                  const ready = ch.pearls.filter((p) => p.is_core).every((p) => L.state.progress[p.slug]?.status === "mastered");
+                  const score = best.get(o.slug);
+                  return (
+                    <li key={o.slug}>
+                      <button type="button" onClick={() => setOpen({ osce: o, subject: s.slug, chapter: ch.title })} className="flex w-full items-center gap-2 rounded-lg px-1.5 py-1.5 text-left text-sm hover:bg-paper">
+                        <span className="min-w-0 flex-1">
+                          <span className="block truncate font-medium">{o.title}</span>
+                          <span className="block truncate text-xs text-ink-soft">
+                            Ch {i + 1}. {ch.title}
+                          </span>
+                        </span>
+                        {score != null ? (
+                          <Chip tone={score >= OSCE_PASS ? "teal" : "coral"}>{score}/6</Chip>
+                        ) : ready ? (
+                          <Chip tone="accent">Ready</Chip>
+                        ) : i === current ? (
+                          <Chip>This chapter</Chip>
+                        ) : null}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            </Card>
+          );
+        })}
       </div>
+
+      <Modal open={open !== null} onClose={() => setOpen(null)} wide>
+        {open && (
+          <div className="space-y-4">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wide text-accent">Junior OSCE</p>
+              <h2 className="text-xl font-semibold">{open.osce.title}</h2>
+              <p className="text-sm text-ink-soft">{open.chapter}</p>
+            </div>
+            <OsceDetail osce={open.osce} />
+            {L.child && (
+              <LogOsceForm
+                osce={open.osce}
+                onSave={async (scores, mood, notes) => {
+                  await L.recordOsce({ slug: open.osce.slug, subject: open.subject, scores, mood, notes });
+                  setOpen(null);
+                }}
+              />
+            )}
+          </div>
+        )}
+      </Modal>
     </>
   );
 }

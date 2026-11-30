@@ -1,0 +1,90 @@
+t: Angles & Geometry
+id: angles
+qtr: 3
+idea: An angle measures turn. Angles add, lines have relationships, and shapes are classified by their angles and sides.
+std: ['CCSS: 4.MD.C.5-7 Angle concepts and measurement', 'CCSS: 4.G.A.1-3 Lines, angles, symmetry', 'Singapore Dimensions: 4B Geometry, angle facts and tessellations', 'Cambridge Primary: Stage 5 Geometry', 'Beast Academy: 4C Geometry']
+p:
+- t: Angles Measure Turn
+  d: 3
+  tags: [angles, degrees, protractor]
+  int: [sports, skateboarding]
+  hook: Skateboarders talk about a '180' and a '360'. They're talking about angles!
+  idea: 'An **angle** measures turn in **degrees**: a full turn is 360°, a straight line 180°, a right angle 90°. Angles less than 90° are **acute**, more than 90° (but under 180°) are **obtuse**. Use a **protractor** to measure.'
+  cpa: ['Turn your body 90°, 180°, 360°.', Draw angles and measure with a protractor., Acute < 90° = right < obtuse < 180° = straight.]
+  k: [Angles measure how much something turns!, 'do: Stand up and turn all the way around. That''s 360°.', 'do: Now turn halfway. Then a quarter turn. How many degrees is each?', 'ask: What''s the name for a quarter turn angle? Is it like a square corner?', 'do: Find an acute angle and an obtuse angle in your room.']
+  tip: Practice lining up the protractor's centre on the vertex. That's where most errors come from.
+  q: ['? A 120° angle is | acute | right | *obtuse | straight :: Between 90 and 180.', '# A quarter turn is how many degrees? = 90 :: 360 ÷ 4.', '# The hands of a clock at 3:00 make what angle? = 90 :: A quarter of the face.']
+  r: ['? 45° is | *acute | obtuse | right | reflex :: Less than 90.']
+  id: angles-measure-turn
+- t: Measuring & Drawing with a Protractor
+  id: using-a-protractor
+  d: 3
+  m: 14
+  tags: [angles, protractor, measurement, geometry]
+  int: [sports, building, art]
+  hook: A skateboard ramp tilted at 30° is fun. At 60° it's scary. How can you measure the angle exactly?
+  idea: 'A **protractor** measures angles in **degrees**. (1) Put the **centre point** exactly on the angle''s **vertex**. (2) Line up the **zero line** with one **arm**. (3) Read where the other arm crosses the scale. Protractors have **two scales**: use the one that **starts at 0** on your arm. **Estimate first**: is it acute (less than 90°) or obtuse? That stops you reading the wrong scale (e.g. 140° instead of 40°). To **draw** an angle, draw one arm, place the protractor, mark the degree, and join it to the vertex.'
+  k: ['Let''s measure angles exactly, like engineers and architects!', 'ask: Before measuring, look at the angle. Is it smaller or bigger than a square corner?', 'do: Put the protractor''s centre on the corner of the angle. Line up the zero line with one arm.', 'do: Follow the scale that starts at 0 on your arm and read where the other arm crosses.', 'ask: Does your number match your estimate? If it''s acute but you read 140°, what went wrong?', 'do: Now draw an angle of 65°. Ask your grown-up to measure it to check.']
+  cpa: ['Measure the angles of objects: an open book, scissors, a door.', 'Draw angles of 30°, 90°, 135° and label them.', 'Vertex on centre, arm on zero, read the matching scale.']
+  tip: The two-scale mix-up is the most common error. Always estimate first. CCSS 4.MD.C.6.
+  pre: [angles-measure-turn]
+  q: ['? Where does the protractor''s centre point go? | On the end of an arm | *On the vertex | Anywhere :: The corner of the angle.', '? An angle looks acute, but you read 150°. What probably happened? | *You read the wrong scale | The protractor is broken | Angles can''t be measured :: Acute is under 90°; it''s 30°. ;; Is 150° acute?', '? Which angle is obtuse? | 45° | 90° | *120° :: More than 90°, less than 180°.', '> Order the steps to measure an angle. | Estimate: acute or obtuse? | Put the centre on the vertex | Line zero up with one arm | Read the scale that starts at 0 :: Estimate, place, align, read.', '@ Draw a 75° angle and explain each step. | Draws one arm first | Uses the protractor correctly | Marks 75° and joins to the vertex']
+  r: ['? A right angle measures… | *90° | 180° :: A square corner.']
+- t: Angle Arithmetic
+  d: 4
+  tags: [angles, missing_angles, reasoning]
+  int: [puzzles]
+  hook: Two angles sit side by side on a straight line. One is 65°. You can find the other without a protractor.
+  idea: Angles **add**. Angles on a straight line sum to **180°**; around a point to **360°**. In any triangle, angles sum to **180°**. Use these facts to find missing angles.
+  cpa: [Tear the corners off a paper triangle and line them up on a straight edge., Draw diagrams and label known angles., Missing = 180 − known.]
+  k: ['Angles add up, and that helps you find missing ones!', 'do: Draw a straight line. Draw a ray from a point on it to make two angles.', 'ask: If one angle is 130°, what must the other be? Why?', 'Angles on a straight line add to 180°. Around a point, they add to 360°.', 'do: Cut out a paper triangle. Tear off its three corners and line them up. What do they make?']
+  tip: The torn-triangle demo proves the 180° fact without words.
+  q: ['# Angles on a straight line: 65° and ?° = 115 :: 180 − 65.', '# A triangle has angles 50° and 60°. The third? = 70 :: 180 − 110.', '# Around a point: 90°, 120°, ?° = 150 :: 360 − 210.']
+  r: ['# A right triangle has one angle of 35°. The other acute angle? = 55 :: 180 − 90 − 35.']
+  id: angle-arithmetic
+- t: Angles Inside Shapes
+  id: angle-sums-shapes
+  d: 4
+  m: 13
+  tags: [geometry, angles, triangles, quadrilaterals, reasoning]
+  int: [puzzles, building, art]
+  hook: Draw ANY triangle, as weird as you like. Tear off its three corners and line them up. Something surprising happens every single time!
+  idea: 'The three angles inside any triangle **always add to 180°**, a straight line. Tear the corners off and they fit together into a straight angle. A quadrilateral can be cut into **2 triangles**, so its angles add to **360°**, a full turn. Use this to find missing angles: a triangle with 50° and 70° has a third angle of 180 − 50 − 70 = **60°**. Angles on a straight line add to 180°; angles around a point add to 360°.'
+  cpa: [Cut out 3 different paper triangles; tear off the corners and line them up along a ruler edge., 'Draw a quadrilateral, split it into two triangles with a diagonal, and add the angles.', 'Triangle = 180°, quadrilateral = 360°.']
+  k: [Here's an angle magic trick that works on every triangle!, 'do: Draw a triangle, any shape. Cut it out. Tear off the three corners.', 'do: Line the three corners up point to point along a ruler. What shape do they make?', 'ask: A straight line is 180°. So what do the angles in any triangle add up to?', 'do: Draw a four-sided shape and split it into two triangles. What do its angles add to?', 'ask: A triangle has angles of 50° and 70°. What''s the missing angle?']
+  tip: Beyond CCSS 4 (it's a grade 8 proof), but the tearing activity makes it accessible. Singapore 4B uses angle facts.
+  pre: [angle-arithmetic, using-a-protractor]
+  q: ['# A triangle has angles of 50° and 70°. What is the third angle in degrees? = 60 :: 180 − 120.', '# What do the angles in a quadrilateral add to, in degrees? = 360 :: Two triangles.', '# A right triangle has one angle of 35°. What is the other non-right angle? = 55 :: 180 − 90 − 35.', '? Can a triangle have two right angles? | *No, two right angles already make 180° | Yes, if it is big | Only in squares | Yes, always :: No room for a third angle. ;; What would the third angle be?', '@ Explain why a quadrilateral''s angles add to 360°. | Splits into two triangles | 2 × 180 | Uses a drawing']
+  r: ['# Three angles of a triangle: 90°, 45° and ?° = 45 :: 180 − 135.']
+- t: Lines, Symmetry & Classifying Triangles
+  d: 3
+  tags: [geometry, parallel, perpendicular, symmetry, triangles]
+  int: [art]
+  hook: Railway tracks never meet. A plus sign makes perfect corners. A butterfly is the same on both sides. Geometry is everywhere.
+  idea: '**Parallel** lines never meet; **perpendicular** lines meet at 90°. A **line of symmetry** folds a shape into matching halves. Triangles are classified by sides (equilateral, isosceles, scalene) and angles (acute, right, obtuse).'
+  k: [Let's sort lines and triangles like a geometry detective!, 'do: Find parallel lines (like train tracks) and perpendicular lines (like a plus sign) in your home.', 'do: Fold a heart shape in half. Does it match? That fold is a line of symmetry.', 'ask: How many lines of symmetry does a square have? A rectangle?', 'do: Draw three triangles: one with all sides equal, one with two equal, one with none equal.']
+  tip: Hunt for parallel and perpendicular lines in your house and street.
+  q: ['? A triangle with sides 5, 5, 8 is | equilateral | *isosceles | scalene | right always :: Two equal sides.', '# How many lines of symmetry does a square have? = 4 :: 2 diagonals + 2 midlines.', '? Can a triangle have two right angles? | Yes | *No — angles would already total 180° | Sometimes | Only big ones :: 90 + 90 leaves 0.']
+  r: ['? Perpendicular lines meet at | 45° | *90° | 180° | never :: Right angles.']
+  id: lines-symmetry-classifying-triangles
+- t: Tessellations
+  id: tessellations
+  d: 4
+  m: 13
+  tags: [geometry, tessellation, angles, art]
+  int: [art, building, puzzles]
+  hook: Bees build honeycombs out of hexagons, and bathroom floors use squares. Why not pentagons? Try it and see what goes wrong!
+  idea: 'A **tessellation** covers a flat surface with shapes that fit together with **no gaps and no overlaps**. Squares, equilateral triangles and regular hexagons tessellate on their own because their angles fit exactly around a point to make **360°** (4 × 90°, 6 × 60°, 3 × 120°). Regular pentagons don''t: 3 × 108° = 324°, leaving a gap. Any triangle and any quadrilateral can tessellate. Artists like **M. C. Escher** changed tessellating shapes into birds, fish and lizards.'
+  cpa: [Trace and cut 10 copies each of a square, a hexagon and a pentagon; try to tile a page., Draw a tessellation on dot paper and colour a pattern., Tessellates if angles at a point add to exactly 360°.]
+  k: [Some shapes can cover a floor perfectly. Others leave gaps. Let's find out why!, 'do: Cut out 6 hexagons and 6 pentagons. Try to fit each set together with no gaps.', 'ask: Which worked? What went wrong with the pentagons?', 'do: Look at one point where hexagons meet. Measure or work out the angles there. What do they add to?', 'ask: Why does 360° matter?', 'do: Make an Escher-style tile: cut a bump from one side of a square and tape it to the opposite side. Trace it over and over.']
+  tip: Singapore 4B includes tessellations. Escher's art is a great hook; look at a few together.
+  pre: [angle-sums-shapes, lines-symmetry-classifying-triangles]
+  q: ['? Which regular shape does NOT tessellate on its own? | square | equilateral triangle | *regular pentagon | regular hexagon :: 108° doesn''t divide 360° exactly.', '# How many equilateral triangles meet at a point in a tessellation? = 6 :: 6 × 60° = 360°.', '# How many squares meet at each corner in a square tiling? = 4 :: 4 × 90°.', '? Shapes tessellate when the angles meeting at a point add to | 180° | *360° | 90° | 100° :: A full turn. ;; What is a full turn in degrees?', '@ Explain why regular hexagons tessellate but regular pentagons don''t. | Hexagon angle 120°, 3 make 360° | Pentagon 108° leaves a gap | Mentions 360°']
+  r: ['? Which can tile a floor with no gaps? | circles | *rectangles | regular pentagons | ovals :: Four right angles make 360°.']
+o:
+- t: The Skate Park Ramp Designer
+  set: Grid paper, protractor and ruler.
+  ask: Design a skate park layout with at least one ramp at an acute angle, two parallel rails, a perpendicular crossing path and one symmetrical feature. Label every angle and explain why each is safe or fun.
+  mat: [Grid paper, Protractor, Ruler]
+  tw: Safety rules say no ramp may be steeper than 30°. A ramp's base angle is 35°. What changes, and what happens to the angle at the top of its triangular side?
+  r: [Correct use of geometric vocabulary and labelled angles., Adjusts ramp to ≤ 30° and computes the new top angle with 180° sum., Justifies design choices clearly.]

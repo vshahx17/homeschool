@@ -1,0 +1,143 @@
+t: How Stories Work
+id: story-elements
+qtr: 1
+idea: Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.
+std: ['CCSS: RL.3.1 Ask and answer questions with text evidence', 'CCSS: RL.3.2 Recount and summarise stories', 'CCSS: RL.3.7 How illustrations contribute', 'CCSS: RL.3.3 Describe characters and their actions', 'CCSS: RL.3.2 Central message', 'CCSS: RL.3.5 Parts of a story', 'Cambridge Primary English: Stage 4 Reading — fiction structure and character', 'Singapore EL Syllabus: Primary 3 Reading — narrative texts', 'Gifted: Junior Great Books shared inquiry']
+p:
+- t: Reading with Questions
+  id: questions-while-reading
+  d: 3
+  m: 12
+  tags: [comprehension, questioning, evidence, metacognition]
+  int: [stories, mysteries]
+  hook: Good readers talk to the book in their heads. 'Why did she do that? What's going to happen? Wait, that doesn't make sense!' Do you?
+  idea: 'Strong readers ask **questions before, during and after** reading. Before: *What do I think this is about?* During: *Why did that happen? What does this word mean?* After: *What was the author trying to show?* Some answers are **right there** in one sentence; others you must **think and search** across pages; some need **your own thinking plus the text**. When you answer, **prove it**: point to the page and the words that support you.'
+  cpa: [Read a chapter with 5 sticky notes; stick a question wherever you wonder something., 'Sort your questions into right there, think and search, and author and me.', Answer + page number + the words that prove it.]
+  k: [Good readers ask questions while they read. Let's catch your questions!, 'do: Before reading a chapter, look at the title and picture. Write one question.', 'do: While you read, stick a note wherever you wonder something. Aim for 5.', 'ask: Which questions did the book answer? Where exactly? Show me the words.', 'ask: Did any question need your own thinking plus clues from the book?', Pointing to the words that prove your answer is what makes it strong.]
+  tip: RL.3.1 and RI.3.1. Grade 2 practised proving answers; now he generates his own questions. The QAR categories help.
+  pre: ['ela:prove-it']
+  q: ['? A question you can answer by finding one sentence in the book is | *a right-there question | an author-and-me question | not a real question | an opinion :: The answer is right there.', '? Which question needs your own thinking plus the text? | What colour was the dog? | What page is chapter 2? | *Why do you think the girl kept the secret? | What is the title? :: You infer from clues. ;; Is the answer written word for word?', '? The best way to support your answer is to | *point to the words and page that prove it | say ''because I think so'' | guess quickly | ask someone else :: Text evidence.', '@ Ask a question about a book you''re reading and answer it with evidence. | Asks a real question | Gives an answer | Quotes or points to the text']
+  r: ['? Asking questions while reading helps you | *understand and remember | read faster only | skip hard parts | stop thinking :: Active reading.']
+- t: The Story Mountain
+  d: 2
+  tags: [reading, plot, story_structure]
+  int: [adventure]
+  hook: Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going.
+  idea: '**Plot** climbs a mountain: exposition (meet the characters), rising action (problems grow), **climax** (the biggest moment), falling action, resolution. The **conflict** is the force pushing against the character.'
+  cpa: [Act out a favourite story in five scenes., Draw the mountain and stick a sticky note at each stage., Name the climax in one sentence.]
+  k: [Almost every story climbs the same mountain. Let's map one!, 'do: Draw a mountain. Label the bottom left "meet the characters" and the top "climax".', 'ask: Think of a story you know well. What problem did the character have?', 'do: Put the story events on your mountain: problems getting bigger on the way up, then the solution on the way down.', 'ask: What was the biggest, most exciting moment? Why is that the top of the mountain?']
+  tip: Use a story he loves. Ask 'Where's the top of the mountain?'
+  q: ['> Put the plot in order | Exposition | Rising action | Climax | Falling action | Resolution :: The story mountain.', '? In Jack and the Beanstalk, the climax is | Jack trading the cow | *the giant chasing Jack down the beanstalk | Jack''s mother being angry | planting beans :: The highest tension.', '? A story''s conflict is | the setting | *the problem the character struggles against | the title | the ending :: Conflict drives the plot.']
+  r: ['? The resolution is | *how the problem is settled | the first page | the setting | the main character :: The end of the mountain.']
+  id: story-mountain
+- t: Character Change
+  d: 3
+  tags: [reading, character, inference]
+  hook: At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?
+  idea: 'Strong stories show **character change**. Compare the beginning and end: how does the character think, feel and act differently? What event caused the change? Use **evidence** from the text.'
+  k: [Characters in great stories change. Let's catch them changing!, 'ask: Think of a story. How did the main character act at the start?', 'ask: How did they act at the end? What''s different?', 'do: Draw the character twice: at the beginning and at the end. Write a feeling word under each.', 'ask: What happened in the middle that made them change? Find the page that proves it.']
+  tip: Ask 'What would the beginning version of the character do now?' It reveals the change.
+  q: ['? A greedy king gives away his gold at the end after his daughter turns to gold. He learned | gold is heavy | *love matters more than riches | to hide gold | to count faster :: His actions change after a loss.', '? Best evidence that a character became braver: | She liked blue | *She stepped onto the stage alone | She went home | She ate lunch :: Actions show change.', '@ Think of a book character who changed. What caused it? | Names the character | Describes before and after | Names the event that caused it']
+  r: ['? Character change is shown by | the title | *different actions and thoughts by the end | the setting | the author''s name :: Compare start and end.']
+  id: character-change
+- t: Summaries That Skip the Small Stuff
+  id: summarizing-fiction
+  d: 3
+  m: 12
+  tags: [comprehension, summary, story_elements, retelling]
+  int: [stories]
+  hook: Your friend asks what your book is about. You start at page 1 and talk for 10 minutes. Their eyes glaze over. How do you tell it in 30 seconds?
+  idea: A **retell** tells everything; a **summary** tells only what **matters most**, in your **own words** and in **order**. A strong story summary names the **main character**, the **problem**, the **key events** (usually 3), and how it **ends**. Leave out small details, dialogue and your opinion. Use *Somebody–Wanted–But–So–Then* to plan, then join it into 3 to 5 sentences. A summary of a chapter book can be done **chapter by chapter**.
+  cpa: [Retell a favourite movie in 30 seconds with a timer., 'Fill a Somebody–Wanted–But–So–Then chart, then cross out any small detail.', 'Summary = who + problem + key events + ending, no opinions.']
+  k: ['Summaries are like movie trailers: just the big stuff!', 'do: Tell your grown-up a favourite movie in exactly 30 seconds. Use a timer.', 'ask: What did you leave out? Was that okay?', 'do: Fill in a chart for your current book: Somebody, Wanted, But, So, Then.', 'do: Join it into 3 to 5 sentences in your own words.', 'ask: Did you sneak in any opinions or tiny details? Cross them out.']
+  tip: 'Grade 2 used Somebody–Wanted–But–So. Push for importance-ranking: which three events would the story fall apart without?'
+  pre: [story-mountain, 'ela:swbs-summary']
+  q: ['? A summary should include | *the main character, problem, key events and ending | every detail | your favourite part only | all the dialogue :: Only what matters most.', '? Which does NOT belong in a summary? | The character''s main problem | *''I thought this book was awesome'' | How the problem is solved | The most important event :: No opinions.', '> Put the summary parts in order | Who the story is about | What they want | What gets in the way | How it ends', '@ Summarise a book or movie in 3 to 5 sentences. | Names character and problem | Key events in order | Ending, no opinions']
+  r: ['? A summary is different from a retell because it | *keeps only the most important parts | is longer | adds new events | uses the author''s exact words :: Short and selective.']
+- t: Whose Point of View?
+  id: narrator-point-of-view
+  d: 3
+  m: 13
+  tags: [reading, point_of_view, narrator, perspective]
+  int: [stories, animals]
+  hook: In the usual story, the wolf is the villain. But what if the wolf told the story? Would he say he was just borrowing a cup of sugar?
+  idea: 'Every story is told by a **narrator**. In **first person**, a character tells it using **I** and **we**: we only know what they think and see. In **third person**, an outside narrator uses **he, she, they** and may tell us what several characters think. A character''s **point of view** is how **they** see events. Readers should notice the narrator''s view and also form **their own**: "The wolf says he was framed, but **I** think…"'
+  cpa: [Retell a fairy tale from the villain's point of view., Mark I/we or he/she/they in two book openings., Narrator's view vs my view.]
+  k: [The same story can sound totally different depending on who tells it!, 'ask: In "The Three Little Pigs", who is the bad guy? Who told you that?', 'do: Retell the story as the wolf, using "I". What excuses might the wolf give?', 'ask: Is the wolf telling the truth? How do you know?', 'Stories with "I" are first person. Stories with "he", "she" and "they" are third person.']
+  tip: Jon Scieszka's 'The True Story of the Three Little Pigs' is perfect here. CCSS RL.3.6.
+  pre: [character-change]
+  q: ['? "I tiptoed into the dark cave." This is… | *First person | Third person :: I = first person.', '? "She grabbed the map and ran." This is… | First person | *Third person :: she = third person.', '? Why might the wolf''s version of the story be different? | *He sees events from his own side | Wolves can''t talk | It''s the same story :: Point of view. ;; Would the wolf want to look bad?', '? In first person, the reader usually knows… | *Only what the narrator thinks and sees | What every character thinks :: One character''s view.', '@ Tell a short scene from a different character''s point of view. | Uses I for the new character | Shows how they see events | Different from the original view']
+  r: ['? A narrator who uses "we" is… | *First person | Third person :: we = first person.']
+- t: Reading Graphic Novels
+  id: graphic-novel-panels
+  d: 3
+  m: 12
+  tags: [comprehension, illustrations, graphic_novels, visual_literacy]
+  int: [comics, art, stories]
+  hook: In a comic, a character's face fills the whole panel, and there are no words at all. How can a picture with no words tell you so much?
+  idea: 'In graphic novels and picture books, **illustrations carry meaning** the words don''t say. **Panels** show moments in order; the **gutter** (space between) makes you imagine what happened in between. **Close-ups** show feelings; **wide shots** show setting. **Speech balloons** hold talk, **thought bubbles** hold thinking, and **captions** hold the narrator. Colour and lighting set the **mood**: dark blues feel sad or scary, warm yellows feel happy. Good readers read the pictures as carefully as the words.'
+  cpa: [Cut a comic strip into panels, shuffle them, and put them back in order., Draw a 4-panel comic about your morning using one close-up and one wide shot., Words + pictures + gutters = the whole story.]
+  k: [Pictures can tell you things the words never say!, 'do: Look at a page of a graphic novel or comic. Find a panel with no words at all.', 'ask: What does that panel tell you? How do you know?', 'ask: Find a close-up and a wide shot. Why do you think the artist chose each?', 'do: Draw a 4-panel comic about your morning. Use a speech balloon, a thought bubble and a caption.', 'ask: What happened in the gutters, the spaces between your panels?']
+  tip: RL.3.7. Grade 2 looked at picture clues; graphic novels add panel order, framing and mood. Count them as real reading.
+  pre: [narrator-point-of-view, 'ela:illustrations']
+  q: ['? A thought bubble shows | *what a character is thinking | what a character says aloud | the narrator | the setting :: Thinking, not talking.', '? An artist zooms in on a character''s face to show | *their feelings | the weather | the time of day | the setting :: Close-ups show emotion. ;; What can you see best in a close-up?', '? The space between panels where you imagine what happened is the | *gutter | caption | balloon | border :: Your mind fills the gap.', '? Dark blue colours and shadows usually create a mood that is | *sad or scary | silly | happy | sleepy only :: Colour sets mood.', '@ Explain how the pictures in a comic or picture book you know add to the story. | Gives a specific example | Says what the picture shows that words don''t | Mentions mood or feeling']
+  r: ['? A caption box in a comic usually holds | *the narrator''s words | a character''s speech | a sound effect only | the title :: Narration.']
+- t: Finding the Theme
+  d: 3
+  tags: [reading, theme, central_message]
+  hook: The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?
+  idea: 'The **theme** is the big life lesson, written as a sentence about people: `Slow and steady effort beats careless talent.` The **topic** is one word (racing); the theme is a message.'
+  k: [A theme is the big life lesson hiding in a story!, 'ask: In "The Tortoise and the Hare", what''s the topic? Is it just racing?', 'The topic is one word. The theme is a whole sentence about life: "Slow and steady effort beats careless talent."', 'do: Pick a story you love. Write its topic in one word, then its theme in one sentence.', 'ask: Is your theme about people, not just the characters? Could it help someone in real life?']
+  tip: A theme is a full sentence, not a word. 'Friendship' is a topic; 'True friends help even when it's hard' is a theme.
+  q: ['? Which is a theme, not a topic? | Honesty | *Telling the truth builds trust | A boy and a wolf | Sheep :: A theme is a full message.', '? A girl shares her lunch with a new student who later helps her on a test. Theme? | Lunch is good | *Kindness comes back to you | Tests are hard | School is big :: The lesson about people.', '@ What''s the theme of a story you know, as a full sentence? | A full sentence | About people or life | Supported by an event']
+  r: ['? Theme or topic: ''courage''? | Theme | *Topic | Both | Neither :: One word is a topic.']
+  id: finding-theme
+- t: 'Idioms: Words That Don''t Mean What They Say'
+  id: idioms-nonliteral
+  d: 2
+  m: 12
+  tags: [vocabulary, idioms, figurative_language, literal_nonliteral]
+  int: [humour, animals]
+  hook: '"It''s raining cats and dogs!" Should you look up for falling puppies?'
+  idea: An **idiom** is a phrase whose meaning is different from its **literal** words. "It's raining cats and dogs" means it's raining **very hard**. "Break a leg" means **good luck**. "A piece of cake" means **very easy**. "Spill the beans" means **tell a secret**. Readers use **context** to tell when words are **literal** (exactly what they say) or **nonliteral** (a special meaning). Many idioms are hundreds of years old, and every language has its own.
+  cpa: [Draw literal vs real meanings of three idioms side by side., Make an idiom dictionary page., Literal words ≠ idiom meaning; use context.]
+  k: [Some phrases mean something totally different from their words. Let's catch them!, 'ask: If someone says "It''s raining cats and dogs", are animals falling from the sky? What do they really mean?', 'That''s an idiom: a phrase with a hidden meaning.', 'do: Draw the silly literal picture of "I have butterflies in my stomach". Then write what it really means.', 'ask: How did you know it wasn''t literal? What clues helped?']
+  tip: Kids love the silly literal drawings. Idioms from family languages make this rich and personal. CCSS RL.3.4, L.3.5.A.
+  pre: ['ela:metaphor-simile']
+  q: ['? "That test was a piece of cake." It means the test was… | Delicious | *Very easy | About baking :: Idiom. ;; Was there really cake?', '? "Don''t spill the beans!" means… | *Don''t tell the secret | Be careful with food :: Idiom.', '? Which sentence is literal? | She has a heart of gold. | *She has a gold ring. | He''s on cloud nine. :: Means exactly what it says.', '? "Break a leg!" before a play means… | *Good luck | Be careful :: Theatre idiom.', '@ Use an idiom in a sentence and explain its real meaning. | Uses an idiom correctly | Explains nonliteral meaning | Context fits']
+  r: ['? An idiom''s meaning is… | *Different from its literal words | Always about animals :: Hidden meaning.']
+- t: 'Chapter Books: How Each Chapter Builds'
+  id: chapter-books-build
+  d: 3
+  m: 13
+  tags: [reading, chapter_books, structure, prediction, stamina]
+  int: [adventure, mystery]
+  hook: Why do chapter books so often end chapters with a cliffhanger, like "And then the door creaked open…"?
+  idea: 'Chapter books are built from **chapters**, and each one **builds on** the one before. A chapter might **introduce** a character, **add a new problem**, **reveal a clue**, or **change the setting**. Many end on a **cliffhanger** to make you keep reading. After each chapter, good readers **pause and ask**: What changed? What do I know now that I didn''t before? What do I **predict** next? Keeping a short **chapter log** helps you remember a long book.'
+  cpa: ['Keep a chapter log: chapter number, what changed, prediction.', 'Stack blocks, one per chapter, labelled with each chapter''s big change.', 'Each chapter = new problem, clue, character or setting.']
+  k: [Chapter books are like building with blocks. Each chapter sits on top of the last one!, 'do: After reading a chapter, write one line: what changed in this chapter?', 'ask: Did the chapter end with a cliffhanger? How did it make you feel?', 'do: Make a prediction for the next chapter and write it down.', 'ask: After the next chapter, was your prediction right? What clue helped or tricked you?']
+  tip: Read a chapter book aloud together and keep the log on the fridge. CCSS RL.3.5 asks students to refer to parts like chapters and describe how each builds.
+  pre: [story-mountain]
+  q: ['? What is a cliffhanger? | *An ending that leaves you wanting to know what happens next | A mountain | The last page of the book :: It keeps you reading.', '? After a chapter, a good reader asks… | *What changed, and what will happen next? | How many pages were there? :: Pause and think. ;; What do you know now that you didn''t before?', '? A chapter introduces a mysterious new neighbour. This chapter''s job is to… | *Add a new character and maybe a new problem | End the book :: Chapters build.', '> Put a reader''s chapter routine in order. | Read the chapter | Note what changed | Predict what''s next :: Read, note, predict.', '@ Tell what changed in the last chapter you read and what you predict next. | Names a change | Gives a prediction | Uses a clue from the text']
+  r: ['? Chapter logs help you… | *Remember a long book | Read faster :: Keep track.']
+- t: 'Same Author, Same Characters: Books in a Series'
+  id: books-in-a-series
+  d: 3
+  m: 13
+  tags: [reading, compare_texts, series, author_study]
+  int: [adventure, animals]
+  hook: You've read two books about the same character. Is the character exactly the same in both? Is the problem the same?
+  idea: 'Many authors write **series**: books with the **same characters**. Comparing two books in a series is like comparing two episodes. Ask: What **stays the same** (characters, setting, the kind of problem, the author''s style, the theme)? What **changes** (the problem, new characters, how the main character grows)? Authors often reuse a **pattern** so readers feel at home, then add something new. Noticing the pattern helps you predict, and noticing the change helps you appreciate the author''s craft.'
+  cpa: [Compare two books in a series on a Venn diagram., 'List the series pattern: setting, problem type, how it ends.', Same pattern + something new.]
+  k: [Reading a series is like visiting old friends. Let's compare two books!, 'do: Pick two books with the same main character.', 'ask: What stays the same in both? Think about the characters, setting and the kind of problem.', 'ask: What''s different? Did the character learn or change?', 'do: Make a Venn diagram: Book 1, Book 2, and both in the middle.']
+  tip: Mercy Watson, Magic Tree House, Frog and Toad or Zoey and Sassafras all work. CCSS RL.3.9.
+  pre: [chapter-books-build]
+  q: ['? Books in a series usually share… | *The same main characters | The same exact plot :: Characters return.', '? In both books, Jack and Annie travel back in time and solve a problem. That''s the series… | *Pattern | Index :: Repeated structure. ;; What happens in every book?', '? Why do authors change something in each book? | *To keep it fresh and show characters growing | They forgot the last book :: New problems, growth.', '? Where do things that are the same in both books go on a Venn diagram? | *In the middle | On the left only :: The overlap.', '@ Compare two books from a series you know. | One thing the same | One thing different | Names the pattern']
+  r: ['? A series pattern helps readers… | *Predict what might happen | Skip pages :: Familiar structure.']
+o:
+- t: The Story Doctor
+  set: Read aloud a short original fable (or a favourite picture book) together.
+  ask: 'You''re a story doctor. Diagnose the story: draw its mountain, name the conflict, describe how the main character changes, and state the theme in one sentence.'
+  mat: [A short story, Paper, Sticky notes]
+  tw: Change one event so the character does NOT change. What happens to the theme?
+  r: [Accurate mountain and conflict., Shows how changing an event changes the theme., States the theme as a full sentence with evidence.]

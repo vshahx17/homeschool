@@ -1,0 +1,300 @@
+{
+  "title": "4-Day Explorer Missions",
+  "intro": "Four relaxed evenings, about 20 minutes each, framed as Explorer Missions rather than tests. The goal is to find where he is comfortable, where he is challenged, and how he behaves when stuck. Score each task 0, 1 or 2 and jot what you notice; his explanations matter more than the answers.",
+  "ground_rules": [
+    "Call them missions or challenges, never tests. No timers on the table.",
+    "Read prompts aloud. Reading speed should never block a math or science answer.",
+    "Ask 'How did you figure that out?' after every answer, right or wrong.",
+    "If he scores 2, try the 'go higher' probe to find his ceiling. If he scores 0, try the 'step down' probe so the task ends on a success.",
+    "Stop the session early if he gets upset. A sad smiley at the end is useful data, not a failure.",
+    "Score: 0 = needs heavy guidance, 1 = solves with a small nudge, 2 = solves independently and explains why."
+  ],
+  "days": [
+    {
+      "day": 1,
+      "domain": "math_spatial",
+      "title": "Mathematical Reasoning & Spatial Logic",
+      "framing": "Tonight's mission: crack five number puzzles from the Explorer's logbook.",
+      "minutes": 20,
+      "items": [
+        {
+          "key": "d1_mental_compensation",
+          "title": "Mental Compensation",
+          "minutes": 3,
+          "materials": [],
+          "say": "Solve 48 + 37 in your head, without stacking the numbers. Then tell me the trick you used.",
+          "answer": "85",
+          "look_for": ["Rounds to a friendly ten (50 + 35)", "Or splits by place value (40 + 30 = 70, 8 + 7 = 15)", "Explains the trick in words"],
+          "scoring": { "0": "Incorrect, or counts on by ones and loses track.", "1": "Correct by counting up or a slow written-style method in his head.", "2": "Correct using compensation or place-value splitting, and explains it." },
+          "probe_up": "Try 398 + 247 (645) and 82 − 39 (43).",
+          "probe_down": "Try 20 + 15, then 30 + 25."
+        },
+        {
+          "key": "d1_number_line",
+          "title": "Number-Line Distance",
+          "minutes": 3,
+          "materials": [],
+          "say": "I'm thinking of a secret number. It's 15 steps bigger than 68, and 7 steps smaller than 90. What is it?",
+          "answer": "83",
+          "look_for": ["Checks from both directions (68 + 15 and 90 − 7)", "Uses landmarks like 70 or 80"],
+          "scoring": { "0": "Can't hold both clues.", "1": "Uses one clue correctly.", "2": "Gets 83 and checks it against both clues." },
+          "probe_up": "What number is exactly halfway between 70 and 130? (100)",
+          "probe_down": "What number is 5 more than 20?"
+        },
+        {
+          "key": "d1_balance_scale",
+          "title": "Visual Algebra (Balance Scale)",
+          "minutes": 4,
+          "materials": ["Optional: draw the scale on paper"],
+          "say": "On a balanced scale, 2 triangles weigh exactly the same as 1 circle. If 1 circle and 1 triangle together weigh 15 pounds, how much does 1 triangle weigh?",
+          "answer": "5 pounds (the circle is 10)",
+          "look_for": ["Swaps the circle for 2 triangles", "Sees 3 triangles = 15", "Checks: 10 + 5 = 15"],
+          "scoring": { "0": "Guesses without using the clue.", "1": "Solves by guess-and-check with a nudge.", "2": "Substitutes and solves, explaining the swap." },
+          "probe_up": "3 squares balance 1 square plus 12 marbles. What does a square weigh? (6)",
+          "probe_down": "2 stars weigh 10 pounds. What does one star weigh?"
+        },
+        {
+          "key": "d1_spatial_cubes",
+          "title": "3D Spatial Visualization",
+          "minutes": 4,
+          "materials": ["Optional: 12 blocks or Lego bricks to check afterwards"],
+          "say": "Imagine a staircase made of cubes: the bottom row has 3 cubes, the middle row 2, and the top row 1. Now make it 2 cubes deep, front to back. How many cubes in total?",
+          "answer": "12",
+          "look_for": ["Counts the front face (3 + 2 + 1 = 6)", "Doubles for depth (6 × 2)", "Mentions hidden cubes behind"],
+          "scoring": { "0": "Counts only visible cubes, or can't picture it.", "1": "Gets 6 for the front and needs help with depth.", "2": "Gets 12 and explains the doubling." },
+          "probe_up": "What if it were 4 steps tall and 3 deep? (30)",
+          "probe_down": "Build the 6-cube staircase with real blocks and count."
+        },
+        {
+          "key": "d1_parity_proof",
+          "title": "Logic & Parity Proof",
+          "minutes": 4,
+          "materials": [],
+          "say": "Box A has an odd number of marbles, Box B has an odd number, and Box C has an even number. Pour them all together. Is the total odd or even? Prove it without picking specific numbers.",
+          "answer": "Even",
+          "look_for": ["Two odds each have one leftover that pair up", "Even plus even stays even", "Reasons generally, not just one example"],
+          "scoring": { "0": "Guesses.", "1": "Correct using examples only (3 + 5 + 2 = 10).", "2": "Correct with a general reason about pairs or leftovers." },
+          "probe_up": "What about three odd boxes? (Odd: one leftover stays unpaired.)",
+          "probe_down": "Try it with real numbers: 3 + 5 + 2."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "domain": "language_verbal",
+      "title": "Language Arts, Inference & Rhetoric",
+      "framing": "Tonight's mission: read a story from the Explorer archives and become its detective.",
+      "minutes": 20,
+      "passage": {
+        "title": "The Architect of the Creek",
+        "text": "Every spring, snowmelt turned Willow Creek into a rushing torrent that washed away the farmer's wooden footbridge. Three times the farmer rebuilt it with thicker planks, and three times the river tore it loose. One afternoon, his daughter Mara sat by the bank watching a beaver colony upstream. Instead of fighting the current with a single flat wall, the beavers wove curved branches that let small trickles pass through while slowing the main rush of water. That autumn, Mara convinced her father to build stone piers shaped like the prows of ships, slicing the current in two rather than blocking it. The next spring, the snowmelt roared down the valley, and the bridge never budged."
+      },
+      "items": [
+        {
+          "key": "d2_read_aloud",
+          "title": "Read-Aloud Fluency",
+          "minutes": 3,
+          "materials": ["The passage, printed or on screen"],
+          "say": "Would you read this story to me? If a word is tricky, have a go and keep going.",
+          "look_for": ["Reads most words accurately", "Reads in phrases with expression", "Self-corrects"],
+          "scoring": { "0": "Many errors; meaning breaks down (read it to him instead).", "1": "Accurate but slow or word-by-word.", "2": "Fluent and expressive, with few errors." },
+          "probe_down": "Read it to him and continue the mission orally."
+        },
+        {
+          "key": "d2_inference",
+          "title": "Inferential Comprehension",
+          "minutes": 4,
+          "materials": [],
+          "say": "Why did the thicker wooden planks keep failing, and what lesson did Mara borrow from the beavers?",
+          "look_for": ["Flat walls took the full force of the water", "Curved or pointed shapes redirect and reduce the force", "Points to evidence in the text"],
+          "scoring": { "0": "Retells events without explaining why.", "1": "Explains one half (why planks failed OR the lesson).", "2": "Explains both, with evidence from the story." },
+          "probe_up": "Why does the author tell us the farmer rebuilt it three times?"
+        },
+        {
+          "key": "d2_vocab_context",
+          "title": "Vocabulary in Context",
+          "minutes": 3,
+          "materials": [],
+          "say": "Without a dictionary, what do 'torrent' and 'prows' mean, based on the story?",
+          "look_for": ["Torrent: a fast, violent rush of water", "Prows: the pointed front ends of ships", "Uses clues from nearby words"],
+          "scoring": { "0": "No reasonable guess.", "1": "One word correct.", "2": "Both correct, explaining the clues used." }
+        },
+        {
+          "key": "d2_grammar_intuition",
+          "title": "Grammar Intuition",
+          "minutes": 3,
+          "materials": [],
+          "say": "In 'The snowmelt roared down the valley,' which word is the action? If we change 'roared' to 'tiptoed,' how does the picture change?",
+          "look_for": ["Identifies 'roared' as the verb", "Explains the shift from loud and dangerous to quiet and gentle"],
+          "scoring": { "0": "Can't find the action word.", "1": "Finds the verb, limited explanation.", "2": "Finds the verb and vividly explains the mood shift." },
+          "probe_up": "Swap the noun and the verb: what silly sentence do you get? Which word is doing which job now?"
+        },
+        {
+          "key": "d2_persuasion",
+          "title": "60-Second Persuasion",
+          "minutes": 4,
+          "materials": ["Optional: voice recorder"],
+          "say": "Pretend you're Mara. In 60 seconds, convince your stubborn father to spend extra money on curved stone piers instead of cheap wood.",
+          "look_for": ["Clear claim", "Evidence from past failures or the beavers", "Reasoning about cost over time", "Beginning, middle and end"],
+          "scoring": { "0": "No clear point.", "1": "Claim with one reason.", "2": "Claim, evidence and reasoning in an organized pitch." }
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "domain": "science_systems",
+      "title": "Scientific Inquiry, Systems & Computational Thinking",
+      "framing": "Tonight's mission: you're the lead scientist and chief engineer of the Explorer base.",
+      "minutes": 20,
+      "items": [
+        {
+          "key": "d3_fair_test",
+          "title": "Fair Test Design",
+          "minutes": 5,
+          "materials": ["Optional: two cups, sugar cubes, warm and cold water"],
+          "say": "Prove whether hot water dissolves a sugar cube faster than cold water. What's the ONE thing you change, and what THREE things do you keep exactly the same?",
+          "look_for": ["Changes only water temperature", "Controls: amount of water, cup size, sugar cube size, stirring", "Says what to measure (time)"],
+          "scoring": { "0": "Changes several things or no plan.", "1": "Names the variable and one or two controls.", "2": "Names the variable, three or more controls, and what to measure." },
+          "probe_up": "How would you make sure your result wasn't just luck? (Repeat the test.)"
+        },
+        {
+          "key": "d3_simple_machine",
+          "title": "Simple Machines & Forces",
+          "minutes": 4,
+          "materials": ["Optional: a book and a ramp made from a board or tray"],
+          "say": "Why is it easier to push a heavy box up a long, gentle ramp into a truck than to lift it straight up, even though the ramp is longer?",
+          "look_for": ["Less force needed at any moment", "The work is spread over a longer distance"],
+          "scoring": { "0": "No explanation.", "1": "'It's easier' without why.", "2": "Explains the force-for-distance trade." }
+        },
+        {
+          "key": "d3_systems",
+          "title": "Systems Cause & Effect",
+          "minutes": 4,
+          "materials": [],
+          "say": "Wolves eat deer, and deer eat young tree saplings. If all the wolves disappear, what happens to the forest over 10 years?",
+          "look_for": ["Deer population grows", "Saplings get eaten", "Forest thins or shrinks", "Chains at least two steps"],
+          "scoring": { "0": "One-step answer or no idea.", "1": "Two steps (more deer, fewer saplings).", "2": "Full multi-step chain to the forest's future." },
+          "probe_up": "What might happen to animals that live in the trees?"
+        },
+        {
+          "key": "d3_literal_robot",
+          "title": "Literal Robot Instructions",
+          "minutes": 5,
+          "materials": ["A cup on a table across the room"],
+          "say": "I'm a robot who follows instructions exactly. Using only 'step forward', 'turn left', 'turn right' and 'pick up', get me to that cup.",
+          "look_for": ["Precise, ordered steps", "Notices and fixes mistakes", "Counts steps or uses a repeat"],
+          "scoring": { "0": "Vague commands ('go over there').", "1": "Gets there with several fixes.", "2": "Precise sequence, and debugs calmly or uses a loop." }
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "domain": "executive_curiosity",
+      "title": "Frustration Tolerance & Interest Profile",
+      "framing": "Final mission: one legendary puzzle, then design your own Explorer world.",
+      "minutes": 20,
+      "items": [
+        {
+          "key": "d4_cryptarithm",
+          "title": "Cryptarithm Persistence (AB + AB = C4)",
+          "minutes": 8,
+          "materials": ["Paper and pencil"],
+          "say": "Each letter stands for a different digit from 1 to 9. AB + AB = C4. Find one solution, then hunt for a second one.",
+          "answer": "B is 2 or 7. Valid: 32 + 32 = 64, 42 + 42 = 84, 17 + 17 = 34, 27 + 27 = 54, 47 + 47 = 94.",
+          "look_for": ["Systematic testing rather than random guessing", "Notices B + B must end in 4", "Stays curious when stuck", "Asks for a hint in a healthy way"],
+          "scoring": { "0": "Shuts down, guesses randomly or becomes distressed.", "1": "Persists with encouragement or a hint.", "2": "Tries strategies, adapts and stays calm, whether or not he finishes." },
+          "probe_down": "Hint: what digit plus itself ends in 4?"
+        },
+        {
+          "key": "d4_reflection",
+          "title": "Strategy Reflection",
+          "minutes": 3,
+          "materials": [],
+          "say": "Which mission this week was the hardest? What do you do when you get stuck?",
+          "look_for": ["Names a specific challenge", "Describes a strategy (try another way, draw it, ask)", "Positive or neutral talk about mistakes"],
+          "scoring": { "0": "'I don't know' or very negative.", "1": "Names a challenge, no strategy.", "2": "Names a challenge and a real strategy." }
+        },
+        {
+          "key": "d4_interests",
+          "title": "Interest Inventory",
+          "minutes": 5,
+          "materials": [],
+          "say": "If you could build your own Explorer world, what would be in it? Pick your top 2 or 3 favourite things from this list, or tell me something else.",
+          "look_for": ["Which topics light him up", "What he talks about without prompting"],
+          "scoring": { "0": "-", "1": "-", "2": "-" },
+          "unscored": true
+        }
+      ]
+    }
+  ],
+  "interests": [
+    { "tag": "space", "label": "Space exploration", "emoji": "🚀" },
+    { "tag": "ancient_civilizations", "label": "Ancient civilizations & mythology", "emoji": "🏛️" },
+    { "tag": "robots", "label": "Robotics & coding", "emoji": "🤖" },
+    { "tag": "ocean", "label": "Wildlife & oceans", "emoji": "🐙" },
+    { "tag": "architecture", "label": "Architecture & mega-structures", "emoji": "🏗️" },
+    { "tag": "mystery", "label": "Mystery detective", "emoji": "🕵️" },
+    { "tag": "dinosaurs", "label": "Dinosaurs & fossils", "emoji": "🦕" },
+    { "tag": "animals", "label": "Animals", "emoji": "🐾" },
+    { "tag": "inventions", "label": "Inventing & 3D printing", "emoji": "🛠️" },
+    { "tag": "games", "label": "Games & puzzles", "emoji": "🧩" },
+    { "tag": "sports", "label": "Sports", "emoji": "⚽" },
+    { "tag": "music", "label": "Music", "emoji": "🎵" },
+    { "tag": "art", "label": "Art & drawing", "emoji": "🎨" },
+    { "tag": "food", "label": "Cooking & food", "emoji": "🍳" },
+    { "tag": "vehicles", "label": "Cars, trains & planes", "emoji": "🚂" },
+    { "tag": "dragons", "label": "Dragons & castles", "emoji": "🐉" }
+  ],
+  "placement": {
+    "thresholds": { "tier_2_accelerated": 45, "tier_3_gifted": 79 },
+    "subject_domains": {
+      "math": { "math_spatial": 1 },
+      "ela": { "language_verbal": 1 },
+      "science": { "science_systems": 0.8, "math_spatial": 0.2 },
+      "humanities": { "language_verbal": 0.6, "science_systems": 0.4 },
+      "digital": { "science_systems": 0.5, "math_spatial": 0.5 }
+    },
+    "tracks": [
+      {
+        "tier": "tier_1_solid",
+        "label": "Tier 1: Core Grade 2 Mastery",
+        "profile": "Accurate on Grade 2 computation; needs scaffolding for multi-step word problems or inference.",
+        "difficulty_target": 2.5,
+        "tracks": {
+          "math": "Singapore Dimensions 2A/2B pace with gentle Beast Academy 2A puzzles (skip starred problems at first).",
+          "ela": "MCT Grammar Island read-alouds; roots one per week.",
+          "science": "Phenomenon-first units with lots of hands-on time; fair-test vocabulary every week.",
+          "humanities": "Maps and story-driven history, read aloud.",
+          "digital": "Unplugged first; ScratchJr on iPad before Scratch."
+        }
+      },
+      {
+        "tier": "tier_2_accelerated",
+        "label": "Tier 2: Accelerated Grade 2–3 (target track)",
+        "profile": "Fluent mental math, grasps balance puzzles, reads chapter books independently.",
+        "difficulty_target": 3.0,
+        "tracks": {
+          "math": "Beast Academy 2A/2B full sequence with Singapore bar models and challenging word problems.",
+          "ela": "Full MCT Island suite; text-evidence habits in every read-aloud.",
+          "science": "Beast Academy Science 3A-level inquiry; William & Mary-style units.",
+          "humanities": "Narrative world history with map work and projects.",
+          "digital": "Scratch on the Mac; first circuits and Tinkercad designs."
+        }
+      },
+      {
+        "tier": "tier_3_gifted",
+        "label": "Tier 3: Gifted / Olympiad",
+        "profile": "Solves multi-step logic intuitively, asks abstract 'why' questions, high verbal precision.",
+        "difficulty_target": 3.5,
+        "tracks": {
+          "math": "Fast-track Beast Academy 2C/2D to 3A, focusing on starred problems; skip routine drills.",
+          "ela": "MCT Island at double pace, toward Town level; four-level sentence analysis.",
+          "science": "Beast Academy Science 3A/3B, Cambridge Stage 4-style inquiry, independent experiments.",
+          "humanities": "Primary sources, debates and research projects.",
+          "digital": "Scratch with variables, circuits with switches, design-and-print projects."
+        }
+      }
+    ],
+    "executive_adjustment": "If Day 4 scores 0–1 on persistence, start every subject 0.5 lower than its tier and keep Pearls short, so early wins build confidence. The engine will speed up again after three strong, happy results in a row."
+  }
+}

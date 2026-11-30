@@ -1,0 +1,61 @@
+t: The Renaissance & the Printing Press
+id: renaissance
+qtr: 1
+idea: After the medieval period, Europeans rediscovered Greek and Roman learning, mixed it with ideas from the Islamic world, and asked new questions. The printing press spread those ideas faster than ever before.
+std: ['CA HSS: 7.8 (enriched) The Renaissance', 'C3: D2.His.1.3-5 Events in historical context', 'C3: D2.His.14.3-5 Causes and effects', 'Cambridge Primary Global Perspectives: Stage 5 Communication and innovation', 'IB PYP: How We Express Ourselves', 'Gifted: Junior Great Books shared inquiry']
+p:
+- t: A Rebirth of Ideas
+  d: 3
+  tags: [renaissance, humanism, cause_effect]
+  int: [art, history]
+  hook: Around 1400, artists in Florence suddenly began painting people who looked real enough to step off the wall. What changed?
+  idea: The **Renaissance** ('rebirth') began in Italian city-states like **Florence** around 1400. Rich merchant families such as the **Medici** paid artists and scholars. **Humanism** celebrated human ability and studied Greek and Roman texts, many preserved and translated by scholars in the Islamic world.
+  cpa: [Compare a medieval painting with a Renaissance one; list 3 differences., 'Draw a cause-and-effect web: trade wealth → patrons → art and learning.', Rebirth of classical learning.]
+  k: ["Around 1400, people in Italy got excited about old ideas and new ways of seeing. It was called the Renaissance, which means rebirth.", "do: Look at a medieval painting and a Renaissance painting side by side (your grown-up can find them). Point at the people's faces and the backgrounds.", "ask: Which people look more real? What did the Renaissance painter do differently?", "Rich families like the Medici paid artists and thinkers, and scholars in the Islamic world had saved many old Greek books.", "ask: Why would money from rich families help new ideas grow?"]
+  tip: Google Arts & Culture lets you zoom into the actual paintings. Look for perspective lines together.
+  q: ['? ''Renaissance'' means | *rebirth | revolution | ruler | religion :: From the French word for rebirth.', '? Why did the Renaissance start in Italian cities? | *Trade made them rich and they had Roman ruins and texts | They had no money | It was cold | They had no art :: Wealth plus classical roots.', '? Many ancient Greek texts reached Europe through | *scholars in the Islamic world who preserved and translated them | the Vikings | China only | they were never lost :: Baghdad and Córdoba were centres of learning.']
+  r: ['? A wealthy person who pays for art is a | *patron | peasant | knight | monk :: The Medici were patrons.']
+  id: rebirth-ideas
+- t: Leonardo, Michelangelo & Perspective
+  d: 3
+  tags: [renaissance_art, perspective, observation]
+  int: [art, inventing]
+  hook: Leonardo da Vinci filled thousands of notebook pages with flying machines, anatomy and mirror writing. Was he an artist or a scientist?
+  idea: Renaissance thinkers didn't separate art and science. **Leonardo da Vinci** studied anatomy and engineering to paint better. **Michelangelo** sculpted *David* and painted the Sistine Chapel ceiling. **Linear perspective** uses a vanishing point to make flat paintings look deep.
+  cpa: [Draw a road with one vanishing point., 'Sketch a hand from life, like Leonardo''s notebooks.', Parallel lines meet at a vanishing point.]
+  k: ["Leonardo da Vinci didn't think art and science were different. He studied muscles and bones so he could draw people better!", "do: Draw a road going far away. Put one dot on the horizon, the vanishing point. Make both edges of the road meet at that dot.", "ask: Does your road look like it goes into the distance? Why do things look smaller when they're far away?", "That trick is called linear perspective. Renaissance painters used it to make flat walls look deep.", "do: Add trees or houses along your road that get smaller as they get closer to the dot."]
+  tip: Try writing his name in mirror writing like Leonardo did. Then ask why someone might do that.
+  q: ['? A ''vanishing point'' makes a painting look | *deep and 3D | colourful | old | flat :: Lines meet to show distance.', '? Leonardo studied human bodies so he could | *paint them more accurately | become a doctor only | build ships | write poems :: Art and science together.', '@ Why might someone call Leonardo a ''Renaissance man''? | Many fields of knowledge | Examples from art and science | Uses evidence']
+  r: ['? Michelangelo painted the ceiling of the | *Sistine Chapel | Great Wall | Colosseum | Taj Mahal :: In Vatican City.']
+  id: leonardo-michelangelo-perspective
+- t: Gutenberg Changes Everything
+  d: 3
+  tags: [printing_press, technology, information]
+  int: [inventing, reading]
+  hook: Before 1450, a single book could take a monk a year to copy by hand. What happens to the world when books suddenly cost far less?
+  idea: Around **1450**, **Johannes Gutenberg** built a printing press with **movable metal type** (movable type had earlier been invented in China and Korea). Books became cheaper, more people learned to read, and new ideas in science and religion spread across Europe in years instead of centuries.
+  cpa: [Carve letters into a potato and print a word. Notice they print backwards!, 'Make a timeline of information tech: scrolls → press → newspapers → internet.', More copies → more readers → faster ideas.]
+  k: ["Before 1450 in Europe, every book was copied by hand. One book could take a whole year!", "do: With a grown-up, carve a letter into half a potato. Dip it in paint and stamp it on paper.", "ask: Did your letter come out backwards? Why? How would a printer have to carve the letters?", "Gutenberg made metal letters he could move around and reuse. Printing in China and Korea had come even earlier.", "ask: If books suddenly cost much less, who could start reading them? What would happen to new ideas?"]
+  tip: 'Compare it with the internet: what spreads faster now, and what are the risks?'
+  q: ['? The printing press caused | *books to become cheaper and ideas to spread faster | fewer books | the end of reading | handwriting to improve :: More copies, more readers.', '> Order the history of information | Hand-copied manuscripts | Printing press | Newspapers | The internet :: Faster each time.', '? Movable type was first invented in | *East Asia (China and Korea) | Germany | Rome | America :: Bi Sheng in China, then Korea''s metal type.']
+  r: ['# Gutenberg''s press was around 1450. How many years before 2000 is that? = 550 years :: 2000 − 1450.']
+  id: gutenberg-changes-everything
+- t: Science Revolution Begins
+  d: 4
+  x: 1
+  tags: [scientific_revolution, evidence, galileo]
+  int: [space, debate]
+  hook: For centuries people believed the Sun circled the Earth. Then Galileo pointed a telescope at Jupiter and saw moons orbiting it. Why was that dangerous?
+  idea: '**Copernicus** argued the Earth orbits the Sun. **Galileo** used a telescope to gather **evidence** and was put on trial for it. This era started the **scientific method**: trust observation and experiment over tradition.'
+  k: ["For a long time people believed the Sun went around the Earth. Then some scientists looked closer.", "ask: How do you know the Earth goes around the Sun? Did you see it, or did someone tell you?", "Galileo pointed a telescope at Jupiter and saw tiny moons going around it, not around Earth. That was evidence!", "do: Draw what Galileo saw: Jupiter with four dots beside it. Then draw them a different night, moved to new spots.", "ask: Why do scientists trust observations and experiments more than 'that's what everyone says'?"]
+  tip: 'Discuss: is it brave or reckless to share an idea that powerful people don''t like?'
+  q: ['? Galileo''s moons of Jupiter were evidence that | *not everything orbits the Earth | the Moon is cheese | stars are close | Earth is flat :: Something orbited another planet.', '? The scientific method relies on | *observation and experiments | old books only | voting | guessing :: Evidence first.', '@ Should scientists share ideas that go against what most people believe? Explain. | A position | Galileo as an example | A reason about evidence']
+  r: ['? The idea that Earth orbits the Sun is the | *heliocentric model | geocentric model | flat model | moon model :: Helios = Sun.']
+  id: science-revolution-begins
+o:
+- t: The Renaissance Museum Curator
+  set: Print or display 4 artworks or inventions (Mona Lisa, David, a Gutenberg Bible page, Leonardo's flying machine sketch).
+  ask: You are the curator of a new museum room on the Renaissance. Choose the 3 objects that best explain why it was a 'rebirth', write a label for each, and give a 2-minute tour.
+  mat: [4 printed images, Index cards for labels, Timeline strip]
+  tw: A visitor says the Renaissance was only about Europe. Use what you learned to give a fuller answer.
+  r: ['Labels connect each object to humanism, classical learning or new technology.', Explains contributions from the Islamic world and East Asian printing., 'Gives a clear, organised tour with dates and causes.']

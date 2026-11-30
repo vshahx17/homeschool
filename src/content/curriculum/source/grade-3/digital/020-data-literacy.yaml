@@ -1,0 +1,87 @@
+t: Data, Spreadsheets & Graphs
+id: data-literacy
+qtr: 1
+idea: Computers store and organise data in tables. Spreadsheets calculate automatically and turn data into charts that answer questions.
+std: ['CSTA: 1B-DA-06 Collect data with surveys; sort and filter', 'CSTA: 1B-DA-06 Organise and present data', 'CSTA: 1B-DA-07 Use data to highlight cause and effect', 'Cambridge Primary Computing: Stage 4 Managing data', 'ISTE: 3 Knowledge Constructor']
+p:
+- t: Rows, Columns & Cells
+  d: 2
+  tags: [data, spreadsheets, tables]
+  int: [sports, animals]
+  hook: A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way?
+  idea: A **spreadsheet** is a grid of **cells** named by column letter and row number (B3). Each **row** is a record (one player); each **column** is a field (name, goals, games). Sorting and filtering find answers fast.
+  k: [A spreadsheet is a giant grid where every box has an address!, 'do: Open a spreadsheet. Click on cell B3. What letter and number name it?', 'do: Type a table: player names in column A, goals in column B, games in column C.', 'ask: What does each row hold? What does each column hold?', 'do: Sort by goals, biggest first. Who scored the most?']
+  tip: Make a spreadsheet of something he cares about — Pokémon stats, LEGO sets, books read.
+  q: ['? Cell C4 is in | row C, column 4 | *column C, row 4 | the 4th sheet | nowhere :: Letter = column, number = row.', '? In a table of pets, each row is | *one pet | one fact type | the title | a chart :: A record.', '? Sorting by ''goals'' largest first shows | *the top scorer at the top | the alphabet | nothing | the oldest player :: Sort order.']
+  r: ['? A column holds | *one type of information for every record | one person | a chart | a formula only :: A field.']
+  id: rows-columns-cells
+- t: Asking Good Survey Questions
+  id: survey-questions
+  d: 3
+  m: 12
+  tags: [data, surveys, collection, bias]
+  int: [people, games, food]
+  hook: '"Don''t you agree pizza is the best food ever?" Is that a fair survey question? What answers would you expect?'
+  idea: 'Good data starts with good questions. A **survey question** should be **clear**, **neutral** (not pushing an answer), and have answer **choices** that cover everyone (include *other*). **Leading questions** like *Don''t you agree…?* give **biased** data. Ask enough people (**sample size**) and the right people: asking only your friends about bedtimes won''t tell you about all kids. Record answers in a **spreadsheet** with one row per person and one column per question.'
+  cpa: [Write a leading question and a neutral question on the same topic; ask 5 people each and compare answers., 'Enter survey results into a spreadsheet, one row per person.', Clear + neutral + complete choices + enough people.]
+  k: [Let's be survey scientists and collect fair data!, 'ask: Is ''Don''t you agree pizza is the best food?'' fair? Why or why not?', 'do: Rewrite it so it doesn''t push an answer, like ''What is your favourite food?'' with choices including ''other''.', 'do: Ask 6 people your fair question. Record each answer in a spreadsheet row.', 'ask: If you only asked your best friends, would your results describe all kids? Why not?', 'do: Make a chart of your results.']
+  tip: CSTA 1B-DA-06. This sets up Grade 4 AI bias (biased data in, biased results out).
+  pre: [rows-columns-cells]
+  q: ['? Which is a neutral survey question? | Don''t you agree cats are best? | *Which pet do you like most? | Cats are best, right? | Why do you hate dogs? :: Doesn''t push an answer.', '? A leading question gives data that is | *biased | perfect | random | always correct :: It pushes answers. ;; Does the question suggest an answer?', '? Answer choices should include ''other'' so that | *everyone has a choice that fits | the survey is longer | nobody answers | it''s harder :: Complete choices.', '@ Write a fair survey question and explain why it is fair. | Neutral wording | Complete choices | Who you will ask']
+  r: ['? Asking only your friends gives a sample that is | *not representative of everyone | perfect | huge | random :: Biased sample.']
+- t: Formulas Do the Math
+  d: 3
+  tags: [data, formulas, spreadsheets]
+  hook: Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules.
+  idea: 'A **formula** starts with `=`: `=B2+C2`, `=SUM(B2:B10)`, `=AVERAGE(B2:B10)`. Formulas refer to **cells**, so when data changes, results update automatically.'
+  k: ['Spreadsheets can do maths for you, and update automatically!', 'do: In a cell, type =B2+C2 and press Enter. What happened?', 'do: Now type =SUM(B2:B6) to add up a whole column.', 'ask: Change one of the numbers. What happened to your total?', 'Formulas use cell addresses, so the answer changes when the data changes!', 'do: Try =AVERAGE(B2:B6). What does it tell you?']
+  tip: Have him change a number and watch the total change. That's the 'aha'.
+  q: ['? Which adds cells A1 to A5? | SUM A1 A5 | *=SUM(A1:A5) | A1+A5 | =A1-A5 :: Range with SUM.', '# A1 = 4, A2 = 6, A3 = 8. =AVERAGE(A1:A3) gives? = 6 :: (4 + 6 + 8) ÷ 3.', '? Why use cell references instead of typing numbers? | *Results update when data changes | it''s prettier | it''s slower | no reason :: Live calculations.']
+  r: ['# =B1*3 when B1 = 7 gives? = 21 :: 7 × 3.']
+  id: formulas-do-math
+- t: Sort & Filter Like a Data Pro
+  id: sort-filter-data
+  d: 3
+  m: 12
+  tags: [spreadsheets, sorting, filtering, data]
+  int: [sports, animals, games]
+  hook: Your spreadsheet of 100 Pokémon-style cards is a mess. You want only water types, from strongest to weakest. A data pro can do it in 10 seconds. How?
+  idea: '**Sorting** puts rows in order by one column: A to Z, or smallest to largest. When you sort, the **whole row** must move together or the data gets scrambled. **Filtering** hides rows that don''t match a rule (*type = water*) without deleting them. Combine them to answer questions fast: *Which water card is strongest?* Always keep a **header row** and check your data still makes sense after sorting.'
+  cpa: ['Make 10 index cards of animals with speed and weight; sort them by speed, then by weight, by hand.', Enter the same data in a spreadsheet; sort and filter to answer 3 questions., Sort = order; filter = show only matching rows.]
+  k: ['Let''s tame messy data with two super moves: sort and filter!', 'do: Make 10 animal cards with name, speed and weight. Sort them by hand from fastest to slowest.', 'do: Put the same data in a spreadsheet. Select it all and sort by speed.', 'ask: Why must the whole row move together when you sort?', 'do: Add a filter to show only animals heavier than 100 kg.', 'ask: Which is the fastest heavy animal? How did sort and filter help?']
+  tip: CSTA 1B-DA-06. A common slip is sorting one column alone; let him see what goes wrong, then undo.
+  pre: [formulas-do-math]
+  q: ['? Sorting a spreadsheet by speed | *puts rows in order by the speed column | deletes slow animals | changes the speeds | adds new rows :: Reorders rows.', '? Filtering | *hides rows that don''t match a rule, without deleting them | deletes data forever | sorts alphabetically | adds colour only :: Shows matching rows.', '? If you sort only one column and not the others | *the data gets scrambled | nothing changes | it saves time | the file closes :: Rows must stay together. ;; Would names still match their speeds?', '@ Explain how you would find the three tallest buildings in a big spreadsheet. | Sort by height | Largest first | Read the top three']
+  r: ['? The top row with column names is the | *header row | footer | filter | formula :: Labels the columns.']
+- t: Charts That Tell the Truth
+  d: 3
+  tags: [data, charts, misleading_graphs]
+  int: [data]
+  hook: Two charts show the same data. One makes sales look like a rocket; the other looks flat. How?
+  idea: 'Choose the right chart: **bar** to compare, **line** for change over time, **pie** for parts of a whole. Watch for tricks: a **y-axis not starting at zero** exaggerates differences.'
+  k: [Charts can tell the truth or play tricks. Let's learn both!, 'ask: Which chart is best for comparing favourite fruits? For showing temperature over a week?', 'do: Make a bar chart from your spreadsheet data.', 'do: Now change the y-axis so it starts at 50 instead of 0. Look again.', 'ask: Do the differences look bigger now? Did the numbers change? Why might someone do that?']
+  tip: Find a misleading chart in an advert and discuss it together.
+  q: ['? Best chart for daily temperature over a month | pie | *line | bar of names | none :: Change over time.', '? A bar chart''s y-axis starts at 90 instead of 0. Differences look | *bigger than they are | smaller | correct | invisible :: Truncated axis.', '@ Why should charts be honest? | Readers make decisions | Trust | Fair comparisons']
+  r: ['? A pie chart shows | *parts of a whole | change over time | a map | a code :: Fractions of 100%.']
+  id: charts-that-tell-truth
+- t: 'Data Detectives: Patterns & Predictions'
+  id: data-patterns-predictions
+  d: 4
+  m: 15
+  tags: [data, patterns, prediction, cause_effect, spreadsheets]
+  int: [sports, nature]
+  hook: Your family's electricity bill is higher in some months. Is it random, or is there a pattern you could use to predict next month?
+  idea: 'Data becomes useful when you find **patterns**. Steps: (1) **Collect** data the same way every time. (2) **Organise** it in a spreadsheet. (3) **Chart** it. (4) Look for **trends** (going up, down, repeating) and **outliers** (odd values). (5) Make a **prediction** and **test** it. Be careful: two things changing together doesn''t always mean one **causes** the other. Ice cream sales and sunburns both rise in summer, but ice cream doesn''t cause sunburn: the **sun** causes both.'
+  k: [Data can help you predict the future. Let's be data detectives!, 'do: Record something every day for a week: minutes of reading, the temperature, or steps walked. Put it in a spreadsheet.', 'do: Make a line chart of your data.', 'ask: Do you see a pattern? Is anything going up, going down, or repeating?', 'ask: Use your pattern to predict tomorrow''s number. Then check it tomorrow!', 'ask: Ice cream sales and sunburns both go up in summer. Does ice cream cause sunburn? What does?']
+  cpa: [Track one daily measure for a week in a spreadsheet; chart it., Circle trends and outliers on the chart., Pattern → prediction → test. Together ≠ cause.]
+  tip: The correlation-is-not-causation idea is the gem here. CSTA 1B-DA-07.
+  pre: [charts-that-tell-truth, formulas-do-math]
+  q: ['? A line chart goes up every week. That''s a… | *Trend | Outlier | Formula :: Steady change.', '? One day''s value is far from all the others. That''s an… | *Outlier | Average :: An odd one out. ;; Does it fit the pattern?', '? Ice cream sales and swimming both go up in summer. What''s the best explanation? | Ice cream makes people swim | *Hot weather causes both | Swimming makes people hungry for ice cream only :: A shared cause.', '> Order the data detective''s steps. | Collect data | Organise it in a spreadsheet | Chart it | Find a pattern | Predict and test :: Collect to predict.', '@ Describe a pattern you found in your own data and the prediction you made. | Describes the data | Names a pattern | Makes and checks a prediction']
+  r: ['? A prediction from data should be… | *Tested against new data | Believed without checking :: Test it.']
+o:
+- t: The Family Data Detective
+  set: Open a spreadsheet app. Collect a week of data — minutes of reading per family member per day.
+  ask: Build a spreadsheet of the reading data, use formulas to find each person's total and average, make a chart, and answer — who read most, and on which day did the family read least?
+  mat: [Spreadsheet app, One week of reading minutes]
+  tw: Dad's Sunday entry was typed as 300 instead of 30. How does this change the chart, and how could you spot errors like it?
+  r: [Correct SUM/AVERAGE formulas and a suitable chart., Detects the outlier and explains its effect., Answers the questions with evidence from the data.]

@@ -1,0 +1,131 @@
+t: Scientific Method, Matter & Buoyancy
+id: matter
+qtr: 1
+idea: Change one thing at a time. Matter is made of tiny moving particles, and how tightly they pack explains melting, floating and mixing.
+std: ['NGSS: 2-PS1-1 Describe and classify materials by their properties', 'NGSS: 2-PS1-3 An object made of a small set of pieces can be taken apart and made into a new object', 'NGSS: 2-PS1-2 Test materials to find which best suits a purpose', 'NGSS: 2-PS1-4 Some changes from heating or cooling can be reversed and some cannot', 'NGSS: K-2-ETS1-3 Compare two designs that solve the same problem', 'NGSS: 5-PS1-1 Particle model of matter (stretch)', 'Cambridge Primary: Stage 3 Science: materials and thinking and working scientifically', 'NGSS: 2-PS1', 'Cambridge: Stage 3 Cp', 'William & Mary: What''s the Matter']
+sum: How scientists test ideas fairly, what everything is made of, and why a steel ship floats while a pebble sinks.
+p:
+- t: The Art of the Fair Test
+  id: fair-test
+  d: 2
+  m: 12
+  tags: [scientific_method, variables, fair_test, hypothesis]
+  int: [vehicles, nature]
+  hook: You fold a new paper airplane AND throw it harder. It flies farther! But was it the fold or the throw? Nobody can tell.
+  idea: 'Real scientists change only ONE thing (the variable) and keep everything else the same (the controls). First make a prediction (a hypothesis): ''I think hot water dissolves sugar faster because…''. Then test, measure and compare. If you change two things at once, you can''t know which one made the difference.'
+  narr: 'Welcome to the Inventor''s Forge! A scientist''s secret rule: change only one thing at a time. Keep everything else exactly the same. That''s a fair test.'
+  cpa: ['Race two toy cars down the same ramp. Change only one thing: the ramp''s height.', 'Draw a table: what I change | what I keep the same | what I measure.', 'Variable: ramp height. Controls: same car, same start line, same floor. Measure: distance rolled.']
+  k: ["Scientists have one secret rule: change only ONE thing at a time. Let's see why!", "do: Make a ramp from a book and a board. Roll a toy car down it and mark where it stops.", "do: Now add a second book under the ramp to make it higher. Keep the same car and the same start line. Roll it again.", "ask: What was the ONE thing you changed? What stayed the same?", "ask: If you had changed the ramp AND the car at the same time, could you tell which one made it go farther?", "That's a fair test: one change, everything else the same. Before you test, always say your prediction and why!"]
+  tip: 'Use this vocabulary all year: ''What''s our ONE change? What stays the same?'''
+  q: ['? Maya tests if plants grow taller in sun or shade. Plant A gets sun and 2 cups of water. Plant B gets shade and no water. Why is this unfair? | *She changed two things (light AND water) | She should have used rocks | Sunlight doesn''t affect plants | She needs to wait 100 years :: Both plants need the same water, so only light is different. ;; To test light fairly, what must be the same?', '? You want to know if hot water dissolves sugar faster than cold water. What should you change? | *Only the water temperature | The temperature and the amount of sugar | The cup size :: Change one variable: temperature.', '~ Sugar test: what do you change, and what stays the same? | Change: Water temperature / Keep the same: Amount of water, Size of sugar cube, How much you stir, Size of cup :: One change, many controls.', '@ Plan a fair test: which paper towel brand soaks up the most water? | Names one variable (towel brand) | Names at least two controls (same size piece, same amount of water, same time) | Says what to measure', '? Maya wants to test if plants grow taller in sunlight or shade. She puts Plant A in the sun with 2 cups of water, and Plant B in the shade with 0 water. Why is this test unfair? | *She changed TWO things (light AND water) instead of just light. | She should have used rocks instead of plants. | Sunlight doesn''t affect plants. | She needs to wait 100 years. :: To test light fairly, both plants must get the exact same amount of water. ;; To test light fairly, both plants must get the exact same amount of water.']
+  r: ['? In a fair test you change… | *one thing | everything :: Only one variable.', '? A hypothesis is… | *a prediction you can test | the final answer :: It''s a testable guess with a reason.']
+- t: The Molecular Dance
+  id: states-of-matter
+  d: 2
+  m: 12
+  tags: [states_of_matter, particles, melting, evaporation]
+  int: [space, food]
+  hook: Zoom in with your molecular microscope. Everything, even you, is made of particles too small to see, and they never stop dancing.
+  idea: In a solid, particles are packed tight and only wiggle in place, so it keeps its shape. In a liquid, they slide past each other, so it takes the shape of its container. In a gas, they zoom around freely and fill any space. Heating makes particles move faster (ice melts, water evaporates); cooling slows them down (steam condenses, water freezes).
+  narr: In a solid, the particles hold hands and wiggle. In a liquid, they slide and slip past each other. In a gas, they zoom around the room! Let's dance like particles.
+  cpa: ['Watch an ice cube melt on a plate, then a few drops of water dry up in the sun.', 'Draw three boxes: tightly packed dots, loose dots, scattered dots with motion lines.', Solid → (heat) → liquid → (heat) → gas.]
+  k: ["Everything is made of particles too tiny to see, and they never stop moving!", "do: Be a solid! Stand close together with your grown-up, link arms and just wiggle in place.", "do: Now be a liquid: let go and slide around each other, staying close. Then be a gas: zoom all over the room!", "ask: Which dance keeps its shape? Which one spreads out to fill the whole room?", "When you heat something, the particles dance faster. That's why ice melts and puddles dry up.", "ask: What do you think happens to the particles when water goes in the freezer?"]
+  tip: 'Act it out together: link arms and wiggle (solid), shuffle loosely (liquid), run around (gas).'
+  pre: []
+  q: ['~ Sort by state of matter. | Solid: Ice cube, Pencil / Liquid: Juice, Honey / Gas: Steam, Air in a balloon :: Solids keep shape, liquids flow, gases spread out.', '? Why does water take the shape of any cup, while an ice cube keeps its shape? | *Liquid particles slide past each other; ice particles are locked in place | Ice is heavier | Water has no particles | Cups are magnetic :: It''s about how tightly the particles hold together.', '? Honey and water are both liquids. Why does honey pour so slowly? | *Its particles cling to each other more (it''s thicker) | It''s a solid | It''s always colder :: Thicker liquids have particles that hold on more.', '? What happens to ice particles when you heat them? | *They move faster and slide apart (melting) | They stop moving | They disappear :: Heat = faster particles.', '? Why does liquid water take the shape of whatever cup you pour it into, while an ice cube keeps its own shape? | *Liquid particles can slide past each other; solid ice particles are locked in place. | Ice cubes are heavier than water. | Liquid water has no particles. | Cups are magnetic. :: Think about how tightly the tiny molecules are held together. ;; Think about how tightly the tiny molecules are held together.']
+  r: ['? In which state do particles zoom around and fill any container? | *Gas | Liquid | Solid :: Gas particles spread out.', '? A puddle drying in the sun is… | *evaporation | freezing :: Liquid water becomes gas.']
+- t: Why Steel Ships Float
+  id: density-buoyancy
+  xp: 12
+  tags: [density, buoyancy, displacement]
+  int: [ocean, vehicles]
+  hook: A cargo ship made of steel weighs as much as thousands of elephants, yet it floats in San Francisco Bay. A small steel bolt sinks. How?
+  idea: 'Density is how tightly packed the stuff in an object is. Things denser than water sink; less dense things float. Size doesn''t decide it: a big log floats and a tiny pebble sinks. A ship''s hull is shaped wide and hollow so it traps air and pushes aside (displaces) lots of water; the whole ship is, on average, less dense than the water it pushes away.'
+  narr: A solid ball of steel sinks. But shape that same steel into a wide, hollow boat, and it floats! The boat pushes aside lots of water, and the water pushes back up.
+  cpa: [Drop a ball of clay in water (sinks). Reshape the same clay into a bowl (floats)., Draw the water level before and after placing the boat. Mark the displaced water., Floats if the object's average density is less than water's.]
+  k: ["Heavy things always sink, right? Let's test that idea!", "do: Roll a ball of play dough or clay and gently drop it in a bowl of water. What happens?", "do: Now take the SAME clay and press it into a wide, thin bowl shape. Set it on the water.", "ask: It's the same clay, with the same weight. Why does one sink and one float?", "The bowl shape pushes lots of water out of the way, and the water pushes back up. Its hollow shape full of air makes it float!", "ask: Look at a big log and a little pebble. Which floats? Is it about size, or about how packed the stuff is?"]
+  tip: Don't correct 'heavy things sink' right away. Let the log-and-pebble test surprise him.
+  q: ['? A big log floats but a small pebble sinks. Why? | *The pebble is denser; floating depends on how packed the material is, not size | Small things always sink | Logs are big :: Density, not size.', '? A grape sinks in plain water. What could make it float? | *Stirring lots of salt into the water | Colder water | A bigger glass :: Salt makes the water denser than the grape.', '> Layer these liquids from bottom (densest) to top. | Honey | Water | Vegetable oil :: Honey sinks below water; oil floats on top.', '@ A tight ball of clay sinks. How could you reshape the same clay so it floats? Why would that work? | Suggests a hollow, wide shape (bowl or boat) | Mentions trapping air | Mentions pushing aside more water', '@ Tap the mic and predict: A tight ball of clay sinks in water. How could you reshape that exact same clay so it floats? | Mentions bowl | Mentions boat | Mentions hollow | Mentions air | Mentions push water | Hint if stuck: Think about trapping air inside a hollow shape!']
+  r: ['? Which floats on water? | *Vegetable oil | Honey :: Oil is less dense than water.', '? Why does a steel ship float? | *Its hollow shape pushes aside lots of water | Steel is lighter than water :: Shape and displacement.']
+  ext: Make an egg float halfway down a glass using salt water and fresh water layers.
+- t: Build It, Break It, Build Something New
+  id: build-break-rebuild
+  d: 2
+  m: 12
+  tags: [matter, small_pieces, models, properties]
+  int: [building, toys]
+  hook: A castle made of 40 blocks gets knocked down. Can those exact same 40 blocks become a rocket ship? What does that tell us about everything around us?
+  idea: 'Many objects are made of **smaller pieces** put together. You can take an object apart and use the **same pieces** to build something **completely different**. A wooden fence, a toy house and a tower can all be made of the same kind of block. Big things are built from small parts, and the parts don''t change when the shape does. This is how scientists think about matter too: everything is built from tiny pieces too small to see.'
+  k: [Let's be builders AND scientists today!, 'do: Build a small house with 20 blocks or LEGO bricks. Count them so you know your number.', 'do: Now break your house apart. Use the SAME 20 pieces to build something totally different, like a boat or a robot.', 'ask: Did the number of pieces change? Did the pieces themselves change? What changed?', 'Only the shape changed! The pieces stayed the same. Everything around you, even water and air, is built from tiny pieces like this.', 'ask: Can you name something at home that is built from many smaller pieces?']
+  cpa: ['Build a house from 20 blocks, then rebuild the same 20 blocks into a boat.', 'Draw both builds side by side and label: same pieces, new shape.', Same parts + new arrangement = new object.]
+  tip: 'This is NGSS 2-PS1-3. Counting the pieces before and after is the evidence: let the count do the convincing.'
+  pre: [states-of-matter]
+  q: ['? A tower is made of 30 blocks. You take it apart and build a bridge with all of them. How many blocks are in the bridge? | 20 | *30 | 60 :: Same pieces, new shape. Nothing was added or taken away. ;; Did you add any blocks or throw any away?', '? What changed when the tower became a bridge? | The blocks melted | *The way the blocks were arranged | The blocks got heavier :: The arrangement changed, not the pieces.', '? Which of these is made of many smaller pieces put together? | *A brick wall | A single marble :: A wall is many bricks joined together.', '~ Made of many smaller parts, or one solid piece? | Many parts: A puzzle, A brick wall, A necklace of beads / One piece: A marble, A single coin :: Look for the joins.', '@ You have a pile of 10 LEGO bricks. Describe two different things you could build with them and what stays the same. | Names two different builds | Says the same bricks are used | Says only the shape or arrangement changes']
+  r: ['? If you rebuild a house of 12 blocks into a car, how many blocks does the car have? | *12 | 24 | 6 :: Same pieces.']
+- t: Mix It or Make It New?
+  id: mixtures-reactions
+  d: 4
+  xp: 15
+  tags: [mixtures, chemical_reactions, reversible_change, fair_test]
+  int: [food, volcanoes]
+  hook: Stir sand into water and you can get the sand back. Bake a cake and you can never get the eggs back. What's the difference?
+  idea: 'In a mixture, things are just mixed together and can be separated again: trail mix, sand and water, salt water (evaporate the water to get the salt). In a chemical reaction, a brand-new substance forms: baking a cake, rusting iron, baking soda fizzing with vinegar. Clues to a reaction: new gas bubbles, a color change, heat or light, a new smell. Melting chocolate is reversible; burning toast is not.'
+  k: ["Some changes just mix things up. Others make something brand new. Let's be chemistry detectives!", "do: Stir a spoon of sand into a cup of water. Wait a minute. Where did the sand go?", "ask: Could you get the sand back out? How?", "do: With your grown-up, put a spoon of baking soda in a cup on a tray and pour in a little vinegar.", "ask: What do you see? Bubbles mean a new gas was made. Could you ever get the baking soda back?", "Clues that something NEW was made: bubbles, a color change, heat, light or a new smell."]
+  narr: 'Some changes can be undone, like melting chocolate. Others make something totally new, like baking a cake. Scientists look for clues: bubbles, color changes and heat. Let''s be chemistry detectives!'
+  tip: 'Do the baking soda and vinegar fizz in a cup on a tray. Ask: is the fizz a new substance? (Yes, a gas called carbon dioxide.)'
+  pre: [fair-test, states-of-matter]
+  q: ['~ Mixture or new substance? | Mixture (can separate): Salad, Sand and iron filings / New substance (reaction): Baking a cake, A rusty nail :: Reactions make something new that can''t easily be undone.', '? Which are signs of a chemical reaction? | *New gas bubbles, a color change, heat or light | Just changing shape :: Changing shape alone is not a reaction.', '? How could you get the salt back out of salt water? | *Let the water evaporate | Use a magnet | Freeze it :: The water leaves as gas; salt stays behind.', '? Melting chocolate is… | *Reversible (it can harden again) | Irreversible :: Cool it and it''s solid chocolate again.']
+  r: ['? Burning toast is… | *Irreversible | Reversible :: You can''t un-burn toast.']
+- t: Heat It, Cool It, Can It Go Back?
+  id: reversible-heating-cooling
+  d: 3
+  m: 14
+  tags: [reversible_change, irreversible_change, heating, cooling]
+  int: [food, cooking]
+  hook: Melt butter, then put it in the fridge. It's solid again! Now cook an egg, then put it in the fridge. Does it go back to runny? Why not?
+  idea: 'Heating and cooling change materials. Some changes are **reversible**: you can undo them. Ice melts into water, and freezing makes ice again. Chocolate and butter melt and harden again. Some changes are **irreversible**: you can''t undo them. Cooking an egg, baking bread, toasting bread and burning paper make something new. A good test question: **If I cool it back down (or warm it back up), does it return to how it started?**'
+  k: ['Some changes can be undone, and some can''t. Let''s test which is which!', 'do: With your grown-up, put a square of chocolate on a warm plate in the sun or near a warm mug. Watch it melt.', 'do: Now put the melted chocolate in the fridge for 10 minutes. Check it.', 'ask: Did the chocolate go back to solid? So is melting chocolate reversible or irreversible?', Now think about toast. Bread goes in the toaster soft and comes out crunchy and brown., 'ask: If you cool the toast down, does it turn back into soft bread? So toasting is reversible or irreversible?', 'Here''s a scientist''s test: cool it down or warm it up. If it goes back to how it started, the change is reversible!']
+  cpa: ['Melt chocolate, then chill it. Look at a cooked egg and a raw egg (with an adult).', 'Make a two-column chart: Can go back | Can''t go back. Draw each example.', 'Reversible: change can be undone. Irreversible: something new is made.']
+  tip: NGSS 2-PS1-4 asks for an evidence-based argument. Push for 'I know because when we cooled it, it…'. Keep heat sources adult-only.
+  pre: [states-of-matter, mixtures-reactions]
+  q: ['~ Reversible or irreversible? | Can go back: Melting ice, Melting butter, Freezing juice into a popsicle / Can''t go back: Cooking an egg, Baking a cake, Burning paper :: Cool or warm it again. Does it return?', '? A puddle freezes into ice at night and melts again in the morning. That change is… | *Reversible | Irreversible :: It goes back and forth with temperature. ;; Does it return to water when it warms?', '? Why is cooking an egg irreversible? | It only changes shape | *Heating made a new material that can''t turn back into runny egg | Eggs are always cold :: Cooling a cooked egg doesn''t make it runny again.', '? What is the best test to see if melting wax is reversible? | Eat it | *Let it cool and see if it becomes solid again | Paint it :: Undo the heating and watch.', '@ Tell your grown-up one reversible change and one irreversible change from your kitchen, and how you know. | Names a reversible change (melting, freezing) | Names an irreversible change (cooking, baking, toasting, burning) | Gives evidence: what happens when you cool or warm it again']
+  r: ['? Toasting bread is… | *Irreversible | Reversible :: You can''t un-toast it.', '? Freezing water into ice is… | *Reversible | Irreversible :: It melts back.']
+- t: 'Stretch: Is Oobleck a Solid or a Liquid?'
+  id: oobleck
+  d: 5
+  x: 1
+  xp: 20
+  tags: [states_of_matter, non_newtonian, classification]
+  int: [slime, food]
+  hook: Mix 2 cups of cornstarch with 1 cup of water. Punch it and it's hard. Let your hand rest and it sinks right in. Is it a solid or a liquid?
+  idea: Some materials break the simple rules. Oobleck behaves like a solid when you push it hard and fast (the cornstarch grains jam together) and like a liquid when you move slowly (the grains slide past each other). Scientists call it non-Newtonian. Real science is full of things that don't fit neat categories, so we describe how they behave instead.
+  k: ["Today we're meeting a rule-breaker material!", "do: With your grown-up, mix 2 cups of cornstarch with 1 cup of water in a bowl on a tray.", "do: Punch it fast with your fist. Then let your hand rest gently on top.", "ask: When does it act like a solid? When does it act like a liquid?", "When you push fast, the tiny grains jam together. When you go slow, they slide past each other.", "ask: Some things don't fit neat boxes. How would you describe oobleck to a friend who's never seen it?"]
+  narr: Oobleck is a rule-breaker! Squeeze it fast and it's hard as a rock. Let go and it melts through your fingers. Let's investigate.
+  tip: Offered when science is accelerating. Messy but unforgettable; use a tray. Don't pour leftovers down the sink.
+  pre: [states-of-matter]
+  q: ['? When you squeeze oobleck quickly in your fist, it acts like a… | *Solid | Gas | Liquid :: The grains jam together under fast pressure.', '? Could you run across a pool of oobleck? | *Yes, if you keep moving fast | No, never | Only if it''s frozen :: Fast steps make it act solid; stop and you sink.', '@ Invent a useful product made from a material like oobleck. How would it help people? | Uses the hard-when-hit property | Names who it helps (e.g. helmets, pothole filler)']
+  r: ['? Letting your hand rest on oobleck, it acts like a… | *Liquid | Solid :: Slow movement lets grains slide.']
+o:
+- t: The Foil Boat Engineer
+  id: foil-boat
+  m: 8
+  set: Cut two 6 × 6 inch squares of aluminium foil. Fill a large bowl with water and have 30 to 50 pennies and a towel ready.
+  ask: 'Say: ''You''re a cargo-ship engineer. Fold one foil square into a ship that holds as many pennies as possible. Tell me your hypothesis BEFORE loading. Count the maximum load, then design Version 2 to beat your own record.'''
+  mat: [2 squares of aluminium foil (6 × 6 in), Large bowl of water, 30 to 50 pennies, Towel]
+  tw: '''What if all the pennies must go on just ONE side of the boat? Why does it tip faster, and how could you redesign the hull to stay balanced?'''
+  r:
+  - {prompt: 'Did he connect a wide, hollow shape and trapped air to floating and displacement?', '0': No link between shape and floating., '1': Says 'bigger floats' without why., '2': Explains that a wide hull pushes aside more water.}
+  - {prompt: 'Did Version 2 improve based on Version 1''s failure, and did he explain weight balance in the twist?', '0': V2 is the same or random., '1': V2 changed but reasoning unclear., '2': 'V2 fixes the observed failure, and he explains spreading weight evenly.'}
+  - {prompt: 'Clear hypothesis, and named the ONE variable changed between V1 and V2?', '0': No hypothesis., '1': 'Hypothesis without a reason, or several variables changed.', '2': Clear hypothesis with a reason; one named change.}
+  ext: Graph pennies held by V1 and V2 in the app or on paper.
+- t: The Mystery Substance Lab (alternate)
+  id: mystery-substance
+  m: 8
+  set: 'Three unlabelled cups of white powder: salt, sugar and baking soda. Water, vinegar, three spoons and a magnifying glass. Adult supervision; no tasting.'
+  ask: 'Say: ''The lab''s labels fell off! Design tests to figure out which powder is which. Explain each test before you do it.'''
+  mat: ['Salt, sugar, baking soda in unlabelled cups', Water and vinegar, Spoons and a magnifier]
+  tw: '''One more cup is a mix of two powders. How can you tell?'' (It fizzes a little with vinegar and also looks crystal-like under the magnifier.)'
+  r:
+  - {prompt: 'Did he use properties (look, dissolving, fizzing) to identify the powders?', '0': Guessed., '1': Identified one powder by testing., '2': Identified all three with fair tests.}
+  - {prompt: 'Could he reason about the mixed cup?', '0': No idea., '1': Guessed it's a mix without evidence., '2': Used two tests to show two different properties.}
+  - {prompt: 'Could he explain what the vinegar fizz means?', '0': No explanation., '1': '''It bubbles.''', '2': '''Bubbles mean a new gas, so baking soda reacted.'''}

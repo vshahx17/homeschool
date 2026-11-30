@@ -1,0 +1,112 @@
+t: How Stories Are Built
+id: stories
+qtr: 2
+idea: Stories have a shape, characters with voices, and a lesson underneath. Pictures and words work together to tell them.
+std: ['CCSS: RL.2.2 Recount stories, including fables and folktales, and determine their central message', 'CCSS: RL.2.3 Describe how characters respond to major events', 'CCSS: RL.2.5 Describe the overall structure of a story: beginning introduces, ending concludes', 'CCSS: RL.2.6 Acknowledge differences in the points of view of characters, including speaking in different voices', 'CCSS: RL.2.7 Use information from illustrations and words to understand characters, setting or plot', 'CCSS: SL.2.2 Recount key ideas from a text read aloud', 'Cambridge Primary English: Stage 3 Reading fiction (Rf)', 'Singapore EL Syllabus: Primary 2 Reading and viewing — narrative texts', 'Junior Great Books (approach): Shared inquiry with interpretive questions']
+sum: Find a story's beginning, middle and end, the problem and solution, read characters' voices, use pictures as clues, and dig out the lesson in fables.
+p:
+- t: Beginning, Middle and End
+  id: story-structure
+  d: 1
+  tags: [reading, story_structure, plot]
+  int: [adventure, animals]
+  hook: Every story you've ever loved has a secret skeleton. Once you see it, you'll spot it in movies, books and even your own life!
+  idea: "Stories have a **beginning** that introduces the **characters** and **setting** (who and where), a **middle** where a **problem** grows, and an **end** where the problem is **solved** and the story wraps up. Asking 'What's the problem?' is the fastest way to understand any story."
+  cpa: ["Retell a favourite fairy tale with three toys on three spots: beginning, middle, end.", "Fold paper into three parts and draw each part of a story.", "Characters + setting → problem → solution."]
+  k: ["Every story has a skeleton: a beginning, a middle and an end. Let's find it!", "do: Think of 'Goldilocks'. Use three spots on the floor. Stand on the first and tell the beginning.", "ask: What is Goldilocks's problem in the middle? How does the story end?", "do: Fold a paper into three. Draw the beginning, middle and end of a story you love."]
+  tip: Use stories the child already knows well. The skeleton is easier to see when the plot isn't new.
+  q:
+    - "? The beginning of a story usually tells | how it ends | *who the characters are and where it happens | the lesson :: Characters and setting."
+    - "> Put 'The Three Little Pigs' in order | Pigs build three houses | Wolf blows down two houses | Wolf can't blow down the brick house :: Beginning, middle, end."
+    - "? Where does the problem usually get solved? | beginning | middle | *end :: The ending wraps it up."
+  r:
+    - "? The setting is | who | *where and when | the problem :: Place and time."
+- t: Problem and Solution
+  id: problem-solution
+  d: 2
+  tags: [reading, plot, problem_solution]
+  int: [adventure, animals]
+  hook: Without a problem there's no story. 'A girl went to the park and had a nice day. The end.' Boring! What makes stories exciting?
+  idea: "The **problem** (or conflict) is what the main character must **deal with**: something they want but can't easily get, or something going wrong. The **solution** is **how** it gets fixed. Characters often **try more than once** before it works. Good readers ask: **What does the character want? What's in the way?**"
+  cpa: ["Act out a story where a toy wants something and fails twice before succeeding.", "Draw a problem-solution chart with tries in the middle.", "Want → obstacle → tries → solution."]
+  k: ["A story without a problem is like a game with no challenge. Boring!", "ask: In 'The Tortoise and the Hare', what does the tortoise want? What's in the way?", "do: Make up a tiny story: your toy wants something, tries twice and fails, then succeeds on the third try.", "Want, problem, tries, solution. That's the engine of every good story!"]
+  tip: Story-telling with toys builds the same understanding as reading. Let the child invent the problem.
+  q:
+    - "? In 'Goldilocks', what is the bears' problem? | they're hungry | *someone broke into their house | they're lost :: Their porridge, chairs and beds were used."
+    - "? A character tries to fix a problem three times. This is | the setting | *the middle of the story | the title :: The middle is where tries happen."
+    - "@ Tell the problem and solution of a story you know. | Names the problem | Explains how it's solved | Mentions at least one try"
+  r:
+    - "? A story's solution tells | *how the problem is fixed | where it happens | who wrote it :: How it's fixed."
+- t: Character Voices
+  id: character-voices
+  d: 2
+  tags: [reading, point_of_view, characters, fluency]
+  int: [theatre, animals]
+  hook: The wolf and the third little pig tell the same story very differently. If the wolf told it, would he be the bad guy?
+  idea: "Different characters **see events differently**: that's their **point of view**. Readers show this by reading each character's words in a **different voice**: gruff for the wolf, squeaky for the pig. Ask: **How does this character feel about what's happening? What would they say?**"
+  cpa: ["Read a dialogue-rich book and give each character a voice.", "Draw two characters with speech bubbles about the same event.", "Different characters, different feelings, different voices."]
+  k: ["Every character sees a story from their own eyes. Let's give them voices!", "do: Read a page with two characters talking. Use a different voice for each one.", "ask: How would the wolf tell 'The Three Little Pigs'? Would he say he was bad?", "do: Draw the wolf and a pig, each with a speech bubble about the brick house."]
+  tip: "'The True Story of the Three Little Pigs' (told by the wolf) is a perfect read-aloud for this."
+  q:
+    - "? Point of view means | the title | *how a character sees what happens | the end :: Each character's view."
+    - "? Why read the wolf in a deep voice? | it's faster | *to show it's a different character with different feelings | no reason :: Voices show characters."
+    - "@ Tell what happened in a story from the villain's point of view. | Uses 'I' as the villain | Gives the villain's reasons | Shows different feelings"
+  r:
+    - "? Two characters can feel differently about the same event. | *True | False :: Different points of view."
+- t: Pictures Tell Secrets
+  id: illustrations
+  d: 2
+  tags: [reading, illustrations, visual_literacy]
+  int: [art]
+  hook: The words say 'Max was fine.' But in the picture, Max is crying behind a tree. Which do you believe?
+  idea: "In picture books, **illustrations** tell part of the story. They show the **setting**, how characters **feel** (faces, body language), and sometimes things the words **don't say**. Great readers **read the pictures** and ask: what does the picture tell me that the words leave out?"
+  cpa: ["Do a 'picture walk' through a new book before reading the words.", "Draw a picture that shows a feeling the sentence doesn't say.", "Words + pictures = the whole story."]
+  k: ["Picture-book pictures aren't just pretty. They tell secrets!", "do: Pick a picture book. Before reading, look at only the pictures and guess the story.", "ask: Find a page where a character's face shows a feeling. What feeling? How can you tell?", "Now read the words. Did the pictures tell you anything the words didn't?"]
+  tip: Picture walks before reading boost comprehension. Ask about faces and body language.
+  q:
+    - "? The words say 'Sam smiled,' but the picture shows Sam with fists clenched. What might be true? | Sam is happy | *Sam may be hiding anger | Sam is sleepy :: Pictures can show hidden feelings."
+    - "? Illustrations often show the | author's name | *setting and feelings | page number :: Where, when and how characters feel."
+    - "@ Look at a picture in a book and say what it shows that the words don't. | Describes the picture | Names a feeling or detail | Compares with the words"
+  r:
+    - "? A picture walk means | *looking at pictures before reading | walking with a book | drawing pictures :: Preview the pictures."
+- t: Fables and Their Lessons
+  id: fables-central-message
+  d: 2
+  tags: [reading, fables, central_message, theme]
+  int: [animals, history]
+  hook: 'A boy keeps shouting "Wolf!" as a joke. When a real wolf comes, nobody believes him. What lesson is hiding inside that story?'
+  idea: "A **fable** is a short story, often with **animals**, that teaches a **lesson** (a **moral** or **central message**). Aesop told fables in ancient Greece about 2,500 years ago, and India's **Panchatantra** is even older. To find the message, ask: **What did the character learn? What should we learn?**"
+  cpa: ["Read three Aesop fables and say each moral in your own words.", "Draw a fable with its moral written at the bottom.", "Story + lesson = fable."]
+  k: ["Fables are tiny stories with big lessons tucked inside!", "do: Listen to 'The Boy Who Cried Wolf' or 'The Tortoise and the Hare'.", "ask: What did the character learn? What lesson could YOU use in real life?", "do: Make up a tiny fable with animals that teaches 'Always tell the truth' or 'Be kind'."]
+  tip: Ask for the lesson in the child's own words first, then compare with Aesop's wording.
+  q:
+    - "? Moral of 'The Tortoise and the Hare'? | *Slow and steady wins the race | Rabbits are fast | Always nap :: The steady tortoise won."
+    - "? Fables usually have | *animal characters and a lesson | no characters | only facts :: Short lesson stories."
+    - "? Moral of 'The Boy Who Cried Wolf'? | wolves are scary | *liars aren't believed even when they tell the truth | shout loudly :: He lost everyone's trust."
+  r:
+    - "? A fable's lesson is called its | setting | *moral | title :: Moral or central message."
+- t: Retelling in Your Own Words
+  id: retelling
+  d: 2
+  tags: [reading, retelling, speaking]
+  int: [family, theatre]
+  hook: Can you tell a whole story to a friend in one minute, so they understand it, without reading it out?
+  idea: "To **retell** a story, tell the **important events in order** using **your own words**: who, where, the problem, the key events, and how it ended. Use order words: **first, next, then, finally**. Leave out tiny details. A good retelling lets someone who never read the story understand it."
+  cpa: ["Retell a story to a grown-up using a 5-finger hand: who, where, problem, events, ending.", "Draw a story map with arrows.", "First, next, then, finally."]
+  k: ["Retelling is like being the storyteller yourself. Let's practise!", "do: Hold up your hand. Use one finger each for who, where, the problem, what happened, and the ending.", "ask: Retell a story you read this week using your five fingers. Did you use first, next, then, finally?", "Tell it in your own words. Leave out tiny details, keep the big events!"]
+  tip: The five-finger retell is a simple, reliable scaffold. Fade it once the habit is there.
+  q:
+    - "? A good retelling includes | every word | *the important events in order | only the ending :: Key events, in order."
+    - "> Order words for retelling | First | Next | Then | Finally :: These show the sequence."
+    - "@ Retell a story you know in under a minute. | Tells events in order | Uses own words | Includes the problem and ending"
+  r:
+    - "? A retelling should leave out | *tiny details | the problem | the ending :: Keep the big events."
+o:
+- t: The Story Theatre
+  id: story-theatre
+  m: 15
+  set: A short fable or picture book the child hasn't read, toys or puppets. Read it together once, then step back.
+  ask: Put on a puppet show of the story. Introduce the characters and setting, show the problem and how it's solved, give each character a different voice, and finish by telling the audience the story's lesson.
+  mat: [A short fable or picture book, Toys or puppets]
+  tw: Now tell the same story again from the villain's point of view. How does it change?
+  r: ['Shows beginning, problem, events and ending in order.', 'Retells from another point of view with that character''s feelings and reasons.', 'States the central message in own words and uses different voices.']

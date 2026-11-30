@@ -1,0 +1,64 @@
+t: Ecosystems, Food Webs & Energy Flow
+id: ecosystems
+qtr: 4
+idea: Energy flows from the sun through producers, consumers and decomposers, and every link matters.
+std: ['NGSS: 2-LS4 / 5-LS2', 'Cambridge: Stage 3-4 Be', 'IB PYP: Sharing the Planet', 'NGSS: 5-PS3-1 (stretch) Energy in animals'' food was once energy from the Sun', 'Singapore Primary Science: Interactions — food chains and food webs']
+p:
+- t: Producers, Consumers & Decomposers
+  id: producers-consumers-decomposers
+  d: 2
+  tags: [ecosystems, energy, decomposers]
+  int: [nature, animals]
+  hook: Where does the energy in your breakfast come from? Follow it back far enough and you'll always end up at the Sun!
+  idea: Almost all energy in living things starts with the **Sun**. **Producers** (plants and algae) use sunlight to **make their own food**. **Consumers** (animals) get energy by **eating** plants or other animals. **Decomposers** (worms, mushrooms, bacteria) break down dead things and waste into **nutrients** that go back into the soil for plants. Without decomposers, dead leaves would pile up forever.
+  cpa: [Dig gently in a compost heap or leaf pile and look for decomposers (wash hands after)., 'Draw a circle: Sun → plant → animal → decomposer → soil → plant.', 'Producers make, consumers eat, decomposers recycle.']
+  k: [Every living thing needs energy. Let's follow it all the way back to where it starts!, 'ask: You ate cereal. Where did the grain get its energy? Where did the plant get it?', 'do: With a grown-up, look under a log or in a leaf pile. Find a worm, beetle or mushroom. Wash your hands after!', 'Those are decomposers, nature''s recyclers. They turn dead stuff back into food for plants!']
+  tip: A small worm bin or compost jar makes decomposition visible over weeks.
+  q: ['? What would happen if all decomposers disappeared? | *Dead leaves and logs would pile up and soil would lose nutrients | Trees would grow faster | Nothing :: Decomposers recycle nutrients.', '~ Sort | Producers: oak tree, grass, algae / Consumers: rabbit, hawk / Decomposers: mushroom, worm :: Make, eat, recycle.', '? Almost all energy in food chains starts with | water | *the Sun | soil :: Plants capture sunlight.']
+  r: ['? A plant is a | *producer | consumer | decomposer :: It makes food from sunlight.']
+- t: Food Webs & Trophic Cascades
+  id: food-webs
+  d: 4
+  xp: 15
+  tags: [ecosystems, food_webs, systems_thinking, decomposers]
+  int: [animals, nature]
+  hook: When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?
+  idea: 'Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.'
+  k: ["In nature, everyone is connected. Change one animal, and the whole web wiggles!", "do: Draw grass, a rabbit, a deer, a fox and a wolf on paper. Draw arrows from food to the animal that eats it.", "ask: What would happen to the deer if all the wolves disappeared?", "Lots of deer would eat all the young trees by the river. With no tree roots, the riverbanks wash away!", "ask: So how could wolves change a river? Can you tell the whole chain?", "Scientists call this a trophic cascade. Every link in a food web matters."]
+  narr: The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!
+  tip: 'Build a web with yarn: each family member is a creature holding strings. ''Remove'' one and see who feels the tug.'
+  pre: []
+  q: ['> Order this food chain from the sun to the top predator. | Sun | Grass | Rabbit | Fox :: Energy flows from the sun upward.', '? If all the frogs in a pond disappeared, what might happen to the insects they eat? | *Insects could increase a lot | Insects would vanish too :: Fewer predators, more prey.', '? Wolves eat deer, and deer eat young saplings. If all the wolves disappear, what happens to the forest over 10 years? | *Deer boom, saplings get eaten, the forest thins | Nothing changes | The forest grows faster :: A trophic cascade: losing a predator ripples down.', '? Which is a decomposer? | *Mushroom | Hawk | Deer :: Fungi break down dead material.', '@ Pick an animal you love. What does it eat, what eats it, and what would change if it disappeared? | Names food and predator correctly | Describes at least one ripple effect | Uses words like producer, consumer or decomposer', '? In California coastal waters: Kelp -> Sea Urchins -> Sea Otters. If Sea Otters return and grow in number, what happens to the Kelp forest? | *Kelp grows healthier because otters keep urchin numbers in check. | Kelp disappears completely. | Otters eat all the kelp. | Nothing changes. :: More otters = fewer urchins = more surviving kelp! ;; More otters = fewer urchins = more surviving kelp!']
+  r: ['? Plants are called producers because… | *they make food from sunlight | they eat animals :: Photosynthesis.']
+- t: Adaptations & Human Stewardship
+  id: adaptations-human-stewardship
+  d: 3
+  tags: [ecosystems, adaptations, conservation]
+  int: [animals, nature]
+  hook: A pelican's beak is a fishing net. A duck's feet are paddles. A polar bear wears a built-in winter coat. How did animals get such perfect tools?
+  idea: '**Adaptations** are features that help a living thing **survive** in its habitat. **Body** adaptations: a pelican''s **pouch**, webbed **feet**, thick **fur**, **camouflage**. **Behaviour** adaptations: **migrating** south, **hibernating**, hunting at night. People can **help** or **harm** habitats; **stewardship** means protecting them: cleaning up litter, saving water, planting native plants.'
+  cpa: ['Try picking up beans with tweezers, a spoon and chopsticks: ''beaks'' for different foods.', Draw an animal and label three adaptations., Body + behaviour adaptations; people as stewards.]
+  k: [Animals have built-in tools that help them survive. Let's test some 'beaks'!, 'do: Spread beans and rice on a plate. Try picking them up with tweezers, a spoon and a clothes peg.', 'ask: Which ''beak'' worked best for beans? For rice? Why do birds have different beaks?', 'We can help animals too, by cleaning up litter and planting flowers for bees. That''s being a steward!']
+  tip: The beak-tool game is a classic and genuinely shows why adaptations fit food.
+  q: ['? A duck''s webbed feet are an adaptation for | flying | *swimming | climbing :: Paddles for water.', '~ Sort | Body adaptation: thick fur, sharp claws / Behaviour adaptation: migrating, hibernating :: Body parts vs actions.', '? Which helps a habitat? | dropping litter | *planting native flowers | wasting water :: That''s stewardship.', '@ Name one adaptation of a bird or sea animal and how it helps. | Names the feature | Says what it does | Links it to survival']
+  r: ['? Camouflage helps an animal | *hide | swim | sleep :: Blend into the background.']
+- t: Habitats Full of Life
+  id: habitats-biodiversity
+  d: 2
+  tags: [ecosystems, habitats, biodiversity]
+  int: [nature, animals]
+  hook: Lift a rock in the garden. Count the creatures. Now count a rock on a sidewalk. Why so different?
+  idea: A **habitat** is a home that gives living things **food, water, shelter and space**. Different habitats (ocean, forest, desert, pond, backyard) hold **different** plants and animals. **Biodiversity** means **how many different kinds** of living things live in a place. More biodiversity usually means a **healthier** habitat that recovers better from problems.
+  cpa: ['Do a ''bio-blitz'': count different living things in one square metre of garden and one of pavement.', Make a tally chart of kinds found in each place., Habitat = food + water + shelter + space.]
+  k: [Let's be scientists and count life in two different places!, 'do: Make a square with string on grass or soil. Count every different kind of plant or bug you see inside it.', 'do: Now make the same square on a sidewalk or patio. Count again.', 'ask: Which place had more kinds of living things? Why do you think so?']
+  tip: A 10-minute bio-blitz is real field science. Count kinds, not individuals.
+  q: ['? A habitat gives living things | *food, water, shelter and space | only sunshine | toys :: Their basic needs.', '? Biodiversity means | how big animals are | *how many different kinds of living things live somewhere | how much it rains :: Variety of life.', '? Which probably has more biodiversity? | *a rainforest | a parking lot :: Many habitats and food sources.']
+  r: ['? A pond is a | *habitat | producer | food chain :: A home for living things.']
+o:
+- t: The Baylands Ecologist
+  id: baylands-ecologist
+  set: 'Lay out: iPhone camera (optional); Paper and colored pencils. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Take a short walk to the Foster City Lagoon, Leo J. Ryan Park, or Bay Trail (or your backyard). Spot/photograph 3 living (biotic) organisms and 2 non-living (abiotic) factors, then draw a local mini food web showing how energy flows from the Sun through them.
+  mat: [iPhone camera (optional), Paper and colored pencils]
+  tw: Suppose plastic trash washes into the lagoon. Point to where in your food web it causes harm and propose 1 practical action our family or city can take.
+  r: [Correctly labels biotic/abiotic factors and draws arrows pointing in the direction of energy flow (Sun -> Producer -> Consumer)., Traces human impact realistically and suggests an actionable conservation step., 'Uses producer, consumer, decomposer, and adaptation accurately.']

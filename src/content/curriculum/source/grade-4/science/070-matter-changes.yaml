@@ -1,0 +1,65 @@
+t: Matter & Its Changes
+id: matter-changes
+qtr: 4
+idea: All matter is made of particles too small to see. Matter has measurable properties, and its total weight is conserved in any change. Some changes are reversible (melting, dissolving) and some make new substances (rusting, baking).
+std: ['NGSS: 5-PS1-1 Matter is made of particles too small to be seen', 'NGSS: 5-PS1-2 Weight is conserved in changes', 'NGSS: 5-PS1-3 Identify materials by properties', 'NGSS: 5-PS1-4 Mixing substances can form new substances', 'Cambridge Primary Science: Stage 5–6 Chemistry — states of matter, reversible and irreversible changes, solutions', 'Singapore Primary Science: Diversity of materials; Cycles — changes of state', 'IB PYP: How the world works — materials and change']
+p:
+- t: Evidence for Invisible Particles
+  id: evidence-particles
+  d: 4
+  m: 15
+  tags: [particle_model, matter, evidence, gases, dissolving]
+  int: [science, mystery]
+  hook: You learned in Grade 2 that everything is made of tiny particles. But nobody can see them. So how do scientists know they're really there?
+  idea: 'Scientists use **evidence** for things too small to see. **Air has mass**: a pumped-up ball weighs more than a flat one, so the air inside is made of **something**. **Gases can be squeezed**: push a syringe of air and it gets smaller, because particles have **space** between them. **Smells spread** across a room: particles **move** on their own. **Sugar disappears** in water but the water tastes sweet and weighs more: the sugar broke into particles **too small to see**. A good **model** of matter must explain all of this: tiny particles, always moving, with gaps between them.'
+  k: ['Nobody can see particles. So how do we know they''re there? Let''s gather evidence like real scientists!', 'do: Weigh a flat ball on a kitchen scale. Pump it up and weigh it again.', 'ask: Did it get heavier? What does that tell you about air?', 'do: Cover the end of a syringe and push the plunger. Then try it filled with water.', 'ask: Why can you squeeze the air but not the water? What does that tell you about the gaps between particles?', 'do: Spray a little perfume in one corner. How long until someone across the room smells it? What does that tell you about particles?']
+  cpa: ['Ball weighing, syringe squeezing, smell spreading, sugar dissolving.', 'Evidence table: observation → what it shows about particles.', 'Particles: tiny, moving, with gaps.']
+  tip: Builds on Grade 2 'The Molecular Dance' by asking for evidence. NGSS 5-PS1-1 asks for a model that matter is made of particles too small to be seen.
+  pre: ['science:states-of-matter']
+  q: ['? A pumped-up ball weighs more than a flat one. This shows… | *Air has mass | Balls get heavier when old | Air weighs nothing :: Air is matter. ;; What did you add?', '? Why can you squeeze air in a syringe but not water? | *Gas particles have bigger gaps between them | Water is magic | Air isn''t matter :: Space between particles.', '? A smell spreads across a room with no wind. This shows particles… | *Move on their own | Are very heavy | Stay still :: Particles are always moving.', '? Sugar disappears in water, but the water weighs more and tastes sweet. The sugar is… | Destroyed | *Still there as tiny particles | Turned into air :: Dissolved, not gone.', '@ Give two pieces of evidence that matter is made of tiny moving particles. | Two valid observations | Explains what each shows | Uses the particle idea']
+  r: ['? A scientific model must… | *Explain the evidence | Be easy to see :: Fit the observations.']
+- t: Properties & Identifying Materials
+  d: 3
+  tags: [properties, density, solubility, materials]
+  int: [detective, cooking]
+  hook: Salt and sugar both look like white crystals. Without tasting, how could a scientist tell them apart?
+  idea: 'Materials can be identified by **properties**: colour, hardness, **magnetism**, **conductivity**, **solubility** (does it dissolve?), how it reacts, and **density** (does it float or sink?). Scientists measure properties instead of guessing.'
+  cpa: ['Test 5 white powders (salt, sugar, baking soda, flour, cornstarch) with water, vinegar and iodine.', Build a properties table with tick marks., Properties are clues; tests are evidence.]
+  k: ["Today you're a detective. Your clues are properties, not guesses!", "ask: Salt and sugar look the same. Which senses can we use safely, and which tests could we do instead of tasting?", "do: Set out 5 white powders. Test a pinch of each with water, then with vinegar. Record what happens in a chart.", "do: With a grown-up, add a drop of iodine to each. Write what changes colour.", "ask: Which powder fizzed? Which turned dark? How could you now name a mystery powder?", "Scientists identify materials by measuring properties: dissolving, fizzing, magnetism, conducting, floating or sinking."]
+  tip: Turn it into a 'mystery powder' case. He gets a sample and the evidence table, and must name it.
+  q: ['? Baking soda fizzes in vinegar but flour doesn''t. This is a | *property that helps identify it | coincidence | colour property | magnetic property :: Reactions are properties.', '~ Sort by test result | Dissolves in water: salt, sugar / Does not dissolve: sand, flour :: Solubility.', '? An ice cube floats in water because ice is | *less dense than water | heavier | magnetic | hot :: Less dense floats.']
+  r: ['? Which property would separate iron filings from sand? | *Magnetism | Colour | Smell | Taste :: A magnet pulls iron.']
+  id: properties-identifying-materials
+- t: Conservation of Mass
+  d: 4
+  tags: [conservation_of_mass, measurement, chemical_change]
+  int: [cooking, science_magic]
+  hook: When sugar dissolves in tea, it seems to vanish. Did the sugar's weight disappear too?
+  idea: 'In any change, **mass is conserved**: the total weight before equals the total weight after, as long as nothing escapes. Dissolved sugar is still there, spread as particles. If a gas escapes (fizzing), the open container weighs less, but a sealed one doesn''t.'
+  cpa: ['Weigh water and salt separately, then mixed.', Seal baking soda and vinegar in a bottle with a balloon; weigh before and after., Mass before = mass after.]
+  k: ["When sugar disappears in tea, is it really gone? Let's use a scale to find out!", "do: Weigh a cup of water. Weigh a spoonful of salt. Write both numbers and add them.", "ask: Predict: after you stir the salt in, will the cup weigh less, the same, or more?", "do: Stir the salt in until you can't see it. Weigh the cup again.", "The total stays the same! The salt is still there, just spread out into tiny particles.", "ask: If you mixed vinegar and baking soda in an open cup, would the weight stay the same? Where could some mass escape?"]
+  tip: The sealed vs. open fizz test is a powerful 'aha'. Use a kitchen scale in grams.
+  q: ['# 200 g of water and 30 g of salt are mixed. What is the total mass? = 230 g :: Mass is conserved.', '? An open cup of fizzing baking soda and vinegar weighs less afterward because | *gas escaped into the air | mass was destroyed | it got colder | the scale broke :: Seal it and the mass stays.', '@ Explain where the sugar ''went'' when it dissolved. | Still there as tiny particles | Mass is the same | Evidence such as taste or weight']
+  r: ['? In a sealed container, a reaction''s total mass | *stays the same | increases | decreases | vanishes :: Conservation of mass.']
+  id: conservation-mass
+- t: Mixing to Make New Substances
+  id: mixing-new-substances
+  d: 4
+  m: 15
+  tags: [chemical_change, reactions, fair_test, evidence, conservation]
+  int: [food, science]
+  hook: Mix milk and vinegar and you get lumps you can mould into a plastic-like bead. Is that a new substance, or just milk in disguise? How could you prove it?
+  idea: 'In Grade 2 you sorted changes into reversible and irreversible. Now **investigate like a chemist**: when you mix two substances, did a **new substance** form? Evidence: **new properties** (a solid forming from two liquids, a new colour, a gas, a smell), **energy change** (gets warm or cold), and **can''t easily be separated** back. Run a **controlled test**: mix each substance with water as a **control**, then mix them together. Compare. **Warm milk + vinegar** forms **casein** curds, an early **plastic**. Mass is still **conserved** in a closed container, even when new substances form.'
+  k: [Let's investigate like real chemists and prove whether something new is made!, 'do: With your grown-up, warm half a cup of milk and stir in 1 tablespoon of vinegar. Watch closely.', 'ask: What new thing formed? Does it look like milk or vinegar anymore?', 'do: As a control, mix milk with water in another cup. Compare the two cups.', 'ask: Why do scientists use a control? What does it prove?', 'do: Strain the curds, press them into a shape and let it dry for two days. Is it a new material with new properties?']
+  cpa: [Milk-plastic experiment with a water control., 'Evidence chart: new solid? colour? gas? temperature change? separable?', Two substances → new properties = new substance.]
+  tip: Adult handles warm milk. The control cup is what makes this a real investigation. Builds on Grade 2 mixtures and reactions. NGSS 5-PS1-4.
+  pre: [evidence-particles, conservation-mass, 'science:mixtures-reactions']
+  q: ['? Which is evidence that a new substance formed? | *A solid appears when two liquids mix | The mixture is in a different cup | You stirred it :: New properties.', '? Why mix milk with plain water as well? | *As a control to compare against | To make more milk | For no reason :: Controls show what changed. ;; What does the water cup prove?', '? In a sealed bag, baking soda and vinegar fizz. The total mass… | Goes down | *Stays the same | Doubles :: Conservation of mass.', '? Which is NOT a sign of a chemical change? | A gas forms | Temperature changes | *The substance changes shape only :: Shape change is physical.', '@ Design a test to find out if mixing two kitchen liquids makes a new substance. | Uses a control | Lists observations to look for | Explains what would count as evidence']
+  r: ['? Milk plastic is made of… | *Casein from milk | Vinegar only :: A milk protein.']
+o:
+- t: The Mystery Powder Case
+  set: Label 3 cups A, B and C with salt, baking soda and cornstarch (unknown to the student). Provide water, vinegar, a dropper, magnifying glass and a properties chart.
+  ask: Identify the three mystery powders using tests, not taste. Record the evidence and explain each conclusion.
+  mat: [3 labelled cups of white powders, Water, Vinegar, Droppers, Magnifying glass, Properties chart]
+  tw: A new powder D fizzes in vinegar and dissolves in water. Your chart says that's baking soda, but a friend thinks it's a mixture of two powders. How would you test that?
+  r: [Correctly identifies all three with a recorded test for each., 'Designs a test that separates mixtures, such as adding water first then vinegar.', 'Explains with properties, physical vs. chemical, and evidence.']

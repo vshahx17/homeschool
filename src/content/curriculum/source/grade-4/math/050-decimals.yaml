@@ -1,0 +1,89 @@
+t: Decimals & Money
+id: decimals
+qtr: 3
+idea: Decimals are fractions with tenths and hundredths units, written in place-value columns to the right of the ones.
+std: ['CCSS: 4.NF.C.5-7 Decimal notation and comparison', 'CCSS: 5.NBT.A.3 (extension) Thousandths', 'CCSS: 5.NBT.B.7 (extension) Add and subtract decimals', 'Singapore Dimensions: 4B Decimals', 'Cambridge Primary: Stage 5 Decimals']
+p:
+- t: Tenths & Hundredths
+  d: 3
+  tags: [decimals, place_value, fractions]
+  int: [sports]
+  hook: Olympic sprinters win by 0.01 seconds — one hundredth. How tiny is that?
+  idea: 'Place value continues right of the decimal point: **tenths**, then **hundredths**. `0.7 = 7/10`, `0.07 = 7/100`, `0.70 = 70/100 = 7/10`.'
+  cpa: ['Shade a 10 × 10 grid: one column = 0.1, one square = 0.01.', Write the place-value chart with ones . tenths hundredths., 0.35 = 35/100 = 3 tenths + 5 hundredths.]
+  k: [Decimals are fractions in disguise!, 'do: On a 10 × 10 grid, shade 7 whole columns. That''s 7 tenths.', 'ask: How many tiny squares did you shade? So 0.7 = 70 hundredths. Is that the same amount?', 'do: Shade just 7 tiny squares on a new grid. That''s 0.07.', 'ask: Which is bigger: 0.7 or 0.07? How do you know?']
+  tip: Money is the best decimal model — dimes are tenths, pennies are hundredths of a dollar.
+  q: ['? 0.6 = | 6/100 | *6/10 | 60/10 | 6 :: Six tenths.', '? Which equals 0.40? | *0.4 | 0.04 | 4.0 | 40 :: Trailing zero adds nothing.', '? 3/100 as a decimal | 0.3 | *0.03 | 3.00 | 0.300 :: Hundredths place.']
+  r: ['? 0.25 means | 25 tenths | *25 hundredths | 2.5 | 25 ones :: Hundredths.']
+  id: tenths-hundredths
+- t: Fractions & Decimals Are Partners
+  id: fractions-decimals-hundredths
+  d: 4
+  m: 13
+  tags: [decimals, fractions, place_value, equivalence]
+  int: [money, sports]
+  hook: A runner's time is 9.58 seconds. Another writes it as 9 and 58/100. Are they saying the same thing?
+  idea: 'Tenths and hundredths can be written as **fractions** or **decimals**: 3/10 = **0.3**, 47/100 = **0.47**. Since 1 tenth = 10 hundredths, 3/10 = 30/100, so 0.3 = **0.30**. That lets you add tenths and hundredths: `3/10 + 4/100 = 30/100 + 4/100 = 34/100 = 0.34`. Some fractions have friendly decimals: 1/2 = 0.5, 1/4 = 0.25, 3/4 = 0.75, 1/5 = 0.2.'
+  cpa: [Shade 3 columns and 4 extra squares on a hundred grid; write it as a fraction and a decimal., Show 0.3 = 0.30 with tenth strips and hundredth squares on a grid., Tenths ×10 → hundredths; 0.3 = 30/100.]
+  k: [Fractions and decimals are two ways to write the same amount!, 'do: Shade 3 whole columns on a hundred grid. What fraction of the grid is that? Write it as a decimal.', 'ask: How many small squares did you shade? So 3 tenths is how many hundredths?', 'do: Shade 4 more single squares. Write the total as a fraction out of 100 and as a decimal.', 'ask: Why is 3/10 + 4/100 not 7/110?', 'do: Write 1/2, 1/4 and 3/4 as decimals using money as a clue.']
+  tip: CCSS 4.NF.C.5–6. Money (quarters, dimes, pennies) is the best bridge.
+  pre: [tenths-hundredths, adding-fractions-like-units]
+  q: ['? 47/100 written as a decimal is | 4.7 | *0.47 | 47.0 | 0.047 :: 47 hundredths.', '# 3/10 + 4/100 = ?/100 = 34 :: 30/100 + 4/100.', '? Which is equal to 0.6? | 6/100 | *60/100 | 1/6 | 0.06 :: 6 tenths = 60 hundredths. ;; How many hundredths are in one tenth?', '? 3/4 as a decimal is | 0.34 | *0.75 | 3.4 | 0.43 :: 3 quarters = 75 cents.', '@ Explain why 0.5 and 0.50 are the same number. | 5 tenths = 50 hundredths | Same point on a number line | Money example']
+  r: ['? 0.25 as a fraction is | *1/4 | 1/25 | 25/10 | 2/5 :: 25/100 = 1/4.']
+- t: Comparing & Ordering Decimals
+  d: 3
+  tags: [decimals, comparison, number_line]
+  hook: Is 0.5 bigger than 0.45? Lots of adults get this wrong because 45 looks bigger than 5.
+  idea: 'Line up the decimal points and compare place by place, or rewrite with the same number of digits: `0.50 vs 0.45` → 50 hundredths > 45 hundredths. More digits doesn''t mean bigger.'
+  k: [More digits doesn't always mean bigger!, 'ask: Which is bigger: 0.5 or 0.45? Many people get this wrong!', 'do: Write both with two digits: 0.50 and 0.45. Now compare.', 'do: Shade both on hundredths grids to prove it.', 'ask: Why can adding a 0 at the end of 0.5 help you compare?']
+  tip: 'Use money: 50 cents vs 45 cents. The misconception disappears.'
+  q: ['? Biggest? | 0.45 | *0.5 | 0.405 | 0.09 :: 0.50 is greatest.', '> Order smallest to largest | 0.09 | 0.2 | 0.25 | 0.3 :: Compare tenths first.', '? 1.07 vs 1.7 | 1.07 is bigger | *1.7 is bigger | equal | can''t tell :: 1.70 > 1.07.']
+  r: ['? Smallest? | 0.8 | *0.08 | 0.18 | 0.81 :: 8 hundredths.']
+  id: comparing-ordering-decimals
+- t: Rounding Decimals
+  id: rounding-decimals
+  d: 4
+  m: 12
+  tags: [decimals, rounding, estimation, number_line]
+  int: [sports, money, science]
+  hook: Your stopwatch says 12.68 seconds. The sports report says 12.7. Did someone get it wrong?
+  idea: 'Rounding decimals works like rounding whole numbers: find the two **landmarks** and see which is closer. To round 12.68 to the nearest **tenth**, it sits between 12.6 and 12.7; it''s closer to **12.7**. To the nearest **whole number**, 12.68 is between 12 and 13, closer to **13**. Halfway (12.65) rounds **up**. Rounding prices to the nearest dollar is a quick way to estimate a shopping total.'
+  cpa: ['Mark 12.6, 12.65 and 12.7 on a zoomed-in number line and place 12.68.', Draw number lines for rounding to the nearest whole and the nearest tenth., 'Look at the next place to the right: 5 or more rounds up.']
+  k: [Let's zoom in on the number line to round decimals!, 'do: Draw a number line from 12.6 to 12.7. Mark the halfway point. Where does 12.68 go?', 'ask: Is 12.68 closer to 12.6 or 12.7?', 'do: Now draw a line from 12 to 13. Where is 12.68? Round it to the nearest whole number.', 'ask: Why do sports reports round times? When would you NOT want to round?', 'do: Round 5 prices from a receipt to the nearest dollar and estimate the total.']
+  tip: Singapore 4B rounds decimals to whole numbers and to 1 decimal place.
+  pre: [comparing-ordering-decimals, rounding-any-place]
+  q: ['? 12.68 rounded to the nearest tenth is | 12.6 | *12.7 | 13 | 12.8 :: Closer to 12.7.', '# 7.49 rounded to the nearest whole number is ? = 7 :: Less than halfway to 8.', '? 3.45 rounded to the nearest tenth is | 3.4 | *3.5 | 3 | 4 :: Halfway rounds up. ;; Is it exactly halfway?', '# Prices $2.89, $4.15 and $6.95. Round each to the nearest dollar and add. = 14 :: 3 + 4 + 7.', '@ Explain how you round 8.36 to the nearest tenth. | Between 8.3 and 8.4 | Looks at hundredths | 8.4']
+  r: ['# 9.51 rounded to the nearest whole number = ? = 10 :: More than halfway.']
+- t: Adding & Subtracting Decimals
+  d: 4
+  tags: [decimals, addition, subtraction, money]
+  int: [markets]
+  hook: Your shopping cart has $3.75, $12.40 and $0.99. Will $20 cover it?
+  idea: 'Line up the **decimal points** so tenths add to tenths and hundredths to hundredths. Fill empty places with zeros: `12.4 = 12.40`. `3.75 + 12.40 + 0.99 = 17.14`.'
+  k: ['Line up the decimal points, and decimals add just like whole numbers!', 'do: Add $3.75 + $12.40 using play money.', 'ask: Why must tenths line up with tenths, and hundredths with hundredths?', 'do: Now write it on paper with the decimal points lined up. Fill empty places with zeros.', 'ask: Estimate first: about $4 + $12. Is your answer close?']
+  tip: Real receipts make great practice — check the store's maths!
+  q: ['# 3.75 + 12.40 + 0.99 = ? = 17.14 :: Line up the points.', '# 10 − 3.45 = ? = 6.55 :: 10.00 − 3.45.', '? 2.5 + 0.35 = | 0.60 | 2.40 | *2.85 | 5.85 :: 2.50 + 0.35.']
+  r: ['# 5.2 − 1.75 = ? = 3.45 :: 5.20 − 1.75.']
+  id: adding-subtracting-decimals
+- t: Multiplying Decimals by Whole Numbers
+  id: decimals-times-whole
+  d: 4
+  m: 13
+  x: 1
+  tags: [decimals, multiplication, money, extension]
+  int: [money, cooking]
+  hook: Juice boxes cost $0.85 each. You need 6 for a picnic. Will $5 be enough?
+  idea: 'Multiply a decimal by a whole number by thinking in **hundredths** (or cents): 6 × 0.85 = 6 × 85 hundredths = **510 hundredths** = **5.10**. Or use partial products: 6 × 0.80 + 6 × 0.05 = 4.80 + 0.30 = **5.10**. **Estimate** to place the decimal point: 6 × 0.85 is a bit less than 6 × 1 = 6, so 5.10 makes sense (not 51 or 0.51). So $5 is **not quite** enough.'
+  cpa: [Lay out 6 groups of 85 cents in coins and count up., Draw 6 hundred grids each with 85 squares shaded and count., Decimal × whole = (hundredths × whole) ÷ 100.]
+  k: [Let's multiply decimals using money as our secret helper!, 'ask: Estimate: 6 juice boxes at about $1 each is about how much? So 85 cents each is a bit less than what?', 'do: Lay out 6 groups of 85 cents with coins (or draw them). Count the total.', 'do: Now multiply 6 × 85 and turn the answer back into dollars.', 'ask: Where should the decimal point go? How does your estimate help?', 'ask: Will $5 be enough? How much more do you need?']
+  tip: CCSS 5.NBT.7 extension; Singapore 4B. Always estimate to place the point, never 'count decimal places' as a trick.
+  pre: [adding-subtracting-decimals, fractions-decimals-hundredths]
+  q: ['# 6 × 0.85 = ? = 5.1 :: 510 hundredths.', '# 4 × 2.35 = ? = 9.4 :: 8 + 1.4.', '? 7 × 0.9 is | 63 | *6.3 | 0.63 | 0.063 :: A bit less than 7. ;; Is 0.9 more or less than 1?', '# Pencils cost $1.25 each. How much for 8 pencils, in dollars? = 10 dollars :: 8 × 1.25.', '@ Explain how estimating helps you place the decimal point in 3 × 4.6. | Estimate about 15 | Answer 13.8 | Explains why not 138']
+  r: ['# 5 × 0.4 = ? = 2 :: 20 tenths.']
+o:
+- t: The Corner Store Cashier
+  set: Make a price list — milk $3.49, bread $2.75, apples $4.20, juice $1.99 — and play money.
+  ask: A customer buys one of each and pays with a $20 bill. Ring it up, count back the change using the fewest coins and bills, and explain your method.
+  mat: [Price list, Play money including coins]
+  tw: The customer has a coupon for $0.75 off any item over $4. Recalculate the change.
+  r: ['Total $12.43, change $7.57.', Applies coupon to apples → change $8.32., Counts up change efficiently and explains place value.]

@@ -1,0 +1,74 @@
+t: Measured 3D Design
+id: measured-cad
+qtr: 3
+idea: Real-world objects need exact measurements. Designers measure, plan with tolerances, and combine shapes precisely in CAD.
+std: ['Cambridge Primary Mathematics: Stage 4 Geometry — 2D views of 3D shapes, rotation and reflection', 'ISTE: 4a Innovative Designer — design process', 'Cambridge Primary Computing: Stage 4 Design', 'CCSS: 3.MD.B.4 Measure lengths (applied)', 'IB PYP: Design cycle']
+p:
+- t: Measuring Like an Engineer
+  d: 3
+  tags: [measurement, cad, precision]
+  int: [building, inventing]
+  hook: You design a cap for a marker. It prints beautifully — and doesn't fit. What went wrong?
+  idea: Measure with a ruler or **calipers** in **millimeters**. Record every dimension on a sketch. Add **tolerance** (a little extra space, ~0.3–0.5 mm) so parts fit together after printing.
+  cpa: ['Measure a marker''s diameter with a ruler, then calipers.', Sketch the cap with labelled mm dimensions., Inner diameter = marker diameter + 0.4 mm.]
+  k: ['Engineers measure super carefully, down to the millimetre!', 'do: Measure a pencil, an eraser and a phone in millimetres. Write each number on a sketch.', 'ask: Why might a hole need to be a tiny bit bigger than the pencil that goes in it?', That extra space is called tolerance. About half a millimetre helps parts fit after printing!, 'do: Measure the same object three times. Are all three numbers the same?']
+  tip: Cheap plastic calipers are worth it. Measuring becomes a game.
+  q: ['# A pencil is 7.0 mm wide. With 0.5 mm tolerance, the hole should be how wide? = 7.5 :: 7.0 + 0.5.', '? Why add tolerance? | to save plastic | *so parts fit despite small printing errors | for colour | it''s required by law :: Printed parts vary slightly.', '# 1 cm = how many mm? = 10 :: Metric conversion.']
+  r: ['? Calipers measure | weight | *small distances precisely | temperature | time :: Precise length.']
+  id: measuring-like-engineer
+- t: Front, Top & Side Views
+  id: orthographic-views
+  d: 3
+  m: 13
+  tags: [cad, drawing, views, spatial_reasoning]
+  int: [building, art, puzzles]
+  hook: Look at a mug from the front, the top and the side. Each view looks totally different. How do engineers draw one object so anyone can build it?
+  idea: 'Engineers draw **orthographic views**: the **front**, **top** and **side** of an object, each drawn flat as if you looked straight at it. Together they show every **dimension**: front gives width and height, top gives width and depth, side gives depth and height. Holes and hidden edges are shown with **dashed lines**. In CAD you can switch views with the **view cube**. Turning 3D objects into 2D views (and back) builds powerful **spatial reasoning**.'
+  cpa: [Build a small shape from 5 LEGO bricks; draw its front, top and side views on grid paper., 'Swap drawings with someone; can they build your shape from the views alone?', Front = width × height; top = width × depth; side = depth × height.]
+  k: [Engineers draw objects from three directions. Let's try it!, 'do: Build a shape from 5 LEGO bricks. Look at it from the front, from the top and from the side.', 'do: Draw each view on grid paper, flat, like you''re looking straight at it.', 'ask: Which view shows how tall it is? Which shows how deep?', 'do: Give your three drawings to your grown-up. Can they build the same shape?', 'do: In Tinkercad, click the view cube to see the front, top and side of a model.']
+  tip: Strong link to Grade 3 math nets and Grade 4 CAD. Cambridge Stage 4/5 visualising 3D.
+  pre: [measuring-like-engineer, 'math:nets-of-solids']
+  q: ['? The top view of a cylinder (like a can) is a | *circle | rectangle | triangle | square :: Looking down.', '? The front view of a cube is a | *square | circle | triangle | hexagon :: Every face is a square.', '? Hidden edges in technical drawings are shown with | *dashed lines | thick red lines | dots | stars :: Dashes mean hidden. ;; How do you show an edge you can''t see?', '@ Describe the front, top and side views of a mug. | Front: rectangle with handle | Top: circle (and handle) | Side: rectangle']
+  r: ['? Which view shows width and depth? | front | side | *top | none :: Looking down.']
+- t: Grouping, Holes & Alignment
+  d: 3
+  tags: [cad, tinkercad, boolean_operations]
+  hook: A cookie cutter is just a shape with a hole the same shape inside it. Can you make one in 3D?
+  idea: In Tinkercad, **holes** subtract from solids when **grouped** (boolean operations). The **align** tool centres shapes exactly. **Workplanes** let you build on angled faces.
+  k: ['In CAD, you can carve, combine and line things up perfectly!', 'do: In Tinkercad, place a cylinder and a smaller "hole" cylinder. Select both.', 'do: Use the Align tool to centre them exactly. Then group them. What did you make?', 'ask: Why is Align better than dragging by eye?', 'do: Try a workplane: drop it on a slanted face and build something on it.']
+  tip: Make a cookie cutter of his initial and actually use it with play-dough.
+  q: ['? Grouping a solid with a hole shape | adds them | *cuts the hole out of the solid | colours them | deletes both :: Subtraction.', '? To centre a hole inside a box precisely, use | eyeballing | *the align tool | zoom | colour :: Exact alignment.', '@ Describe how you''d make a ring in Tinkercad. | Cylinder | Smaller cylinder hole | Align and group']
+  r: ['? A workplane lets you | *build on any surface or angle | print faster | measure weight | change colour :: Placement.']
+  id: grouping-holes-alignment
+- t: Rotate, Mirror & Duplicate
+  id: cad-transform-tools
+  d: 3
+  m: 12
+  tags: [cad, transformations, symmetry, efficiency]
+  int: [art, building, games]
+  hook: You need 8 identical spokes evenly spaced around a wheel. Placing each one by hand would take ages and never line up. What's the shortcut?
+  idea: 'CAD tools can **transform** shapes precisely. **Rotate** turns a shape by an exact angle (for 8 spokes, 360 ÷ 8 = **45°** each). **Mirror** flips a shape across a line, perfect for **symmetrical** designs like a car or a face. **Duplicate** (Ctrl+D in Tinkercad) copies a shape **and repeats the last move**, so you can make patterns quickly: duplicate, rotate 45°, duplicate, duplicate… These are the same transformations as reflections and rotations in maths.'
+  cpa: [Fold paper and cut a symmetrical shape to see mirroring., 'In Tinkercad, make one spoke and use duplicate-and-rotate to make a full wheel of 8.', Angle per copy = 360° ÷ number of copies.]
+  k: [CAD has super powers for copying and turning. Let's build a wheel!, 'ask: If you want 8 spokes spread evenly around a circle, how many degrees apart should they be?', 'do: In Tinkercad, make one long thin box as a spoke. Duplicate it and rotate the copy 45 degrees.', 'do: Keep pressing duplicate. Does Tinkercad repeat the turn for you?', 'do: Make half a butterfly, then use mirror to make the other half.', 'ask: Where have you seen reflections and rotations before? (Hint: maths!)']
+  tip: Links to Grade 3 math reflection-grid and Grade 4 angles. Duplicate-repeat is Tinkercad-specific; other CAD tools use 'pattern'.
+  pre: [grouping-holes-alignment, 'math:reflection-grid']
+  q: ['# For 8 evenly spaced spokes, how many degrees apart is each? = 45 :: 360 ÷ 8.', '? To make a perfectly symmetrical design you can model half and | *mirror it | delete it | rotate it 10° | make it a hole :: Reflection.', '# For 6 evenly spaced petals, how many degrees apart? = 60 :: 360 ÷ 6.', '? Duplicate in Tinkercad | *copies a shape and can repeat the last move | deletes a shape | changes the colour only | prints it :: Copy + repeat. ;; What happened when you pressed it again?', '@ Explain how to make a 12-tooth gear quickly in CAD. | Make one tooth | Duplicate and rotate 30° | Repeat']
+  r: ['? Mirror in CAD is like a math | *reflection | addition | fraction | graph :: Flip across a line.']
+- t: Design for a User
+  d: 4
+  tags: [design_thinking, empathy, user_testing]
+  int: [inventing]
+  hook: Grandma has trouble opening jars. A 3D-printed tool could help — but only if it fits her hands, not yours.
+  idea: '**User-centred design** starts by **interviewing** the user, defining their need, sketching several ideas, **prototyping**, and **testing with the user**. The user''s feedback, not your opinion, decides success.'
+  k: ['Great designers ask the user first, not themselves!', 'do: Interview someone in your family about a small problem they have. Ask three questions.', 'ask: What do they really need? Write it in one sentence.', 'do: Sketch three different ideas. Show them to your user and ask which they like and why.', 'ask: Did their answer surprise you? Who decides if the design is a success?']
+  tip: A real user (grandparent, sibling) makes this unforgettable. Prepare 3 interview questions.
+  q: ['> Order the design steps | Interview the user | Define the need | Sketch ideas | Prototype | Test with the user :: User-centred cycle.', '? The best judge of a design for grandma is | *grandma using it | the designer | the printer | a friend :: The user.', '@ Write three interview questions for a user who wants a better pencil holder. | Open questions | About needs | About problems']
+  r: ['? Empathy in design means | *understanding the user''s feelings and needs | making it pretty | making it fast | copying :: User focus.']
+  id: design-user
+o:
+- t: The Custom Fit Challenge
+  set: Choose an object in the house that needs a holder or cap (a toothbrush, a charger cable, a marker).
+  ask: Interview the user, measure the object, design a holder in Tinkercad with tolerances labelled, and explain how it fits.
+  mat: [Ruler or calipers, Tinkercad, Paper for sketches]
+  tw: The user says the holder must also mount on a wall. Add a mounting feature without changing the fit.
+  r: [Accurate measurements with tolerance applied., Adds a mounting feature using holes/workplanes., Explains fit and user needs.]

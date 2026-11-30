@@ -1,0 +1,102 @@
+t: Measurement & Data
+id: measurement-data
+qtr: 4
+idea: Converting units is multiplying or dividing by the conversion factor. Data with fractions can be plotted and analysed to answer real questions.
+std: ['CCSS: 4.MD.A.1-2 Conversions and word problems', 'CCSS: 4.MD.A.3 Area and perimeter formulas', 'CCSS: 4.MD.B.4 Line plots with fractions', 'CCSS: 5.MD.C.3–5 (extension) Volume', 'Singapore Dimensions: 4A Tables and line graphs; composite area', 'Singapore Dimensions: 4B Measurement', 'Cambridge Primary: Stage 5 Measure and Statistics']
+p:
+- t: Converting Units
+  d: 3
+  tags: [measurement, conversion, ratios]
+  int: [sports, travel]
+  hook: A marathon is about 42 kilometres. How many metres is that? How many football fields?
+  idea: 'Bigger unit → smaller unit: **multiply** (1 km = 1,000 m, so 42 km = 42,000 m). Smaller → bigger: **divide**. Make a **conversion table**: 1 ft = 12 in, 1 yd = 3 ft, 1 hr = 60 min, 1 kg = 1,000 g.'
+  k: [Big units and small units can describe the same thing!, 'ask: 1 km is 1,000 m. Is 42 km more or fewer metres?', 'When you change to a smaller unit, you need more of them, so multiply!', 'do: Make a conversion table: feet to inches for 1 to 5 feet.', 'ask: You have 180 minutes. How many hours is that? Did you multiply or divide?']
+  tip: 'Use real contexts: his height in cm and mm, trip distances in km and m.'
+  q: ['# 5 ft = ? in = 60 :: 5 × 12.', '# 3,500 m = ? km (decimal) = 3.5 :: 3,500 ÷ 1,000.', '# 2 h 15 min = ? min = 135 :: 120 + 15.']
+  r: ['# 4 kg = ? g = 4000 :: × 1,000.']
+  id: converting-units
+- t: 'Measurement Problems: Time, Money & Distance'
+  id: measurement-problems-time-money
+  d: 4
+  m: 15
+  tags: [measurement, time, money, distance, word_problems, conversion]
+  int: [travel, sports, food]
+  hook: A train leaves at 9:45 a.m. and the trip takes 2 hours 35 minutes. You also need $3.75 for a snack from your $10. When do you arrive, and how much change do you get?
+  idea: 'Real measurement problems mix **units**: hours and minutes, dollars and cents, km and m. Tips: **convert** to one unit first when you need to (2 h 35 min = 155 min). Use a **number line** for time: 9:45 → 10:00 (15 min) → 12:00 (2 h) → 12:20 (20 min) = 12:20 p.m. For money, line up the **decimal points** ($10.00 − $3.75 = $6.25) or count up. For distances on a map, use a **number line** or bar model. Always write the **unit** in the answer.'
+  k: [Real life is full of measurement problems. Let's plan a trip!, 'do: The train leaves at 9:45 and the trip takes 2 hours 35 minutes. Draw a time number line and hop to the arrival time.', 'ask: What friendly times did you hop to? When do you arrive?', 'do: You have $10.00 and buy a $3.75 snack. Count up from $3.75 to $10.00 to find your change.', 'ask: Why is it important to write the unit with your answer?', 'do: Make up your own trip problem with time and money for your grown-up to solve.']
+  cpa: [Use a clock and play money to act out the trip., Time number line with hops; money counted up in a bar., 'Convert units, solve, label the answer.']
+  tip: Use a real train or bus timetable if you can. CCSS 4.MD.A.2.
+  pre: [converting-units, adding-subtracting-decimals, 'math:elapsed-time-timeline']
+  q: ['? A trip starts at 9:45 a.m. and lasts 2 h 35 min. When does it end? | 11:20 a.m. | *12:20 p.m. | 12:80 p.m. :: 9:45 + 15 min + 2 h + 20 min. ;; Hop to 10:00 first.', '# How much change from $10.00 for a $3.75 snack, in dollars? = 6.25 :: Count up: $3.75 → $4.00 → $10.00.', '# How many minutes are in 2 h 35 min? = 155 :: 120 + 35.', '# A runner runs 2 km 400 m, then 1 km 800 m. How many metres altogether? = 4200 m :: 2,400 + 1,800.', '@ Make and solve a problem that uses both time and money. | Uses two kinds of units | Correct solution | Answer has units']
+  r: ['# 3 quarters and 2 dimes is how many cents? = 95 :: 75 + 20.']
+- t: Area & Perimeter Formulas
+  d: 3
+  tags: [area, perimeter, formulas]
+  hook: A rectangle's area is 48 and its length is 8. Its perimeter? Two formulas, working together.
+  idea: 'Rectangles: **A = l × w**, **P = 2l + 2w** (or 2 × (l + w)). Use them backwards to find a missing side, and split composite shapes into rectangles.'
+  k: [Formulas are shortcuts for things you already know!, 'ask: How do you find the area of a rectangle? How about the perimeter?', 'do: Measure a table. Use A = l × w and P = 2 × (l + w).', 'ask: A rectangle has area 48 and length 8. How can you find the width?', 'do: Draw an L-shaped room. Split it into rectangles and find its area.']
+  q: ['# Area 48, length 8. Perimeter? = 28 :: w = 6, P = 2(8 + 6).', '# A square has perimeter 36. Its area? = 81 :: Side 9.', '# An L-shape: 10 × 4 rectangle plus a 3 × 3 square attached. Total area? = 49 :: 40 + 9.']
+  tip: Have him sketch every problem, even when the picture seems obvious.
+  r: ['# Rectangle 7 × 5. Perimeter? = 24 :: 2 × 12.']
+  id: area-perimeter-formulas
+- t: Area of Composite Shapes
+  id: composite-area
+  d: 4
+  m: 13
+  tags: [area, perimeter, composite_shapes, problem_solving]
+  int: [building, home, sports]
+  hook: Your room is L-shaped and you want new carpet. The formula only works for rectangles. Now what?
+  idea: 'A **composite shape** is made of rectangles joined together. To find its area, **split** it into rectangles, find each area, and **add**. Or find the area of a big rectangle around it and **subtract** the missing piece. Both ways must give the same answer. Find missing side lengths using opposite sides: in an L-shape, the long sides equal the two short sides joined. **Perimeter** is different: walk all the way round and add every outside edge.'
+  cpa: [Tape an L-shape on the floor with masking tape; measure it and split it into two rectangles., 'On grid paper, find the area of an L-shape both by adding and by subtracting.', Area = sum of parts = big rectangle − missing part.]
+  k: [Not every room is a rectangle. Let's crack L-shapes!, 'do: Draw an L-shape on grid paper, like a 10 by 8 rectangle with a 4 by 3 corner missing.', 'do: Split it into two rectangles. Find each area and add.', 'do: Now try the other way: the big rectangle minus the missing corner.', 'ask: Did both ways give the same area? Which was faster?', 'ask: How would you find the perimeter? Is it the same as the big rectangle''s perimeter? Try it!']
+  tip: The perimeter of an L-shape cut from a corner equals the big rectangle's perimeter. Let him discover that surprise.
+  pre: [area-perimeter-formulas, 'math:area-combined-rectangles']
+  q: ['# A 10 m × 8 m rectangle has a 4 m × 3 m corner cut out. Area in m²? = 68 m² :: 80 − 12.', '# An L-shape is a 6 cm × 2 cm rectangle joined to a 3 cm × 4 cm rectangle. Area in cm²? = 24 cm² :: 12 + 12.', '? To find the area of a composite shape you can | *split it into rectangles and add | multiply all the sides | add all the sides | only count corners :: Or subtract from a bigger rectangle. ;; Can you see rectangles inside it?', '# The big rectangle in question 1 has a perimeter of 36 m. What is the perimeter of the L-shape, in metres? = 36 m :: The cut corner''s edges just move inward.', '@ Show two ways to find the area of an L-shaped garden. | Split and add | Subtract from a big rectangle | Same answer']
+  r: ['# A 5 × 5 square with a 2 × 2 corner cut out. Area? = 21 :: 25 − 4.']
+- t: Volume with Cubes
+  id: volume-unit-cubes
+  d: 4
+  m: 13
+  x: 1
+  tags: [volume, measurement, 3d_shapes, multiplication, extension]
+  int: [building, puzzles]
+  hook: How many sugar cubes fit in a box that's 5 cubes long, 4 cubes wide and 3 cubes tall? Do you need to count every single one?
+  idea: '**Volume** is how much **space** a 3D shape takes up, measured in **cubic units** (like cubic centimetres, cm³). A box can be filled in **layers**: one layer of 5 × 4 = 20 cubes, and 3 layers make 20 × 3 = **60 cubes**. So volume of a cuboid = **length × width × height**. Different-looking boxes can have the same volume: 6 × 2 × 5 is also 60 cm³. Volume is different from area (square units, flat) and capacity (how much liquid fits).'
+  cpa: [Build a 5 × 4 × 3 cuboid from unit cubes or sugar cubes and count by layers., Draw the layers of a cuboid on grid paper., 'V = l × w × h, in cubic units.']
+  k: [Let's measure space with cubes!, 'do: Build one layer of cubes 5 long and 4 wide. How many cubes is that?', 'do: Stack 3 layers. How many cubes now? Did you need to count each one?', 'ask: What do length, width and height have to do with it?', 'do: Build a different shape with the same number of cubes.', 'ask: How is volume different from area?']
+  tip: CCSS 5.MD.C extension; Cambridge Stage 5 previews volume. Layering is the key idea, not the formula.
+  pre: [area-perimeter-formulas, 'math:nets-of-solids']
+  q: ['# A box is 5 cubes long, 4 wide and 3 tall. How many cubes fill it? = 60 :: 20 per layer × 3 layers.', '# Volume of a 2 cm × 3 cm × 4 cm cuboid in cm³? = 24 cm³ :: 2 × 3 × 4.', '? Volume is measured in | cm | cm² | *cm³ | kg :: Cubic units.', '? A box has a bottom layer of 12 cubes and holds 48 cubes. How many layers? | *4 | 3 | 12 | 36 :: 48 ÷ 12. ;; How many cubes in each layer?', '@ Explain how to find the volume of a box without counting every cube. | Count one layer | Multiply by layers | l × w × h']
+  r: ['# A cube with sides of 3 cm has a volume in cm³ of? = 27 cm³ :: 3 × 3 × 3.']
+- t: Line Plots with Fractions
+  d: 4
+  tags: [data, line_plot, fractions]
+  int: [nature, science]
+  hook: You measure 10 snails' trails to the nearest 1/4 inch. What's the total distance all snails travelled?
+  idea: '**Line plots** with fraction scales (0, 1/4, 1/2, 3/4, 1…) show measurement data. Use fraction operations to find totals, differences and the **range**.'
+  k: [Line plots can show measurements with fractions!, 'do: Measure 10 leaves or pencils to the nearest quarter inch.', 'do: Make a line plot with 0, 1/4, 1/2, 3/4, 1 and so on. Put an X for each.', 'ask: What''s the most common length? What''s the difference between longest and shortest?', 'ask: If you put all the 1/2-inch pencils end to end, how long would they be?']
+  tip: Real measuring (leaf lengths, pencil stubs) gives authentic messy data.
+  q: ['? Data: 1/4, 1/2, 1/2, 3/4, 1/2. Most common? | 1/4 | *1/2 | 3/4 | 1 :: Three times.', '? Range of 1/4 to 1 1/4 | 1/4 | *1 | 1 1/2 | 5/4 only :: 1 1/4 − 1/4.', '? Total of 1/2, 1/2, 3/4, 1/4 | 1 | 1 1/2 | *2 | 2 1/4 :: 2/4 + 2/4 + 3/4 + 1/4 = 8/4.']
+  r: ['? Difference between longest 1 and shortest 1/4 | *3/4 | 1/2 | 1 1/4 | 1/4 :: 1 − 1/4.']
+  id: line-plots-fractions
+- t: Line Graphs Show Change
+  id: line-graphs
+  d: 4
+  m: 12
+  tags: [data, line_graphs, change_over_time, statistics]
+  int: [weather, science, sports]
+  hook: Your sunflower grew every day for a month. A bar graph shows each day separately. What kind of graph shows the whole story of growing?
+  idea: 'A **line graph** shows how something **changes over time**. Time goes along the bottom (horizontal axis); the amount goes up the side (vertical axis) with a **scale**. Plot each point, then join them with straight lines. Steep lines mean **fast change**; flat lines mean **no change**; lines going down mean a **decrease**. You can read between points to estimate values, but be careful: you didn''t actually measure there.'
+  cpa: [Measure the outside temperature at the same time every day for a week and plot it., Draw a line graph from a table of a plant's height each week., 'Steep = fast change, flat = no change, down = decrease.']
+  k: [Line graphs tell stories about change. Let's make one!, 'do: Check the temperature outside each hour for a few hours (or use a weather app''s hourly list).', 'do: Draw axes: time along the bottom, temperature up the side with a sensible scale. Plot each point and join them.', 'ask: Where is the line steepest? What does that tell you?', 'ask: Where is it flat or going down? What happened then?', 'ask: Can you estimate the temperature halfway between two readings? Why should you be careful?']
+  tip: Singapore 4A tables and line graphs. Ask him to tell the 'story' of a graph in words.
+  pre: [line-plots-fractions, 'math:frequency-tables']
+  q: ['? On a line graph, a steep upward line means | *fast increase | no change | slow decrease | a mistake :: Big change in a short time.', '? A flat line on a temperature graph means | *the temperature stayed the same | it got hotter | it got colder | no data :: No change.', '# A plant was 4 cm on Monday and 10 cm on Thursday. How many cm did it grow? = 6 cm :: 10 − 4.', '? Which data suits a line graph best? | favourite fruit of 20 kids | *a puppy''s weight each week | number of pets per family | colours of cars :: Change over time. ;; Which one changes over time?', '@ Describe the story told by a line graph of temperature from 6 a.m. to 6 p.m. | Rises in the morning | Peaks around midday or afternoon | Falls in the evening']
+  r: ['? A line going down from left to right shows | *a decrease | an increase | no change :: Values getting smaller over time.']
+o:
+- t: The Garden Bed Contractor
+  set: Grid paper. A client brief — 'Two raised beds, total area 60 sq ft, using at most 40 ft of edging boards.'
+  ask: Design two rectangular beds that meet the brief. Show the formulas, check both constraints, and convert the edging length to inches for the lumber store.
+  mat: [Grid paper, Ruler]
+  tw: The lumber store sells edging only in 8-foot boards. How many boards do you buy, and how much is wasted?
+  r: [Beds meet both constraints with correct A and P., Divides and rounds up boards; computes waste., Explains formulas and unit conversion.]

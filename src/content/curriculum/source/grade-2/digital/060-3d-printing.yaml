@@ -1,0 +1,77 @@
+t: 3D Printing & the Engineering Loop
+id: 3d-printing
+qtr: 4
+idea: First versions are supposed to have problems. Engineers test, learn and improve.
+std: ['NGSS: K-2-ETS1-1 Ask questions and define a simple problem', 'NGSS: K-2-ETS1-3 Compare two objects designed to solve the same problem', 'NGSS: 3-5-ETS1-3 Plan fair tests to improve a model or prototype (stretch)', 'ISTE: 1.4 Innovative designer', 'CSTA: 1B-AP-13 Iterative development with feedback (stretch)', 'Cambridge Primary Science: Stage 2–3 Thinking and Working Scientifically', 'IB PYP: Design cycle']
+sum: How a 3D printer builds layer by layer, why overhangs need support, and the engineer's loop of print, test and improve.
+p:
+- t: Safe and Smart Making
+  id: printer-safety-sustainability
+  d: 2
+  m: 12
+  tags: [safety, sustainability, materials, maker_responsibility]
+  int: [inventions, nature]
+  hook: A 3D printer nozzle gets hotter than boiling water. And every failed print is a bit of plastic. How do makers stay safe and kind to the planet?
+  idea: 'A 3D printer''s **nozzle** gets about **200 °C**, twice as hot as boiling water, and the **bed** gets hot too. Safety rules: **hands off** while it prints, let parts **cool** before removing them, keep **long hair** and loose sleeves away, and make sure the room has **fresh air**. Smart makers also think about **waste**. Ask: **Do I really need to print this?** Test small first (a **test piece** uses less plastic), use **less infill** when strength doesn''t matter, and save failed prints for recycling. **PLA** plastic is made from plants, but it still doesn''t rot in a backyard, so it''s not a reason to waste it.'
+  k: ['3D printers are amazing, and also hot! Let''s learn to make things safely and smartly.', 'The nozzle gets twice as hot as boiling water. So the rule is: hands off while it prints!', 'ask: When is it safe to take your print off the printer?', 'do: Make a "Maker''s Checklist" with three safety rules and three ways to waste less plastic.', 'ask: Before printing, ask: Do I really need this? Could I test a tiny piece first?', 'do: Look at a failed print or a broken toy. Could it be recycled or reused for something else?']
+  cpa: [Write and post a Maker's Checklist next to the printer., 'Compare a full print with a small test piece: which used less plastic?', 'Safe: hands off, cool first, fresh air. Smart: test small, waste less.']
+  tip: If you don't own a printer, the same rules apply at a library makerspace. Keep the checklist where he can see it.
+  pre: [layer-by-layer]
+  q: ['? When is it safe to take a print off the printer? | *After it has finished and cooled down | While it is still printing | As soon as you see it :: Hot plastic and metal burn. ;; What temperature is the nozzle?', '? About how hot does the nozzle get? | *About 200 °C, twice as hot as boiling water | As warm as a bath | Cold :: Very hot!', '? What is a smart way to waste less plastic? | *Print a small test piece first | Print everything three times | Throw away every first try :: Test small.', '~ Safe making or not safe? | Safe: Waiting for parts to cool, Tying back long hair / Not safe: Touching the nozzle, Reaching in while it prints :: Hands off while it''s hot.', '@ Explain two safety rules and one way to waste less plastic when 3D printing. | Two safety rules | One way to reduce waste | Gives a reason']
+  r: ['? Before you print, ask yourself… | *Do I really need this? | What colour is the printer? :: Think before you print.']
+- t: Layer by Layer
+  id: layer-by-layer
+  m: 14
+  xp: 12
+  tags: [3d_printing, layers, slicing, safety]
+  int: [robots, inventions]
+  hook: A 3D printer is like a super-precise hot-glue gun on a robot arm. It draws one thin layer, rises a tiny bit, and draws the next, hundreds of times.
+  idea: 'Most home 3D printers melt plastic filament (often PLA, made from plants like corn) and squeeze it through a hot nozzle. Slicer software cuts your 3D model into hundreds of thin layers (around 0.2 mm each) and writes instructions for the printer: an algorithm! More layers = smoother but slower. Safety: the nozzle and bed get very hot; only grown-ups touch them while printing.'
+  k: ["A 3D printer builds things like a stack of super thin pancakes!", "do: Make a tiny tower from coins or paper circles, one layer at a time.", "ask: How many layers did your tower need? What if each layer were thinner?", "Printers melt plastic and squeeze it out in layers about 0.2 mm thick. That's thinner than two sheets of paper!", "The slicer program cuts your model into layers and writes the printer's instructions. That's an algorithm!", "ask: Why do you think thinner layers look smoother but take longer?"]
+  narr: A 3D printer builds your design one thin layer at a time, from the bottom up, like stacking hundreds of paper-thin pancakes. The slicer software tells it exactly where to go.
+  tip: If you don't own a printer, many libraries and maker spaces offer printing, or an online print service can mail it.
+  pre: [shapes-and-holes]
+  q: ['? A 3D printer builds objects… | *Layer by layer from the bottom up | All at once like a photo :: Thin layers stack up.', '# Each layer is 0.2 mm thick. How many layers make a 10 mm tall model? = 50 :: 5 layers per mm × 10 mm = 50. ;; How many 0.2s fit in 1 mm? Then multiply.', '? What does slicer software do? | *Cuts the model into layers and writes printer instructions | Cuts the plastic with a knife :: It''s the printer''s algorithm.', '? Which part should only grown-ups touch during printing? | *The hot nozzle and bed | The finished print after cooling :: They get very hot.']
+  r: ['? PLA filament is made from… | *Plants like corn | Metal :: A plant-based plastic.']
+- t: Overhangs, Supports & Orientation
+  id: overhangs-supports
+  d: 4
+  m: 14
+  xp: 15
+  tags: [3d_printing, overhangs, supports, gravity]
+  int: [architecture, dragons]
+  hook: Try to print a letter T standing up. The arms of the T would be printed in mid-air. Gravity has something to say about that.
+  idea: 'Each layer must sit on something below it. Parts that stick out over nothing are overhangs. Gentle slopes (less than about 45°) print fine because each layer overlaps the one below; steep overhangs droop. Solutions: add temporary supports that you snap off afterwards, or rotate (orient) the model so it prints flat. A T laid flat on its back prints perfectly.'
+  k: ["Every layer needs something underneath it. Let's see why!", "do: Build a T shape from LEGO bricks standing up. Now try to add the arms without anything underneath them.", "ask: What happens to parts that stick out over nothing? That's an overhang!", "do: Now lay the T flat on its back. Does every piece have something underneath?", "ask: Turning the model is called orientation. When could you add supports instead?", "Gentle slopes print fine. Steep overhangs droop. Smart makers rotate first, then add supports only if they must!"]
+  narr: Every layer needs something underneath it. If part of your design sticks out over thin air, it will droop! We can add supports, or lie the model down flat.
+  tip: 'Stack Lego bricks to show it: you can step each layer out a little, but not a lot.'
+  pre: [layer-by-layer, 'science:gravity-friction']
+  q: ['? Why does a steep overhang droop when printing? | *The new layer has nothing underneath to sit on | The plastic is too cold :: Gravity pulls soft plastic down.', '? Best way to print a letter T? | *Lie it flat on its back | Stand it upright with no supports :: Flat means no overhangs.', '? Supports are… | *Temporary pieces you snap off afterwards | Part of the final design :: Scaffolding for printing.', '? Which slope usually prints without supports? | *A gentle 30° slope | A flat shelf sticking straight out :: Gentle slopes overlap each layer.']
+  r: ['? An ''overhang'' is… | *A part sticking out over nothing | The bottom layer :: It hangs over empty space.']
+- t: Print, Test, Improve
+  id: print-test-improve
+  d: 4
+  xp: 15
+  tags: [engineering_design, iteration, testing, growth_mindset]
+  int: [inventions, games]
+  hook: The first version of almost every great invention didn't work quite right. That's not failure. That's Version 1.
+  idea: 'Engineers work in a loop: design, build (print), test, learn, improve. A test should check the goal (''Does the stand hold a phone at a good angle?''). Write down what happened and change one thing at a time for Version 2, just like a fair test in science. Save every version''s file (''stand-v1'', ''stand-v2'') so you can compare.'
+  k: ["Engineers never stop at Version 1. They test, learn and make it better!", "do: Look at your print. Test it: does it do the job it was made for?", "ask: What worked? What didn't? Write it down.", "do: Change ONE thing for Version 2, like making it thicker or wider. Save it as a new file, like \"stand-v2\".", "ask: Why change only one thing at a time? What science test is that like?", "Every version teaches you something. That's the engineering loop!"]
+  narr: Design it. Print it. Test it. Learn from it. Make it better. Then do it again! That's how engineers turn good ideas into great ones.
+  tip: Celebrate the first failed print out loud and take a photo of it for the app's journal.
+  pre: [overhangs-supports, design-for-purpose]
+  q: ['> Put the engineering loop in order. | Design | Print (build) | Test | Learn what went wrong | Improve for the next version :: And then repeat.', '? Your phone stand tips over. What''s the best next step? | *Figure out why, then change one thing (like a wider base) | Change everything at once | Give up :: One change at a time shows what worked.', '? Why save ''stand-v1'' and ''stand-v2'' as separate files? | *To compare versions and go back if needed | To use more storage :: Versions record your learning.', '@ Tell me about something you built that didn''t work the first time. What did you change? | Describes the problem | Describes a specific change | Shows a positive attitude to the mistake']
+  r: ['? In engineering, a first version that has problems is… | *Normal and useful | A total failure :: It teaches you what to fix.']
+o:
+- t: The Phone Stand Challenge
+  id: phone-stand
+  xp: 30
+  set: 'He designs and prints (or you print for him) a small phone or tablet stand. Have a phone, a ruler and the v1 print ready. Takes two sessions: design and print, then this station.'
+  ask: 'Say: ''Test your Version 1 stand with my phone. Does it hold it? Is the angle good for watching a video? Tell me what works and what you''d improve.'''
+  mat: [Printed v1 stand, A phone (in a case), Ruler, CAD design files v1 and v2]
+  tw: '''Now I want to use it for a video call, so it must hold the phone sideways (landscape) too. What would you change in Version 2?'''
+  r:
+  - {prompt: 'Does the stand work, and did he design it with printing in mind (flat base, few overhangs)?', '0': Doesn't hold the phone or failed to print., '1': Works partly., '2': Holds the phone and was designed to print well.}
+  - {prompt: 'Did he propose a sensible v2 change for landscape use?', '0': No idea., '1': A vague idea., '2': 'A specific, measured change (wider slot, longer lip).'}
+  - {prompt: 'Could he explain the test, what he learned and why v2 is better?', '0': No., '1': Explained what happened., '2': 'Explained test, lesson and reasoning for v2.'}
+  ext: Test v1 and v2 with three different phones and record which works best in a table.

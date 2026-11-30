@@ -1,0 +1,44 @@
+t: Research & Informational Writing
+id: research
+qtr: 3
+idea: Researchers ask a question, gather facts from reliable sources, take notes in their own words, and organise them into sections.
+std: ['CCSS: W.3.2 Informative/explanatory texts', 'CCSS: W.3.7 Short research projects', 'CCSS: W.3.8 Take brief notes and sort evidence', 'Cambridge Primary English: Stage 4 Writing — non-fiction', 'IB PYP: Research skills', 'C3: D1.5.3-5 (applied) Determine sources for a question']
+p:
+- t: Asking a Research Question
+  d: 2
+  tags: [research, questions, inquiry]
+  int: [animals, space]
+  hook: '"Sharks" is a topic. "How do sharks find prey in dark water?" is a research question. Which one is easier to answer well?'
+  idea: A good **research question** is focused and can't be answered with yes/no. Start with **how** or **why**. Then list 3 sub-questions that help answer it.
+  k: ["Great research starts with a great question!", "ask: \"Do sharks have teeth?\" can be answered with yes. Is that a good research question?", "Good research questions start with How or Why and can't be answered with just yes or no.", "do: Pick a topic you love. Write one How or Why question about it.", "do: Now write three smaller questions that would help you answer your big one."]
+  tip: Let him pick the topic. Interest powers research.
+  q: ['? Best research question: | Do owls fly? | Owls | *How do owls hunt silently at night? | Are owls cool? :: Focused and open.', '? A yes/no question is weak because | *it doesn''t lead to explanation | it''s too long | it uses ''why'' | it has a topic :: Research needs depth.', '@ Turn ''volcanoes'' into a research question with two sub-questions. | Main how/why question | Two sub-questions | Focused']
+  r: ['? Which starts a strong research question? | Is | Do | *Why | Can :: Why invites explanation.']
+  id: asking-research-question
+- t: Notes in Your Own Words
+  d: 3
+  tags: [research, paraphrase, note_taking]
+  hook: Copying a sentence from a book isn't taking notes. It's photocopying with a pencil.
+  idea: '**Paraphrase**: read, cover the text, write key words, then say it your way. Record the **source** (title, author or website). Copying without credit is **plagiarism**.'
+  k: ["Researchers don't copy. They take notes in their own words!", "do: Read a short paragraph. Then cover it up.", "do: Write down three key words you remember. Then say the fact out loud in your own words.", "ask: Why is copying someone else's words without credit not fair?", "do: Write down where your fact came from: the book title or website name."]
+  tip: Use the 'cover and tell' method. If he can't say it, he doesn't understand it yet.
+  q: ['? Text: ''Bees communicate food locations through a waggle dance.'' Best note: | *Bees dance to show where food is | Bees communicate food locations through a waggle dance | Bees are yellow | Dancing is fun :: Own words, same meaning.', '? Why record your source? | It''s decoration | *To give credit and let others check | To make notes longer | It''s not needed :: Credit and checking.', '? Which source is most reliable for facts about whales? | A random comment | *A museum or university website | An advert | A rumour :: Expert sources.']
+  r: ['? Copying words without credit is | paraphrasing | *plagiarism | research | summarising :: Always credit sources.']
+  id: notes-your-own-words
+- t: Building a Report with Sections
+  d: 3
+  tags: [writing, informational, organisation]
+  hook: A great report is like a museum — an entrance, rooms with signs, and an exit you remember.
+  idea: An **informational report** has an introduction (hook + topic), body sections with **headings** (one sub-topic each, with facts), and a conclusion. Text features (diagrams, captions, bold words) help readers.
+  k: ["A report is like a house: an entrance, rooms, and a way out!", "do: Plan your report: an introduction, three sections with headings, and a conclusion.", "ask: What will each section be about? Give each one a heading.", "do: Write one section. Put only facts about that heading in it.", "ask: Could a diagram or caption help readers understand one of your sections?"]
+  tip: Use his sub-questions as headings. The structure appears almost by itself.
+  q: ['> Order the report | Introduction | Body sections with headings | Conclusion :: Entrance, rooms, exit.', '? A heading tells the reader | *what the section is about | the author''s age | the ending | nothing :: Headings sign-post sections.', '? Which is a text feature? | *A labelled diagram | A rhyme | A character | A plot twist :: Nonfiction uses features.']
+  r: ['? A conclusion should | *sum up the big idea | introduce new topics | list every fact | repeat the title :: Wrap it up.']
+  id: building-report-sections
+o:
+- t: The Mini Museum Exhibit
+  set: Give him a topic he chose and 2–3 kid-friendly sources (books or safe sites).
+  ask: Create a one-page exhibit card answering your research question, with 3 headed sections, one diagram, and a source list. Then give a 2-minute tour to a 'visitor'.
+  mat: [Sources, Large paper, Markers]
+  tw: The visitor asks a question your exhibit doesn't answer. How would you find out, and which source would you trust?
+  r: ['Accurate facts, organised under headings with sources.', Names a reliable next source and how to search., 'Explains in his own words, not copied.']

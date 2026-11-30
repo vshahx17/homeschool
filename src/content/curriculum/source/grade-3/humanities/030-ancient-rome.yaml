@@ -1,0 +1,75 @@
+t: Ancient Rome
+id: ancient-rome
+qtr: 2
+idea: Rome grew from a small republic into a vast empire held together by roads, laws and engineering — and its ideas still shape governments today.
+std: ['CA HSS: 7.1.3 (enriched) Byzantine Empire; archaeology of daily life', 'CA HSS: 6.7 (enriched) Ancient Rome', 'C3: D2.Civ.3.3-5 Purposes of rules and laws', 'IB PYP: How We Organise Ourselves', 'Cambridge Primary: Global Perspectives Stage 4 Governance']
+p:
+- t: Republic to Empire
+  d: 3
+  tags: [rome, republic, empire, government]
+  hook: Romans hated kings so much they threw theirs out. 500 years later they had an emperor with even more power. How did that happen?
+  idea: The **Roman Republic** elected senators and consuls to represent citizens — a **representative** system. Civil wars and powerful generals (Julius Caesar) ended it; **Augustus** became the first emperor, ruling a huge empire.
+  k: ['Rome started as a republic but ended up with an emperor. How did that happen?', 'Remember: in a republic, citizens vote for leaders to make laws.', 'ask: What could go wrong if one general became more powerful than the whole government?', 'Julius Caesar''s power grew, and the republic fell apart. Then Augustus became the first emperor.', 'do: Draw two pictures: the Roman Senate voting, and one emperor on a throne.', 'ask: Which system gives ordinary citizens more say? Why?']
+  tip: Compare Rome's Senate with today's US Senate. Same name, similar ideas.
+  q: ['? In a republic, citizens | *elect representatives | obey a king | all vote on every law | have no say :: Representation.', '? The first Roman emperor was | Julius Caesar | *Augustus | Romulus | Nero :: Augustus, 27 BCE.', '@ Why might a republic be harder to keep than a monarchy? | Needs cooperation | Power struggles | Citizens must participate']
+  r: ['? The US government borrowed the idea of a Senate from | Egypt | *Rome | China | Sparta :: The Roman Senate.']
+  id: republic-empire
+- t: 'Pompeii: A Day Frozen in Time'
+  id: pompeii-daily-life
+  d: 3
+  m: 13
+  tags: [ancient_rome, archaeology, daily_life, evidence]
+  int: [volcanoes, mysteries, history]
+  hook: In 79 CE, Mount Vesuvius buried a whole Roman town in ash in a single day. Bread was still in the ovens. What can a frozen town tell us?
+  idea: 'When **Vesuvius** erupted, ash buried **Pompeii**, preserving streets, shops, homes, paintings and even graffiti. **Archaeologists** study these **artifacts** to learn about **everyday Roman life**: bakeries, fast-food counters (*thermopolia*), public baths, an amphitheatre, and political slogans painted on walls. Some people were rich, many were working families, and many were **enslaved**. Archaeologists work slowly and carefully, record **where** each object was found, and use evidence to make **inferences**.'
+  cpa: [Bury 6 household objects in a tray of sand; excavate with a brush and record where each was found., 'Make an inference card: object → what it tells us → how sure we are.', Artifact + context = inference.]
+  k: [Let's be archaeologists digging up a Roman town!, 'do: Have your grown-up bury 6 small objects in a tray of sand. Dig them up slowly with a paintbrush. Draw where each one was.', 'ask: What could someone in 2,000 years learn about your family from these objects?', 'do: Look at a photo of a Pompeii bakery or street. List 3 things you notice.', 'ask: What can you infer about Roman daily life from them? How sure are you?', 'ask: Why do archaeologists record exactly where each thing was found?']
+  tip: Image galleries of Pompeii (graffiti, thermopolium, bakery) make great primary sources. Keep the human-casts discussion gentle.
+  pre: [republic-empire, read-primary-source]
+  q: ['? Pompeii was buried by | *the eruption of Mount Vesuvius | a flood | an earthquake only | a war :: 79 CE.', '? Why is Pompeii so useful to historians? | *Ash preserved everyday life just as it was | It was the capital | It was never found | It had no people :: A snapshot. ;; What did the ash do to the town?', '? An archaeologist records where each object is found because | *the location helps explain what it was used for | it looks neat | it''s required by law only | it doesn''t matter :: Context matters.', '@ Choose an artifact from Pompeii and explain what it tells us about Roman life. | Names the artifact | Makes an inference | Says how certain']
+  r: ['? Scientists who dig up and study the past are | *archaeologists | astronauts | astronomers | architects :: Arch-ae-ology.']
+- t: Why Did Rome Fall?
+  id: why-rome-fell
+  d: 4
+  m: 15
+  tags: [ancient_rome, causation, multiple_causes, historical_thinking]
+  int: [history, mystery]
+  hook: Rome had the best roads, the strongest army and the cleverest engineers. Yet in 476 CE the western half of the empire was gone. How could something so mighty collapse?
+  idea: 'Big events usually have **many causes**, not just one. Historians list causes for the fall of the **Western Roman Empire**: the empire was **too big** to defend and govern; there were **weak and quarrelling leaders** (dozens of emperors in 50 years); **money problems** and high taxes; **invasions** by groups like the Goths and Vandals; and the empire **split** into West and East. The **Eastern** half (the **Byzantine Empire**) lasted another **1,000 years**! Historians weigh which causes mattered **most**, and they don''t always agree.'
+  k: ['Rome was super powerful. So why did it fall? Let''s be historians weighing causes!', 'do: Build a tall tower of blocks. Each block is a strength: army, roads, money, leaders.', 'do: Now pull out the "good leaders" block and the "money" block. What happens to the tower?', 'ask: Did the tower fall because of just one missing block, or several?', 'Historians list many causes: too big to defend, weak leaders, money troubles, invasions and a split in two.', 'ask: Which cause do you think mattered most? Give a reason. Historians disagree too!']
+  cpa: ['Block tower: remove ''causes'' one by one.', Cause-and-effect web with 'Rome falls' in the middle., Many causes → one big event.]
+  tip: The key skill is multiple causation and ranking causes with reasons (C3 D2.His.14.3-5). Mention that the Eastern Empire survived until 1453.
+  pre: [republic-empire]
+  q: ['? Most big historical events have… | One single cause | *Many causes working together | No causes :: Multiple causation. ;; Was it only one thing?', '? Which was a cause of the fall of the Western Roman Empire? | *Invasions by groups like the Goths | Too few roads | The invention of the printing press :: Invasions.', '? What happened to the eastern half of the empire? | It fell first | *It lasted about 1,000 more years as the Byzantine Empire | It became Greece''s king :: The East survived.', '? Why was a huge empire hard to defend? | *Borders were long and armies were far apart | It had no army | It was too small :: Size made defence hard.', '@ Pick the cause you think mattered most and defend it. | Names a cause | Gives a reason | Shows how it connects to other causes']
+  r: ['? Historians who rank causes differently… | *Can both use good evidence | Must be wrong :: History involves argument.']
+- t: Rome Splits & Constantinople Rises
+  id: byzantium-constantinople
+  d: 3
+  m: 12
+  tags: [ancient_rome, byzantium, empire, continuity]
+  int: [maps, castles, history]
+  hook: Rome 'fell' in 476 CE. But a Roman Empire kept going for almost 1,000 more years. How can both be true?
+  idea: The Roman Empire grew so big it was **split** into **West** and **East**. The West, with the city of Rome, collapsed in **476 CE**. The East, ruled from **Constantinople** (today's **Istanbul**), lasted until **1453**. We call it the **Byzantine Empire**. It kept Roman **law** (Emperor **Justinian's** law code), built the giant church **Hagia Sophia**, guarded Greek books, and traded between Europe and Asia. History often has both **change** and **continuity**.
+  cpa: ['Colour a map of the split empire: West and East, with Rome and Constantinople.', Make a timeline from 330 (Constantinople founded) to 1453., Change + continuity.]
+  k: [Rome fell... but it also didn't! Let's solve the puzzle., 'do: Colour a map of the Roman Empire. Draw a line splitting it into West and East. Mark Rome and Constantinople.', 'ask: The West fell in 476. What happened to the East?', 'do: Find Istanbul on a modern map. It used to be Constantinople!', 'ask: What did the Byzantine Empire keep from Rome? What did it change?', 'ask: How can an empire ''fall'' and continue at the same time?']
+  tip: Links forward to the Grade 3 medieval chapter (House of Wisdom kept Greek books too) and Grade 4 Renaissance.
+  pre: [why-rome-fell]
+  q: ['? The Eastern Roman Empire is also called the | *Byzantine Empire | Mongol Empire | Mali Empire | Greek Republic :: Ruled from Constantinople.', '? Constantinople is today called | *Istanbul | Rome | Athens | Cairo :: In Türkiye.', '# The West fell in 476 and the East in 1453. How many more years did the East last? = 977 :: 1453 − 476.', '? Emperor Justinian is famous for | *organising Roman laws into a code | building the pyramids | the Olympic Games | sailing to America :: Justinian''s Code. ;; What did the Byzantines keep from Rome?', '@ Explain how the Roman Empire both fell and continued. | West fell 476 | East continued to 1453 | Change and continuity']
+  r: ['? Hagia Sophia is a famous | *building in Constantinople | Roman road | Greek play | ship :: A giant domed church, later a mosque.']
+- t: Laws for Everyone
+  d: 4
+  tags: [rome, law, civics]
+  hook: In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.
+  idea: The **Twelve Tables** (450 BCE) put Roman law in public view. Ideas like **innocent until proven guilty** and the right to present evidence began in Roman law and live on in courts today.
+  k: [Romans wrote their laws on bronze tablets for everyone to read!, 'ask: Remember Hammurabi? Why is it fairer when laws are written in public?', 'The Romans'' Twelve Tables were displayed in the Forum, so judges couldn''t make up rules.', 'ask: Have you heard "innocent until proven guilty"? What does it mean?', 'do: Act out a mini trial: one person accused of eating the last cookie. What evidence do you need?']
+  tip: Discuss a family rule that should be 'written down' so it's fair to everyone.
+  q: ['? Why did ordinary Romans want written laws? | *So rules couldn''t be secretly changed | to decorate walls | to learn to read | for fun :: Fairness and transparency.', '? ''Innocent until proven guilty'' means | *the accused is treated as innocent unless evidence proves otherwise | everyone is guilty | judges decide alone | no trials :: Burden of proof.', '@ Write one fair rule for your house and explain why it should be public. | A clear rule | Applies to everyone | Why public matters']
+  r: ['? The Twelve Tables were | *Rome''s first written laws | dining tables | temples | maps :: 450 BCE.']
+  id: laws-everyone
+o:
+- t: The Aqueduct Engineers' Guild
+  set: Provide paper towel tubes cut in half, tape, books to make a hill, a cup of water and a bowl 'city'.
+  ask: The city of Roma Nova needs water from the hills 1 metre away. Build an aqueduct that delivers water without spilling, and explain how the slope works.
+  mat: [Paper tubes or foil channels, Tape, Books, Cup of water, Bowl]
+  tw: Your slope is too steep and water splashes out at the city. What do you change, and why did the Romans use such gentle slopes?
+  r: [Delivers water using a continuous downward slope., Adjusts the gradient and explains erosion/overflow., Connects the model to Roman engineering.]

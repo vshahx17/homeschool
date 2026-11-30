@@ -1,0 +1,62 @@
+t: People Who Make a Difference
+id: people-who-make-a-difference
+qtr: 4
+idea: Ordinary people, through curiosity, courage and hard work, have changed the world, and so can you.
+std: ['CA HSS: 2.5 Understand the importance of individual action and character; explain how heroes from long ago and the recent past have made a difference', 'C3: D2.His.3.K-2 Generate questions about individuals and groups who have shaped significant events', 'C3: D2.Civ.2.K-2 Explain how all people play important roles in their community', 'IB PYP: Who we are', 'Cambridge Primary Global Perspectives: Stage 2 Values', 'C3: D4.7.K-2 Identify ways to take action to help address local problems']
+sum: Meet scientists and leaders who changed the world, find heroes in your own community, and plan a small action of your own.
+p:
+- t: Scientists Who Changed the World
+  id: scientists-who-changed-world
+  d: 2
+  m: 14
+  tags: [biography, scientists, perseverance, character]
+  int: [science, inventions]
+  hook: Your doctor gives you vaccines and the milk in your fridge is safe to drink, thanks to a scientist who lived over 150 years ago. Who was he?
+  idea: 'A **biography** is the true story of a real person''s life. **Louis Pasteur** (France) discovered that tiny germs cause disease and spoil food. He invented **pasteurization**, heating milk to kill germs, and made early **vaccines**. **Marie Curie** (born in Poland) studied **radioactivity**, became the first woman to win a Nobel Prize, and is the only person to win Nobel Prizes in two different sciences. **George Washington Carver** (USA), born into slavery, taught farmers to grow peanuts and sweet potatoes to make tired soil healthy again. They all shared **curiosity** and **perseverance**: they kept trying after many failures.'
+  k: ['Let''s meet three scientists whose ideas still help you every day!', 'Louis Pasteur found out that tiny germs make milk go sour and make people sick. He learned to heat milk to kill the germs.', 'ask: Look at a milk carton. Can you find the word "pasteurized"? Who is it named after?', 'Marie Curie studied mysterious rays and won two Nobel Prizes. George Washington Carver taught farmers to make tired soil healthy again.', 'ask: These scientists failed many times before they succeeded. What helped them keep going?', 'do: Pick one scientist and draw a trading card: their name, country, discovery and one character trait.']
+  cpa: ['Find ''pasteurized'' on a milk carton; make scientist trading cards.', 'Draw a timeline with Pasteur, Curie and Carver on it.', 'Person → discovery → how it helps us today.']
+  tip: 'CA HSS 2.5 names Pasteur and Curie. Library biographies like the Little People, Big Dreams series fit this age well.'
+  pre: ['timelines-past-present-future']
+  q: ['? Louis Pasteur discovered that… | *Tiny germs can cause disease and spoil food | The Earth is round | Plants need sunlight :: Germ theory. ;; What does pasteurized milk have less of?', '? What is pasteurization? | *Heating food like milk to kill harmful germs | Freezing food | Painting milk cartons :: Named after Pasteur.', '? What was special about Marie Curie? | *She won Nobel Prizes in two different sciences | She invented the telephone | She was the first astronaut :: Physics and chemistry.', '? George Washington Carver helped farmers by… | *Showing that peanuts and sweet potatoes make tired soil healthy | Building tractors | Inventing the light bulb :: Smart planting.', '? What did all three scientists share? | *Curiosity and not giving up after failures | Being from the same country | Being rich :: Character matters.', '@ Choose one scientist. Explain their discovery and how it helps people today. | Names the scientist | Explains the discovery | Connects it to life today']
+  r: ['? A biography is… | *The true story of a real person''s life | A made-up fairy tale :: Bio means life.']
+- t: Leaders Who Stood Up for Fairness
+  id: leaders-for-fairness
+  d: 3
+  m: 14
+  tags: [biography, civil_rights, courage, fairness, leadership]
+  int: [sports, community, history]
+  hook: In 1947, one baseball player walked onto a field where people like him had never been allowed to play. Everyone was watching. What did he do?
+  idea: 'Some heroes made the world **fairer**. **Jackie Robinson** became the first Black player in modern Major League Baseball in 1947. Some people yelled mean things, but he stayed **calm and brave**, played brilliantly, and opened the door for many others. **Martin Luther King Jr.** led **peaceful** protests and gave speeches about a dream that all people would be treated **equally**. **Indira Gandhi** became the first woman prime minister of India. These leaders showed **courage**: doing what''s right even when it''s hard or scary. Real heroes aren''t perfect, but their **actions** made life better for others.'
+  k: ['Some heroes made the world fairer for everyone. Let''s meet them!', 'Jackie Robinson was the first Black player in modern big-league baseball. Some fans shouted mean things, but he stayed calm and played his best.', 'ask: How do you think he felt? Why do you think he stayed calm instead of shouting back?', 'Martin Luther King Jr. used words and peaceful marches, not fighting, to change unfair laws.', 'ask: What does courage mean? Can you be brave without being loud?', 'do: Draw a medal for one of these heroes. Write the character trait you''d award them, like courage or kindness.']
+  cpa: ['Design a medal for a hero with a character trait on it.', 'Make a chart: Hero | What was unfair | What they did | What changed.', 'Problem → brave action → change.']
+  tip: 'Talk honestly about unfairness at a 7-year-old level: some people were treated badly because of their skin colour or because they were girls. CA HSS 2.5 names Robinson and Indira Gandhi.'
+  pre: ['citizen-rights-responsibilities']
+  q: ['? What did Jackie Robinson do in 1947? | *Became the first Black player in modern Major League Baseball | Invented baseball | Became President :: He broke a barrier. ;; What sport did he play?', '? How did Martin Luther King Jr. work for change? | *With peaceful marches and powerful speeches | With an army | By keeping quiet :: Peaceful protest.', '? Indira Gandhi was the first woman to… | *Lead India as prime minister | Fly a plane | Climb Mount Everest :: A leader of India.', '? What is courage? | *Doing what is right even when it is hard or scary | Never feeling afraid | Being the loudest :: Brave people can feel scared.', '@ Pick one leader. What was unfair, what did they do, and what changed? | Names the unfair problem | Names their action | Names what changed']
+  r: ['? Martin Luther King Jr. dreamed that all people would be… | *Treated equally | The same height :: Fairness for everyone.']
+- t: Everyday Heroes and You
+  id: everyday-heroes-changemaker
+  d: 2
+  m: 14
+  tags: [community_helpers, service, action, character, civics]
+  int: [community]
+  hook: Heroes aren't only in history books. Somebody near your home made your day a little better this week. Who?
+  idea: 'Every community has **everyday heroes**: nurses, firefighters, teachers, librarians, farmers, volunteers who clean beaches or help at food banks. They make a difference through **service**: helping others. You can be a **changemaker** too. Notice a **problem** (litter at the park, a lonely neighbour, an empty food bank shelf). Think of a **small action** you could really do. Make a **plan**, **do it**, then **reflect**: did it help, and what would you do next time? Small actions add up.'
+  k: ['Heroes are all around you, and you can be one too!', 'ask: Think about this week. Who helped you or your family? What did they do?', 'do: Make a thank-you card for one everyday hero, like a mail carrier, librarian or crossing guard.', 'ask: What is one problem you''ve noticed in your neighbourhood or at home?', 'do: Plan a small action to help: what will you do, when, and who will help you?', 'After you do it, ask yourself: Did it help? What would I do next time? That''s how changemakers grow!']
+  cpa: ['Make and deliver a thank-you card; plan and do one small helping action.', 'Fill in a plan: Problem | My action | When | Who helps.', 'Notice → plan → act → reflect.']
+  tip: 'Help him follow through on the action, even a tiny one. The ''reflect'' step builds the habit. C3 D4.7.'
+  pre: ['leaders-for-fairness']
+  q: ['? Which is an everyday hero? | *A nurse who cares for sick people | A cartoon superhero :: Real people who serve. ;; Who helps people in real life?', '> Put the changemaker steps in order. | Notice a problem | Plan a small action | Do it | Reflect: did it help? :: Notice, plan, act, reflect.', '? Litter keeps piling up at your park. What is a realistic action for a kid? | *Organize a family clean-up and ask for a new trash can | Buy the park | Ignore it :: Small, real actions.', '? What is service? | *Helping others in your community | Getting a prize | Eating at a restaurant :: Service means helping.', '@ Describe a problem you noticed and the action you planned to help. | Names a real problem | Names a doable action | Says how they would know if it helped']
+  r: ['? Small helpful actions… | *Add up to make a big difference | Never matter :: Many small actions change things.']
+o:
+- t: The Hall of Heroes Speech
+  id: hall-of-heroes-speech
+  m: 8
+  set: Paper, crayons or markers. Pick any hero from history or the community studied this quarter.
+  ask: 'Say: ''You''re nominating a hero for the Hall of Heroes. Give a 1-minute speech: who they are, what problem they faced, what they did, and one character trait that made it possible. Show a picture you drew.'''
+  mat: [Paper, Markers or crayons]
+  tw: '''A judge says, "But your hero made some mistakes too." How do you answer?'''
+  r:
+  - {prompt: 'Does the speech name the person, the problem and the action accurately?', '0': Facts missing or wrong., '1': Some facts right., '2': 'Person, problem and action all correct.'}
+  - {prompt: 'Is a character trait named and backed with an example?', '0': No trait., '1': Names a trait without an example., '2': Names a trait and shows it with an example from the person's life.}
+  - {prompt: 'Can they handle the twist thoughtfully?', '0': Gets upset or gives up., '1': Agrees or disagrees without reasons., '2': Says heroes are real people who make mistakes and explains why the good action still matters.}
+  ext: Interview someone in your community who helps others and add them to your Hall of Heroes.

@@ -1,0 +1,76 @@
+t: Our Community Over Time
+id: community-over-time
+qtr: 3
+idea: The place where you live has layers of history, from the first people who lived on the land to the town and nation you belong to today.
+std: ['CA HSS: 3.3.3 Trace why people came to the local region and how they changed it', 'CA HSS: 3.2 Describe the American Indian nations in the local region long ago and in the recent past', 'CA HSS: 3.3 Draw sequence maps and timelines of local history', 'CA HSS: 3.4.3 Know the histories of important local and national landmarks, symbols and essential documents', 'C3: D2.His.2.3-5 Compare life in specific historical periods to life today', 'C3: D2.Geo.5.3-5 Explain how cultural and environmental characteristics affect the distribution and movement of people', 'IB PYP: Where we are in place and time']
+sum: Learn about the Ohlone people of the Bay Area, trace how your town changed from marshland to neighbourhood, and decode the symbols and landmarks of the United States.
+p:
+- t: 'The Ohlone: First People of the Bay'
+  id: ohlone-first-people
+  d: 3
+  m: 15
+  tags: [native_peoples, ohlone, local_history, human_environment, culture]
+  int: [nature, history, community]
+  hook: Thousands of years before any city stood by San Francisco Bay, people fished its waters, gathered acorns from its oaks and built boats from its reeds. Who were they?
+  idea: 'The **Ohlone** (also called **Costanoan**) people have lived around **San Francisco Bay** and the coast to Monterey for **thousands of years**, in many small, independent villages with different languages. They used the **local environment** wisely: **acorns** ground into flour, **fish** and **shellfish** from the bay, and boats woven from **tule reeds**. They **traded** with neighbours and managed the land with careful **controlled burns**. Spanish missions after 1769 brought disease and forced labour, and the Ohlone population fell terribly. But Ohlone people are **still here today**, working to protect their culture, language and sacred sites.'
+  k: ['Long before your town existed, people lived right here by the bay. Let''s learn about them!', 'The Ohlone people have lived around San Francisco Bay for thousands of years, and they still live here today.', 'ask: Look outside. What foods and materials could people find here without any shops?', 'do: Make a chart: Need (food, home, boats, tools) and how the Ohlone met it using the land (acorns, fish, tule reeds, shells).', 'ask: How did life change for the Ohlone when the Spanish missions arrived? Why was that unfair?', 'do: Find out the Ohlone place name or village nearest to where you live.']
+  cpa: ['Visit a local museum, shell mound site or Coyote Hills Regional Park if you can; grind an acorn with a stone.', 'Chart: Need → resource from the land.', Environment shapes how people live; people care for the environment.]
+  tip: 'Use the present tense for Ohlone people: they are a living community. Many local Ohlone groups share resources online. CA HSS 3.2.'
+  pre: [read-primary-source, 'humanities:climate-shapes-living']
+  q: ['? Who were the first people to live around San Francisco Bay? | The Romans | *The Ohlone | The Vikings :: The Ohlone have lived here for thousands of years.', '? What was an important Ohlone food from oak trees? | *Acorns | Apples | Rice :: Ground into flour. ;; What do oak trees make?', '? What did the Ohlone use to build boats? | Metal | *Tule reeds | Plastic :: Woven reeds from the marsh.', '? Are Ohlone people still living today? | No, they all disappeared | *Yes, Ohlone communities still live in the Bay Area :: A living culture.', '@ Explain how the Ohlone used their environment to meet two needs. | Names a need | Names a local resource | Explains how it was used']
+  r: ['? Controlled burns helped the Ohlone… | *Care for the land and grow useful plants | Build boats :: Land management.']
+- t: 'From Marsh to Town: How Our Community Changed'
+  id: marsh-to-town
+  d: 3
+  m: 15
+  tags: [local_history, change_over_time, timelines, maps, land_use]
+  int: [community, building]
+  hook: Sixty years ago, the land under many Foster City homes was salty marsh, and before that, the bay itself. How do you build a whole town where the water used to be?
+  idea: 'Communities **change over time**. Many Bay Area towns grew in layers: **Ohlone** villages; then Spanish and Mexican **ranchos** with cattle; then **farms**, **railroads** and **salt ponds**; then **suburbs** and **tech** jobs. **Foster City** was built in the **1960s** on **filled-in marshland** (Brewer Island): engineers pumped in sand from the bay to raise the land and built **lagoons** and **levees** to control water. Change brings **benefits** (homes, jobs, parks) and **costs** (lost wetlands and wildlife, flood risk). Historians use **old maps**, **photos** and **interviews** to trace these changes.'
+  k: [Your town hasn't always looked like this. Let's travel back in time!, 'do: With your grown-up, find an old map or photo of your town and a new one. Put them side by side.', 'ask: What''s the same? What''s different? What was there before the houses?', 'do: Make a timeline of your community: first people, ranchos, farms, the town being built, today.', 'ask: Building the town gave people homes. What did it cost the marsh and its animals?', 'do: Ask an older neighbour or relative: what has changed here in your lifetime?']
+  cpa: [Compare an old and a new map; walk to a local landmark and photograph it., Sequence timeline of local history with pictures., 'Change over time: benefits and costs.']
+  tip: Local libraries and historical societies (like the Foster City Historical Society) have old photos. Adapt the examples to wherever you live. CA HSS 3.3.
+  pre: [ohlone-first-people, timelines-eras]
+  q: ['> Put these in time order for many Bay Area towns. | Ohlone villages | Spanish and Mexican ranchos | Farms and railroads | Modern suburbs :: Layers of history.', '? What was much of Foster City before the 1960s? | A desert | *Marshland by the bay | A mountain :: Built on filled marsh. ;; What did engineers pump in?', '? Which is a cost of building on wetlands? | *Wildlife loses habitat | More homes for people :: Trade-offs.', '? Which source is best for seeing how your street looked in 1960? | *An old photograph or map | Today''s weather report :: Primary sources.', '@ Describe one way your community changed and one benefit and one cost. | Names a change | Names a benefit | Names a cost']
+  r: ['? Historians trace local change with… | *Old maps, photos and interviews | Guesses only :: Evidence.']
+- t: Newcomers Who Built Our Community
+  id: immigrant-community-stories
+  d: 3
+  m: 12
+  tags: [local_history, immigration, community, diversity]
+  int: [people, food, history]
+  hook: Walk down a Bay Area street and you might pass a taqueria, a dim sum shop and a Filipino bakery. Whose stories are hiding in those signs?
+  idea: 'The Bay Area has been shaped by **waves of newcomers**: Spanish and Mexican settlers, Chinese workers in the Gold Rush and railroad era, Italian fishermen, Japanese farmers, Filipino, Vietnamese, Indian and many more communities. Each brought **skills, foods, faiths and festivals**. Many faced **unfair treatment** (like the Chinese Exclusion Act or Japanese American incarceration) and worked to change it. Local **museums, street names and businesses** are clues to these histories.'
+  cpa: [Walk or virtually tour a local street; list businesses that show different cultures., Make a timeline of 4 groups who came to your area and when., 'Clues: names, foods, buildings, festivals.']
+  k: [Our community was built by people from all over the world. Let's find their clues!, 'do: Walk down a local street (or look online) and list shops, restaurants or places of worship from different cultures.', 'ask: Which cultures did you find? Where in the world are they from?', 'do: Pick one group and find out when they came to the Bay Area and why.', 'ask: Did they face any unfair treatment? How did people work to change it?', 'ask: What would our community be missing without them?']
+  tip: CA HSS 3.3.3. Grade 4 goes deeper into the Chinese Exclusion Act and wartime incarceration; keep it introductory here.
+  pre: [marsh-to-town, why-people-move]
+  q: ['? Clues to a community''s immigrant history include | *street names, foods, businesses and festivals | only the weather | the number of cars | nothing :: History hides in plain sight.', '? Newcomers to a community often bring | *skills, foods, faiths and festivals | nothing useful | only problems | snow :: Contributions. ;; What do you enjoy that came from another culture?', '? The Chinese Exclusion Act was | *an unfair law that banned Chinese immigration | a festival | a railroad | a school :: Later repealed.', '@ Describe how one immigrant group shaped your community. | Names the group | A contribution | A challenge they faced']
+  r: ['? Communities with people from many cultures are called | *diverse | identical | empty | ancient :: Many backgrounds.']
+- t: Symbols, Landmarks & Founding Words
+  id: symbols-landmarks
+  d: 2
+  m: 13
+  tags: [civics, national_symbols, landmarks, founding_documents]
+  int: [travel, history]
+  hook: The American flag has 50 stars and 13 stripes. Why 13? And why does a giant copper lady with a torch stand in New York Harbor?
+  idea: 'Nations use **symbols** to share ideas. The **flag**: **50 stars** for the 50 states, **13 stripes** for the 13 original colonies. The **bald eagle** stands for freedom and strength. The **Statue of Liberty**, a gift from France, welcomed immigrants arriving by ship. The **Liberty Bell** in Philadelphia rang for independence. The **Pledge of Allegiance** is a promise of loyalty to the nation and its ideals of "**liberty and justice for all**". The **Declaration of Independence** (1776) and the **Constitution** (1787) are the founding documents. California has its own symbols: the **bear flag**, the **California poppy** and the **Golden Gate Bridge** as a famous landmark.'
+  k: [Countries use symbols to tell their story. Let's decode some!, 'do: Look at a picture of the US flag. Count the stars and the stripes.', 'ask: Why 50 stars? Why 13 stripes? Think about states and the first colonies.', 'ask: The Statue of Liberty holds a torch and welcomed people arriving by ship. What idea does she stand for?', 'do: Draw a symbol for your family or your town. What ideas will it show?', 'ask: "Liberty and justice for all" is in the Pledge. What do you think it means? Do we always live up to it?']
+  cpa: [Decode the flag; draw your own family symbol., Match symbols to the ideas they stand for., Symbol → idea.]
+  tip: 'Let him question as well as admire: ''Has the US always lived up to liberty and justice for all?'' links to the fairness heroes lessons. CA HSS 3.4.3.'
+  pre: ['humanities:citizen-rights-responsibilities']
+  q: ['? What do the 13 stripes on the US flag stand for? | 13 presidents | *The 13 original colonies | 13 oceans :: The first colonies.', '? What do the 50 stars stand for? | *The 50 states | 50 holidays :: One star per state.', '? Which landmark welcomed immigrants arriving in New York? | The Golden Gate Bridge | *The Statue of Liberty | The Liberty Bell :: Lady Liberty. ;; Which one holds a torch?', '~ Match the symbol and the place. | National: Bald eagle, Liberty Bell / California: Bear flag, California poppy :: Country or state?', '@ Choose a symbol and explain what idea it stands for. | Names the symbol | Explains the idea | Says why people chose it']
+  r: ['? The Declaration of Independence was signed in… | *1776 | 1969 :: The founding year.']
+o:
+- t: The Then-and-Now Walking Tour
+  id: then-and-now-tour
+  m: 15
+  set: One old photo or map of a nearby place (library or historical society website), a phone for photos, paper.
+  ask: 'Say: ''You''re the guide for a Then-and-Now walking tour. Take a photo of the same place today. Make a tour card: what it was, what it is now, what changed, and one benefit and one cost of the change. Start with who lived here first.'''
+  mat: [Old photo or map, Phone camera, Paper]
+  tw: '''A visitor says "Nothing interesting ever happened here." How do you answer with evidence?'''
+  r:
+  - {prompt: 'Does the tour card accurately compare then and now using the sources?', '0': No comparison., '1': Lists differences without evidence., '2': Clear comparison grounded in the photo or map.}
+  - {prompt: 'Did they include the first peoples and a benefit and cost of change?', '0': Neither., '1': One of them., '2': Both, explained.: null}
+  - {prompt: 'Did they answer the twist with evidence?', '0': No answer., '1': An opinion only., '2': Uses a specific fact from local history.}
+  ext: Turn the tour into a short slideshow for a grandparent.

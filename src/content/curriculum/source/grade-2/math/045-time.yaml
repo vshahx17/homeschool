@@ -1,0 +1,163 @@
+t: Time & the Calendar
+id: time
+qtr: 2
+idea: Time is measured in units that nest inside each other, from seconds to years. Clocks are circular number lines, and elapsed time is the distance between two points on a timeline.
+std: ["CCSS: 2.MD.C.7 Tell and write time to the nearest five minutes, a.m. and p.m.", "CCSS: 3.MD.A.1 (stretch) Time to the minute and elapsed time on a number line", "Singapore Dimensions: 2B Time; 3B Time (stretch)", "Cambridge Primary Mathematics: Stage 3 Measure — time, digital and analogue clocks, calendars", "IB PYP: Where We Are in Place and Time"]
+p:
+  - t: Hours & Half Hours
+    d: 1
+    tags: [telling_time, analog_clock]
+    int: [daily_routines]
+    hook: The short hand and the long hand on a clock are a team. Why does a clock need two hands at all?
+    idea: "The **short hand** points to the **hour**; the **long hand** points to the **minutes**. When the long hand is on 12, it's **o'clock**. When it's on 6, it's **half past**: 30 minutes past the hour, and the short hand sits halfway between two numbers."
+    cpa: ["Make a paper-plate clock with a brad fastener and move the hands together.", "Draw clock faces for wake-up, lunch and bedtime.", "3:00 and 3:30 on analogue and digital clocks."]
+    k: ["A clock has two hands that work as a team: the short hand for hours, the long hand for minutes.", "do: Make a paper-plate clock with a split pin. Put the long hand on 12 and the short hand on 3.", "ask: What time is it? Now move the long hand all the way round to 6. Where should the short hand go?", "At half past, the short hand sits halfway between two numbers. Watch it move!"]
+    tip: Turn the real house clock into a daily quiz: 'What time is it now? What time will it be in half an hour?'
+    q:
+      - "? The long hand is on 12 and the short hand is on 4. The time is | 12:04 | *4:00 | 4:12 | 12:20 :: Long hand on 12 means o'clock."
+      - "? At half past 7, the short hand points | exactly at 7 | exactly at 8 | *halfway between 7 and 8 | at 6 :: The hour hand moves slowly between numbers."
+      - "# How many minutes are in half an hour? = 30 :: Half of 60."
+    r:
+      - "? Half past 2 is | 2:50 | *2:30 | 2:15 | 3:30 :: 30 minutes past 2."
+  - t: Five-Minute Jumps
+    d: 2
+    tags: [telling_time, skip_counting]
+    int: [daily_routines]
+    hook: The minute hand points at the 4. Why does that mean 20 minutes and not 4?
+    idea: "Each number on the clock is **5 minutes** further round, so count by 5s from the 12: the 1 is 5 minutes, the 4 is 20 minutes, the 9 is 45 minutes. 8:20 means 20 minutes past 8."
+    cpa: ["Write 5, 10, 15… around the outside of the paper-plate clock.", "Draw times like 6:35 and 11:50.", "Minute number = clock number × 5."]
+    k: ["Each number on the clock is worth 5 minutes for the long hand.", "do: Write 5, 10, 15, 20… around the outside of your paper-plate clock.", "ask: The long hand points at the 4. How many minutes is that?", "Count by 5s around the clock, and you'll read any time!"]
+    tip: Skip-counting by 5s from the previous chapter pays off here. Point out the connection.
+    q:
+      - "# The minute hand points to the 7. How many minutes past the hour? = 35 :: 7 × 5."
+      - "? The short hand is just past 9; the long hand is on 3. The time is | 3:09 | *9:15 | 9:03 | 9:30 :: The 3 means 15 minutes."
+      - "? Which digital time matches 'twenty-five past eleven'? | 11:20 | *11:25 | 25:11 | 11:05 :: 25 minutes after 11."
+    r:
+      - "# The minute hand is on 10. How many minutes past? = 50 :: 10 × 5."
+  - t: Quarter Past & Quarter To
+    d: 2
+    tags: [telling_time, fractions]
+    int: [sports]
+    hook: A football game is split into four quarters. Why do we also say 'quarter past' and 'quarter to' on a clock?
+    idea: "An hour can be cut into **quarters** of 15 minutes. **Quarter past** 3 is 3:15. **Half past** is 3:30. **Quarter to** 4 is 3:45: 15 minutes before 4. Quarter to means counting back from the next hour."
+    cpa: ["Fold a paper circle into quarters and lay it on the clock face.", "Shade quarter hours on a clock drawing.", "15, 30, 45 minutes = 1, 2, 3 quarters."]
+    k: ["An hour can be cut into four quarters, like a pizza cut into 4 slices.", "do: Fold a paper circle into quarters and lay it on your clock face.", "ask: Quarter past 3 is 3:15. Where is the long hand? What about quarter to 4?", "Quarter to means 15 minutes before the next hour. So quarter to 4 is 3:45!"]
+    tip: "'Quarter to' is the trickiest. Practise saying it both ways: 'quarter to 4' and '3:45'."
+    q:
+      - "? Quarter to 9 is | 9:45 | *8:45 | 9:15 | 8:15 :: 15 minutes before 9."
+      - "# How many minutes are in three quarters of an hour? = 45 :: 3 × 15."
+      - "? 6:15 can be said as | quarter to 6 | *quarter past 6 | half past 6 | six fifty :: 15 minutes after 6."
+    r:
+      - "? 10:45 is | quarter past 10 | *quarter to 11 | half past 10 :: 15 minutes before 11."
+  - t: Morning or Evening? a.m. and p.m.
+    d: 2
+    tags: [telling_time, am_pm]
+    int: [space, daily_routines]
+    hook: 7:00 could be breakfast or dinner. How does a clock tell them apart?
+    idea: "A day has **24 hours**, but the clock only shows 12. **a.m.** means from midnight to noon (morning); **p.m.** means from noon to midnight (afternoon and evening). School starts around 8 a.m.; dinner is around 6 p.m. Some clocks use 24-hour time: 18:00 is 6 p.m."
+    cpa: ["Make a day strip from midnight to midnight with your activities on it.", "Colour a.m. one colour and p.m. another.", "Noon = 12 p.m.; midnight = 12 a.m."]
+    k: ["7 o'clock could be breakfast or dinner. How does the clock know?", "do: Make a strip from midnight to midnight. Draw what you do at 7 a.m. and 7 p.m.", "ask: What do you usually do at 12 noon? Is 3 p.m. before or after lunch?", "a.m. is from midnight to noon. p.m. is from noon to midnight."]
+    tip: Ask him to place family events on the day strip. It builds a real sense of how long a day is.
+    q:
+      - "? You eat breakfast at 7:30. That is | *7:30 a.m. | 7:30 p.m. :: Morning is a.m."
+      - "? Which is in the p.m.? | sunrise | *dinner | 6 in the morning | breakfast :: Afternoon and evening are p.m."
+      - "# How many hours are in one whole day? = 24 :: Two sets of 12 hours."
+    r:
+      - "? 3:00 p.m. is | in the night | *in the afternoon | in the early morning :: p.m. after noon."
+  - t: How Long Did It Take? (Hours)
+    d: 3
+    tags: [elapsed_time, number_line]
+    int: [travel]
+    hook: A road trip starts at 9 a.m. and ends at 2 p.m. How long were you in the car?
+    idea: "**Elapsed time** is how much time passed between a start and an end. Count the hours on a **timeline**: 9 → 12 is 3 hours, 12 → 2 is 2 hours, so **5 hours**. Crossing noon is easiest in two jumps."
+    cpa: ["Move the hour hand on the paper clock from start to end, counting turns.", "Draw a timeline with jumps from 9 to 12 to 2.", "Elapsed time = end − start."]
+    k: ["Elapsed time means how much time passed from the start to the end.", "do: On your paper clock, put the hour hand on 9. Move it hour by hour to 2, counting each hour.", "ask: How many hours did you count? Was noon in the middle?", "Crossing noon is easiest in two jumps: up to 12, then to the end."]
+    tip: Use real family events: 'The movie started at 4 and ended at 6. How long was it?'
+    q:
+      - "# A party runs from 2 p.m. to 5 p.m. How many hours? = 3 hours :: 2 → 5."
+      - "# A hike starts at 10 a.m. and ends at 1 p.m. How many hours? = 3 hours :: 10 → 12 is 2, then 1 more."
+      - "? School starts at 8 a.m. and lasts 6 hours. It ends at | 12 p.m. | *2 p.m. | 6 p.m. | 14 a.m. :: 8 + 6 crosses noon: 2 p.m."
+    r:
+      - "# From 11 a.m. to 4 p.m. is how many hours? = 5 hours :: 1 hour to noon, then 4."
+  - t: Elapsed Time with Minutes
+    d: 3
+    tags: [elapsed_time, number_line, minutes]
+    int: [sports, cooking]
+    hook: Cookies go in at 3:40 and need 25 minutes. When do they come out?
+    idea: "For minutes, jump to the next **friendly time** (an o'clock) first. 3:40 + 20 minutes = 4:00, then 5 more = **4:05**. To find elapsed time, jump from start to end the same way and add the jumps."
+    cpa: ["Set a timer for a real baking or Lego session and check the clock before and after.", "Draw an open timeline with jumps to the next hour.", "3:40 → 4:00 → 4:05."]
+    k: ["Jump to the next o'clock first. It makes minutes easy!", "do: Look at a clock when you start building or baking. Look again when you finish.", "ask: How long did it take? Did you jump to the next o'clock first?", "3:40 plus 20 minutes is 4:00. Then add the rest. Friendly times first!"]
+    tip: The open timeline is the key tool. Draw it every time, even when he can do it mentally.
+    q:
+      - "? Swimming starts at 4:35 and lasts 40 minutes. It ends at | 4:75 | *5:15 | 5:35 | 4:55 :: 4:35 + 25 = 5:00, then 15 more."
+      - "# A show runs from 6:50 to 7:30. How many minutes? = 40 minutes :: 10 to 7:00, then 30."
+      - "# A bus leaves at 8:15 and arrives at 9:05. How many minutes is the ride? = 50 minutes :: 45 to 9:00, then 5."
+    r:
+      - "? 2:45 plus 30 minutes is | 2:75 | *3:15 | 3:45 :: 15 to 3:00, then 15 more."
+  - t: Calendars: Days, Weeks & Months
+    d: 2
+    tags: [calendar, time_units]
+    int: [holidays]
+    hook: Your birthday is in 3 weeks and 2 days. How many days is that, and what day of the week will it be?
+    idea: "A **week** has 7 days; a **year** has 12 months and 365 days (366 in a leap year). Months have 28–31 days. On a calendar, moving **down one row is +7 days**. The rhyme 'Thirty days hath September…' or the knuckle trick helps remember month lengths."
+    cpa: ["Mark family birthdays on a real calendar.", "Count weeks by jumping down rows.", "1 week = 7 days."]
+    k: ["A calendar is a map of time. Each row is a week!", "do: Find today on a calendar. Put your finger on it and move down one row.", "ask: How many days later is that? What day of the week is it?", "Down one row is 7 days. Find birthdays and count the weeks to them!"]
+    tip: Teach the knuckle trick: knuckles are 31-day months, gaps are shorter.
+    q:
+      - "# How many days are in 3 weeks and 2 days? = 23 :: 21 + 2."
+      - "? Which month has 30 days? | January | *April | July | December :: April, June, September and November have 30."
+      - "? Today is Tuesday. What day is it in 8 days? | Tuesday | *Wednesday | Monday | Thursday :: 7 days later is Tuesday; one more is Wednesday."
+    r:
+      - "# How many months are in a year? = 12 :: Twelve months."
+  - t: Time Units & Conversions
+    d: 3
+    tags: [time_units, conversion, multiplication]
+    int: [sports, space]
+    hook: Is 100 seconds longer or shorter than 2 minutes? Units can trick you.
+    idea: "Time units nest: **60 seconds = 1 minute**, **60 minutes = 1 hour**, **24 hours = 1 day**, **7 days = 1 week**. To compare times, change them to the **same unit**: 2 minutes = 120 seconds, so 100 seconds is shorter."
+    cpa: ["Count 60 seconds with a stopwatch; do 10 star jumps in that time.", "Make a ladder of units: seconds → minutes → hours → days.", "1 min = 60 s; 1 h = 60 min."]
+    k: ["Time units nest inside each other, like boxes inside boxes.", "do: Count 60 seconds with a timer while you do jumping jacks.", "ask: That was 1 minute. Is 100 seconds more or less than 2 minutes? How do you know?", "To compare times, change them to the same unit first."]
+    tip: Use a stopwatch for real experiments. Feeling the length of a minute makes the units real.
+    q:
+      - "# How many minutes are in 2 hours? = 120 :: 2 × 60."
+      - "? Which is longer? | 90 minutes | *2 hours | 100 minutes | 1 hour :: 2 hours = 120 minutes."
+      - "# How many seconds are in 3 minutes? = 180 :: 3 × 60."
+    r:
+      - "# How many hours are in 2 days? = 48 :: 2 × 24."
+  - t: Plan the Perfect Saturday
+    d: 3
+    tags: [elapsed_time, schedules, problem_solving]
+    int: [daily_routines, sports]
+    hook: You want a 2-hour swim, a 45-minute lunch and a 90-minute movie, and you must be home by 6 p.m. When must you start?
+    idea: "A **schedule** chains elapsed times. Work **forwards** from a start time, or **backwards** from an end time. Add up all the durations first, then use a timeline. Leave buffer time for travel!"
+    cpa: ["Write a real schedule for a family day out.", "Draw the timeline with each activity as a block.", "Total time = sum of all the blocks."]
+    k: ["Let's plan a fun day using what you know about time!", "do: Pick three things to do and guess how long each will take.", "ask: If you must be home by 6 p.m., when do you need to start? Work backwards!", "Add up all the times, leave time for travel, and check with a timeline."]
+    tip: Let him plan an actual weekend afternoon and keep track of whether the plan worked.
+    q:
+      - "# 2 h swim + 45 min lunch + 90 min movie. Total minutes? = 255 minutes :: 120 + 45 + 90."
+      - "? To be home by 6 p.m. after a 4-hour 15-minute plan, start by | 2:15 p.m. | *1:45 p.m. | 1:15 p.m. | 10:15 a.m. :: Work back 4 hours to 2:00, then 15 minutes more."
+      - "@ Plan a 3-activity afternoon that ends by 5 p.m. and explain your timeline. | Gives start and end times | Durations add up correctly | Explains working backwards or forwards"
+    r:
+      - "# A 30-minute walk starts at 3:50. When does it end (minutes past 4)? = 20 :: 4:20."
+  - t: Time Zones Around the World
+    d: 4
+    x: 1
+    tags: [time_zones, elapsed_time, geography]
+    int: [travel, space, maps]
+    hook: When it's breakfast time in California, it's already dinner time in India. How can it be two times at once?
+    idea: "Because Earth spins, the Sun rises at different times in different places. The world is split into **time zones**, mostly one hour apart. New York is 3 hours **ahead** of California; London is 8 hours ahead. Travelling east, clocks go forward."
+    k: ["Right now, somewhere in the world it's night, and somewhere it's morning!", "do: Shine a flashlight on a ball (the Sun on the Earth). Slowly spin the ball.", "ask: Which side has daytime? What happens to a spot as the ball turns?", "Because Earth spins, places get the Sun at different times. That's why we have time zones."]
+    tip: Video-call a relative abroad and compare clocks. Connects to Earth's rotation in science.
+    q:
+      - "? When it's 9 a.m. in California, it's ___ in New York (3 hours ahead). | 6 a.m. | *12 noon | 9 p.m. | 3 a.m. :: 9 + 3 = 12."
+      - "# It's 4 p.m. in London. California is 8 hours behind. What hour is it in California (a.m.)? = 8 :: 16 − 8 = 8 a.m."
+      - "? Time zones exist because | clocks are wrong | *Earth rotates so the Sun is overhead at different times | countries disagree | the Moon :: Rotation."
+    r:
+      - "? Travelling east, clocks usually go | backward | *forward | stay the same :: East is ahead."
+o:
+  - t: The Family Timekeeper
+    set: Provide a paper-plate clock, a printed timeline strip from 7 a.m. to 9 p.m., and a list of 6 family events for a Saturday with start times and durations.
+    ask: Build the family's Saturday schedule on the timeline. Show the start and end time of each event on the clock, and find the total free time left in the day.
+    mat: ["Paper-plate clock", "Timeline strip 7 a.m.–9 p.m.", "Event cards with durations", "Pencil"]
+    tw: The soccer game starts 35 minutes late and runs 15 minutes over. Which later events must move, and what is the new finish time?
+    r: ["Reads and sets clock times correctly and places every event on the timeline.", "Recomputes the schedule after the delay using an open timeline.", "Explains elapsed time by jumping to friendly times, with a.m./p.m. used correctly."]

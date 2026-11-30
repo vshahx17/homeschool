@@ -1,0 +1,163 @@
+t: Data & Shapes
+id: data-shapes
+qtr: 4
+idea: Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.
+std: ['CCSS: 3.MD.B.3 Scaled picture and bar graphs', 'CCSS: 3.G.A.1 Quadrilateral categories', 'CCSS: 3.G.A.2 Partition shapes into equal areas', 'CCSS: 3.MD.B.4 Measure to halves and quarters of an inch', 'Cambridge Primary: Stage 4 Statistics, 3D shapes and nets, position and reflection', 'Singapore Dimensions: 3B Graphs, angles, perpendicular and parallel lines', 'IB PYP: Mathematics — data handling']
+p:
+- t: Right Angles & Angle Detectives
+  id: right-angles-detectives
+  d: 3
+  m: 12
+  tags: [geometry, angles, right_angle]
+  int: [building, art, puzzles]
+  hook: Doors, books and windows all have the same kind of corner. Can you find a corner in your house that is NOT that kind?
+  idea: 'An **angle** is made where two lines meet at a point. It measures the amount of **turn**, not how long the lines are. A **right angle** is a quarter turn, like the corner of a page; we mark it with a small square. Angles smaller than a right angle are **acute** (sharp); bigger ones are **obtuse** (wide). Use a **right-angle checker** (a folded paper corner) to test any angle: does it fit exactly, inside, or stick out?'
+  cpa: [Fold a scrap of paper twice to make a right-angle checker and test 10 corners in the house., Draw 3 angles and label each right, smaller (acute) or bigger (obtuse)., Right angle = quarter turn = 90° (preview).]
+  k: [Let's become angle detectives with one secret tool!, 'do: Fold a piece of paper in half, then in half again, to make a perfect corner. That''s a right-angle checker.', 'do: Test 10 corners around your house. Does your checker fit exactly, or is the corner smaller or bigger?', 'ask: Which corners were right angles? Did you find any that were smaller or bigger?', Smaller than a right angle is acute. Bigger is obtuse., 'ask: If you make the lines of an angle longer, does the angle get bigger? Why not?']
+  tip: Singapore 3B introduces right angles and comparing angles. Open scissors slowly to show turn, not length.
+  pre: [quadrilateral-family-tree, 'math:polygons-angles']
+  q: ['? A right angle is | *a quarter turn, like the corner of a page | any angle in a triangle | a half turn | an angle that points right :: It fits the corner checker exactly.', '? An angle smaller than a right angle is called | *acute | obtuse | straight | square :: Acute means sharp.', '? Which has a bigger angle? | A clock at 3:00 | *A clock at 5:00 | They are the same | Neither has an angle :: The hands are opened wider. ;; Which hands are spread further apart?', '# How many right angles does a rectangle have? = 4 :: Every corner.', '@ Explain why making the arms of an angle longer doesn''t change the angle. | Angle measures turn | Length doesn''t matter | Example with scissors or clock']
+  r: ['? An angle bigger than a right angle but less than a straight line is | *obtuse | acute | right | zero :: Wide angle.']
+- t: Parallel & Perpendicular Lines
+  id: parallel-perpendicular
+  d: 3
+  m: 12
+  tags: [geometry, lines, parallel, perpendicular]
+  int: [maps, building, trains]
+  hook: Train tracks never meet, no matter how far they go. A plus sign has lines that meet in a perfect cross. What's the special name for each?
+  idea: '**Parallel** lines go in the same direction and **never meet**, always staying the same distance apart, like train tracks or the opposite sides of a ruler. **Perpendicular** lines meet at a **right angle**, like the plus sign or the corner of a book. Shapes can be described by these: a rectangle has 2 pairs of parallel sides and 4 pairs of perpendicular sides. Arrows mark parallel sides; a small square marks perpendicular sides.'
+  cpa: [Find 5 pairs of parallel lines and 5 perpendicular pairs in your home., Draw parallel lines using both sides of a ruler; draw perpendicular lines using a right-angle checker., 'Parallel: same direction, never meet. Perpendicular: meet at a right angle.']
+  k: [Lines can be partners in two special ways. Let's find them!, 'do: Lay two pencils side by side so they''d never touch, no matter how long they got. Those are parallel.', 'do: Now cross them to make a perfect plus sign. Test the corner with your right-angle checker. Those are perpendicular.', 'ask: Is a crossing that makes an X but not a right angle perpendicular? Why or why not?', 'do: Hunt for 3 parallel pairs and 3 perpendicular pairs in your room.', 'ask: Which letters of the alphabet have parallel lines? Which have perpendicular ones?']
+  tip: The letter hunt (H, E, F, L, T) is a quick win. Singapore 3B covers both.
+  pre: [right-angles-detectives]
+  q: ['? Parallel lines | *never meet and stay the same distance apart | meet at a right angle | always cross | are always vertical :: Like train tracks.', '? Perpendicular lines meet at | *a right angle | any angle | no point | an acute angle :: Like a plus sign.', '? Which capital letter has a pair of parallel lines? | L | T | *H | V :: The two upright sides. ;; Which letter has two lines going the same direction?', '# How many pairs of parallel sides does a rectangle have? = 2 :: Top and bottom, left and right.', '@ Describe a street map using the words parallel and perpendicular. | Uses both words correctly | Gives examples | Mentions right angles']
+  r: ['? The letter T is made of | *perpendicular lines | parallel lines | curved lines | no lines :: They meet at a right angle.']
+- t: Scaled Picture Graphs
+  id: scaled-picture-graphs
+  d: 3
+  m: 12
+  tags: [data, picture_graphs, scale, multiplication]
+  int: [animals, nature]
+  hook: You counted 40 sparrows. Drawing 40 little birds would take forever. What if one picture stood for 5 birds?
+  idea: 'In a **scaled picture graph**, each picture stands for **more than one**. The **key** tells you how many: if 🐦 = 5 birds, then 4 pictures = 4 × 5 = **20** birds. A **half picture** means half the amount: half of 5 is 2 and a half, so scales of **2 or 10** make halves easier. Choose a scale that fits your data: big numbers need a bigger scale. Always read the key first!'
+  cpa: [Count objects into groups of 5 and replace each group with one sticker., Draw a picture graph with a key where each symbol = 2., Total = number of symbols × key value.]
+  k: [Drawing 40 birds would take forever. Let's use a key!, 'do: Count 20 objects. Make groups of 5. Put one sticker for each group.', 'ask: How many stickers did you use? What does each sticker stand for?', 'In a scaled picture graph, one picture stands for more than one. Read the key first!', 'ask: If each picture is 4, what does half a picture mean?']
+  tip: Compare with Grade 2 picture graphs where 1 picture = 1. Ask 'Why did we change the key?' CCSS 3.MD.B.3.
+  pre: ['math:picture-graphs']
+  q: ['# In a graph, ⭐ = 10 votes. Pizza has 6 stars. How many votes? = 60 :: 6 × 10.', '# ⭐ = 4 apples. Half a star means how many apples? = 2 :: Half of 4.', '# 🐦 = 5. Sparrows: 7 birds pictured. Robins: 3 birds pictured. How many more sparrows than robins? = 20 :: (7 − 3) × 5 = 20.', '? You counted 80 cars. Which key is the best choice? | Each picture = 1 car | *Each picture = 10 cars | Each picture = 3 cars :: 8 pictures is easy to draw and read. ;; How many pictures would each key need?', '@ Explain why you must read the key before reading a picture graph. | Each picture may stand for more than one | Multiply by the key | Gives an example']
+  r: ['# ● = 2. Five dots show how many? = 10 :: 5 × 2.']
+- t: Scaled Bar Graphs
+  id: scaled-bar-graphs
+  d: 3
+  m: 13
+  tags: [data, bar_graphs, scale, comparison]
+  int: [animals, sports]
+  hook: Your class counted 35 dogs at the park and 20 cats. A bar graph with squares of 1 would need 35 squares. How can a graph go up by 5s instead?
+  idea: 'A **scaled bar graph** has a number line up the side (the **scale**) that counts by 2s, 5s, 10s or more. Read a bar by looking straight across from its top to the scale. If the top lands **between** two lines, find the halfway value: halfway between 30 and 40 is **35**. To compare, **subtract** bar values: "how many more" or "how many fewer". Choose a scale so the tallest bar fits and the lines are easy to read. Always give a graph a **title** and **labels**.'
+  cpa: ['Survey family favourites; redraw your picture graph as a bar graph with a scale of 2, then 5.', 'Draw bars on grid paper; label the scale, title and categories.', How many more = taller bar − shorter bar.]
+  k: ['Bar graphs can count by 2s, 5s or 10s up the side!', 'do: Survey your family''s favourite fruit. Make a bar graph that counts by 2s.', 'ask: A bar ends halfway between 30 and 40. What number is that?', 'ask: How many more people chose the top fruit than the bottom one? Did you add or subtract?', 'do: Give your graph a title and labels so anyone can read it.']
+  tip: Collect real data (car colours on a walk). Ask him to choose the scale and defend it.
+  pre: [scaled-picture-graphs, 'math:bar-graphs']
+  q: ['# A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer? = 15 :: 35 − 20.', '? A graph has a scale of 10 and a bar halfway between 30 and 40. What''s its value? | 30 | *35 | 40 :: Halfway between 30 and 40. ;; What number is in the middle of 30 and 40?', '? Your biggest count is 48. Which scale fits best? | Count by 1s | *Count by 5s or 10s | Count by 100s :: The bar fits without being tiny.', '# Bars show 15 apples, 25 bananas and 10 pears. How many fruits altogether? = 50 :: 15 + 25 + 10.', '@ Make a bar graph of four favourites in your family and say two things it shows. | Has title, labels and a scale | Bars match the data | States a comparison']
+  r: ['# Scale counts by 2s. A bar ends one line above 8. What is it? = 10 :: 8 + 2.']
+- t: Frequency Tables
+  id: frequency-tables
+  d: 3
+  m: 12
+  tags: [data, tables, tally, statistics]
+  int: [sports, animals, games]
+  hook: You rolled a die 60 times. Writing every roll in a list would be a mess. How can you organise the results so anyone can read them in seconds?
+  idea: A **frequency table** shows how often each result happened. Make a row for each category, **tally** as you go (groups of 5 are quick to count), then write the **frequency** as a number. Add the frequencies to check the **total** matches how many times you collected data. From a table you can find the **most** and **least** common results, compare, and draw a scaled bar graph. Two-way tables compare two things at once, like favourite fruit for kids and grown-ups.
+  cpa: [Roll a die 60 times and tally the results in a table., Turn your frequency table into a scaled bar graph., Sum of frequencies = total number of data items.]
+  k: [Let's organise messy data so it tells a story!, 'do: Roll a die 60 times. Tally each roll in a table with rows for 1 to 6.', 'do: Count each tally and write the frequency as a number.', 'ask: Do your frequencies add up to 60? Why should they?', 'ask: Which number came up most? Do you think that would happen again if you rolled 60 more times?', 'do: Draw a bar graph from your table with a scale of 2.']
+  tip: Ask about fairness. A fair die should give roughly 10 of each, never exactly. A good preview of probability.
+  pre: [scaled-bar-graphs, 'math:tally-marks']
+  q: ['# A table shows 12 red, 8 blue, 15 green and 5 yellow cars. How many cars in total? = 40 :: 12 + 8 + 15 + 5.', '? In the same table, which colour is most common? | red | blue | *green | yellow :: 15 is the biggest frequency.', '# How many more green cars than blue cars? = 7 :: 15 − 8.', '? The frequencies add to 38, but 40 cars were counted. This means | *some data was missed or miscounted | the table is perfect | there were 38 colours | nothing :: Totals must match. ;; What should the frequencies add up to?', '@ Explain why tallying in groups of 5 helps. | Quick to count | Fewer mistakes | Example']
+  r: ['# Frequencies 7, 9 and 4. Total? = 20 :: 7 + 9 + 4.']
+- t: Quadrilateral Family Tree
+  d: 3
+  tags: [geometry, quadrilaterals, classification]
+  int: [puzzles, building]
+  hook: Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.
+  idea: A **quadrilateral** has 4 sides. A **parallelogram** has 2 pairs of parallel sides. A **rectangle** is a parallelogram with 4 right angles. A **rhombus** has 4 equal sides. A **square** is both a rectangle and a rhombus!
+  cpa: [Build shapes with straws and pipe-cleaner joints; squish a square into a rhombus., Draw a family tree (Venn diagram) of quadrilaterals., Square ⊂ rectangle ⊂ parallelogram ⊂ quadrilateral.]
+  k: [Four-sided shapes are a big family with cousins and twins!, 'do: Make a square from 4 straws and pipe cleaner corners. Gently squish it.', 'ask: Is it still a four-sided shape? Are all sides still equal? What shape is it now?', You made a rhombus! A square is a special rhombus AND a special rectangle., 'do: Draw a family tree: quadrilateral at the top, then parallelogram, then rectangle and rhombus, then square.', 'ask: Is every square a rectangle? Is every rectangle a square?']
+  tip: The straw model is magic. Pushing a square into a rhombus shows what stays (sides) and what changes (angles).
+  q: ['? Is every square a rectangle? | *Yes, it has 4 right angles | No, its sides are equal | Only big squares | No, squares aren''t parallelograms :: Squares meet every rectangle rule.', '? Which shape is ALWAYS a rhombus? | Rectangle | *Square | Trapezoid | Parallelogram :: Squares always have 4 equal sides.', '~ Sort by right angles | 4 right angles: square, rectangle / Not always: rhombus, parallelogram, trapezoid :: Only squares and rectangles must have 4 right angles.']
+  r: ['? A rectangle with 4 equal sides is a | rhombus only | *square | trapezoid | kite :: Equal sides + right angles = square.']
+  id: quadrilateral-family-tree
+- t: Nets of 3D Shapes
+  id: nets-of-solids
+  d: 3
+  m: 13
+  tags: [geometry, 3d_shapes, nets, faces_edges_vertices]
+  int: [building, art, puzzles]
+  hook: If you unfold a cereal box and lay it flat, what shape do you get? Could you fold it back into a box?
+  idea: 'A **net** is a flat pattern that folds up into a 3D shape. A cube''s net has **6 squares**; there are **11 different** cube nets, but some arrangements of 6 squares won''t fold into a cube. Describe solids by **faces** (flat surfaces), **edges** (where faces meet) and **vertices** (corners): a cube has 6 faces, 12 edges and 8 vertices. A **prism** has two matching ends joined by rectangles; a **pyramid** has one base and triangles meeting at a point.'
+  cpa: [Carefully unfold a cardboard box; then draw, cut and fold your own cube net., Draw 6-square arrangements and predict which fold into a cube before testing., 'Cube: 6 faces, 12 edges, 8 vertices.']
+  k: [Every box starts life flat! Let's explore nets., 'do: Carefully unfold a small cardboard box. Lay it flat. What shapes do you see?', 'ask: How many faces did the box have? Count the edges and corners on another box.', 'do: Draw 6 squares joined in a cross shape on paper. Cut it out and fold it. Does it make a cube?', 'do: Now draw 6 squares in a straight line. Predict: will it fold into a cube? Test it!', 'ask: What rule did you discover about which nets work?']
+  tip: Cambridge Stage 4 expects nets of cubes and cuboids. Let him find several of the 11 cube nets himself.
+  pre: [quadrilateral-family-tree, 'math:solid-shapes']
+  q: ['# How many edges does a cube have? = 12 :: 4 on top, 4 on bottom, 4 up the sides.', '# How many faces does a triangular prism have? = 5 :: 2 triangles + 3 rectangles.', '? Six squares in one straight row | *cannot fold into a cube | always make a cube | make a pyramid | make a cylinder :: The end squares overlap. ;; Try folding it in your head.', '? A shape with a square base and four triangles meeting at a point is a | *square pyramid | cube | prism | cone :: Pyramid.', '@ Describe a cuboid using faces, edges and vertices. | 6 faces | 12 edges | 8 vertices']
+  r: ['# How many vertices does a cube have? = 8 :: 4 on top, 4 on bottom.']
+- t: Reflections on a Grid
+  id: reflection-grid
+  d: 3
+  m: 12
+  tags: [geometry, symmetry, reflection, transformation]
+  int: [art, puzzles]
+  hook: Hold a word up to a mirror and it flips backwards. Ambulances write AMBULANCE backwards on the front. Why?
+  idea: A **reflection** flips a shape over a **mirror line**. Each point of the image is the **same distance** from the mirror line as the original, on the opposite side. On a grid, count squares from each corner to the line, then count the same number on the other side. The reflected shape is the same size and shape, but **facing the other way**. If a shape is its own reflection, it has a **line of symmetry**.
+  cpa: [Use a small mirror on a drawn shape and draw what you see on the other side., 'On grid paper, reflect an L-shape over a vertical and then a horizontal line by counting squares.', 'Same distance from the mirror, opposite side.']
+  k: [Mirrors flip things. Let's make perfect reflections on a grid!, 'do: Draw an L-shape on grid paper next to a thick line. Put a small mirror on the line and look.', 'do: Now draw the reflection without the mirror. Count squares from each corner to the line, then count the same on the other side.', 'ask: Is your reflection the same size? Which way does it face?', 'do: Check with the mirror. Did you get it right?', 'ask: Why do ambulances write their name backwards on the front?']
+  tip: Grade 2 found lines of symmetry. Here he creates reflections. Cambridge Stage 4 position and transformation.
+  pre: [nets-of-solids, 'math:symmetry-lines']
+  q: ['? A point is 3 squares left of a vertical mirror line. Its reflection is | *3 squares right of the line | 3 squares left | on the line | 6 squares right :: Same distance, other side.', '? A reflected shape is | *the same size but flipped | bigger | smaller | rotated a quarter turn :: Reflections don''t change size.', '? Which capital letter looks the same when reflected in a vertical mirror? | *A | F | R | J :: A has a vertical line of symmetry. ;; Imagine a mirror down the middle.', '@ Explain how to reflect a shape on a grid without a mirror. | Count squares to the line | Same number on the other side | Join the points']
+  r: ['? A shape that matches its own reflection has | *a line of symmetry | no corners | an obtuse angle | a net :: Its two halves match.']
+- t: Position, Direction & Grid References
+  id: grid-position-directions
+  d: 3
+  m: 12
+  tags: [geometry, position, coordinates, directions, maps]
+  int: [maps, games, adventure]
+  hook: Pirate map instructions say 'Start at the palm tree. Walk 3 squares east and 2 squares north.' Where's the treasure?
+  idea: 'We describe **position** on a grid with **grid references**: a letter for the column and a number for the row, like **C4**, or with coordinates. We describe **movement** with directions: **north, south, east, west** and the number of squares, or with **turns**: a quarter turn (right angle) clockwise or anticlockwise. Directions must be exact so anyone can follow them, just like code for a robot.'
+  cpa: [Hide a toy and write grid directions to it on a map of a room; have someone follow them., Play battleships on a 6 × 6 grid using letter-number references., 'Across first (letter), then up (number).']
+  k: [Let's be treasure hunters with a map grid!, 'do: Draw a 6 by 6 grid. Label columns A to F and rows 1 to 6. Draw a palm tree in B2.', 'do: From the palm tree, go 3 squares east and 2 squares north. Draw the treasure. What''s its grid reference?', 'ask: If you face north and make a quarter turn clockwise, which way are you facing?', 'do: Hide a toy in your room. Write directions for your grown-up to find it.', 'ask: Did the directions work? What would you change to make them clearer?']
+  tip: Cambridge Stage 4 position and movement. Links to coding (turtle moves) and maps in humanities.
+  pre: [right-angles-detectives, 'math:partition-rows-columns']
+  q: ['? From B2, move 3 east and 2 north. You land on | *E4 | D4 | E3 | B5 :: B → C → D → E, 2 → 3 → 4.', '? Facing north, you make a quarter turn clockwise. Now you face | *east | west | south | north :: Clockwise from north is east.', '# Facing east, how many quarter turns clockwise to face west? = 2 :: East → south → west.', '? In a grid reference like C4, the letter usually tells | *the column (across) | the row (up) | the direction | the distance :: Across first, then up. ;; Which comes first, across or up?', '@ Give directions from your bed to the door using compass directions and squares or steps. | Uses directions | Gives distances | Can be followed exactly']
+  r: ['? Facing south, a half turn makes you face | *north | east | west | south :: Half turn = opposite.']
+- t: Shapes Cut into Equal Areas
+  id: partition-equal-area
+  d: 3
+  m: 12
+  tags: [geometry, fractions, area, partition]
+  int: [art, food, puzzles]
+  hook: Four friends share a rectangular brownie. Is cutting it into 4 strips fair? What about 4 triangles? Do the pieces have to look the same to be fair?
+  idea: 'When a shape is cut into **equal parts**, each part has the **same area** and is a **unit fraction** of the whole. Equal parts do **not** have to be the same shape: a square cut into 4 strips and a square cut into 4 triangles both make **fourths**. Count unit squares on grid paper to prove two parts are equal. If the areas aren''t equal, the parts aren''t fractions of the whole.'
+  cpa: [Cut 3 identical paper squares into fourths in 3 different ways; prove the parts are equal by stacking or cutting and moving., 'On grid paper, split a 4×4 square into 4 equal-area parts of different shapes.', Each part = 1/n of the whole area when there are n equal parts.]
+  k: ['Fair shares are about how much, not how they look!', 'do: Cut a paper square into 4 strips. Cut another square into 4 triangles from corner to corner.', 'ask: Is one strip the same amount of paper as one triangle? How could you prove it?', 'do: Cut a triangle in half and rearrange the halves to cover a strip.', 'Parts with the same area are equal parts, even if they look different. Each one is 1/4.', 'do: On grid paper, split a 4 by 4 square into 4 equal parts in a way no one else would think of.']
+  tip: CCSS 3.G.A.2. Grid paper lets him count squares to check, which links fractions to area.
+  pre: [area-is-rows-times, unit-fractions-fair-shares, 'math:equal-shares-different-shapes']
+  q: ['? A square is cut into 4 strips and another square into 4 triangles. Each piece is | *1/4 of its square in both cases | 1/4 only for the strips | 1/4 only for the triangles | not a fraction :: Equal areas make equal parts.', '# A 4 × 4 grid is split into 8 equal parts. How many unit squares are in each part? = 2 :: 16 ÷ 8.', '? Which shows sixths? | *A shape cut into 6 parts with equal area | Any 6 pieces | 6 pieces of any size | 3 pieces cut twice randomly :: Equal area is the rule. ;; What must be true about every piece?', '@ Explain how two pieces with different shapes can both be one-fourth. | Same area | Counting squares or rearranging | Fraction of the whole']
+  r: ['# A shape has an area of 12 squares and is cut into 3 equal parts. Area of each part? = 4 :: 12 ÷ 3.']
+- t: Line Plots & Measuring Data
+  d: 3
+  x: 1
+  tags: [data, line_plot, fractions]
+  int: [nature]
+  hook: Measure 10 leaves from the backyard to the nearest half inch. What size is most common?
+  idea: A **line plot** puts an X above a number line for each measurement. It shows the **most common** value, the **range** (biggest − smallest), and clusters.
+  k: [Let's measure things and show them on a line plot!, 'do: Measure 10 pencils or crayons to the nearest centimetre. Write each length.', 'do: Draw a number line. Put an X above the number for each measurement.', 'ask: Which length has the most Xs? What''s the longest minus the shortest?', That difference is called the range!]
+  tip: Real measuring of real objects. The data will be messy, and that's the point.
+  q: ['# Lengths 3, 4, 4, 5, 4, 6 in. Which length is most common? = 4 :: 4 appears 3 times.', '# Same data. What is the range? = 3 :: 6 − 3.', '@ What does a cluster of Xs on a line plot tell you? | Many values are close | Typical size | Fewer outliers']
+  r: ['# Data 2, 2, 3, 7. Range? = 5 :: 7 − 2.']
+  id: line-plots-measuring-data
+o:
+- t: The Backyard Bird Survey
+  set: Prepare a tally sheet with 5 bird types (or use a printed photo set of 30 birds).
+  ask: You're a junior ornithologist. Tally the birds, make a bar graph with a sensible scale, and write two true sentences comparing the birds.
+  mat: [Tally sheet or bird photos, Grid paper, Ruler]
+  tw: The park manager wants the graph to fit on a small sign with only 6 squares of height. What scale will you use now, and what detail do you lose?
+  r: [Accurate tallies and bars with a labelled scale., Chooses a larger scale and notes half-marks or rounding., Comparison sentences use 'more than / fewer than' with numbers.]

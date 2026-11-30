@@ -1,0 +1,88 @@
+t: Division with Big Numbers
+id: long-division
+qtr: 2
+idea: Division asks how many groups fit. Partial quotients take away big friendly chunks; the long-division algorithm is the same process, tidied up.
+std: ['CCSS: 4.NBT.B.6 Divide up to 4-digit by 1-digit', 'CCSS: 5.NBT.B.6 (extension) Divide by 2-digit divisors', 'CCSS: 4.OA.A.3 Interpret remainders', 'Cambridge Primary: Stage 5 Statistics — mean, median and mode', 'Singapore Dimensions: 4A Division', 'Cambridge Primary: Stage 5 Division']
+p:
+- t: Partial Quotients
+  d: 3
+  tags: [division, partial_quotients, place_value]
+  hook: How many 7s are in 952? You don't need to know at once — start with a big guess like 100 sevens and keep going.
+  idea: 'Subtract **friendly chunks** of the divisor: 100 × 7 = 700 (252 left), 30 × 7 = 210 (42 left), 6 × 7 = 42 (0 left). Quotient = 100 + 30 + 6 = **136**.'
+  cpa: [Share 952 'dollars' among 7 using play money bundles., Write the chunks in a ladder., 952 ÷ 7 = 136.]
+  k: [Division can be done in friendly chunks!, 'do: Divide 952 by 7. Start by taking away 100 groups of 7. How much is left?', 'ask: What''s another big friendly chunk you can take away?', 'do: Keep taking chunks until nothing is left. Add up all your groups.', 'ask: Did you take the same chunks as someone else would? Does the answer change?']
+  tip: Any chunk is fine, big or small. Efficiency comes with practice.
+  q: ['# 864 ÷ 6 = ? = 144 :: 100 × 6, 40 × 6, 4 × 6.', '# 1,000 ÷ 8 = ? = 125 :: 8 × 125 = 1,000.', '? First good chunk for 735 ÷ 5 | 10 × 5 | *100 × 5 | 1000 × 5 | 2 × 5 :: 500 fits in 735.']
+  r: ['# 456 ÷ 4 = ? = 114 :: 400 ÷ 4 + 56 ÷ 4.']
+  id: partial-quotients
+- t: The Long Division Algorithm
+  d: 4
+  tags: [division, algorithm, place_value]
+  hook: '"Divide, multiply, subtract, bring down." Here''s why those four steps actually work.'
+  idea: 'Long division works place by place: divide the **hundreds**, then trade leftovers into tens, then ones. `957 ÷ 4`: 9 hundreds ÷ 4 = 2 hundreds (1 left → 15 tens), 15 ÷ 4 = 3 tens (3 left → 37 ones), 37 ÷ 4 = 9 R1 → **239 R1**.'
+  k: ['Long division shares one place at a time, from the biggest place!', 'do: Use place-value discs to share 957 among 4 groups. Start with the hundreds.', 'ask: How many hundreds does each group get? What do you do with the leftover hundred?', Trade the leftover hundred for 10 tens. Then share the tens!, 'do: Now write the same steps on paper as long division.', 'ask: Where do you see the trading in the written steps?']
+  tip: Use place-value discs once to show 'bring down' is really 'trade remainders down'.
+  q: ['# 738 ÷ 3 = ? = 246 :: 7÷3 = 2 r1; 13÷3 = 4 r1; 18÷3 = 6.', '? 957 ÷ 4 = | 239 | *239 R1 | 240 | 238 R5 :: 4 × 239 = 956.', '# 2,016 ÷ 8 = ? = 252 :: 20÷8 = 2 r4; 41÷8 = 5 r1; 16÷8 = 2.']
+  r: ['# 525 ÷ 5 = ? = 105 :: Watch the 0 in the tens.']
+  id: long-division-algorithm
+- t: Dividing by Two-Digit Numbers
+  id: two-digit-divisors
+  d: 5
+  m: 14
+  x: 1
+  tags: [division, estimation, long_division, extension]
+  int: [money, travel]
+  hook: 'A school trip: 312 students, buses that hold 24 each. How many buses? Your 1-digit division skills need an upgrade!'
+  idea: 'To divide by a 2-digit number, **estimate** using friendly numbers: 312 ÷ 24 is about 300 ÷ 25 = 12. Then use **partial quotients**: take away 10 groups of 24 (240), leaving 72; take away 3 groups (72), leaving 0. So 312 ÷ 24 = **13**. Making a quick **multiples list** (24, 48, 72, 96, 120…) helps you choose each step. Check by multiplying: 13 × 24 = 312 ✓. Then decide what the answer means: 13 buses exactly.'
+  cpa: [Use a list of multiples of 24 to take chunks out of 312 with play money., Write partial quotients in a column and add them., Estimate → take away chunks → add quotients → check by multiplying.]
+  k: [Dividing by a 2-digit number is just partial quotients with bigger chunks!, 'ask: Estimate: about how much is 312 ÷ 24? Try 300 ÷ 25.', 'do: Write the first few multiples of 24: 24, 48, 72, 96, and 240 for 10 groups.', 'do: Take 10 groups of 24 away from 312. What''s left? How many more groups fit?', 'ask: How many groups altogether? Check by multiplying.', 'ask: If there were 315 students, how many buses would you need? Why?']
+  tip: CCSS 5.NBT.6 extension. Keep partial quotients; the compact algorithm can wait.
+  pre: [partial-quotients, long-division-algorithm]
+  q: ['# 312 ÷ 24 = ? = 13 :: 10 groups + 3 groups.', '# 456 ÷ 12 = ? = 38 :: 30 groups (360) + 8 groups (96).', '? 315 students, buses of 24. How many buses are needed? | 13 | *14 | 13 remainder 3 | 12 :: 3 students still need a seat. ;; What do the leftover students need?', '? Estimate 598 ÷ 31. | about 2 | *about 20 | about 200 | about 60 :: 600 ÷ 30 = 20.', '@ Explain how a multiples list helps you divide 312 by 24. | Lists multiples | Chooses chunks | Checks by multiplying']
+  r: ['# 336 ÷ 16 = ? = 21 :: 20 groups + 1 group.']
+- t: Remainders in Real Problems
+  d: 4
+  tags: [division, remainders, word_problems]
+  int: [travel, food]
+  hook: The same calculation — 100 ÷ 8 = 12 R4 — can mean 12, 13, 12½ or "4 left over". The story decides.
+  idea: 'Interpret remainders: **round up** (13 boxes needed), **ignore** (12 full boxes), **use the remainder** (4 leftover), or **share it** as a fraction (12½ pizzas each).'
+  k: [The remainder can mean different things. The story decides!, 'ask: 50 eggs go into boxes of 12. How many boxes do you need for all the eggs?', 'ask: How many full boxes can you sell? What about the leftover eggs?', 'ask: 25 pizzas shared by 2 people. What do you do with the extra pizza?', 'do: Write your own problem where the remainder must be rounded up.']
+  tip: For each answer ask 'does the remainder make sense in the story?'
+  q: ['# 100 students, 8 per table. Tables needed? = 13 :: 12 R4 → one more table.', '# Ribbon 100 cm, cut 8 cm bows. Full bows? = 12 :: Leftover 4 cm can''t make a bow.', '? 9 kids share 30 cookies, cutting leftovers. Each gets | 3 | 4 | *3 and 1/3 | 3 R3 :: 30 ÷ 9 = 3 3/9 = 3 1/3.']
+  r: ['# 50 eggs, cartons of 12. Full cartons? = 4 :: 2 eggs left.']
+  id: remainders-real-problems
+- t: Mean, the Fair Share
+  id: mean-fair-share
+  d: 4
+  m: 13
+  tags: [statistics, mean, division, data]
+  int: [sports, games]
+  hook: 'In 4 basketball games you scored 12, 8, 15 and 9 points. Your coach asks: "What do you usually score?" What single number is fair?'
+  idea: 'The **mean** (average) is the **fair share**: what each value would be if the total were shared equally. Add all the values, then **divide by how many** there are: (12 + 8 + 15 + 9) ÷ 4 = 44 ÷ 4 = **11 points**. The mean doesn''t have to be one of the values. One very big or very small value (an **outlier**) can pull the mean a lot. The **mode** is the most common value; the **median** is the middle value when they''re in order.'
+  cpa: [Make towers of cubes for 12, 8, 15 and 9 and move cubes until all towers are the same height., Draw the towers before and after levelling., Mean = total ÷ number of values.]
+  k: ['What''s a fair way to describe what you usually score? Let''s level it out!', 'do: Build cube towers of 12, 8, 15 and 9. Move cubes from tall towers to short ones until they''re all the same height.', 'ask: How tall is each tower now? That''s the mean!', 'do: Check with numbers: add all four, then divide by 4.', 'ask: If you scored 40 in a fifth game, what would happen to the mean? Is that fair to describe a usual game?', 'do: Put the four scores in order and find the middle. That''s the median.']
+  tip: The levelling model makes 'mean' meaningful before the formula. Cambridge Stage 5 statistics.
+  pre: [long-division-algorithm, 'math:line-plots']
+  q: ['# Scores 12, 8, 15 and 9. What is the mean? = 11 :: 44 ÷ 4.', '# Temperatures 20, 24, 22, 18, 21 °C. Mean? = 21 :: 105 ÷ 5.', '? The mean of 3, 4, 5 and 40 is 13. Why is that a poor description of a typical value? | *The 40 is an outlier that pulls it up | The mean is always wrong | 13 is too small | There are too few numbers :: Most values are near 4. ;; Which value is very different from the rest?', '# The mean of 5 numbers is 6. What is their total? = 30 :: 5 × 6.', '@ Explain the mean as a fair share using an example. | Levels out the values | Adds and divides | Example']
+  r: ['# Mean of 10, 20 and 30? = 20 :: 60 ÷ 3.']
+- t: 'Multi-Step Problems: Plan, Solve, Check'
+  id: multistep-problems
+  d: 4
+  m: 16
+  tags: [word_problems, multi_step, bar_models, estimation, equations]
+  int: [food, travel]
+  hook: '"A school buys 8 boxes of 144 pencils and gives them equally to 6 classes. Each class already has 50. How many does each class have now?" Where do you even start?'
+  idea: 'Multi-step problems need a **plan**. (1) **Understand**: what is asked? Underline the question. (2) **Plan**: draw a **bar model** and list the steps in order. (3) **Solve** each step, writing an **equation** with a letter for the unknown (`8 × 144 = p`). (4) **Check**: estimate (8 × 150 ≈ 1,200; ÷ 6 ≈ 200; + 50 ≈ 250) and ask if the answer makes sense. Here: `8 × 144 = 1,152`, `1,152 ÷ 6 = 192`, `192 + 50 = 242`.'
+  k: [Big problems are just small problems in a line. Let's plan before we solve!, 'do: Read the pencil problem and underline the question at the end.', 'ask: What do you need to find first? What comes next? What comes last?', 'do: Write each step as an equation with a letter for the unknown, like 8 × 144 = p.', 'do: Before solving, estimate: 8 × 150 is about 1,200. What would the answer be about?', 'ask: Solve each step. Is your answer close to your estimate? Does it make sense?']
+  cpa: [Act out with base-ten blocks for one step; draw a bar model for the whole problem., Step list with an equation for each step., Understand → plan → solve → check.]
+  tip: Insist on the estimate. It catches most multi-step mistakes. CCSS 4.OA.A.3.
+  pre: [remainders-real-problems, 'math:two-step-problems-bar']
+  q: ['# 8 boxes of 144 pencils are shared equally by 6 classes. Each class already had 50. How many does each class have now? = 242 :: 1,152 ÷ 6 = 192; 192 + 50 = 242.', '# A family drives 186 miles each day for 4 days, then 95 miles. How many miles altogether? = 839 :: 744 + 95.', '# 3 friends share $135 equally, then each spends $18. How much does each have left in dollars? = 27 dollars :: 45 − 18.', '? Which is the best first step for: "5 packs of 12 cups are shared by 4 tables"? | *Find 5 × 12 | Find 12 ÷ 4 | Find 5 + 4 :: Find the total first. ;; How many cups are there in all?', '@ Solve a multi-step problem and show your estimate check. | Lists steps | Equations with a letter | Estimate confirms the answer']
+  r: ['? After solving, you should… | *Check with an estimate | Stop immediately :: Does it make sense?']
+o:
+- t: The Food Bank Logistics Manager
+  set: Card — 1,284 cans arrive; boxes hold 12 cans; trucks hold 25 boxes.
+  ask: Plan how many boxes and trucks the food bank needs. Show your division and explain every remainder decision.
+  mat: [Logistics card, Paper]
+  tw: Volunteers want each of 9 shelters to get the same number of boxes. How many boxes each, and what happens to the extras?
+  r: ['107 boxes, 5 trucks (rounding up).', 107 ÷ 9 = 11 R8 and proposes a fair use for 8 extra boxes., Explains why each remainder is handled differently.]

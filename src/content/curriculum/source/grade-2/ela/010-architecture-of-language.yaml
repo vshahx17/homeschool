@@ -1,0 +1,87 @@
+t: The Architecture of Language
+id: architecture-of-language
+qtr: 1
+idea: A word's job depends on how it's used. Every sentence has a subject and a predicate.
+std: ['CCSS: L.2.1 Conventions of standard English grammar', 'CCSS: L.3.1a Explain the function of nouns, pronouns, verbs, adjectives and adverbs (stretch)', 'CCSS: L.2.6 Use adjectives and adverbs to describe', 'MCT (approach): Parts of speech and parts of sentence, taught conceptually', 'Cambridge Primary: Stage 3 English: grammar and punctuation', 'MCT: Grammar Island Ch.1-2', 'Cambridge: Stage 3 Gp']
+sum: Meet the eight parts of speech as characters, find the two halves of every sentence, and learn how voice changes who gets the spotlight.
+p:
+- t: The Word Village
+  id: parts-of-speech
+  d: 2
+  m: 13
+  tags: [parts_of_speech, grammar]
+  int: [stories]
+  hook: In the Word Village, eight neighbours each have one job. Every sentence you've ever said was built by these eight.
+  idea: 'Noun Nell names a person, place, thing or idea (comet, Lisbon, courage). Pronoun Pip stands in for a noun (she, it, they). Verb Vic shows action or being (whispered, is). Adjective Ada describes a noun (shiny, three). Adverb Avi tells how, when or where about a verb (quickly, tomorrow, outside). Preposition Perry shows position or relation (under, after, with). Conjunction Connie joins words or ideas (and, but, or). Interjection Izzy shouts a feeling (Wow! Oops!). A word can change jobs: in ''I run'' run is a verb; in ''a long run'' it''s a noun.'
+  narr: Welcome to the Word Village! Eight neighbours live here, and each one has a special job. Nell names things. Vic does the action. Ada describes. Let's meet them all and see what jobs they do in a sentence.
+  cpa: [Write words on coloured index cards (one colour per part of speech) and build silly sentences., 'Draw each character with a symbol: Nell''s name tag, Vic''s running shoes, Perry''s arrow.', 'Label each word: The (adj) tiny (adj) robot (n) quickly (adv) beeped (v).']
+  k: ["Words live in a village, and each one has a job! Let's meet the neighbours.", "do: Write five words on cards: dragon, she, zoomed, purple, quickly. What job does each word do?", "ask: Which word names a thing? Which shows action? Which describes the dragon?", "do: Build a silly sentence with your cards. Then swap one word for another with the same job."]
+  tip: 'Keep it playful: you say a word, he names the character. Words that switch jobs (''light'', ''run'', ''fly'') are the most fun.'
+  q: ['~ Send each word to its village neighbour. | Noun: comet, Lisbon / Verb: whispered, is / Adjective: shiny, three :: Nouns name, verbs act or be, adjectives describe nouns.', '? In ''The colossal octopus vanished silently,'' which word is the adjective (the costume designer)? | *colossal | octopus | vanished | silently :: ''Colossal'' describes the octopus. ;; Which word describes the noun ''octopus''?', '? In ''The tiny robot quickly beeped,'' which part of speech is ''quickly''? | Noun | Adjective | *Adverb | Verb :: ''Quickly'' tells how the robot beeped, so it''s an adverb.', '? Which word is a preposition in ''The cat slept under the warm blanket''? | cat | slept | *under | warm :: ''Under'' shows where the cat is in relation to the blanket.', '? ''Wow! We found a fossil.'' What part of speech is ''Wow''? | *Interjection | Conjunction | Pronoun :: Interjections burst out with feeling.', '@ Can the same word play two characters? Try ''run'' in two sentences and tell me its job in each. | Makes a sentence where ''run'' is an action (verb) | Makes a sentence where ''run'' is a thing (noun) | Explains that the job depends on how the word is used', '? In ''The colossal octopus vanished silently,'' which word is the costume designer (adjective)? | *colossal | octopus | vanished | silently :: Which word describes the noun ''octopus''? ;; Which word describes the noun ''octopus''?']
+  r: ['? ''And'' is a… | *Conjunction | Adverb | Noun :: Connie the conjunction joins things.', '? ''She'' is a… | Noun | *Pronoun | Verb :: ''She'' stands in for a noun.']
+  ext: 'Write one sentence that uses all eight parts of speech. (Hint: start with an interjection!)'
+- t: Electric Verbs and Equals-Sign Verbs
+  id: action-linking-verbs
+  m: 12
+  tags: [verbs, linking_verbs, word_choice, grammar]
+  int: [animals]
+  hook: 'Some verbs crackle with electricity: sprinted, shattered, plummeted. Others work quietly like an equals sign.'
+  idea: 'Action verbs show what someone does (sprinted, whispered). Linking verbs (is, was, are, became, seems) connect the subject to a description, like an equals sign: ''The sea is calm'' means sea = calm. Writers swap weak verbs (went, moved) for vivid ones (plummeted, tiptoed) to paint a sharper picture.'
+  k: ["Some verbs zap with action. Others are like an equals sign that links things together.", "do: Act out 'sprinted', 'whispered' and 'jumped'. Those are action verbs!", "ask: In 'The cake is delicious', can you act out 'is'? What is it doing instead?", "'Is', 'was' and 'seems' link the subject to a description, like an equals sign: cake = delicious."]
+  narr: 'Action verbs are full of electricity: the hawk plummeted! Linking verbs are like an equals sign: the sea is calm. Let''s spot them and power up some sentences.'
+  tip: 'Play ''verb upgrade'': you say a plain sentence (''The dog went home''), he upgrades the verb three times.'
+  q: ['? Which sentence upgrades a weak verb into a vivid action verb? | *The hawk plummeted toward the meadow. | The hawk went down to the meadow. | The hawk was in the meadow. | The hawk moved near the meadow. :: ''Plummeted'' paints a dramatic, fast picture.', '? In ''The dragon became sleepy,'' what kind of verb is ''became''? | *Linking verb | Action verb :: It links dragon to sleepy, like dragon = sleepy.', '~ Sort the verbs. | Action: sprinted, shattered, whispered / Linking: is, was, seems :: Action verbs do; linking verbs connect.', '@ Say ''The car went down the road'' three times, upgrading the verb each time. How does the picture change? | Three different vivid verbs | Describes how each changes the picture or mood']
+  r: ['? ''The soup is hot.'' ''Is'' is a… | *Linking verb | Action verb :: Soup = hot.', '? Which is the most vivid verb for a fast runner? | *dashed | went | was :: ''Dashed'' shows speed.']
+- t: The Two Poles of a Sentence
+  id: subject-predicate
+  m: 12
+  tags: [subject_predicate, sentences, grammar]
+  int: [dragons, ocean]
+  hook: Every sentence is like a magnet with two poles. Without both, it falls apart.
+  idea: The subject is who or what the sentence is about. The predicate tells what the subject does or is. 'The enormous whale | sang all night.' The simple subject is the key noun (whale); the simple predicate is the key verb (sang). A group of words missing either pole is a fragment, not a sentence.
+  narr: Every sentence has two halves. The subject tells us who or what. The predicate tells us what they did. Let's split some sentences down the middle!
+  cpa: [Write a sentence on a paper strip and cut it into subject and predicate. Swap halves with another sentence., Draw a vertical line between subject and predicate., 'Subject: The three sleepy dragons. Predicate: yawned.']
+  k: ["Every sentence has two halves: who it's about, and what they do.", "do: Write 'The enormous whale sang all night' on a paper strip. Cut it between 'whale' and 'sang'.", "ask: Which half tells who? Which half tells what they did?", "do: Write another sentence, cut it, and swap halves. Silly sentences, same two poles!"]
+  tip: Swapping halves between sentences ('The enormous whale / laughed at the clown') is hilarious and teaches the concept fast.
+  pre: [parts-of-speech]
+  q: ['? What is the subject of ''The enormous whale sang all night''? | *The enormous whale | sang | all night :: The sentence is about the enormous whale.', '? What is the predicate of ''My little brother laughed at the clown''? | My little brother | *laughed at the clown | the clown :: The predicate tells what the subject did.', '? Which is a complete sentence? | Ran across the field. | *The fox ran across the field. | The quick fox. :: It has a subject (the fox) and a predicate (ran across the field).', '? Find the simple subject in ''The three sleepy dragons yawned.'' | three | sleepy | *dragons | yawned :: ''Dragons'' is the key noun the sentence is about.', '@ Fix this broken fragment by adding a vivid predicate: ''The rusty submarine deep beneath the waves…'' | Adds a verb that tells what the submarine did or was | Makes a complete thought | Chooses a vivid verb (groaned, drifted, surfaced)', '@ Say a sentence. Now keep the predicate and swap in a new subject. How did the meaning change? | Gives a complete sentence | Correctly keeps the predicate and changes the subject | Describes how the meaning changed', '@ Tap the mic and fix this broken fragment by adding a vivid predicate: ''The rusty submarine deep beneath the waves...'' | Mentions verb | Mentions complete thought | Hint if stuck: Tell us what the rusty submarine DID or WAS!']
+  r: ['? Subject of ''Grandma baked bread''? | *Grandma | baked | bread :: The sentence is about Grandma.', '? Which is a fragment? | *Under the bridge. | Trolls live under the bridge. :: It has no subject or verb.']
+- t: Who Gets the Spotlight?
+  id: active-passive
+  d: 4
+  m: 13
+  x: 1
+  xp: 12
+  tags: [active_voice, passive_voice, grammar, rhetoric]
+  int: [sports, news]
+  hook: '''Maya kicked the ball'' and ''The ball was kicked by Maya'' say the same thing. So why would anyone choose one over the other?'
+  idea: 'In active voice the doer is the subject: ''Maya kicked the ball.'' In passive voice the thing that received the action becomes the subject: ''The ball was kicked by Maya.'' Passive often uses ''was'' or ''were'' plus ''by''. Writers use active voice to sound clear and lively, and passive when the doer is unknown or less important: ''The window was broken.'''
+  k: ["Sentences can shine the spotlight on the doer or on the thing that got done.", "do: Kick a soft ball. Say 'I kicked the ball.' Now say 'The ball was kicked by me.'", "ask: Which sentence makes you the star? Which makes the ball the star?", "Active voice spotlights the doer. Passive voice spotlights what got the action. Active is usually stronger!"]
+  narr: 'Who gets the spotlight? In an active sentence, the doer stands on stage: Maya kicked the ball! In a passive sentence, the ball steps into the spotlight: the ball was kicked by Maya.'
+  tip: 'Point out passive voice in news headlines or signs (''Shoes must be worn''). Ask: who is hiding?'
+  q: ['? Which sentence is active? | The ball was kicked by Maya. | *Maya kicked the ball. :: The doer, Maya, is the subject.', '? Make it active: ''The cake was eaten by the dog.'' | *The dog ate the cake. | The cake ate the dog. | The dog was eating. :: Put the doer (the dog) first.', '? Why might a reporter write ''The window was broken'' instead of ''Tom broke the window''? | *They don''t know, or don''t want to say, who did it | It is shorter | Passive is always better :: Passive voice can hide the doer.', '? In ''The castle was built by giants,'' who did the action? | The castle | *The giants :: The giants did the building.']
+  r: ['? ''The song was sung by the choir'' is… | Active | *Passive :: The receiver (the song) is the subject.', '? Make it active: ''The tree was climbed by Raj.'' | *Raj climbed the tree. | The tree climbed Raj. :: Raj, the doer, goes first.']
+  ext: Rewrite a fairy tale sentence in passive voice to make a villain sound innocent.
+o:
+- t: The Sentence Surgeon
+  id: sentence-surgeon
+  m: 6
+  set: Write 'The big dog ran fast to the nice park.' on index cards, one word per card. Have blank cards and a marker ready.
+  ask: 'Say: ''A boring newspaper printed this sentence. As Chief Editor, perform surgery: replace the dull adjectives and verb with vivid upgrades, then show me the exact dividing line between subject and predicate.'''
+  mat: [Index cards with the sentence cut into single words, Blank cards and a marker]
+  tw: '''Now flip the mood! Change ONLY the verb and one adjective so the sentence sounds spooky instead of happy.'''
+  r:
+  - {prompt: 'Did he identify nouns, adjectives, the verb and the subject/predicate split?', '0': Most labels or the split wrong., '1': Mostly right with one or two slips., '2': 'All correct, split in the right place.'}
+  - {prompt: 'Did he shift the tone to spooky by swapping only the verb and one adjective?', '0': 'Tone didn''t change, or rewrote everything.', '1': Tone shifted but changed extra words., '2': Spooky tone with exactly the allowed swaps.}
+  - {prompt: 'Could he explain why the new verb makes a stronger mental movie?', '0': No explanation., '1': '''It sounds cooler.''', '2': 'Explains what the reader now sees, hears or feels.'}
+- t: The Sentence Factory Inspector (alternate)
+  id: sentence-factory
+  m: 6
+  set: 'Prepare about 24 word cards on coloured index cards: nouns (blue), verbs (red), adjectives (green), adverbs (orange), plus ''the'', ''a'', ''under'', ''and'', ''Wow!''. Include a few words that can be two parts of speech (''light'', ''run'').'
+  ask: 'Say: ''You''re the inspector at the Sentence Factory. Build me three sentences from these cards. For each one, show me the subject and predicate and tell me the job of each word.'' Hand him a deliberately broken ''sentence'' (a fragment) and ask him to fix it.'
+  mat: [24 coloured index cards with words, A marker, A strip of paper to split subject from predicate]
+  tw: '''A customer ordered a passive sentence! Turn one of your sentences around so the thing that received the action comes first.'''
+  r:
+  - {prompt: 'Did he build complete sentences and label word jobs correctly?', '0': 'Fragments, or most labels wrong.', '1': Complete sentences with a few labelling errors., '2': 'Complete sentences, subject/predicate split right, labels correct.'}
+  - {prompt: 'Could he fix the fragment and convert to passive?', '0': Couldn't do either., '1': 'Did one, or both with a hint.', '2': Fixed the fragment and made a correct passive sentence.}
+  - {prompt: 'Could he explain why a fragment isn''t a sentence?', '0': No explanation., '1': '''It sounds wrong.''', '2': '''It''s missing a subject (or a predicate), so we don''t know who did what.'''}

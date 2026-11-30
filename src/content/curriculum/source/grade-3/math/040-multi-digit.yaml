@@ -1,0 +1,103 @@
+t: Multi-Digit Operations
+id: multi-digit
+qtr: 2
+idea: Algorithms are shortcuts for place value. The area model shows why multiplication by a one-digit number works.
+std: ['CCSS: 3.NBT.A.2 Add and subtract within 1,000', 'CCSS: 4.NBT.B.5 Multiply up to four digits by one digit', 'CCSS: 4.NBT.B.6 (enriched) Divide by one digit using place value', 'Singapore Dimensions (approach): Regrouping with place-value discs', 'Cambridge Primary Mathematics: Stage 4 Calculation', 'Singapore Dimensions: 3A Addition and subtraction']
+p:
+- t: Column Addition to 10,000
+  id: column-addition-10000
+  d: 3
+  m: 13
+  tags: [addition, column_method, regrouping, estimation]
+  int: [money, travel]
+  hook: A road trip goes 1,486 km on day one and 2,758 km over the rest of the week. How far is that in total? Estimate first, then find the exact total.
+  idea: 'The column method works for any size of number. Line up the places, then add from the **ones** leftward. When a column makes 10 or more, **regroup**: 6 + 8 = 14 ones = 1 ten and 4 ones, so write 4 and carry 1 ten. A single sum can regroup **several times**. Always **estimate** first (1,500 + 2,800 = 4,300) and compare: if your exact answer is far away, look for a slip.'
+  cpa: [Add 1, 486 + 2, 758 with place-value discs and trade every group of ten for one bigger disc., 'Write the sum in columns, with small carried digits above the next place.', Estimate → add from the right → regroup at 10 → compare with estimate.]
+  k: [You know column addition. Now let's take it all the way to the thousands!, 'ask: Estimate first: about how much is 1,486 + 2,758?', 'do: Line up the numbers in columns. Add the ones. Is it 10 or more? Regroup!', 'do: Keep going left: tens, hundreds, thousands. Write each carried digit small on top.', 'ask: How many times did you regroup? Is your answer close to your estimate?', Estimating first catches mistakes like a smoke alarm.]
+  tip: Grade 2 did 3-digit column addition. Focus here on multiple regroupings and always estimating first.
+  pre: [estimate-then-check, 'math:column-addition-regrouping']
+  q: ['# 1,486 + 2,758 = ? = 4244 :: Regroup in the ones, tens and hundreds.', '# 3,095 + 2,907 = ? = 6002 :: Every column regroups.', '? Estimate 4,912 + 2,104. | about 6,000 | *about 7,000 | about 8,000 | about 70,000 :: 4,900 + 2,100 = 7,000.', '? Sam got 5,173 for 2,468 + 3,705. What went wrong? | His answer is right | *He forgot to carry 1 into the thousands | He subtracted instead | He lined up the wrong places :: 4 + 7 = 11 hundreds, so 1 thousand must be carried. The answer is 6,173. ;; Estimate: about 2,500 + 3,700.', '@ Explain why we carry a 1 into the next column. | 10 of a place make 1 of the next | Regrouping | Gives an example']
+  r: ['# 2,345 + 1,678 = ? = 4023 :: Regroup three times.']
+- t: Column Subtraction to 10,000
+  id: column-subtraction-10000
+  d: 3
+  m: 13
+  tags: [subtraction, column_method, regrouping, inverse]
+  int: [money, space]
+  hook: A rocket has 5,200 litres of fuel and burns 2,736 litres on lift-off. How much is left? Can you check your answer without subtracting again?
+  idea: 'Line up the places and subtract from the **ones**. If the top digit is too small, **regroup**: take 1 from the next place and trade it for 10. 5,200 − 2,736 needs regrouping in three places. **Check with the inverse**: add your answer to the number you took away. If you get back the starting number, you''re right: 2,464 + 2,736 = 5,200 ✓. When a subtraction has lots of zeros, **counting up** can be easier.'
+  cpa: [Use place-value discs to take 2, 736 from 5, 200 by trading 1 thousand and 1 hundred., 'Write it in columns, crossing out and rewriting regrouped digits, then check with addition below.', Answer + amount taken away = starting amount.]
+  k: [Let's subtract big numbers and then prove we're right!, 'ask: Estimate: about how much is 5,200 − 2,736?', 'do: Write it in columns. Start with the ones. Is 0 enough to take away 6? What will you do?', 'do: Regroup, then keep going left until you finish.', 'do: Now check: add your answer to 2,736. Did you get 5,200?', 'ask: Why does adding back prove your subtraction is right?']
+  tip: Insist on the inverse check every time. It builds the habit of self-correction, which matters more than speed.
+  pre: [column-addition-10000, 'math:checking-inverse']
+  q: ['# 5,200 − 2,736 = ? = 2464 :: Regroup in ones, tens and hundreds.', '# 8,005 − 3,478 = ? = 4527 :: Regroup across zeros, or count up.', '? To check 6,120 − 2,345 = 3,775, you should | *add 3,775 + 2,345 | add 6,120 + 3,775 | subtract again | multiply :: Inverse operation.', '# A library had 4,350 books and lent out 1,875. How many are left? = 2475 :: 4,350 − 1,875.', '@ Show two ways to find 7,000 − 2,999. | Column with regrouping | Counting up or compensation | Same answer 4,001']
+  r: ['# 6,000 − 1,234 = ? = 4766 :: Regroup across the zeros.']
+- t: Regrouping Across Zeros
+  d: 3
+  tags: [subtraction, regrouping, place_value]
+  hook: 1,000 − 1 is easy. But 1,003 − 457 makes people panic about borrowing across zeros. Let's make it calm.
+  idea: 'When a place is empty, **unbundle** from the next bigger place: 1,003 = 9 hundreds + 9 tens + 13 ones. Or **count up** from 457 to 1,003. Same answer, two roads.'
+  cpa: ['Use play money: break a $1,000 bill into hundreds, tens and ones.', Draw place-value discs and trade across the zeros., '1,003 − 457 = 546.']
+  k: ['Zeros in subtraction look scary, but they''re just empty places!', 'do: Use play money: $1,003. Take away $457. You need to break bigger bills!', 'ask: There are no tens or hundreds to borrow from. What do you break first?', '1,003 is the same as 9 hundreds, 9 tens and 13 ones. Now subtract each place!', 'do: Try a second way: count up from 457 to 1,003 in friendly jumps.', 'ask: Did both ways give the same answer? Which way do you like better?']
+  tip: If he panics at zeros, switch to counting up. Then show the algorithm does the same trades.
+  q: ['# 600 − 247 = ? = 353 :: Count up: 247 → 250 (3) → 300 (50) → 600 (300).', '# 1,003 − 457 = ? = 546 :: Trade 1 thousand → 9 hundreds, 9 tens, 10 ones.', '? Which is the same as 500 − 128? | *499 − 127 | 500 − 127 | 501 − 128 | 400 − 28 :: Subtract 1 from both: the gap is unchanged, and 499 needs no regrouping.']
+  r: ['# 300 − 165 = ? = 135 :: 165 → 200 (35) → 300 (100).']
+  id: regrouping-across-zeros
+- t: The Area Model
+  d: 3
+  tags: [multiplication, area_model, distributive_property]
+  hook: How big is a 7-by-23 rug? Cut it into a 7-by-20 piece and a 7-by-3 piece and the problem shrinks.
+  idea: 'The **area model** draws a rectangle and splits the long side by place value: `7 × 23 = 7 × 20 + 7 × 3 = 140 + 21 = 161`. It''s the distributive property you already know, made bigger.'
+  cpa: ['Build 7 × 23 with base-ten blocks: 7 rows of 2 tens and 3 ones.', Draw the rectangle with parts 7×20 and 7×3., 7 × 23 = 140 + 21 = 161.]
+  k: [Big multiplication is just two easier ones stuck together!, 'do: Draw a rectangle for 7 × 23. Split the long side into 20 and 3.', 'ask: What''s 7 × 20? What''s 7 × 3?', 'Add the parts: 140 + 21 = 161. It''s the distributive property again!', 'do: Try 6 × 34 with your own area model.']
+  tip: Let him draw boxes freely; they don't need to be to scale. The split is what matters.
+  q: ['# 6 × 34 = ? = 204 :: 6 × 30 = 180, 6 × 4 = 24.', '# 4 × 125 = ? = 500 :: 4 × 100 + 4 × 25 = 400 + 100.', '? Which parts make 8 × 52? | 8 × 50 and 8 × 5 | *8 × 50 and 8 × 2 | 8 × 5 and 8 × 2 | 80 × 52 :: Split 52 into 50 + 2.']
+  r: ['# 3 × 47 = ? = 141 :: 120 + 21.']
+  id: area-model
+- t: From Area Model to Algorithm
+  d: 4
+  tags: [multiplication, algorithm, regrouping]
+  hook: The short multiplication algorithm looks like magic. It's really the area model, written in a tiny space.
+  idea: In `47 × 6`, the algorithm does 6 × 7 = 42 (write 2, carry 4 tens), then 6 × 4 tens = 24 tens, plus 4 = 28 tens. The **carry** is just regrouping from the area model.
+  cpa: [Do 47 × 6 with place-value discs and trade 42 ones., Write the area model beside the algorithm and match each number., 47 × 6 = 282.]
+  k: ['The standard method is just the area model, written in a short way!', 'do: Do 47 × 6 with an area model first: 6 × 40 and 6 × 7.', 'do: Now write it as the algorithm: 6 × 7 = 42. Write 2, carry the 4 tens.', 'ask: Where did the carried 4 come from in your area model?', 'ask: Then 6 × 4 tens is 24 tens, plus the 4 tens you carried. How many tens altogether?']
+  tip: Have him point to where each carried digit 'lives' in the area model.
+  q: ['# 58 × 7 = ? = 406 :: 7 × 8 = 56 (carry 5), 7 × 5 = 35 + 5 = 40.', '# 236 × 4 = ? = 944 :: 800 + 120 + 24.', '@ In 47 × 6, what does the little 4 carried above mean? | 4 tens | Came from 42 ones | Added after multiplying the tens']
+  r: ['# 39 × 5 = ? = 195 :: 150 + 45.']
+  ext: Find the missing digits — 2□ × 4 = 9□. How many answers are there?
+  id: from-area-model-algorithm
+- t: Multiplying Bigger Numbers by One Digit
+  id: multiply-3-digit-by-1
+  d: 4
+  m: 14
+  tags: [multiplication, column_method, area_model, estimation]
+  int: [money, building]
+  hook: A cinema has 6 screens, and each screen has 248 seats. Could it hold everyone in a town of 1,500 people at once?
+  idea: 'To multiply a 3-digit number by a 1-digit number, use the **area model** (split 248 into 200 + 40 + 8) or the **column method**, which does the same steps in a short form: 6 × 8 = 48 (write 8, carry 4 tens), 6 × 4 tens = 24 tens, plus 4 = 28 tens (write 8, carry 2 hundreds), 6 × 2 hundreds = 12 hundreds, plus 2 = 14 hundreds. Answer: **1,488**. Estimate first: 6 × 250 = 1,500.'
+  cpa: [Build 6 groups of 248 with place-value discs and regroup., Draw an area model with three parts and add the partial products., 6 × 248 = 6 × 200 + 6 × 40 + 6 × 8.]
+  k: [You can multiply 2-digit numbers. Let's add another digit!, 'ask: Estimate: about how much is 6 × 248? Hint: 248 is close to 250.', 'do: Draw a rectangle split into 200, 40 and 8. Multiply each part by 6 and add.', 'do: Now try the column way: start with 6 × 8, then the tens, then the hundreds. Carry when you need to.', 'ask: Did both ways give the same answer? Where do you see the area model inside the column method?', 'ask: Could the cinema hold 1,500 people?']
+  tip: Keep the area model visible beside the column method until he can explain each carried digit.
+  pre: [from-area-model-algorithm]
+  q: ['# 6 × 248 = ? = 1488 :: 1,200 + 240 + 48.', '# 4 × 305 = ? = 1220 :: 1,200 + 0 + 20.', '? Estimate 7 × 412. | about 280 | *about 2,800 | about 28,000 | about 4,100 :: 7 × 400 = 2,800.', '# A box holds 125 pencils. How many pencils are in 8 boxes? = 1000 :: 8 × 125.', '@ Explain what the small carried 4 means in 6 × 248. | 4 tens from 48 ones | Added to the tens product | Regrouping']
+  r: ['# 3 × 214 = ? = 642 :: 600 + 30 + 12.']
+- t: Dividing Bigger Numbers by One Digit
+  id: short-division
+  d: 4
+  m: 14
+  tags: [division, place_value, remainders, sharing]
+  int: [money, food]
+  hook: Grandma wants to share 84 marbles equally among 3 grandchildren. You can't count 84 things one by one fast enough. How can place value help?
+  idea: 'To divide a big number, **share the biggest place first**. 84 ÷ 3: share 8 tens among 3 → 2 tens each, with 2 tens left over. **Trade** the 2 leftover tens for 20 ones; now there are 24 ones. Share 24 ones → 8 each. Each child gets **2 tens 8 ones = 28**. Check with multiplication: 3 × 28 = 84 ✓. If something is left at the end, that''s the **remainder**.'
+  cpa: [Share 84 as 8 ten-rods and 4 ones among 3 plates; trade rods for ones when you need to., 'Draw the sharing with place-value discs, then write it in short division form.', Share tens → trade leftovers → share ones → check by multiplying.]
+  k: ['Let''s share big numbers fairly, starting with the biggest pieces!', 'do: Make 84 with 8 ten-rods and 4 ones. Share the ten-rods among 3 plates first.', 'ask: How many tens does each plate get? How many are left over?', 'do: Trade the leftover tens for ones and share all the ones.', 'ask: How much is on each plate? Check: does 3 times that make 84?', 'do: Try 95 ÷ 4. What''s left over at the end?']
+  tip: The trading step is the heart of it. Don't move to the written form until he can do it with rods and explain the trade.
+  pre: [remainders-that-matter, multiply-3-digit-by-1]
+  q: ['# 84 ÷ 3 = ? = 28 :: 2 tens each, trade 2 tens, 8 ones each.', '# 96 ÷ 4 = ? = 24 :: 2 tens each, trade 1 ten for 10 ones, share 16 ones.', '? 95 ÷ 4 is | *23 remainder 3 | 24 | 23 | 22 remainder 7 :: 4 × 23 = 92, 3 left over. ;; How many are left after 4 groups of 23?', '# 3 friends share $126 equally. How many dollars each? = 42 :: 126 ÷ 3.', '@ Explain why we trade leftover tens for ones when dividing. | Tens can''t be shared equally | 1 ten = 10 ones | Then share the ones']
+  r: ['# 72 ÷ 6 = ? = 12 :: 1 ten each, trade, then 2 ones each.']
+o:
+- t: The Garden Center Order
+  set: Make a price card — tomato plant $14, bag of soil $23, flower pot $8.
+  ask: The school garden needs 6 tomato plants, 4 bags of soil and 9 pots. Work out the total. Show me one way with an area model or algorithm.
+  mat: [Price card, Paper and pencil]
+  tw: The store gives $5 off for every $50 spent. How much does the school actually pay?
+  r: [84 + 92 + 72 = $248., Finds 4 discounts ($20) → $228 and explains., Connects the area model to the written steps.]

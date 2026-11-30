@@ -1,0 +1,56 @@
+t: Ancient India & China
+id: india-china
+qtr: 3
+idea: India and China invented systems (zero, paper, the compass) that changed the whole world.
+std: ['Curiosity Chronicles: Ancient Ch.10-15', 'IB PYP: Sharing the Planet', 'CA HSS: 6.5 and 6.6 (enriched) Ancient India and China', 'C3: D2.Geo.4.K-2 Environmental characteristics of places', 'Cambridge Primary Global Perspectives: Stage 2 Culture']
+p:
+- t: Indus Valley Cities & the Gift of Zero
+  id: indus-valley-urban-planning
+  d: 3
+  m: 14
+  tags: [ancient_india, indus_valley, city_planning, zero, place_value]
+  int: [building, maths, history]
+  hook: Over 4,000 years ago, a city had straight streets, bathrooms and covered drains, long before most cities in the world. Where was it?
+  idea: 'Along the **Indus River** (in today''s Pakistan and India), people built **Mohenjo-Daro** and **Harappa**. These were **planned cities**: streets in a neat **grid**, houses made of **baked bricks all the same size**, wells, bathrooms, and **covered drains** that carried dirty water away. Everyone used the **same weights** for trade. Much later, mathematicians in ancient India gave the world another gift: the number **zero** as a placeholder, and the place-value digits we use today (people call them Hindu-Arabic numerals). Without zero, how could you tell 25 from 205?'
+  k: [Let's visit one of the first planned cities in the world!, 'do: Draw a city on grid paper. Make all the streets straight, crossing like a tic-tac-toe board.', 'ask: Why might straight streets make a city easier to get around than twisty paths?', 'The people of Mohenjo-Daro also built covered drains to keep their city clean and healthy. That was 4,500 years ago!', 'do: Write 25 and 205. Now cover the zero in 205 with your finger.', 'ask: Without the zero, could you tell those numbers apart? Why was inventing zero such a big deal?']
+  cpa: ['Plan a grid city on graph paper with streets, drains and a well.', Compare a twisty-street map with a grid map; trace the shortest route on each., '205 vs 25: zero holds the tens place.']
+  tip: Links to Grade 2 math place value. Ask him to find something at home that is standard-sized (LEGO, bricks, rulers) and why that helps.
+  pre: [river-valleys, 'math:zero-placeholder']
+  q: ['? Why were the Indus Valley cities special? | *They were planned with grid streets and covered drains | They were built on clouds | They had no houses :: Careful city planning. ;; Think about the streets and the water.', '? Why did they make all their bricks the same size? | *So walls fit together neatly and building was easier | Because they only had one brick | For decoration :: Standard sizes fit together.', '? Why was inventing zero as a placeholder so important? | *It lets us tell numbers like 25 and 205 apart | It looks like a nice circle | It replaced all other numbers :: Zero holds a place.', '? What river did the Indus Valley civilization grow beside? | *The Indus River | The Nile River | The Amazon River :: It''s in the name!', '@ Why do you think covered drains made a city healthier? | Dirty water carried away | Fewer germs or smells | Clean drinking water stays clean']
+  r: ['? In the number 305, what does the 0 tell you? | *There are no tens | There is nothing at all :: Zero holds the tens place.']
+- t: Four Great Inventions of Ancient China
+  id: four-great-inventions-ancient
+  d: 3
+  m: 14
+  tags: [ancient_china, inventions, paper, printing, compass, technology]
+  int: [inventions, history]
+  hook: You use at least two ancient Chinese inventions every single day. Can you guess which ones?
+  idea: Ancient China gave the world **four great inventions**. **Paper** (around 2,000 years ago) was cheaper and lighter than writing on bamboo or silk. **Printing** let people copy a page again and again from carved wooden blocks, and later from movable letters. The **compass** uses a magnet that always points north, so sailors could find their way even on cloudy nights. **Gunpowder** was first used for fireworks. Paper plus printing meant **ideas could spread** faster than ever. The **Silk Road** carried these inventions west.
+  k: [Ancient Chinese inventors made things you still use today. Let's try two of them!, 'do: Rub a needle along a magnet 20 times in one direction. Float it on a small leaf or cork in a bowl of water.', 'ask: Which way does the needle point? Turn the bowl. Does the needle keep pointing the same way?', You built a compass! Sailors used this to find north even when clouds hid the stars., 'do: Cut a shape from a potato half (with your grown-up), dip it in paint and stamp it five times.', 'ask: How is stamping like printing? Why was printing faster than copying a book by hand?']
+  cpa: [Make a floating-needle compass; make potato-stamp prints., Draw the four inventions with a label of who used them and why., Paper + printing → ideas spread fast.]
+  tip: Adult hands for the needle and the knife. If a magnet isn't handy, use a phone compass app and talk about how it does the same job.
+  pre: [wonders-silk-road]
+  q: ['? How did the compass help sailors? | *They could find north even on cloudy nights | Boats went twice as fast | It caught fish :: The magnet points north. ;; What could sailors not see when it was cloudy?', '? Why was paper better than writing on bamboo strips? | *It was lighter and cheaper | It was waterproof | It glowed in the dark :: Easy to carry and make.', '? How did printing change the world? | *Many copies could be made quickly, so ideas spread | It made books disappear | Only kings could read :: Copies spread knowledge.', '~ Which invention? | Helps you find your way: Compass / Lets you make many copies: Printing / Used for fireworks: Gunpowder / Light, cheap writing material: Paper :: Match the job.', '@ Which ancient Chinese invention do you use the most? Explain how. | Names an invention | Gives a real example from life | Explains why it matters']
+  r: ['? Which way does a compass needle point? | *North | Down :: The magnet lines up north-south.']
+- t: Connecting Civilizations (Comparing Systems)
+  id: connecting-civilizations
+  d: 4
+  m: 15
+  tags: [compare_contrast, civilizations, patterns, historical_thinking]
+  int: [history]
+  hook: Egypt, Mesopotamia, the Indus Valley and China never had a meeting. So how did they all invent writing, farming and cities?
+  idea: 'Historians look for **patterns**. Egypt, Mesopotamia, the Indus Valley and China all grew beside **rivers**. They all had to solve the same problems: getting **water** to crops, **storing food**, **measuring** fairly, keeping **records**, and **trading**. They solved them in different ways using the **materials** around them: clay tablets in Mesopotamia, papyrus in Egypt, baked bricks in the Indus, paper in China. Comparing what''s the **same** and what''s **different** helps us understand all of them. Historians also ask **how we know**: from artifacts like pots, tools, seals and writing that archaeologists dig up.'
+  k: [Let's zoom out like a world historian and spot patterns!, 'do: Make a chart with four columns: Egypt, Mesopotamia, Indus, China. Add rows: River, Writing, Building material, Famous invention.', 'ask: Look across the River row. What do all four have in common?', 'They all grew beside rivers! People everywhere needed water for drinking, farming and travel.', 'ask: Now look at Writing. Is everyone''s writing the same? Why might they be different?', 'do: Circle one thing that''s the same for all four in green, and one thing that''s different in orange.']
+  cpa: [Fill in a four-column comparison chart., Make a Venn diagram comparing two civilizations., 'Same problems, different solutions.']
+  tip: Comparing is a core C3 historical thinking skill. Let him fill the chart from memory first, then check with the earlier lessons.
+  pre: [indus-valley-urban-planning, four-great-inventions-ancient, writing-systems]
+  q: ['? What did Egypt, Mesopotamia, the Indus Valley and China all have? | *A great river | The same language | Skyscrapers :: Rivers gave water and rich soil. ;; Where did each one grow?', '? Why did different civilizations write on different materials? | *They used what was around them: clay, papyrus, bamboo, paper | They all shopped at the same store | It was a rule from the king :: Local materials.', '~ Same in all four, or different? | Same: Grew by rivers, Farmed crops, Kept records / Different: Writing system, Building materials :: Patterns and differences.', '? How do historians know about people from 4,000 years ago? | *From artifacts and writing that archaeologists dig up | They asked them | From cartoons :: Evidence from the past.', '@ Pick ONE ancient invention (zero, paper, the arch or the compass) that changed the world the most. Defend your choice! | Names one invention | Says what changed because of it | Imagines the world without it']
+  r: ['? Clay tablets were used for writing in… | *Mesopotamia | China :: Cuneiform on clay.']
+o:
+- t: The Time-Traveler's Hall of Fame
+  id: time-travelers-hall-fame
+  set: 'Lay out: Paper to draw a 1-2-3 podium. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Rank 3 ancient breakthroughs (Zero, Paper, Compass, or Indoor Plumbing) in a 1st-2nd-3rd podium. Defend your #1 winner with 2 real-world examples of how we STILL rely on it every single day in Foster City.'
+  mat: [Paper to draw a 1-2-3 podium]
+  tw: 'I''ll argue for your #3 choice instead! Listen to my case and give a respectful rebuttal explaining why your #1 still edges it out.'
+  r: [Accurately links each invention to its origin and real-world function., Connects ancient innovations directly to modern daily life., 'Delivers a thoughtful, respectful rebuttal during the twist.']

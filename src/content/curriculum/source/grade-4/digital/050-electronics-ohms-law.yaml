@@ -1,0 +1,62 @@
+t: 'Electronics: Ohm''s Law & Microcontrollers'
+id: electronics-ohms-law
+qtr: 3
+idea: Voltage pushes current through a circuit, and resistance limits it. Ohm's law (V = I × R) lets engineers choose parts so components work safely. Microcontrollers read sensors and control outputs with code.
+std: ['CSTA: 1B-CS-01 Devices that integrate hardware and software', 'CSTA: 2-CS-02 (extension) Design projects combining hardware and software', 'NGSS: 4-PS3-2 Energy transfer by electric currents', 'NGSS: MS-PS2-3 (extension) Factors affecting electric forces', 'Cambridge Lower Secondary Computing: Stage 7 Physical computing', 'ISTE: 4a Innovative Designer', 'Gifted: Raspberry Pi Foundation physical computing pathway']
+p:
+- t: Voltage, Current & Resistance
+  d: 4
+  tags: [voltage, current, resistance, water_analogy]
+  int: [inventing, building]
+  hook: An LED connected straight to a battery can burn out in a flash. Why does adding a tiny resistor save it?
+  idea: Think of water in pipes. **Voltage** (volts, V) is the **push**, like water pressure. **Current** (amps, A) is the **flow**. **Resistance** (ohms, Ω) **slows** the flow, like a narrow pipe. Without a resistor, too much current flows and the LED overheats.
+  cpa: [Squeeze water through a wide and a narrow straw., 'Draw a circuit with a battery, resistor and LED, labelled V, I, R.', 'Push, flow, slow.']
+  k: [Electricity moving through wires is a lot like water moving through pipes., 'do: Blow water (or air) through a wide straw and a narrow straw. Which was easier?', 'ask: The narrow straw is like a resistor. What does a resistor do to the flow?', 'Voltage is the push, current is the flow, and resistance slows it down.', 'ask: Why would an LED burn out without a resistor?']
+  tip: Use a multimeter if you have one. Measuring real volts is a thrill.
+  q: ['? Resistance in a circuit | *limits the current | increases the voltage | makes electricity | is the battery :: Like a narrow pipe.', '? A 9 V battery pushes harder than a 1.5 V battery because it has more | *voltage | resistance | wires | amps always :: Voltage = push.', '~ Match the unit | Voltage: volts / Current: amps / Resistance: ohms :: Three units.']
+  r: ['? An LED without a resistor may | *burn out from too much current | glow forever | stop the battery | turn blue :: Resistors protect LEDs.']
+  id: voltage-current-resistance
+- t: Ohm's Law
+  d: 5
+  tags: [ohms_law, formulas, calculation]
+  int: [math, inventing]
+  hook: Engineers don't guess which resistor to use. They calculate it. Can you?
+  idea: '**Ohm''s law**: **V = I × R**. Rearranged: **I = V ÷ R** and **R = V ÷ I**. Example: a 6 V battery and a 300 Ω resistor give I = 6 ÷ 300 = 0.02 A (20 milliamps), a safe current for an LED.'
+  cpa: [Build the circuit with 3 different resistors; compare LED brightness., 'Use the triangle: V on top, I and R on the bottom.', V = I × R.]
+  k: ['There''s a simple rule that connects push, flow and resistance: V = I × R.', 'ask: If you know the battery voltage and the resistor, how could you work out the current?', 'do: Work it out: a 6 V battery and a 300 Ω resistor. 6 ÷ 300 = ? amps.', 'do: With a grown-up, build an LED circuit with 3 different resistors. Rank them from brightest to dimmest.', 'ask: Which resistor made it brightest? Does that match what Ohm''s law predicts?']
+  tip: The V-I-R triangle trick (cover what you want to find) works well for 9-year-olds.
+  q: ['# A 2 A current flows through a 5 Ω resistor. What is the voltage? = 10 V :: V = 2 × 5.', '# A 12 V battery is connected across a 4 Ω resistor. What is the current in amps? = 3 A :: I = 12 ÷ 4.', '# 9 V pushes 0.03 A through a resistor. What is the resistance in ohms? = 300 :: R = 9 ÷ 0.03.']
+  r: ['? A bigger resistor with the same battery gives | *less current | more current | the same current | more voltage :: I = V ÷ R.']
+  id: ohms-law
+- t: Microcontrollers & Sensors
+  d: 4
+  tags: [microcontroller, sensors, input_output, microbit]
+  int: [inventing, coding, nature]
+  hook: A plant pot that texts you when the soil is dry. A doorbell that knows who's there. What tiny computer makes them smart?
+  idea: 'A **microcontroller** (micro:bit, Arduino, Raspberry Pi Pico) is a tiny computer that runs one program. **Sensors** are inputs (light, temperature, moisture, buttons). **Actuators** are outputs (LEDs, motors, buzzers). The loop is: **read** sensor → **decide** with code → **act**.'
+  cpa: ['Program a micro:bit to show a sad face when it''s dark.', Draw an input → process → output diagram for a smart device., Sensor → code → actuator.]
+  k: ['A microcontroller is a tiny computer that runs one program over and over. You met the micro:bit already. Now let''s make it smart!', 'ask: What''s the loop every smart gadget runs? Read, decide, act!', 'do: Program a micro:bit to show a happy face when it''s bright and a sad face when it''s dark.', 'do: Cover the light sensor with your hand and test it.', 'ask: What number did the light sensor give when it was dark? How did you choose where to switch faces?']
+  tip: A micro:bit plus a soil moisture probe makes a perfect weekend project.
+  q: ['~ Sort the parts | Sensor (input): light sensor, button, thermometer / Actuator (output): motor, LED, buzzer :: Inputs and outputs.', '? A night light that turns on when it''s dark needs | *a light sensor and an LED controlled by code | only a battery | a speaker | a motor :: Sense, decide, act.', '@ Design a smart device for your house: name its sensor, decision and output. | A sensor | A rule (if...) | An output']
+  r: ['? A microcontroller is | *a small computer that controls a device | a big monitor | a battery | a kind of wire :: Tiny brain.']
+  id: microcontrollers-sensors
+  pre: ['digital:sensors-make-decisions']
+- t: Smart Plant Monitor
+  d: 5
+  x: 1
+  tags: [physical_computing, data_logging, engineering]
+  int: [nature, inventing]
+  hook: Can you build a device that measures your plant's soil every hour and shows a graph of when it gets thirsty?
+  idea: '**Data logging** means a device records sensor readings over time. With a moisture sensor and a microcontroller, you collect real data, graph it, and set a **threshold** for alerts.'
+  k: [Let's give a plant a voice! It'll tell you when it's thirsty., 'do: Push a moisture sensor into a plant pot and log the reading every hour for a day.', 'ask: What happened to the numbers as the soil dried? Draw a graph.', 'do: Set a threshold: if moisture drops below a number you pick, show an alert.', 'ask: How did you pick the threshold? What would happen if it was set too high or too low?']
+  tip: Run it for a week. Graph the results and compare with when he watered the plant.
+  q: ['? A ''threshold'' in a monitor is | *the value where an alert is triggered | the door | the battery | a type of sensor :: The trigger point.', '# A sensor reads every hour for 3 days. How many readings? = 72 :: 24 × 3.', '@ Explain how you''d decide the right moisture threshold for your plant. | Collect data first | Compare with plant health | Test and adjust']
+  r: ['? Recording sensor readings over time is called | *data logging | debugging | coding | sorting :: Logging data.']
+  id: smart-plant-monitor
+o:
+- t: The Safe LED Challenge
+  set: Provide a 5 V USB battery pack or 3×AA holder, LEDs, assorted resistors (100 Ω, 220 Ω, 1 kΩ), a breadboard and jumper wires. Note the LED's safe current (about 20 mA) and forward voltage (about 2 V).
+  ask: Calculate the resistor needed to safely light an LED from the battery, choose the closest one, build the circuit and test it.
+  mat: [Battery pack, LEDs, Assorted resistors, Breadboard, Jumper wires, Calculator]
+  tw: You only have a 1 kΩ resistor. Will the LED light? Calculate the current and explain what you'll see.
+  r: [Calculates R ≈ (5 − 2) ÷ 0.02 = 150 Ω and picks 220 Ω safely., Calculates 3 mA with 1 kΩ and predicts a dim but safe LED., 'Explains V, I and R and why the resistor protects the LED.']

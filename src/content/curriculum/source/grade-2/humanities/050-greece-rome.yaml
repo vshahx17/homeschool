@@ -1,0 +1,98 @@
+t: Ancient Greece & Rome
+id: greece-rome
+qtr: 3
+idea: Greece and Rome tested new ways for citizens to govern and built engineering that still stands.
+std: ['Curiosity Chronicles: Ancient Ch.16-24', 'IB PYP: How We Organize Ourselves', 'CA HSS: 6.4 and 6.7 (enriched) Ancient Greece and Rome', 'C3: D2.His.3.K-2 Generate questions about individuals and groups', 'Cambridge Primary Global Perspectives: Stage 2 Values']
+p:
+- t: Direct Democracy vs. Republic
+  id: direct-democracy-republic
+  d: 3
+  m: 14
+  tags: [civics, democracy, republic, voting, ancient_greece, ancient_rome]
+  int: [community, history]
+  hook: In ancient Athens, thousands of citizens squeezed onto one hill to vote on every single law. What would happen if all of America tried that today?
+  idea: 'About 2,500 years ago, the city of **Athens** in Greece tried something new: **democracy**, which means "rule by the people". In a **direct democracy**, citizens meet and vote on **every law themselves**. But Athens had a big problem: only free men born in Athens counted as citizens. Women, enslaved people and newcomers could not vote. **Rome** grew far too big for everyone to meet on one hill, so it became a **republic**: citizens **vote for representatives** who make laws for them. The United States is a republic too, and today almost every adult citizen can vote.'
+  k: [Groups have to decide things together all the time. Let's try two ways!, 'do: Direct democracy! Hold a family vote on what to have for dinner. Everyone votes on the choice themselves.', 'ask: That was quick with a few people. What would happen if 1,000 people all had to agree on dinner?', 'do: Now a republic! Pretend your family is a big town. Each person picks one representative to decide for them.', 'ask: Which way is faster for a huge group? Which way lets every person speak for themselves?', 'Athens used direct democracy. Rome and the United States use a republic, where we vote for people to make laws for us.']
+  cpa: ['Hold a family direct vote, then a vote for a representative.', Draw Athens (everyone on one hill) and Rome (citizens choosing a few senators)., 'Direct democracy: vote on laws. Republic: vote for lawmakers.']
+  tip: Be honest about who was left out in Athens. 'Who got to vote, and was that fair?' is a great discussion question for a 7-year-old.
+  pre: [laws-shared-problems]
+  q: ['? In a direct democracy, who votes on each law? | *The citizens themselves | Only the king | Nobody :: Every citizen votes on every law.', '? Why does the United States use a republic instead of having everyone vote on every law? | *There are too many people across a huge country for everyone to debate every law | Stadiums have no microphones | Representatives don''t need to read :: Size changes how a group decides. ;; Imagine 330 million people in one meeting.', '? In a republic, citizens vote for… | *Representatives who make the laws | A new king every day | Nothing :: They choose lawmakers.', '? Who could NOT vote in ancient Athens? | *Women and enslaved people | Free men born in Athens :: Many people were left out.', '~ Direct democracy or republic? | Direct democracy: Everyone votes on each law, A class votes on the field trip / Republic: People elect a senator, A town elects a council to decide :: Do people decide themselves, or choose someone to decide?', '@ Was democracy in Athens fair? Explain your thinking. | Says it was new and let some people vote | Says women and enslaved people were left out | Gives an opinion with a reason']
+  r: ['? Rome and the United States are both… | *Republics | Direct democracies :: Citizens elect representatives.']
+- t: 'Roman Engineering: Arches, Aqueducts & Roads'
+  id: roman-engineering-arches-aqueducts
+  d: 3
+  m: 14
+  tags: [ancient_rome, engineering, arches, roads, structures]
+  int: [building, engineering, history]
+  hook: Some Roman bridges are 2,000 years old and still carry cars today. What was their secret shape?
+  idea: 'Roman engineers loved the **arch**. In an arch, every stone pushes **sideways and down** on its neighbours, sending the heavy weight along the curve and into the strong **pillars** on each side. The top middle stone is the **keystone**: it locks the arch together. Arches let Romans build long **bridges**, huge buildings like the **Colosseum**, and the tall bridges that carried **aqueducts** across valleys. Romans also built more than 80,000 km of straight, layered **roads**, so armies, traders and news could travel fast. People said "**All roads lead to Rome**."'
+  k: [Let's build like a Roman engineer!, 'do: Cut a paper strip and lay it flat across two stacks of books. Put a coin in the middle. What happens?', 'do: Now bend the same strip into an arch between the stacks, with its ends pressed against the books. Add coins on top.', 'ask: Which held more coins: the flat strip or the arch? Why do you think the curve helps?', 'The arch pushes the weight sideways and down into the books, like Roman pillars. The keystone at the top locks it all together!', 'ask: Where have you seen an arch? Look at bridges, doorways and windows near you.']
+  cpa: ['Flat paper bridge vs arch bridge, tested with coins.', Draw an arch with arrows showing weight going down the sides; label the keystone., 'Arch: weight flows along the curve into the pillars.']
+  tip: 'Count coins on each bridge and record them: the numbers turn ''I think'' into evidence. Science lesson ''Why Triangles & Corrugation Are Super Strong'' pairs well.'
+  pre: [wonders-silk-road]
+  q: ['? What does an arch do with the heavy weight on top? | *Sends it along the curve, sideways and down into the pillars | Makes it disappear | Pushes it up into the sky :: The curve spreads the load. ;; Follow the stones down each side.', '? What is the keystone? | *The top middle stone that locks the arch | The first stone on the ground | A key to the city :: It holds the arch together.', '? Why did Romans build so many straight roads? | *So armies, traders and news could travel fast | For racing chariots only | To keep people out of Rome :: Roads connected the empire.', '? How did aqueduct water cross deep valleys? | *On tall bridges built from rows of arches | Pumped by electric motors | Carried in buckets :: Arches held the channel up high.', '@ Why do you think some Roman arches are still standing after 2,000 years? | Mentions the arch shape spreading weight | Mentions strong stone or concrete | Mentions good planning or engineering']
+  r: ['? Which shape did Roman engineers use for strong bridges? | *The arch | The flat beam :: Curves carry weight well.']
+- t: Greek Myths & Socratic Questioning
+  id: greek-myths-socratic-questioning
+  d: 3
+  m: 14
+  tags: [ancient_greece, myths, philosophy, questioning, critical_thinking]
+  int: [stories, history]
+  hook: A boy named Icarus got wings made of feathers and wax. His father warned him not to fly too high. What do you think happened?
+  idea: 'The ancient Greeks told **myths**: stories about gods, heroes and monsters that taught **lessons** about how to live. **Icarus** flew too close to the sun, the wax melted, and he fell, a lesson about ignoring warnings and **pride**. **Arachne** bragged she could weave better than the goddess Athena and was turned into a spider. Greece also had thinkers called **philosophers**. **Socrates** taught by asking question after question: "Why do you think that? How do you know? Is it always true?" Asking good questions to test an idea is still called the **Socratic method**.'
+  k: ['Let''s hear a Greek myth, then think like a Greek philosopher!', 'Icarus and his dad escaped a tower on wings made of feathers and wax. His dad said, "Don''t fly too high!" But Icarus flew up, up, up toward the sun.', 'ask: What do you think happened to the wax wings near the hot sun? What lesson does the story teach?', 'Now let''s be Socrates. He tested ideas with "Why?" questions.', 'do: Your grown-up says an idea, like "Bigger is always better." Ask three "Why?" or "Is it always true?" questions about it.', 'ask: Did your questions find a time when the idea isn''t true? That''s how Socrates tested ideas!']
+  cpa: ['Retell the Icarus myth with paper wings; play a ''Socrates says Why?'' game.', 'Draw a comic strip of Icarus in four boxes, with the lesson in the last box.', 'Myth → lesson. Idea → why? → evidence → better idea.']
+  tip: Keep Socratic questions friendly and curious, not a trap. Let him play Socrates with your claims too.
+  pre: ['ela:fables-central-message']
+  q: ['? What lesson does the myth of Icarus teach? | *Listen to wise warnings and don''t let pride carry you away | Always fly as high as you can | Wax is the best glue :: He ignored a warning. ;; Why did his wings melt?', '? What is a myth? | *An old story that explains the world or teaches a lesson | A news report | A science experiment :: Myths teach lessons through stories.', '? How did Socrates teach? | *By asking question after question to test ideas | By giving tests with grades | By writing comic books :: The Socratic method.', '? Someone says "All birds can fly." Which question would Socrates ask? | *"Is that always true? What about penguins?" | "What''s your favourite colour?" :: Look for an example that breaks the idea.', '@ Tell the story of Arachne or Icarus in your own words and say its lesson. | Retells beginning, middle and end | Names the mistake | States the lesson']
+  r: ['? Arachne was turned into a… | *Spider | Owl :: She bragged about her weaving.']
+- t: How Laws Solve Shared Problems
+  id: laws-shared-problems
+  m: 13
+  x: 1
+  xp: 12
+  tags: [civics, laws, fairness, common_resources, digital_citizenship]
+  int: [community]
+  hook: A park belongs to everyone. So whose job is it to keep it clean? Without a rule, maybe nobody's.
+  idea: 'When many people share something (a road, a park, a lake, the internet), it can be ruined if everyone uses it carelessly. Laws and rules help people share fairly and stay safe: speed limits near schools, no littering, taking turns. In many towns a city council, elected by residents, makes local laws. Good rules are clear, fair to everyone, and have a reason people can understand. Online communities need rules too: be kind, keep private information private.'
+  k: ["Some things belong to everyone, like a park. Who takes care of them?", "ask: What would a park look like if nobody had rules about litter?", "Rules and laws help people share fairly and stay safe.", "do: With your family, write a \"family constitution\": three rules, each with a reason.", "ask: Is each rule clear? Is it fair to everyone? Can everyone understand why it matters?", "Good laws are clear, fair and have a reason. Online games need rules too, like keeping private information private!"]
+  narr: When lots of people share something, we need rules so it stays safe and fair for everyone. That's what laws are for!
+  tip: 'Write a family ''constitution'' together: three rules, each with a reason.'
+  pre: []
+  q: ['? Why do towns have low speed limits near schools? | *To keep children safe where many people share the road | To make drivers late :: Shared spaces need safety rules.', '? A shared park can be ruined if… | *Everyone uses it carelessly with no rules | People take turns on the swings :: Common resources need care.', '? Who makes local laws in many towns? | *A city council | The school principal | The newspaper :: Elected by residents.', '? Which is a good rule for an online game chat? | *Never share your address or password | Share your full name with everyone :: Keep private information private.', '@ Invent a fair family rule for sharing the tablet. How would you make sure it''s fair for everyone? | Clear rule | Reason for the rule | A fair way to enforce or take turns']
+  r: ['? A good rule should be… | *Clear and fair to everyone | Secret :: People must understand and accept it.']
+- t: Who's in Charge? Town, State & Country
+  id: levels-of-government
+  d: 3
+  m: 13
+  tags: [civics, government, levels_of_government, community]
+  int: [community]
+  hook: Who fixes the potholes on your street? Who builds the freeways? Who makes money and prints stamps? It isn't the same group!
+  idea: Government is the group of people who make laws and run services for everyone. It has **three levels**. **Local** government (city or town, led by a **mayor** and **city council**) runs parks, libraries, fire stations and street repairs. **State** government (led by a **governor**) runs state highways and state parks and sets many school rules. **National** or federal government (led by the **President** and **Congress**) prints money, runs the mail, and deals with other countries. People pay **taxes** so governments can pay for these services. And other countries have their own governments, which work together through agreements.
+  k: [Lots of people work to keep our community running. Let's find out who does what!, 'do: Draw three circles inside each other. Label the smallest one Town, then State, then Country.', 'ask: Who do you think fixes a pothole on your street: the town, the state or the country?', 'The town does! Local government takes care of streets, parks, libraries and fire stations.', 'do: Put these in the right circle: a library, a freeway, coins and dollar bills, a fire truck, a state park.', 'ask: How do governments pay for all these things? What do you think taxes are for?']
+  cpa: ['Three nested circles: town, state, country. Sort services into them.', 'Make a chart: Level | Leader | Jobs.', 'Local (mayor), state (governor), national (President and Congress).']
+  tip: Look up your real mayor and governor together and find one thing each has done this year. CA HSS 2.3.
+  pre: [laws-shared-problems]
+  q: ['? Who leads a city or town? | *A mayor | A governor | The President :: Local leader.', '? Who leads a state? | *A governor | A mayor | A principal :: State leader.', '~ Which level of government does this job? | Local: Fixing a pothole on your street, Running the town library / State: Building state highways / National: Printing money, Delivering the mail :: Smaller jobs near home are local.', '? Why do people pay taxes? | *To pay for shared services like schools, roads and fire fighters | To buy toys for the mayor | Taxes are a kind of game :: Taxes pay for things we share.', '> Order from smallest to biggest. | Town | State | Country :: Each fits inside the next.']
+  r: ['? Who leads the whole country? | *The President | The mayor :: National leader.']
+- t: Rights and Responsibilities of a Citizen
+  id: citizen-rights-responsibilities
+  d: 2
+  m: 12
+  tags: [civics, citizenship, rights, responsibilities, digital_citizenship]
+  int: [community]
+  hook: You have the right to play at the park. Do you also have a job to do when you're there?
+  idea: 'A **citizen** is a member of a community or country. Citizens have **rights**: freedoms everyone gets, like speaking your mind, being treated fairly, and (for adults) voting. Citizens also have **responsibilities**: jobs we do so the community works, like following laws, telling the truth, helping neighbours, taking care of shared places and, for adults, voting and serving on juries. Rights and responsibilities go **together**: your right to a clean park comes with your job of not littering. Online, you are a **digital citizen**: you have the right to be safe and the responsibility to be kind.'
+  k: [Being a citizen means you get rights AND you have responsibilities. Let's match them up!, A right is something you're allowed to have or do. A responsibility is a job you do for the community., 'do: Fold a paper in half. Write Rights on one side and Responsibilities on the other.', 'ask: You have the right to play in the park. What responsibility goes with that right?', 'do: Think of three more pairs, like ''the right to learn'' and ''the job to listen in class''. Write them on your paper.', 'ask: What is one responsibility you have when you play games online?']
+  cpa: ['Fold-and-match chart: right on one side, responsibility on the other.', Draw yourself doing one responsibility in your community., Right ↔ responsibility pairs.]
+  tip: 'Point out real responsibilities you do as an adult citizen: voting, jury duty, paying taxes. Kids love knowing grown-ups have jobs too.'
+  q: ['~ Right or responsibility? | Right: Speaking your mind, Being treated fairly, Going to school / Responsibility: Following laws, Not littering, Telling the truth :: Something you get, or a job you do?', '? Which responsibility goes with the right to use the park? | *Cleaning up after yourself | Taking the swings home :: Rights come with jobs.', '? What is a digital citizen? | *A person who uses the internet safely and kindly | A robot | A video game character :: Citizenship online.', '? Which is a responsibility of adult citizens? | *Voting in elections | Eating breakfast :: Voting helps choose leaders.', '@ Name one right you have and the responsibility that goes with it. | Names a right | Names a matching responsibility | Explains how they connect']
+  r: ['? Following laws is a… | *Responsibility | Right :: It''s a job citizens do.']
+o:
+- t: The Town Council Debate
+  id: town-council-debate
+  set: 'Lay out: Optional scratch paper for 3 bullet points. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Propose ONE new rule or upgrade for our house (or a Foster City park). Present a 60-second speech with 1 clear Claim and 2 strong Reasons, then answer 1 Socratic counter-argument question from me.
+  mat: [Optional scratch paper for 3 bullet points]
+  tw: What if 3 people vote YES and 3 people vote NO? Design a fair tie-breaking system that everyone would respect.
+  r: [Presents a structured Claim + 2 logical reasons., Handles counter-argument calmly and invents a fair civic tie-breaker., Speaks persuasively and listens respectfully to the opposing point.]

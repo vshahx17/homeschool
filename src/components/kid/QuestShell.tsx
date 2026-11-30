@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { GrownUpsButton } from "@/components/kid/GrownUpsButton";
+import { LumiChat } from "@/components/kid/LumiChat";
 import { Splash } from "@/components/Splash";
 import { Avatar } from "@/components/ui/Avatar";
 import { useAppState } from "@/lib/app-state";
@@ -53,6 +54,7 @@ export function QuestShell({ children }: { children: React.ReactNode }) {
       </header>
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 pb-28 pt-4">{children}</main>
+      <LumiChat />
 
       <nav className="pb-safe fixed inset-x-0 bottom-0 z-30 bg-night-950/85 px-4 pt-2 backdrop-blur-md" aria-label="Quest Hub">
         <ul className="mx-auto flex max-w-md justify-around">

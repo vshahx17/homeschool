@@ -1,0 +1,80 @@
+t: Economics, Scarcity & Opportunity Cost
+id: economics
+qtr: 4
+idea: Every choice has a cost, prices respond to supply and demand, and money can be spent, saved or shared.
+std: ['CA HSS: 2.4 Basic economic reasoning: producers, consumers and choices', 'CA HSS: 3.4.1 Why we have rules and laws', 'C3: D2.Eco.1.K-2 Explain how scarcity requires choices', 'IB PYP: How We Organize Ourselves', 'CA Economics: 2.4']
+p:
+- t: From Farm to Table
+  id: farm-to-table
+  d: 2
+  m: 13
+  tags: [economics, producers, consumers, food_supply, interdependence]
+  int: [food, community]
+  hook: Your breakfast cereal travelled hundreds of miles and passed through many hands before it reached your bowl. Whose hands?
+  idea: 'Most of our food is grown by **farmers** far away. Then it travels a long chain: farmers **grow** it, factories **process** it (wheat becomes flour, then cereal), truck drivers and trains **transport** it, stores **sell** it, and families **buy** it. **Producers** make or grow goods. **Consumers** buy and use them. Most people are both! Everyone in the chain **depends on** everyone else: if the truck driver can''t work, the shelves go empty. Some food comes from other countries, like bananas, so countries depend on each other too.'
+  k: [Let's follow your food all the way back to the farm!, 'do: Pick one food from your kitchen, like bread, milk or an apple. Look at the label: where was it made?', 'ask: Who grew it? Who moved it? Who sold it? Guess every person in the chain.', 'do: Draw a chain of boxes: Farm → Factory → Truck → Store → Your table. Draw a person in each box.', 'ask: What would happen if one person in the chain stopped working?', 'Every person in the chain depends on the others. Producers make things, and consumers buy them!']
+  cpa: [Read a food label to find where it came from., Draw the farm-to-table chain with a worker in each box., Producer → processor → transport → store → consumer.]
+  tip: 'CA HSS 2.4.1. A grocery trip is the best field trip: ask a store worker where the bananas come from.'
+  pre: [hunters-farmers]
+  q: ['> Put the bread chain in order. | A farmer grows wheat | A mill grinds wheat into flour | A bakery bakes the bread | A truck takes it to the store | A family buys the bread :: Grow, process, bake, transport, sell.', '? A farmer who grows apples is a… | *Producer | Consumer only :: Producers make or grow goods.', '? You buy an apple at the store. You are a… | *Consumer | Producer :: Consumers buy and use goods.', '? What might happen if truck drivers could not deliver food? | *Store shelves would run out | Food would grow faster | Nothing would change :: Everyone depends on each other. ;; Who moves food to the store?', '@ Choose a food and explain every step it takes from the farm to your plate. | Names who grows it | Names how it is changed or packaged | Names transport and the store']
+  r: ['? Bananas in California stores often come from… | *Other countries with warm weather | Antarctica :: Countries trade food.']
+- t: Scarcity & Opportunity Cost
+  id: scarcity-opportunity-cost
+  m: 12
+  xp: 12
+  tags: [economics, scarcity, opportunity_cost, decision_making]
+  int: [sports, games]
+  hook: 'Saturday: soccer game or the science museum? You can''t do both. Whatever you skip has a name.'
+  idea: Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.
+  k: ["You can't have everything you want. So how do you choose?", "do: Your grown-up offers two treats, but you can pick only one. Choose!", "ask: What did you give up by choosing that one? That's your opportunity cost.", "Scarcity means there isn't enough of something for everyone who wants it, like time, money or cookies.", "ask: Saturday has time for soccer or the museum, not both. If you choose soccer, what's the opportunity cost?", "Smart choosers think about what they give up, not just what they get!"]
+  narr: We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!
+  tip: 'Narrate your own choices this week: ''I chose X, so my opportunity cost was Y.'''
+  q: ['? Scarcity means… | *There''s not enough of something for everyone who wants it | There''s too much of something :: Limited supply, unlimited wants.', '? You choose soccer over the museum. Your opportunity cost is… | *The museum trip you gave up | Soccer :: The next-best option you skipped.', '? On a long desert trip, which is most scarce? | *Water | Sand :: Sand is everywhere; water isn''t.', '@ Tell me a choice you made today and what you gave up. | Names a real choice | Names the opportunity cost correctly', '? You have 1 free hour on Saturday. Your top two choices are (1) riding bikes or (2) building a robot. You choose riding bikes. What is your Opportunity Cost? | *The hour of building a robot you gave up | The price of the bike | Zero, because riding bikes is free | Sleeping :: Even ''free'' activities have an opportunity cost—your time! ;; Even ''free'' activities have an opportunity cost—your time!']
+  r: ['? Time is scarce because… | *There are only 24 hours in a day | Clocks are expensive :: Limited time forces choices.']
+- t: Supply & Demand at the Lemonade Stand
+  id: supply-demand
+  d: 4
+  m: 13
+  xp: 15
+  tags: [economics, supply, demand, prices]
+  int: [food, markets]
+  hook: Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?
+  idea: Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.
+  k: ["Why are strawberries cheap in summer but expensive in winter? Let's find out!", "Supply is how much of something there is. Demand is how much people want it.", "ask: It's a super hot day and everyone wants lemonade. Should your price go up or down? Why?", "do: Play a game: your grown-up has only 2 stickers, and three people want them. What happens to the sticker price?", "ask: Now imagine you have 100 stickers and nobody wants them. What happens to the price?", "When lots of people want something rare, the price goes up. When there's plenty and few want it, the price goes down."]
+  narr: Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.
+  tip: Track the price of one fruit at your grocery store (or its app) over a few weeks.
+  q: ['? Everyone wants the new toy, but the store has only a few. The price will likely… | *Go up | Go down :: High demand, low supply.', '? A farm grows far too many tomatoes this summer. Tomato prices will likely… | *Fall | Rise :: High supply.', '? On a hot day, more people want lemonade. That''s a rise in… | *Demand | Supply :: Wanting more = demand.', '# You sell 10 cups at 50¢ each. How many cents do you earn? = 500 ¢ :: 10 × 50 = 500¢, which is $5.', '? A rare trading card only has 5 copies in the whole school, and 40 kids want it. What happens to its trade value? | *Value goes UP (high demand, low supply). | Value drops to zero. | Value stays the same as a common card. | The card disappears. :: Scarce supply + huge demand = high value! ;; Scarce supply + huge demand = high value!']
+  r: ['? Supply means… | *How much is available | How much people want :: Supply = available.']
+- t: Spend, Save, Share & Invest (Revenue vs. Profit)
+  id: spend-save-share-invest
+  d: 4
+  m: 15
+  tags: [economics, profit, saving, financial_literacy, subtraction]
+  int: [business, money]
+  hook: Your lemonade stand made $25 today! Do you get to keep all $25? Not so fast.
+  idea: 'Money that comes in from selling is **revenue**. But you had to buy lemons, sugar and cups: those are **costs**. What you really earned is **profit**: **profit = revenue − costs**. If you took in $25 and spent $9, your profit is $16. Smart money planners split money into jars: **Spend** (something you want now), **Save** (for something bigger later), **Share** (to help others), and **Invest** (to grow, like buying more lemons to sell more lemonade). Saving means waiting, but your money adds up.'
+  k: [Let's run a pretend lemonade stand and see where the money goes!, 'You sold 10 cups at $2 each. How much money came in? That''s your revenue.', 'do: Now take away your costs: you spent $8 on lemons, sugar and cups. Work out what''s left.', 'ask: Revenue was $20, costs were $8. What''s your profit?', 'do: Make four jars or cups labelled Spend, Save, Share and Invest. Split your $12 profit between them with play money or buttons.', 'ask: Why might you put some in Invest? What could it help you do next time?']
+  cpa: [Run a pretend stand with play money and four jars., 'Draw a bar: revenue, with a piece cut off for costs. The rest is profit.', Profit = revenue − costs.]
+  tip: If he has pocket money, the four jars are worth setting up for real. Links to Grade 2 math money and subtraction.
+  pre: [supply-demand, 'math:dollars-and-cents']
+  q: ['? You spend $12 on supplies and sell 10 cookies for $2 each. What is your profit? | *$8 | $20 | $32 :: Revenue $20 − costs $12 = $8. ;; First find the revenue: 10 × $2.', '# Your stand took in $25. You spent $9 on supplies. What is your profit? = 16 dollars :: 25 − 9 = 16.', '? Revenue is… | *All the money that comes in from selling | Only the money you keep | Money you spend :: Money in from sales.', '~ Which jar? | Spend: A comic book this week / Save: A bike next summer / Share: Giving to the animal shelter / Invest: More lemons to sell more lemonade :: Each jar has a job.', '@ You earned $10 profit. How would you split it into Spend, Save, Share and Invest, and why? | Splits all the money | Gives a reason for saving | Gives a reason for sharing or investing']
+  r: ['? Profit equals… | *Revenue minus costs | Revenue plus costs :: What''s left after costs.']
+o:
+- t: The Mini-Entrepreneur Pitch
+  id: mini-entrepreneur-pitch
+  set: 'Lay out: Paper and pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Design a weekend kid-business (lemonade stand, dog-walking, bookmark shop, or origami studio). List your Supply Costs, set a fair Price per item, calculate how many items you must sell to cover costs (break-even), and compute your Profit if you sell 12 items.
+  mat: [Paper and pencil]
+  tw: It suddenly starts raining and foot traffic drops in half (low demand)! How will you adapt your price, location, or product to still make a profit?
+  r: ['Correctly distinguishes Revenue, Costs, and Profit with accurate math.', 'Adapts creatively to the low-demand rain twist (e.g., switch to hot cocoa, move indoors, bundle discount).', 'Uses scarcity, opportunity cost, demand, and profit accurately.']
+- t: The Foster City Café
+  id: foster-city-cafe
+  m: 7
+  set: Give him $20 in play money and a 4-item café menu (e.g. sandwich $8, soup $6, juice $3, cookie $2). You're the customer, then the café owner.
+  ask: 'Say: ''You have $20 to buy lunch for two people. Choose what to buy, tell me what it costs and what change you get. What did you give up? That''s your opportunity cost.'''
+  mat: [$20 in play money, A 4-item menu card]
+  tw: '''Oh no, the soup is sold out, and because it''s a hot day, juice now costs $4! What do you change?'''
+  r:
+  - {prompt: 'Correct total, change and opportunity cost?', '0': Over budget or wrong change., '1': 'Correct math, no opportunity cost.', '2': Correct math and named the opportunity cost.}
+  - {prompt: 'Did he re-plan for the sold-out item and price rise?', '0': Stuck., '1': Re-planned but went over budget., '2': Re-planned within budget.}
+  - {prompt: 'Could he explain why juice got more expensive?', '0': No., '1': '''The café wanted more money.''', '2': '''More people want juice on a hot day: demand went up.'''}

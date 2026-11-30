@@ -1,0 +1,83 @@
+t: Community, Government & Money
+id: civics-economics
+qtr: 4
+idea: Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.
+std: ['C3: D2.Civ.12.3-5 Rules and laws, voting and elections', 'C3: D2.Eco.12.3-5 Public goods and taxes', 'CA HSS: 3.4 Citizenship and government', 'CA HSS: 3.5 Local economy', 'C3: D2.Eco.1.3-5 Choices and opportunity cost', 'C3: D2.Civ.10.3-5 Civic virtues', 'IB PYP: How We Organise Ourselves']
+p:
+- t: How a Town Makes a Decision
+  id: town-decision
+  d: 3
+  m: 15
+  tags: [civics, local_government, budget, public_participation, decision_making]
+  int: [community]
+  hook: 'Your town has money for ONE big project next year: a new skate park, a library upgrade, or fixing old roads. Who decides, and how could you have a say?'
+  idea: 'Local government makes decisions in **public**. Someone **proposes** an idea (a resident, a council member, a city department). City staff study the **costs and benefits**. The **city council** holds a **public meeting** where anyone can speak during **public comment**. Then the council **votes**, and the **mayor** or city manager carries it out. Every town has a **budget**: a plan for spending tax money. Money is **limited**, so choosing one project means **not** choosing another (opportunity cost). Residents can **vote**, **speak at meetings**, **write letters** and **sign petitions**.'
+  k: ['Your town makes big choices in public, and kids can speak up too! Let''s see how.', 'ask: Your town can afford only one: a skate park, a library upgrade, or road repairs. Which would you pick, and why?', 'do: Hold a family "council meeting". Each person gets one minute of public comment for their project.', 'do: Now vote. Write down the result.', 'ask: What did the town give up by choosing that project? That''s the opportunity cost!', 'do: Find your real city council''s website with your grown-up. When is the next meeting?']
+  cpa: [Family council meeting with public comment and a vote., 'Flowchart: proposal → study → public comment → vote → action.', Limited budget → choices → opportunity cost.]
+  tip: Many city councils stream meetings online; watch 5 minutes of public comment together. Builds on Grade 2 levels of government. CA HSS 3.4.4.
+  pre: ['humanities:levels-of-government']
+  q: ['> Put the steps in order. | Someone proposes an idea | Staff study costs and benefits | Residents speak at a public meeting | The council votes | The city carries it out :: Proposal to action.', '? What is a city budget? | *A plan for how the town spends its money | A list of all residents | A kind of law about pets :: A spending plan.', '? Why can''t the town build every project? | *Money is limited, so it must choose | Projects are illegal | Nobody wants them :: Scarcity. ;; What is limited?', '? Which is a way a kid can take part? | *Speak during public comment or write a letter to the council | Vote in city elections | Nothing at all :: Kids can speak up.', '@ Write a 3-sentence public comment for a project you care about. | States the project | Gives a reason with a fact | Asks the council to act']
+  r: ['? During public comment, residents… | *Share their views with the council | Count the votes :: Speak up.']
+- t: 'Our Local Economy: Goods, Services & Jobs'
+  id: local-economy
+  d: 3
+  m: 14
+  tags: [economics, goods_services, resources, local_economy, specialization]
+  int: [community, business]
+  hook: Walk down your nearest shopping street. One shop sells bread. Another cuts hair. Another fixes teeth. Which ones sell things you can hold?
+  idea: '**Goods** are things you can hold (bread, bikes). **Services** are jobs people do for you (haircuts, teaching, fixing pipes). Making them takes **resources**: **natural resources** (water, land, trees), **human resources** (workers and their skills), and **capital resources** (tools, machines, buildings). People **specialize**: each does one kind of work well, then **trades** money for what others make. When you spend money at a local shop, the owner pays workers, who spend at other shops: money **circulates** through the community.'
+  k: [Your neighbourhood is a busy economy! Let's map it., 'do: Walk or think through your local shops. List five businesses.', 'ask: Which ones sell goods you can hold? Which sell services people do for you?', 'do: Pick one business, like a bakery. List its natural resources, human resources and capital resources.', 'ask: When you buy bread, where does your money go next?', Money moves from person to person through the town. That's how a local economy stays alive!]
+  cpa: [Map local businesses and colour-code goods and services., 'Resource chart for one business: natural, human, capital.', 'Money circle: customer → shop → worker → another shop.']
+  tip: 'Interview a local shop owner if you can: ''What resources do you need? What''s hardest?'' Builds on Grade 2 producers and profit. CA HSS 3.5.'
+  pre: ['humanities:farm-to-table', 'humanities:spend-save-share-invest']
+  q: ['~ Good or service? | Good: A loaf of bread, A bicycle / Service: A haircut, A dentist checkup :: Can you hold it?', '? An oven in a bakery is a… | Natural resource | Human resource | *Capital resource :: Tools and machines. ;; Is it from nature, a person, or a tool?', '? A baker''s skill is a… | *Human resource | Natural resource :: Workers and skills.', '? Why do people specialize in one kind of work? | *They get very good at it and trade for other things | It''s the law | They don''t like other jobs :: Specialization and trade.', '@ Choose a local business and describe its goods or services and three resources it uses. | Names goods or services | Names resources of at least two kinds | Explains who its customers are']
+  r: ['? Water and wood are… | *Natural resources | Capital resources :: From nature.']
+- t: Taxes Pay for Things We Share
+  id: taxes-public-goods
+  d: 3
+  m: 12
+  tags: [economics, taxes, public_goods, government]
+  int: [money, community]
+  hook: Who pays for the playground, the library and the fire truck? Nobody hands over money at the door. So where does it come from?
+  idea: '**Public goods and services** are things everyone can use: roads, parks, libraries, schools, police and fire departments. Governments pay for them with **taxes**: money people and businesses pay, like **sales tax** on purchases and **property tax** on homes. Citizens and their representatives **decide** how tax money is spent through **budgets**, and there are always **trade-offs**: more for parks may mean less for roads.'
+  cpa: [Look at a receipt and find the sales tax line; calculate what fraction of the total it is., 'Run a pretend town budget: 100 counters to split among parks, roads, library, police and schools.', Taxes → budget → public services.]
+  k: ['Who pays for the park? Let''s follow the money!', 'do: Look at a shopping receipt. Find the line that says tax. How much was it?', 'ask: Where do you think that tax money goes?', 'do: Pretend you run a town with 100 counters of money. Split it among parks, roads, the library, police and schools.', 'ask: What did you have to give up? Did everyone in your family agree with your budget?', 'ask: Why is it important that citizens get a say in how taxes are spent?']
+  tip: CA HSS 3.5 enriched; C3 D2.Eco. Pairs with the town-decision lesson.
+  pre: [local-economy, town-decision, 'humanities:scarcity-opportunity-cost']
+  q: ['? Public goods are | *things everyone can use, like parks and roads | things only one person owns | always free to make | sold in shops :: Shared.', '? Governments pay for public services mainly with | *taxes | lemonade stands | lottery wins | gifts from kings :: Taxes.', '? If a town spends more on a new park, it might have to | *spend less on something else | spend more on everything | close all roads | stop collecting taxes :: Trade-off. ;; What happens when money is limited?', '@ Explain how your town''s library is paid for. | Taxes | Government budget | Citizens decide']
+  r: ['? A tax added when you buy something is | *sales tax | property tax | a tip | a discount :: On purchases.']
+- t: Citizens Who Changed Unfair Rules
+  id: citizens-change-rules
+  d: 3
+  m: 14
+  tags: [civics, civic_action, heroes, peaceful_protest, responsibility]
+  int: [community, history]
+  hook: Farm workers in California once picked grapes for very low pay in harsh conditions. A quiet man named Cesar Chavez helped change that, without ever throwing a punch. How?
+  idea: 'Citizens have a **responsibility** to work for fairness. **Cesar Chavez** and **Dolores Huerta** organised farm workers into a **union** in the 1960s. They used **peaceful** tools: **marches**, **strikes** (stopping work), and a **boycott** (asking people not to buy grapes until workers were treated fairly). Millions joined, and growers agreed to better pay and conditions. Dolores Huerta''s motto was "**Sí, se puede**" (Yes, it can be done). Today citizens use **petitions**, **letters**, **voting** and **peaceful protest** to change rules.'
+  k: ['Ordinary people can change unfair rules, peacefully. Let''s meet two who did!', Farm workers once picked grapes in hot fields for very little pay. Cesar Chavez and Dolores Huerta organised them to work together., 'ask: If one worker complains, the boss might not listen. What changes if thousands complain together?', They asked people everywhere not to buy grapes until workers were treated fairly. That's a boycott!, 'do: Think of a rule at school or in your town that you''d like to change. Write a short petition and ask family to sign it.', 'ask: Which peaceful tools could you use: a letter, a petition, a speech or a vote?']
+  cpa: [Write and circulate a family petition for a real change., 'Chart of peaceful tools: march, strike, boycott, petition, letter, vote.', Problem → organise → peaceful action → change.]
+  tip: Cesar Chavez Day is March 31 in California. Builds on Grade 2 rights and responsibilities and heroes. CA HSS 3.4.6.
+  pre: ['humanities:leaders-for-fairness']
+  q: ['? What is a boycott? | *Choosing not to buy something until a problem is fixed | A kind of grape | A big party :: Peaceful pressure.', '? How did Cesar Chavez and Dolores Huerta work for change? | *With peaceful marches, strikes and boycotts | With an army | By staying quiet :: Peaceful organising. ;; Did they fight?', '? Why does working together make citizens stronger? | *Many voices are harder to ignore | One person is always enough :: Organising.', '? What does "Sí, se puede" mean? | *Yes, it can be done | Stop working | Buy grapes :: A motto of hope.', '@ Describe a fair rule you''d like to change and two peaceful ways to work for it. | Names a real problem | Names two peaceful tools | Explains how they might help']
+  r: ['? A petition is… | *A written request signed by many people | A type of vote by the council :: Collect signatures.']
+- t: How Elections Work
+  id: elections-voting
+  d: 3
+  m: 12
+  tags: [civics, voting, elections, fairness]
+  int: [games, people, community]
+  hook: Three friends want pizza, one wants tacos, and two want sushi. Pizza wins with 3 votes. But 3 out of 6 people DIDN'T want pizza. Was the vote fair?
+  idea: In an **election**, citizens **vote** to choose leaders or decide questions. Fair elections need a **secret ballot** (no one sees how you voted), **one person, one vote**, honest **counting**, and **rules** everyone knows in advance. A **majority** is more than half; a **plurality** is the most votes even if under half. Candidates share their ideas in **campaigns**, and voters research them. In the US, citizens can vote at **18**. Different voting rules can lead to different winners, so rules matter.
+  cpa: [Hold a family secret-ballot vote on dinner with a ballot box; count publicly., 'Re-run the same vote with a runoff between the top two; did the winner change?', Majority = more than half.]
+  k: [Let's run a real election at home!, 'do: Make paper ballots with 3 dinner choices. Everyone votes secretly and puts the ballot in a box.', 'do: Count the votes out loud with a witness. Who won? Did they get more than half?', 'ask: Why is a secret ballot important?', 'do: Run a second round with only the top two choices. Did the winner change?', 'ask: Why do the rules of an election need to be decided BEFORE voting?']
+  tip: C3 D2.Civ. Grade 2 covered direct democracy vs republic; this is the mechanics of fair elections.
+  pre: [citizens-change-rules, 'humanities:direct-democracy-republic']
+  q: ['? A secret ballot means | *no one else can see how you voted | you don''t vote | you vote out loud | only leaders vote :: Privacy prevents pressure.', '# 6 people vote. How many votes are needed for a majority? = 4 :: More than half of 6.', '? Pizza gets 3 of 7 votes, tacos 2, sushi 2. Pizza has | *a plurality | a majority | no votes | all votes :: Most votes but not more than half. ;; Is 3 more than half of 7?', '? In the US, citizens can vote in national elections at age | 12 | 16 | *18 | 25 :: Since 1971.', '@ Explain two things that make an election fair. | Secret ballot or one person one vote | Honest counting or clear rules | Why each matters']
+  r: ['? More than half of the votes is called a | *majority | plurality | ballot | campaign :: Over 50%.']
+o:
+- t: The Pop-Up Market Business Plan
+  set: Provide play money and a price sheet for supplies (cups $0.10, lemons $0.25 each, sugar $2/bag).
+  ask: Plan a lemonade stand for the city's weekend market. Decide your price, estimate costs and sales, and calculate expected profit. The city charges a $5 permit fee — include it.
+  mat: [Price sheet, Play money, Paper]
+  tw: It rains on Saturday and you only sell half. Do you still make a profit? What would you change next time?
+  r: ['Correct costs, revenue and profit including the permit.', Recalculates for the rain scenario and adapts., Explains producer decisions and the role of the city fee.]

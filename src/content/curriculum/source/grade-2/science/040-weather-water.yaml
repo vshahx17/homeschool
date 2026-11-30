@@ -1,0 +1,103 @@
+t: Weather, Water & a Changing Earth
+id: weather-water
+qtr: 3
+idea: The sun powers the water cycle, and air pressure and temperature differences make wind and weather.
+std: ['NGSS: 2-ESS2-3 Water is found in solid and liquid forms', 'NGSS: 2-ESS2-2 Develop a model to represent the shapes and kinds of land and bodies of water', 'NGSS: 2-ESS1-1 Earth events can occur quickly or slowly', 'NGSS: 2-ESS2-1 Compare solutions to slow or prevent wind or water changing land', 'NGSS: 3-ESS2-1 Represent weather data to describe typical conditions (stretch)', 'NGSS: 5-ESS2-1 Earth systems interact (stretch)', 'IB PYP: Sharing the planet', 'Cambridge Primary Science: Stage 3 Earth and space (Es)']
+sum: Follow water around the planet, read wind and clouds, map land and water, and tell fast Earth changes (earthquakes, eruptions) from slow ones (erosion), then design ways to slow erosion.
+p:
+- t: The Never-Ending Water Journey
+  id: water-cycle-weather
+  d: 2
+  m: 13
+  tags: [water_cycle, weather, condensation, data]
+  int: [weather, ocean]
+  hook: The water in your glass may once have been rain over the Amazon, a dinosaur's drink, or a cloud over the Pacific.
+  idea: The sun heats water, which evaporates into invisible water vapor. High in the cool sky, vapor condenses into tiny droplets that form clouds. When droplets join and get heavy, they fall as precipitation (rain, snow, hail). Water collects in oceans, lakes and the ground, and the loop begins again. Meteorologists predict weather by measuring temperature, rain, wind and clouds, and spotting patterns in the data.
+  k: ["The water you drink is super old. It's been travelling around Earth for millions of years!", "do: Put a little warm water in a clear bowl. Cover it with plastic wrap and put an ice cube on top.", "ask: Wait ten minutes. What do you see forming under the plastic? Where did those drops come from?", "The sun heats water and it rises as invisible vapor. That's evaporation. Up high it cools into droplets and makes clouds: condensation!", "ask: What happens when the cloud droplets get big and heavy?", "That's precipitation: rain, snow or hail. Then the water flows back to the sea, and the journey starts again!"]
+  narr: Up, up, up goes the water when the sun warms it. It cools into clouds. Then down it comes as rain. And round and round it goes, forever!
+  tip: 'Start a one-week weather log in a simple spreadsheet together: date, temperature, rain, clouds. It''s the data for this chapter''s OSCE.'
+  pre: [states-of-matter]
+  q: ['> Put the water cycle in order. | Sun heats ocean water (evaporation) | Vapor cools into clouds (condensation) | Drops fall as rain or snow (precipitation) | Water flows back to rivers and seas (collection) :: Evaporation, condensation, precipitation, collection.', '? Why does a cold glass of lemonade get wet on the outside? | *Water vapor in the air condenses on the cold glass | Lemonade leaks through :: Cold surfaces turn vapor back into liquid.', '? Tall, dark, puffy clouds rolling in usually mean… | *A storm might be coming | Clear skies all week :: Those are storm clouds.', '? Which tool measures how much rain fell? | *Rain gauge | Thermometer | Compass :: A rain gauge collects and measures rain.', '? Why do tiny water droplets form on the OUTSIDE of an ice-cold glass of lemonade on a warm day? | *Water vapor in the warm air cooled and condensed on the glass. | Lemonade leaked through solid glass. | The ice melted through the wall. | Rain fell indoors. :: Warm invisible gas + cold surface = condensation! ;; Warm invisible gas + cold surface = condensation!']
+  r: ['? Clouds form by… | *Condensation | Evaporation :: Vapor cools into droplets.']
+- t: Air Pressure, Wind & Coastal Fog
+  id: air-pressure-wind-coastal
+  d: 3
+  tags: [weather, wind, air_pressure]
+  int: [nature, science_magic]
+  hook: On a hot summer afternoon near the coast, a cool breeze always seems to blow in from the sea. Who turned on the giant fan?
+  idea: Air has **weight** and pushes on everything (**air pressure**). **Warm air** spreads out and **rises**; **cool air** is heavier and **sinks**. **Wind** is air moving from where it's **cool and heavy** to where it's **warm and rising**. On sunny days land heats faster than the sea, so cool sea air rushes inland as a **sea breeze**, often carrying **fog** with it.
+  cpa: ['With a grown-up, hold a light paper spiral above a warm (not hot) radiator or lamp and watch it spin on rising air.', 'Draw land and sea with arrows: warm air up over land, cool air moving in from the sea.', Cool → warm = wind.]
+  k: ['Wind is invisible, but we can catch it in action!', 'do: With a grown-up, cut a paper spiral and hold it above a warm lamp. Watch what happens.', 'ask: Why does the spiral turn? Which way is the warm air moving?', Warm air rises and cool air rushes in to take its place. That moving air is wind!]
+  tip: Keep heat sources safe and adult-run. A spiral over a warm (not hot) light bulb works well.
+  q: ['? On a sunny afternoon, land warms faster than the ocean. Which way does the breeze blow? | *From the cool ocean toward the warm land | From the land out to sea | Straight down :: Cool air moves in to replace rising warm air.', '? Warm air | sinks | *rises | stays still :: It spreads out and gets lighter.', '? Wind is | *moving air | rain | clouds :: Air on the move.']
+  r: ['? Cool air is heavier and | rises | *sinks :: Cool air sinks.']
+- t: Cloud Detective (Cumulus, Stratus, Cirrus)
+  id: cloud-detective
+  d: 2
+  tags: [weather, clouds, observation]
+  int: [nature, art]
+  hook: Sailors and farmers predicted weather long before weather apps. Their secret? Reading the clouds!
+  idea: 'Clouds are made of tiny water droplets or ice crystals. **Cumulus** clouds are **puffy**, like cotton: usually fair weather, unless they tower tall and dark into **cumulonimbus** thunderclouds. **Stratus** clouds are **flat, grey blankets**, often bringing drizzle or fog. **Cirrus** clouds are **thin and wispy**, high up and made of ice; they can mean the weather will change.'
+  cpa: ['Go outside daily for a week, sketch the clouds and note the weather the next day.', 'Make cloud models with cotton balls: puffed, stretched flat, and pulled thin.', 'Puffy, flat, wispy.']
+  k: [Clouds are the sky's weather report. Let's learn to read them!, 'do: Go outside and look up. Are the clouds puffy, flat like a blanket, or thin and wispy?', 'do: Stretch cotton balls into the three cloud shapes: puffy cumulus, flat stratus, wispy cirrus.', 'ask: Look again tomorrow. Did the clouds help you guess the weather?']
+  tip: 'A one-week cloud diary turns this into real science: observation, prediction, checking.'
+  q: ['? Puffy cotton-ball clouds are | stratus | *cumulus | cirrus :: Cumulus means heap.', '? A flat grey blanket over the whole sky is | *stratus | cumulus | cirrus :: Stratus means layer.', '? Tall, dark, towering clouds might bring | sunshine | *thunderstorms | snowmen :: Cumulonimbus.', '@ Describe the difference between cumulus and stratus clouds. | Cumulus are puffy | Stratus are flat layers | Says what weather each brings']
+  r: ['? Thin wispy clouds high up are | *cirrus | cumulus | fog :: Made of ice.']
+- t: Mapping Land and Water
+  id: land-water-maps
+  d: 2
+  tags: [earth_science, landforms, maps]
+  int: [travel, nature]
+  hook: From space, Earth looks mostly blue. How much of our planet is water, and where is the water hiding?
+  idea: 'Earth''s surface has **landforms**: **mountains** (very high), **hills**, **valleys** (low land between hills), **plains** (flat) and **islands** (land surrounded by water). It also has **bodies of water**: **oceans** (huge and salty), **rivers** (flowing fresh water), **lakes** (still water surrounded by land) and **ponds**. About **70%** of Earth is covered by water, mostly salty ocean. Maps use **colours and symbols** to show them.'
+  cpa: ['Build a landscape in a baking tray from play dough: mountain, valley, island, river; pour in water.', Draw a map of your model with a key., Landforms + water bodies on a map with a key.]
+  k: [Let's build a tiny world and map it!, 'do: In a tray, use play dough to make a mountain, a valley and an island. Carefully pour in a little water.', 'ask: Where did the water go? Did it make a lake, a river or an ocean around your island?', 'do: Draw a map of your world from above. Use blue for water and add a key.']
+  tip: 'The tray model is the NGSS 2-ESS2-2 ''model''. Let the water find its own way: it''s a lesson in itself.'
+  q: ['? Land with water all around it is | a valley | *an island | a plain :: Surrounded by water.', '? Which body of water is salty? | river | lake | *ocean :: Oceans are salty.', '~ Sort | Landforms: mountain, valley, plain / Water: river, lake, ocean :: Land or water.']
+  r: ['? About how much of Earth is covered by water? | a little | half | *about 70% :: Mostly ocean.']
+- t: Fast and Slow Earth Changes
+  id: fast-slow-earth-changes
+  d: 3
+  tags: [earth_science, erosion, earthquakes, volcanoes]
+  int: [volcanoes, nature]
+  hook: The Grand Canyon took millions of years to carve. A volcano can build a new hill in a week. How can Earth change both so slowly and so fast?
+  idea: 'Some changes are **fast**: **earthquakes**, **volcanic eruptions**, **landslides** and **floods** happen in minutes or days. Others are **slow**: **erosion** by water and wind carves canyons and wears mountains down over **thousands to millions of years**. Scientists read rock layers like the pages of a history book.'
+  cpa: [Build a sand mountain; pour water slowly (erosion) vs knock it (landslide)., Draw a timeline with fast events as dots and slow events as long arrows., 'Fast: minutes to days. Slow: thousands of years.']
+  k: ['Earth changes all the time. Some changes are super fast, and some are super slow!', 'do: Build a sand mountain on a tray. Drip water on it slowly for a minute. What happens?', 'do: Build it again and give the tray a quick shake. What happens now?', 'ask: Which was like erosion, slow and steady? Which was like an earthquake or landslide?']
+  tip: 'The Grand Canyon is a perfect anchor: show a photo and ask how long it took.'
+  q: ['~ Sort | Fast: earthquake, volcanic eruption, landslide / Slow: canyon carved by a river, mountain wearing down :: Minutes vs millions of years.', '? The Grand Canyon was made | in one day | *slowly, over millions of years | by people :: River erosion.', '? Erosion is caused by | *water and wind wearing land away | magnets | sunlight only :: Moving water and wind.']
+  r: ['? A volcanic eruption is a | slow change | *fast change :: Hours or days.']
+- t: Moving Plates, Wearing Rock
+  id: plates-erosion
+  d: 4
+  m: 14
+  x: 1
+  tags: [plate_tectonics, erosion, earthquakes, volcanoes]
+  int: [volcanoes, dinosaurs]
+  hook: The ground under California is creeping northwest about as fast as your fingernails grow. One day, millions of years from now, Los Angeles will be next to San Francisco.
+  idea: 'Earth''s outer shell is cracked into giant plates that slowly move. Where plates meet, they can crash (making mountains), pull apart (letting lava rise) or grind past each other (causing earthquakes, like the San Andreas Fault). Meanwhile wind, water and ice wear rock down and carry it away: erosion. Some Earth changes are fast (earthquakes, landslides); others take millions of years (canyons).'
+  k: ["The ground under your feet is moving, just super slowly!", "do: Put two crackers side by side on a plate of frosting or pudding. Slowly slide them past each other.", "ask: What happened at the edges where the crackers rubbed? That's like an earthquake fault!", "do: Make a small hill of sand or soil on a tray. Pour water on top from a cup, slowly.", "ask: Where did the sand go? Water carrying rock and soil away is called erosion.", "Some Earth changes take seconds, like earthquakes. Others take thousands of years, like canyons."]
+  narr: The Earth's crust is like a cracked eggshell, and the pieces are always slowly moving. Where they bump, we get earthquakes and volcanoes. And rivers slowly carve canyons, grain by grain.
+  tip: 'Model plates with graham crackers on frosting: push together, pull apart, slide past.'
+  pre: []
+  q: ['? Earth''s outer shell is broken into giant pieces called… | *Plates | Tiles | Bricks :: Tectonic plates.', '? Many earthquakes and volcanoes happen… | *Where plates meet | Evenly everywhere :: Plate edges are where the action is.', '? A river slowly carving a deep canyon over millions of years is… | *Erosion | Condensation :: Water wearing rock away.', '? Which slows erosion on a hillside? | *Planting grass and trees | Removing all plants :: Roots hold soil in place.']
+  r: ['? Which Earth change happens fast? | *An earthquake | Carving a canyon :: Seconds versus millions of years.']
+o:
+- t: The Foster City Meteorologist
+  id: foster-city-meteorologist
+  set: 'Lay out: 3-5 day weather log; Simple thermometer or weather app reading. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Observe the sky, wind direction, and temperature outside for 3–5 days (record in a mini log). Then deliver a 60-second TV Weather Forecast explaining what cloud type you saw today and how evaporation/condensation or bay breezes shaped our local weather.
+  mat: [3-5 day weather log, Simple thermometer or weather app reading]
+  tw: 'A viewer asks: ''Wait—what is the difference between WEATHER today and Foster City''s CLIMATE?'' Answer live on air!'
+  r: [Correctly identifies cloud type and uses water-cycle/wind concepts accurately., Distinguishes weather (today's conditions) from climate (long-term seasonal pattern)., Presents data clearly and enthusiastically like a real broadcaster.]
+- t: The Weather Reporter
+  id: weather-reporter
+  m: 6
+  set: Use his one-week weather log (window thermometer, a jar rain gauge, cloud sketches) entered in a simple spreadsheet or chart. Set up a 'news desk'.
+  ask: 'Say: ''You''re live on the Channel 7 weather report! Show the audience this week''s chart, describe the pattern, and give tomorrow''s forecast with a reason.'''
+  mat: [His weather log (paper or spreadsheet chart), A thermometer and a jar rain gauge, A 'news desk']
+  tw: '''Breaking news: a cold front arrives tonight! What changes in your forecast, and why?'''
+  r:
+  - {prompt: 'Did he read the chart correctly and use weather vocabulary?', '0': Misread the data., '1': Read it with help., '2': 'Read the chart correctly and used words like condensation, precipitation, temperature.'}
+  - {prompt: 'Did he adjust the forecast for the cold front?', '0': No change., '1': Said 'colder' only., '2': 'Predicted colder temperatures and possible rain or clouds, with a reason.'}
+  - {prompt: 'Was the forecast clear and justified with evidence from the data?', '0': No reason given., '1': A reason without data., '2': Pointed to a pattern in his own data.}

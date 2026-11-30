@@ -15,6 +15,7 @@ const NAV = [
   { href: "/mission/roadmap", label: "Roadmap", icon: "🧭" },
   { href: "/mission/diagnostic", label: "Diagnostic", icon: "🔬" },
   { href: "/mission/osce", label: "OSCE", icon: "🎯" },
+  { href: "/mission/lumi", label: "Lumi", icon: "🫧" },
   { href: "/mission/family", label: "Family", icon: "👪" },
 ];
 

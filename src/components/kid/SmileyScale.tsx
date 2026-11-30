@@ -67,7 +67,7 @@ export function SmileyScale({
       </div>
       <AnimatePresence>
         {picked && (
-          <motion.p initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="mt-3 text-sm text-pearl/80">
+          <motion.p initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="mt-3 text-sm opacity-80">
             {picked <= 2 ? "Thanks for telling me. We'll take it slower together." : picked === 3 ? "Thanks! Good to know." : "Awesome! Thanks for sharing."}
           </motion.p>
         )}

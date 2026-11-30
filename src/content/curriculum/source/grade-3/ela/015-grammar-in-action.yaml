@@ -1,0 +1,117 @@
+t: Grammar in Action
+id: grammar-in-action
+qtr: 1
+idea: Grammar choices change meaning. Tense tells when, agreement keeps sentences matched, and comparatives rank things.
+std: ['CCSS: L.3.2d Possessives', 'CCSS: L.3.1a,g Adverbs and comparing with adverbs', 'CCSS: L.3.1.C Use abstract nouns', 'CCSS: L.3.1.E Form and use the simple verb tenses', 'CCSS: L.3.1.F Ensure subject-verb and pronoun-antecedent agreement', 'CCSS: L.3.1.G Form and use comparative and superlative adjectives and adverbs', 'CCSS: L.3.2.A Capitalize appropriate words in titles', 'CCSS: L.3.2.B Use commas in addresses', 'Cambridge Primary English: Stage 3–4 Grammar and punctuation', 'MCT (approach): Grammar Town parts of speech']
+sum: Nouns you can't touch, verbs that travel in time, sentences that agree, words that compare, and capitals and commas in the right places.
+p:
+- t: Nouns You Can't Touch
+  id: abstract-nouns
+  d: 2
+  m: 12
+  tags: [grammar, nouns, abstract_nouns, vocabulary]
+  int: [feelings]
+  hook: You can hold a ball. You can pet a dog. But can you hold courage? Can you pet friendship? Yet they're nouns too!
+  idea: 'A **noun** names a person, place, thing or **idea**. **Concrete nouns** can be seen, heard, touched, smelled or tasted: `dog`, `music`, `pizza`. **Abstract nouns** name **ideas, feelings and qualities** you can''t touch: `courage`, `friendship`, `happiness`, `freedom`, `childhood`. Many abstract nouns are made with suffixes: `kind → kindness`, `brave → bravery`, `free → freedom`, `friend → friendship`.'
+  k: ['Some nouns you can touch, and some you can only feel. Let''s find both!', 'do: Look around the room. Name three nouns you could touch.', 'ask: Now think: can you touch happiness? Can you touch bravery? Are they still nouns?', They are! Nouns that name feelings or ideas are called abstract nouns., 'do: Make abstract nouns by adding endings: kind + ness, brave + ry, friend + ship, free + dom.', 'ask: What abstract noun describes the best day you ever had?']
+  cpa: [Sort noun cards into a box you can touch and a cloud you can't., Draw a cloud of abstract nouns and a box of concrete nouns., Adjective + suffix → abstract noun (kind → kindness).]
+  tip: 'Abstract nouns are great for theme work: themes are usually abstract nouns (courage, honesty). CCSS L.3.1.C.'
+  q: ['~ Concrete or abstract? | Concrete: Apple, Teacher, Thunder / Abstract: Bravery, Friendship, Freedom :: Can you sense it with your body?', '? Which is an abstract noun? | Bicycle | *Honesty | River :: You can''t touch honesty. ;; Can you see or hold it?', '? kind + ness = | *kindness | kindful | kindy :: -ness makes a noun.', '? Which suffix turns "friend" into an abstract noun? | -ly | *-ship | -er :: friendship.', '@ Use two abstract nouns in a sentence about someone you admire. | Uses two abstract nouns | Sentence makes sense | Names the person''s quality']
+  r: ['? "Joy" is a… | *Abstract noun | Concrete noun :: It''s a feeling.']
+- t: Verbs That Travel in Time
+  id: verb-tenses
+  d: 2
+  m: 12
+  tags: [grammar, verbs, tense, past_present_future]
+  int: [adventure, time_travel]
+  hook: '"I walk." "I walked." "I will walk." Same verb, three different times. How does a verb time-travel?'
+  idea: 'Verb **tense** tells **when** something happens. **Past**: it already happened (`walked`, `ran`). **Present**: it happens now or usually (`walk`, `walks`). **Future**: it will happen (`will walk`). Regular verbs add **-ed** for the past; irregular verbs change (`run → ran`, `go → went`, `eat → ate`). In a story, **keep the same tense** unless the time really changes. Switching by mistake confuses readers: "Yesterday I go to the park" should be "Yesterday I **went**."'
+  k: [Verbs are time-travellers! Let's send one to the past and the future., 'do: Draw a timeline: Yesterday, Today, Tomorrow. Write "jump" in the middle.', 'ask: How would you say it for yesterday? For tomorrow?', Jumped is the past. Will jump is the future. The verb changes to show when!, 'do: Try irregular verbs: run, go, eat, see. Write each one for yesterday.', 'ask: Fix this sentence: "Yesterday I go to the beach." What''s wrong?']
+  cpa: [Walk a yesterday/today/tomorrow floor line saying the verb at each step., 'Three-column chart: Past | Present | Future for 8 verbs.', walked / walk / will walk.]
+  tip: Builds on Grade 2 irregular past tense. When editing, ask 'When did this happen?' to catch tense slips. CCSS L.3.1.E.
+  pre: ['ela:irregular-past-tense']
+  q: ['? Which sentence is in the future tense? | I ate lunch. | I eat lunch. | *I will eat lunch. :: will + verb.', '? Which is the past tense of "go"? | goed | *went | gone :: Irregular.', '? Fix the tense: "Yesterday we play tag." | *Yesterday we played tag. | Yesterday we will play tag. :: Yesterday means past. ;; When did it happen?', '~ Past, present or future? | Past: She swam, They laughed / Present: He reads, We sing / Future: I will climb, It will rain :: When does it happen?', '@ Tell a 3-sentence story about yesterday, all in the past tense. | Three sentences | All past tense | Uses at least one irregular verb correctly']
+  r: ['? Past tense of "see"? | *saw | seed :: Irregular.']
+- t: Making Sentences Agree
+  id: agreement
+  d: 3
+  m: 13
+  tags: [grammar, subject_verb_agreement, pronouns, editing]
+  int: [animals]
+  hook: '"The dogs barks." "The girl lost their hat." Something sounds wrong in both. What is it?'
+  idea: 'The parts of a sentence must **match**. **Subject-verb agreement**: one subject takes a verb that usually ends in **-s** (`The dog barks`). More than one takes **no -s** (`The dogs bark`). Watch out for tricky ones: `is/are`, `was/were`, `has/have`. **Pronoun agreement**: a pronoun must match the noun it replaces. `The girl lost **her** hat.` `The boys lost **their** hats.` Find the subject first, then check the verb and pronouns match it.'
+  k: [Sentence parts are like a team. They have to match!, 'ask: Which sounds right: "The dog barks" or "The dog bark"? What about "The dogs bark"?', 'One dog takes an -s on the verb. More than one dog, no -s on the verb!', 'do: Fix these: "The birds sings." "My sister have a bike." "The cats was hungry."', 'ask: "The boys lost his hats." Which word doesn''t match? How would you fix it?', 'do: Write two sentences about one animal, then change them to be about many animals.']
+  cpa: [Hold up one or many toy animals and say matching sentences., 'Underline the subject, circle the verb, draw an arrow to check they match.', one → -s verb; many → no -s.]
+  tip: Reading sentences aloud catches most agreement errors. CCSS L.3.1.F.
+  pre: ['ela:subject-predicate']
+  q: ['? Which sentence agrees? | The dogs barks. | *The dogs bark. :: Many dogs, no -s.', '? Choose the verb: "My friends ___ at the park." | is | *are :: Plural subject.', '? Choose the verb: "The cat ___ sleeping." | *was | were :: One cat.', '? Fix: "Each girl brought their own lunch." | *Each girl brought her own lunch. | Each girl brought his own lunch. :: Each girl is one girl. ;; How many girls does "each" mean?', '@ Fix this sentence and explain: "The children was playing with his toys." | Changes was to were | Changes his to their | Explains the subject is plural']
+  r: ['? "The team ___ ready." | *is | are :: One team.']
+- t: Bigger, Biggest, Most Amazing
+  id: comparatives-superlatives
+  d: 2
+  m: 12
+  tags: [grammar, adjectives, adverbs, comparatives, superlatives]
+  int: [animals, sports]
+  hook: A cheetah is fast. A horse is fast too. Which is faster? Which animal is the fastest of all?
+  idea: 'To **compare two** things, use the **comparative**: add **-er** (`faster`, `taller`) or use **more** for long words (`more careful`, `more quickly`). To compare **three or more**, use the **superlative**: add **-est** (`fastest`) or **most** (`most careful`). Spelling rules still apply (`big → bigger → biggest`, `happy → happier → happiest`). Some are irregular: `good → better → best`, `bad → worse → worst`. Never double up: not "more faster".'
+  k: [Let's compare things like a sports commentator!, 'do: Line up three toys from smallest to tallest.', 'ask: Compare two of them. Which word ends in -er? Now which is the tallest of all three?', 'Two things: -er or more. Three or more: -est or most!', 'ask: Good, better, best. Bad, worse... what comes next?', 'do: Fix this: "My painting is more prettier than yours." What''s wrong?']
+  cpa: ['Line up objects and say big, bigger, biggest.', 'Chart: Adjective | Comparing two | Comparing three or more.', -er / more for two; -est / most for three or more.]
+  tip: Spelling rules from 'Three Spelling Rules for Endings' show up here. CCSS L.3.1.G.
+  pre: [three-spelling-rules]
+  q: ['? A cheetah is ___ than a horse. | fast | *faster | fastest :: Comparing two.', '? The blue whale is the ___ animal on Earth. | bigger | *biggest | more big :: Comparing all animals.', '? Which is correct? | more faster | *more careful | carefuller :: Long words use more.', '> Order these words. | good | better | best :: Irregular comparison.', '? Fix: "This is the most funniest joke." | *This is the funniest joke. | This is the most funnier joke. :: Never double up. ;; Use -est OR most, not both.']
+  r: ['? bad → worse → | *worst | baddest :: Irregular.']
+- t: Capitals in Titles, Commas in Addresses
+  id: titles-addresses
+  d: 2
+  m: 12
+  tags: [capitalization, commas, conventions, letters]
+  int: [books, letters]
+  hook: Is it "the cat in the hat" or "The Cat in the Hat"? And where do commas go when you address an envelope?
+  idea: 'In **titles** of books, films and songs, capitalize the **first word**, the **last word** and **all the important words**. Small words like `a`, `an`, `the`, `and`, `of`, `in`, `on` stay lowercase unless they''re first: `The Cat in the Hat`, `Charlotte''s Web`. In **addresses** and **dates**, commas separate parts: `Foster City, California` and `June 4, 2026`. On an envelope, write the name, street, then `city, state ZIP` on the last line.'
+  k: [Titles and addresses have their own special rules. Let's learn them!, 'do: Grab three books. Look at the capital letters in each title.', 'ask: Which small words are NOT capitalized? Is the first word always capitalized?', 'Capitalize the first word, the last word and the important words. Little words stay small, unless they come first!', 'do: Address an envelope to a family member. Put a comma between the city and the state.', 'ask: Where does the comma go in a date like June 4 2026?']
+  cpa: [Copy three real book titles; circle the lowercase small words., Address a real envelope and mail it., 'City, State ZIP; Month Day, Year.']
+  tip: Mailing a real letter makes this stick. Builds on Grade 2 capitals and letter commas. CCSS L.3.2.A–B.
+  pre: ['ela:capitalization', 'ela:letter-commas']
+  q: ['? Which title is written correctly? | the wind in the willows | *The Wind in the Willows | The Wind In The Willows :: Small words stay lowercase unless first.', '? Where does the comma go? | *Foster City, California | Foster, City California :: Between city and state.', '? Which date is correct? | June, 4 2026 | *June 4, 2026 :: Comma between day and year.', '? In a title, which word stays lowercase? | The first word | *"of" in the middle | The last word :: Small words in the middle. ;; Is it first or last?', '@ Write the title of your favourite book with correct capitals and explain one rule. | Correct capitals | Names a rule | Small words lowercase in the middle']
+  r: ['? Capitalize "a" in a title when it is… | *The first word | In the middle :: First words are always capitalized.']
+- t: Whose Is It? Plural Possessives
+  id: possessive-plurals
+  d: 3
+  m: 12
+  tags: [grammar, apostrophes, possessives, spelling]
+  int: [animals, people]
+  hook: '"The dog''s bones" and "the dogs'' bones" sound exactly the same out loud. But one means one dog and the other means a whole pack! How can a tiny mark tell them apart?'
+  idea: 'An apostrophe can show **ownership**. For **one** owner, add **''s**: the dog''s bone. For a **plural** that already ends in **s**, add just the **apostrophe**: the dogs'' bones (many dogs). For a plural that **doesn''t** end in s, add **''s**: the children''s books, the mice''s cheese. Watch out for **its** and **it''s**: *it''s* always means **it is**, and *its* (no apostrophe) shows ownership: the cat licked its paw.'
+  cpa: [Label toys with sticky notes as 'my sister's' or 'my sisters'' and act out who owns them., Sort phrases into one owner / many owners; circle where the apostrophe goes., 'One owner: ''s. Plural ending in s: s''. Other plurals: ''s.']
+  k: [A tiny apostrophe can tell you if there's one owner or many!, 'do: Write ''the dog''s bone'' and ''the dogs'' bones''. Draw a picture for each.', 'ask: How many dogs are in each picture? Where is the apostrophe in each?', 'ask: What about ''children''? Is it ''childrens'''' or ''children''s''? Why?', 'do: Test it''s and its: try saying ''it is'' in its place. If it doesn''t make sense, no apostrophe!', 'do: Fix this sentence: The bird flapped it''s wings near the girls''s nest.']
+  tip: Grade 2 covered the two jobs of an apostrophe. This adds plural possessives (L.3.2d) and the its/it's trap.
+  pre: [titles-addresses, 'ela:apostrophes']
+  q: ['? Many teachers share one lounge. Which is correct? | the teacher''s lounge | *the teachers'' lounge | the teachers lounge | the teacher''s'' lounge :: Plural ending in s: add just the apostrophe.', '? Which is correct? | the childrens'' toys | *the children''s toys | the childrens toys | the children'' toys :: Children doesn''t end in s, so add ''s.', '? The cat licked ___ paw. | it''s | *its | its'' | it is :: Ownership: no apostrophe. ;; Does ''it is'' make sense there?', '~ Sort the phrases | One owner: the girl''s hat, the bus''s wheel / Many owners: the girls'' hats, the men''s coats :: Look at the word before the apostrophe.', '@ Explain the difference between ''the dog''s bones'' and ''the dogs'' bones''. | One dog vs many dogs | Apostrophe position | Example']
+  r: ['? ___ raining outside. | Its | *It''s | Its'' :: It is raining.']
+- t: Adverbs That Paint the Action
+  id: adverbs-paint-action
+  d: 3
+  m: 11
+  tags: [grammar, adverbs, word_choice, writing]
+  int: [stories, sports]
+  hook: '"The fox ran." Boring! "Yesterday, the fox ran silently through the forest." Now you can see it. Which words did the painting?'
+  idea: 'An **adverb** tells **how**, **when**, **where** or **how often** an action happens: *quickly*, *yesterday*, *outside*, *always*. Many adverbs end in **-ly**, but not all (*fast*, *soon*, *here*, *never*). Adverbs can also make adjectives stronger: *very* tall, *really* tired. Strong writers use adverbs carefully: sometimes a **stronger verb** is better than verb + adverb (*sprinted* instead of *ran quickly*). You can compare with adverbs: *fast, faster, fastest*; *carefully, more carefully, most carefully*.'
+  cpa: [Act out 'walk' in 5 different ways as someone calls out adverbs., 'Make a 4-column chart: how, when, where, how often; sort 12 adverbs.', 'Adverb + verb, or one stronger verb.']
+  k: [Adverbs are paintbrushes for action. Let's paint!, 'do: Walk across the room slowly. Now quickly. Now nervously. Now proudly.', 'ask: What changed each time? Those describing words are adverbs!', 'do: Sort these into how, when, where and how often: quietly, tomorrow, upstairs, always, fast, never, outside, now.', 'ask: Which is stronger: ''ran very quickly'' or ''sprinted''? Why?', 'do: Rewrite ''The dog barked'' with an adverb for how and one for when.']
+  tip: L.3.1a explains adverbs' function; L.3.1g comparatives with adverbs. Grade 2 told adjectives from adverbs; this is about using them in writing.
+  pre: [comparatives-superlatives, 'ela:adjective-or-adverb']
+  q: ['? In ''She always reads before bed'', the adverb is | She | *always | reads | bed :: It tells how often.', '? Which adverb tells WHERE? | slowly | yesterday | *outside | often :: Where it happens.', '? Which is the strongest choice? | walked very slowly | *crept | walked slowly | moved :: One precise verb. ;; Which single verb shows slow, quiet walking?', '~ Sort the adverbs | How: carefully, fast / When: soon, yesterday / Where: here, upstairs :: Ask how, when or where.', '@ Rewrite ''The boy ate'' with two adverbs and explain what each adds. | Uses two adverbs | Names how/when/where | Sentence makes sense']
+  r: ['? In ''The team played well'', ''well'' tells | *how | when | where :: How they played.']
+o:
+- t: The Newspaper Copy Editor
+  id: newspaper-copy-editor
+  m: 10
+  set: Print a short 'newspaper article' of about 8 sentences with 8 planted errors (tense slips, agreement, comparatives, title capitals, address and date commas). Red pen.
+  ask: 'Say: ''You''re the copy editor. The paper prints in 10 minutes! Find and fix every grammar mistake, and tell me the rule for each fix.'''
+  mat: [Article with 8 errors, Red pen]
+  tw: '''The reporter argues "more bigger" sounds stronger. Convince them otherwise.'''
+  r:
+  - {prompt: 'How many of the 8 errors were fixed correctly?', '0': 0–3., '1': 4–6., '2': 7–8.}
+  - {prompt: 'Did they name the rule for each fix?', '0': No rules., '1': Some rules., '2': A correct rule for most fixes.}
+  - {prompt: 'Could they explain the twist?', '0': Agrees with the reporter., '1': Says it's wrong without a reason., '2': Explains you use -er or more, not both: null, and gives a correct alternative.: null}
+  ext: Edit a real page of your own writing using the same checklist.

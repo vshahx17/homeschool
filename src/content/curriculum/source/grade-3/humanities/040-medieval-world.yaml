@@ -1,0 +1,100 @@
+t: The Medieval World
+id: medieval-world
+qtr: 3
+idea: After Rome fell, different regions built very different worlds — feudal Europe, the Islamic Golden Age, and Tang/Song China — connected by trade and faith.
+std: ['CA HSS: 7.4, 7.5, 7.7 (enriched) West African empires, feudal Japan and the Maya', 'CA HSS: 7.1–7.6 (enriched) Medieval civilisations', 'C3: D2.His.1.3-5 Context of events', 'IB PYP: Where We Are in Place and Time', 'Cambridge Primary: Global Perspectives Stage 4 Trade']
+p:
+- t: Castles & the Feudal Pyramid
+  d: 2
+  tags: [medieval, feudalism, europe]
+  int: [knights, building]
+  hook: In medieval Europe, a farmer gave crops to a knight, the knight served a lord, and the lord served the king. Why would anyone agree to that?
+  idea: '**Feudalism** traded land for loyalty and protection: king → lords → knights → peasants. Castles were defensive homes, built with moats, thick walls and towers when raids were common.'
+  cpa: [Build a feudal pyramid with blocks (fewest at the top)., Draw a castle and label its defences., Land ↔ loyalty ↔ protection.]
+  k: ['In medieval Europe, everyone had a place on a pyramid!', 'do: Draw a pyramid with four levels: king, lords, knights, peasants.', 'ask: What did each level give to the level above? What did they get back?', 'Kings gave land, lords gave loyalty, knights gave protection, and peasants farmed the land.', 'ask: Why were castles built with moats and thick walls?', 'do: Design your own castle defence. What would keep invaders out?']
+  tip: Ask what each level gives and gets. Feudalism is a big trade agreement.
+  q: ['> Order the feudal pyramid from top | King | Lords | Knights | Peasants :: Fewest at the top.', '? Peasants worked the land in exchange for | gold | *protection and a place to live | votes | education :: Protection.', '? A moat helped a castle by | *making it hard to reach the walls | providing fish only | looking nice | cooling it :: Defence.']
+  r: ['? A knight received land from a lord in exchange for | *military service | taxes | crops only | nothing :: Loyalty and service.']
+  id: castles-feudal-pyramid
+- t: Samurai & Shoguns
+  id: feudal-japan
+  d: 3
+  m: 12
+  tags: [japan, feudalism, compare_cultures]
+  int: [warriors, castles, history]
+  hook: Europe had knights and lords. Japan had samurai and shoguns. Were they the same system on opposite sides of the world?
+  idea: '**Feudal Japan** (about 1185–1868) had an **emperor** with little real power, a military ruler called the **shogun**, lords called **daimyo**, and warriors called **samurai** who followed a code of loyalty called **bushido**. Most people were **peasants** who farmed rice. Like European feudalism, land and loyalty were traded for protection. But there were differences: samurai also practised poetry, calligraphy and tea ceremony, and Japan''s island **geography** kept it more isolated. Comparing systems shows **similar solutions** to similar problems.'
+  cpa: [Draw the Japanese feudal pyramid next to the European one and connect matching levels., 'Make a Venn diagram: knights vs. samurai.', Land ↔ loyalty ↔ protection.]
+  k: [Let's compare two warrior worlds on opposite sides of the planet!, 'do: Draw the feudal pyramid from Japan: emperor, shogun, daimyo, samurai, peasants. Put it next to Europe''s: king, lords, knights, peasants.', 'ask: Which levels match up? Who really held the power in Japan?', 'do: Make a Venn diagram comparing knights and samurai.', 'ask: Why might two places far apart invent similar systems?', 'ask: How might being an island country have shaped Japan?']
+  tip: Comparative history builds abstract thinking. CA HSS 7.5 enriched.
+  pre: [castles-feudal-pyramid]
+  q: ['? In feudal Japan, the military ruler with real power was the | *shogun | emperor | peasant | samurai :: The emperor was mostly symbolic.', '? Samurai followed a code called | *bushido | chivalry | the Twelve Tables | feudalism :: Way of the warrior. ;; Knights had chivalry; samurai had…?', '? Feudal Japan and feudal Europe were similar because both | *traded land and loyalty for protection | had shoguns | had no farmers | were islands :: Similar systems.', '@ Compare a samurai and a knight. | One similarity | One difference | Uses evidence']
+  r: ['? Most people in feudal Japan were | *peasant farmers | samurai | shoguns | emperors :: The base of the pyramid.']
+- t: The House of Wisdom
+  d: 3
+  tags: [islamic_golden_age, science, mathematics]
+  int: [space, inventing]
+  hook: The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?
+  idea: During the **Islamic Golden Age** (around 800–1250 CE), scholars in Baghdad's **House of Wisdom** translated Greek and Indian books, and advanced **algebra** (al-Khwarizmi), optics (Ibn al-Haytham), astronomy and medicine. They spread Hindu–Arabic numerals.
+  k: ['In Baghdad, scholars gathered the world''s knowledge in one amazing library!', 'ask: If books from Greece and India were in different languages, what would scholars need to do?', 'They translated them! Then they made new discoveries in maths, medicine and astronomy.', The word "algebra" comes from a book by al-Khwarizmi!, 'do: Write 2,026 in Roman numerals (MMXXVI). Then in our digits. Which is easier?', 'ask: Our digits travelled from India through Baghdad to Europe. Why did people adopt them?']
+  tip: Show how Roman numerals make multiplication hard, then try it with Hindu–Arabic numerals.
+  q: ['? ''Algorithm'' comes from the name of | *al-Khwarizmi | Aristotle | Euclid | Caesar :: The mathematician of Baghdad.', '? The House of Wisdom was in | Rome | *Baghdad | London | Beijing :: Abbasid caliphate.', '? Hindu–Arabic numerals are easier than Roman numerals because | *they use place value and zero | they''re longer | they use letters | they''re older :: Place value.']
+  r: ['? Ibn al-Haytham studied | *light and vision | castles | farming | music only :: Optics.']
+  id: house-wisdom
+- t: Mali, Gold & Timbuktu
+  id: mali-empire-timbuktu
+  d: 3
+  m: 13
+  tags: [africa, empires, trade, learning]
+  int: [money, books, maps]
+  hook: In 1324, Mansa Musa of Mali travelled to Mecca with so much gold that prices in Cairo crashed for years. Who was he, and where did all that gold come from?
+  idea: 'The **Mali Empire** (about 1235–1600) in **West Africa** grew rich from the **gold–salt trade**: gold from the south, salt carried by **camel caravans** across the **Sahara** from the north. Its most famous ruler, **Mansa Musa**, made a pilgrimage to Mecca in **1324** and gave away so much gold he caused **inflation** in Cairo. He built mosques and supported scholars in **Timbuktu**, a city of libraries and universities where thousands of manuscripts on maths, astronomy and law survive today.'
+  cpa: ['Role-play the gold-salt trade: one side has ''gold'' coins, the other ''salt'' bags; trade to meet needs.', Map the trade routes across the Sahara and mark Timbuktu., Trade → wealth → learning.]
+  k: [Let's travel by camel caravan across the Sahara to a city of books!, 'do: Find Mali, the Sahara and Timbuktu on a map.', 'ask: Salt was as precious as gold in West Africa. Why would people who live in heat need salt?', 'do: Play a trade game: you have gold, your grown-up has salt. Agree on a fair trade.', 'ask: Mansa Musa gave away so much gold that prices went up in Cairo. Why would more gold make things cost more?', 'ask: How did trade help Timbuktu become a city of scholars?']
+  tip: Balances the medieval chapter beyond Europe. Links to Grade 4 economics (scarcity, prices). CA HSS 7.4 enriched.
+  pre: [house-wisdom, 'humanities:what-makes-good-money']
+  q: ['? Mali grew rich mainly from trading | *gold and salt | oil and coal | silk and tea | cars :: Across the Sahara.', '? Timbuktu was famous for | *libraries, scholars and manuscripts | pyramids | castles with moats | ice skating :: A centre of learning.', '? Mansa Musa''s gifts made gold less valuable in Cairo because | *there was suddenly much more gold around | gold melted | Cairo banned gold | gold turned into salt :: More supply, lower value. ;; What happens to the price of something when there''s lots of it?', '@ Explain how trade made Mali powerful. | Gold-salt trade | Caravans across the Sahara | Wealth funded learning or building']
+  r: ['? Traders crossed the Sahara using | *camel caravans | trains | ships | cars :: Ships of the desert.']
+- t: Inventions of Tang & Song China
+  d: 3
+  tags: [china, inventions, technology]
+  int: [inventing]
+  hook: Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.
+  idea: Under the **Tang and Song dynasties**, China invented **movable-type printing**, the **compass** for navigation, **gunpowder**, and **paper money**. Civil service **exams** chose officials by merit, not birth.
+  k: [China's Tang and Song dynasties invented things that changed the world!, 'ask: Remember the four great inventions? Which ones do you still use?', 'The Song dynasty also made paper money, and movable type for printing.', 'do: Make movable type: write letters on small squares of card. Arrange them to print different words.', 'ask: Officials were picked by exams, not by who their parents were. Why might that be fairer?']
+  tip: Make a simple compass with a magnetised needle on a floating cork — and link back to science magnets.
+  q: ['? The compass helped sailors because | *it shows direction using Earth''s magnetism | it measures speed | it makes wind | it counts stars :: Navigation.', '? China''s civil service exams chose officials by | birth | *merit | lottery | strength :: Tested knowledge.', '@ Which Chinese invention changed the world most? Give a reason. | Picks one | Reason with effect | Uses an example']
+  r: ['? Movable type made it easier to | *print many books | build walls | sail | fight :: Printing.']
+  id: inventions-tang-song-china
+- t: Maya Astronomers & Mathematicians
+  id: maya-astronomers
+  d: 3
+  m: 12
+  tags: [americas, maya, astronomy, mathematics, calendars]
+  int: [space, math, puzzles]
+  hook: Without telescopes, Maya astronomers predicted eclipses and tracked Venus so accurately they were off by only a few hours over centuries. How?
+  idea: The **Maya** of Mexico and Central America built great cities like **Tikal** and **Chichén Itzá**. Priests and astronomers watched the sky for **centuries**, recording movements in books (**codices**) to build very accurate **calendars**. Maya mathematicians used **base 20** (counting fingers and toes) and had a symbol for **zero**, one of the first civilisations to use it. Buildings like El Castillo were lined up so the **equinox** sun makes a shadow serpent on its steps. Maya people still live in the region today and speak Maya languages.
+  cpa: [Write numbers 1–20 in Maya dots (1) and bars (5) with a shell for zero., Watch where the sun sets for a week and mark it on a window with tape., 'Base 20: dots, bars and a shell.']
+  k: [The Maya were sky-watchers and number geniuses. Let's try their maths!, 'do: Write Maya numbers: a dot is 1, a bar is 5, a shell is 0. Write 7, 13 and 19.', 'ask: Why might people count in twenties? (Hint: look down!)', 'The Maya had a symbol for zero, long before Europeans used one.', 'do: Mark where the sun sets from your window each evening for a week. Does it move?', 'ask: How could watching the sky for hundreds of years help make a calendar?']
+  tip: Pairs with the Indus 'gift of zero' lesson from Grade 2. Note that Maya communities continue today.
+  pre: [inventions-tang-song-china, 'humanities:indus-valley-urban-planning']
+  q: ['? The Maya counted in | *base 20 | base 10 | base 2 | base 100 :: Fingers and toes.', '? In Maya numbers, a bar stands for | 1 | *5 | 10 | 20 :: Dots are 1, bars are 5.', '# In Maya numbers, how many is two bars and three dots? = 13 :: 5 + 5 + 3.', '? Maya astronomers made accurate calendars by | *watching and recording the sky for centuries | using telescopes | guessing | asking travellers :: Patient observation. ;; What tools did they NOT have?', '@ Explain why having a zero symbol matters in mathematics. | Placeholder | Big numbers | Example']
+  r: ['? Are there Maya people today? | *Yes, millions still live in the region | No, they disappeared | Only in museums :: Living cultures.']
+- t: The Black Death & Change
+  d: 4
+  x: 1
+  tags: [medieval, disease, change]
+  hook: In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?
+  idea: The **Black Death** spread along trade routes. With fewer workers, survivors could demand **higher wages**, weakening feudalism. Historians study how disasters cause long-term **change**.
+  k: ['A terrible disease spread along trade routes, and it changed the world afterwards.', 'ask: How could trade routes help a disease travel far?', The Black Death killed about one in three people in Europe., 'ask: With fewer workers left, what do you think happened to workers'' pay?', 'Survivors could ask for more money, and the old feudal pyramid began to crumble.', 'do: Draw a cause-and-effect chain: trade → disease spreads → fewer workers → higher pay → feudalism weakens.']
+  tip: 'Keep it age-appropriate: focus on cause and effect rather than grim details.'
+  q: ['? The plague spread fast along | mountains | *trade routes | deserts only | rivers only :: Ships and caravans.', '? After the plague, workers could ask for more pay because | *workers were scarce | they were richer | kings asked them | they had robots :: Supply and demand.', '@ How can a bad event cause a good change later? | A cause | An effect | Explains the link']
+  r: ['? The Black Death weakened | *feudalism | trade forever | the Roman Empire | China''s exams :: Labour changes.']
+  id: black-death-change
+o:
+- t: The Silk Road Caravan Council
+  set: Make three 'city' cards — Baghdad, Chang'an (Xi'an), Venice — each listing two goods and one idea it can share.
+  ask: You lead a caravan. Plan a route connecting all three cities, decide what to trade at each stop, and explain one idea (not a thing) your journey spreads.
+  mat: [City cards, World map, String for the route]
+  tw: News arrives of plague in one city. Do you change your route? Explain the trade-off.
+  r: [Sensible route and trades by region., Weighs risk vs. profit when plague appears., Explains how ideas travel along trade.]

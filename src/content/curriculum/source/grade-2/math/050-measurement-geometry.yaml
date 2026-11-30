@@ -1,0 +1,190 @@
+t: Measurement, Shapes, Perimeter & Area
+id: measurement-geometry
+qtr: 3
+idea: 'Measuring means choosing a unit and counting it: around the edge for perimeter, inside for area.'
+std: ['CCSS: 2.MD.A.1 Measure length with appropriate tools', 'CCSS: 2.MD.A.2 Measure with two different units', 'CCSS: 2.MD.A.3 Estimate lengths', 'CCSS: 2.MD.A.4 Compare lengths', 'CCSS: 2.MD.B.5 Length word problems', 'CCSS: 2.MD.B.6 Whole numbers as lengths on a number line', 'CCSS: 2.G.A.1 Recognize and draw shapes with specified attributes', 'CCSS: 2.G.A.2 Partition a rectangle into rows and columns of squares', 'CCSS: 3.MD.A.2 Mass and liquid volume (stretch)', 'CCSS: 3.MD.C.5–7 Area by tiling (stretch)', 'CCSS: 3.MD.D.8 Perimeter, including same area with different perimeters (stretch)', 'Beast Academy (approach): Polyominoes, symmetry and perimeter puzzles', 'Beast Academy: 2C Ch.7', 'Singapore Dimensions: 2A Ch.4 Length; 2B Mass and volume', 'Cambridge Primary: Stage 3 Measure: length, mass, capacity', 'Cambridge: Stage 3 Ml']
+sum: Choose a unit, then count it. Rulers, scales and jugs measure length, mass and capacity; perimeter walks around a shape and area covers it.
+p:
+- t: Measuring with a Ruler
+  id: ruler-measuring
+  d: 1
+  tags: [measurement, length, ruler]
+  int: [building]
+  hook: Two friends measure the same pencil. One says 14 cm, the other says 15 cm. One of them started at the wrong place on the ruler. Who?
+  idea: To measure length, line one end up with the **0 mark**, not the edge of the ruler, and read the mark at the other end. The number tells how many **units** (centimetres or inches) fit along the object with no gaps or overlaps. If you start at 1, you must take 1 away.
+  cpa: ['Measure a spoon, a crayon and a sock with a ruler, starting carefully at 0.', 'Draw a line, measure it, then ask a grown-up to check it.', Start at 0; the end mark is the length.]
+  k: [Rulers are like tiny number lines. Every centimetre is one step., 'do: Find a crayon. Put the end exactly on the 0 mark, not on the edge of the ruler.', 'ask: What number is at the other end of the crayon? That''s its length in centimetres!', 'do: Now try starting at the 1 instead. What number do you read? Why is it one too many?']
+  tip: Many rulers have a blank strip before 0. Point it out; it's the most common measuring mistake.
+  q: ['# A pencil starts at 0 and ends at 12 on a centimetre ruler. How long is it? = 12 cm :: Start at 0, read the end.', '# A ribbon starts at 3 and ends at 10 on a ruler. How long is it? = 7 cm :: 10 − 3 = 7.', '? Where should the end of the object line up? | The edge of the ruler | *The 0 mark | The 1 mark :: The length counts from 0.']
+  r: ['# A nail starts at 2 and ends at 8. How long? = 6 cm :: 8 − 2.']
+- t: Centimetres, Metres, Inches & Feet
+  id: choosing-units
+  d: 2
+  tags: [measurement, length, units]
+  int: [sports]
+  hook: Would you measure a soccer field in centimetres? Your little finger in metres? Picking the right unit is half the job.
+  idea: 'Small things use small units: **centimetres** (about a fingertip wide) or **inches** (about a thumb joint). Big things use big units: **metres** (a big step) or **feet** and **yards**. The **smaller the unit, the more of them** you need: a 1-metre table is 100 cm long.'
+  cpa: ['Measure the same table in hand-spans and in your grown-up''s hand-spans. Who needs more spans?', Draw a centimetre and an inch side by side., Smaller unit → bigger number.]
+  k: [Units are like steps. Tiny steps or giant steps can measure the same path., 'do: Walk across a room with tiny heel-to-toe steps, counting. Now walk it again with giant steps.', 'ask: Which way needed more steps? Why?', Small units give big numbers. Big units give small numbers. The room didn't change!]
+  tip: The 'smaller unit, bigger number' idea is the heart of 2.MD.A.2. Ask for the reason every time.
+  q: ['? Which unit is best for measuring a swimming pool? | centimetres | *metres | inches :: Pools are big; metres fit.', '? A desk is 1 metre long. How many centimetres is that? | 10 | *100 | 1,000 :: 1 m = 100 cm.', '? Sam measures a rug in feet and in inches. Which number is bigger? | the feet number | *the inches number | they''re the same :: Inches are smaller, so you need more of them.']
+  r: ['? Best unit for an ant''s length? | metres | *centimetres | yards :: An ant is tiny.']
+- t: Estimating Length
+  id: estimating-length
+  d: 2
+  tags: [measurement, estimation, length]
+  int: [nature]
+  hook: A treasure map says the gold is 5 metres from the tree. You have no tape measure. Can you still find it?
+  idea: 'Use **body benchmarks** to estimate: your finger is about **1 cm** wide, your hand-span about **15 cm**, a big step about **1 metre**. Estimate first, then measure and see how close you were. Good estimators get closer every time.'
+  cpa: ['Measure your own finger, hand-span and step once. Use them to estimate 5 things.', 'Make a table: object, estimate, real length.', 'Estimate, then check.']
+  k: [Your body is a secret ruler! Let's find out how long your parts are., 'do: With a ruler, measure the width of your pointer finger and the length of one big step.', 'do: Now guess the length of a table using steps. Then measure it for real.', 'ask: How close was your guess? What would you change next time?']
+  tip: Praise closeness, not exactness. Estimating is a skill that improves with feedback.
+  q: ['? About how long is a new pencil? | 2 cm | *18 cm | 2 m :: About a hand-span.', '? About how tall is a door? | 20 cm | *2 m | 20 m :: A grown-up fits under it, about 2 metres.', '? Mia''s step is about 1 metre. She takes 7 steps across the room. About how wide is it? | *7 m | 70 m | 7 cm :: 7 steps of 1 metre.']
+  r: ['? About how wide is your finger? | *1 cm | 10 cm | 1 m :: A fingertip is about a centimetre.']
+- t: Comparing Lengths
+  id: comparing-lengths
+  d: 2
+  tags: [measurement, comparison, subtraction]
+  int: [animals]
+  hook: A snake is 64 cm long and a lizard is 27 cm long. How much longer is the snake? Line them up and look at the bit sticking out.
+  idea: To compare lengths, line them up at the **same start**. The part that sticks out is the **difference**. Find it by subtracting (64 − 27 = 37) or counting up from the shorter to the longer (27 → 30 → 60 → 64). Both lengths must use the **same unit**.
+  cpa: ['Cut two strings, line them up at one end, and measure the extra piece.', Draw two bars at the same start and label the difference., Longer − shorter = difference.]
+  k: ['When we compare, we always start at the same line, like runners at a race.', 'do: Lay a spoon and a fork side by side with their ends touching a book.', 'ask: Which is longer? How could you find out how much longer?', 'The piece sticking out is the difference. Measure it, or subtract!']
+  tip: This is the comparison bar model from the subtraction chapter in real life. Name the link.
+  q: ['# A snake is 64 cm and a lizard is 27 cm. How much longer is the snake? = 37 cm :: 64 − 27 = 37.', '# A red ribbon is 45 cm. A blue ribbon is 18 cm shorter. How long is the blue ribbon? = 27 cm :: 45 − 18.', '? Before you compare 2 m and 150 cm you should | compare 2 and 150 | *change them to the same unit | add them :: 2 m = 200 cm, which is longer.']
+  r: ['# 80 cm vs 52 cm. Difference? = 28 cm :: 80 − 52.']
+- t: Length Word Problems on the Number Line
+  id: length-word-problems
+  d: 3
+  tags: [measurement, word_problems, number_line]
+  int: [sports]
+  hook: A frog jumps 35 cm, then 28 cm, then back 10 cm. How far from the start is it now? A number line can track every jump.
+  idea: 'A number line is a **ruler** that goes on forever. Each length is a **jump**: forward to add, back to subtract. Draw the jumps, label them, and the answer is where you land. Always write the **unit** in your answer.'
+  cpa: [Tape a number line on the floor in 10 cm marks and act out the frog's jumps with a toy., Draw jumps as arcs above a number line., 35 + 28 − 10 = 53 cm.]
+  k: [Let's turn a story into jumps on a number line., 'do: Draw a long line. Put 0 at the start. Draw a jump of 35 and write 35 above it.', 'ask: Now jump 28 more. Where do you land? Then hop back 10. Where are you?', 'Forward jumps add, backward jumps take away. The landing spot is the answer, with cm on the end!']
+  tip: Insist on units in every answer. '53' is a number; '53 cm' is a length.
+  q: ['# A frog jumps 35 cm, then 28 cm, then back 10 cm. How far is it from the start? = 53 cm :: 35 + 28 − 10.', '# A path is 90 m long. Leo has walked 47 m. How much farther to go? = 43 m :: 90 − 47.', '# Two ropes, 26 m and 38 m, are tied together. The knot uses 4 m. How long is the new rope? = 60 m :: 26 + 38 − 4.']
+  r: ['# A worm crawls 18 cm, then 25 cm. Total? = 43 cm :: 18 + 25.']
+- t: 'Heavy and Light: Grams and Kilograms'
+  id: mass-grams-kilograms
+  d: 3
+  x: 1
+  tags: [measurement, mass]
+  int: [cooking, animals]
+  hook: Is a big bag of popcorn heavier than a small bag of sugar? Big doesn't always mean heavy!
+  idea: '**Mass** is how heavy something is. Small masses use **grams (g)**: a paper clip is about 1 g. Bigger masses use **kilograms (kg)**: a bag of flour is about 1 kg. **1 kg = 1,000 g.** A scale or balance measures mass, and size can fool you.'
+  cpa: ['Hold a paper clip and a bag of flour, one in each hand. Weigh a few foods on a kitchen scale.', Draw a balance with a heavy and a light object., '1 kg = 1,000 g.']
+  k: [Your hands can be a balance scale! Let's test what's heavy and what's light., 'do: Hold a pillow in one hand and a can of food in the other. Which pulls down more?', 'ask: The pillow is bigger. Why is the can heavier?', 'do: If you have a kitchen scale, weigh an apple in grams. Was your guess close?']
+  tip: 'The pillow-vs-can test is the key misconception: bigger isn''t always heavier.'
+  q: ['? Best unit for the mass of a dog? | grams | *kilograms | centimetres :: Dogs are heavy; kilograms fit.', '# How many grams are in 2 kg? = 2000 g :: 1 kg = 1,000 g.', '# A box of apples has a mass of 850 g. The empty box is 150 g. What is the mass of the apples? = 700 g :: 850 − 150.']
+  r: ['? About how heavy is a paper clip? | *1 g | 1 kg | 10 kg :: Very light.']
+- t: How Much Does It Hold? Millilitres and Litres
+  id: capacity-millilitres-litres
+  d: 3
+  x: 1
+  tags: [measurement, capacity, volume]
+  int: [cooking, science_magic]
+  hook: A tall thin glass and a short wide bowl. Which holds more water? Your eyes might trick you!
+  idea: '**Capacity** is how much a container holds. Small amounts use **millilitres (mL)**: a teaspoon is about 5 mL. Bigger amounts use **litres (L)**: a big milk bottle is about 1 L. **1 L = 1,000 mL.** To compare, pour from one into the other, or measure both with a jug.'
+  cpa: ['Fill a tall glass, pour it into a wide bowl, and see.', Draw a measuring jug and colour in 250 mL., '1 L = 1,000 mL.']
+  k: [Let's be water scientists. Grab a grown-up and a towel!, 'do: Fill a tall glass with water. Guess: will it all fit in a wide bowl? Now pour it in.', 'ask: Did the amount of water change when the shape changed? How do you know?', 'The water looks different, but it''s the same amount. Capacity is about how much, not how tall.']
+  tip: This is a classic Piaget conservation task. If the child says the tall glass has more, don't correct; pour back and forth and let them decide.
+  q: ['? Best unit for water in a bathtub? | millilitres | *litres | grams :: A bathtub holds a lot.', '# How many millilitres are in 3 L? = 3000 mL :: 1 L = 1,000 mL.', '# A jug has 1 L of juice. You pour out 350 mL. How much is left? = 650 mL :: 1,000 − 350.']
+  r: ['? About how much is a teaspoon? | *5 mL | 5 L | 500 mL :: A tiny amount.']
+- t: Metric vs. Customary Units & Mixed Measures
+  id: metric-customary-units-mixed
+  d: 3
+  x: 1
+  tags: [measurement, unit_conversion, metric_customary_units]
+  int: [space, sports]
+  hook: In 1999 a space probe was lost because one team measured in feet and another in metres. Mixing units can crash a spacecraft!
+  idea: 'There are two main measuring systems. **Metric** goes by 10s and 100s: **100 cm = 1 m**. **Customary** (used in the USA) has odd jumps: **12 in = 1 ft** and **3 ft = 1 yd**. Before you add or compare, change everything to the **same unit**. 2 ft 5 in is 24 + 5 = **29 inches**, not 7!'
+  cpa: [Measure your height in centimetres and in inches with a tape measure that has both., Draw a 1-foot strip and mark 12 inches; draw a 1-metre strip and mark every 10 cm., 2 m 35 cm = 200 + 35 = 235 cm.]
+  k: ['Some countries measure in centimetres and metres, and some in inches and feet. Engineers must know both!', 'do: Find a tape measure or ruler with two sides. Measure your foot both ways.', 'ask: Which number was bigger, the centimetres or the inches? Why?', 'Before adding measures, make the units match. 2 feet and 5 inches is 29 inches, not 7!']
+  tip: Tell the true story of the Mars Climate Orbiter (1999). It makes 'check your units' unforgettable.
+  q: ['? A jump rope is 2 metres and 35 centimetres long. How many centimetres is that? | *235 cm | 55 cm | 2035 cm | 135 cm :: 1 m = 100 cm, so 2 m = 200 cm. Add 35. ;; 1 metre = 100 cm.', '# How many inches are in 2 feet 5 inches? = 29 in :: 12 + 12 + 5.', '# How many feet are in 4 yards? = 12 ft :: 3 ft in each yard: 3 + 3 + 3 + 3.', '? Which is longer, 1 yard or 1 metre? | 1 yard | *1 metre | they''re equal :: A metre is a little more than a yard (about 39 inches).']
+  r: ['# 3 m 8 cm in centimetres? = 308 cm :: 300 + 8. Careful with the zero!']
+- t: The Polygon Parade
+  id: polygons-angles
+  d: 2
+  m: 12
+  tags: [geometry, polygons, angles]
+  int: [architecture]
+  hook: 'Look around the room: windows, tiles, the TV, a slice of pizza. The world is a parade of polygons.'
+  idea: 'A polygon is a closed shape made only of straight sides. It is named by its number of sides: triangle 3, quadrilateral 4, pentagon 5, hexagon 6, octagon 8. Where two sides meet is a vertex. A right angle is a square corner, like the corner of a sheet of paper. Smaller than that is acute; bigger is obtuse.'
+  narr: A polygon has straight sides and no gaps. Count the sides to name it. And the corner of a piece of paper is a right angle. Let's use it to test some corners!
+  cpa: ['Fold a paper corner as an ''angle tester''. Hunt for 3 right angles, 1 acute and 1 obtuse angle in the house.', Draw a pentagon and a hexagon; dot every vertex., 'Hexagon: 6 sides, 6 vertices.']
+  k: ["Polygons are shapes with straight sides and no gaps. They're everywhere!", "do: Fold a paper corner to make an angle tester. Hunt for 3 square corners in your home.", "ask: Can you find a corner smaller than your tester? A bigger one?", "Count the sides to name a polygon: 3 is a triangle, 5 is a pentagon, 6 is a hexagon."]
+  tip: The angle-tester hunt is the heart of this Pearl. Let it run long if he's into it.
+  pre: []
+  q: ['? How many vertices does a hexagon have? | 5 | *6 | 8 :: A hexagon has 6 sides and 6 vertices.', '~ Polygon or not a polygon? | Polygon: Triangle, Square, Pentagon / Not a polygon: Circle, Shape with a curved side, Open shape with a gap :: Polygons are closed and have only straight sides.', '? Which angle is smaller than a right angle? | *Acute | Obtuse | Straight :: Acute angles are ''a-cute little'' angles, smaller than a square corner.', '# How many right angles does a rectangle have? = 4 :: Every corner of a rectangle is a square corner.']
+  r: ['? Which shape has 5 sides? | Hexagon | *Pentagon | Octagon :: Penta means five.', '# How many sides does an octagon have? = 8 :: Octo means eight, like an octopus.']
+  type: drag_drop
+- t: Fence Around the Dragon
+  id: perimeter-puzzles
+  m: 14
+  xp: 12
+  tags: [perimeter, measurement, spatial_reasoning]
+  int: [dragons, animals]
+  hook: The village needs a fence around the dragon's field. Fence costs gold, so they need the exact distance around.
+  idea: 'Perimeter is the total distance around a shape: add every side. For a rectangle, opposite sides match, so a 7 by 3 rectangle has perimeter 7 + 3 + 7 + 3 = 20. Surprise: cutting a square corner out of a rectangle doesn''t change the perimeter, because the two new edges slide out to replace the old ones.'
+  narr: 'Perimeter means walking all the way around the edge. Add up every side. And here''s a puzzle: if we cut a corner out of the field, does the fence get shorter? Let''s find out!'
+  cpa: ['Use string around a book, then measure the string with a ruler.', 'On grid paper draw a 6 by 4 rectangle, then cut a 2 by 2 corner. Count the edges both times.', P = 6 + 4 + 6 + 4 = 20.]
+  k: ["Perimeter is the distance all the way around the edge, like a fence.", "do: Wrap a string around a book. Then stretch the string out and measure it.", "ask: Did you go around every side? How long is the fence?", "Add up every side to find the perimeter. Here's a puzzle: does cutting a corner out make it shorter?"]
+  tip: The 'corner cut' result surprises adults too. Let him prove it by pushing the notch's edges outward with his fingers.
+  q: ['# A rectangle is 7 cm long and 3 cm wide. What is its perimeter? = 20 cm :: 7 + 3 + 7 + 3 = 20.', '? A square corner is cut out of a 10 by 6 rectangle, making a staircase shape. What happens to the perimeter? | *It stays the same | It gets smaller | It gets bigger :: The two new edges are exactly as long as the two pieces of edge that were removed.', '# A square has a perimeter of 24 cm. How long is one side? = 6 cm :: 4 equal sides make 24, so each is 6.', '# A triangle has sides of 5 cm, 5 cm and one more side. Its perimeter is 16 cm. How long is the third side? = 6 cm :: 16 − 5 − 5 = 6.', '? A rectangle has a length of 9 inches and a width of 4 inches. What is its total perimeter? | *26 inches | 13 inches | 36 inches | 22 inches :: Don''t forget ALL FOUR sides! 9 + 4 + 9 + 4 = 26. ;; Don''t forget ALL FOUR sides! 9 + 4 + 9 + 4 = 26.']
+  r: ['# Perimeter of a square with 4 cm sides? = 16 :: 4 + 4 + 4 + 4 = 16.', '# Perimeter of a 5 by 2 rectangle? = 14 :: 5 + 2 + 5 + 2 = 14.']
+  type: interactive_svg
+  ext: Draw two different shapes on grid paper that each have a perimeter of 12.
+- t: Tiling the Throne Room
+  id: area-tiling
+  m: 14
+  xp: 12
+  tags: [area, arrays, measurement]
+  int: [castles, architecture]
+  hook: 'The King wants a new tile floor. The tiler must know how many square tiles to bring: not one too many, not one too few.'
+  idea: Area is how many unit squares cover a shape with no gaps or overlaps. A rectangle 4 tiles long and 3 tiles wide has 3 rows of 4, which is 12 tiles. Perimeter is the fence; area is the lawn. Two shapes can have the same area but different perimeters.
+  narr: Area means covering the floor with square tiles. Count the rows and how many in each row. Is the area the same as the perimeter? Not at all! Let's see why.
+  cpa: [Cover a book with sticky notes or crackers. Count them., Shade a 4 by 3 rectangle on grid paper; count by rows., 3 rows of 4 = 4 + 4 + 4 = 12 square units.]
+  k: ["Area is how many squares cover a shape, with no gaps and no overlaps.", "do: Cover a book with sticky notes or crackers. Count how many you used.", "ask: Can you count by rows instead of one at a time?", "Perimeter is the fence. Area is the grass inside!"]
+  tip: 'Pair this with real tiles: bathroom floor, a chocolate bar, a waffle.'
+  q: ['# A rectangle is 4 tiles long and 3 tiles wide. How many tiles cover it? = 12 :: 3 rows of 4 tiles = 12.', '? Two rectangles both have an area of 12 squares. Must they have the same perimeter? | Yes | *No :: A 2 by 6 has perimeter 16, but a 3 by 4 has perimeter 14.', '# A 5 by 5 floor has a 2 by 2 rug on it. How many floor squares are NOT covered? = 21 :: 25 − 4 = 21.', '@ Explain the difference between perimeter and area using a fence and a lawn. | Perimeter is the distance around (the fence) | Area is the space inside (the lawn) | Area is counted in squares', '# A garden is 4 feet wide and 5 feet long. How many 1-foot square tiles cover the inside area? = 20 :: 4 rows of 5 square tiles = 5 + 5 + 5 + 5 = 20! ;; 4 rows of 5 square tiles = 5 + 5 + 5 + 5 = 20!']
+  r: ['# Area of a 3 by 3 square, in tiles? = 9 :: 3 rows of 3 = 9.', '? Area is measured by counting… | *squares | lines :: Area counts unit squares.']
+  type: interactive_svg
+  ext: With 24 square tiles, how many different rectangles can you build? Which has the smallest perimeter?
+- t: Polyomino Puzzles & Mirror Lines
+  id: polyominoes-symmetry
+  d: 4
+  x: 1
+  tags: [polyominoes, symmetry, spatial_reasoning, systematic_counting]
+  int: [games, art]
+  hook: Glue squares together edge to edge and you get polyominoes, the shapes in many block-stacking games. How many different ones can you make?
+  idea: Shapes made of 4 squares are tetrominoes. If flipping or turning a shape makes it match another, they count as the same. There are exactly 5 different tetrominoes. A line of symmetry is a fold line where both halves match like a mirror.
+  narr: 'Let''s build shapes from four squares. But watch out: if you can turn or flip one shape to make another, they''re twins and only count once!'
+  cpa: [Cut out 20 paper squares (or use Lego) and build every tetromino you can., Draw each one on grid paper. Cross out twins., 'Record: 5 tetrominoes (I, O, T, L, S shapes).']
+  k: ["Squares joined edge to edge make cool shapes called polyominoes.", "do: Use 4 paper squares or LEGO bricks. Make as many different shapes as you can, edges touching.", "ask: If you flip or turn a shape and it matches another, is it new? How many truly different shapes did you find?", "There are exactly 5 different tetrominoes. Did you find them all?"]
+  tip: 'Systematic search is the real lesson: start with all 4 in a row, then 3 in a row plus one, and so on.'
+  q: ['# How many different tetrominoes are there, if flips and turns count as the same? = 5 :: The line, the square, the T, the L and the S (zigzag). ;; Start with 4 in a row, then 3 in a row plus one more square.', '? Which capital letter has a line of symmetry? | F | *A | G | R :: A folds down the middle into matching halves.', '# How many lines of symmetry does a square have? = 4 :: Up-down, left-right and two diagonals. ;; Don''t forget the diagonals.', '? A pentomino is made of how many squares? | 4 | *5 | 6 :: Penta means five.']
+  r: ['# How many lines of symmetry does a rectangle (not a square) have? = 2 :: Only up-down and left-right; diagonals don''t match.', '? Which has NO line of symmetry? | Heart | *Letter S | Circle :: S matches itself when turned, but not when folded.']
+  type: interactive_svg
+  ext: There are 12 pentominoes. Can you find at least 8?
+o:
+- t: The Junior Architect
+  id: junior-architect
+  set: 'Lay out: Tape measure or ruler; Graph paper or blank paper; Pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Measure the dining table (or a rug) in inches to the nearest inch. Sketch a neat blueprint, calculate its total Perimeter, and convert the longest side into feet and leftover inches.
+  mat: [Tape measure or ruler, Graph paper or blank paper, Pencil]
+  tw: Suppose we push TWO identical tables together side-by-side. Does the new perimeter double? Prove your answer on the sketch!
+  r: ['Measures accurately, sums all 4 sides for perimeter, and converts inches to feet cleanly.', Realizes perimeter does NOT double because the two touching inner edges disappear inside., Explains the difference between perimeter and area clearly.]
+- t: The Zoo Enclosure Architect
+  id: zoo-enclosure
+  m: 6
+  set: Give him 24 straws or toothpicks (fence pieces, each 1 unit) and a stack of sticky notes or Lego squares (1 unit tiles). Set a timer for 5 minutes.
+  ask: 'Say: ''You''re the zoo architect. The zebras need a rectangular pen using exactly 24 fence pieces. Build one and tell me how many grass tiles fit inside.'' Then ask for a second, different rectangle with the same 24 pieces.'
+  mat: [24 straws or toothpicks, 36 sticky notes or Lego squares, Grid paper and pencil]
+  tw: '''The penguins need the most space possible with the same 24 fence pieces. Which rectangle gives the most room?'' (6 by 6, area 36.)'
+  r:
+  - {prompt: 'Did he build a rectangle with perimeter 24 and count its area correctly?', '0': Perimeter or area incorrect., '1': 'One of the two correct, or needed help counting.', '2': Both correct for two different rectangles.}
+  - {prompt: 'Could he find the biggest pen in the twist?', '0': Did not compare options., '1': 'Tried a few and found a big one, not the biggest.', '2': 'Found 6 by 6 = 36, ideally by trying options in order.'}
+  - {prompt: 'Could he explain that the same fence can enclose different amounts of space?', '0': No explanation., '1': Noticed areas differ but not why., '2': Explained that squarer shapes hold more inside the same fence.}
+  ext: If the pen can use a wall as one side (no fence needed there), what's the biggest pen now?

@@ -1,0 +1,100 @@
+t: Nonfiction Analysis & Visual Data
+id: nonfiction
+qtr: 3
+idea: Nonfiction makes claims. Readers find the main idea, check the evidence, and separate fact from opinion.
+std: ['CCSS: RI.2.2 Identify the main topic of a multiparagraph text and the focus of specific paragraphs', 'CCSS: RI.2.3 Describe the connection between historical events, scientific ideas or steps', 'CCSS: RI.2.5 Use text features to locate information', 'CCSS: RI.2.6 Identify the main purpose of a text', 'CCSS: RI.2.7 Explain how images contribute to a text', 'CCSS: RI.2.8 Describe how reasons support specific points', 'CCSS: RI.2.9 Compare and contrast two texts on the same topic', 'IB PYP: Research Skills', 'Cambridge Primary English: Stage 3 Reading non-fiction (Ri)', 'Singapore EL Syllabus: Primary 2 Reading and viewing — information texts']
+sum: Find the main topic and supporting details, use text features and pictures, follow steps and causes, spot the author's purpose, tell fact from opinion, and compare two texts on one topic.
+p:
+- t: Main Idea vs. Supporting Details
+  id: main-idea-supporting-details
+  d: 2
+  tags: [nonfiction, main_idea, details]
+  int: [animals, nature]
+  hook: Octopuses have three hearts, change colour in a blink, and squeeze through a hole the size of a coin. What's the ONE big idea that ties those facts together?
+  idea: 'Think of a paragraph as a **table**. The **main idea** is the tabletop: the big point the whole paragraph is about. The **supporting details** are the legs that hold it up. One cool fact is a leg, not the tabletop. Ask: **what do all these details have in common?**'
+  cpa: [Build a 'table' from a book (top) and four cups (legs); label each with a sentence from a paragraph., 'Draw a table: write the main idea on top and a detail on each leg.', Main idea = what all the details are about.]
+  k: [Nonfiction paragraphs are like tables. Let's build one!, 'do: Put a book on top of four cups. The book is the big idea. The cups are the details holding it up.', 'ask: Octopuses have three hearts, change colour fast, and squeeze through tiny holes. What big idea do those details hold up?', 'If you pick just one cool fact, the table falls over! The main idea covers all the details.']
+  tip: Read a short nature article together and build the table for one paragraph. Kids often pick the most exciting detail as the main idea.
+  q: ['? Octopuses have 3 hearts, change colour in a blink and squeeze through coin-sized holes. Best main idea? | Octopuses have three hearts. | *Octopuses have amazing bodies for survival. | Coins are small. | The ocean is deep. :: All three details are about amazing body abilities.', '? Which is a supporting detail for ''Bees help plants grow''? | Bees are yellow. | *Bees carry pollen from flower to flower. | I like honey. :: It explains how they help.', '? Where is the main idea often found? | the last word | *the first or last sentence of a paragraph | the picture only :: Authors often say it first or sum it up last.']
+  r: ['? ''Penguins swim fast, dive deep and hold their breath for minutes.'' Main idea? | *Penguins are great swimmers. | Penguins dive. | Penguins are black. :: All details are about swimming.']
+- t: 'Text Features: Headings, Bold Words & Glossaries'
+  id: text-features
+  d: 2
+  tags: [nonfiction, text_features]
+  int: [space, animals]
+  hook: You need one fact about Saturn's rings in a 60-page space book. Do you read every page? Or is there a shortcut?
+  idea: Nonfiction books have **text features** that work like a map. **Headings** tell what a section is about. **Bold words** are important and often in the **glossary** (a mini-dictionary at the back). The **table of contents** lists chapters at the front; the **index** lists topics with page numbers at the back.
+  cpa: [Race a grown-up to find a fact using the index of a real nonfiction book., 'Label a page: heading, bold word, caption, picture.', 'Contents (front), glossary and index (back).']
+  k: [Nonfiction books have secret shortcuts built in. Let's find them!, 'do: Grab a nonfiction book. Find the table of contents at the front and the index at the back.', 'ask: Pick a topic. Can you find its page using the index faster than flipping through?', 'Headings, bold words, glossaries and indexes are maps that help you find facts fast.']
+  tip: Do the index race for real. It's the moment children see why text features exist.
+  q: ['? Where do you look to find which page talks about ''volcanoes''? | the cover | *the index | the first sentence :: The index lists topics and pages.', '? A word in bold is probably | a mistake | *important, and may be in the glossary | the title :: Bold signals a key word.', '? What does a heading tell you? | the author''s name | *what that section is about | the page number :: It''s a label for the section.']
+  r: ['? A glossary is like a | *small dictionary for the book | list of chapters | picture :: Meanings of key words.']
+- t: Reading Charts, Captions & Diagrams
+  id: reading-charts-captions-diagrams
+  d: 3
+  tags: [nonfiction, diagrams, visual_literacy]
+  int: [science_magic, nature]
+  hook: A diagram of a butterfly's life cycle has four pictures and arrows. Without reading the paragraph, can you tell the whole story?
+  idea: 'In nonfiction, **pictures teach too**. A **caption** explains a photo. A **diagram** shows parts or steps, with **labels** and **arrows**. A **chart** or **graph** shows numbers. Good readers read these as carefully as the words, and ask: **what does this picture add that the words don''t?**'
+  cpa: [Look at one diagram in a science book and explain it aloud without the text., Draw a labelled diagram of a plant or a bike with arrows., Words + pictures = the full story.]
+  k: [Pictures in nonfiction books aren't decoration. They're teaching you!, 'do: Find a diagram in a book. Cover the words and explain the diagram out loud.', 'ask: What did the picture show you that the words didn''t?', 'do: Draw a diagram of something you know well, like your bike or a plant. Add labels and arrows.']
+  tip: Ask 'what does the picture add?' This is RI.2.7 and it builds visual literacy for science.
+  q: ['? A rainfall bar graph: Jan 4 in, Nov 2 in. How much more rain fell in January? | *2 inches | 6 inches | 4 inches :: 4 − 2 = 2.', '? What does a caption do? | *Explains a picture | Lists chapters | Gives the page number :: It''s the words under a picture.', '? Arrows in a life-cycle diagram show | how big things are | *the order of the steps | where to look first :: Arrows show what comes next.']
+  r: ['? Labels on a diagram | *name the parts | tell a story | are the title :: They point to parts.']
+- t: Steps, Causes and Connections
+  id: steps-and-connections
+  d: 3
+  tags: [nonfiction, sequence, cause_effect]
+  int: [science_magic, cooking, history]
+  hook: Ice melts, water runs downhill, a river forms, the river carves a canyon. How is each step connected to the next?
+  idea: Nonfiction often explains **how one thing leads to another**. **Sequence** words (first, next, then, finally) show **steps**. **Cause and effect** words (because, so, as a result) show **why** something happened. Readers connect the events like links in a chain.
+  cpa: ['Follow a simple recipe and say ''first, next, then, finally'' for each step.', Draw a chain with one event in each link., Because → cause; so → effect.]
+  k: [Things in nonfiction connect like links in a chain. Let's build one!, 'do: Make toast or a sandwich with a grown-up. Say ''first, next, then, finally'' as you go.', 'ask: What would happen if you did the steps in the wrong order?', Words like 'because' and 'so' show why things happen. Listen for them when you read!]
+  tip: Paper-chain links with an event on each make sequence and causation tangible.
+  q: ['> Put the steps in order | Plant the seed | Water it | A sprout appears | A flower blooms :: Each step leads to the next.', '? ''The road was icy, so the bus slid.'' What is the cause? | the bus slid | *the road was icy | so :: ''So'' comes before the effect.', '? Which word shows a cause? | finally | *because | next :: ''Because'' explains why.']
+  r: ['? ''It rained, so the game was cancelled.'' The effect is | it rained | *the game was cancelled :: What happened as a result.']
+- t: Why Did the Author Write This?
+  id: authors-purpose
+  d: 3
+  tags: [nonfiction, authors_purpose]
+  int: [animals, shopping]
+  hook: A poster says 'Adopt a puppy today!' A book says 'Puppies need four meals a day.' Both are about puppies. Why are they so different?
+  idea: 'Every author has a **purpose**: to **inform** (teach facts), to **persuade** (make you think or do something), to **explain how** (give steps), or to **entertain** (tell a story). Look at the words: lots of facts → inform; ''you should'' and ''best'' → persuade; numbered steps → explain.'
+  cpa: ['Sort a pile of real mail, ads, recipes and books by purpose.', 'Draw a P-I-E: persuade, inform, entertain.', 'Ask: what does the author want me to do or know?']
+  k: [Every author wants something from you! Let's figure out what., 'do: Look at a cereal box. Find one sentence that teaches a fact and one that tries to make you buy it.', 'ask: Which sentence was the author''s real reason for the box? Why do you think so?', 'Inform, persuade, explain or entertain. Ask: what does this author want me to know or do?']
+  tip: Junk mail and cereal boxes are perfect texts here. Children enjoy catching persuasion.
+  q: ['? ''You should eat Crunchy-O''s, the best cereal ever!'' Purpose? | inform | *persuade | entertain :: ''Should'' and ''best'' are persuading.', '? A book that tells how frogs grow is written to | persuade | *inform | sell :: It teaches facts.', '? A recipe''s main purpose is to | entertain | *explain how to do something | persuade :: It gives steps.']
+  r: ['? A funny story about a dragon is written to | inform | *entertain | persuade :: Stories entertain.']
+- t: Fact vs. Opinion vs. Reasoned Judgment
+  id: fact-opinion-reasoned-judgment
+  d: 3
+  tags: [nonfiction, fact_opinion, reasoning]
+  int: [animals, nature]
+  hook: '"Cheetahs are the fastest land animals." "Cheetahs are the coolest animals." One can be checked. One can''t. Which is which?'
+  idea: 'A **fact** can be **checked** and proven true or false (Mount Everest is about 8,849 metres tall). An **opinion** is a **feeling** that can''t be proven (blue is the best colour). A **reasoned judgment** is an opinion with **evidence** to back it up: ''Cheetahs are amazing hunters **because** they can run 100 km per hour.'' Opinion words: best, worst, should, beautiful.'
+  cpa: [Say a fact and an opinion about your favourite animal; check the fact in a book., 'Make a T-chart: facts on one side, opinions on the other.', Fact = check it. Opinion = feel it. Judgment = opinion + because.]
+  k: ['Some sentences can be checked, and some are just feelings. Let''s sort them!', 'ask: ''Dogs have four legs.'' Can you check that? ''Dogs are the best pets.'' Can you check that?', 'do: Say one fact and one opinion about your favourite animal. Then find the fact in a book to check it.', An opinion with a 'because' and real evidence is a reasoned judgment. That's how smart people argue!]
+  tip: Opinion words (best, should, cute) are good clues, but teach the 'can it be checked?' test as the real rule.
+  q: ['? Which is a fact? | Spiders are creepy. | *Spiders have eight legs. | Spiders are the worst. :: You can count the legs.', '~ Sort | Fact: The Sun is a star, Water freezes at 0 °C / Opinion: Summer is the best season, Broccoli is yucky :: Can it be checked?', '? ''Bikes are better than cars in cities because they don''t make smoke.'' This is | a fact | *a reasoned judgment | a question :: An opinion with a reason.', '@ Say one fact and one opinion about your favourite animal. | A fact that can be checked | An opinion with a feeling word | Explains which is which']
+  r: ['? ''Pizza is delicious.'' | fact | *opinion :: It''s a feeling.']
+- t: Two Books, One Topic
+  id: compare-two-texts
+  d: 3
+  x: 1
+  tags: [nonfiction, compare_contrast, research]
+  int: [animals, space]
+  hook: Two books about sharks. One says sharks are dangerous; the other says sharks are scared of people. Can both be right?
+  idea: 'Different authors write about the **same topic** in different ways. To **compare**, ask: What **facts** do both books share? What does **only one** book tell? Do they **disagree**? If they do, check the evidence, or look for a third source. Researchers always use more than one text.'
+  cpa: [Read two short texts on the same animal; tick facts both share., 'Fill in a Venn diagram: Book A only, both, Book B only.', 'Same topic, different points.']
+  k: [Researchers never trust just one book. Let's compare two!, 'do: Find two books or pages about the same animal. Read a page of each with a grown-up.', 'ask: What fact did both books say? What did only one book say?', 'If books disagree, a good researcher looks for more evidence. That''s being a careful thinker!']
+  tip: 'The library is ideal: pick two books on one animal at different reading levels.'
+  q: ['? In a Venn diagram comparing two books, the middle shows | *facts both books share | facts only in book A | the titles :: The overlap is both.', '? Two books disagree about how fast a shark swims. What should a researcher do? | pick the longer book | *check another reliable source | give up :: More evidence helps.', '@ Compare two texts about one topic. | A fact both share | A fact only one has | How they''re different']
+  r: ['? Comparing texts means finding | *how they''re alike and different | which is longer | the author''s age :: Alike and different.']
+o:
+- t: The Museum Exhibit Curator
+  id: museum-exhibit-curator
+  set: 'Lay out: Any kid-friendly nonfiction book or National Geographic Kids article. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Open a nonfiction book or magazine page (science/nature/space). In 2 minutes, brief me as a museum visitor: state the page''s Main Idea, 2 Supporting Details, and explain ONE chart, photo caption, or diagram on the page.'
+  mat: [Any kid-friendly nonfiction book or National Geographic Kids article]
+  tw: Point to one sentence on the page and tell me if it is a Fact or an Opinion—and how you could double-check it.
+  r: [Distinguishes Main Idea from Supporting Details and reads visual text features accurately., Correctly classifies fact vs. opinion and suggests a verification method., Summarizes in his own words without reading word-for-word.]

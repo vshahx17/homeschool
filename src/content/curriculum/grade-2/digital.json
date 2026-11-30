@@ -1,0 +1,3795 @@
+{
+  "subject": "digital",
+  "grade_level": "2",
+  "title": "Digital Making & Technology",
+  "approach": "Think like a computer first (unplugged), then make: block coding from ScratchJr to Scratch, simple circuits with LEDs and copper tape, 3D modeling in a kid-friendly CAD tool such as Tinkercad, and print-test-improve with a 3D printer. Every chapter ends with something he built and can explain. Screens are tools for making, not for scrolling.",
+  "chapters": [
+    {
+      "slug": "digital-1-unplugged",
+      "title": "Unplugged Computational Thinking",
+      "summary": "Think like a computer before touching one: precise algorithms, loops, conditionals, breaking big problems into small ones, and calm debugging.",
+      "big_idea": "Computers are fast but completely literal. Clear, step-by-step thinking is the real skill behind coding.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-08 Model daily processes by creating and following algorithms"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-10 Develop programs with sequences and simple loops"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-11 Decompose the steps needed to solve a problem"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-14 Debug errors in an algorithm or program"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How the world works: technology"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2 Computational thinking"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5 Computational Thinker"
+        },
+        {
+          "framework": "Gifted",
+          "ref": "Bebras challenge (Mini level)"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-1-1-algorithms",
+          "title": "Algorithms & Literal Instructions",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "algorithms",
+            "sequencing",
+            "precision"
+          ],
+          "interest_tags": [
+            "robots",
+            "food"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Tell a robot to 'put peanut butter on the bread' and it might smash the whole jar onto the loaf. It never opened the lid, because you never told it to.",
+            "concept": "An algorithm is a step-by-step recipe with zero guesswork. Computers are super fast and 100% literal: they do exactly what you say, not what you meant. Good algorithms have the right steps, in the right order, with nothing left out. On a grid, 'Turn Right' only rotates the robot; it still needs 'Forward' to move.",
+            "narration": "Time to think like a programmer! A computer does exactly what you say, step by step. Miss one tiny step, and things go silly. Let's write some perfect instructions.",
+            "parent_tip": "Be a hilariously literal robot. The laughter is the lesson.",
+            "cpa": {
+              "concrete": "He gives you exact instructions to make a sandwich; you follow them literally (and comically).",
+              "pictorial": "Draw arrow cards on a grid to guide a robot to treasure.",
+              "abstract": "Forward, Forward, Turn Right, Forward."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A robot faces North on a grid. The treasure is 2 steps straight ahead, then 1 step to the right. Which algorithm reaches it?",
+                "choices": [
+                  "Forward, Forward, Turn Right, Forward",
+                  "Forward, Turn Right, Forward, Forward",
+                  "Turn Right, Forward, Forward",
+                  "Forward, Forward, Forward"
+                ],
+                "answer": 0,
+                "hint": "Trace the robot's nose. Turning doesn't move it.",
+                "explain": "Two steps north, turn to face east, one step."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the tooth-brushing algorithm in order.",
+                "items": [
+                  "Open the toothpaste cap",
+                  "Squeeze toothpaste onto the brush",
+                  "Brush for two minutes",
+                  "Rinse the brush"
+                ],
+                "explain": "Each step depends on the one before."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why must a robot's instructions be exact?",
+                "choices": [
+                  "Robots do exactly what they're told, not what you meant",
+                  "Robots are lazy"
+                ],
+                "answer": 0,
+                "explain": "Computers are literal."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give me (the robot) instructions to put on a shoe. I'll follow them exactly!",
+                "look_for": [
+                  "Steps in a sensible order",
+                  "Includes small steps (loosen laces, open the shoe)",
+                  "Revises after seeing the robot fail"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot is facing North on a grid. The treasure is 2 steps straight ahead, then 1 step to the right. Which algorithm reaches it?",
+                "choices": [
+                  "Forward, Forward, Turn Right, Forward",
+                  "Forward, Turn Right, Forward, Forward",
+                  "Turn Right, Forward, Forward",
+                  "Forward, Forward, Forward"
+                ],
+                "answer": 0,
+                "hint": "Trace the robot's nose! Turning right only rotates the robot—it still needs a Forward step.",
+                "explain": "Trace the robot's nose! Turning right only rotates the robot—it still needs a Forward step."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An algorithm is…",
+                "choices": [
+                  "A step-by-step set of instructions",
+                  "A type of robot"
+                ],
+                "answer": 0,
+                "explain": "A precise recipe."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Computers do EXACTLY what you say, not what you mean. Let's test that with a human robot!"
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up is the robot. Give step-by-step instructions to make a jam sandwich. The robot must follow your words exactly."
+            },
+            {
+              "kind": "ask",
+              "text": "Did anything silly happen? Which step was missing or unclear?"
+            },
+            {
+              "kind": "do",
+              "text": "Fix your instructions and try again. Add the missing steps in the right order."
+            },
+            {
+              "kind": "say",
+              "text": "An algorithm is a recipe with no guesswork: the right steps, in the right order, with nothing left out."
+            },
+            {
+              "kind": "ask",
+              "text": "On a grid, if a robot hears \"Turn Right\", does it move forward too? What else does it need?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-1-2-loops-conditionals",
+          "title": "Loops and If-Then Choices",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "loops",
+            "conditionals",
+            "patterns"
+          ],
+          "interest_tags": [
+            "robots",
+            "games",
+            "music"
+          ],
+          "prerequisites": [
+            "digital-1-1-algorithms"
+          ],
+          "spark": {
+            "hook": "Would you rather write 'jump' 100 times, or just once with 'repeat 100'? Programmers are proudly lazy.",
+            "concept": "A loop repeats instructions: 'Repeat 4 times: Forward, Turn Right' draws a square. A conditional makes a decision: 'IF it's raining THEN take an umbrella ELSE wear sunglasses.' Together, loops and conditionals let short programs do big, smart things, like a robot vacuum that repeats 'move forward, and IF you bump a wall THEN turn'.",
+            "narration": "A loop says: do it again! A conditional says: if this happens, then do that. With loops and ifs, a tiny program can be very clever.",
+            "parent_tip": "Make up a clapping game with a loop and a rule: 'repeat 3 times: clap clap stomp; if I raise my hand, freeze'."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Repeat 4 times: Forward, Turn Right' draws a…",
+                "choices": [
+                  "Square",
+                  "Triangle",
+                  "Straight line"
+                ],
+                "answer": 0,
+                "explain": "Four equal sides, four turns."
+              },
+              {
+                "kind": "number",
+                "prompt": "'Repeat 3 times: clap, clap, stomp.' How many claps?",
+                "answer": 6,
+                "explain": "2 claps × 3 = 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Game rule: IF the number is even THEN say 'beep' ELSE say 'boop'. The number is 7. What do you say?",
+                "choices": [
+                  "Boop",
+                  "Beep"
+                ],
+                "answer": 0,
+                "explain": "7 is odd, so the ELSE part runs."
+              },
+              {
+                "kind": "number",
+                "prompt": "IF your score is more than 10 THEN add 5 bonus points. Your score is 12. What's your new score?",
+                "answer": 17,
+                "explain": "12 > 10, so 12 + 5 = 17."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent an IF-THEN-ELSE rule for your morning.",
+                "look_for": [
+                  "Has a condition (IF …)",
+                  "Has an action (THEN …)",
+                  "Has an alternative (ELSE …)"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot runs: REPEAT 3 TIMES { Step Forward 2, Jump 1 }. How many total steps forward does the robot take?",
+                "choices": [
+                  "6 steps",
+                  "3 steps",
+                  "5 steps",
+                  "9 steps"
+                ],
+                "answer": 0,
+                "hint": "3 loops × 2 steps each loop = 6 steps!",
+                "explain": "3 loops × 2 steps each loop = 6 steps!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Rule: IF card is RED, score +2 points. ELSE, score -1 point. You draw Red, Black, Red. What is your score?",
+                "choices": [
+                  "3 points",
+                  "4 points",
+                  "1 point",
+                  "5 points"
+                ],
+                "answer": 0,
+                "hint": "+2 (Red), -1 (Black -> 1), +2 (Red -> 3)!",
+                "explain": "+2 (Red), -1 (Black -> 1), +2 (Red -> 3)!"
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Repeat 5 times: Forward 2. How many squares does the robot move?",
+                "answer": 10,
+                "explain": "5 × 2 = 10."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Two coding superpowers: repeating steps and making choices!"
+            },
+            {
+              "kind": "do",
+              "text": "Walk a square on the floor: forward 3 steps, turn right. Do it again until you're back where you started."
+            },
+            {
+              "kind": "ask",
+              "text": "How many times did you repeat \"forward 3, turn right\"? How could you say that in fewer words?"
+            },
+            {
+              "kind": "say",
+              "text": "That's a loop: \"Repeat 4 times: forward 3, turn right.\""
+            },
+            {
+              "kind": "do",
+              "text": "Play \"If-Then\": your grown-up calls out a weather. IF it's rain, THEN you pretend to open an umbrella. ELSE you put on sunglasses."
+            },
+            {
+              "kind": "ask",
+              "text": "A robot vacuum repeats \"move forward\". What IF-THEN rule does it need so it doesn't get stuck on a wall?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-1-3-decomposition-debugging",
+          "title": "Break It Down, Find the Bug",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "decomposition",
+            "debugging",
+            "growth_mindset"
+          ],
+          "interest_tags": [
+            "space",
+            "robots"
+          ],
+          "prerequisites": [
+            "digital-1-2-loops-conditionals"
+          ],
+          "spark": {
+            "hook": "'Build a rocket' sounds impossible. 'Design the nose cone' sounds doable. And when the Mars rover goes the wrong way, engineers don't panic. They hunt for the bug.",
+            "concept": "Decomposition means slicing a giant task into small mini-missions. Debugging means finding and fixing mistakes (bugs). Great engineers step through their instructions one line at a time, compare what should happen with what did happen, and find the exact step where it broke. Bugs aren't failures; they're clues.",
+            "narration": "Big problems get smaller when you break them into pieces. And when something goes wrong, we don't get mad. We get curious! Let's catch some bugs.",
+            "parent_tip": "Praise calm debugging out loud: 'I love how you checked each step.' This matters more than the answer."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To brush teeth, a robot ran: 1. Put toothpaste on brush. 2. Open toothpaste cap. 3. Brush teeth. Which steps should be swapped?",
+                "choices": [
+                  "Steps 1 and 2",
+                  "Steps 2 and 3",
+                  "Steps 1 and 3",
+                  "No swap needed"
+                ],
+                "answer": 0,
+                "explain": "You can't squeeze toothpaste before opening the cap."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A robot should draw a square with 'Repeat 3: Forward, Turn Right.' What's the bug?",
+                "choices": [
+                  "It should repeat 4 times",
+                  "It should turn left"
+                ],
+                "answer": 0,
+                "explain": "A square needs 4 sides."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What's the best first step when your code doesn't work?",
+                "choices": [
+                  "Read it one step at a time and compare with what happened",
+                  "Delete everything",
+                  "Give up"
+                ],
+                "answer": 0,
+                "explain": "Step through to find the exact broken line."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Decompose 'Throw a surprise birthday party' into 4 clear mini-missions.",
+                "look_for": [
+                  "Four distinct sub-tasks",
+                  "Covers guests, food, decorations or place",
+                  "Mentions keeping it secret or timing"
+                ]
+              },
+              {
+                "kind": "choice",
+                "prompt": "To brush teeth, a robot ran: 1. Put toothpaste on brush. 2. Open toothpaste cap. 3. Brush teeth. Which two steps need to be swapped?",
+                "choices": [
+                  "Steps 1 and 2",
+                  "Steps 2 and 3",
+                  "Steps 1 and 3",
+                  "No swap needed"
+                ],
+                "answer": 0,
+                "hint": "You can't squeeze toothpaste out before opening the cap!",
+                "explain": "You can't squeeze toothpaste out before opening the cap!"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and decompose 'Throw a surprise birthday party' into 4 clear mini-missions.",
+                "look_for": [
+                  "Mentions guests",
+                  "Mentions food",
+                  "Mentions decorations",
+                  "Mentions plan",
+                  "Hint if stuck: Think: Who is coming? What will they eat? Where will it happen? How do we keep it secret?"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Decomposition means…",
+                "choices": [
+                  "Breaking a big problem into small parts",
+                  "Making things rot"
+                ],
+                "answer": 0,
+                "explain": "Big task → mini-missions."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big jobs feel easy when you break them into little missions. And mistakes are clues!"
+            },
+            {
+              "kind": "ask",
+              "text": "Cleaning your whole room sounds huge. What are three small missions inside that big job?"
+            },
+            {
+              "kind": "say",
+              "text": "That's decomposition: slicing a big task into small pieces."
+            },
+            {
+              "kind": "do",
+              "text": "Your grown-up writes 5 steps to draw a house, with one mistake hidden inside. Follow the steps one at a time."
+            },
+            {
+              "kind": "ask",
+              "text": "At which exact step did the drawing go wrong? What should that step say?"
+            },
+            {
+              "kind": "say",
+              "text": "Finding and fixing mistakes is called debugging. Bugs aren't failures; they're clues!"
+            }
+          ]
+        },
+        {
+          "slug": "digital-1-4-pixel-pictures",
+          "title": "Pixel Pictures: Turning Pictures into Code",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "data_representation",
+            "pixels",
+            "encoding",
+            "unplugged"
+          ],
+          "interest_tags": [
+            "art",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-1-1-algorithms"
+          ],
+          "spark": {
+            "hook": "Zoom in really close on a screen and you'll see the picture is made of tiny squares. How does a computer remember which squares to colour?",
+            "concept": "A screen picture is made of tiny squares called **pixels**. A computer doesn't store \"a smiley face\". It stores a **code** for every pixel: in the simplest pictures, **1 means coloured** and **0 means blank**, row by row. Anyone who knows the code can **rebuild** the exact picture. That's how a computer can send a picture to another computer: it sends the **numbers**, and the other computer colours the squares. More pixels make a sharper picture but need more numbers to store.",
+            "narration": "Zoom in really close on a screen and you'll see the picture is made of tiny squares. How does a computer remember which squares to colour? A screen picture is made of tiny squares called pixels. A computer doesn't store \"a smiley face\". It stores a code for every pixel: in the simplest pictures, 1 means coloured and 0 means blank, row by row. Anyone who knows the code can rebuild the exact picture. That's how a computer can send a picture to another computer: it sends the numbers, and the other computer colours the squares. More pixels make a sharper picture but need more numbers to store.",
+            "parent_tip": "This is the CS Unplugged image representation activity. Graph paper and a pencil are all you need. Grade 4 goes on to binary numbers.",
+            "cpa": {
+              "concrete": "Colour a 5 × 5 pixel picture and encode it in 1s and 0s; swap codes and rebuild.",
+              "pictorial": "Rows of 1s and 0s next to a grid.",
+              "abstract": "1 = coloured, 0 = blank, read left to right, top to bottom."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What is a pixel?",
+                "choices": [
+                  "One tiny square of a picture on a screen",
+                  "A type of battery",
+                  "A computer mouse"
+                ],
+                "answer": 0,
+                "explain": "Pictures are made of pixels."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In our code, a row reads 1 0 0 0 1. Which squares are coloured?",
+                "choices": [
+                  "The first and the last",
+                  "The middle three",
+                  "None"
+                ],
+                "answer": 0,
+                "hint": "Read left to right.",
+                "explain": "1 = coloured."
+              },
+              {
+                "kind": "number",
+                "prompt": "A row code is 1 1 0 1 1. How many squares are coloured?",
+                "answer": 4,
+                "explain": "Count the 1s."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does the code have to be read in the same order every time?",
+                "choices": [
+                  "Otherwise the picture gets scrambled",
+                  "Order doesn't matter"
+                ],
+                "answer": 0,
+                "explain": "Both computers must agree on the rule."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you could send a picture to a friend using only numbers.",
+                "look_for": [
+                  "Grid of squares",
+                  "1 for coloured, 0 for blank",
+                  "Friend rebuilds row by row"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "More pixels make a picture…",
+                "choices": [
+                  "Sharper",
+                  "Blurrier"
+                ],
+                "answer": 0,
+                "explain": "More, smaller squares show more detail."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every picture on a screen is made of tiny squares. Let's make one with code!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 5 by 5 grid. Colour some squares to make a simple picture, like a heart or a letter."
+            },
+            {
+              "kind": "do",
+              "text": "Now write the code for each row: 1 for a coloured square and 0 for a blank one. Like 0 1 0 1 0."
+            },
+            {
+              "kind": "ask",
+              "text": "Give only your code to your grown-up, not the picture. Can they rebuild your picture exactly?"
+            },
+            {
+              "kind": "say",
+              "text": "That's how computers send pictures: they send numbers, and the other computer colours the squares!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why would a picture with more, smaller squares look sharper? What's the cost?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-1-osce-parent-robot",
+          "title": "Program the Parent Robot",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Clear a path from a doorway to a table with a plastic cup on the floor somewhere along it. You are the robot and will follow commands literally.",
+          "scenario_prompt": "Say: 'I am a completely literal robot. Write or speak an exact algorithm to guide me from the doorway to pick up the cup and put it on the table, using only: STEP FORWARD (N), TURN LEFT, TURN RIGHT, PICK UP, PUT DOWN.' Bonus credit for using a REPEAT.",
+          "materials": [
+            "A plastic cup",
+            "Clear floor space",
+            "Optional: arrow cards or masking-tape grid"
+          ],
+          "twist_question": "Place a chair in the middle of the path. 'Debug your algorithm to route me around the obstacle without starting over.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Precise, unambiguous commands in the right sequence?",
+              "max": 2,
+              "levels": {
+                "0": "Vague commands ('go over there').",
+                "1": "Mostly precise, one or two missing steps.",
+                "2": "Precise and complete; robot reaches the table."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he debug around the obstacle calmly, editing rather than restarting?",
+              "max": 2,
+              "levels": {
+                "0": "Got frustrated or restarted.",
+                "1": "Fixed it with hints.",
+                "2": "Edited only the needed steps, calmly."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he name the exact step where the bug happened and why the fix worked?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Knew roughly where.",
+                "2": "Named the step and explained the fix."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-2-computer-literacy",
+      "title": "Computer & Internet Literacy",
+      "summary": "What's inside a computer, how files are organized, how the internet carries messages, and how to stay safe and kind online.",
+      "big_idea": "Computers take input, process it, store it and give output. The internet is a giant network of computers passing messages, and we are responsible for what we share.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1A-CS-01 Select and operate appropriate software to perform tasks"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-CS-02 Use appropriate terminology to identify computing devices and components"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-NI-04 Explain what passwords are and why we use them"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-IC-18 Keep login information private and log off when done"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "1.2 Digital citizen"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2 Computer systems"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Organise Ourselves"
+        },
+        {
+          "framework": "Common Sense Media",
+          "ref": "Digital Citizenship Grade 2"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-2-1-inside-a-computer",
+          "title": "Input, Process, Store, Output",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "hardware",
+            "input_output",
+            "memory",
+            "binary"
+          ],
+          "interest_tags": [
+            "robots",
+            "coding"
+          ],
+          "prerequisites": [
+            "digital-1-1-algorithms"
+          ],
+          "spark": {
+            "hook": "Your iPad, the microwave and a Mars rover are all computers. They all do the same four jobs.",
+            "concept": "Input devices bring information in (keyboard, mouse, touchscreen, microphone, camera). The processor (CPU) is the brain that follows instructions billions of times a second. Memory and storage keep information: memory (RAM) is a short-term desk, storage (SSD) is a long-term filing cabinet. Output devices send results out (screen, speaker, printer, 3D printer). Deep inside, everything is stored as 1s and 0s, the Beep-Bot binary you met in Math.",
+            "narration": "Every computer does four jobs. Input brings information in. The processor thinks. Storage remembers. And output shows us the result!",
+            "parent_tip": "If you have an old device or a picture of a computer's insides, point to the parts. Ask: is a microphone input or output?"
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Input or output?",
+                "buckets": [
+                  {
+                    "label": "Input",
+                    "items": [
+                      "Keyboard",
+                      "Microphone",
+                      "Camera"
+                    ]
+                  },
+                  {
+                    "label": "Output",
+                    "items": [
+                      "Screen",
+                      "Speaker",
+                      "3D printer"
+                    ]
+                  }
+                ],
+                "explain": "Input goes in; output comes out."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which part is the computer's 'brain' that follows instructions?",
+                "choices": [
+                  "Processor (CPU)",
+                  "Speaker",
+                  "Mouse"
+                ],
+                "answer": 0,
+                "explain": "The CPU processes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where does a computer keep your saved drawings even after it's turned off?",
+                "choices": [
+                  "Storage (like an SSD)",
+                  "The screen",
+                  "The speaker"
+                ],
+                "answer": 0,
+                "explain": "Storage keeps files long-term."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Deep down, computers store everything as…",
+                "choices": [
+                  "1s and 0s",
+                  "Tiny pictures",
+                  "Words"
+                ],
+                "answer": 0,
+                "explain": "Binary: on and off."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A touchscreen is both…",
+                "choices": [
+                  "Input and output",
+                  "Neither"
+                ],
+                "answer": 0,
+                "explain": "You touch it (input) and it shows things (output)."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A computer does four jobs: takes things in, thinks, remembers and shows the result!"
+            },
+            {
+              "kind": "do",
+              "text": "Find a computer, tablet or phone. Point to every part that brings information IN: keyboard, mouse, touchscreen, microphone, camera."
+            },
+            {
+              "kind": "do",
+              "text": "Now point to parts that send information OUT: screen, speaker, printer."
+            },
+            {
+              "kind": "ask",
+              "text": "When you tap a game button, what is the input? What is the output?"
+            },
+            {
+              "kind": "say",
+              "text": "The processor is the brain in the middle. Storage remembers things for later, like a filing cabinet."
+            },
+            {
+              "kind": "ask",
+              "text": "Are YOU like a computer? What are your inputs and outputs?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-2-2-files-and-typing",
+          "title": "Files, Folders & Keyboard Power",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "files",
+            "folders",
+            "organization",
+            "keyboarding"
+          ],
+          "interest_tags": [
+            "art"
+          ],
+          "prerequisites": [
+            "digital-2-1-inside-a-computer"
+          ],
+          "spark": {
+            "hook": "Imagine a bedroom where every toy is thrown in one pile. Finding one Lego piece takes forever. Computers can get messy too.",
+            "concept": "A file is one saved thing: a drawing, a story, a 3D model. A folder holds files, and folders can hold other folders, like boxes inside boxes. Good file names describe what's inside ('rocket-design-v2', not 'untitled'). Version numbers help you keep old ideas while trying new ones. Keyboard shortcuts are power moves: Command+S saves, Command+Z undoes.",
+            "narration": "Files are saved things, and folders are boxes that hold them. Name your files well, and you'll always find them. And remember the magic undo: Command Z!",
+            "parent_tip": "Create a 'Luminary Makes' folder on the Mac with sub-folders for Scratch, 3D designs and photos. Let him name things."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is the best file name for your second rocket design?",
+                "choices": [
+                  "rocket-design-v2",
+                  "untitled",
+                  "asdfgh"
+                ],
+                "answer": 0,
+                "explain": "It says what it is and which version."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Folders can hold…",
+                "choices": [
+                  "Files and other folders",
+                  "Only one file"
+                ],
+                "answer": 0,
+                "explain": "Boxes inside boxes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Oops, you deleted a drawing by accident! Which shortcut undoes it?",
+                "choices": [
+                  "Command+Z",
+                  "Command+Q"
+                ],
+                "answer": 0,
+                "explain": "Z for 'zap it back'."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the folders in order from biggest box to smallest.",
+                "items": [
+                  "Luminary Makes",
+                  "3D Designs",
+                  "Keychains",
+                  "name-keychain-v1"
+                ],
+                "explain": "Folders nest inside folders; a file sits inside the smallest one."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Command+S does what?",
+                "choices": [
+                  "Saves",
+                  "Shuts down"
+                ],
+                "answer": 0,
+                "explain": "S for save."
+              }
+            ]
+          },
+          "depth": "full",
+          "extension": "Type your full name and a sentence without looking at the keyboard. Time it, then try to beat it next week.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Computers can hold thousands of things. Good organisers can find anything in seconds!"
+            },
+            {
+              "kind": "ask",
+              "text": "If you threw all your toys into one giant box, would it be easy to find one LEGO piece?"
+            },
+            {
+              "kind": "say",
+              "text": "Folders are like boxes inside boxes. Files are the things you save inside them."
+            },
+            {
+              "kind": "do",
+              "text": "With your grown-up, make a folder called \"My Projects\". Save a drawing inside it with a name that tells what it is, like \"rocket-v1\"."
+            },
+            {
+              "kind": "do",
+              "text": "Learn two power moves: Command+S (or Ctrl+S) saves. Command+Z (or Ctrl+Z) undoes. Try them!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why is \"rocket-v1\" a better file name than \"untitled\"?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-2-3-internet-safety",
+          "title": "How the Internet Works & Staying Safe",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "internet",
+            "packets",
+            "privacy",
+            "passwords",
+            "digital_citizenship",
+            "media_literacy"
+          ],
+          "interest_tags": [
+            "space",
+            "mail"
+          ],
+          "prerequisites": [
+            "digital-2-1-inside-a-computer"
+          ],
+          "spark": {
+            "hook": "When you video-call Grandma, your face is chopped into thousands of tiny envelopes that race across the world and get glued back together in less than a second.",
+            "concept": "The internet is a giant network of connected computers. Messages are broken into small packets, each with an address, that travel by different routes and are reassembled at the other end. Because messages travel through many computers, we protect private information (full name, address, school, passwords). A strong password is long and hard to guess. Not everything online is true: ask who made it and why. Be kind online; a real person reads every message.",
+            "narration": "The internet is like a super-fast postal system. Your message gets split into tiny packets that zoom across the world. So we keep private things private, use strong passwords, and always ask: is this true?",
+            "parent_tip": "Set up his own password with him for this app. Talk about the 'trusted grown-up' rule: if something online feels weird, tell a parent."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "When you send a photo over the internet, it travels as…",
+                "choices": [
+                  "Small packets that get put back together",
+                  "One big piece on one wire"
+                ],
+                "answer": 0,
+                "explain": "Packets take different routes."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Okay to share online, or keep private?",
+                "buckets": [
+                  {
+                    "label": "Okay to share",
+                    "items": [
+                      "Your favourite animal",
+                      "A drawing of a dragon"
+                    ]
+                  },
+                  {
+                    "label": "Keep private",
+                    "items": [
+                      "Your home address",
+                      "Your password",
+                      "Your school's name"
+                    ]
+                  }
+                ],
+                "explain": "Private details can help strangers find you."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the strongest password?",
+                "choices": [
+                  "PurpleOctopus!Eats7Tacos",
+                  "1234",
+                  "password"
+                ],
+                "answer": 0,
+                "explain": "Long, mixed and hard to guess."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A website says 'Penguins can fly to the moon!' What should you do?",
+                "choices": [
+                  "Ask who made it and check another trusted source",
+                  "Believe it because it's online"
+                ],
+                "answer": 0,
+                "explain": "Be a fact detective."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What would you do if someone you don't know sends you a message in a game?",
+                "look_for": [
+                  "Don't share personal info",
+                  "Tell a trusted grown-up",
+                  "Don't click unknown links"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Who should know your password?",
+                "choices": [
+                  "You and your parents",
+                  "Your online game friends"
+                ],
+                "answer": 0,
+                "explain": "Passwords stay private."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "The internet is millions of computers holding hands around the world!"
+            },
+            {
+              "kind": "say",
+              "text": "Your messages get cut into tiny pieces called packets. Each piece has an address, travels its own way, and gets put back together."
+            },
+            {
+              "kind": "do",
+              "text": "Write a short sentence. Cut it into word pieces, write an address and number on each, and mail them to your grown-up across the room in a mixed-up order."
+            },
+            {
+              "kind": "ask",
+              "text": "Can your grown-up rebuild your message using the numbers? Why do packets need numbers?"
+            },
+            {
+              "kind": "say",
+              "text": "Your messages pass through many computers, so keep private things private: full name, address, school and passwords."
+            },
+            {
+              "kind": "ask",
+              "text": "Which of those is okay to share in a game chat? None of them!"
+            }
+          ]
+        },
+        {
+          "slug": "digital-2-4-kind-online-balance",
+          "title": "Kind Online, Balanced Offline",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "digital_citizenship",
+            "kindness",
+            "cyberbullying",
+            "media_balance",
+            "wellbeing"
+          ],
+          "interest_tags": [
+            "games",
+            "friends"
+          ],
+          "prerequisites": [
+            "digital-2-3-internet-safety"
+          ],
+          "spark": {
+            "hook": "A message pops up in a game chat that makes you feel bad. Your tummy feels tight. What should you do?",
+            "concept": "Online, people can't see your face, so words can hurt more than we mean. Be an **upstander**: only post what you'd say **face to face**, and never join in when someone is being mean. If someone is mean to you or something makes you feel **uncomfortable**: **stop** (don't reply), **block** if you can, and **tell a trusted grown-up**. It's never your fault, and telling is not tattling. Screens are great tools, but your body and brain also need **sleep, play, people and moving**. A **balanced day** has time for all of them. Notice how you feel after screen time.",
+            "narration": "A message pops up in a game chat that makes you feel bad. Your tummy feels tight. What should you do? Online, people can't see your face, so words can hurt more than we mean. Be an upstander: only post what you'd say face to face, and never join in when someone is being mean. If someone is mean to you or something makes you feel uncomfortable: stop (don't reply), block if you can, and tell a trusted grown-up. It's never your fault, and telling is not tattling. Screens are great tools, but your body and brain also need sleep, play, people and moving. A balanced day has time for all of them. Notice how you feel after screen time.",
+            "parent_tip": "Common Sense Media Grade 2 digital citizenship. Make a clear promise: he will never be in trouble for telling you about something online.",
+            "cpa": {
+              "concrete": "Role-play a mean message and practise Stop, Block, Tell.",
+              "pictorial": "Draw a day as a pie chart with slices for sleep, play, people and screens.",
+              "abstract": "Kind words online; balanced day offline."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the steps in order when someone is mean online.",
+                "items": [
+                  "Stop and don't reply",
+                  "Block them if you can",
+                  "Tell a trusted grown-up"
+                ],
+                "explain": "Stop, Block, Tell."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Someone in a game chat calls a player mean names. What does an upstander do?",
+                "choices": [
+                  "Doesn't join in, and tells a grown-up",
+                  "Laughs along",
+                  "Sends more mean names"
+                ],
+                "answer": 0,
+                "hint": "Would you say it face to face?",
+                "explain": "Upstanders help."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A good rule for posting online is…",
+                "choices": [
+                  "Only post what you'd say to someone's face",
+                  "Anything goes if nobody knows you"
+                ],
+                "answer": 0,
+                "explain": "Words online are real."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Healthy balance or too much?",
+                "buckets": [
+                  {
+                    "label": "Balanced",
+                    "items": [
+                      "Playing outside after a game",
+                      "Turning off screens before bed"
+                    ]
+                  },
+                  {
+                    "label": "Too much",
+                    "items": [
+                      "Gaming until midnight",
+                      "Skipping dinner to watch videos"
+                    ]
+                  }
+                ],
+                "explain": "Bodies need sleep, play and people."
+              },
+              {
+                "kind": "voice",
+                "prompt": "What would you do if something online made you feel scared or uncomfortable?",
+                "look_for": [
+                  "Stop or leave",
+                  "Doesn't reply",
+                  "Tells a trusted grown-up",
+                  "Says it's not their fault"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Telling a grown-up about something mean online is…",
+                "choices": [
+                  "The right thing to do",
+                  "Tattling"
+                ],
+                "answer": 0,
+                "explain": "Always tell."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Being online is like being in a big playground. Let's practise being kind and safe there!"
+            },
+            {
+              "kind": "ask",
+              "text": "If someone sends a mean message in a game, should you send a mean one back? Why not?"
+            },
+            {
+              "kind": "say",
+              "text": "Remember three steps: Stop. Block. Tell a trusted grown-up. Telling is never tattling."
+            },
+            {
+              "kind": "do",
+              "text": "Name your trusted grown-ups. Count them on your fingers. Who could you tell?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a pie for your whole day. Colour slices for sleep, school, play outside, family and screens."
+            },
+            {
+              "kind": "ask",
+              "text": "Does your day look balanced? How do you feel after a lot of screen time, and after playing outside?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-2-osce-packet-post-office",
+          "title": "The Packet Post Office",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Write a short secret message (6–8 words) on paper and cut it into word-strips. Number them. Place 'routers' (family members or chairs) around the room.",
+          "scenario_prompt": "Say: 'You're the internet! Deliver this message from the kitchen to the bedroom as packets. Each packet needs an address and a number. Then reassemble it.' Afterwards ask: 'What info should never go in a packet to a stranger?'",
+          "materials": [
+            "Paper strips with numbered words",
+            "A marker for addresses",
+            "A few 'routers' (chairs or people)"
+          ],
+          "twist_question": "Secretly remove one packet. 'The message arrived broken! How does the receiver know something is missing, and what should happen?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he address and number packets and reassemble them in order?",
+              "max": 2,
+              "levels": {
+                "0": "Packets unlabelled or jumbled.",
+                "1": "Labelled, reassembled with help.",
+                "2": "Labelled correctly and reassembled in order."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he detect the missing packet and suggest resending?",
+              "max": 2,
+              "levels": {
+                "0": "Didn't notice.",
+                "1": "Noticed but no fix.",
+                "2": "Used the numbers to spot the gap and asked for a resend."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain what to keep private online and why?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Named one item.",
+                "2": "Named several items and why they're private."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-3-block-coding",
+      "title": "Coding with Blocks: ScratchJr to Scratch",
+      "summary": "Make characters move, talk and react. Events, sequences, loops, coordinates and variables, all by snapping blocks together.",
+      "big_idea": "A program is an algorithm a computer can run. Events start code, loops repeat it, and variables remember things.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-09 Model how programs store and manipulate data with numbers or symbols"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-10 Programs with sequences and simple loops"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-AP-12 Develop plans that describe a program's sequence of events"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-10 Programs that include sequences, events, loops and conditionals (stretch)"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-10"
+        },
+        {
+          "framework": "Cross-curricular",
+          "ref": "Scratch / Python Readiness"
+        },
+        {
+          "framework": "Cambridge Primary Computing",
+          "ref": "Stage 2–3 Programming"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "5d Computational Thinker — automation"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How We Express Ourselves"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-3-1-sprites-events",
+          "title": "Sprites, Events and Sequences",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "block_coding",
+            "events",
+            "sequencing",
+            "sprites"
+          ],
+          "interest_tags": [
+            "animals",
+            "stories",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-1-2-loops-conditionals"
+          ],
+          "spark": {
+            "hook": "In ScratchJr or Scratch, you're the director. The characters (sprites) do nothing until you write their script.",
+            "concept": "A sprite is a character or object. An event block starts a script: 'when green flag clicked' or 'when this sprite is tapped'. Below it, blocks run in sequence from top to bottom. Each sprite can have its own scripts, so a cat can dance while a dog barks. Start in ScratchJr on the iPhone or iPad, then move to Scratch on the Mac when he's ready to read more blocks.",
+            "narration": "Meet your sprites! They're waiting for instructions. Snap an event block on top, like 'when green flag clicked', then add blocks underneath. Click the flag, and action!",
+            "parent_tip": "Sit beside him for the first project, then step back. Ask 'What do you want it to do?' rather than touching the screen."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In Scratch, what is a sprite?",
+                "choices": [
+                  "A character or object you program",
+                  "A type of drink",
+                  "The background"
+                ],
+                "answer": 0,
+                "explain": "Sprites are the actors."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which block starts a script when you click the green flag?",
+                "choices": [
+                  "'when green flag clicked'",
+                  "'move 10 steps'",
+                  "'say Hello'"
+                ],
+                "answer": 0,
+                "explain": "Event blocks go on top."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the script in order so the cat walks, then talks.",
+                "items": [
+                  "when green flag clicked",
+                  "move 10 steps",
+                  "say 'Hi!' for 2 seconds"
+                ],
+                "explain": "Event first, then actions top to bottom."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Show me a 3-block ScratchJr or Scratch script you made. What does each block do?",
+                "look_for": [
+                  "Starts with an event block",
+                  "Explains each block",
+                  "Program runs as described"
+                ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tap the mic and invent TWO 'WHEN -> THEN' event rules for a space-explorer video game.",
+                "look_for": [
+                  "Mentions when",
+                  "Mentions then",
+                  "Mentions if",
+                  "Mentions press",
+                  "Mentions touch",
+                  "Hint if stuck: Example: 'WHEN the ship touches an asteroid, THEN lose 1 shield!'"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Blocks run in which order?",
+                "choices": [
+                  "Top to bottom",
+                  "Bottom to top",
+                  "Random"
+                ],
+                "answer": 0,
+                "explain": "Sequence matters."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In ScratchJr or Scratch, you're the director and the sprites are your actors!"
+            },
+            {
+              "kind": "do",
+              "text": "Open ScratchJr or Scratch. Pick a sprite and snap a \"when green flag clicked\" block at the top."
+            },
+            {
+              "kind": "do",
+              "text": "Add three blocks underneath, like move, turn and say. Click the green flag!"
+            },
+            {
+              "kind": "ask",
+              "text": "What order did your blocks run in? What happens if you swap the top two?"
+            },
+            {
+              "kind": "say",
+              "text": "Event blocks start scripts. Then blocks run in sequence, top to bottom."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you add a second sprite that does something different at the same time?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-3-2-coordinates-motion",
+          "title": "The Stage Is a Grid: x and y",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "coordinates",
+            "block_coding",
+            "loops",
+            "negative_numbers"
+          ],
+          "interest_tags": [
+            "space",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-3-1-sprites-events",
+            "math-9-6-arrays-scaling"
+          ],
+          "spark": {
+            "hook": "How does a game know exactly where your spaceship is? Every spot on the screen has an address made of two numbers.",
+            "concept": "Scratch's stage is a grid. x tells how far left or right (bigger x is further right), and y tells how far up or down (bigger y is higher). The center is (0, 0). Left of center, x is negative, like a number line that keeps going below zero. 'go to x: 100 y: 50' jumps there; 'change x by 10' inside a 'repeat' loop glides the sprite smoothly.",
+            "narration": "The stage is a giant grid. X says left or right. Y says up or down. The very middle is zero, zero. Let's send your sprite on a mission!",
+            "parent_tip": "This connects to the number line and to Humanities' latitude and longitude. Mention it!"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In Scratch, the center of the stage is…",
+                "choices": [
+                  "x: 0, y: 0",
+                  "x: 100, y: 100"
+                ],
+                "answer": 0,
+                "explain": "The origin."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To move a sprite UP, which number gets bigger?",
+                "choices": [
+                  "y",
+                  "x"
+                ],
+                "answer": 0,
+                "explain": "y is up and down."
+              },
+              {
+                "kind": "number",
+                "prompt": "A sprite is at x: 20. It runs 'repeat 5: change x by 10'. What is x now?",
+                "answer": 70,
+                "explain": "20 + 5 × 10 = 70."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A sprite at x: −50 is…",
+                "choices": [
+                  "Left of the center",
+                  "Right of the center"
+                ],
+                "answer": 0,
+                "explain": "Negative x is left."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "x is 0. Run 'change x by −10' three times. What is x?",
+                "answer": -30,
+                "explain": "0 − 30 = −30."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every spot on the stage has an address made of two numbers!"
+            },
+            {
+              "kind": "say",
+              "text": "The middle of the stage is x: 0, y: 0. X goes left and right. Y goes up and down."
+            },
+            {
+              "kind": "do",
+              "text": "Put a \"go to x: 0 y: 0\" block in your script. Click it. Where's your sprite?"
+            },
+            {
+              "kind": "do",
+              "text": "Change it to x: 100. Click again. Then try y: 100."
+            },
+            {
+              "kind": "ask",
+              "text": "Which number moved your sprite sideways? Which moved it up? What do you think x: -100 does?"
+            },
+            {
+              "kind": "do",
+              "text": "Try \"repeat 10, change x by 10\" to make your sprite glide smoothly!"
+            }
+          ]
+        },
+        {
+          "slug": "digital-3-3-animate-a-story",
+          "title": "Animate a Story: Plan, Code, Play",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 16,
+          "xp": 10,
+          "concept_tags": [
+            "block_coding",
+            "storyboard",
+            "timing",
+            "messages",
+            "planning"
+          ],
+          "interest_tags": [
+            "stories",
+            "animals",
+            "art"
+          ],
+          "prerequisites": [
+            "digital-3-1-sprites-events",
+            "ela-5-1-story-structure"
+          ],
+          "spark": {
+            "hook": "Movies start as drawings on a storyboard before any camera rolls. Coders do the same thing before they write a single block.",
+            "concept": "A **storyboard** is a plan: boxes showing what happens first, next and last, before you code. In ScratchJr, a story can have several **pages** (scenes). **Wait** blocks control **timing**, so characters take turns talking. A sprite can **send a message** (an orange envelope block) and another sprite can **start when it gets that message**, so actions happen in the right order. Plan, code one scene, **test**, then add the next.",
+            "narration": "Movies start as drawings on a storyboard before any camera rolls. Coders do the same thing before they write a single block. A storyboard is a plan: boxes showing what happens first, next and last, before you code. In ScratchJr, a story can have several pages (scenes). Wait blocks control timing, so characters take turns talking. A sprite can send a message (an orange envelope block) and another sprite can start when it gets that message, so actions happen in the right order. Plan, code one scene, test, then add the next.",
+            "parent_tip": "CSTA 1A-AP-12 asks for a plan before code. Let him narrate his storyboard to you first; the story usually gets better.",
+            "cpa": {
+              "concrete": "Three-box storyboard, then code one scene at a time in ScratchJr.",
+              "pictorial": "Draw arrows on the storyboard showing which sprite sends a message to which.",
+              "abstract": "Plan → code one scene → test → next scene."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What is a storyboard?",
+                "choices": [
+                  "A plan of the story in boxes, made before coding",
+                  "A board for surfing",
+                  "The last scene"
+                ],
+                "answer": 0,
+                "hint": "Movie-makers draw one first too.",
+                "explain": "Plan first."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two characters keep talking at the same time. Which block helps them take turns?",
+                "choices": [
+                  "A wait block",
+                  "A bigger sprite",
+                  "A new background"
+                ],
+                "answer": 0,
+                "explain": "Timing matters."
+              },
+              {
+                "kind": "choice",
+                "prompt": "One sprite sends a message. What can another sprite do?",
+                "choices": [
+                  "Start its script when it gets the message",
+                  "Nothing at all",
+                  "Delete the first sprite"
+                ],
+                "answer": 0,
+                "explain": "Messages link scripts."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the animator's steps in order.",
+                "items": [
+                  "Draw a storyboard",
+                  "Code the first scene",
+                  "Test it",
+                  "Add the next scene"
+                ],
+                "explain": "Plan, code, test, add."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Show your animated story and explain how you made the characters take turns.",
+                "look_for": [
+                  "Story has a beginning, middle and end",
+                  "Uses wait or messages",
+                  "Explains the timing"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why plan with a storyboard first?",
+                "choices": [
+                  "To know what to code and in what order",
+                  "Because coding is not allowed first"
+                ],
+                "answer": 0,
+                "explain": "Plans save time."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's make a cartoon! Real animators plan before they start."
+            },
+            {
+              "kind": "do",
+              "text": "Fold paper into 3 boxes. Draw your story: beginning, middle and end. Who are the characters? What do they say?"
+            },
+            {
+              "kind": "ask",
+              "text": "What happens first? What has to happen before the next character talks?"
+            },
+            {
+              "kind": "do",
+              "text": "In ScratchJr, code your first scene. Use a wait block so your characters take turns."
+            },
+            {
+              "kind": "do",
+              "text": "Make one character send a message, and make the other start when it gets the message."
+            },
+            {
+              "kind": "ask",
+              "text": "Play it. Does it match your storyboard? What will you fix or add next?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-3-4-variables-games",
+          "title": "Variables: Make a Game That Keeps Score",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "variables",
+            "conditionals",
+            "game_design",
+            "block_coding"
+          ],
+          "interest_tags": [
+            "games",
+            "sports"
+          ],
+          "prerequisites": [
+            "digital-3-3-animate-a-story"
+          ],
+          "spark": {
+            "hook": "Every game you've played remembers your score. That memory has a name: a variable.",
+            "concept": "A variable is a labelled box that holds a value that can change, like 'score' or 'lives'. 'set score to 0' at the start, 'change score by 1' when you catch a star. Combine with conditionals: 'if touching star then change score by 1'. 'if score = 10 then say You win!'. Good games are fair, a little challenging, and fun to play again.",
+            "narration": "A variable is a box with a label that remembers a number. Score starts at zero. Catch a star, and score goes up by one! Let's build a game.",
+            "parent_tip": "Playtest his game and give one 'glow' (what's great) and one 'grow' (what to try next)."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A variable is…",
+                "choices": [
+                  "A labelled box that holds a value that can change",
+                  "A sprite's costume"
+                ],
+                "answer": 0,
+                "explain": "Like 'score'."
+              },
+              {
+                "kind": "number",
+                "prompt": "Score starts at 0. You catch 4 stars (+1 each) and hit 1 rock (−2). What's the score?",
+                "answer": 2,
+                "explain": "4 − 2 = 2."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where should 'set score to 0' go?",
+                "choices": [
+                  "Under 'when green flag clicked', at the very start",
+                  "At the end of the game"
+                ],
+                "answer": 0,
+                "explain": "Reset at the start of each game."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe your game's rules: how do you win and how do you lose?",
+                "look_for": [
+                  "Uses a variable (score or lives)",
+                  "Has a win condition",
+                  "Has a challenge or lose condition"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'change score by 1' makes the score…",
+                "choices": [
+                  "Go up by one",
+                  "Reset to 1"
+                ],
+                "answer": 0,
+                "explain": "Change adds; set replaces."
+              }
+            ]
+          },
+          "depth": "full",
+          "extension": "Add a timer variable that counts down from 30 and ends the game at 0.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Games need to remember things, like your score. That's what variables do!"
+            },
+            {
+              "kind": "say",
+              "text": "A variable is a labelled box that holds a number that can change."
+            },
+            {
+              "kind": "do",
+              "text": "In Scratch, make a variable called \"score\". Add \"set score to 0\" under the green flag."
+            },
+            {
+              "kind": "do",
+              "text": "Make a star sprite. When it's touched, add \"change score by 1\"."
+            },
+            {
+              "kind": "ask",
+              "text": "What would happen if you forgot \"set score to 0\" at the start?"
+            },
+            {
+              "kind": "ask",
+              "text": "How could you make the game say \"You win!\" when the score reaches 10?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-3-osce-arcade-designer",
+          "title": "The Arcade Game Designer",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Before the station, he builds a small catch-or-dodge game in Scratch (or ScratchJr) using a loop, coordinates and a score variable.",
+          "scenario_prompt": "Say: 'Welcome to Game Day! Give me a 2-minute tour of your game: what happens, how the code works, and then let me play.' Play it honestly.",
+          "materials": [
+            "Mac with Scratch (scratch.mit.edu) or iPad/iPhone with ScratchJr"
+          ],
+          "twist_question": "'Players say it's too easy. Change ONE thing in the code to make it harder, and show me which block you changed.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Does the game use an event, a loop and a variable correctly?",
+              "max": 2,
+              "levels": {
+                "0": "Game doesn't run.",
+                "1": "Runs, but one concept missing.",
+                "2": "Event, loop and score variable all work."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he make it harder with one targeted code change?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't change it.",
+                "1": "Changed it with help.",
+                "2": "Changed speed, timing or spawn rate on his own."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain how his code works, block by block?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Explained the general idea.",
+                "2": "Explained specific blocks and why they're there."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "digital-3-osce-card-game-algorithm-designer",
+          "title": "The Card-Game Algorithm Designer",
+          "minutes": 10,
+          "xp": 25,
+          "setup": "Lay out: Deck of playing cards; Paper and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.",
+          "scenario_prompt": "Using a standard deck of playing cards, write a 3-rule 'Robot Card Game' on paper that uses at least ONE Loop ('Repeat 5 times') and ONE Conditional ('IF heart/diamond THEN ..., ELSE ...'). Test it with me for 5 rounds!",
+          "materials": [
+            "Deck of playing cards",
+            "Paper and marker"
+          ],
+          "twist_question": "Add a nested twist: 'IF it is a face card (J, Q, K), double the points!' Trace one tricky card to prove your code has no bugs.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Correctly applies both Loop and IF/THEN/ELSE logic with zero ambiguity."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Integrates the nested twist cleanly and handles edge cases."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Traces the rules step-by-step like a computer executing code."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-4-circuits",
+      "title": "Electricity & Circuits",
+      "summary": "Light up LEDs with coin batteries and copper tape, find conductors and insulators, and add switches. The electronics inside every gadget, made visible.",
+      "big_idea": "Electricity only flows in a complete loop. Switches open and close the loop.",
+      "quarter": 2,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-2 Energy can be transferred by electric currents (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-4 Design a device that converts energy (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-PS1-2 Test materials for a purpose (conductors and insulators)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1A-CS-02 Computing device components"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Physics — electricity (stretch)"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Energy — electrical systems (enriched)"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-4-1-electricity-safety",
+          "title": "Safe with Electricity",
+          "difficulty": 1,
+          "is_core": true,
+          "minutes": 10,
+          "xp": 10,
+          "concept_tags": [
+            "electrical_safety",
+            "batteries",
+            "circuits",
+            "safety"
+          ],
+          "interest_tags": [
+            "home"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "The little battery in your circuit kit is safe to play with. The wall outlet behind the couch is NOT. What's the difference?",
+            "concept": "Electricity is powerful. **Small batteries** (like AA and coin cells) push only a **little** electricity, so they're safe for our circuits. **Wall outlets** push **a lot** of electricity and can badly hurt you. Safety rules: **never** put anything in an outlet, **never** touch outlets, cords or plugs with **wet hands**, stay away from **fallen power lines**, and **don't take apart** anything that plugs into the wall. Keep coin batteries away from little kids and pets (they're dangerous to swallow). If a battery gets **hot**, unhook it and tell a grown-up.",
+            "narration": "The little battery in your circuit kit is safe to play with. The wall outlet behind the couch is NOT. What's the difference? Electricity is powerful. Small batteries (like AA and coin cells) push only a little electricity, so they're safe for our circuits. Wall outlets push a lot of electricity and can badly hurt you. Safety rules: never put anything in an outlet, never touch outlets, cords or plugs with wet hands, stay away from fallen power lines, and don't take apart anything that plugs into the wall. Keep coin batteries away from little kids and pets (they're dangerous to swallow). If a battery gets hot, unhook it and tell a grown-up.",
+            "parent_tip": "Do this before any circuit work. Store coin cells up high: they are a serious swallowing hazard for younger siblings and pets.",
+            "cpa": {
+              "concrete": "Safety walk: find every outlet and name the rule.",
+              "pictorial": "Draw a 'safe' and 'not safe' poster.",
+              "abstract": "Batteries for projects; outlets never."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is safe for our circuit projects?",
+                "choices": [
+                  "A AA battery",
+                  "A wall outlet"
+                ],
+                "answer": 0,
+                "explain": "Small batteries push only a little electricity."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why should you never touch a plug with wet hands?",
+                "choices": [
+                  "Water helps electricity flow into your body",
+                  "Plugs get rusty",
+                  "It's rude"
+                ],
+                "answer": 0,
+                "hint": "Is water a conductor?",
+                "explain": "Water and electricity don't mix."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Safe or not safe?",
+                "buckets": [
+                  {
+                    "label": "Safe",
+                    "items": [
+                      "Building with AA batteries",
+                      "Unplugging with dry hands and a grown-up"
+                    ]
+                  },
+                  {
+                    "label": "Not safe",
+                    "items": [
+                      "Poking an outlet",
+                      "Touching a fallen power line",
+                      "Taking apart a TV"
+                    ]
+                  }
+                ],
+                "explain": "Know the rules."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A battery in your circuit gets hot. What should you do?",
+                "choices": [
+                  "Unhook it and tell a grown-up",
+                  "Keep going",
+                  "Put it in your pocket"
+                ],
+                "answer": 0,
+                "explain": "Hot means stop."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Teach your grown-up three electricity safety rules.",
+                "look_for": [
+                  "Never touch outlets",
+                  "Dry hands",
+                  "Tell a grown-up if something is hot or broken"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Wall outlets push…",
+                "choices": [
+                  "A lot of electricity",
+                  "Hardly any electricity"
+                ],
+                "answer": 0,
+                "explain": "That's why they're not for projects."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Before we build circuits, let's become electricity safety experts!"
+            },
+            {
+              "kind": "say",
+              "text": "Small batteries push a little electricity, so they're safe for our projects. Wall outlets push a LOT, and that can really hurt."
+            },
+            {
+              "kind": "ask",
+              "text": "Which is safe to use for our light-up projects: a AA battery or a wall outlet?"
+            },
+            {
+              "kind": "do",
+              "text": "Walk around your home with your grown-up. Point to each outlet and say \"Not for projects!\""
+            },
+            {
+              "kind": "ask",
+              "text": "Why should you never touch a plug with wet hands?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a safety poster with three electricity rules and stick it near where you build."
+            }
+          ]
+        },
+        {
+          "slug": "digital-4-2-closed-circuits",
+          "title": "The Complete Loop",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "circuits",
+            "electricity",
+            "led",
+            "polarity",
+            "safety"
+          ],
+          "interest_tags": [
+            "robots",
+            "space"
+          ],
+          "prerequisites": [
+            "digital-4-1-electricity-safety"
+          ],
+          "spark": {
+            "hook": "A coin battery, a tiny LED and two strips of copper tape. Connect them just right, and you make light from nothing but a loop.",
+            "concept": "Electricity flows only around a complete, closed loop called a circuit: from the battery, through wires, through the device, and back to the battery. Break the loop anywhere and it stops. An LED has a long leg (+) and a short leg (−); it only lights when + connects toward the battery's + side. Safety rules: only use small batteries (coin cells or AA), never wall sockets, and keep coin batteries away from little siblings (they're dangerous if swallowed).",
+            "narration": "Electricity is like a race car on a circular track. If the track is complete, it zooms around and lights the LED. Break the track, and it stops!",
+            "parent_tip": "Coin cell batteries are a serious swallowing hazard for the 4-year-old. Store them up high and count them back after each session.",
+            "cpa": {
+              "concrete": "Paper circuit: copper tape on card, a CR2032 coin battery and an LED. Fold the corner to press the battery.",
+              "pictorial": "Draw the loop with arrows showing the path.",
+              "abstract": "Battery (+) → LED long leg → LED short leg → battery (−)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why won't the LED light if there's a gap in the copper tape?",
+                "choices": [
+                  "The loop isn't complete, so electricity can't flow",
+                  "The tape is the wrong colour"
+                ],
+                "answer": 0,
+                "explain": "Circuits need a closed loop."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The LED's long leg is…",
+                "choices": [
+                  "Positive (+)",
+                  "Negative (−)"
+                ],
+                "answer": 0,
+                "explain": "Long leg = plus."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Your LED doesn't light. The loop looks complete. What should you try first?",
+                "choices": [
+                  "Flip the LED around",
+                  "Throw it away"
+                ],
+                "answer": 0,
+                "explain": "LEDs only work one way round."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which power source is safe for kids' circuit projects?",
+                "choices": [
+                  "A coin cell or AA battery",
+                  "A wall socket"
+                ],
+                "answer": 0,
+                "explain": "Never use wall power."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A circuit must be…",
+                "choices": [
+                  "A complete loop",
+                  "A straight line"
+                ],
+                "answer": 0,
+                "explain": "Closed loop."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Electricity only flows around a complete loop. Let's make a light turn on!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold an LED's long leg on the + side of a coin battery and the short leg on the − side. Does it light?"
+            },
+            {
+              "kind": "ask",
+              "text": "Now flip the LED around. Does it still light? Why do you think that is?"
+            },
+            {
+              "kind": "say",
+              "text": "Electricity goes out of the battery, through the LED and back again. That loop is called a circuit."
+            },
+            {
+              "kind": "do",
+              "text": "Build it with copper tape on card. Then lift one piece of tape. What happens?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why does breaking the loop anywhere stop the light?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-4-3-conductors-insulators",
+          "title": "Conductor or Insulator?",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "conductors",
+            "insulators",
+            "materials",
+            "fair_test"
+          ],
+          "interest_tags": [
+            "science",
+            "food"
+          ],
+          "prerequisites": [
+            "digital-4-2-closed-circuits",
+            "science-1-1-fair-test"
+          ],
+          "spark": {
+            "hook": "Could a spoon, a pencil, a cookie or a banana complete your circuit? Let's make a tester and find out.",
+            "concept": "A conductor lets electricity flow through it easily: most metals (copper, aluminium foil, a steel spoon) and even the graphite in a pencil. An insulator blocks it: plastic, rubber, wood, paper, glass. That's why wires are metal inside and plastic outside. Make a tester: leave a gap in your circuit and bridge it with different objects.",
+            "narration": "Conductors let electricity zoom through. Insulators block it. Let's build a tester and try everything in the kitchen drawer!",
+            "parent_tip": "Draw a thick pencil line on paper and use it to bridge the gap. A dim glow is a great discovery."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Conductor or insulator?",
+                "buckets": [
+                  {
+                    "label": "Conductor",
+                    "items": [
+                      "Aluminium foil",
+                      "Steel spoon",
+                      "Copper tape"
+                    ]
+                  },
+                  {
+                    "label": "Insulator",
+                    "items": [
+                      "Plastic ruler",
+                      "Rubber band",
+                      "Wooden block"
+                    ]
+                  }
+                ],
+                "explain": "Metals conduct; plastic, rubber and wood insulate."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why are wires covered in plastic?",
+                "choices": [
+                  "Plastic is an insulator that keeps electricity in the wire",
+                  "To make them colourful"
+                ],
+                "answer": 0,
+                "explain": "Insulation keeps us safe."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A thick pencil line makes the LED glow dimly. What does that tell you?",
+                "choices": [
+                  "Graphite is a (weak) conductor",
+                  "Pencils are batteries"
+                ],
+                "answer": 0,
+                "explain": "Graphite conducts a little."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a conductor?",
+                "choices": [
+                  "A metal paperclip",
+                  "A rubber eraser"
+                ],
+                "answer": 0,
+                "explain": "Metals conduct."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some materials let electricity through, and some block it. Let's test them!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a circuit with a gap in it. Touch different objects across the gap: a spoon, foil, a pencil tip, an eraser, paper, a coin."
+            },
+            {
+              "kind": "ask",
+              "text": "Which ones made the light turn on? Which ones didn't?"
+            },
+            {
+              "kind": "say",
+              "text": "Things that let electricity flow are conductors. Things that block it are insulators."
+            },
+            {
+              "kind": "do",
+              "text": "Sort your objects into two piles: conductors and insulators."
+            },
+            {
+              "kind": "ask",
+              "text": "Why are wires made of metal inside and plastic outside?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-4-4-switches-series-parallel",
+          "title": "Switches, Series and Parallel",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "switches",
+            "series_circuits",
+            "parallel_circuits",
+            "inputs"
+          ],
+          "interest_tags": [
+            "robots",
+            "holidays"
+          ],
+          "prerequisites": [
+            "digital-4-3-conductors-insulators"
+          ],
+          "spark": {
+            "hook": "Holiday lights: when one old-style bulb burned out, the whole string went dark. Modern strings stay lit. What changed?",
+            "concept": "A switch opens or closes a gap in the loop: a paper flap with copper tape works perfectly. In a series circuit, parts are in one single loop; if one LED breaks, the loop breaks and they all go out. In a parallel circuit, each LED has its own loop to the battery; one can fail and the rest stay lit. A switch is an input, the same idea as a keyboard key or a game button.",
+            "narration": "A switch opens and closes the loop. Click, light on! Click, light off! And in a parallel circuit, every light gets its own path, so one broken light doesn't ruin the rest.",
+            "parent_tip": "Build both versions with two LEDs and pull one out. Seeing it beats any explanation."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What does a switch do?",
+                "choices": [
+                  "Opens or closes a gap in the circuit",
+                  "Makes the battery bigger"
+                ],
+                "answer": 0,
+                "explain": "Open = off, closed = on."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two LEDs in one single loop (series). One breaks. What happens?",
+                "choices": [
+                  "Both go out",
+                  "The other stays on"
+                ],
+                "answer": 0,
+                "explain": "The only loop is broken."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two LEDs, each with its own path to the battery (parallel). One breaks. What happens?",
+                "choices": [
+                  "The other stays on",
+                  "Both go out"
+                ],
+                "answer": 0,
+                "explain": "The other loop is still complete."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A game controller button is most like…",
+                "choices": [
+                  "A switch",
+                  "An LED"
+                ],
+                "answer": 0,
+                "explain": "Pressing it closes a circuit."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Most house lights are wired in…",
+                "choices": [
+                  "Parallel",
+                  "Series"
+                ],
+                "answer": 0,
+                "explain": "So one bulb can fail without darkening the house."
+              }
+            ]
+          },
+          "depth": "full",
+          "extension": "Design a 'burglar alarm' for your bedroom door: a switch that closes when the door opens.",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's control the light with a switch, and then connect two lights in two different ways!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a paper flap with copper tape on it. Fold it down to close the gap in your circuit, and lift it to open it."
+            },
+            {
+              "kind": "ask",
+              "text": "Your flap is a switch. Is a switch an input or an output?"
+            },
+            {
+              "kind": "do",
+              "text": "Connect two LEDs in one single loop. Then take one out. What happens to the other?"
+            },
+            {
+              "kind": "do",
+              "text": "Now give each LED its own path to the battery. Take one out again."
+            },
+            {
+              "kind": "ask",
+              "text": "Which way keeps the other light on? Why might houses use that way?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-4-5-electricity-changes-form",
+          "title": "Light, Sound, Motion: Electricity Changes Form",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 10,
+          "concept_tags": [
+            "energy_transfer",
+            "motors",
+            "buzzers",
+            "circuits"
+          ],
+          "interest_tags": [
+            "toys",
+            "inventions"
+          ],
+          "prerequisites": [
+            "digital-4-2-closed-circuits",
+            "digital-4-1-electricity-safety",
+            "science-3-4-energy"
+          ],
+          "spark": {
+            "hook": "The same battery can light a bulb, beep a buzzer or spin a fan. How can one battery do three different jobs?",
+            "concept": "Electricity is a kind of **energy**. Devices in a circuit **change** it into other kinds of energy. An **LED** changes it into **light**. A **buzzer** changes it into **sound**. A **motor** changes it into **motion**: it spins. Many things also make a little **heat**. Flip the battery around and a motor spins the **other way**, but an LED won't light at all (it only works one way round). Inventors choose the right **output device** for the job: a doorbell needs a buzzer, a fan needs a motor.",
+            "narration": "The same battery can light a bulb, beep a buzzer or spin a fan. How can one battery do three different jobs? Electricity is a kind of energy. Devices in a circuit change it into other kinds of energy. An LED changes it into light. A buzzer changes it into sound. A motor changes it into motion: it spins. Many things also make a little heat. Flip the battery around and a motor spins the other way, but an LED won't light at all (it only works one way round). Inventors choose the right output device for the job: a doorbell needs a buzzer, a fan needs a motor.",
+            "parent_tip": "Small 3V hobby motors and piezo buzzers are cheap. Put a bit of tape on the motor shaft as a flag so the spin direction is easy to see. NGSS 4-PS3-4 (stretch).",
+            "cpa": {
+              "concrete": "Swap an LED, a buzzer and a small motor into the same circuit.",
+              "pictorial": "Chart: Device | Electricity becomes… | Used in…",
+              "abstract": "Electrical energy → light, sound, motion (and heat)."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "What does the electricity turn into?",
+                "buckets": [
+                  {
+                    "label": "Light",
+                    "items": [
+                      "LED",
+                      "Flashlight bulb"
+                    ]
+                  },
+                  {
+                    "label": "Sound",
+                    "items": [
+                      "Buzzer",
+                      "Speaker"
+                    ]
+                  },
+                  {
+                    "label": "Motion",
+                    "items": [
+                      "Fan motor",
+                      "Toy car motor"
+                    ]
+                  }
+                ],
+                "explain": "Output devices change energy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A doorbell needs to make a noise. Which device should you use?",
+                "choices": [
+                  "A buzzer",
+                  "An LED",
+                  "A motor"
+                ],
+                "answer": 0,
+                "hint": "Which one makes sound?",
+                "explain": "Pick the right output."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You flip the battery around in a motor circuit. What happens?",
+                "choices": [
+                  "The motor spins the other way",
+                  "It explodes",
+                  "Nothing ever changes"
+                ],
+                "answer": 0,
+                "explain": "Direction of flow changes direction of spin."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You flip the battery around in an LED circuit. What happens?",
+                "choices": [
+                  "The LED doesn't light",
+                  "It glows brighter",
+                  "It plays music"
+                ],
+                "answer": 0,
+                "explain": "LEDs only work one way round."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a gadget that uses two different output devices. What does each one do?",
+                "look_for": [
+                  "Names two output devices",
+                  "Says what energy each makes",
+                  "Explains the gadget's purpose"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A motor changes electricity into…",
+                "choices": [
+                  "Motion",
+                  "Light"
+                ],
+                "answer": 0,
+                "explain": "It spins."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "One battery, three jobs! Let's see electricity change into light, sound and motion."
+            },
+            {
+              "kind": "do",
+              "text": "Build a circuit with a battery and an LED. What does the electricity turn into?"
+            },
+            {
+              "kind": "do",
+              "text": "Swap the LED for a small buzzer, then for a small motor. Watch, listen and feel."
+            },
+            {
+              "kind": "ask",
+              "text": "Light, sound or motion: what did each device make?"
+            },
+            {
+              "kind": "do",
+              "text": "Flip the battery around for the motor. Then try flipping it for the LED."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened to the motor? What happened to the LED? Why might they be different?"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-4-osce-light-up-card",
+          "title": "The Light-Up Greeting Card",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Card stock, copper tape (with conductive adhesive), 2 LEDs, a CR2032 coin battery, binder clip, and a template if you like. Supervise the coin battery.",
+          "scenario_prompt": "Say: 'Make a greeting card for someone you love where an LED lights up when you press a spot. Explain your circuit to me before you show the person.'",
+          "materials": [
+            "Card stock",
+            "Copper tape",
+            "2 LEDs",
+            "1 CR2032 coin battery",
+            "Binder clip",
+            "Markers"
+          ],
+          "twist_question": "'Now make a second LED light up too, so that if one fails the other still works.' (Parallel.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Complete loop, correct LED direction, and a working press-switch?",
+              "max": 2,
+              "levels": {
+                "0": "Doesn't light.",
+                "1": "Lights, but switch or polarity needed help.",
+                "2": "Lights reliably with a working switch."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he add the second LED in parallel?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't add it.",
+                "1": "Added it in series, or parallel with help.",
+                "2": "Parallel on his own, and tested by removing one."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he trace the electricity's path with his finger and explain it?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Traced it partly.",
+                "2": "Traced the full loop and explained the switch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-5-3d-modeling",
+      "title": "3D Modeling (CAD)",
+      "summary": "Design objects on screen in three dimensions with a kid-friendly CAD tool such as Tinkercad: views, millimetres, combining shapes, cutting holes and designing for a real purpose.",
+      "big_idea": "Complex objects are built by adding and subtracting simple shapes, measured precisely in three dimensions.",
+      "quarter": 3,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-2 Develop a simple sketch, drawing or physical model to show how a shape helps an object function"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "2.MD.A.1 Measure length using appropriate tools"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "K.G / 1.G Compose 3D shapes (extended)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "Cambridge Primary Mathematics",
+          "ref": "Stage 2 Geometry — 3D shapes"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-5-1-everyday-objects-designed",
+          "title": "Every Object Was Designed",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "design_thinking",
+            "structure_function",
+            "materials",
+            "reverse_engineering"
+          ],
+          "interest_tags": [
+            "inventions",
+            "home"
+          ],
+          "prerequisites": [
+            "science-7-1-criteria-constraints-blueprints"
+          ],
+          "spark": {
+            "hook": "Somebody decided your toothbrush should be that long, that bendy and that shape. Why?",
+            "concept": "Almost everything around you was **designed** by someone who had a **problem** to solve and a **user** in mind. Designers choose the **shape** for the job (a cup has a handle so hot drinks don't burn your hand), the **size** for the user (kids' scissors are smaller), and the **material** for the purpose (rubber grips don't slip, metal is strong). Looking closely at an object and asking **why** it's made that way is called **reverse engineering**. Every design has **trade-offs**: plastic is light but can break.",
+            "narration": "Somebody decided your toothbrush should be that long, that bendy and that shape. Why? Almost everything around you was designed by someone who had a problem to solve and a user in mind. Designers choose the shape for the job (a cup has a handle so hot drinks don't burn your hand), the size for the user (kids' scissors are smaller), and the material for the purpose (rubber grips don't slip, metal is strong). Looking closely at an object and asking why it's made that way is called reverse engineering. Every design has trade-offs: plastic is light but can break.",
+            "parent_tip": "Great before any CAD work: kids design better when they've first asked why real objects look the way they do. NGSS K-2-ETS1-2.",
+            "cpa": {
+              "concrete": "Reverse-engineer three kitchen objects: shape, size, material.",
+              "pictorial": "Labelled drawing: part → job.",
+              "abstract": "Problem + user → shape, size, material."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why does a mug have a handle?",
+                "choices": [
+                  "So you can hold a hot drink without burning your hand",
+                  "To look fancy",
+                  "So it can't tip"
+                ],
+                "answer": 0,
+                "hint": "What would happen if you held the hot side?",
+                "explain": "Shape matches the job."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why are kids' scissors smaller than adult scissors?",
+                "choices": [
+                  "They are designed for smaller hands",
+                  "They cut better",
+                  "They are cheaper"
+                ],
+                "answer": 0,
+                "explain": "Size fits the user."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Why that material?",
+                "buckets": [
+                  {
+                    "label": "Rubber",
+                    "items": [
+                      "A bike handle grip"
+                    ]
+                  },
+                  {
+                    "label": "Glass",
+                    "items": [
+                      "A window"
+                    ]
+                  },
+                  {
+                    "label": "Metal",
+                    "items": [
+                      "A spoon"
+                    ]
+                  }
+                ],
+                "explain": "Material fits the purpose."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Looking closely at an object to figure out how and why it was made is called…",
+                "choices": [
+                  "Reverse engineering",
+                  "Recycling",
+                  "Painting"
+                ],
+                "answer": 0,
+                "explain": "Working backwards from the design."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Choose an object at home. Explain one design choice and why the designer made it.",
+                "look_for": [
+                  "Names the object",
+                  "Names a shape, size or material choice",
+                  "Gives the reason"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Designers think about the problem and the…",
+                "choices": [
+                  "User",
+                  "Weather"
+                ],
+                "answer": 0,
+                "explain": "Who will use it?"
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Everything around you was designed by someone. Let's figure out their secrets!"
+            },
+            {
+              "kind": "do",
+              "text": "Pick three objects from your kitchen, like a cup, a spoon and a peg."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is the cup's handle on the side? Why is the spoon curved? Why does the peg have a spring?"
+            },
+            {
+              "kind": "say",
+              "text": "Shape is chosen for the job. That's called structure and function!"
+            },
+            {
+              "kind": "do",
+              "text": "Pick one object and draw it. Label one part and write what its job is."
+            },
+            {
+              "kind": "ask",
+              "text": "If you could redesign that object to work even better, what would you change?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-5-2-three-dimensions",
+          "title": "Length, Width, Height: Thinking in 3D",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "3d_geometry",
+            "views",
+            "measurement",
+            "millimetres"
+          ],
+          "interest_tags": [
+            "architecture",
+            "games"
+          ],
+          "prerequisites": [
+            "math-6-9-polygons-angles"
+          ],
+          "spark": {
+            "hook": "A drawing on paper is flat. A toy in your hand is not. 3D designers need one more direction than artists do.",
+            "concept": "Flat shapes have length and width. 3D objects add height. CAD tools show three axes, often labelled x, y and z. Designers look at an object from different views: top, front and side. 3D designs are measured in millimetres (mm): 10 mm is 1 cm, about the width of a fingertip. Basic 3D shapes: cube, cylinder, sphere, cone, pyramid.",
+            "narration": "Flat shapes have length and width. 3D shapes add height! Designers look from the top, the front and the side, and they measure in tiny millimetres.",
+            "parent_tip": "Build a small Lego shape and have him sketch its top, front and side views before going on screen."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A can of soup is shaped like a…",
+                "choices": [
+                  "Cylinder",
+                  "Cube",
+                  "Cone"
+                ],
+                "answer": 0,
+                "explain": "Circles on top and bottom, round sides."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many millimetres are in 3 centimetres?",
+                "answer": 30,
+                "unit": "mm",
+                "explain": "10 mm in each cm."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Looking straight down at a cylinder (top view), you see a…",
+                "choices": [
+                  "Circle",
+                  "Rectangle",
+                  "Triangle"
+                ],
+                "answer": 0,
+                "explain": "From above, it's round."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Looking at a cylinder from the front, you see a…",
+                "choices": [
+                  "Rectangle",
+                  "Circle"
+                ],
+                "answer": 0,
+                "explain": "From the side it looks like a rectangle."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which shape has 6 square faces?",
+                "choices": [
+                  "Cube",
+                  "Pyramid"
+                ],
+                "answer": 0,
+                "explain": "A cube."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Flat drawings have two directions. Real objects have three!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold up a box. Point to its length, then its width, then its height."
+            },
+            {
+              "kind": "ask",
+              "text": "A drawing on paper has length and width. What does a real box add?"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a toy from the top, then from the front, then from the side. Draw each view."
+            },
+            {
+              "kind": "say",
+              "text": "Designers measure in millimetres. 10 mm is 1 cm, about as wide as your fingertip."
+            },
+            {
+              "kind": "ask",
+              "text": "Can you find a cube, a cylinder and a sphere at home?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-5-3-shapes-and-holes",
+          "title": "Add Shapes, Cut Holes",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "cad",
+            "boolean_operations",
+            "grouping",
+            "3d_modeling"
+          ],
+          "interest_tags": [
+            "architecture",
+            "castles"
+          ],
+          "prerequisites": [
+            "digital-5-2-three-dimensions"
+          ],
+          "spark": {
+            "hook": "How do you make a cup in 3D? Start with a solid cylinder, then cut a slightly smaller invisible cylinder out of the middle.",
+            "concept": "In Tinkercad-style CAD, you drag shapes onto the workplane, resize them by typing exact millimetres, and move them by dragging or with arrow keys. To combine shapes, select them and group them. A 'hole' shape is like an eraser: group it with a solid and it carves that space away. This is how designers make cups, keychain loops and windows in castle walls.",
+            "narration": "Drag a solid shape onto the workplane. Now add a hole shape where you want an empty space. Group them, and the hole carves right through! That's how designers sculpt with shapes.",
+            "parent_tip": "Make the parent account and his supervised class account together. Let him choose the first design."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To make a cup, which two shapes do you combine?",
+                "choices": [
+                  "A solid cylinder and a smaller hole cylinder",
+                  "Two solid cubes"
+                ],
+                "answer": 0,
+                "explain": "The hole carves out the inside."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To make a keychain loop on a name tag, you add…",
+                "choices": [
+                  "A small hole cylinder near one edge",
+                  "A sphere on top"
+                ],
+                "answer": 0,
+                "explain": "The hole is where the ring goes."
+              },
+              {
+                "kind": "number",
+                "prompt": "Your name tag is 60 mm long. You add a 10 mm loop to one end. How long is the whole design?",
+                "answer": 70,
+                "unit": "mm",
+                "explain": "60 + 10 = 70."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell me how you would build a simple house in 3D using only basic shapes.",
+                "look_for": [
+                  "Uses a cube or box for the body",
+                  "Uses a roof shape or pyramid",
+                  "Uses hole shapes for door or windows",
+                  "Mentions grouping"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 'hole' shape in CAD is like…",
+                "choices": [
+                  "An eraser that carves space",
+                  "Glue"
+                ],
+                "answer": 0,
+                "explain": "It subtracts."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "In CAD, you build like LEGO, and you can carve like a sculptor!"
+            },
+            {
+              "kind": "do",
+              "text": "In Tinkercad, drag a box onto the workplane. Type 30 mm for its length and width."
+            },
+            {
+              "kind": "do",
+              "text": "Drag a cylinder on top. Change it to a \"hole\". Move it into the box."
+            },
+            {
+              "kind": "ask",
+              "text": "What do you think will happen when you group them together?"
+            },
+            {
+              "kind": "do",
+              "text": "Select both and group them. Look at your box from the top!"
+            },
+            {
+              "kind": "say",
+              "text": "A hole shape works like an eraser. That's how designers make cups, keychain loops and windows!"
+            }
+          ]
+        },
+        {
+          "slug": "digital-5-4-design-for-purpose",
+          "title": "Design for a Real Problem",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "design_thinking",
+            "measurement",
+            "user_needs",
+            "3d_modeling"
+          ],
+          "interest_tags": [
+            "family",
+            "inventions"
+          ],
+          "prerequisites": [
+            "digital-5-3-shapes-and-holes"
+          ],
+          "spark": {
+            "hook": "Engineers don't design random things. They find a problem someone has, measure carefully and design something that fits.",
+            "concept": "The design process: (1) Find a real problem and who has it ('Mum's pencils keep rolling off the desk'). (2) Measure the real objects with a ruler in millimetres. (3) Sketch ideas on paper. (4) Model the best idea in CAD. (5) Check sizes before printing, adding a little extra space (clearance, about 1 mm) so things fit.",
+            "narration": "Great designers start with a problem. Who needs help? Measure carefully, sketch some ideas, then build the best one in 3D.",
+            "parent_tip": "Be his 'client'. Give him a real small problem in the house and approve his sketch like a real customer."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the design process in order.",
+                "items": [
+                  "Find a problem and who has it",
+                  "Measure the real objects",
+                  "Sketch ideas on paper",
+                  "Build the model in CAD",
+                  "Check sizes before printing"
+                ],
+                "explain": "Problem, measure, sketch, model, check."
+              },
+              {
+                "kind": "number",
+                "prompt": "A pencil is 8 mm wide. You add 1 mm of clearance on each side so it slides in easily. How wide should the hole be?",
+                "answer": 10,
+                "unit": "mm",
+                "explain": "8 + 1 + 1 = 10."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why sketch on paper before CAD?",
+                "choices": [
+                  "It's fast to try many ideas",
+                  "CAD can't make shapes"
+                ],
+                "answer": 0,
+                "explain": "Sketches are quick experiments."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a problem in our house you could solve with a 3D-printed object. Who would it help?",
+                "look_for": [
+                  "Names a real problem",
+                  "Names who it helps",
+                  "Describes a design idea"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Clearance' means…",
+                "choices": [
+                  "A little extra space so parts fit",
+                  "Cleaning your desk"
+                ],
+                "answer": 0,
+                "explain": "Room to slide in."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Designers solve real problems for real people. Let's find one!"
+            },
+            {
+              "kind": "ask",
+              "text": "Is something annoying at home? Pencils rolling away? Cables getting tangled? Who has that problem?"
+            },
+            {
+              "kind": "do",
+              "text": "Measure the objects involved with a ruler in millimetres. Write the numbers down."
+            },
+            {
+              "kind": "do",
+              "text": "Sketch three different ideas on paper before you open CAD."
+            },
+            {
+              "kind": "ask",
+              "text": "Which idea solves the problem best? Why?"
+            },
+            {
+              "kind": "say",
+              "text": "Remember: add about 1 mm of extra space so parts fit. That's called clearance!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-5-osce-name-keychain",
+          "title": "The Custom Keychain Commission",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Tinkercad (or similar) open on the Mac with his account. A ruler. You play a customer ordering a keychain.",
+          "scenario_prompt": "Say: 'I'd like a keychain with my initial on it, no longer than 50 mm, with a hole for the key ring. Design it for me and explain each shape you used.'",
+          "materials": [
+            "Mac with a kid-friendly CAD tool (e.g. Tinkercad)",
+            "Ruler",
+            "A real key ring to measure"
+          ],
+          "twist_question": "'My key ring is thicker than I thought: 4 mm. Will it fit through your hole? Fix the design if not.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Correct use of solids, a hole and grouping, within 50 mm?",
+              "max": 2,
+              "levels": {
+                "0": "Missing the hole or way over size.",
+                "1": "Works, with help on grouping or size.",
+                "2": "Grouped with a working hole, within size."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he measure and adjust the hole for the 4 mm ring with clearance?",
+              "max": 2,
+              "levels": {
+                "0": "Ignored the change.",
+                "1": "Resized without clearance.",
+                "2": "Resized to about 5 mm or more with clearance."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain each shape and the measurements?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Named shapes, not sizes.",
+                "2": "Explained shapes and sizes in mm."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-6-3d-printing",
+      "title": "3D Printing & the Engineering Loop",
+      "summary": "How a 3D printer builds layer by layer, why overhangs need support, and the engineer's loop of print, test and improve.",
+      "big_idea": "First versions are supposed to have problems. Engineers test, learn and improve.",
+      "quarter": 4,
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-1 Ask questions and define a simple problem"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-3 Compare two objects designed to solve the same problem"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-3 Plan fair tests to improve a model or prototype (stretch)"
+        },
+        {
+          "framework": "ISTE",
+          "ref": "1.4 Innovative designer"
+        },
+        {
+          "framework": "CSTA",
+          "ref": "1B-AP-13 Iterative development with feedback (stretch)"
+        },
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 2–3 Thinking and Working Scientifically"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Design cycle"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "digital-6-1-printer-safety-sustainability",
+          "title": "Safe and Smart Making",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "safety",
+            "sustainability",
+            "materials",
+            "maker_responsibility"
+          ],
+          "interest_tags": [
+            "inventions",
+            "nature"
+          ],
+          "prerequisites": [
+            "digital-6-2-layer-by-layer"
+          ],
+          "spark": {
+            "hook": "A 3D printer nozzle gets hotter than boiling water. And every failed print is a bit of plastic. How do makers stay safe and kind to the planet?",
+            "concept": "A 3D printer's **nozzle** gets about **200 °C**, twice as hot as boiling water, and the **bed** gets hot too. Safety rules: **hands off** while it prints, let parts **cool** before removing them, keep **long hair** and loose sleeves away, and make sure the room has **fresh air**. Smart makers also think about **waste**. Ask: **Do I really need to print this?** Test small first (a **test piece** uses less plastic), use **less infill** when strength doesn't matter, and save failed prints for recycling. **PLA** plastic is made from plants, but it still doesn't rot in a backyard, so it's not a reason to waste it.",
+            "narration": "A 3D printer nozzle gets hotter than boiling water. And every failed print is a bit of plastic. How do makers stay safe and kind to the planet? A 3D printer's nozzle gets about 200 °C, twice as hot as boiling water, and the bed gets hot too. Safety rules: hands off while it prints, let parts cool before removing them, keep long hair and loose sleeves away, and make sure the room has fresh air. Smart makers also think about waste. Ask: Do I really need to print this? Test small first (a test piece uses less plastic), use less infill when strength doesn't matter, and save failed prints for recycling. PLA plastic is made from plants, but it still doesn't rot in a backyard, so it's not a reason to waste it.",
+            "parent_tip": "If you don't own a printer, the same rules apply at a library makerspace. Keep the checklist where he can see it.",
+            "cpa": {
+              "concrete": "Write and post a Maker's Checklist next to the printer.",
+              "pictorial": "Compare a full print with a small test piece: which used less plastic?",
+              "abstract": "Safe: hands off, cool first, fresh air. Smart: test small, waste less."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "When is it safe to take a print off the printer?",
+                "choices": [
+                  "After it has finished and cooled down",
+                  "While it is still printing",
+                  "As soon as you see it"
+                ],
+                "answer": 0,
+                "hint": "What temperature is the nozzle?",
+                "explain": "Hot plastic and metal burn."
+              },
+              {
+                "kind": "choice",
+                "prompt": "About how hot does the nozzle get?",
+                "choices": [
+                  "About 200 °C, twice as hot as boiling water",
+                  "As warm as a bath",
+                  "Cold"
+                ],
+                "answer": 0,
+                "explain": "Very hot!"
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is a smart way to waste less plastic?",
+                "choices": [
+                  "Print a small test piece first",
+                  "Print everything three times",
+                  "Throw away every first try"
+                ],
+                "answer": 0,
+                "explain": "Test small."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Safe making or not safe?",
+                "buckets": [
+                  {
+                    "label": "Safe",
+                    "items": [
+                      "Waiting for parts to cool",
+                      "Tying back long hair"
+                    ]
+                  },
+                  {
+                    "label": "Not safe",
+                    "items": [
+                      "Touching the nozzle",
+                      "Reaching in while it prints"
+                    ]
+                  }
+                ],
+                "explain": "Hands off while it's hot."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain two safety rules and one way to waste less plastic when 3D printing.",
+                "look_for": [
+                  "Two safety rules",
+                  "One way to reduce waste",
+                  "Gives a reason"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Before you print, ask yourself…",
+                "choices": [
+                  "Do I really need this?",
+                  "What colour is the printer?"
+                ],
+                "answer": 0,
+                "explain": "Think before you print."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "3D printers are amazing, and also hot! Let's learn to make things safely and smartly."
+            },
+            {
+              "kind": "say",
+              "text": "The nozzle gets twice as hot as boiling water. So the rule is: hands off while it prints!"
+            },
+            {
+              "kind": "ask",
+              "text": "When is it safe to take your print off the printer?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a \"Maker's Checklist\" with three safety rules and three ways to waste less plastic."
+            },
+            {
+              "kind": "ask",
+              "text": "Before printing, ask: Do I really need this? Could I test a tiny piece first?"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a failed print or a broken toy. Could it be recycled or reused for something else?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-6-2-layer-by-layer",
+          "title": "Layer by Layer",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "3d_printing",
+            "layers",
+            "slicing",
+            "safety"
+          ],
+          "interest_tags": [
+            "robots",
+            "inventions"
+          ],
+          "prerequisites": [
+            "digital-5-3-shapes-and-holes"
+          ],
+          "spark": {
+            "hook": "A 3D printer is like a super-precise hot-glue gun on a robot arm. It draws one thin layer, rises a tiny bit, and draws the next, hundreds of times.",
+            "concept": "Most home 3D printers melt plastic filament (often PLA, made from plants like corn) and squeeze it through a hot nozzle. Slicer software cuts your 3D model into hundreds of thin layers (around 0.2 mm each) and writes instructions for the printer: an algorithm! More layers = smoother but slower. Safety: the nozzle and bed get very hot; only grown-ups touch them while printing.",
+            "narration": "A 3D printer builds your design one thin layer at a time, from the bottom up, like stacking hundreds of paper-thin pancakes. The slicer software tells it exactly where to go.",
+            "parent_tip": "If you don't own a printer, many libraries and maker spaces offer printing, or an online print service can mail it."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 3D printer builds objects…",
+                "choices": [
+                  "Layer by layer from the bottom up",
+                  "All at once like a photo"
+                ],
+                "answer": 0,
+                "explain": "Thin layers stack up."
+              },
+              {
+                "kind": "number",
+                "prompt": "Each layer is 0.2 mm thick. How many layers make a 10 mm tall model?",
+                "answer": 50,
+                "hint": "How many 0.2s fit in 1 mm? Then multiply.",
+                "explain": "5 layers per mm × 10 mm = 50."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What does slicer software do?",
+                "choices": [
+                  "Cuts the model into layers and writes printer instructions",
+                  "Cuts the plastic with a knife"
+                ],
+                "answer": 0,
+                "explain": "It's the printer's algorithm."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which part should only grown-ups touch during printing?",
+                "choices": [
+                  "The hot nozzle and bed",
+                  "The finished print after cooling"
+                ],
+                "answer": 0,
+                "explain": "They get very hot."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "PLA filament is made from…",
+                "choices": [
+                  "Plants like corn",
+                  "Metal"
+                ],
+                "answer": 0,
+                "explain": "A plant-based plastic."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A 3D printer builds things like a stack of super thin pancakes!"
+            },
+            {
+              "kind": "do",
+              "text": "Make a tiny tower from coins or paper circles, one layer at a time."
+            },
+            {
+              "kind": "ask",
+              "text": "How many layers did your tower need? What if each layer were thinner?"
+            },
+            {
+              "kind": "say",
+              "text": "Printers melt plastic and squeeze it out in layers about 0.2 mm thick. That's thinner than two sheets of paper!"
+            },
+            {
+              "kind": "say",
+              "text": "The slicer program cuts your model into layers and writes the printer's instructions. That's an algorithm!"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do you think thinner layers look smoother but take longer?"
+            }
+          ]
+        },
+        {
+          "slug": "digital-6-3-overhangs-supports",
+          "title": "Overhangs, Supports & Orientation",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 15,
+          "concept_tags": [
+            "3d_printing",
+            "overhangs",
+            "supports",
+            "gravity"
+          ],
+          "interest_tags": [
+            "architecture",
+            "dragons"
+          ],
+          "prerequisites": [
+            "digital-6-2-layer-by-layer",
+            "science-2-2-gravity-friction"
+          ],
+          "spark": {
+            "hook": "Try to print a letter T standing up. The arms of the T would be printed in mid-air. Gravity has something to say about that.",
+            "concept": "Each layer must sit on something below it. Parts that stick out over nothing are overhangs. Gentle slopes (less than about 45°) print fine because each layer overlaps the one below; steep overhangs droop. Solutions: add temporary supports that you snap off afterwards, or rotate (orient) the model so it prints flat. A T laid flat on its back prints perfectly.",
+            "narration": "Every layer needs something underneath it. If part of your design sticks out over thin air, it will droop! We can add supports, or lie the model down flat.",
+            "parent_tip": "Stack Lego bricks to show it: you can step each layer out a little, but not a lot."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why does a steep overhang droop when printing?",
+                "choices": [
+                  "The new layer has nothing underneath to sit on",
+                  "The plastic is too cold"
+                ],
+                "answer": 0,
+                "explain": "Gravity pulls soft plastic down."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Best way to print a letter T?",
+                "choices": [
+                  "Lie it flat on its back",
+                  "Stand it upright with no supports"
+                ],
+                "answer": 0,
+                "explain": "Flat means no overhangs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Supports are…",
+                "choices": [
+                  "Temporary pieces you snap off afterwards",
+                  "Part of the final design"
+                ],
+                "answer": 0,
+                "explain": "Scaffolding for printing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which slope usually prints without supports?",
+                "choices": [
+                  "A gentle 30° slope",
+                  "A flat shelf sticking straight out"
+                ],
+                "answer": 0,
+                "explain": "Gentle slopes overlap each layer."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "An 'overhang' is…",
+                "choices": [
+                  "A part sticking out over nothing",
+                  "The bottom layer"
+                ],
+                "answer": 0,
+                "explain": "It hangs over empty space."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every layer needs something underneath it. Let's see why!"
+            },
+            {
+              "kind": "do",
+              "text": "Build a T shape from LEGO bricks standing up. Now try to add the arms without anything underneath them."
+            },
+            {
+              "kind": "ask",
+              "text": "What happens to parts that stick out over nothing? That's an overhang!"
+            },
+            {
+              "kind": "do",
+              "text": "Now lay the T flat on its back. Does every piece have something underneath?"
+            },
+            {
+              "kind": "ask",
+              "text": "Turning the model is called orientation. When could you add supports instead?"
+            },
+            {
+              "kind": "say",
+              "text": "Gentle slopes print fine. Steep overhangs droop. Smart makers rotate first, then add supports only if they must!"
+            }
+          ]
+        },
+        {
+          "slug": "digital-6-4-print-test-improve",
+          "title": "Print, Test, Improve",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering_design",
+            "iteration",
+            "testing",
+            "growth_mindset"
+          ],
+          "interest_tags": [
+            "inventions",
+            "games"
+          ],
+          "prerequisites": [
+            "digital-6-3-overhangs-supports",
+            "digital-5-4-design-for-purpose"
+          ],
+          "spark": {
+            "hook": "The first version of almost every great invention didn't work quite right. That's not failure. That's Version 1.",
+            "concept": "Engineers work in a loop: design, build (print), test, learn, improve. A test should check the goal ('Does the stand hold a phone at a good angle?'). Write down what happened and change one thing at a time for Version 2, just like a fair test in science. Save every version's file ('stand-v1', 'stand-v2') so you can compare.",
+            "narration": "Design it. Print it. Test it. Learn from it. Make it better. Then do it again! That's how engineers turn good ideas into great ones.",
+            "parent_tip": "Celebrate the first failed print out loud and take a photo of it for the app's journal."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the engineering loop in order.",
+                "items": [
+                  "Design",
+                  "Print (build)",
+                  "Test",
+                  "Learn what went wrong",
+                  "Improve for the next version"
+                ],
+                "explain": "And then repeat."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Your phone stand tips over. What's the best next step?",
+                "choices": [
+                  "Figure out why, then change one thing (like a wider base)",
+                  "Change everything at once",
+                  "Give up"
+                ],
+                "answer": 0,
+                "explain": "One change at a time shows what worked."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why save 'stand-v1' and 'stand-v2' as separate files?",
+                "choices": [
+                  "To compare versions and go back if needed",
+                  "To use more storage"
+                ],
+                "answer": 0,
+                "explain": "Versions record your learning."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell me about something you built that didn't work the first time. What did you change?",
+                "look_for": [
+                  "Describes the problem",
+                  "Describes a specific change",
+                  "Shows a positive attitude to the mistake"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In engineering, a first version that has problems is…",
+                "choices": [
+                  "Normal and useful",
+                  "A total failure"
+                ],
+                "answer": 0,
+                "explain": "It teaches you what to fix."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Engineers never stop at Version 1. They test, learn and make it better!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at your print. Test it: does it do the job it was made for?"
+            },
+            {
+              "kind": "ask",
+              "text": "What worked? What didn't? Write it down."
+            },
+            {
+              "kind": "do",
+              "text": "Change ONE thing for Version 2, like making it thicker or wider. Save it as a new file, like \"stand-v2\"."
+            },
+            {
+              "kind": "ask",
+              "text": "Why change only one thing at a time? What science test is that like?"
+            },
+            {
+              "kind": "say",
+              "text": "Every version teaches you something. That's the engineering loop!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "digital-6-osce-phone-stand",
+          "title": "The Phone Stand Challenge",
+          "minutes": 10,
+          "xp": 30,
+          "setup": "He designs and prints (or you print for him) a small phone or tablet stand. Have a phone, a ruler and the v1 print ready. Takes two sessions: design and print, then this station.",
+          "scenario_prompt": "Say: 'Test your Version 1 stand with my phone. Does it hold it? Is the angle good for watching a video? Tell me what works and what you'd improve.'",
+          "materials": [
+            "Printed v1 stand",
+            "A phone (in a case)",
+            "Ruler",
+            "CAD design files v1 and v2"
+          ],
+          "twist_question": "'Now I want to use it for a video call, so it must hold the phone sideways (landscape) too. What would you change in Version 2?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Does the stand work, and did he design it with printing in mind (flat base, few overhangs)?",
+              "max": 2,
+              "levels": {
+                "0": "Doesn't hold the phone or failed to print.",
+                "1": "Works partly.",
+                "2": "Holds the phone and was designed to print well."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he propose a sensible v2 change for landscape use?",
+              "max": 2,
+              "levels": {
+                "0": "No idea.",
+                "1": "A vague idea.",
+                "2": "A specific, measured change (wider slot, longer lip)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain the test, what he learned and why v2 is better?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Explained what happened.",
+                "2": "Explained test, lesson and reasoning for v2."
+              }
+            }
+          ],
+          "extension": "Test v1 and v2 with three different phones and record which works best in a table."
+        }
+      ]
+    }
+  ]
+}

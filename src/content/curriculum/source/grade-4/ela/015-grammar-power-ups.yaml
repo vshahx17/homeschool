@@ -1,0 +1,102 @@
+t: Grammar Power-Ups
+id: grammar-power-ups
+qtr: 1
+idea: Precise grammar lets you say exactly what you mean, from actions still happening, to how sure you are, to which word you really need.
+std: ['CCSS: L.4.1a Relative pronouns and adverbs', 'CCSS: L.4.1f Fragments and run-ons', 'CCSS: L.4.2b–c Commas and quotation marks', 'CCSS: L.4.1.B Form and use the progressive verb tenses', 'CCSS: L.4.1.C Use modal auxiliaries to convey various conditions', 'CCSS: L.4.1.D Order adjectives within sentences according to conventional patterns', 'CCSS: L.4.1.G Correctly use frequently confused words', 'Cambridge Primary English: Stage 5 Grammar and punctuation', 'MCT (approach): Grammar Voyage']
+sum: Progressive tenses and modal verbs, the hidden rule for ordering adjectives, and the commonly confused words that trip up even adults.
+p:
+- t: Ongoing Actions & How Sure You Are
+  id: progressive-modals
+  d: 3
+  m: 14
+  tags: [grammar, verbs, progressive_tense, modals]
+  int: [adventure, sports]
+  hook: '"I run." "I am running." "I might run." "I must run!" Same verb, but each one tells you something different. What?'
+  idea: '**Progressive tenses** show an action **in progress**, using a form of **be** + **-ing**: past `I **was** running`, present `I **am** running`, future `I **will be** running`. Use them when an action is ongoing or interrupted ("I **was reading** when the phone rang"). **Modal verbs** are helpers that show **how likely**, **possible** or **necessary** something is: `can` / `could` (ability), `may` / `might` (possibility, permission), `should` (advice), `must` (necessity), `will` / `would`. "You **might** win" is less sure than "You **will** win".'
+  k: [Helper verbs can change time and certainty. Let's play with them!, 'do: Say what you are doing right now with "I am ___ing". Then what you were doing an hour ago with "I was ___ing".', 'ask: What do the -ing verbs tell us that "I read" doesn''t?', 'do: Finish this sentence five ways: "Tomorrow it ___ rain." Use will, might, could, should and must.', 'ask: Which one sounds most sure? Which one sounds least sure?', 'do: Write a sentence where one action interrupts another: "I was ___ when ___."']
+  cpa: ['Act out: freeze mid-action and describe it in the progressive.', Certainty line from 'might' to 'must'., be + -ing; modal + verb.]
+  tip: The certainty line (might → may → could → should → will → must) is a great visual. CCSS L.4.1.B–C.
+  pre: ['ela:verb-tenses']
+  q: ['? Which sentence is in the past progressive? | I ran. | *I was running. | I will run. :: was + -ing.', '? "I ___ reading when the bell rang." | am | *was | will :: Past action interrupted. ;; When did the bell ring?', '? Which modal shows the action is necessary? | might | *must | could :: Must = no choice.', '? Which is least certain? | It will snow. | *It might snow. | It must snow. :: Might is a maybe.', '@ Write a sentence using a progressive tense and another using a modal verb, and explain each. | Correct progressive | Correct modal | Explains the meaning']
+  r: ['? "Will be swimming" is… | *Future progressive | Past progressive :: Future + ongoing.']
+- t: The Secret Order of Adjectives
+  id: adjective-order
+  d: 3
+  m: 12
+  tags: [grammar, adjectives, word_order, language_patterns]
+  int: [puzzles, food]
+  hook: '"A red big old ball" sounds strange. "A big old red ball" sounds right. You knew it, but do you know the rule you''re following?'
+  idea: 'English speakers put adjectives in a hidden order: **Opinion → Size → Age → Shape → Colour → Origin → Material → Purpose**, then the **noun**. "A **lovely little old round red Italian wooden** sleeping box"! A memory trick: **OSASCOMP**. You rarely use more than two or three, but the order still matters: "a **lovely old** house" sounds right and "an old lovely house" sounds odd. Native speakers learn this by ear; knowing the rule helps editing and helps people learning English.'
+  k: [You follow a secret rule about adjectives every day without knowing it. Let's uncover it!, 'ask: Which sounds right: "a red big ball" or "a big red ball"? Why?', 'The secret order is: opinion, size, age, shape, colour, origin, material, purpose. Try saying OSASCOMP!', 'do: Write adjective cards: lovely, little, old, round, red, Italian, wooden. Arrange them before the word "box".', 'ask: Does your order match OSASCOMP? Read it aloud. Does it sound right?', 'do: Describe your favourite toy using three adjectives in the right order.']
+  cpa: [Shuffle adjective cards and arrange them in order., OSASCOMP chart with one example per column., 'Opinion, size, age, shape, colour, origin, material, purpose + noun.']
+  tip: 'Kids learning English as a second language find this especially useful. Make it a game: whoever builds the longest correct chain wins. CCSS L.4.1.D.'
+  q: ['? Which is in the usual order? | a red big ball | *a big red ball | a ball big red :: Size before colour.', '? Which is in the usual order? | *a beautiful old wooden chair | a wooden old beautiful chair | an old wooden beautiful chair :: Opinion, age, material.', '> Put the adjectives in order before "car". | shiny | small | blue | German :: Opinion, size, colour, origin.', '? In OSASCOMP, what does C stand for? | Cost | *Colour | Cute :: Opinion, Size, Age, Shape, Colour…', '@ Describe an object with three adjectives in the correct order and explain the order. | Three adjectives | Correct order | Names the categories']
+  r: ['? Colour usually comes… | *After size | Before opinion :: Size → colour.']
+- t: Who, Whose, Which & That
+  id: relative-pronouns-adverbs
+  d: 4
+  m: 12
+  tags: [grammar, relative_pronouns, clauses, sentence_combining]
+  int: [people, animals, stories]
+  hook: '"I have a friend. My friend has a parrot. The parrot can talk." Three choppy sentences. Can you make one smooth sentence?'
+  idea: '**Relative pronouns** (*who, whose, which, that*) and **relative adverbs** (*where, when, why*) start clauses that add information about a noun. Use **who** for people (*the girl who won*), **whose** for ownership (*the boy whose dog barked*), **which** or **that** for things (*the book that I borrowed*), **where** for places, **when** for times. They let you **combine** choppy sentences: *I have a friend whose parrot can talk.*'
+  cpa: [Write 3 choppy sentences on strips; cut and glue them into one with a relative pronoun., 'Sort relative pronouns and adverbs by what they describe: people, things, places, times, reasons.', Noun + who/whose/which/that/where/when + extra information.]
+  k: [Let's glue choppy sentences together with special words!, 'do: Read: I have a friend. My friend has a parrot. The parrot can talk.', 'ask: Which word could join them? Try: I have a friend whose parrot can talk.', 'Who is for people, whose shows ownership, which and that are for things, where is for places, when is for times.', 'do: Combine: We visited a museum. The museum has a dinosaur skeleton.', 'ask: Why does ''the man which helped me'' sound wrong? Fix it.']
+  tip: L.4.1a. Builds on Grade 4 clause work; sentence combining is the payoff in his writing.
+  pre: [adjective-order, appositives-clauses-action]
+  q: ['? The girl ___ won the race is my cousin. | which | *who | whose | where :: People take who.', '? That''s the boy ___ dog chased the ball. | who | *whose | which | when :: Ownership.', '? Which sentence is correct? | The man which helped me was kind. | *The park where we play has a slide. | The day where we met was sunny. | The book who I read was long. :: Where for places. ;; Which word fits each noun?', '? Combine: ''I read a book. It was about sharks.'' | *I read a book that was about sharks. | I read a book who was about sharks. | I read a book where was about sharks. | I book read sharks. :: That for things.', '@ Combine two choppy sentences of your own with a relative pronoun. | Uses who/whose/which/that/where/when | Correct choice | One smooth sentence']
+  r: ['? Do you remember the day ___ we went to the beach? | *when | who | whose | which :: Times take when.']
+- t: Fragments, Run-Ons & Comma Splices
+  id: fragments-runons-splices
+  d: 4
+  m: 12
+  tags: [grammar, sentences, punctuation, editing]
+  int: [stories, sports]
+  hook: '"I love soccer, it''s my favourite sport." Looks fine? Many grown-up editors would circle it in red. What''s the problem?'
+  idea: 'A sentence needs a **subject and a verb** and must make a **complete thought**. A **fragment** is missing one: *Because it was raining.* A **run-on** jams two sentences together with nothing: *I love soccer it''s fun.* A **comma splice** joins two sentences with just a comma: *I love soccer, it''s fun.* Fix them by: a **full stop** (two sentences), a **comma + FANBOYS** (*, and*), a **subordinating word** (*because, although*), or a **semicolon** (;).'
+  cpa: [Read a paragraph with errors aloud; clap at each place your voice naturally stops., Fix the same comma splice four different ways., Two complete thoughts need more than a comma.]
+  k: [Some sentences are broken in sneaky ways. Let's become sentence repair experts!, 'ask: Is ''Because it was raining.'' a complete sentence? What''s missing?', 'do: Read ''I love soccer, it''s my favourite sport.'' Cover each half with your hand. Is each half a complete sentence?', Two complete sentences joined by just a comma is a comma splice., 'do: Fix it four ways: a full stop, comma + and, because, and a semicolon.', 'ask: Which fix sounds best? Why might a writer choose each one?']
+  tip: L.4.1f. Grade 2 met fragments and run-ons; comma splices and the semicolon fix are new.
+  pre: [relative-pronouns-adverbs, 'ela:complete-sentences-run-ons']
+  q: ['? ''Because the bus was late.'' is a | *fragment | complete sentence | comma splice | run-on :: Not a complete thought.', '? ''I love soccer, it is my favourite sport.'' is a | fragment | *comma splice | correct sentence | question :: Two sentences joined by only a comma.', '? Which fixes ''We were tired we went home''? | We were tired, we went home. | *We were tired, so we went home. | We were tired we, went home. | Tired home. :: Comma + FANBOYS. ;; Which version uses a joining word?', '? Which is a complete sentence? | When the bell rang. | Running down the hall. | *The bell rang. | After lunch. :: Subject + verb + complete thought.', '@ Fix ''The dog barked, the cat ran away'' in two different ways. | Two correct fixes | Explains each | Uses a full stop, conjunction or semicolon']
+  r: ['? A semicolon can join | *two complete sentences that are closely related | a word and a fragment | two fragments | a title and a name :: Like a soft full stop.']
+- t: Commas & Quotation Marks Like a Pro
+  id: commas-quotes-compound
+  d: 4
+  m: 12
+  tags: [punctuation, commas, quotations, dialogue]
+  int: [stories, people]
+  hook: '"Let''s eat Grandma!" vs. "Let''s eat, Grandma!" One comma saves Grandma. Where else do commas matter that much?'
+  idea: '**Commas** have jobs: before a **FANBOYS** joining two sentences (*I ran, but I missed the bus*); after **introductory words** (*Yesterday, we...*); in **lists** (*apples, pears, and plums*); and around the **name** of someone you''re talking to (*Let''s eat, Grandma!*). **Quotation marks** go around the **exact words** a person said or wrote. When quoting a text, copy it exactly and say where it came from: According to the article, "Octopuses have three hearts."'
+  cpa: [Write 5 silly sentences where a missing comma changes the meaning; act them out., Highlight every comma in a page of a book and label its job., 'Comma jobs: join, introduce, list, name.']
+  k: ['Commas can save lives! Well, at least Grandma''s.', 'ask: What''s the difference between ''Let''s eat Grandma!'' and ''Let''s eat, Grandma!''?', 'do: Find 5 commas in a book. Label each job: joining, introducing, list or name.', 'do: Write a sentence with a comma before ''but'', and one with an introductory word like ''Suddenly,''.', 'ask: When do we use quotation marks for a book, not a person?', 'do: Quote one exact sentence from an article and say where it came from.']
+  tip: L.4.2b–c. Grade 3 punctuated dialogue; now commas in compound sentences and quoting from sources (links to research writing).
+  pre: [fragments-runons-splices, 'ela:punctuating-dialogue']
+  q: ['? Which is correct? | I wanted to play but it rained. | *I wanted to play, but it rained. | I wanted, to play but it rained. | I, wanted to play but it rained. :: Comma before FANBOYS joining two sentences.', '? Which needs a comma for an introductory word? | *Suddenly the lights went out. | The lights went out. | Lights out. | They went out. :: Suddenly, the lights went out. ;; Which sentence starts with a word that sets the scene?', '? ''Let''s eat, Grandma!'' The comma shows | *you are talking to Grandma | Grandma is food | a list | a pause for no reason :: Direct address.', '? To quote a text you should | *copy the exact words in quotation marks and say where they came from | change the words | skip the quotation marks | only use your opinion :: Exact words + source.', '@ Write a sentence that quotes a fact from an article. | Uses quotation marks | Exact words | Names the source']
+  r: ['? Commas separate items in a | *list | single word | title | number :: Apples, pears, and plums.']
+- t: Commonly Confused Words
+  id: confused-words
+  d: 2
+  m: 12
+  tags: [spelling, homophones, usage, editing]
+  int: [puzzles, humour]
+  hook: '"Their going too the park to." Three mistakes in six words, and a spell-checker won''t catch any of them! Why not?'
+  idea: '**Homophones** sound the same but are spelled differently and mean different things, so spell-checkers miss them. Learn the big ones with tricks: **to** (direction: go to school) / **too** (also, or too much: it has an extra o, like extra) / **two** (2). **there** (place: here and there) / **their** (belongs to them: has "heir") / **they''re** (they are). **your** (belongs to you) / **you''re** (you are). **its** (belongs to it) / **it''s** (it is). Test contractions by **expanding**: if "it is" fits, use **it''s**.'
+  k: ['These words sound the same, but they mean totally different things. Let''s outsmart them!', 'Trick: if you can say "they are", use they''re. If it''s a place, use there (it has "here" inside). If it belongs to them, use their.', 'do: Fix this: "Their going too the park to." Read each word and test it.', 'ask: How did you know "too" should be "to"? What does the extra o in "too" mean?', 'do: Write one sentence that uses there, their and they''re correctly.', 'ask: Why can''t a spell-checker find these mistakes?']
+  cpa: [Homophone trick cards; a 'homophone hunt' in your own writing., 'Expand-the-contraction test: it''s → it is.', 'there/their/they''re, to/too/two, your/you''re, its/it''s.']
+  tip: Teach one pair per day and hunt for it in real writing. CCSS L.4.1.G.
+  q: ['? "___ going to the beach." | Their | There | *They''re :: They are going.', '? "I want to come ___!" | to | *too | two :: Too = also.', '? "The dog wagged ___ tail." | it''s | *its :: Belongs to it; "it is tail" doesn''t work. ;; Try saying "it is" instead.', '? "___ the best!" | Your | *You''re :: You are the best.', '@ Fix this sentence and explain each change: "Your going to love there new puppy, its so cute." | You''re | their | it''s, with explanations']
+  r: ['? Which means "belongs to them"? | *their | there | they''re :: Has "heir" in it.']
+o:
+- t: The Grammar Rescue Squad
+  id: grammar-rescue-squad
+  m: 10
+  set: A short 'email from a friend' with 8 planted errors (confused words, adjective order, wrong progressive or modal). Red pen.
+  ask: 'Say: ''This email needs rescuing before it''s sent! Find and fix all 8 errors and give the trick or rule for each.'''
+  mat: [Email with 8 errors, Red pen]
+  tw: '''Your friend says "Spell-check found nothing, so it''s perfect." What do you tell them?'''
+  r:
+  - {prompt: 'How many of the 8 errors were fixed correctly?', '0': 0–3., '1': 4–6., '2': 7–8.}
+  - {prompt: 'Did they explain a rule or trick for each fix?', '0': None., '1': Some., '2': Most fixes explained.}
+  - {prompt: 'Could they explain why spell-check misses these?', '0': No., '1': Partly., '2': Explains homophones are real words, so only meaning shows the error.: null}
+  ext: Make a homophone quiz for the family.

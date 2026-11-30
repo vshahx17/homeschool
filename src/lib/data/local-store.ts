@@ -1,5 +1,9 @@
 import type { Child, ChildInput } from "@/lib/types";
-import type { FamilyStore, FeedbackInput } from "./store";
+import { SUBJECT_SLUGS, type SubjectSlug } from "@/lib/curriculum/types";
+import * as engine from "@/lib/learning/engine";
+import type { LearningState, Mood, PacingMode } from "@/lib/learning/engine";
+import type { DiagnosticSubmission, FamilyStore, FeedbackInput, LumiLogEntry, LumiSettings } from "./store";
+import { DEFAULT_LUMI_SETTINGS } from "./store";
 import { PinLockedError } from "./store";
 
 const KEY = "lq:local-family:v1";
@@ -135,5 +139,97 @@ export class LocalStore implements FamilyStore {
     const state = read();
     state.feedback = [...(state.feedback ?? []), { ...input, at: new Date().toISOString() }].slice(-500);
     write(state);
+    // Same as the database trigger: a whole-session smiley nudges every subject's pacing.
+    if (input.context === "session") {
+      const l = readLearning(input.childId);
+      writeLearning(input.childId, engine.recordSessionMood(l, input.rating, SUBJECT_SLUGS.filter((s) => l.pacing[s])));
+    }
   }
+
+  async getLearning(childId: string) {
+    return readLearning(childId);
+  }
+
+  async recordPearlResult(childId: string, input: { slug: string; subject: SubjectSlug; score: number; mood?: Mood | null; isReview?: boolean }) {
+    return writeLearning(childId, engine.recordPearlResult(readLearning(childId), input));
+  }
+
+  async recordOsceResult(childId: string, input: { slug: string; subject: SubjectSlug; scores: { concept: number; transfer: number; articulation: number }; mood?: Mood | null }) {
+    const total = input.scores.concept + input.scores.transfer + input.scores.articulation;
+    return writeLearning(childId, engine.recordOsceResult(readLearning(childId), { slug: input.slug, subject: input.subject, total, mood: input.mood }));
+  }
+
+  async setPacingOverride(childId: string, subject: SubjectSlug, mode: PacingMode | null) {
+    return writeLearning(childId, engine.setOverride(readLearning(childId), subject, mode));
+  }
+
+  async setEntry(childId: string, subject: SubjectSlug, chapterSlug: string | null) {
+    return writeLearning(childId, engine.setEntry(readLearning(childId), subject, chapterSlug));
+  }
+
+  async completeDiagnostic(childId: string, input: DiagnosticSubmission) {
+    return writeLearning(childId, engine.applyPlacement(readLearning(childId), input.placement));
+  }
+
+  async getLumiSettings(childId: string) {
+    return { ...DEFAULT_LUMI_SETTINGS, ...readJson<Partial<LumiSettings>>(`lq:lumi-settings:${childId}:v1`, {}) };
+  }
+
+  async saveLumiSettings(childId: string, settings: LumiSettings) {
+    writeJson(`lq:lumi-settings:${childId}:v1`, settings);
+  }
+
+  async logLumi(childId: string, entry: Omit<LumiLogEntry, "id" | "at" | "seen">) {
+    const key = `lq:lumi-log:${childId}:v1`;
+    const log = readJson<LumiLogEntry[]>(key, []);
+    log.push({ ...entry, id: uuid(), at: new Date().toISOString(), seen: false });
+    writeJson(key, log.slice(-500));
+  }
+
+  async listLumiLog(childId: string, limit = 200) {
+    return readJson<LumiLogEntry[]>(`lq:lumi-log:${childId}:v1`, []).slice(-limit).reverse();
+  }
+
+  async markLumiSeen(childId: string, ids: string[]) {
+    const key = `lq:lumi-log:${childId}:v1`;
+    const set = new Set(ids);
+    writeJson(key, readJson<LumiLogEntry[]>(key, []).map((e) => (set.has(e.id) ? { ...e, seen: true } : e)));
+  }
+}
+
+function readJson<T>(key: string, fallback: T): T {
+  try {
+    const raw = window.localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function writeJson(key: string, value: unknown) {
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    /* storage full or blocked */
+  }
+}
+
+const learningKey = (childId: string) => `lq:learning:${childId}:v1`;
+
+function readLearning(childId: string): LearningState {
+  try {
+    const raw = window.localStorage.getItem(learningKey(childId));
+    return raw ? { ...engine.emptyLearningState(), ...(JSON.parse(raw) as LearningState) } : engine.emptyLearningState();
+  } catch {
+    return engine.emptyLearningState();
+  }
+}
+
+function writeLearning(childId: string, state: LearningState): LearningState {
+  try {
+    window.localStorage.setItem(learningKey(childId), JSON.stringify(state));
+  } catch {
+    /* storage blocked: keep going in memory */
+  }
+  return state;
 }

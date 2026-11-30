@@ -1,0 +1,76 @@
+t: Life Cycles & Inheritance
+id: life-cycles
+qtr: 1
+idea: Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.
+std: ['NGSS: 3-LS1-1 Life cycles', 'NGSS: 3-LS3-1 Inherited traits', 'NGSS: 3-LS3-2 Environment affects traits', 'Cambridge Primary Science: Stage 4 Biology — life cycles', 'Singapore Primary Science: Cycles — life cycles of plants and animals', 'IB PYP: Who We Are']
+p:
+- t: Life Cycles Compared
+  d: 2
+  tags: [life_cycles, metamorphosis, biology]
+  int: [animals, nature]
+  hook: A caterpillar becomes a butterfly. A tadpole becomes a frog. A puppy just... gets bigger. Why so different?
+  idea: 'All organisms are **born, grow, reproduce and die**. Some go through **metamorphosis** (complete: egg → larva → pupa → adult; incomplete: egg → nymph → adult). Mammals grow without changing form.'
+  cpa: [Raise butterflies from a kit or observe tadpoles., Draw three life-cycle wheels side by side., Compare stages in a table.]
+  k: ['Every living thing has a life story: born, grow, reproduce, die!', 'do: Draw a frog''s life cycle in a circle: egg, tadpole, froglet, frog.', 'do: Now draw a human or dog life cycle. How many stages?', 'ask: Which animal changes shape completely? Which just grows bigger?', 'Big shape changes are called metamorphosis, like a caterpillar becoming a butterfly!', 'ask: Is a plant''s life cycle a circle too? What starts it again?']
+  tip: A butterfly kit in spring is unforgettable. Keep a daily observation journal.
+  q: ['> Order a butterfly''s life cycle | Egg | Larva (caterpillar) | Pupa (chrysalis) | Adult :: Complete metamorphosis.', '? Which goes through incomplete metamorphosis? | butterfly | *grasshopper | dog | frog :: Egg → nymph → adult.', '? What do ALL life cycles include? | metamorphosis | *birth, growth, reproduction and death | eggs | wings :: The universal stages.']
+  r: ['? A tadpole is a stage in the life cycle of a | fish | *frog | snake | bird :: Frogs metamorphose.']
+  id: life-cycles-compared
+- t: From Flower to Fruit
+  id: plant-life-cycle
+  d: 3
+  m: 13
+  tags: [life_cycles, plants, reproduction, seeds]
+  int: [gardening, food, nature]
+  hook: Every apple you've ever eaten started as a flower. How does a flower turn into a fruit, with seeds that can grow a whole new tree?
+  idea: 'A flowering plant''s life cycle: **seed → germination → seedling → adult plant → flower → pollination → fertilisation → fruit and seeds → dispersal**, and round again. **Pollination** moves pollen from the **stamen** to the **pistil**. Then the flower''s **ovary** swells into a **fruit** that protects the seeds. That''s why tomatoes, cucumbers and peppers are botanically **fruits**. Plants also need the right conditions to **germinate**: water, warmth and air (but most seeds don''t need light yet).'
+  cpa: [Dissect a flower and a fruit (apple, tomato) side by side; find the ovary and seeds., Germinate bean seeds in a clear jar with wet paper towel; draw them every 2 days., Draw the cycle as a circle with 8 stages.]
+  k: [Every fruit was once a flower. Let's prove it!, 'do: Cut an apple or tomato in half. Find the seeds. Then look closely at a flower and find its centre.', 'ask: How might the middle of the flower turn into the fruit?', Pollen travels from one flower part to another. Then the bottom of the flower swells into a fruit that protects the seeds., 'do: Put 3 bean seeds in a jar with wet paper towel. Draw them every 2 days.', 'ask: Is a tomato a fruit or a vegetable? Use what you learned to decide!']
+  tip: Grade 2 covered plant parts, seed travel and pollinators separately; this joins them into one cycle (NGSS 3-LS1-1, Singapore P3 cycles).
+  pre: [life-cycles-compared, 'science:pollinators', 'science:seed-dispersal']
+  q: ['> Put the plant life cycle in order | Seed germinates | Seedling grows | Adult plant flowers | Flower is pollinated | Fruit with seeds forms', '? A fruit develops from the flower''s | petals | *ovary | leaves | roots :: The ovary swells.', '? Botanically, a tomato is a fruit because | *it grows from a flower and holds seeds | it is red | it is sweet | it grows on a vine :: Fruits contain seeds. ;; Where do the seeds come from?', '? Most seeds need ___ to germinate. | *water, warmth and air | darkness and ice | soil and salt | only light :: Light comes later for leaves.', '@ Explain how an apple tree''s flower becomes an apple. | Pollination | Ovary becomes fruit | Seeds inside']
+  r: ['? Moving pollen between flowers is called | *pollination | germination | dispersal | photosynthesis :: Often done by bees.']
+- t: Traits from Parents
+  d: 3
+  tags: [inheritance, traits, genetics]
+  int: [animals]
+  hook: Why does a kitten look like its mother but not exactly like her? And why do siblings look different?
+  idea: '**Inherited traits** come from parents (eye colour, fur pattern, leaf shape). Offspring get a **mix** from both parents, so siblings vary. **Learned behaviours** (riding a bike) are not inherited.'
+  k: ['Why do you look a bit like your family? Let''s find out!', 'do: Look at family photos. Find one trait you share with a parent or grandparent.', 'ask: Did you learn that trait, or were you born with it?', Traits you're born with are inherited. Skills like riding a bike are learned!, 'do: Make a two-column list: inherited traits and learned skills.', 'ask: Why might brothers and sisters look different even with the same parents?']
+  tip: Look at family photos together. Which traits come from which side?
+  q: ['~ Sort traits | Inherited: eye colour, curly hair, flower colour / Learned: speaking French, riding a bike, a dog fetching :: Learned behaviours come from practice.', '? Siblings look different because | *each gets a different mix from parents | they eat differently | they''re different ages | luck only :: Inheritance mixes traits.', '@ Name a trait you inherited and one you learned. | One inherited trait | One learned skill | Explains the difference']
+  r: ['? A parrot saying words is | inherited | *learned | both | neither :: It''s taught.']
+  id: traits-from-parents
+- t: 'No Two Alike: Variation in a Species'
+  id: variation-in-species
+  d: 3
+  m: 14
+  tags: [variation, inheritance, traits, data, measurement]
+  int: [animals, nature, food]
+  hook: All the peas in a pod came from the same parents. Are they all exactly the same size? Let's measure and find out.
+  idea: Living things of the **same kind** (a species) share many traits, but they're **not identical**. That difference is called **variation**. Siblings get different mixes of their parents' traits, so kittens in one litter can have different fur. Scientists study variation by **measuring many individuals** and making a **graph**. Usually most are near the middle, with a few very small and a few very large. Variation matters because some differences can help an individual survive.
+  cpa: [Measure 15 leaves or seeds and plot them., 'Line plot showing most in the middle, a few at each end.', 'Same species, different traits = variation.']
+  k: [Even things from the same family aren't exactly alike. Let's prove it with data!, 'do: Measure 15 beans, peas or leaves from the same plant to the nearest millimetre or centimetre.', 'do: Make a line plot: put an X above each length.', 'ask: Are they all the same? Where are most of them? Are there any very small or very big ones?', That difference is called variation. Every living kind has it!]
+  tip: Reuse Grade 3 math line plots. NGSS 3-LS3-1 asks students to use data to show offspring vary.
+  pre: [traits-from-parents, 'math:line-plots-measuring-data']
+  q: ['? What is variation? | *Differences between living things of the same kind | Animals moving to a new place | A type of fossil :: Same kind, small differences.', '? Why do kittens in the same litter look different? | *Each gets a different mix of traits from the parents | Some are not related | They chose their colours :: Mixing of parents'' traits. ;; Where do traits come from?', '? On a line plot of 30 bean lengths, where are most beans usually found? | *Near the middle | At the very ends | Spread perfectly evenly :: Most are average.', '# Leaves measured 4, 6, 5, 5, 7 and 5 cm. What length appears most often? = 5 cm :: Three leaves are 5 cm.', '@ Explain how you would show that seeds from one plant vary. | Measure many seeds | Record in a table or line plot | Describe the spread']
+  r: ['? Siblings are… | *Similar but not identical | Exactly the same :: Variation.']
+- t: Nature and Nurture
+  d: 3
+  tags: [environment, traits, variation]
+  int: [plants, nature]
+  hook: Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different!
+  idea: 'Traits can be **influenced by the environment**: plants in shade grow taller and paler; flamingos are pink from their food; hydrangea flower colour depends on soil. Genes set the range; the environment acts within it.'
+  cpa: [Grow bean plants in sun and shade and measure weekly., Graph the heights over 3 weeks., 'Same genes, different environment → different traits.']
+  k: ['Your genes set the starting point, but your surroundings matter too!', 'do: Plant two bean seeds. Put one in the sun and one in a shady spot. Water them the same.', 'ask: Make a prediction: will they grow the same?', 'do: Measure both every few days and record it.', 'ask: Flamingos are pink because of the shrimp they eat. Is pink colour inherited or from the environment?']
+  tip: The bean experiment takes 3 weeks. Start it now and check in during later Pearls.
+  q: ['? Flamingos are pink because of | their genes only | *the shrimp and algae they eat | the sun | painting :: Diet affects colour.', '? In the bean test, what must stay the same? | the light | *the seeds, water and soil | the height | the date :: Only the light changes.', '@ Why might two twins have different heights? | Same genes | Different food, sleep or health | Environment matters']
+  r: ['? A trait affected by the environment: | eye colour | *a plant''s height in shade | blood type | number of legs :: Environment shapes growth.']
+  id: nature-nurture
+o:
+- t: The Seed Bank Detective
+  set: Show photos (or real plants) of two bean plants — one tall and pale, one short and green.
+  ask: 'A gardener says these two plants must be different species because they look so different. Investigate: what could cause the difference, and how would you test it?'
+  mat: [Two plant photos or real plants, Paper for a test plan]
+  tw: The gardener plants seeds from the tall plant in the sun. They grow short and green. What does that tell you?
+  r: [Identifies light as an environmental cause., Uses the twist to show the trait wasn't inherited., Designs a fair test with one variable.]

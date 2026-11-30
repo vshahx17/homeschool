@@ -1,0 +1,72 @@
+t: 3D Modeling (CAD)
+id: 3d-modeling
+qtr: 3
+idea: Complex objects are built by adding and subtracting simple shapes, measured precisely in three dimensions.
+std: ['NGSS: K-2-ETS1-2 Develop a simple sketch, drawing or physical model to show how a shape helps an object function', 'CCSS: 2.MD.A.1 Measure length using appropriate tools', 'CCSS: K.G / 1.G Compose 3D shapes (extended)', 'ISTE: 1.4 Innovative designer', 'Cambridge Primary Mathematics: Stage 2 Geometry — 3D shapes', 'IB PYP: Design cycle']
+sum: 'Design objects on screen in three dimensions with a kid-friendly CAD tool such as Tinkercad: views, millimetres, combining shapes, cutting holes and designing for a real purpose.'
+p:
+- t: Every Object Was Designed
+  id: everyday-objects-designed
+  d: 2
+  m: 12
+  tags: [design_thinking, structure_function, materials, reverse_engineering]
+  int: [inventions, home]
+  hook: Somebody decided your toothbrush should be that long, that bendy and that shape. Why?
+  idea: 'Almost everything around you was **designed** by someone who had a **problem** to solve and a **user** in mind. Designers choose the **shape** for the job (a cup has a handle so hot drinks don''t burn your hand), the **size** for the user (kids'' scissors are smaller), and the **material** for the purpose (rubber grips don''t slip, metal is strong). Looking closely at an object and asking **why** it''s made that way is called **reverse engineering**. Every design has **trade-offs**: plastic is light but can break.'
+  k: [Everything around you was designed by someone. Let's figure out their secrets!, 'do: Pick three objects from your kitchen, like a cup, a spoon and a peg.', 'ask: Why is the cup''s handle on the side? Why is the spoon curved? Why does the peg have a spring?', Shape is chosen for the job. That's called structure and function!, 'do: Pick one object and draw it. Label one part and write what its job is.', 'ask: If you could redesign that object to work even better, what would you change?']
+  cpa: ['Reverse-engineer three kitchen objects: shape, size, material.', 'Labelled drawing: part → job.', 'Problem + user → shape, size, material.']
+  tip: 'Great before any CAD work: kids design better when they''ve first asked why real objects look the way they do. NGSS K-2-ETS1-2.'
+  pre: ['science:criteria-constraints-blueprints']
+  q: ['? Why does a mug have a handle? | *So you can hold a hot drink without burning your hand | To look fancy | So it can''t tip :: Shape matches the job. ;; What would happen if you held the hot side?', '? Why are kids'' scissors smaller than adult scissors? | *They are designed for smaller hands | They cut better | They are cheaper :: Size fits the user.', '~ Why that material? | Rubber: A bike handle grip / Glass: A window / Metal: A spoon :: Material fits the purpose.', '? Looking closely at an object to figure out how and why it was made is called… | *Reverse engineering | Recycling | Painting :: Working backwards from the design.', '@ Choose an object at home. Explain one design choice and why the designer made it. | Names the object | Names a shape, size or material choice | Gives the reason']
+  r: ['? Designers think about the problem and the… | *User | Weather :: Who will use it?']
+- t: 'Length, Width, Height: Thinking in 3D'
+  id: three-dimensions
+  m: 14
+  xp: 12
+  tags: [3d_geometry, views, measurement, millimetres]
+  int: [architecture, games]
+  hook: A drawing on paper is flat. A toy in your hand is not. 3D designers need one more direction than artists do.
+  idea: 'Flat shapes have length and width. 3D objects add height. CAD tools show three axes, often labelled x, y and z. Designers look at an object from different views: top, front and side. 3D designs are measured in millimetres (mm): 10 mm is 1 cm, about the width of a fingertip. Basic 3D shapes: cube, cylinder, sphere, cone, pyramid.'
+  k: ["Flat drawings have two directions. Real objects have three!", "do: Hold up a box. Point to its length, then its width, then its height.", "ask: A drawing on paper has length and width. What does a real box add?", "do: Look at a toy from the top, then from the front, then from the side. Draw each view.", "Designers measure in millimetres. 10 mm is 1 cm, about as wide as your fingertip.", "ask: Can you find a cube, a cylinder and a sphere at home?"]
+  narr: Flat shapes have length and width. 3D shapes add height! Designers look from the top, the front and the side, and they measure in tiny millimetres.
+  tip: Build a small Lego shape and have him sketch its top, front and side views before going on screen.
+  pre: ['math:polygons-angles']
+  q: ['? A can of soup is shaped like a… | *Cylinder | Cube | Cone :: Circles on top and bottom, round sides.', '# How many millimetres are in 3 centimetres? = 30 mm :: 10 mm in each cm.', '? Looking straight down at a cylinder (top view), you see a… | *Circle | Rectangle | Triangle :: From above, it''s round.', '? Looking at a cylinder from the front, you see a… | *Rectangle | Circle :: From the side it looks like a rectangle.']
+  r: ['? Which shape has 6 square faces? | *Cube | Pyramid :: A cube.']
+- t: Add Shapes, Cut Holes
+  id: shapes-and-holes
+  xp: 12
+  tags: [cad, boolean_operations, grouping, 3d_modeling]
+  int: [architecture, castles]
+  hook: How do you make a cup in 3D? Start with a solid cylinder, then cut a slightly smaller invisible cylinder out of the middle.
+  idea: 'In Tinkercad-style CAD, you drag shapes onto the workplane, resize them by typing exact millimetres, and move them by dragging or with arrow keys. To combine shapes, select them and group them. A ''hole'' shape is like an eraser: group it with a solid and it carves that space away. This is how designers make cups, keychain loops and windows in castle walls.'
+  k: ["In CAD, you build like LEGO, and you can carve like a sculptor!", "do: In Tinkercad, drag a box onto the workplane. Type 30 mm for its length and width.", "do: Drag a cylinder on top. Change it to a \"hole\". Move it into the box.", "ask: What do you think will happen when you group them together?", "do: Select both and group them. Look at your box from the top!", "A hole shape works like an eraser. That's how designers make cups, keychain loops and windows!"]
+  narr: Drag a solid shape onto the workplane. Now add a hole shape where you want an empty space. Group them, and the hole carves right through! That's how designers sculpt with shapes.
+  tip: Make the parent account and his supervised class account together. Let him choose the first design.
+  q: ['? To make a cup, which two shapes do you combine? | *A solid cylinder and a smaller hole cylinder | Two solid cubes :: The hole carves out the inside.', '? To make a keychain loop on a name tag, you add… | *A small hole cylinder near one edge | A sphere on top :: The hole is where the ring goes.', '# Your name tag is 60 mm long. You add a 10 mm loop to one end. How long is the whole design? = 70 mm :: 60 + 10 = 70.', '@ Tell me how you would build a simple house in 3D using only basic shapes. | Uses a cube or box for the body | Uses a roof shape or pyramid | Uses hole shapes for door or windows | Mentions grouping']
+  r: ['? A ''hole'' shape in CAD is like… | *An eraser that carves space | Glue :: It subtracts.']
+- t: Design for a Real Problem
+  id: design-for-purpose
+  d: 4
+  xp: 15
+  tags: [design_thinking, measurement, user_needs, 3d_modeling]
+  int: [family, inventions]
+  hook: Engineers don't design random things. They find a problem someone has, measure carefully and design something that fits.
+  idea: 'The design process: (1) Find a real problem and who has it (''Mum''s pencils keep rolling off the desk''). (2) Measure the real objects with a ruler in millimetres. (3) Sketch ideas on paper. (4) Model the best idea in CAD. (5) Check sizes before printing, adding a little extra space (clearance, about 1 mm) so things fit.'
+  k: ["Designers solve real problems for real people. Let's find one!", "ask: Is something annoying at home? Pencils rolling away? Cables getting tangled? Who has that problem?", "do: Measure the objects involved with a ruler in millimetres. Write the numbers down.", "do: Sketch three different ideas on paper before you open CAD.", "ask: Which idea solves the problem best? Why?", "Remember: add about 1 mm of extra space so parts fit. That's called clearance!"]
+  narr: Great designers start with a problem. Who needs help? Measure carefully, sketch some ideas, then build the best one in 3D.
+  tip: Be his 'client'. Give him a real small problem in the house and approve his sketch like a real customer.
+  q: ['> Put the design process in order. | Find a problem and who has it | Measure the real objects | Sketch ideas on paper | Build the model in CAD | Check sizes before printing :: Problem, measure, sketch, model, check.', '# A pencil is 8 mm wide. You add 1 mm of clearance on each side so it slides in easily. How wide should the hole be? = 10 mm :: 8 + 1 + 1 = 10.', '? Why sketch on paper before CAD? | *It''s fast to try many ideas | CAD can''t make shapes :: Sketches are quick experiments.', '@ Describe a problem in our house you could solve with a 3D-printed object. Who would it help? | Names a real problem | Names who it helps | Describes a design idea']
+  r: ['? ''Clearance'' means… | *A little extra space so parts fit | Cleaning your desk :: Room to slide in.']
+o:
+- t: The Custom Keychain Commission
+  id: name-keychain
+  m: 8
+  set: Tinkercad (or similar) open on the Mac with his account. A ruler. You play a customer ordering a keychain.
+  ask: 'Say: ''I''d like a keychain with my initial on it, no longer than 50 mm, with a hole for the key ring. Design it for me and explain each shape you used.'''
+  mat: [Mac with a kid-friendly CAD tool (e.g. Tinkercad), Ruler, A real key ring to measure]
+  tw: '''My key ring is thicker than I thought: 4 mm. Will it fit through your hole? Fix the design if not.'''
+  r:
+  - {prompt: 'Correct use of solids, a hole and grouping, within 50 mm?', '0': Missing the hole or way over size., '1': 'Works, with help on grouping or size.', '2': 'Grouped with a working hole, within size.'}
+  - {prompt: 'Did he measure and adjust the hole for the 4 mm ring with clearance?', '0': Ignored the change., '1': Resized without clearance., '2': Resized to about 5 mm or more with clearance.}
+  - {prompt: 'Could he explain each shape and the measurements?', '0': No., '1': 'Named shapes, not sizes.', '2': Explained shapes and sizes in mm.}

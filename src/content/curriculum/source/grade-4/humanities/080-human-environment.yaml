@@ -1,0 +1,63 @@
+t: People, Places & the Environment
+id: human-environment
+qtr: 4
+idea: Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.
+std: ['C3: D2.Geo.2.3-5 Maps and spatial patterns', 'C3: D2.Geo.5.3-5 Human-environment interaction', 'C3: D2.Geo.10.3-5 Regional and global connections', 'CA HSS: 4.1.5 Human and physical geography of California (water)', 'Cambridge Primary Global Perspectives: Stage 6 Sustainability', 'IB PYP: Sharing the Planet', 'Gifted: National Geographic GeoBee skills']
+p:
+- t: Coordinates & Time Zones
+  id: coordinates-time-zones
+  d: 4
+  m: 14
+  tags: [latitude_longitude, coordinates, time_zones, map_skills]
+  int: [maps, space, travel]
+  hook: When it's 8 in the morning in San Francisco, it's already 4 in the afternoon in London. How can it be two different times at the same moment?
+  idea: 'A place''s **coordinates** are its latitude then its longitude, each with a direction: San Francisco is about **38° N, 122° W**. Read latitude first (north or south of the **Equator**), then longitude (east or west of the **Prime Meridian**). Earth turns 360° in 24 hours, so it turns **15° every hour**. That is why the world is split into about 24 **time zones**: travel 15° west and clocks go back about 1 hour. California runs from about 32° N to 42° N, so its north and south ends get noticeably different sunlight through the year.'
+  cpa: [Stick a paper dot on a globe at your home and turn the globe slowly under a lamp to watch sunrise sweep west., 'Use a world time-zone map: count zones from London to California and write each clock time.', Hours apart ≈ degrees of longitude apart ÷ 15.]
+  k: ["When it's breakfast in San Francisco, it's already afternoon in London. How can that be?", "do: Stick a paper dot on a globe at your home. Turn the globe slowly under a lamp and watch sunrise sweep across.", "ask: Which places get sunrise before you? East or west?", "Earth turns 15° every hour, so every 15° of longitude is about one hour of time difference.", "do: Find your home's coordinates on a map app. Read latitude first, then longitude, with N, S, E or W."]
+  tip: 'Last year covered what the grid is and why flat maps distort. This lesson is about using it: reading exact coordinates and connecting longitude to time. Call a relative in another time zone and predict their clock first.'
+  pre: ['humanities:latitude-longitude', 'humanities:map-projections-lie']
+  q: ['? Coordinates are written | *latitude first, then longitude | longitude first, then latitude | in any order | only in kilometres :: Latitude always comes first.', '? A city is at 34° N, 118° W. It is | *north of the Equator and west of the Prime Meridian | south of the Equator | on the Prime Meridian | at the North Pole :: N and W tell the directions. ;; Which letters tell the direction?', '# Earth turns 360° in 24 hours. How many degrees does it turn in 1 hour? = 15 :: 360 ÷ 24.', '# Two cities are 45° of longitude apart. About how many hours apart are their clocks? = 3 :: 45 ÷ 15.', '@ Explain why it can be morning in California and evening in London at the same moment. | Earth turns toward the Sun | Places at different longitudes face the Sun at different times | Mentions time zones']
+  r: ['# It is noon in a city. Another city is 30° of longitude to the west. About what hour is it there (on a 12-hour clock)? = 10 :: 30 ÷ 15 = 2 hours earlier.']
+- t: California's Water Story
+  d: 4
+  tags: [water_resources, human_environment, systems]
+  int: [nature, engineering]
+  hook: Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?
+  idea: California moves water huge distances through **aqueducts**, dams and canals (the State Water Project, the Los Angeles Aqueduct). The **Sierra snowpack** acts like a frozen reservoir. Droughts, farming needs and growing cities create hard **trade-offs**, and diverting water has damaged places like Owens Lake.
+  cpa: [Trace water from the Sierra to your tap on a map., 'Make a pie chart of California water use (environment, farms, cities).', Snowpack → rivers → aqueducts → cities and farms.]
+  k: ["Most of California's rain and snow falls in the north, but most people live in the south. How does water travel?", "do: Trace water from the Sierra snowpack, through dams and aqueducts, to your tap on a map.", "ask: Why do people call the snowpack a frozen reservoir?", "Moving water helps cities and farms but has dried up places like Owens Lake.", "ask: In a drought, who should get water first: farms, cities or fish? Why is that a hard choice?"]
+  tip: Look up your local water district's 'where your water comes from' page together.
+  q: ['? An aqueduct is | *a channel or pipe that carries water long distances | a type of fish | a dam for electricity | a water slide :: Roman invention, California scale.', '? The Sierra Nevada snowpack is important because | *it melts and fills rivers in spring and summer | it''s pretty | skiers need it only | it stops earthquakes :: A natural reservoir.', '@ A drought hits. Should farms or cities get water first? Argue with evidence. | Takes a position | Considers food and people | Suggests a compromise']
+  r: ['? Most of California''s precipitation falls in the | *north | south | desert | ocean :: Northern mountains get the most.']
+  id: californias-water-story
+- t: Changing the Land
+  d: 3
+  tags: [human_impact, urbanization, sustainability]
+  int: [nature, cities]
+  hook: Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?
+  idea: 'People **modify** environments: farming, cities, roads, dams. This helps people but can cause habitat loss, pollution and **urban heat islands**. People also **adapt** (terraced farms, levees) and **restore** (wetlands, wildlife corridors). Geographers use maps and data to plan better.'
+  cpa: [Compare old and new satellite images of your town (Google Earth timelapse)., 'Make a T-chart: modifications and their effects.', 'Modify, adapt, restore.']
+  k: ["People change the land with farms, cities, roads and dams. Some changes help, some hurt.", "do: Compare an old and a new satellite picture of your town (your grown-up can help). Find 3 changes.", "ask: What happened to the plants and animals where buildings went up?", "People can also restore land, like bringing back wetlands and building wildlife bridges.", "ask: Why are cities often hotter than the countryside around them?"]
+  tip: Google Earth timelapse is free and mesmerising. Pick a fast-growing city like Las Vegas.
+  q: ['~ Sort by type | Modify: building a dam, paving roads / Adapt: wearing warm clothes, building on stilts / Restore: replanting wetlands, wildlife bridges :: Three relationships.', '? Cities are often hotter than nearby countryside because | *pavement and buildings absorb heat | they''re closer to the Sun | people breathe | there are clouds :: Urban heat island.', '? A wildlife bridge over a highway helps | *animals cross safely between habitats | cars go faster | build houses | grow crops :: Reconnecting habitats.']
+  r: ['? Replanting a wetland is an example of | *restoring the environment | modifying | adapting | polluting :: Restoration.']
+  id: changing-land
+- t: Global Goals Project
+  d: 4
+  x: 1
+  tags: [sustainability, global_citizenship, research]
+  int: [nature, debate, community]
+  hook: World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?
+  idea: The **UN Sustainable Development Goals** set targets for 2030. **Global citizens** research a problem, find reliable data, and take local action. Good projects are specific, measurable and share results.
+  k: ["World leaders agreed on 17 Global Goals, like clean water for everyone. Kids can help too!", "do: Read the 17 goals with your grown-up. Pick the one you care about most.", "ask: What's one problem near you connected to that goal?", "Good projects are specific: you measure the problem, take action and share the results.", "do: Plan one small action you could do this month, and decide how you'll measure if it worked."]
+  tip: Pick a goal he cares about and do a small, real project. Present it to family like a Model UN delegate.
+  q: ['? The UN Sustainable Development Goals number | *17 | 5 | 50 | 3 :: Seventeen goals for 2030.', '? A good action plan is | *specific and measurable | vague | secret | impossible :: You can track it.', '@ Choose one Global Goal and propose a local action. | Names the goal | A specific action | How you''d measure success']
+  r: ['? A global citizen | *thinks about how actions affect people worldwide | never travels | only votes | ignores news :: Thinking beyond borders.']
+  id: global-goals-project
+o:
+- t: The Town Planner's Map
+  set: Provide a large blank map of a fictional valley with a river, hills, forest and coastline, plus cut-out pieces for houses, farms, a factory, a park, a dam and a road.
+  ask: Plan where to build a new town of 5,000 people. Place each piece, and explain how your plan uses the land well and protects the environment.
+  mat: [Fictional valley map, Cut-out land-use pieces, Glue or tape, Coloured pencils, Grid coordinates]
+  tw: A flood hits the river once every 20 years. Which pieces would you move, and why?
+  r: [Places land uses logically with reasons tied to geography., Moves homes from the floodplain and adds adaptation such as levees or parks., 'Explains with modify, adapt, restore and map vocabulary.']

@@ -1,0 +1,61 @@
+t: Earth, Moon & Stars
+id: earth-moon-stars
+qtr: 3
+idea: Earth spins on its axis and orbits the Sun, producing day and night, shadows, seasons and changing star patterns. The Sun is a star that looks brighter because it is much closer than the others. Gravity pulls everything toward Earth's center.
+std: ['NGSS: 5-ESS1-1 Apparent brightness of stars depends on distance', 'NGSS: 5-ESS1-2 Patterns of shadows, day and night, and stars', 'NGSS: 5-PS2-1 Gravity pulls objects down', 'Cambridge Primary Science: Stage 5 Earth and Space — the Earth, Sun and Moon; Stage 6 the solar system', 'Singapore Primary Science: Interactions — gravitational force', 'IB PYP: Where we are in place and time — our place in space', 'Gifted: Johns Hopkins CTY ''Exploring the Universe'' scope']
+p:
+- t: Day, Night & Shadows
+  d: 3
+  tags: [rotation, shadows, day_night]
+  int: [space, outdoors]
+  hook: Your shadow is short at lunch and very long before sunset. Is the Sun moving or are you?
+  idea: 'Earth **rotates** on its axis once every 24 hours, so the Sun appears to rise in the east and set in the west. Shadows point away from the Sun and change length and direction through the day: shortest at midday, longest at sunrise and sunset.'
+  cpa: [Mark the tip of a stick's shadow every hour on a sunny day., Shine a flashlight on a globe and spin it slowly., Rotation → day and night.]
+  k: ["The Sun seems to travel across the sky, but you're the one spinning!", "do: On a sunny day, stand a stick in the ground. Mark the tip of its shadow with a stone every hour.", "ask: When was the shadow shortest? Which way did it point in the morning and in the afternoon?", "Earth spins once every 24 hours, so the Sun appears to rise in the east and set in the west.", "do: In a dark room, shine a lamp at a globe and slowly turn it. Find where it's sunrise and where it's sunset.", "ask: When it's lunchtime for you, what time is it on the other side of the globe?"]
+  tip: The shadow-stick experiment is the best data collection of the year. Do it on a weekend morning.
+  q: ['? Day and night happen because Earth | *spins on its axis | orbits the Sun | is tilted | the Sun turns off :: One rotation = one day.', '? At noon your shadow is | *shortest | longest | gone forever | pointing at the Sun :: The Sun is highest.', '? In the morning the Sun is in the east, so shadows point | *west | east | north only | up :: Shadows point away from the light.']
+  r: ['# How many hours does one rotation of Earth take? = 24 hours :: One day.']
+  id: day-night-shadows
+- t: Seasons & Orbits
+  d: 4
+  tags: [orbit, seasons, axial_tilt]
+  int: [space, weather]
+  hook: Australia has summer in December. If seasons came from being closer to the Sun, how could that be?
+  idea: Earth **orbits** the Sun once a year. Its axis is **tilted**, so for part of the orbit one half leans toward the Sun, getting more direct sunlight and longer days (summer), while the other half has winter. Distance from the Sun barely changes.
+  cpa: ['Walk a tilted globe around a lamp, keeping the tilt pointing the same way.', Shine a flashlight straight down and at a slant on graph paper; count squares lit., Tilt → direct light → summer.]
+  k: ["Lots of grown-ups think summer happens because Earth gets closer to the Sun. Let's test it!", "do: Put a lamp in the middle of the room. Walk a globe around it, keeping the axis tilted the same way the whole time.", "ask: At one spot, the top half leans toward the lamp. Which half gets more direct light there?", "That half has summer, with longer days and stronger sunlight. The other half has winter at the same time!", "ask: If being closer caused summer, could Australia have summer in December while we have winter? What does that tell you?"]
+  tip: The 'closer means summer' idea is one of the most common adult misconceptions. Use the Australia example to break it.
+  q: ['? Seasons are caused mainly by | *Earth''s tilted axis | distance from the Sun | the Moon | clouds :: Tilt changes how direct the sunlight is.', '? When it''s summer in North America, the Southern Hemisphere has | *winter | summer | spring | no season :: Opposite hemispheres, opposite seasons.', '# Earth orbits the Sun once every how many days (to the nearest whole day)? = 365 days :: One year.']
+  r: ['? A flashlight shining straight down makes a spot that is | *smaller and brighter | bigger and dimmer | the same | invisible :: Direct light is concentrated.']
+  id: seasons-orbits
+- t: Stars, Distance & Brightness
+  d: 4
+  tags: [stars, brightness, distance, constellations]
+  int: [space]
+  hook: The Sun is a medium-sized star, yet it looks far bigger and brighter than any other star. Why?
+  idea: Stars look brighter or dimmer because of their **size** and **distance**. The Sun is the **closest** star, about 150 million km away; the next nearest is about 40 trillion km. **Constellations** appear to move across the night sky and change with the seasons because Earth moves.
+  cpa: ['Hold two identical flashlights, one near and one across the room.', Map 3 constellations on paper and track one over 2 hours., Closer looks brighter.]
+  k: ["Is the Sun the brightest star? Or is it just the closest one?", "do: Hold one flashlight up close and have your grown-up hold an identical one across the room. Compare them.", "ask: They're the same flashlight. Why does one look brighter?", "The Sun is a medium-sized star. It looks huge because it's so much closer than any other star.", "do: Find one constellation in the night sky this week. Look again two hours later.", "ask: Did it move? What is really moving, the stars or Earth?"]
+  tip: Download a free star chart app and find Orion together on a clear night.
+  q: ['? The Sun looks bigger than other stars because it is | *much closer | the biggest star | the only star | hotter than all :: Distance changes brightness.', '? Constellations seem to move across the night sky because | *Earth rotates | the stars spin | the Moon moves them | clouds :: Same reason the Sun moves.', '@ Explain why a big, bright star can look dimmer than a small one. | Distance matters | Compares near and far | Uses evidence or a model']
+  r: ['? The Sun is | *a star | a planet | a moon | a comet :: It''s our nearest star.']
+  id: stars-distance-brightness
+- t: Gravity Pulls Down
+  d: 3
+  x: 1
+  tags: [gravity, forces, space]
+  int: [space, sports]
+  hook: People in Australia don't fall off the 'bottom' of the Earth. Which way is 'down' for them?
+  idea: '**Gravity** is a force that pulls objects toward the **center of Earth**, so ''down'' always means toward the center. Gravity also keeps the Moon orbiting Earth and Earth orbiting the Sun. The Moon''s gravity is weaker, so you''d weigh about 1/6 as much there.'
+  k: ["Which way is 'down' for kids in Australia? Let's figure it out!", "do: Draw a big circle for Earth. Draw 4 stick people standing on it: top, bottom, left and right. Add an arrow for which way each one's ball would fall.", "ask: Where do all the arrows point?", "Gravity pulls everything toward the center of Earth. That's what 'down' means for everyone.", "ask: The Moon's gravity is weaker. If you weigh 30 kg here, about how much would you weigh on the Moon?", "Gravity also keeps the Moon going around Earth and Earth going around the Sun."]
+  tip: Drop a crumpled and a flat sheet of paper, then two balls of different weights. Air resistance vs. gravity.
+  q: ['? ''Down'' for a person in Australia points | *toward Earth''s center | toward the North Pole | into space | to the Sun :: Gravity pulls to the center.', '# A dog weighs 30 kg-force on Earth. About how much on the Moon (1/6)? = 5 :: 30 ÷ 6.', '? The Moon stays in orbit around Earth because of | *gravity | magnetism | wind | light :: Gravity holds orbits.']
+  r: ['? Two balls of different weights dropped together | *land at almost the same time | heavy lands much sooner | light lands sooner | float :: Gravity accelerates both equally.']
+  id: gravity-pulls-down
+o:
+- t: The Shadow Clock
+  set: On a sunny day, place a stick in a lump of clay on a large paper sheet outdoors. Provide a compass, markers and a timer.
+  ask: Build a shadow clock. Mark the shadow every hour for at least 3 hours, then use it to predict where the shadow will be at the next hour.
+  mat: [Stick or pencil, Clay, Large paper, Compass, Markers, Timer]
+  tw: You bring the same shadow clock back in 3 months and it gives the wrong time. Explain why.
+  r: [Records accurate shadow positions and makes a reasonable prediction., Explains the Sun's path changes with seasons because of Earth's tilt and orbit., 'Uses rotation, orbit and direction vocabulary with the data.']

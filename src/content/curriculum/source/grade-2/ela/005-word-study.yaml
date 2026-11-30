@@ -1,0 +1,128 @@
+t: Word Study: Sounds, Syllables & Spelling
+id: word-study
+qtr: 1
+idea: English spelling has patterns. Knowing how vowels, syllables and suffixes behave lets you read and spell long words you've never seen.
+std: ['CCSS: RF.2.3a Distinguish long and short vowels in one-syllable words', 'CCSS: RF.2.3b Spelling-sound patterns for common vowel teams', 'CCSS: RF.2.3c Decode two-syllable words with long vowels', 'CCSS: RF.2.3d Decode words with common prefixes and suffixes', 'CCSS: RF.2.3f Recognize irregularly spelled words', 'CCSS: L.2.2d Generalize learned spelling patterns', 'CCSS: RF.2.4 Read with accuracy, fluency and expression', 'Cambridge Primary English: Stage 3 Word structure and spelling (Ww)', 'Singapore EL Syllabus: Primary 2 Word recognition and spelling', 'Orton-Gillingham (approach): Explicit, multisensory phonics and syllable types']
+sum: Hear long and short vowels, master the silent-e switch and vowel teams, tame bossy r, split long words into syllables, add suffixes with the right spelling change, learn tricky 'heart words', and read aloud with expression.
+p:
+- t: Long and Short Vowels & the Silent-E Switch
+  id: silent-e
+  d: 1
+  tags: [phonics, vowels, spelling]
+  int: [science_magic]
+  hook: Add one silent letter to 'cap' and it becomes 'cape'. Add it to 'kit' and you get 'kite'. How can a letter you can't hear change a word so much?
+  idea: "Each vowel (a, e, i, o, u) can make a **short** sound (c**a**p, k**i**t, h**o**p) or a **long** sound that says its name (c**a**pe, k**i**te, h**o**pe). A **silent e** at the end of a word often **makes the vowel before it long**. It doesn't speak, but it changes everything."
+  cpa: ["Write cap, kit, hop, cub on cards; add a sticky-note 'e' to each and read the new word.", "Draw a 'magic e' wand bouncing over the consonant to tap the vowel.", "Vowel + consonant + e → long vowel."]
+  k: ["Silent e is a secret helper. You can't hear it, but it changes words!", "do: Write 'cap' on paper. Say it. Now add an 'e' at the end. Say the new word.", "ask: What sound did the 'a' make before? What sound does it make now?", "do: Try it with kit, hop and cub. Which new words did you make?"]
+  tip: Use real cards and a sticky 'e'. The physical switch makes the rule obvious.
+  q:
+    - "? Add silent e to 'pin'. What word? | pinn | *pine | pen :: The i says its name."
+    - "~ Long or short vowel? | Long: cake, bike, rope / Short: cat, sit, hop :: Silent e makes long vowels."
+    - "? Which word has a long 'u'? | cub | *cube | cup :: Silent e."
+  r:
+    - "? 'Tap' + e = | *tape | tapp | type :: Long a."
+- t: Vowel Teams
+  id: vowel-teams
+  d: 2
+  tags: [phonics, vowel_teams, spelling]
+  int: [games, nature]
+  hook: '"When two vowels go walking, the first one does the talking." That rhyme works for boat, rain and team. But does it always work?'
+  idea: "Two vowels side by side often make **one sound**. **ai** and **ay** say long a (r**ai**n, pl**ay**). **ee** and **ea** say long e (tr**ee**, t**ea**m). **oa** and **ow** say long o (b**oa**t, sn**ow**). **ay** and **ow** usually come at the **end** of a word. The walking rhyme helps, but it has exceptions (br**ea**d, gr**ea**t), so read with your ears too."
+  cpa: ["Sort word cards by vowel team into piles.", "Make a vowel-team chart and add words you find in books.", "ai/ay, ee/ea, oa/ow."]
+  k: ["Some vowels work in teams of two to make one sound!", "do: Write rain, play, tree, team, boat and snow. Circle the two vowels working together in each.", "ask: Which teams say the long a sound? Which say long e? Long o?", "The rule helps a lot, but not always. 'Bread' breaks it! Good readers check that the word makes sense."]
+  tip: Keep an 'exceptions' list. Children love catching words that break rules.
+  q:
+    - "? Which word has the long a sound? | cat | *rain | ran :: 'ai' says long a."
+    - "~ Sort by sound | Long e: seed, beach / Long o: coat, slow / Long a: tray, mail :: Each team makes one sound."
+    - "? Which vowel team usually goes at the END of a word? | ai | *ay | oa :: play, day, stay."
+  r:
+    - "? 'Boat' has which vowel team? | *oa | ow | ee :: o-a."
+- t: Bossy R
+  id: r-controlled-vowels
+  d: 2
+  tags: [phonics, r_controlled, spelling]
+  int: [animals, space]
+  hook: The letter r is bossy! In 'car', 'her', 'bird', 'fork' and 'turn', it changes the vowel's sound completely. Can you hear it?
+  idea: "When **r** comes after a vowel, it **bosses** the vowel into a new sound. **ar** (c**ar**, st**ar**), **or** (f**or**k, st**or**m), and three spellings that sound the same: **er** (h**er**), **ir** (b**ir**d), **ur** (t**ur**n). For er, ir and ur you have to learn which spelling each word uses."
+  cpa: ["Say car, fork, her, bird, turn slowly; stretch the vowel + r sound.", "Make a chart of er/ir/ur words.", "ar, or, er = ir = ur."]
+  k: ["The letter r is bossy. It changes the sound of the vowel in front of it!", "do: Say 'cat', then 'cart'. Say 'fog', then 'fork'. Feel how r changes your mouth.", "ask: 'Her', 'bird' and 'turn' all make the same sound. Which letters spell it in each word?", "For er, ir and ur, you need to remember each word's spelling. Make a list of the ones you know!"]
+  tip: er/ir/ur is a genuine spelling challenge. Collect word lists over the week rather than drilling.
+  q:
+    - "? Which word has bossy r? | cat | *star | sit :: a + r."
+    - "~ Sort | er: her, fern / ir: bird, girl / ur: turn, purple :: Same sound, different spellings."
+    - "? Which is spelled correctly? | brid | *bird | burd :: b-i-r-d."
+  r:
+    - "? 'Storm' has which bossy r? | ar | *or | er :: o + r."
+- t: Syllable Splitting
+  id: syllables
+  d: 2
+  tags: [phonics, syllables, decoding]
+  int: [music, animals]
+  hook: '"Hippopotamus" looks enormous. But clap it: hip-po-pot-a-mus. Five easy bites!'
+  idea: "A **syllable** is a word part with **one vowel sound**. Clap to count them: rab-bit (2), but-ter-fly (3). To read a long word, split it into syllables. Between two consonants, split in the middle: **rab|bit**, **nap|kin**. A syllable that ends in a vowel usually has a **long** vowel: **ti|ger**, **ro|bot**."
+  cpa: ["Clap, stomp or put your hand under your chin to feel each syllable.", "Write long words and draw lines between syllables.", "One vowel sound = one syllable."]
+  k: ["Long words are just short parts stuck together. Let's chop them up!", "do: Put your hand under your chin and say 'butterfly'. Count how many times your chin drops.", "ask: How many syllables in 'hippopotamus'? Clap them!", "do: Write 'napkin' and draw a line between the two middle consonants. Read each part, then the whole word."]
+  tip: The hand-under-chin trick is surprisingly reliable: each vowel sound opens the jaw.
+  q:
+    - "# How many syllables in 'butterfly'? = 3 :: but-ter-fly."
+    - "? Where does 'rabbit' split? | ra|bbit | *rab|bit | rabb|it :: Between the two b's."
+    - "# How many syllables in 'elephant'? = 3 :: el-e-phant."
+  r:
+    - "# Syllables in 'pencil'? = 2 :: pen-cil."
+- t: Adding Suffixes: -ed, -ing, -er
+  id: suffix-spelling
+  d: 3
+  tags: [spelling, suffixes, morphology]
+  int: [sports]
+  hook: Why is it 'running' with two n's but 'jumping' with only one p? There's a secret rule!
+  idea: "A **suffix** goes on the end of a word: -ed (past), -ing (now), -er (more or a person who). Spelling rules: after a short vowel and **one** consonant, **double it** (run → ru**nn**ing, hop → ho**pp**ed). If the word ends in **silent e**, **drop the e** (bake → bak**ing**). Otherwise just add it (jump → jump**ing**)."
+  cpa: ["Act out jump/jumping, hop/hopping, bake/baking and spell each.", "Make a three-column chart: just add, double, drop e.", "Short vowel + 1 consonant → double."]
+  k: ["Suffixes are word tails. But sometimes the word changes a little when the tail goes on!", "do: Write 'hop'. Now write 'hopping' and 'hoping'. Read both out loud.", "ask: Which one means jumping on one foot? Why does it need two p's?", "Double the last letter after a short vowel. Drop the silent e before -ing. Now you know the secret!"]
+  tip: hopping vs hoping is the perfect minimal pair. It shows why the rule exists.
+  q:
+    - "? Run + ing = | runing | *running | runeing :: Short u, one n: double it."
+    - "? Make + ing = | makeing | *making | makking :: Drop the silent e."
+    - "~ Sort how to add -ing | Double: swim, stop / Drop e: ride, smile / Just add: jump, play :: Look at the end of the word."
+  r:
+    - "? Hop + ed = | hoped | *hopped :: Double for a short vowel."
+- t: Heart Words (Tricky Spellings)
+  id: heart-words
+  d: 2
+  tags: [spelling, sight_words, irregular]
+  int: [family]
+  hook: '"Said" should be spelled "sed". "Was" sounds like "wuz". Why do some words break all the rules?'
+  idea: "Some words have **irregular** spellings: part of the word doesn't follow the usual patterns. Call those parts the **heart** part, because you learn them **by heart**: s**ai**d, w**a**s, wh**o**, th**ey**, bec**au**se, p**eo**ple, fr**ie**nd. Many come from old English or other languages. Sound out the regular parts and remember the heart part."
+  cpa: ["Write a heart word large; draw a heart over the tricky letters.", "Say it, spell it aloud, write it, check it.", "Regular parts + heart part."]
+  k: ["Some words are rule-breakers. We learn their tricky parts by heart!", "do: Write 'said' in big letters. Draw a little heart over the 'ai'.", "ask: Which part of 'friend' is tricky? Draw a heart over it.", "do: Say it, spell it out loud, write it, check it. Do that three times with each heart word."]
+  tip: Only the irregular part needs memorising. Pointing that out makes heart words far less scary.
+  q:
+    - "? Which is spelled correctly? | sed | *said | sayd :: A heart word."
+    - "? In 'because', the tricky part is | bec | *au | se :: 'au' sounds like 'u' here."
+    - "? Which is correct? | frend | *friend | freind :: i before e here."
+  r:
+    - "? Correct spelling: | thay | *they | thei :: e-y says long a."
+- t: Reading Aloud Like a Storyteller
+  id: reading-fluency
+  d: 2
+  tags: [fluency, expression, reading_aloud]
+  int: [theatre, reading]
+  hook: Read 'I'm NOT scared!' in a tiny shaky voice. Now read it in a big brave voice. Does the meaning change?
+  idea: "**Fluent** readers read **accurately**, at a **good pace**, and with **expression**. Punctuation is a map: pause at a **comma**, stop at a **period**, rise at a **question mark**, and add energy at an **exclamation mark**. Reading the same passage a few times makes it smoother each time."
+  cpa: ["Read one page three times; record and listen to the first and last tries.", "Mark a page: slash for pauses, arrow up for questions.", "Accuracy + pace + expression."]
+  k: ["Great readers sound like storytellers, not robots. Let's practise!", "do: Read 'Where is my hat?' like a question. Then 'There is my hat!' with excitement.", "ask: How did the punctuation tell your voice what to do?", "do: Pick a page and read it three times. Is the third time smoother than the first?"]
+  tip: Repeated reading of the same short passage is the best-researched way to build fluency. Record and compare.
+  q:
+    - "? At a comma, a reader should | stop for a long time | *pause briefly | shout :: A short breath."
+    - "? A question mark tells your voice to | *rise at the end | go quiet | stop reading :: Questions go up."
+    - "@ Read a short paragraph aloud with expression. | Pauses at punctuation | Voice matches the feeling | Reads smoothly"
+  r:
+    - "? Reading the same page several times makes you | *more fluent | slower | bored :: Practice builds smoothness."
+o:
+- t: The Spelling Pattern Museum
+  id: spelling-museum
+  m: 15
+  set: Index cards, markers, a nonfiction or story book. Read the task aloud and step back.
+  ask: Build a mini museum with four exhibits (silent e, vowel teams, bossy r, and a suffix rule). Find two real words for each exhibit in a book, write them on cards, and explain each rule as the museum guide.
+  mat: [Index cards, Markers, A storybook or nonfiction book]
+  tw: A visitor writes 'hopeing' and 'stoped'. Fix both and explain which rule they broke.
+  r: ['Finds correct example words for each pattern.', 'Corrects hoping and stopped and names the drop-e and doubling rules.', 'Explains each rule clearly in own words.']

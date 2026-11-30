@@ -1,0 +1,61 @@
+t: The Age of Exploration
+id: age-of-exploration
+qtr: 1
+idea: From the 1400s, European sailors searched for sea routes to Asian trade. Their voyages connected the world, causing the Columbian Exchange of plants, animals and ideas, and devastating consequences for Indigenous peoples through disease, conquest and enslavement.
+std: ['CA HSS: 5.2 Early explorations of the Americas', 'CA HSS: 4.2.3 Spanish exploration and colonisation of California', 'C3: D2.His.4.3-5 Perspectives of people in different times', 'C3: D2.Geo.7.3-5 Cultural and environmental characteristics spread', 'Cambridge Primary Global Perspectives: Stage 5 Trade and globalisation', 'IB PYP: Where We Are in Place and Time']
+p:
+- t: Why Explore?
+  d: 3
+  tags: [exploration, trade_routes, motivation]
+  int: [ocean, maps]
+  hook: Pepper was once so valuable it was used as money. Why would sailors risk death crossing unknown oceans for spices?
+  idea: 'Europeans wanted Asian **spices, silk and gold**, but land routes were long and controlled by others. Explorers had three main motives, sometimes called **God, gold and glory**: spreading Christianity, wealth, and fame for their country. New tools like the **caravel**, **compass** and **astrolabe** made long voyages possible.'
+  cpa: ['Smell real spices (cinnamon, pepper, cloves, nutmeg) and find where they grow on a map.', Draw a motives chart with an example of each., Trade + technology + competition → exploration.]
+  k: ["Once, pepper was so precious people paid with it like money. Sailors risked their lives for spices!", "do: Smell cinnamon, pepper, cloves or nutmeg. Find on a map where each one grows.", "ask: Those places are very far from Europe. Why would traders want a faster sea route?", "Explorers had three big reasons, sometimes called God, gold and glory: spreading religion, getting rich and becoming famous.", "ask: Which reason do you think mattered most to the kings and queens who paid for the trips? Why?"]
+  tip: Ask whose perspective each motive reflects. The people already living there had very different views.
+  q: ['? A main reason Europeans explored by sea was to | *reach Asian trade goods like spices | find snow | escape storms | visit the Moon :: Trade routes.', '~ Sort the tools and motives | Tools: compass, astrolabe, caravel / Motives: wealth, spreading religion, fame :: How and why.', '? Prince Henry the Navigator''s country, which led early voyages down Africa''s coast, was | *Portugal | China | Russia | Egypt :: Portugal led early exploration.']
+  r: ['? An astrolabe helped sailors | *find their latitude using the stars | cook | fight | swim :: Measuring star angles.']
+  id: why-explore
+- t: Voyages That Connected the World
+  d: 3
+  tags: [explorers, routes, maps]
+  int: [ocean, maps, adventure]
+  hook: Columbus thought he had reached Asia. He died believing it. How could someone be so wrong about where they were?
+  idea: '**Zheng He** of China sailed huge fleets to Africa in the early 1400s. **Vasco da Gama** reached India around Africa (1498). **Columbus** reached the Caribbean in **1492**, believing it was Asia. **Magellan''s** expedition first sailed around the world (1519–1522). Each voyage changed what people knew about the world''s shape and size.'
+  cpa: [Trace 4 routes on a world map in different colours., Make a timeline of the voyages., Compare the size of Zheng He's ships with Columbus's.]
+  k: ["Let's follow four famous voyages and see how the world got connected.", "do: On a world map, trace Zheng He's route to Africa, da Gama's around Africa to India, Columbus's to the Caribbean, and Magellan's around the world. Use a different colour for each.", "ask: Which voyage was longest? Which went all the way around?", "Columbus died still thinking he had reached Asia. Maps in his time didn't show the Americas at all.", "ask: Why was it so hard for sailors to know exactly where they were?"]
+  tip: Zheng He's treasure ships were far larger than Columbus's. Ask why China chose to stop exploring.
+  q: ['? Columbus reached the Caribbean in | *1492 | 1066 | 1776 | 1849 :: In fourteen hundred ninety-two.', '> Order the voyages | Zheng He sails to East Africa | Columbus reaches the Caribbean | Vasco da Gama reaches India | Magellan''s crew circles the globe :: 1400s to 1522.', '? Magellan''s expedition was the first to | *sail all the way around the world | reach India | find Australia | land on Antarctica :: Circumnavigation (Magellan died on the way).']
+  r: ['? Columbus thought he had reached | *Asia | Africa | Antarctica | Europe :: He called the people ''Indians''.']
+  id: voyages-that-connected-world
+- t: The Columbian Exchange
+  d: 4
+  tags: [columbian_exchange, cause_effect, perspectives]
+  int: [cooking, animals]
+  hook: Italian food without tomatoes, Irish food without potatoes, and Mexico without horses. Before 1492, all were true. Why?
+  idea: 'The **Columbian Exchange** moved plants, animals, people and germs between the Americas and Afro-Eurasia. Americas → world: potatoes, corn, tomatoes, chocolate. World → Americas: horses, cattle, wheat, and diseases like **smallpox**, which killed most Indigenous people. Millions of Africans were enslaved and forced across the Atlantic.'
+  cpa: [Sort food cards by where they first grew., Draw a two-way arrow map across the Atlantic., Benefits and terrible costs.]
+  k: ["After 1492, plants, animals, people and germs started crossing the ocean both ways. Lots of foods you love are part of this story!", "do: Make cards for potato, tomato, corn, chocolate, horse, cow, wheat and coffee. Sort them: first from the Americas, or first from Europe, Africa and Asia.", "ask: Were any surprises? What would pizza be like without tomatoes?", "Not everything that crossed was good. Diseases like smallpox killed most Indigenous people, and millions of Africans were enslaved and forced across the ocean.", "ask: Why do historians say the exchange brought both gifts and great harm?"]
+  tip: This is heavy history. Keep it honest and age-appropriate, and focus on perspective-taking.
+  q: ['~ Sort by origin | From the Americas: potato, tomato, corn, cacao / From Afro-Eurasia: wheat, horse, cattle, coffee :: The exchange went both ways.', '? The biggest cause of Indigenous deaths after 1492 was | *diseases like smallpox | horses | farming | weather :: They had no immunity.', '@ Explain how the Columbian Exchange helped some people and harmed others. | A benefit with an example | A harm with an example | Names whose perspective']
+  r: ['? Chocolate (cacao) first came from | *the Americas | Europe | Africa | Asia :: Mesoamerica.']
+  id: columbian-exchange
+- t: Perspectives on Encounter
+  d: 4
+  x: 1
+  tags: [perspectives, primary_sources, indigenous_peoples]
+  int: [debate, history]
+  hook: The same day can be called 'discovery' by one group and 'invasion' by another. Who gets to name history?
+  idea: Historians compare **multiple perspectives**. European accounts often celebrated conquest; Indigenous accounts, like Aztec writings recorded after the fall of Tenochtitlan, describe loss and resistance. Reading both gives a truer picture.
+  k: ["The same day can be told as a 'discovery' or as an 'invasion'. It depends on who is telling it.", "do: Tell your grown-up about a time you and someone else saw the same thing differently, like an argument over a game.", "ask: Who was right? Could you both be partly right?", "Historians read accounts from different sides, like Spanish soldiers' letters and Aztec writings about the fall of their city.", "ask: Why would reading only one side give you an unfair picture?"]
+  tip: Read a short excerpt from each side together. Ask what each author wanted readers to feel.
+  q: ['? Why read sources from more than one group? | *Each side saw events differently | Only one is true | It''s faster | Sources never disagree :: Multiple perspectives.', '? Calling Columbus''s arrival a ''discovery'' ignores that | *millions of people already lived there | it was empty | it was in Europe | no one noticed :: The land was home to many nations.', '@ Retell the arrival of Spanish ships from the point of view of a Taíno person. | First impressions | Feelings | What happened next']
+  r: ['? A source written by someone who was there is a | *primary source | secondary source | map | opinion poll :: First-hand.']
+  id: perspectives-encounter
+o:
+- t: The Explorer's Pitch
+  set: Provide a blank world map, a list of 1490s technology, and a 'royal budget' of 100 coins.
+  ask: It is 1495 and you are pitching a voyage to a king or queen. Plan a route, choose supplies and tools from the budget, and explain your motives and risks.
+  mat: [Blank world map, Technology list, Budget sheet, Coloured pencils]
+  tw: An advisor to the monarch asks what will happen to the people who already live in the land you reach. Answer honestly, using what history shows.
+  r: [Plans a realistic route with tools and supplies justified within the budget., Addresses consequences for Indigenous peoples with historical accuracy., 'Persuasive pitch with motives, risks and evidence.']
