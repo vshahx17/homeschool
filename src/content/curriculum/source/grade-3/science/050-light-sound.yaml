@@ -2,7 +2,7 @@ t: Light, Sound & Waves
 id: light-sound
 qtr: 3
 idea: Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.
-std: ['NGSS: 1-PS4-1 Sound and vibration', 'NGSS: 1-PS4-3 Materials let light through or block it', 'NGSS: 4-PS4-2 Light reflects into the eye', 'Cambridge Primary: Stage 4 Light and Sound', 'Singapore Primary Science: Energy — light', 'IB PYP: How We Express Ourselves']
+std: ['NGSS: 4-PS4-2 / Cambridge Stage 4 Light — shadows, transparency and the spectrum', 'NGSS: 1-PS4-1 Sound and vibration', 'NGSS: 1-PS4-3 Materials let light through or block it', 'NGSS: 4-PS4-2 Light reflects into the eye', 'Cambridge Primary: Stage 4 Light and Sound', 'Singapore Primary Science: Energy — light', 'IB PYP: How We Express Ourselves']
 p:
 - t: Sound Is Vibration
   d: 2
@@ -11,7 +11,7 @@ p:
   hook: Put your hand on your throat and hum. Feel that buzz? That's sound being made.
   idea: Sound is made by **vibrations** that travel as **waves** through solids, liquids and gases — but not through empty space. Faster vibrations make **higher pitch**; bigger vibrations make **louder** sounds.
   cpa: [Stretch rubber bands over a box and pluck short vs. long sections., 'Draw waves: close together (high pitch) vs. spread out (low).', Pitch = how fast; volume = how big.]
-  k: ["Every sound starts with something shaking!", "do: Stretch rubber bands of different thickness over an open box. Pluck each one.", "ask: Can you see them vibrate? Which one makes the highest sound?", "do: Pluck one gently, then harder.", "ask: What changed: the pitch or the loudness?", "Faster vibrations make higher pitch. Bigger vibrations make louder sounds!"]
+  k: [Every sound starts with something shaking!, 'do: Stretch rubber bands of different thickness over an open box. Pluck each one.', 'ask: Can you see them vibrate? Which one makes the highest sound?', 'do: Pluck one gently, then harder.', 'ask: What changed: the pitch or the loudness?', Faster vibrations make higher pitch. Bigger vibrations make louder sounds!]
   tip: A shoebox guitar takes 10 minutes and teaches pitch better than any diagram.
   q: ['? A shorter, tighter guitar string makes a | lower pitch | *higher pitch | quieter sound | no sound :: Faster vibration.', '? Sound can''t travel through | water | steel | air | *empty space :: It needs matter to vibrate.', '? Plucking a string harder makes the sound | higher | *louder | lower | shorter :: Bigger vibration = louder.']
   r: ['? Sound is caused by | light | *vibrations | heat | magnets :: Vibration.']
@@ -22,11 +22,39 @@ p:
   hook: You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?
   idea: Light travels in **straight lines**. We see objects when light **reflects** off them into our eyes. Mirrors reflect light at the same angle it hits. Objects can be **transparent**, **translucent**, or **opaque**.
   cpa: [Bounce a flashlight beam off a mirror to hit a target., 'Draw ray diagrams: lamp → object → eye.', Angle in = angle out on a mirror.]
-  k: ["Light zooms in straight lines and bounces off things!", "do: In a dim room, shine a flashlight at a mirror. Try to bounce the beam onto a target on the wall.", "ask: How did you have to tilt the mirror? What do you notice about the angles?", "do: Shine the flashlight through clear plastic, wax paper and cardboard.", "ask: Which lets all light through, some light, or no light?", "We see things because light bounces off them into our eyes!"]
+  k: [Light zooms in straight lines and bounces off things!, 'do: In a dim room, shine a flashlight at a mirror. Try to bounce the beam onto a target on the wall.', 'ask: How did you have to tilt the mirror? What do you notice about the angles?', 'do: Shine the flashlight through clear plastic, wax paper and cardboard.', 'ask: Which lets all light through, some light, or no light?', We see things because light bounces off them into our eyes!]
   tip: The flashlight-and-mirror target game is a favourite. Add a second mirror for a challenge.
   q: ['? We see a red apple because | it makes light | *light reflects off it into our eyes | our eyes shine on it | it''s hot :: Reflected light enters the eye.', '~ Sort materials | Transparent: clear glass, water / Translucent: wax paper, frosted glass / Opaque: wood, cardboard :: How much light passes.', '? A shadow forms because light | bends around | *travels in straight lines and is blocked | is absorbed by air | reflects :: Straight lines blocked.']
   r: ['? A mirror reflects light | randomly | *at the same angle it arrives | straight back always | not at all :: Equal angles.']
   id: how-light-travels-bounces
+- t: Shadows & See-Through Materials
+  id: shadows-transparent-opaque
+  d: 3
+  m: 12
+  tags: [light, shadows, materials, transparency]
+  int: [art, puppets, nature]
+  hook: Shadow puppets can be giant or tiny without changing the puppet at all. How?
+  idea: Light travels in **straight lines**. When an object **blocks** light, it makes a **shadow** on the other side. **Opaque** materials (wood, card) block all light and make dark shadows; **translucent** ones (tissue paper, frosted glass) let some through and make faint shadows; **transparent** ones (clear glass, water) let almost all light through. Moving the object **closer to the light** makes its shadow **bigger** and fuzzier; moving it closer to the screen makes it **smaller** and sharper.
+  cpa: [Shine a torch at a wall and test 6 materials; sort them into opaque, translucent and transparent., Measure a puppet's shadow at 4 distances from the torch and graph the results., Closer to the light → bigger shadow.]
+  k: ['Let''s put on a shadow puppet show, and do science at the same time!', 'do: Shine a torch at a wall in a dark room. Hold up card, tissue paper, clear plastic and a plastic bag one at a time.', 'ask: Which made a dark shadow? A faint one? Almost none?', 'do: Sort them: opaque, translucent, transparent.', 'do: Move a puppet closer to the torch, then closer to the wall. Measure the shadow each time.', 'ask: How can a tiny puppet make a giant shadow? Why?']
+  tip: NGSS 1-PS4-3 deepened with measurement; Cambridge Stage 4 Light. Graphing shadow size vs distance is a great data link.
+  pre: [how-light-travels-bounces]
+  q: ['? A material that lets SOME light through is | opaque | *translucent | transparent | invisible :: Like tissue paper.', '? Moving a puppet closer to the torch makes its shadow | *bigger | smaller | disappear | change colour :: It blocks more of the light. ;; How much of the light does it block when it''s close?', '? Shadows form because light | *travels in straight lines and can''t bend around objects | is wet | is too slow | is a sound :: Straight lines.', '~ Sort the materials | Opaque: cardboard, a book / Translucent: tissue paper, frosted glass / Transparent: clear glass, water :: How much light gets through?', '@ Explain how to make a shadow puppet''s shadow small and sharp. | Move it closer to the screen | Away from the light | Explains why']
+  r: ['? Clear glass is | *transparent | opaque | translucent | a shadow :: Light passes through.']
+- t: Splitting White Light
+  id: colours-of-light
+  d: 3
+  m: 12
+  tags: [light, colour, spectrum, rainbows]
+  int: [art, weather, science]
+  hook: Sunlight looks white. But after a rainstorm, the sky shows red, orange, yellow, green, blue and violet. Where were those colours hiding?
+  idea: '**White light** is a mix of all the **colours of the spectrum**: red, orange, yellow, green, blue, indigo, violet. A **prism** or raindrops bend each colour by a slightly different amount, **spreading** them into a **rainbow**. We see an object''s colour because it **reflects** that colour and **absorbs** the others: a red apple reflects red light. A black shirt absorbs almost all colours (so it gets warmer in the sun); a white shirt reflects them all.'
+  cpa: [Make a rainbow with a glass of water and sunlight, or a CD under a lamp., Spin a colour wheel (a disc with 7 colours) on a pencil and watch it look whitish., White = all colours mixed; colour = reflected light.]
+  k: ['White light has a secret: it''s every colour mixed together!', 'do: Put a glass of water in sunlight near white paper, or tilt a CD under a lamp. Find the rainbow.', 'ask: What colours do you see? What order are they in?', 'do: Make a disc with 7 colour sections and spin it fast on a pencil. What colour does it look?', 'ask: If a red apple reflects red light, what happens to the other colours?', 'ask: Why do people wear light colours on hot sunny days?']
+  tip: Cambridge Stage 4/5 light. The spinning colour wheel (Newton's disc) rarely looks pure white; discuss why (paint isn't pure light).
+  pre: [shadows-transparent-opaque]
+  q: ['? White light is | *a mix of all colours | only white | only yellow | not real light :: The spectrum.', '? A rainbow forms when raindrops | *bend and spread sunlight into colours | paint the sky | block all light | make heat :: Like a prism.', '? A green leaf looks green because it | *reflects green light and absorbs other colours | makes green light | is transparent | absorbs green light :: Reflected colour. ;; Which colour bounces off into your eyes?', '? On a hot sunny day, which shirt keeps you cooler? | *white | black | dark blue | dark green :: White reflects most light.', '@ Explain why a ripe tomato looks red. | Reflects red | Absorbs other colours | Light enters your eye']
+  r: ['> Order the start of the rainbow | red | orange | yellow | green']
 - t: Echoes & How Sound Travels
   id: echoes-sound-travel
   d: 3
@@ -36,7 +64,7 @@ p:
   hook: Bats fly in total darkness and never hit a wall. Dolphins find fish in murky water. They're using sound to see!
   idea: 'Sound travels through **materials**: through air, but even better through **water** and **solids** (put your ear on a table while someone taps it). When sound hits a hard surface, it **bounces back**: an **echo**. Soft materials like curtains and carpets **absorb** sound, which is why empty rooms echo. **Bats** and **dolphins** use **echolocation**: they send out clicks and listen for echoes to find objects. Ships use the same idea, called **sonar**, to map the sea floor.'
   cpa: [Table-tap test; clap tests in an echoey room and a soft room; a string-and-cup phone., Draw sound waves bouncing off a wall and back to a bat., Sound → hits a hard surface → echo returns.]
-  k: ["Sound can travel through air, water and even tables! Let's test it.", "do: Put your ear on a table. Have your grown-up tap the far end gently. Then lift your head and listen again.", "ask: Was the tap louder through the table or through the air?", "do: Clap in an empty hallway or bathroom, then in a room full of cushions and curtains.", "ask: Where did you hear an echo? Why do soft things stop echoes?"]
+  k: ['Sound can travel through air, water and even tables! Let''s test it.', 'do: Put your ear on a table. Have your grown-up tap the far end gently. Then lift your head and listen again.', 'ask: Was the tap louder through the table or through the air?', 'do: Clap in an empty hallway or bathroom, then in a room full of cushions and curtains.', 'ask: Where did you hear an echo? Why do soft things stop echoes?']
   tip: The string-and-cup telephone shows sound travelling through a solid. Builds on 'Sound Is Vibration'; Grade 4 goes deeper into amplitude and wavelength.
   pre: [sound-is-vibration]
   q: ['? Sound travels best through… | Empty space | Air | *Solids like a table :: Particles are packed close. ;; Where did the tap sound loudest?', '? What is an echo? | *Sound bouncing back off a hard surface | A very quiet sound | Light reflecting :: Bounce-back.', '? Why do empty rooms echo more than furnished ones? | *Soft things absorb sound | Furniture makes noise | Empty rooms are bigger :: Absorption.', '? How do bats find insects in the dark? | They glow | *They send out clicks and listen for echoes | They smell them only :: Echolocation.', '@ Explain how a string-and-cup telephone works. | Voice makes vibrations | Vibrations travel along the tight string | Other cup vibrates and makes sound']

@@ -5,7 +5,7 @@
   "approach": "Year 3 of the path (advanced Grade 4–5 scope). Every chapter opens with a puzzling phenomenon, builds an explanatory model, and ends in an engineering or investigation challenge. Benchmarked to NGSS 4–5, Cambridge Primary Science Stage 5–6 and the Singapore Primary Science themes (Diversity, Cycles, Systems, Energy, Interactions), with IB PYP inquiry and William & Mary gifted-unit habits: claims from evidence, fair tests, and models that predict.",
   "chapters": [
     {
-      "slug": "science-14-energy-collisions",
+      "slug": "science-15-energy-collisions",
       "title": "Energy, Speed & Collisions",
       "summary": "What Is Energy?. Speed & Energy. Collisions Transfer Energy. Design an Egg-Safe Crash Car.",
       "big_idea": "Energy is the ability to cause change. It moves from place to place and changes form, but it is never used up. Faster objects carry more energy, and collisions transfer it.",
@@ -42,7 +42,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-14-1-what-is-energy",
+          "slug": "science-15-1-what-is-energy",
           "title": "What Is Energy?",
           "difficulty": 2,
           "is_core": true,
@@ -154,7 +154,7 @@
           ]
         },
         {
-          "slug": "science-14-2-speed-energy",
+          "slug": "science-15-2-speed-energy",
           "title": "Speed & Energy",
           "difficulty": 3,
           "is_core": true,
@@ -170,7 +170,7 @@
             "cars"
           ],
           "prerequisites": [
-            "science-14-1-what-is-energy"
+            "science-15-1-what-is-energy"
           ],
           "spark": {
             "hook": "Rolling a marble gently barely moves a paper cup. Flick it hard and the cup flies. Why does speed matter so much?",
@@ -266,7 +266,7 @@
           ]
         },
         {
-          "slug": "science-14-3-collisions-transfer-energy",
+          "slug": "science-15-3-collisions-transfer-energy",
           "title": "Collisions Transfer Energy",
           "difficulty": 3,
           "is_core": true,
@@ -282,7 +282,7 @@
             "cars"
           ],
           "prerequisites": [
-            "science-14-2-speed-energy"
+            "science-15-2-speed-energy"
           ],
           "spark": {
             "hook": "When two cars bump, there's a crunch, a bang, and both move. Where does all the energy go in a crash?",
@@ -380,7 +380,7 @@
           ]
         },
         {
-          "slug": "science-14-4-design-egg-safe-crash",
+          "slug": "science-15-4-design-egg-safe-crash",
           "title": "Design an Egg-Safe Crash Car",
           "difficulty": 4,
           "is_core": false,
@@ -396,7 +396,7 @@
             "cars"
           ],
           "prerequisites": [
-            "science-14-3-collisions-transfer-energy"
+            "science-15-3-collisions-transfer-energy"
           ],
           "spark": {
             "hook": "Your mission is to roll a raw egg down a ramp into a wall without cracking it. Can you engineer a crumple zone?",
@@ -491,7 +491,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-14-osce-ramp-investigation",
+          "slug": "science-15-osce-ramp-investigation",
           "title": "The Ramp Investigation",
           "minutes": 10,
           "xp": 25,
@@ -545,7 +545,7 @@
       ]
     },
     {
-      "slug": "science-15-waves-light-sound",
+      "slug": "science-16-waves-light-sound",
       "title": "Waves, Light & Sound",
       "summary": "Making Waves. Pitch, Volume & Wave Size. Bending Light & How Eyes See. Codes & Signals.",
       "big_idea": "Waves carry energy from place to place without carrying matter. Sound is a wave of vibrations; light travels in straight lines and lets us see when it reflects into our eyes.",
@@ -578,7 +578,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-15-1-making-waves",
+          "slug": "science-16-1-making-waves",
           "title": "Making Waves",
           "difficulty": 3,
           "is_core": true,
@@ -706,7 +706,7 @@
           ]
         },
         {
-          "slug": "science-15-2-pitch-volume-waves",
+          "slug": "science-16-2-pitch-volume-waves",
           "title": "Pitch, Volume & Wave Size",
           "difficulty": 4,
           "is_core": true,
@@ -725,8 +725,8 @@
             "technology"
           ],
           "prerequisites": [
-            "science-15-1-making-waves",
-            "science-12-1-sound-is-vibration"
+            "science-16-1-making-waves",
+            "science-13-1-sound-is-vibration"
           ],
           "spark": {
             "hook": "In Grade 3 you learned sound is vibration. Now look at a sound wave on a screen. Can you tell a loud sound from a soft one, and a high note from a low one, just by its shape?",
@@ -842,7 +842,7 @@
           ]
         },
         {
-          "slug": "science-15-3-refraction-eyes",
+          "slug": "science-16-3-refraction-eyes",
           "title": "Bending Light & How Eyes See",
           "difficulty": 4,
           "is_core": true,
@@ -861,7 +861,7 @@
             "art"
           ],
           "prerequisites": [
-            "science-12-2-how-light-travels-bounces"
+            "science-13-2-how-light-travels-bounces"
           ],
           "spark": {
             "hook": "Put a pencil in a glass of water. It looks broken! It isn't, so what's playing a trick on your eyes?",
@@ -978,7 +978,7 @@
           ]
         },
         {
-          "slug": "science-15-4-codes-signals",
+          "slug": "science-16-4-codes-signals",
           "title": "Codes & Signals",
           "difficulty": 4,
           "is_core": false,
@@ -996,7 +996,7 @@
             "space"
           ],
           "prerequisites": [
-            "science-15-3-refraction-eyes"
+            "science-16-3-refraction-eyes"
           ],
           "spark": {
             "hook": "Ships used flashing lights to talk at night, and today your Wi-Fi sends movies through the air. How can a pattern of waves carry a message?",
@@ -1091,7 +1091,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-15-osce-periscope-challenge",
+          "slug": "science-16-osce-periscope-challenge",
           "title": "The Periscope Challenge",
           "minutes": 10,
           "xp": 25,
@@ -1144,7 +1144,7 @@
       ]
     },
     {
-      "slug": "science-16-earths-surface",
+      "slug": "science-17-earths-surface",
       "title": "Earth's Changing Surface",
       "summary": "Rocks & the Rock Cycle. Weathering, Erosion & Deposition. Reading Rock Layers. Earthquakes, Volcanoes & Maps. Engineering for Earthquakes.",
       "big_idea": "Earth's surface is shaped by slow forces (weathering, erosion, deposition) and fast ones (earthquakes, volcanoes, floods). Rock layers and fossils record its history.",
@@ -1181,7 +1181,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-16-1-rocks-rock-cycle",
+          "slug": "science-17-1-rocks-rock-cycle",
           "title": "Rocks & the Rock Cycle",
           "difficulty": 3,
           "is_core": true,
@@ -1311,7 +1311,7 @@
           ]
         },
         {
-          "slug": "science-16-2-weathering-erosion-deposition",
+          "slug": "science-17-2-weathering-erosion-deposition",
           "title": "Weathering, Erosion & Deposition",
           "difficulty": 3,
           "is_core": true,
@@ -1327,7 +1327,7 @@
             "ocean"
           ],
           "prerequisites": [
-            "science-16-1-rocks-rock-cycle"
+            "science-17-1-rocks-rock-cycle"
           ],
           "spark": {
             "hook": "The Grand Canyon is over a kilometre deep. A river carved it. How can water cut through solid rock?",
@@ -1427,7 +1427,7 @@
           ]
         },
         {
-          "slug": "science-16-3-reading-rock-layers",
+          "slug": "science-17-3-reading-rock-layers",
           "title": "Reading Rock Layers",
           "difficulty": 4,
           "is_core": true,
@@ -1444,7 +1444,7 @@
             "detective"
           ],
           "prerequisites": [
-            "science-16-2-weathering-erosion-deposition"
+            "science-17-2-weathering-erosion-deposition"
           ],
           "spark": {
             "hook": "Scientists found seashell fossils near the top of a mountain. How did sea creatures get up there?",
@@ -1542,7 +1542,7 @@
           ]
         },
         {
-          "slug": "science-16-4-earthquakes-volcanoes-maps",
+          "slug": "science-17-4-earthquakes-volcanoes-maps",
           "title": "Earthquakes, Volcanoes & Maps",
           "difficulty": 4,
           "is_core": false,
@@ -1559,7 +1559,7 @@
             "ocean"
           ],
           "prerequisites": [
-            "science-16-3-reading-rock-layers"
+            "science-17-3-reading-rock-layers"
           ],
           "spark": {
             "hook": "On a world map, earthquakes and volcanoes line up along the edges of the Pacific Ocean, the 'Ring of Fire'. Why there?",
@@ -1652,7 +1652,7 @@
           ]
         },
         {
-          "slug": "science-16-5-earthquake-engineering",
+          "slug": "science-17-5-earthquake-engineering",
           "title": "Engineering for Earthquakes",
           "difficulty": 4,
           "is_core": true,
@@ -1670,7 +1670,7 @@
             "engineering"
           ],
           "prerequisites": [
-            "science-16-4-earthquakes-volcanoes-maps",
+            "science-17-4-earthquakes-volcanoes-maps",
             "science-7-2-why-triangles-corrugation-are"
           ],
           "spark": {
@@ -1790,7 +1790,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-16-osce-erosion-engineer",
+          "slug": "science-17-osce-erosion-engineer",
           "title": "The Erosion Engineer",
           "minutes": 10,
           "xp": 25,
@@ -1844,7 +1844,7 @@
       ]
     },
     {
-      "slug": "science-17-body-systems",
+      "slug": "science-18-body-systems",
       "title": "Body Systems & Senses",
       "summary": "Systems Working Together. Senses & the Brain. Inside Structures: Pipes, Pumps & Frames. Where Does a Tree Get Its Mass?. Healthy Body Choices.",
       "big_idea": "Plants and animals have internal and external structures that work together as systems to help them survive, grow, behave and reproduce. Senses send information to the brain, which decides how to respond.",
@@ -1877,7 +1877,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-17-1-systems-working-together",
+          "slug": "science-18-1-systems-working-together",
           "title": "Systems Working Together",
           "difficulty": 3,
           "is_core": true,
@@ -2002,7 +2002,7 @@
           ]
         },
         {
-          "slug": "science-17-2-senses-brain",
+          "slug": "science-18-2-senses-brain",
           "title": "Senses & the Brain",
           "difficulty": 3,
           "is_core": true,
@@ -2018,7 +2018,7 @@
             "games"
           ],
           "prerequisites": [
-            "science-17-1-systems-working-together"
+            "science-18-1-systems-working-together"
           ],
           "spark": {
             "hook": "You touch a hot pan and yank your hand back before you even think 'ouch!' How did your hand know?",
@@ -2118,7 +2118,7 @@
           ]
         },
         {
-          "slug": "science-17-3-internal-structures",
+          "slug": "science-18-3-internal-structures",
           "title": "Inside Structures: Pipes, Pumps & Frames",
           "difficulty": 3,
           "is_core": true,
@@ -2137,7 +2137,7 @@
             "human_body"
           ],
           "prerequisites": [
-            "science-17-1-systems-working-together",
+            "science-18-1-systems-working-together",
             "science-5-2-plant-parts"
           ],
           "spark": {
@@ -2250,7 +2250,7 @@
           ]
         },
         {
-          "slug": "science-17-4-tree-mass-from-air",
+          "slug": "science-18-4-tree-mass-from-air",
           "title": "Where Does a Tree Get Its Mass?",
           "difficulty": 5,
           "is_core": false,
@@ -2268,8 +2268,8 @@
             "mystery"
           ],
           "prerequisites": [
-            "science-17-3-internal-structures",
-            "science-20-3-conservation-mass"
+            "science-18-3-internal-structures",
+            "science-21-3-conservation-mass"
           ],
           "spark": {
             "hook": "A tiny acorn grows into an oak tree that weighs as much as several cars. Most people guess the mass came from the soil. Scientists tested it. They were wrong!",
@@ -2386,7 +2386,7 @@
           ]
         },
         {
-          "slug": "science-17-5-healthy-body-choices",
+          "slug": "science-18-5-healthy-body-choices",
           "title": "Healthy Body Choices",
           "difficulty": 2,
           "is_core": false,
@@ -2402,7 +2402,7 @@
             "sports"
           ],
           "prerequisites": [
-            "science-17-3-internal-structures"
+            "science-18-3-internal-structures"
           ],
           "spark": {
             "hook": "Athletes plan what they eat and how they sleep. Can choices like these change how well your systems work?",
@@ -2492,7 +2492,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-17-osce-reaction-time-lab",
+          "slug": "science-18-osce-reaction-time-lab",
           "title": "The Reaction Time Lab",
           "minutes": 10,
           "xp": 25,
@@ -2544,7 +2544,7 @@
       ]
     },
     {
-      "slug": "science-18-electricity-circuits",
+      "slug": "science-19-electricity-circuits",
       "title": "Electricity & Circuits",
       "summary": "Circuit Diagrams & Energy Flow. Generators: Making Electricity from Motion. Electromagnets. Build an Alarm.",
       "big_idea": "Electric current is a flow of energy around a complete loop. Switches open and close the loop, and conductors and insulators control where it can go. Electricity converts into light, heat, sound and motion.",
@@ -2577,7 +2577,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-18-1-circuit-diagrams",
+          "slug": "science-19-1-circuit-diagrams",
           "title": "Circuit Diagrams & Energy Flow",
           "difficulty": 3,
           "is_core": true,
@@ -2596,7 +2596,7 @@
           ],
           "prerequisites": [
             "digital-4-2-closed-circuits",
-            "science-14-1-what-is-energy"
+            "science-15-1-what-is-energy"
           ],
           "spark": {
             "hook": "Electricians never draw pictures of real batteries and bulbs. They use a secret code of symbols that every engineer in the world can read.",
@@ -2713,7 +2713,7 @@
           ]
         },
         {
-          "slug": "science-18-2-generators",
+          "slug": "science-19-2-generators",
           "title": "Generators: Making Electricity from Motion",
           "difficulty": 4,
           "is_core": true,
@@ -2732,7 +2732,7 @@
             "energy"
           ],
           "prerequisites": [
-            "science-18-1-circuit-diagrams"
+            "science-19-1-circuit-diagrams"
           ],
           "spark": {
             "hook": "Some torches have no batteries: you crank a handle and they light up. Where does that electricity come from?",
@@ -2849,7 +2849,7 @@
           ]
         },
         {
-          "slug": "science-18-3-electromagnets",
+          "slug": "science-19-3-electromagnets",
           "title": "Electromagnets",
           "difficulty": 4,
           "is_core": true,
@@ -2867,8 +2867,8 @@
             "engineering"
           ],
           "prerequisites": [
-            "science-18-1-circuit-diagrams",
-            "science-8-3-magnets-fields"
+            "science-19-1-circuit-diagrams",
+            "science-8-4-magnets-fields"
           ],
           "spark": {
             "hook": "Scrapyard cranes pick up whole cars with a giant magnet, then drop them with the flick of a switch. A normal magnet can't be switched off. How does that one work?",
@@ -2984,7 +2984,7 @@
           ]
         },
         {
-          "slug": "science-18-4-build-alarm",
+          "slug": "science-19-4-build-alarm",
           "title": "Build an Alarm",
           "difficulty": 4,
           "is_core": false,
@@ -3001,7 +3001,7 @@
             "spy"
           ],
           "prerequisites": [
-            "science-18-3-electromagnets"
+            "science-19-3-electromagnets"
           ],
           "spark": {
             "hook": "Could you build a buzzer that goes off when someone opens your bedroom door?",
@@ -3096,7 +3096,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-18-osce-mystery-box-circuit",
+          "slug": "science-19-osce-mystery-box-circuit",
           "title": "The Mystery Box Circuit",
           "minutes": 10,
           "xp": 25,
@@ -3149,7 +3149,7 @@
       ]
     },
     {
-      "slug": "science-19-earth-moon-stars",
+      "slug": "science-20-earth-moon-stars",
       "title": "Earth, Moon & Stars",
       "summary": "Day, Night & Shadows. Seasons & Orbits. Stars, Distance & Brightness. Gravity Pulls Down.",
       "big_idea": "Earth spins on its axis and orbits the Sun, producing day and night, shadows, seasons and changing star patterns. The Sun is a star that looks brighter because it is much closer than the others. Gravity pulls everything toward Earth's center.",
@@ -3186,7 +3186,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-19-1-day-night-shadows",
+          "slug": "science-20-1-day-night-shadows",
           "title": "Day, Night & Shadows",
           "difficulty": 3,
           "is_core": true,
@@ -3296,7 +3296,7 @@
           ]
         },
         {
-          "slug": "science-19-2-seasons-orbits",
+          "slug": "science-20-2-seasons-orbits",
           "title": "Seasons & Orbits",
           "difficulty": 4,
           "is_core": true,
@@ -3312,7 +3312,7 @@
             "weather"
           ],
           "prerequisites": [
-            "science-19-1-day-night-shadows"
+            "science-20-1-day-night-shadows"
           ],
           "spark": {
             "hook": "Australia has summer in December. If seasons came from being closer to the Sun, how could that be?",
@@ -3404,7 +3404,7 @@
           ]
         },
         {
-          "slug": "science-19-3-stars-distance-brightness",
+          "slug": "science-20-3-stars-distance-brightness",
           "title": "Stars, Distance & Brightness",
           "difficulty": 4,
           "is_core": true,
@@ -3420,7 +3420,7 @@
             "space"
           ],
           "prerequisites": [
-            "science-19-2-seasons-orbits"
+            "science-20-2-seasons-orbits"
           ],
           "spark": {
             "hook": "The Sun is a medium-sized star, yet it looks far bigger and brighter than any other star. Why?",
@@ -3518,7 +3518,7 @@
           ]
         },
         {
-          "slug": "science-19-4-gravity-pulls-down",
+          "slug": "science-20-4-gravity-pulls-down",
           "title": "Gravity Pulls Down",
           "difficulty": 3,
           "is_core": false,
@@ -3534,7 +3534,7 @@
             "sports"
           ],
           "prerequisites": [
-            "science-19-3-stars-distance-brightness"
+            "science-20-3-stars-distance-brightness"
           ],
           "spark": {
             "hook": "People in Australia don't fall off the 'bottom' of the Earth. Which way is 'down' for them?",
@@ -3626,7 +3626,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-19-osce-shadow-clock",
+          "slug": "science-20-osce-shadow-clock",
           "title": "The Shadow Clock",
           "minutes": 10,
           "xp": 25,
@@ -3680,7 +3680,7 @@
       ]
     },
     {
-      "slug": "science-20-matter-changes",
+      "slug": "science-21-matter-changes",
       "title": "Matter & Its Changes",
       "summary": "Evidence for Invisible Particles. Properties & Identifying Materials. Conservation of Mass. Mixing to Make New Substances.",
       "big_idea": "All matter is made of particles too small to see. Matter has measurable properties, and its total weight is conserved in any change. Some changes are reversible (melting, dissolving) and some make new substances (rusting, baking).",
@@ -3717,7 +3717,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-20-1-evidence-particles",
+          "slug": "science-21-1-evidence-particles",
           "title": "Evidence for Invisible Particles",
           "difficulty": 4,
           "is_core": true,
@@ -3852,7 +3852,7 @@
           ]
         },
         {
-          "slug": "science-20-2-properties-identifying-materials",
+          "slug": "science-21-2-properties-identifying-materials",
           "title": "Properties & Identifying Materials",
           "difficulty": 3,
           "is_core": true,
@@ -3869,7 +3869,7 @@
             "cooking"
           ],
           "prerequisites": [
-            "science-20-1-evidence-particles"
+            "science-21-1-evidence-particles"
           ],
           "spark": {
             "hook": "Salt and sugar both look like white crystals. Without tasting, how could a scientist tell them apart?",
@@ -3979,7 +3979,7 @@
           ]
         },
         {
-          "slug": "science-20-3-conservation-mass",
+          "slug": "science-21-3-conservation-mass",
           "title": "Conservation of Mass",
           "difficulty": 4,
           "is_core": true,
@@ -3995,7 +3995,7 @@
             "science_magic"
           ],
           "prerequisites": [
-            "science-20-2-properties-identifying-materials"
+            "science-21-2-properties-identifying-materials"
           ],
           "spark": {
             "hook": "When sugar dissolves in tea, it seems to vanish. Did the sugar's weight disappear too?",
@@ -4088,7 +4088,7 @@
           ]
         },
         {
-          "slug": "science-20-4-mixing-new-substances",
+          "slug": "science-21-4-mixing-new-substances",
           "title": "Mixing to Make New Substances",
           "difficulty": 4,
           "is_core": true,
@@ -4106,8 +4106,8 @@
             "science"
           ],
           "prerequisites": [
-            "science-20-1-evidence-particles",
-            "science-20-3-conservation-mass",
+            "science-21-1-evidence-particles",
+            "science-21-3-conservation-mass",
             "science-1-5-mixtures-reactions"
           ],
           "spark": {
@@ -4227,7 +4227,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-20-osce-mystery-powder-case",
+          "slug": "science-21-osce-mystery-powder-case",
           "title": "The Mystery Powder Case",
           "minutes": 10,
           "xp": 25,
@@ -4281,7 +4281,7 @@
       ]
     },
     {
-      "slug": "science-21-energy-resources",
+      "slug": "science-22-energy-resources",
       "title": "Energy Resources & Engineering Design",
       "summary": "Renewable & Non-renewable. Trade-offs & Impacts. Solar Oven Design Challenge. Conservation Engineering.",
       "big_idea": "People get energy from natural resources. Some are renewable (sun, wind, water) and some are not (coal, oil, gas). Every choice has trade-offs, and engineers design solutions that balance criteria, constraints and impacts.",
@@ -4322,7 +4322,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-21-1-renewable-non-renewable",
+          "slug": "science-22-1-renewable-non-renewable",
           "title": "Renewable & Non-renewable",
           "difficulty": 3,
           "is_core": true,
@@ -4444,7 +4444,7 @@
           ]
         },
         {
-          "slug": "science-21-2-trade-offs-impacts",
+          "slug": "science-22-2-trade-offs-impacts",
           "title": "Trade-offs & Impacts",
           "difficulty": 4,
           "is_core": true,
@@ -4460,7 +4460,7 @@
             "debate"
           ],
           "prerequisites": [
-            "science-21-1-renewable-non-renewable"
+            "science-22-1-renewable-non-renewable"
           ],
           "spark": {
             "hook": "A dam makes clean electricity but floods a valley where animals live. Is it a good idea?",
@@ -4554,7 +4554,7 @@
           ]
         },
         {
-          "slug": "science-21-3-solar-oven-design-challenge",
+          "slug": "science-22-3-solar-oven-design-challenge",
           "title": "Solar Oven Design Challenge",
           "difficulty": 4,
           "is_core": true,
@@ -4572,7 +4572,7 @@
             "outdoors"
           ],
           "prerequisites": [
-            "science-21-2-trade-offs-impacts"
+            "science-22-2-trade-offs-impacts"
           ],
           "spark": {
             "hook": "Can you cook a s'more using only sunlight and a pizza box?",
@@ -4668,7 +4668,7 @@
           ]
         },
         {
-          "slug": "science-21-4-conservation-engineering",
+          "slug": "science-22-4-conservation-engineering",
           "title": "Conservation Engineering",
           "difficulty": 4,
           "is_core": false,
@@ -4684,7 +4684,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-21-3-solar-oven-design-challenge"
+            "science-22-3-solar-oven-design-challenge"
           ],
           "spark": {
             "hook": "A dripping tap wastes about 20 litres a day. Could you invent a way to stop waste in your house?",
@@ -4768,7 +4768,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-21-osce-solar-oven-showdown",
+          "slug": "science-22-osce-solar-oven-showdown",
           "title": "The Solar Oven Showdown",
           "minutes": 10,
           "xp": 25,

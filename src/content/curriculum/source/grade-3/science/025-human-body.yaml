@@ -1,0 +1,57 @@
+t: Bones, Muscles & Teeth
+id: human-body
+qtr: 1
+idea: Your skeleton supports and protects you, muscles pull on bones to move them, joints act like hinges and balls, and teeth start digestion. Caring for them is science you can use every day.
+std: ['Cambridge Primary Science: Stage 4 Biology — human skeleton, muscles and organs', 'NGSS: 4-LS1-1 (preview) Internal and external structures support survival', 'Singapore Primary Science: Systems — human body (preview)', 'IB PYP: Who We Are — the body', 'NGSS: 3-5-ETS1-1 Define a design problem (robot hand)']
+p:
+- t: Your Skeleton
+  id: skeleton-support-protect
+  d: 3
+  m: 13
+  tags: [human_body, skeleton, bones, structure]
+  int: [animals, dinosaurs, sports]
+  hook: A blue whale, a mouse and you all have a backbone. Without bones, what would you look like?
+  idea: 'Your **skeleton** has three big jobs: it **supports** your body (holds you up), **protects** soft organs (the skull guards the brain, the ribs guard the heart and lungs), and lets you **move** with your muscles. An adult has about **206 bones**; babies have more, which **fuse** as they grow. Animals with a backbone are **vertebrates**. Bones are **alive**: they grow, repair breaks, and need calcium, vitamin D and exercise to stay strong.'
+  cpa: [Feel your own skull, ribs, spine and kneecap; mark each on a body outline., 'Draw and label 8 bones on a skeleton outline: skull, jaw, ribs, spine, pelvis, femur, kneecap, collarbone.', 'Support + protect + move.']
+  k: ["You've got a hidden frame inside you. Let's explore it!", "do: Gently press your head, then your ribs, then down your back. What do you feel?", "ask: What soft part is your skull protecting? Your ribs?", "do: Draw an outline of your body and mark 8 bones you can feel.", "ask: What would your body be like with no skeleton at all?", "Bones are alive! They grow and can fix themselves when they break."]
+  tip: A cheap skeleton model or an X-ray image online makes this vivid. Ask a doctor relative about broken bones.
+  pre: [life-cycles-compared]
+  q: ['? Which bone protects the brain? | ribs | *skull | femur | spine :: The skull is a helmet.', '? The three jobs of the skeleton are | *support, protection and movement | digestion, breathing and sight | only movement | growing hair :: Three jobs.', '# About how many bones does an adult human have? = 206 :: Babies have more that fuse.', '? An animal with a backbone is a | *vertebrate | invertebrate | plant | fungus :: Backbone = vertebrae. ;; What is the spine made of?', '@ Explain how bones stay strong. | Calcium or diet | Vitamin D or sunlight | Exercise']
+  r: ['? Your ribs protect your | *heart and lungs | stomach only | brain | feet :: A cage for the chest.']
+- t: Muscles Pull, Joints Bend
+  id: muscles-joints-movement
+  d: 3
+  m: 13
+  tags: [human_body, muscles, joints, movement, levers]
+  int: [sports, robots, dance]
+  hook: Muscles can only pull, never push. So how can you both bend AND straighten your arm?
+  idea: '**Muscles** move bones by **contracting** (getting shorter and fatter) and **pulling**. Because muscles can only pull, they work in **pairs**: to bend your elbow the **biceps** contracts while the **triceps** relaxes; to straighten it they swap. **Joints** are where bones meet: **hinge joints** (elbow, knee) bend one way; **ball-and-socket joints** (shoulder, hip) swing in circles. Your arm works like a **lever** with the elbow as the pivot.'
+  cpa: [Hold your upper arm while bending and straightening your elbow; feel which muscle bulges., Build a cardboard arm with two strings as muscles and a split pin as the elbow., 'Pairs: one contracts, one relaxes.']
+  k: ["Your muscles have a secret: they can only pull!", "do: Hold the front of your upper arm and bend your elbow. Feel the muscle bulge. That's your biceps.", "do: Now hold the back of your arm and straighten it. Which muscle tightens now?", "ask: If muscles only pull, why do we need two muscles for one elbow?", "do: Swing your arm in a circle at the shoulder. Now try that with your elbow. What's different?", "ask: Which joints in your body are hinges? Which are ball-and-socket?"]
+  tip: The cardboard arm model is a classic engineering link. Connects to G2 levers.
+  pre: [skeleton-support-protect, 'science:simple-machines']
+  q: ['? Muscles move bones by | *contracting and pulling | pushing | spinning | melting :: They can only pull.', '? To bend your elbow, the biceps | *contracts | relaxes | disappears | pushes :: The triceps relaxes.', '? Your knee is a | *hinge joint | ball-and-socket joint | fixed joint | spine :: Bends one way. ;; Can your knee swing in a circle?', '? Why do muscles work in pairs? | *Each can only pull, so one pulls each way | They are lonely | One is a spare | To make you heavier :: Opposite pulls.', '@ Explain how your arm bends and straightens. | Biceps contracts to bend | Triceps contracts to straighten | Elbow is a joint or pivot']
+  r: ['? Your shoulder can swing in a circle because it is a | *ball-and-socket joint | hinge joint | fixed joint | muscle :: Ball in a cup.']
+- t: Teeth & the Start of Digestion
+  id: teeth-digestion-start
+  d: 3
+  m: 12
+  tags: [human_body, teeth, digestion, health]
+  int: [food, animals, health]
+  hook: A lion has long pointy teeth; a cow has wide flat ones. Look in a mirror. Which kind do you have?
+  idea: 'Digestion starts in your **mouth**. Different teeth do different jobs: **incisors** (front) **cut**, **canines** (pointy) **tear**, **molars** (back, wide) **grind**. Saliva softens food and starts breaking it down. Animals'' teeth match their diets: meat-eaters have sharp canines, plant-eaters have big grinding molars, and **omnivores** like us have some of each. Teeth are protected by **enamel**, the hardest substance in the body, but sugar-loving bacteria make acid that can cause **decay**. Brushing twice a day and limiting sugary snacks protect them.'
+  cpa: [Use a mirror to count your incisors, canines and molars; bite an apple and notice which teeth cut and which grind., 'Draw a tooth chart and colour each type.', 'Cut, tear, grind.']
+  k: ["Your teeth are a toolkit. Let's find each tool!", "do: Look in a mirror. Count your flat front teeth, your pointy teeth and your wide back teeth.", "do: Take a bite of an apple. Which teeth cut it? Which teeth grind it?", "ask: A lion has big pointy teeth. A cow has wide flat teeth. What does each eat?", "ask: What kind of eater are you, judging by your teeth?", "do: Put a hard-boiled egg in vinegar overnight. What happens to the shell? Sugar-loving bacteria make acid that does something similar to enamel!"]
+  tip: The egg-in-vinegar demo models acid on enamel (shell is calcium carbonate). Cambridge Stage 4 includes teeth and diet.
+  pre: [muscles-joints-movement]
+  q: ['? Molars are used to | cut | tear | *grind | smell :: Wide back teeth.', '? An animal with sharp canines and no big grinding molars probably eats | *meat | grass only | leaves only | nothing :: Teeth match diet. ;; Which teeth tear meat?', '? The hardest substance in your body is | bone | *tooth enamel | muscle | hair :: Enamel.', '? Which habit best protects teeth? | *brushing twice a day and limiting sugary snacks | eating sweets all day | never drinking water | only brushing once a week :: Fewer bacteria and less acid.', '@ Explain why humans are called omnivores using their teeth as evidence. | Incisors and canines for meat | Molars for plants | Mixed diet']
+  r: ['? Front teeth that cut food are | *incisors | molars | canines | gums :: Cutters.']
+o:
+- t: The Robot Hand Designer
+  id: robot-hand-designer
+  m: 30
+  set: Provide card, straws, string, tape and scissors. Show a picture of a hand X-ray.
+  ask: A hospital wants a simple model hand to teach kids how fingers move. Build a hand where pulling strings bends the fingers, label which parts act like bones, joints and muscles, and explain why each finger needs a string on the front.
+  mat: [Card, Drinking straws, String, Tape, Scissors]
+  tw: The hospital also wants the fingers to straighten by themselves. Muscles can only pull. What would you add, and what body part does it copy?
+  r: [Model bends fingers using pulled strings at joints., 'Labels bones, joints and muscles correctly.', 'Proposes a second string or elastic as the opposing muscle and explains muscle pairs.']

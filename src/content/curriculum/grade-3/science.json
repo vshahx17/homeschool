@@ -7,10 +7,14 @@
     {
       "slug": "science-8-forces-magnets",
       "title": "Forces, Magnets & Motion",
-      "summary": "Observe or Infer? A Scientist's Notebook. Push, Pull & Net Force. Magnets & Fields. Static Electricity: Invisible Pushes and Pulls. Patterns of Motion. Design a Magnetic Latch.",
+      "summary": "Observe or Infer? A Scientist's Notebook. Push, Pull & Net Force. Measuring Forces in Newtons. Magnets & Fields. Static Electricity: Invisible Pushes and Pulls. Patterns of Motion. Design a Magnetic Latch.",
       "big_idea": "Forces are pushes and pulls. Some act by touching; magnets and gravity act at a distance. Balanced forces mean no change in motion.",
       "quarter": 1,
       "standards": [
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Physics — measuring forces in newtons and friction"
+        },
         {
           "framework": "NGSS",
           "ref": "3-PS2-1 Balanced and unbalanced forces"
@@ -291,7 +295,145 @@
           ]
         },
         {
-          "slug": "science-8-3-magnets-fields",
+          "slug": "science-8-3-measuring-forces-newtons",
+          "title": "Measuring Forces in Newtons",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "forces",
+            "measurement",
+            "friction",
+            "fair_test"
+          ],
+          "interest_tags": [
+            "building",
+            "sports",
+            "science"
+          ],
+          "prerequisites": [
+            "science-8-2-push-pull-net-force",
+            "science-2-2-gravity-friction",
+            "science-1-1-fair-test"
+          ],
+          "spark": {
+            "hook": "Is it harder to drag a shoe across carpet or across a tiled floor? 'It feels harder' isn't science. How could you measure it?",
+            "concept": "Forces are measured in **newtons (N)** with a **force meter** (spring scale): the harder the pull, the more the spring stretches. Lifting an apple takes about **1 N**. **Friction** is a force that **resists motion** between surfaces; rough surfaces usually create more friction. To compare surfaces fairly, change **only the surface**: same shoe, same pull speed, same direction, and measure **three times** to take a typical reading. Engineers increase friction for grip (tyres, shoe soles) and reduce it for smooth movement (oil, wheels, ice skates).",
+            "narration": "Is it harder to drag a shoe across carpet or across a tiled floor? 'It feels harder' isn't science. How could you measure it? Forces are measured in newtons (N) with a force meter (spring scale): the harder the pull, the more the spring stretches. Lifting an apple takes about 1 N. Friction is a force that resists motion between surfaces; rough surfaces usually create more friction. To compare surfaces fairly, change only the surface: same shoe, same pull speed, same direction, and measure three times to take a typical reading. Engineers increase friction for grip (tyres, shoe soles) and reduce it for smooth movement (oil, wheels, ice skates).",
+            "parent_tip": "A rubber band plus ruler works as a homemade force meter (measure stretch in cm). Cambridge Stage 4 forces; NGSS 3-PS2-1 investigation.",
+            "cpa": {
+              "concrete": "Pull a shoe with a spring scale (or a rubber band and ruler) across 4 surfaces; record 3 readings each.",
+              "pictorial": "Make a results table and a bar graph of the typical force for each surface.",
+              "abstract": "More friction → bigger pull needed to slide."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Forces are measured in",
+                "choices": [
+                  "metres",
+                  "newtons",
+                  "grams",
+                  "litres"
+                ],
+                "answer": 1,
+                "explain": "Named after Isaac Newton."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To compare surfaces fairly you should change",
+                "choices": [
+                  "only the surface",
+                  "the shoe and the surface",
+                  "the pull speed",
+                  "everything"
+                ],
+                "answer": 0,
+                "hint": "What should stay the same?",
+                "explain": "One variable at a time."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Friction is a force that",
+                "choices": [
+                  "resists sliding between surfaces",
+                  "always speeds things up",
+                  "only happens in water",
+                  "pulls toward Earth"
+                ],
+                "answer": 0,
+                "explain": "It slows or stops motion."
+              },
+              {
+                "kind": "number",
+                "prompt": "Readings for carpet: 4 N, 5 N, 4 N. Which reading appears most?",
+                "answer": 4,
+                "unit": "N",
+                "explain": "The typical reading."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why tyres have deep grooves.",
+                "look_for": [
+                  "More grip or friction",
+                  "Safer on wet roads",
+                  "Uses the word friction"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which surface usually has the LEAST friction?",
+                "choices": [
+                  "sandpaper",
+                  "carpet",
+                  "ice",
+                  "gravel"
+                ],
+                "answer": 2,
+                "explain": "Very smooth."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's measure forces like real scientists, in newtons!"
+            },
+            {
+              "kind": "do",
+              "text": "Hook a force meter (or a rubber band with a ruler beside it) to a shoe. Pull it slowly across carpet. Read the number as it slides."
+            },
+            {
+              "kind": "do",
+              "text": "Try tile, wood and a towel. Measure each surface 3 times."
+            },
+            {
+              "kind": "ask",
+              "text": "What did you keep the same so the test was fair?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which surface had the most friction? How do you know?"
+            },
+            {
+              "kind": "ask",
+              "text": "Where would you WANT lots of friction? Where would you want very little?"
+            }
+          ]
+        },
+        {
+          "slug": "science-8-4-magnets-fields",
           "title": "Magnets & Fields",
           "difficulty": 3,
           "is_core": true,
@@ -307,7 +449,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-8-2-push-pull-net-force"
+            "science-8-3-measuring-forces-newtons"
           ],
           "spark": {
             "hook": "A paperclip jumps to a magnet through a sheet of paper. Nothing touched it! What reached through?",
@@ -416,7 +558,7 @@
           ]
         },
         {
-          "slug": "science-8-4-static-electricity",
+          "slug": "science-8-5-static-electricity",
           "title": "Static Electricity: Invisible Pushes and Pulls",
           "difficulty": 3,
           "is_core": true,
@@ -434,7 +576,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "science-8-3-magnets-fields"
+            "science-8-4-magnets-fields"
           ],
           "spark": {
             "hook": "Rub a balloon on your hair and it sticks to the wall like magic. No glue, no magnet. What invisible force is holding it?",
@@ -547,7 +689,7 @@
           ]
         },
         {
-          "slug": "science-8-5-patterns-motion",
+          "slug": "science-8-6-patterns-motion",
           "title": "Patterns of Motion",
           "difficulty": 3,
           "is_core": true,
@@ -563,7 +705,7 @@
             "amusement_parks"
           ],
           "prerequisites": [
-            "science-8-4-static-electricity"
+            "science-8-5-static-electricity"
           ],
           "spark": {
             "hook": "A swing goes back and forth in a steady rhythm. Could you predict exactly where it will be in 10 seconds?",
@@ -661,7 +803,7 @@
           ]
         },
         {
-          "slug": "science-8-6-design-magnetic-latch",
+          "slug": "science-8-7-design-magnetic-latch",
           "title": "Design a Magnetic Latch",
           "difficulty": 4,
           "is_core": false,
@@ -677,7 +819,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-8-5-patterns-motion"
+            "science-8-6-patterns-motion"
           ],
           "spark": {
             "hook": "Cabinet doors stay shut with a tiny hidden magnet. Could you invent a better latch for a pet door?",
@@ -822,7 +964,7 @@
     {
       "slug": "science-9-life-cycles",
       "title": "Life Cycles & Inheritance",
-      "summary": "Life Cycles Compared. Traits from Parents. No Two Alike: Variation in a Species. Nature and Nurture.",
+      "summary": "Life Cycles Compared. From Flower to Fruit. Traits from Parents. No Two Alike: Variation in a Species. Nature and Nurture.",
       "big_idea": "Every living thing has a life cycle. Offspring inherit traits from parents, and the environment shapes them too.",
       "quarter": 1,
       "standards": [
@@ -967,7 +1109,150 @@
           ]
         },
         {
-          "slug": "science-9-2-traits-from-parents",
+          "slug": "science-9-2-plant-life-cycle",
+          "title": "From Flower to Fruit",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "life_cycles",
+            "plants",
+            "reproduction",
+            "seeds"
+          ],
+          "interest_tags": [
+            "gardening",
+            "food",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-9-1-life-cycles-compared",
+            "science-5-4-pollinators",
+            "science-5-3-seed-dispersal"
+          ],
+          "spark": {
+            "hook": "Every apple you've ever eaten started as a flower. How does a flower turn into a fruit, with seeds that can grow a whole new tree?",
+            "concept": "A flowering plant's life cycle: **seed → germination → seedling → adult plant → flower → pollination → fertilisation → fruit and seeds → dispersal**, and round again. **Pollination** moves pollen from the **stamen** to the **pistil**. Then the flower's **ovary** swells into a **fruit** that protects the seeds. That's why tomatoes, cucumbers and peppers are botanically **fruits**. Plants also need the right conditions to **germinate**: water, warmth and air (but most seeds don't need light yet).",
+            "narration": "Every apple you've ever eaten started as a flower. How does a flower turn into a fruit, with seeds that can grow a whole new tree? A flowering plant's life cycle: seed → germination → seedling → adult plant → flower → pollination → fertilisation → fruit and seeds → dispersal, and round again. Pollination moves pollen from the stamen to the pistil. Then the flower's ovary swells into a fruit that protects the seeds. That's why tomatoes, cucumbers and peppers are botanically fruits. Plants also need the right conditions to germinate: water, warmth and air (but most seeds don't need light yet).",
+            "parent_tip": "Grade 2 covered plant parts, seed travel and pollinators separately; this joins them into one cycle (NGSS 3-LS1-1, Singapore P3 cycles).",
+            "cpa": {
+              "concrete": "Dissect a flower and a fruit (apple",
+              "pictorial": "tomato) side by side; find the ovary and seeds.",
+              "abstract": "Germinate bean seeds in a clear jar with wet paper towel; draw them every 2 days."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the plant life cycle in order",
+                "items": [
+                  "Seed germinates",
+                  "Seedling grows",
+                  "Adult plant flowers",
+                  "Flower is pollinated",
+                  "Fruit with seeds forms"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A fruit develops from the flower's",
+                "choices": [
+                  "petals",
+                  "ovary",
+                  "leaves",
+                  "roots"
+                ],
+                "answer": 1,
+                "explain": "The ovary swells."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Botanically, a tomato is a fruit because",
+                "choices": [
+                  "it grows from a flower and holds seeds",
+                  "it is red",
+                  "it is sweet",
+                  "it grows on a vine"
+                ],
+                "answer": 0,
+                "hint": "Where do the seeds come from?",
+                "explain": "Fruits contain seeds."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Most seeds need ___ to germinate.",
+                "choices": [
+                  "water, warmth and air",
+                  "darkness and ice",
+                  "soil and salt",
+                  "only light"
+                ],
+                "answer": 0,
+                "explain": "Light comes later for leaves."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how an apple tree's flower becomes an apple.",
+                "look_for": [
+                  "Pollination",
+                  "Ovary becomes fruit",
+                  "Seeds inside"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Moving pollen between flowers is called",
+                "choices": [
+                  "pollination",
+                  "germination",
+                  "dispersal",
+                  "photosynthesis"
+                ],
+                "answer": 0,
+                "explain": "Often done by bees."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every fruit was once a flower. Let's prove it!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut an apple or tomato in half. Find the seeds. Then look closely at a flower and find its centre."
+            },
+            {
+              "kind": "ask",
+              "text": "How might the middle of the flower turn into the fruit?"
+            },
+            {
+              "kind": "say",
+              "text": "Pollen travels from one flower part to another. Then the bottom of the flower swells into a fruit that protects the seeds."
+            },
+            {
+              "kind": "do",
+              "text": "Put 3 bean seeds in a jar with wet paper towel. Draw them every 2 days."
+            },
+            {
+              "kind": "ask",
+              "text": "Is a tomato a fruit or a vegetable? Use what you learned to decide!"
+            }
+          ]
+        },
+        {
+          "slug": "science-9-3-traits-from-parents",
           "title": "Traits from Parents",
           "difficulty": 3,
           "is_core": true,
@@ -982,7 +1267,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-9-1-life-cycles-compared"
+            "science-9-2-plant-life-cycle"
           ],
           "spark": {
             "hook": "Why does a kitten look like its mother but not exactly like her? And why do siblings look different?",
@@ -1086,7 +1371,7 @@
           ]
         },
         {
-          "slug": "science-9-3-variation-in-species",
+          "slug": "science-9-4-variation-in-species",
           "title": "No Two Alike: Variation in a Species",
           "difficulty": 3,
           "is_core": true,
@@ -1105,7 +1390,7 @@
             "food"
           ],
           "prerequisites": [
-            "science-9-2-traits-from-parents",
+            "science-9-3-traits-from-parents",
             "math-19-11-line-plots-measuring-data"
           ],
           "spark": {
@@ -1215,7 +1500,7 @@
           ]
         },
         {
-          "slug": "science-9-4-nature-nurture",
+          "slug": "science-9-5-nature-nurture",
           "title": "Nature and Nurture",
           "difficulty": 3,
           "is_core": true,
@@ -1231,7 +1516,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-9-3-variation-in-species"
+            "science-9-4-variation-in-species"
           ],
           "spark": {
             "hook": "Two identical plants grow side by side. One gets sun and one gets shade. A month later they look totally different!",
@@ -1377,12 +1662,519 @@
       ]
     },
     {
-      "slug": "science-10-adaptations",
+      "slug": "science-10-human-body",
+      "title": "Bones, Muscles & Teeth",
+      "summary": "Your Skeleton. Muscles Pull, Joints Bend. Teeth & the Start of Digestion.",
+      "big_idea": "Your skeleton supports and protects you, muscles pull on bones to move them, joints act like hinges and balls, and teeth start digestion. Caring for them is science you can use every day.",
+      "quarter": 1,
+      "standards": [
+        {
+          "framework": "Cambridge Primary Science",
+          "ref": "Stage 4 Biology — human skeleton, muscles and organs"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-LS1-1 (preview) Internal and external structures support survival"
+        },
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Systems — human body (preview)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Who We Are — the body"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-5-ETS1-1 Define a design problem (robot hand)"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-10-1-skeleton-support-protect",
+          "title": "Your Skeleton",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "human_body",
+            "skeleton",
+            "bones",
+            "structure"
+          ],
+          "interest_tags": [
+            "animals",
+            "dinosaurs",
+            "sports"
+          ],
+          "prerequisites": [
+            "science-9-1-life-cycles-compared"
+          ],
+          "spark": {
+            "hook": "A blue whale, a mouse and you all have a backbone. Without bones, what would you look like?",
+            "concept": "Your **skeleton** has three big jobs: it **supports** your body (holds you up), **protects** soft organs (the skull guards the brain, the ribs guard the heart and lungs), and lets you **move** with your muscles. An adult has about **206 bones**; babies have more, which **fuse** as they grow. Animals with a backbone are **vertebrates**. Bones are **alive**: they grow, repair breaks, and need calcium, vitamin D and exercise to stay strong.",
+            "narration": "A blue whale, a mouse and you all have a backbone. Without bones, what would you look like? Your skeleton has three big jobs: it supports your body (holds you up), protects soft organs (the skull guards the brain, the ribs guard the heart and lungs), and lets you move with your muscles. An adult has about 206 bones; babies have more, which fuse as they grow. Animals with a backbone are vertebrates. Bones are alive: they grow, repair breaks, and need calcium, vitamin D and exercise to stay strong.",
+            "parent_tip": "A cheap skeleton model or an X-ray image online makes this vivid. Ask a doctor relative about broken bones.",
+            "cpa": {
+              "concrete": "Feel your own skull",
+              "pictorial": "ribs",
+              "abstract": "spine and kneecap; mark each on a body outline."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which bone protects the brain?",
+                "choices": [
+                  "ribs",
+                  "skull",
+                  "femur",
+                  "spine"
+                ],
+                "answer": 1,
+                "explain": "The skull is a helmet."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The three jobs of the skeleton are",
+                "choices": [
+                  "support, protection and movement",
+                  "digestion, breathing and sight",
+                  "only movement",
+                  "growing hair"
+                ],
+                "answer": 0,
+                "explain": "Three jobs."
+              },
+              {
+                "kind": "number",
+                "prompt": "About how many bones does an adult human have?",
+                "answer": 206,
+                "explain": "Babies have more that fuse."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An animal with a backbone is a",
+                "choices": [
+                  "vertebrate",
+                  "invertebrate",
+                  "plant",
+                  "fungus"
+                ],
+                "answer": 0,
+                "hint": "What is the spine made of?",
+                "explain": "Backbone = vertebrae."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how bones stay strong.",
+                "look_for": [
+                  "Calcium or diet",
+                  "Vitamin D or sunlight",
+                  "Exercise"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Your ribs protect your",
+                "choices": [
+                  "heart and lungs",
+                  "stomach only",
+                  "brain",
+                  "feet"
+                ],
+                "answer": 0,
+                "explain": "A cage for the chest."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "You've got a hidden frame inside you. Let's explore it!"
+            },
+            {
+              "kind": "do",
+              "text": "Gently press your head, then your ribs, then down your back. What do you feel?"
+            },
+            {
+              "kind": "ask",
+              "text": "What soft part is your skull protecting? Your ribs?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw an outline of your body and mark 8 bones you can feel."
+            },
+            {
+              "kind": "ask",
+              "text": "What would your body be like with no skeleton at all?"
+            },
+            {
+              "kind": "say",
+              "text": "Bones are alive! They grow and can fix themselves when they break."
+            }
+          ]
+        },
+        {
+          "slug": "science-10-2-muscles-joints-movement",
+          "title": "Muscles Pull, Joints Bend",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "human_body",
+            "muscles",
+            "joints",
+            "movement",
+            "levers"
+          ],
+          "interest_tags": [
+            "sports",
+            "robots",
+            "dance"
+          ],
+          "prerequisites": [
+            "science-10-1-skeleton-support-protect",
+            "science-3-1-simple-machines"
+          ],
+          "spark": {
+            "hook": "Muscles can only pull, never push. So how can you both bend AND straighten your arm?",
+            "concept": "**Muscles** move bones by **contracting** (getting shorter and fatter) and **pulling**. Because muscles can only pull, they work in **pairs**: to bend your elbow the **biceps** contracts while the **triceps** relaxes; to straighten it they swap. **Joints** are where bones meet: **hinge joints** (elbow, knee) bend one way; **ball-and-socket joints** (shoulder, hip) swing in circles. Your arm works like a **lever** with the elbow as the pivot.",
+            "narration": "Muscles can only pull, never push. So how can you both bend AND straighten your arm? Muscles move bones by contracting (getting shorter and fatter) and pulling. Because muscles can only pull, they work in pairs: to bend your elbow the biceps contracts while the triceps relaxes; to straighten it they swap. Joints are where bones meet: hinge joints (elbow, knee) bend one way; ball-and-socket joints (shoulder, hip) swing in circles. Your arm works like a lever with the elbow as the pivot.",
+            "parent_tip": "The cardboard arm model is a classic engineering link. Connects to G2 levers.",
+            "cpa": {
+              "concrete": "Hold your upper arm while bending and straightening your elbow; feel which muscle bulges.",
+              "pictorial": "Build a cardboard arm with two strings as muscles and a split pin as the elbow.",
+              "abstract": "Pairs: one contracts, one relaxes."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Muscles move bones by",
+                "choices": [
+                  "contracting and pulling",
+                  "pushing",
+                  "spinning",
+                  "melting"
+                ],
+                "answer": 0,
+                "explain": "They can only pull."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To bend your elbow, the biceps",
+                "choices": [
+                  "contracts",
+                  "relaxes",
+                  "disappears",
+                  "pushes"
+                ],
+                "answer": 0,
+                "explain": "The triceps relaxes."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Your knee is a",
+                "choices": [
+                  "hinge joint",
+                  "ball-and-socket joint",
+                  "fixed joint",
+                  "spine"
+                ],
+                "answer": 0,
+                "hint": "Can your knee swing in a circle?",
+                "explain": "Bends one way."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do muscles work in pairs?",
+                "choices": [
+                  "Each can only pull, so one pulls each way",
+                  "They are lonely",
+                  "One is a spare",
+                  "To make you heavier"
+                ],
+                "answer": 0,
+                "explain": "Opposite pulls."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how your arm bends and straightens.",
+                "look_for": [
+                  "Biceps contracts to bend",
+                  "Triceps contracts to straighten",
+                  "Elbow is a joint or pivot"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Your shoulder can swing in a circle because it is a",
+                "choices": [
+                  "ball-and-socket joint",
+                  "hinge joint",
+                  "fixed joint",
+                  "muscle"
+                ],
+                "answer": 0,
+                "explain": "Ball in a cup."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your muscles have a secret: they can only pull!"
+            },
+            {
+              "kind": "do",
+              "text": "Hold the front of your upper arm and bend your elbow. Feel the muscle bulge. That's your biceps."
+            },
+            {
+              "kind": "do",
+              "text": "Now hold the back of your arm and straighten it. Which muscle tightens now?"
+            },
+            {
+              "kind": "ask",
+              "text": "If muscles only pull, why do we need two muscles for one elbow?"
+            },
+            {
+              "kind": "do",
+              "text": "Swing your arm in a circle at the shoulder. Now try that with your elbow. What's different?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which joints in your body are hinges? Which are ball-and-socket?"
+            }
+          ]
+        },
+        {
+          "slug": "science-10-3-teeth-digestion-start",
+          "title": "Teeth & the Start of Digestion",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "human_body",
+            "teeth",
+            "digestion",
+            "health"
+          ],
+          "interest_tags": [
+            "food",
+            "animals",
+            "health"
+          ],
+          "prerequisites": [
+            "science-10-2-muscles-joints-movement"
+          ],
+          "spark": {
+            "hook": "A lion has long pointy teeth; a cow has wide flat ones. Look in a mirror. Which kind do you have?",
+            "concept": "Digestion starts in your **mouth**. Different teeth do different jobs: **incisors** (front) **cut**, **canines** (pointy) **tear**, **molars** (back, wide) **grind**. Saliva softens food and starts breaking it down. Animals' teeth match their diets: meat-eaters have sharp canines, plant-eaters have big grinding molars, and **omnivores** like us have some of each. Teeth are protected by **enamel**, the hardest substance in the body, but sugar-loving bacteria make acid that can cause **decay**. Brushing twice a day and limiting sugary snacks protect them.",
+            "narration": "A lion has long pointy teeth; a cow has wide flat ones. Look in a mirror. Which kind do you have? Digestion starts in your mouth. Different teeth do different jobs: incisors (front) cut, canines (pointy) tear, molars (back, wide) grind. Saliva softens food and starts breaking it down. Animals' teeth match their diets: meat-eaters have sharp canines, plant-eaters have big grinding molars, and omnivores like us have some of each. Teeth are protected by enamel, the hardest substance in the body, but sugar-loving bacteria make acid that can cause decay. Brushing twice a day and limiting sugary snacks protect them.",
+            "parent_tip": "The egg-in-vinegar demo models acid on enamel (shell is calcium carbonate). Cambridge Stage 4 includes teeth and diet.",
+            "cpa": {
+              "concrete": "Use a mirror to count your incisors",
+              "pictorial": "canines and molars; bite an apple and notice which teeth cut and which grind.",
+              "abstract": "Draw a tooth chart and colour each type."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Molars are used to",
+                "choices": [
+                  "cut",
+                  "tear",
+                  "grind",
+                  "smell"
+                ],
+                "answer": 2,
+                "explain": "Wide back teeth."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An animal with sharp canines and no big grinding molars probably eats",
+                "choices": [
+                  "meat",
+                  "grass only",
+                  "leaves only",
+                  "nothing"
+                ],
+                "answer": 0,
+                "hint": "Which teeth tear meat?",
+                "explain": "Teeth match diet."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The hardest substance in your body is",
+                "choices": [
+                  "bone",
+                  "tooth enamel",
+                  "muscle",
+                  "hair"
+                ],
+                "answer": 1,
+                "explain": "Enamel."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which habit best protects teeth?",
+                "choices": [
+                  "brushing twice a day and limiting sugary snacks",
+                  "eating sweets all day",
+                  "never drinking water",
+                  "only brushing once a week"
+                ],
+                "answer": 0,
+                "explain": "Fewer bacteria and less acid."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why humans are called omnivores using their teeth as evidence.",
+                "look_for": [
+                  "Incisors and canines for meat",
+                  "Molars for plants",
+                  "Mixed diet"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Front teeth that cut food are",
+                "choices": [
+                  "incisors",
+                  "molars",
+                  "canines",
+                  "gums"
+                ],
+                "answer": 0,
+                "explain": "Cutters."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Your teeth are a toolkit. Let's find each tool!"
+            },
+            {
+              "kind": "do",
+              "text": "Look in a mirror. Count your flat front teeth, your pointy teeth and your wide back teeth."
+            },
+            {
+              "kind": "do",
+              "text": "Take a bite of an apple. Which teeth cut it? Which teeth grind it?"
+            },
+            {
+              "kind": "ask",
+              "text": "A lion has big pointy teeth. A cow has wide flat teeth. What does each eat?"
+            },
+            {
+              "kind": "ask",
+              "text": "What kind of eater are you, judging by your teeth?"
+            },
+            {
+              "kind": "do",
+              "text": "Put a hard-boiled egg in vinegar overnight. What happens to the shell? Sugar-loving bacteria make acid that does something similar to enamel!"
+            }
+          ]
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-10-osce-robot-hand-designer",
+          "title": "The Robot Hand Designer",
+          "minutes": 30,
+          "xp": 25,
+          "setup": "Provide card, straws, string, tape and scissors. Show a picture of a hand X-ray.",
+          "scenario_prompt": "A hospital wants a simple model hand to teach kids how fingers move. Build a hand where pulling strings bends the fingers, label which parts act like bones, joints and muscles, and explain why each finger needs a string on the front.",
+          "materials": [
+            "Card",
+            "Drinking straws",
+            "String",
+            "Tape",
+            "Scissors"
+          ],
+          "twist_question": "The hospital also wants the fingers to straighten by themselves. Muscles can only pull. What would you add, and what body part does it copy?",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Is the core idea right?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Model bends fingers using pulled strings at joints."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Can he use it when the twist changes the problem?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Labels bones, joints and muscles correctly."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Can he explain why, in his own words?",
+              "max": 2,
+              "levels": {
+                "0": "Not yet, even with a hint. Model it, then retry in a week.",
+                "1": "Partly there: gets it with one hint, or explains only part of it.",
+                "2": "Proposes a second string or elastic as the opposing muscle and explains muscle pairs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-11-adaptations",
       "title": "Ecosystems, Adaptations & Fossils",
-      "summary": "Adaptations for Survival. Why Some Survive: Variation Gives an Edge. Living in Groups. Fossils Tell Stories. When Environments Change.",
+      "summary": "Sorting Life with Keys. Fungi & Bacteria. Adaptations for Survival. Why Some Survive: Variation Gives an Edge. Living in Groups. Fossils Tell Stories. When Environments Change.",
       "big_idea": "Organisms survive where their traits fit the environment. When environments change, some survive, some move, and some go extinct — fossils tell the story.",
       "quarter": 2,
       "standards": [
+        {
+          "framework": "Singapore Primary Science",
+          "ref": "Diversity — classification, fungi and bacteria"
+        },
         {
           "framework": "NGSS",
           "ref": "3-LS4-1 Fossils and past environments"
@@ -1414,7 +2206,302 @@
       ],
       "pearls": [
         {
-          "slug": "science-10-1-adaptations-survival",
+          "slug": "science-11-1-classifying-living-things",
+          "title": "Sorting Life with Keys",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "classification",
+            "dichotomous_key",
+            "diversity",
+            "vertebrates"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "science-6-4-habitats-biodiversity"
+          ],
+          "spark": {
+            "hook": "Scientists have named about 2 million kinds of living things. How could anyone possibly keep track of them all?",
+            "concept": "Scientists **classify** living things into groups by their **features**. Big groups: **plants**, **animals**, **fungi** and **bacteria**. Animals split into **vertebrates** (mammals, birds, fish, reptiles, amphibians) and **invertebrates** (insects, spiders, worms, snails). A **classification key** asks yes/no questions about **observable features** (*Does it have feathers?*) to identify an organism step by step. Good questions use features you can **see or measure**, not opinions like *Is it cute?*",
+            "narration": "Scientists have named about 2 million kinds of living things. How could anyone possibly keep track of them all? Scientists classify living things into groups by their features. Big groups: plants, animals, fungi and bacteria. Animals split into vertebrates (mammals, birds, fish, reptiles, amphibians) and invertebrates (insects, spiders, worms, snails). A classification key asks yes/no questions about observable features (Does it have feathers?) to identify an organism step by step. Good questions use features you can see or measure, not opinions like Is it cute?",
+            "parent_tip": "Singapore P3 Diversity. Keys build logical thinking and link to coding (if/else).",
+            "cpa": {
+              "concrete": "Collect 8 leaves or pictures of 8 animals and sort them with your own yes/no questions.",
+              "pictorial": "Draw a branching key that identifies 6 animals.",
+              "abstract": "Yes/no question → two branches → repeat."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is a vertebrate?",
+                "choices": [
+                  "spider",
+                  "worm",
+                  "frog",
+                  "snail"
+                ],
+                "answer": 2,
+                "explain": "Frogs have a backbone."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which question is best for a classification key?",
+                "choices": [
+                  "Is it cute?",
+                  "Is it my favourite?",
+                  "Does it have six legs?",
+                  "Is it scary?"
+                ],
+                "answer": 2,
+                "hint": "Which can anyone check the same way?",
+                "explain": "Observable feature."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the animals",
+                "buckets": [
+                  {
+                    "label": "Vertebrates",
+                    "items": [
+                      "eagle",
+                      "salmon",
+                      "lizard"
+                    ]
+                  },
+                  {
+                    "label": "Invertebrates",
+                    "items": [
+                      "ant",
+                      "earthworm",
+                      "octopus"
+                    ]
+                  }
+                ],
+                "explain": "Backbone or not."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mammals are the only animals that",
+                "choices": [
+                  "feed their babies milk",
+                  "lay eggs",
+                  "have legs",
+                  "can swim"
+                ],
+                "answer": 0,
+                "explain": "Milk is the mammal feature."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write two yes/no questions that would separate a fish, a bird and a dog.",
+                "look_for": [
+                  "Observable features",
+                  "Each ends on one animal",
+                  "Makes sense"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A spider is an",
+                "choices": [
+                  "invertebrate",
+                  "vertebrate",
+                  "plant",
+                  "mammal"
+                ],
+                "answer": 0,
+                "explain": "No backbone."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scientists sort living things like detectives. Let's build a key!"
+            },
+            {
+              "kind": "do",
+              "text": "Get 6 animal pictures: a bird, a fish, a frog, a snake, a dog and a beetle."
+            },
+            {
+              "kind": "ask",
+              "text": "What question could split them into two groups? Try 'Does it have a backbone?'"
+            },
+            {
+              "kind": "do",
+              "text": "Keep asking yes/no questions until each animal is on its own branch. Draw your key."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is 'Is it cute?' a bad question for a key?"
+            },
+            {
+              "kind": "do",
+              "text": "Test your key on your grown-up with a mystery animal."
+            }
+          ]
+        },
+        {
+          "slug": "science-11-2-fungi-bacteria",
+          "title": "Fungi & Bacteria",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "microorganisms",
+            "fungi",
+            "bacteria",
+            "decomposers",
+            "diversity"
+          ],
+          "interest_tags": [
+            "food",
+            "nature",
+            "health"
+          ],
+          "prerequisites": [
+            "science-11-1-classifying-living-things",
+            "science-6-1-producers-consumers-decomposers"
+          ],
+          "spark": {
+            "hook": "Mushrooms aren't plants. Bread mould isn't dirt. And the yoghurt in your fridge is full of living bacteria. What are these mysterious living things?",
+            "concept": "**Fungi** (mushrooms, moulds, yeast) are not plants: they can't make their own food. They **absorb** food from dead or living things, so they're **decomposers** that recycle nutrients. **Bacteria** are tiny single-celled living things, too small to see without a microscope. Some cause disease, but most are harmless or **helpful**: they help digest food in your gut and turn milk into yoghurt and cheese. **Yeast** makes bread rise by giving off carbon dioxide gas. Mould grows best where it's **warm, damp and dark**.",
+            "narration": "Mushrooms aren't plants. Bread mould isn't dirt. And the yoghurt in your fridge is full of living bacteria. What are these mysterious living things? Fungi (mushrooms, moulds, yeast) are not plants: they can't make their own food. They absorb food from dead or living things, so they're decomposers that recycle nutrients. Bacteria are tiny single-celled living things, too small to see without a microscope. Some cause disease, but most are harmless or helpful: they help digest food in your gut and turn milk into yoghurt and cheese. Yeast makes bread rise by giving off carbon dioxide gas. Mould grows best where it's warm, damp and dark.",
+            "parent_tip": "Keep mould bags sealed and throw them away unopened (some people are allergic). Singapore P3 Diversity covers fungi and bacteria.",
+            "cpa": {
+              "concrete": "Put bread slices in 3 sealed bags (dry, damp, damp in the fridge); observe without opening for a week.",
+              "pictorial": "Activate yeast with warm water and sugar in a bottle with a balloon on top.",
+              "abstract": "Warm + damp + food = mould grows."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Fungi get their food by",
+                "choices": [
+                  "absorbing it from dead or living things",
+                  "making it from sunlight",
+                  "hunting",
+                  "they don't need food"
+                ],
+                "answer": 0,
+                "explain": "They aren't plants."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Yeast makes bread rise by",
+                "choices": [
+                  "giving off carbon dioxide gas",
+                  "adding water",
+                  "getting hot",
+                  "adding salt"
+                ],
+                "answer": 0,
+                "hint": "What blew up the balloon?",
+                "explain": "Gas bubbles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mould grows best where it is",
+                "choices": [
+                  "warm, damp and dark",
+                  "cold and dry",
+                  "in bright sun",
+                  "in salt"
+                ],
+                "answer": 0,
+                "explain": "Ideal conditions."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a helpful use of bacteria?",
+                "choices": [
+                  "making yoghurt",
+                  "causing a cold",
+                  "spoiling milk",
+                  "rotting teeth"
+                ],
+                "answer": 0,
+                "explain": "Good bacteria."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe your bread-mould experiment and what it showed.",
+                "look_for": [
+                  "Names the conditions tested",
+                  "Says which grew most",
+                  "Explains why"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A mushroom is a",
+                "choices": [
+                  "fungus",
+                  "plant",
+                  "animal",
+                  "bacterium"
+                ],
+                "answer": 0,
+                "explain": "Fungi kingdom."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Meet the hidden helpers and recyclers of the living world!"
+            },
+            {
+              "kind": "do",
+              "text": "Put 3 slices of bread in sealed bags: one dry, one damp, one damp in the fridge. Keep them sealed and watch for a week. Never open or sniff them!"
+            },
+            {
+              "kind": "ask",
+              "text": "Predict: which will grow the most mould? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Mix yeast, sugar and warm water in a bottle and stretch a balloon over the top. Watch for 20 minutes."
+            },
+            {
+              "kind": "ask",
+              "text": "What blew up the balloon? How does that help bread?"
+            },
+            {
+              "kind": "ask",
+              "text": "Are all bacteria bad? Name one way they help us."
+            }
+          ]
+        },
+        {
+          "slug": "science-11-3-adaptations-survival",
           "title": "Adaptations for Survival",
           "difficulty": 2,
           "is_core": true,
@@ -1429,7 +2516,9 @@
             "animals",
             "nature"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "science-11-2-fungi-bacteria"
+          ],
           "spark": {
             "hook": "A polar bear in the desert, a camel in the Arctic. Both would struggle. Why?",
             "concept": "An **adaptation** is a trait that helps an organism survive in its habitat: thick fur (cold), wide feet (sand), camouflage (hiding), sharp beaks (cracking seeds). Variation means some individuals survive better than others.",
@@ -1521,7 +2610,7 @@
           ]
         },
         {
-          "slug": "science-10-2-variation-advantage",
+          "slug": "science-11-4-variation-advantage",
           "title": "Why Some Survive: Variation Gives an Edge",
           "difficulty": 4,
           "is_core": true,
@@ -1539,8 +2628,8 @@
             "games"
           ],
           "prerequisites": [
-            "science-10-1-adaptations-survival",
-            "science-9-3-variation-in-species"
+            "science-11-3-adaptations-survival",
+            "science-9-4-variation-in-species"
           ],
           "spark": {
             "hook": "Moths that rest on dark tree bark come in light and dark colours. A hungry bird flies by. Which moth do you think gets eaten first?",
@@ -1653,7 +2742,7 @@
           ]
         },
         {
-          "slug": "science-10-3-living-groups",
+          "slug": "science-11-5-living-groups",
           "title": "Living in Groups",
           "difficulty": 3,
           "is_core": true,
@@ -1668,7 +2757,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-10-2-variation-advantage"
+            "science-11-4-variation-advantage"
           ],
           "spark": {
             "hook": "Wolves hunt in packs. Bees live in colonies of 50,000. Why is a group better than going solo?",
@@ -1757,7 +2846,7 @@
           ]
         },
         {
-          "slug": "science-10-4-fossils-tell-stories",
+          "slug": "science-11-6-fossils-tell-stories",
           "title": "Fossils Tell Stories",
           "difficulty": 3,
           "is_core": true,
@@ -1773,7 +2862,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-10-3-living-groups"
+            "science-11-5-living-groups"
           ],
           "spark": {
             "hook": "Scientists found sea shell fossils on top of a mountain. How did shells get up there?",
@@ -1874,7 +2963,7 @@
           ]
         },
         {
-          "slug": "science-10-5-when-environments-change",
+          "slug": "science-11-7-when-environments-change",
           "title": "When Environments Change",
           "difficulty": 4,
           "is_core": false,
@@ -1889,7 +2978,7 @@
             "nature"
           ],
           "prerequisites": [
-            "science-10-4-fossils-tell-stories"
+            "science-11-6-fossils-tell-stories"
           ],
           "spark": {
             "hook": "When a pond dries up, the frogs can't stay. What are their choices?",
@@ -1980,7 +3069,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-10-osce-museum-fossil-puzzle",
+          "slug": "science-11-osce-museum-fossil-puzzle",
           "title": "The Museum Fossil Puzzle",
           "minutes": 10,
           "xp": 25,
@@ -2030,7 +3119,7 @@
       ]
     },
     {
-      "slug": "science-11-weather-climate",
+      "slug": "science-12-weather-climate",
       "title": "Weather & Climate",
       "summary": "Weather vs. Climate. Build a Backyard Weather Station. Reading Weather Data. Climates Around the World. Preparing for Weather Hazards.",
       "big_idea": "Weather is today's conditions; climate is the long-term pattern. Data helps us predict and prepare for weather hazards.",
@@ -2063,7 +3152,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-11-1-weather-climate",
+          "slug": "science-12-1-weather-climate",
           "title": "Weather vs. Climate",
           "difficulty": 2,
           "is_core": true,
@@ -2165,7 +3254,7 @@
           ]
         },
         {
-          "slug": "science-11-2-weather-station",
+          "slug": "science-12-2-weather-station",
           "title": "Build a Backyard Weather Station",
           "difficulty": 3,
           "is_core": true,
@@ -2182,7 +3271,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-11-1-weather-climate"
+            "science-12-1-weather-climate"
           ],
           "spark": {
             "hook": "Meteorologists use instruments to measure the weather. You can build three of them with a jar, a straw and a paper cup.",
@@ -2290,7 +3379,7 @@
           ]
         },
         {
-          "slug": "science-11-3-reading-weather-data",
+          "slug": "science-12-3-reading-weather-data",
           "title": "Reading Weather Data",
           "difficulty": 3,
           "is_core": true,
@@ -2305,7 +3394,7 @@
             "data"
           ],
           "prerequisites": [
-            "science-11-2-weather-station"
+            "science-12-2-weather-station"
           ],
           "spark": {
             "hook": "A weather station records temperature every day. Can its graph tell you the best month for a beach trip?",
@@ -2396,7 +3485,7 @@
           ]
         },
         {
-          "slug": "science-11-4-climates-around-world",
+          "slug": "science-12-4-climates-around-world",
           "title": "Climates Around the World",
           "difficulty": 3,
           "is_core": true,
@@ -2413,7 +3502,7 @@
             "animals"
           ],
           "prerequisites": [
-            "science-11-1-weather-climate",
+            "science-12-1-weather-climate",
             "humanities-2-4-latitude-longitude"
           ],
           "spark": {
@@ -2546,7 +3635,7 @@
           ]
         },
         {
-          "slug": "science-11-5-preparing-weather-hazards",
+          "slug": "science-12-5-preparing-weather-hazards",
           "title": "Preparing for Weather Hazards",
           "difficulty": 3,
           "is_core": true,
@@ -2561,7 +3650,7 @@
             "building"
           ],
           "prerequisites": [
-            "science-11-4-climates-around-world"
+            "science-12-4-climates-around-world"
           ],
           "spark": {
             "hook": "California has earthquakes; Florida has hurricanes. Engineers can't stop storms, but they can make them less dangerous.",
@@ -2652,7 +3741,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-11-osce-junior-meteorologist-forecast",
+          "slug": "science-12-osce-junior-meteorologist-forecast",
           "title": "The Junior Meteorologist Forecast",
           "minutes": 10,
           "xp": 25,
@@ -2703,12 +3792,16 @@
       ]
     },
     {
-      "slug": "science-12-light-sound",
+      "slug": "science-13-light-sound",
       "title": "Light, Sound & Waves",
-      "summary": "Sound Is Vibration. How Light Travels & Bounces. Echoes & How Sound Travels.",
+      "summary": "Sound Is Vibration. How Light Travels & Bounces. Shadows & See-Through Materials. Splitting White Light. Echoes & How Sound Travels.",
       "big_idea": "Sound is vibration traveling through matter. Light travels in straight lines and bounces, bends or is absorbed — that's how we see.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "4-PS4-2 / Cambridge Stage 4 Light — shadows, transparency and the spectrum"
+        },
         {
           "framework": "NGSS",
           "ref": "1-PS4-1 Sound and vibration"
@@ -2736,7 +3829,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-12-1-sound-is-vibration",
+          "slug": "science-13-1-sound-is-vibration",
           "title": "Sound Is Vibration",
           "difficulty": 2,
           "is_core": true,
@@ -2850,7 +3943,7 @@
           ]
         },
         {
-          "slug": "science-12-2-how-light-travels-bounces",
+          "slug": "science-13-2-how-light-travels-bounces",
           "title": "How Light Travels & Bounces",
           "difficulty": 3,
           "is_core": true,
@@ -2863,7 +3956,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "science-12-1-sound-is-vibration"
+            "science-13-1-sound-is-vibration"
           ],
           "spark": {
             "hook": "You can't see in a pitch-black room even with your eyes wide open. So what does seeing actually need?",
@@ -2980,7 +4073,304 @@
           ]
         },
         {
-          "slug": "science-12-3-echoes-sound-travel",
+          "slug": "science-13-3-shadows-transparent-opaque",
+          "title": "Shadows & See-Through Materials",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "light",
+            "shadows",
+            "materials",
+            "transparency"
+          ],
+          "interest_tags": [
+            "art",
+            "puppets",
+            "nature"
+          ],
+          "prerequisites": [
+            "science-13-2-how-light-travels-bounces"
+          ],
+          "spark": {
+            "hook": "Shadow puppets can be giant or tiny without changing the puppet at all. How?",
+            "concept": "Light travels in **straight lines**. When an object **blocks** light, it makes a **shadow** on the other side. **Opaque** materials (wood, card) block all light and make dark shadows; **translucent** ones (tissue paper, frosted glass) let some through and make faint shadows; **transparent** ones (clear glass, water) let almost all light through. Moving the object **closer to the light** makes its shadow **bigger** and fuzzier; moving it closer to the screen makes it **smaller** and sharper.",
+            "narration": "Shadow puppets can be giant or tiny without changing the puppet at all. How? Light travels in straight lines. When an object blocks light, it makes a shadow on the other side. Opaque materials (wood, card) block all light and make dark shadows; translucent ones (tissue paper, frosted glass) let some through and make faint shadows; transparent ones (clear glass, water) let almost all light through. Moving the object closer to the light makes its shadow bigger and fuzzier; moving it closer to the screen makes it smaller and sharper.",
+            "parent_tip": "NGSS 1-PS4-3 deepened with measurement; Cambridge Stage 4 Light. Graphing shadow size vs distance is a great data link.",
+            "cpa": {
+              "concrete": "Shine a torch at a wall and test 6 materials; sort them into opaque",
+              "pictorial": "translucent and transparent.",
+              "abstract": "Measure a puppet's shadow at 4 distances from the torch and graph the results."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A material that lets SOME light through is",
+                "choices": [
+                  "opaque",
+                  "translucent",
+                  "transparent",
+                  "invisible"
+                ],
+                "answer": 1,
+                "explain": "Like tissue paper."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Moving a puppet closer to the torch makes its shadow",
+                "choices": [
+                  "bigger",
+                  "smaller",
+                  "disappear",
+                  "change colour"
+                ],
+                "answer": 0,
+                "hint": "How much of the light does it block when it's close?",
+                "explain": "It blocks more of the light."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Shadows form because light",
+                "choices": [
+                  "travels in straight lines and can't bend around objects",
+                  "is wet",
+                  "is too slow",
+                  "is a sound"
+                ],
+                "answer": 0,
+                "explain": "Straight lines."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the materials",
+                "buckets": [
+                  {
+                    "label": "Opaque",
+                    "items": [
+                      "cardboard",
+                      "a book"
+                    ]
+                  },
+                  {
+                    "label": "Translucent",
+                    "items": [
+                      "tissue paper",
+                      "frosted glass"
+                    ]
+                  },
+                  {
+                    "label": "Transparent",
+                    "items": [
+                      "clear glass",
+                      "water"
+                    ]
+                  }
+                ],
+                "explain": "How much light gets through?"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how to make a shadow puppet's shadow small and sharp.",
+                "look_for": [
+                  "Move it closer to the screen",
+                  "Away from the light",
+                  "Explains why"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Clear glass is",
+                "choices": [
+                  "transparent",
+                  "opaque",
+                  "translucent",
+                  "a shadow"
+                ],
+                "answer": 0,
+                "explain": "Light passes through."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's put on a shadow puppet show, and do science at the same time!"
+            },
+            {
+              "kind": "do",
+              "text": "Shine a torch at a wall in a dark room. Hold up card, tissue paper, clear plastic and a plastic bag one at a time."
+            },
+            {
+              "kind": "ask",
+              "text": "Which made a dark shadow? A faint one? Almost none?"
+            },
+            {
+              "kind": "do",
+              "text": "Sort them: opaque, translucent, transparent."
+            },
+            {
+              "kind": "do",
+              "text": "Move a puppet closer to the torch, then closer to the wall. Measure the shadow each time."
+            },
+            {
+              "kind": "ask",
+              "text": "How can a tiny puppet make a giant shadow? Why?"
+            }
+          ]
+        },
+        {
+          "slug": "science-13-4-colours-of-light",
+          "title": "Splitting White Light",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "light",
+            "colour",
+            "spectrum",
+            "rainbows"
+          ],
+          "interest_tags": [
+            "art",
+            "weather",
+            "science"
+          ],
+          "prerequisites": [
+            "science-13-3-shadows-transparent-opaque"
+          ],
+          "spark": {
+            "hook": "Sunlight looks white. But after a rainstorm, the sky shows red, orange, yellow, green, blue and violet. Where were those colours hiding?",
+            "concept": "**White light** is a mix of all the **colours of the spectrum**: red, orange, yellow, green, blue, indigo, violet. A **prism** or raindrops bend each colour by a slightly different amount, **spreading** them into a **rainbow**. We see an object's colour because it **reflects** that colour and **absorbs** the others: a red apple reflects red light. A black shirt absorbs almost all colours (so it gets warmer in the sun); a white shirt reflects them all.",
+            "narration": "Sunlight looks white. But after a rainstorm, the sky shows red, orange, yellow, green, blue and violet. Where were those colours hiding? White light is a mix of all the colours of the spectrum: red, orange, yellow, green, blue, indigo, violet. A prism or raindrops bend each colour by a slightly different amount, spreading them into a rainbow. We see an object's colour because it reflects that colour and absorbs the others: a red apple reflects red light. A black shirt absorbs almost all colours (so it gets warmer in the sun); a white shirt reflects them all.",
+            "parent_tip": "Cambridge Stage 4/5 light. The spinning colour wheel (Newton's disc) rarely looks pure white; discuss why (paint isn't pure light).",
+            "cpa": {
+              "concrete": "Make a rainbow with a glass of water and sunlight",
+              "pictorial": "or a CD under a lamp.",
+              "abstract": "Spin a colour wheel (a disc with 7 colours) on a pencil and watch it look whitish."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "White light is",
+                "choices": [
+                  "a mix of all colours",
+                  "only white",
+                  "only yellow",
+                  "not real light"
+                ],
+                "answer": 0,
+                "explain": "The spectrum."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A rainbow forms when raindrops",
+                "choices": [
+                  "bend and spread sunlight into colours",
+                  "paint the sky",
+                  "block all light",
+                  "make heat"
+                ],
+                "answer": 0,
+                "explain": "Like a prism."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A green leaf looks green because it",
+                "choices": [
+                  "reflects green light and absorbs other colours",
+                  "makes green light",
+                  "is transparent",
+                  "absorbs green light"
+                ],
+                "answer": 0,
+                "hint": "Which colour bounces off into your eyes?",
+                "explain": "Reflected colour."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a hot sunny day, which shirt keeps you cooler?",
+                "choices": [
+                  "white",
+                  "black",
+                  "dark blue",
+                  "dark green"
+                ],
+                "answer": 0,
+                "explain": "White reflects most light."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why a ripe tomato looks red.",
+                "look_for": [
+                  "Reflects red",
+                  "Absorbs other colours",
+                  "Light enters your eye"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order the start of the rainbow",
+                "items": [
+                  "red",
+                  "orange",
+                  "yellow",
+                  "green"
+                ],
+                "explain": "Talk through why together."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "White light has a secret: it's every colour mixed together!"
+            },
+            {
+              "kind": "do",
+              "text": "Put a glass of water in sunlight near white paper, or tilt a CD under a lamp. Find the rainbow."
+            },
+            {
+              "kind": "ask",
+              "text": "What colours do you see? What order are they in?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a disc with 7 colour sections and spin it fast on a pencil. What colour does it look?"
+            },
+            {
+              "kind": "ask",
+              "text": "If a red apple reflects red light, what happens to the other colours?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do people wear light colours on hot sunny days?"
+            }
+          ]
+        },
+        {
+          "slug": "science-13-5-echoes-sound-travel",
           "title": "Echoes & How Sound Travels",
           "difficulty": 3,
           "is_core": true,
@@ -2998,7 +4388,7 @@
             "ocean"
           ],
           "prerequisites": [
-            "science-12-1-sound-is-vibration"
+            "science-13-1-sound-is-vibration"
           ],
           "spark": {
             "hook": "Bats fly in total darkness and never hit a wall. Dolphins find fish in murky water. They're using sound to see!",
@@ -3113,7 +4503,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-12-osce-spy-signal-challenge",
+          "slug": "science-13-osce-spy-signal-challenge",
           "title": "The Spy Signal Challenge",
           "minutes": 10,
           "xp": 25,
@@ -3164,7 +4554,7 @@
       ]
     },
     {
-      "slug": "science-13-design-studio",
+      "slug": "science-14-design-studio",
       "title": "Engineering Design Studio",
       "summary": "Criteria & Constraints. Comparing Solutions with a Decision Matrix. Failure Points & Iteration.",
       "big_idea": "Engineers define problems precisely, compare solutions against criteria, and improve designs through testing.",
@@ -3201,7 +4591,7 @@
       ],
       "pearls": [
         {
-          "slug": "science-13-1-criteria-constraints",
+          "slug": "science-14-1-criteria-constraints",
           "title": "Criteria & Constraints",
           "difficulty": 3,
           "is_core": true,
@@ -3303,7 +4693,7 @@
           ]
         },
         {
-          "slug": "science-13-2-comparing-solutions-decision-matrix",
+          "slug": "science-14-2-comparing-solutions-decision-matrix",
           "title": "Comparing Solutions with a Decision Matrix",
           "difficulty": 3,
           "is_core": true,
@@ -3318,7 +4708,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "science-13-1-criteria-constraints"
+            "science-14-1-criteria-constraints"
           ],
           "spark": {
             "hook": "Three designs for a backpack hook. One is strong, one is cheap, one is pretty. How do you choose fairly?",
@@ -3409,7 +4799,7 @@
           ]
         },
         {
-          "slug": "science-13-3-failure-points-iteration",
+          "slug": "science-14-3-failure-points-iteration",
           "title": "Failure Points & Iteration",
           "difficulty": 4,
           "is_core": true,
@@ -3422,7 +4812,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "science-13-2-comparing-solutions-decision-matrix"
+            "science-14-2-comparing-solutions-decision-matrix"
           ],
           "spark": {
             "hook": "The first iPhone prototype broke constantly. Every break told engineers exactly what to fix.",
@@ -3517,7 +4907,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "science-13-osce-egg-drop-engineering-firm",
+          "slug": "science-14-osce-egg-drop-engineering-firm",
           "title": "The Egg Drop Engineering Firm",
           "minutes": 10,
           "xp": 25,
