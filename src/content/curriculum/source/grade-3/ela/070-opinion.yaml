@@ -2,28 +2,56 @@ t: Opinion Writing & Speeches
 id: opinion
 qtr: 4
 idea: A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.
-std: ['CCSS: W.3.1 Opinion pieces with reasons', 'CCSS: SL.3.4 Report with appropriate facts and clear speech', 'IB PYP: Communication skills', 'Cambridge Primary English: Stage 4 Speaking and listening — persuasive talk', 'Gifted: National Speech & Debate elementary habits']
+std: ['CCSS: W.3.4 Task, purpose and audience', 'CCSS: SL.3.1 Collaborative discussions', 'CCSS: W.3.1 Opinion pieces with reasons', 'CCSS: SL.3.4 Report with appropriate facts and clear speech', 'IB PYP: Communication skills', 'Cambridge Primary English: Stage 4 Speaking and listening — persuasive talk', 'Gifted: National Speech & Debate elementary habits']
 p:
 - t: Claims, Reasons & Evidence
   d: 3
   tags: [writing, opinion, cer]
   hook: '"Our school should have a garden." Good start. But why should anyone agree?'
   idea: An opinion needs a **claim** (what you believe), **reasons** (why), and **evidence** (facts, examples, numbers). Linking words — *because, for example, also, therefore* — connect them.
-  k: ["A strong opinion has three parts: a claim, reasons and evidence!", "ask: What do you think: should kids have longer recess? That's your claim!", "do: Write two reasons why you believe it.", "do: Add evidence for each reason: a fact, an example or a number.", "ask: Which linking words connect your ideas? Try because, for example, also and therefore."]
+  k: ['A strong opinion has three parts: a claim, reasons and evidence!', 'ask: What do you think: should kids have longer recess? That''s your claim!', 'do: Write two reasons why you believe it.', 'do: Add evidence for each reason: a fact, an example or a number.', 'ask: Which linking words connect your ideas? Try because, for example, also and therefore.']
   tip: Pick real family debates (bedtime, pets). He'll argue harder for things he cares about.
   q: ['? Which is evidence? | I think it''s great | *Students in garden programs eat more vegetables, studies show | Gardens are nice | Everyone agrees :: Evidence is a fact or example.', '? Best linking word: ''Recess should be longer ___ kids focus better afterwards.'' | *because | but | although | unless :: Because gives a reason.', '@ Give a claim and two reasons about a rule you''d change. | Clear claim | Two distinct reasons | Uses linking words']
   r: ['? A claim is | *what you believe and want to prove | a fact anyone checks | a question | a title :: The position.']
   id: claims-reasons-evidence
+- t: Letters & Emails That Get Answers
+  id: letters-emails-audience
+  d: 3
+  m: 12
+  tags: [writing, letters, audience, purpose, digital_citizenship]
+  int: [people, community, animals]
+  hook: You want the town to put a crosswalk near the park. Who should you write to, and how do you make a busy grown-up actually read it?
+  idea: 'Before you write, ask: **Who is my audience?** and **What do I want them to do?** A formal letter or email has a **greeting** (*Dear Mayor Lee,*), a clear **first sentence** saying why you''re writing, **reasons** with facts, a **polite request**, and a **closing** (*Sincerely,* and your first name). Write to a friend in a relaxed voice; write to an official in a **polite, formal** voice. In emails, use a clear **subject line**, keep it short, and never share private information like your address unless a grown-up says it''s safe.'
+  cpa: [Write a real letter to a grandparent and a formal email (with a grown-up) to a library or museum asking a question., Label the parts of a sample formal letter., Audience + purpose → voice + format.]
+  k: ['Letters can change things, if they reach the right person and say it the right way!', 'ask: Who would you write to about a crosswalk? Who about a missing library book?', 'do: Label the parts of a letter: greeting, why I''m writing, reasons, request, closing.', 'do: Write a short formal email (with your grown-up) to a museum or library asking a real question. Add a clear subject line.', 'ask: How is your email different from a note to a friend?', 'ask: What private information should you never put in an email to someone you don''t know?']
+  tip: W.3.4 (task, purpose, audience). Sending a real letter and getting a reply is hugely motivating. Supervise any email.
+  pre: [claims-reasons-evidence, 'ela:letter-commas']
+  q: ['? A formal letter to the mayor should start | Hey Mayor! | *Dear Mayor Lee, | Yo, | To whoever :: Polite greeting.', '? The first sentence of a request letter should | *say why you are writing | tell a joke | list your hobbies | give your address :: Get to the point.', '? Which is the best email subject line? | Hi | Question | *Question about the dinosaur exhibit hours | URGENT!!! :: Clear and specific. ;; Which tells the reader what the email is about?', '? Which should you NOT put in an email to someone you don''t know? | your question | a polite thank-you | *your home address | your first name :: Keep private information private.', '@ Write the first three sentences of a letter asking for a crosswalk near your park. | Polite greeting | States purpose | Gives a reason']
+  r: ['? A formal letter usually ends with | *Sincerely, and your name | Bye!! | See ya | nothing :: A polite closing.']
 - t: Answering the Other Side
   d: 4
   tags: [writing, counterargument, persuasion]
   hook: The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.
   idea: 'A **counterargument** shows you''ve thought about objections. Name it fairly, then **rebut** it: `Some say gardens cost too much. However, parents offered to donate seeds and tools.`'
-  k: ["Smart arguers think about what the other side might say!", "ask: You think the school should have a garden. What might someone who disagrees say?", "do: Write their objection fairly, as if you were them.", "do: Now answer it. Start with \"However,\" and give a reason or fact.", "ask: Did answering the other side make your argument stronger or weaker? Why?"]
+  k: [Smart arguers think about what the other side might say!, 'ask: You think the school should have a garden. What might someone who disagrees say?', 'do: Write their objection fairly, as if you were them.', 'do: Now answer it. Start with "However," and give a reason or fact.', 'ask: Did answering the other side make your argument stronger or weaker? Why?']
   tip: Play devil's advocate gently, then let him rebut you.
   q: ['? Which is a good rebuttal? | You''re wrong | *However, the plan costs less than one field trip | Whatever | I don''t care :: It answers with a reason.', '? Why include a counterargument? | *It shows fairness and strengthens your case | It''s required to lose | It confuses readers | It makes it shorter :: Anticipating objections.', '@ Someone says ''Homework helps you learn.'' Rebut it politely. | Acknowledges the view | Gives a reason or evidence | Polite tone']
   r: ['? ''However'' often starts a | claim | *rebuttal | title | fact list :: It turns the argument.']
   id: answering-other-side
+- t: Book Club Talk
+  id: book-club-discussion
+  d: 3
+  m: 12
+  tags: [speaking, listening, discussion, comprehension]
+  int: [stories, people]
+  hook: In a great book club, people argue, laugh and change their minds. In a bad one, everyone just says 'I liked it.' What's the difference?
+  idea: 'A good discussion **builds**. Come **prepared** with notes or a question. **Take turns**, look at the speaker, and **link** to what others said: *I agree with ___ because…*, *I see it differently because…*, *Can you say more about…?* Use **evidence** from the book. It''s fine to **change your mind** when someone gives a good reason. At the end, **summarise** what the group thinks and what you still wonder.'
+  cpa: [Hold a family book club on a short story; each person brings one question and one favourite quote., 'Make sentence-starter cards (agree, disagree, add on, ask) and use each at least once.', Prepare → link → evidence → summarise.]
+  k: [Let's run a book club where ideas build on each other!, 'do: Before the club, read a short story and write one question and one favourite line.', 'do: During the club, use each sentence starter at least once: I agree because, I see it differently because, Can you say more about?', 'ask: Did anyone change your mind? What did they say that convinced you?', 'do: At the end, sum up what the group thinks in two sentences.', 'ask: What made this better than just saying ''I liked it''?']
+  tip: SL.3.1. A sibling, cousin or grown-up group works. Model disagreeing politely with evidence.
+  pre: [answering-other-side, 'ela:speaking-listening']
+  q: ['? Which comment BUILDS on someone else''s idea? | I liked it. | *I agree with Sam, and I''d add that the dog was brave too. | Next question. | That''s wrong. :: Links to what was said.', '? If someone gives a strong reason, it''s okay to | *change your mind | ignore it | stop talking | leave :: Good thinkers update.', '? To prepare for a book club you should | *read the book and bring a question or a quote | bring nothing | plan to talk the whole time | only read the cover :: Come ready. ;; What could you bring to start a discussion?', '@ Disagree politely with this opinion and give evidence: ''The main character was selfish.'' | Polite starter | Gives a reason | Points to the text']
+  r: ['? ''Can you say more about that?'' is a way to | *ask someone to explain their idea | end the discussion | disagree rudely | change the subject :: A follow-up question.']
 - t: Speaking to Persuade
   d: 3
   x: 1
@@ -31,7 +59,7 @@ p:
   int: [performing]
   hook: The same speech can bore people or fire them up. The difference is how it's delivered.
   idea: Persuasive speakers use **eye contact**, **pace**, **pauses** before key points, and **rhetorical questions** (`Wouldn't you want fresh tomatoes at lunch?`). End with a clear **call to action**.
-  k: ["Let's practise speaking so people want to agree with you!", "do: Say your opinion to your grown-up. Look them in the eyes.", "do: Pause right before your most important point. Then say it clearly.", "ask: Can you ask a question that makes your listener think, like \"Wouldn't you want fresh tomatoes at lunch?\"", "do: End with a call to action: tell your audience exactly what you want them to do."]
+  k: [Let's practise speaking so people want to agree with you!, 'do: Say your opinion to your grown-up. Look them in the eyes.', 'do: Pause right before your most important point. Then say it clearly.', 'ask: Can you ask a question that makes your listener think, like "Wouldn''t you want fresh tomatoes at lunch?"', 'do: End with a call to action: tell your audience exactly what you want them to do.']
   tip: Record him on your phone and watch together. Celebrate one strength before one improvement.
   q: ['? A rhetorical question is | *asked for effect, not an answer | a quiz question | rude | always funny :: It makes the listener think.', '? A call to action | *tells the audience what to do | introduces the speaker | lists facts | repeats the title :: e.g. ''Sign the petition today!''', '@ Give a 20-second pitch with a pause and a call to action. | Clear claim | Deliberate pause | Call to action']
   r: ['? Where should a pause go? | *Before an important point | In every word | Never | At random :: Pauses build attention.']

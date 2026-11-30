@@ -940,6 +940,14 @@
       "standards": [
         {
           "framework": "CCSS",
+          "ref": "L.3.2d Possessives"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1a,g Adverbs and comparing with adverbs"
+        },
+        {
+          "framework": "CCSS",
           "ref": "L.3.1.C Use abstract nouns"
         },
         {
@@ -1661,6 +1669,311 @@
               "text": "Where does the comma go in a date like June 4 2026?"
             }
           ]
+        },
+        {
+          "slug": "ela-16-6-possessive-plurals",
+          "title": "Whose Is It? Plural Possessives",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "apostrophes",
+            "possessives",
+            "spelling"
+          ],
+          "interest_tags": [
+            "animals",
+            "people"
+          ],
+          "prerequisites": [
+            "ela-16-5-titles-addresses",
+            "ela-3-8-apostrophes"
+          ],
+          "spark": {
+            "hook": "\"The dog's bones\" and \"the dogs' bones\" sound exactly the same out loud. But one means one dog and the other means a whole pack! How can a tiny mark tell them apart?",
+            "concept": "An apostrophe can show **ownership**. For **one** owner, add **'s**: the dog's bone. For a **plural** that already ends in **s**, add just the **apostrophe**: the dogs' bones (many dogs). For a plural that **doesn't** end in s, add **'s**: the children's books, the mice's cheese. Watch out for **its** and **it's**: *it's* always means **it is**, and *its* (no apostrophe) shows ownership: the cat licked its paw.",
+            "narration": "\"The dog's bones\" and \"the dogs' bones\" sound exactly the same out loud. But one means one dog and the other means a whole pack! How can a tiny mark tell them apart? An apostrophe can show ownership. For one owner, add 's: the dog's bone. For a plural that already ends in s, add just the apostrophe: the dogs' bones (many dogs). For a plural that doesn't end in s, add 's: the children's books, the mice's cheese. Watch out for its and it's: it's always means it is, and its (no apostrophe) shows ownership: the cat licked its paw.",
+            "parent_tip": "Grade 2 covered the two jobs of an apostrophe. This adds plural possessives (L.3.2d) and the its/it's trap.",
+            "cpa": {
+              "concrete": "Label toys with sticky notes as 'my sister's' or 'my sisters'' and act out who owns them.",
+              "pictorial": "Sort phrases into one owner / many owners; circle where the apostrophe goes.",
+              "abstract": "One owner: 's. Plural ending in s: s'. Other plurals: 's."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Many teachers share one lounge. Which is correct?",
+                "choices": [
+                  "the teacher's lounge",
+                  "the teachers' lounge",
+                  "the teachers lounge",
+                  "the teacher's' lounge"
+                ],
+                "answer": 1,
+                "explain": "Plural ending in s: add just the apostrophe."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is correct?",
+                "choices": [
+                  "the childrens' toys",
+                  "the children's toys",
+                  "the childrens toys",
+                  "the children' toys"
+                ],
+                "answer": 1,
+                "explain": "Children doesn't end in s, so add 's."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The cat licked ___ paw.",
+                "choices": [
+                  "it's",
+                  "its",
+                  "its'",
+                  "it is"
+                ],
+                "answer": 1,
+                "hint": "Does 'it is' make sense there?",
+                "explain": "Ownership: no apostrophe."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the phrases",
+                "buckets": [
+                  {
+                    "label": "One owner",
+                    "items": [
+                      "the girl's hat",
+                      "the bus's wheel"
+                    ]
+                  },
+                  {
+                    "label": "Many owners",
+                    "items": [
+                      "the girls' hats",
+                      "the men's coats"
+                    ]
+                  }
+                ],
+                "explain": "Look at the word before the apostrophe."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between 'the dog's bones' and 'the dogs' bones'.",
+                "look_for": [
+                  "One dog vs many dogs",
+                  "Apostrophe position",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "___ raining outside.",
+                "choices": [
+                  "Its",
+                  "It's",
+                  "Its'"
+                ],
+                "answer": 1,
+                "explain": "It is raining."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A tiny apostrophe can tell you if there's one owner or many!"
+            },
+            {
+              "kind": "do",
+              "text": "Write 'the dog's bone' and 'the dogs' bones'. Draw a picture for each."
+            },
+            {
+              "kind": "ask",
+              "text": "How many dogs are in each picture? Where is the apostrophe in each?"
+            },
+            {
+              "kind": "ask",
+              "text": "What about 'children'? Is it 'childrens'' or 'children's'? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Test it's and its: try saying 'it is' in its place. If it doesn't make sense, no apostrophe!"
+            },
+            {
+              "kind": "do",
+              "text": "Fix this sentence: The bird flapped it's wings near the girls's nest."
+            }
+          ]
+        },
+        {
+          "slug": "ela-16-7-adverbs-paint-action",
+          "title": "Adverbs That Paint the Action",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 11,
+          "xp": 10,
+          "concept_tags": [
+            "grammar",
+            "adverbs",
+            "word_choice",
+            "writing"
+          ],
+          "interest_tags": [
+            "stories",
+            "sports"
+          ],
+          "prerequisites": [
+            "ela-16-4-comparatives-superlatives",
+            "ela-3-5-adjective-or-adverb"
+          ],
+          "spark": {
+            "hook": "\"The fox ran.\" Boring! \"Yesterday, the fox ran silently through the forest.\" Now you can see it. Which words did the painting?",
+            "concept": "An **adverb** tells **how**, **when**, **where** or **how often** an action happens: *quickly*, *yesterday*, *outside*, *always*. Many adverbs end in **-ly**, but not all (*fast*, *soon*, *here*, *never*). Adverbs can also make adjectives stronger: *very* tall, *really* tired. Strong writers use adverbs carefully: sometimes a **stronger verb** is better than verb + adverb (*sprinted* instead of *ran quickly*). You can compare with adverbs: *fast, faster, fastest*; *carefully, more carefully, most carefully*.",
+            "narration": "\"The fox ran.\" Boring! \"Yesterday, the fox ran silently through the forest.\" Now you can see it. Which words did the painting? An adverb tells how, when, where or how often an action happens: quickly, yesterday, outside, always. Many adverbs end in -ly, but not all (fast, soon, here, never). Adverbs can also make adjectives stronger: very tall, really tired. Strong writers use adverbs carefully: sometimes a stronger verb is better than verb + adverb (sprinted instead of ran quickly). You can compare with adverbs: fast, faster, fastest; carefully, more carefully, most carefully.",
+            "parent_tip": "L.3.1a explains adverbs' function; L.3.1g comparatives with adverbs. Grade 2 told adjectives from adverbs; this is about using them in writing.",
+            "cpa": {
+              "concrete": "Act out 'walk' in 5 different ways as someone calls out adverbs.",
+              "pictorial": "Make a 4-column chart: how, when, where, how often; sort 12 adverbs.",
+              "abstract": "Adverb + verb, or one stronger verb."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In 'She always reads before bed', the adverb is",
+                "choices": [
+                  "She",
+                  "always",
+                  "reads",
+                  "bed"
+                ],
+                "answer": 1,
+                "explain": "It tells how often."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which adverb tells WHERE?",
+                "choices": [
+                  "slowly",
+                  "yesterday",
+                  "outside",
+                  "often"
+                ],
+                "answer": 2,
+                "explain": "Where it happens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the strongest choice?",
+                "choices": [
+                  "walked very slowly",
+                  "crept",
+                  "walked slowly",
+                  "moved"
+                ],
+                "answer": 1,
+                "hint": "Which single verb shows slow, quiet walking?",
+                "explain": "One precise verb."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the adverbs",
+                "buckets": [
+                  {
+                    "label": "How",
+                    "items": [
+                      "carefully",
+                      "fast"
+                    ]
+                  },
+                  {
+                    "label": "When",
+                    "items": [
+                      "soon",
+                      "yesterday"
+                    ]
+                  },
+                  {
+                    "label": "Where",
+                    "items": [
+                      "here",
+                      "upstairs"
+                    ]
+                  }
+                ],
+                "explain": "Ask how, when or where."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Rewrite 'The boy ate' with two adverbs and explain what each adds.",
+                "look_for": [
+                  "Uses two adverbs",
+                  "Names how/when/where",
+                  "Sentence makes sense"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In 'The team played well', 'well' tells",
+                "choices": [
+                  "how",
+                  "when",
+                  "where"
+                ],
+                "answer": 0,
+                "explain": "How they played."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Adverbs are paintbrushes for action. Let's paint!"
+            },
+            {
+              "kind": "do",
+              "text": "Walk across the room slowly. Now quickly. Now nervously. Now proudly."
+            },
+            {
+              "kind": "ask",
+              "text": "What changed each time? Those describing words are adverbs!"
+            },
+            {
+              "kind": "do",
+              "text": "Sort these into how, when, where and how often: quietly, tomorrow, upstairs, always, fast, never, outside, now."
+            },
+            {
+              "kind": "ask",
+              "text": "Which is stronger: 'ran very quickly' or 'sprinted'? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Rewrite 'The dog barked' with an adverb for how and one for when."
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -1718,10 +2031,22 @@
     {
       "slug": "ela-17-story-elements",
       "title": "How Stories Work",
-      "summary": "The Story Mountain. Character Change. Whose Point of View?. Finding the Theme. Idioms: Words That Don't Mean What They Say. Chapter Books: How Each Chapter Builds. Same Author, Same Characters: Books in a Series.",
+      "summary": "Reading with Questions. The Story Mountain. Character Change. Summaries That Skip the Small Stuff. Whose Point of View?. Reading Graphic Novels. Finding the Theme. Idioms: Words That Don't Mean What They Say. Chapter Books: How Each Chapter Builds. Same Author, Same Characters: Books in a Series.",
       "big_idea": "Every story has characters who want something, a conflict in the way, and a change at the end. Theme is the lesson underneath.",
       "quarter": 1,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.1 Ask and answer questions with text evidence"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.2 Recount and summarise stories"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.7 How illustrations contribute"
+        },
         {
           "framework": "CCSS",
           "ref": "RL.3.3 Describe characters and their actions"
@@ -1749,7 +2074,135 @@
       ],
       "pearls": [
         {
-          "slug": "ela-17-1-story-mountain",
+          "slug": "ela-17-1-questions-while-reading",
+          "title": "Reading with Questions",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "comprehension",
+            "questioning",
+            "evidence",
+            "metacognition"
+          ],
+          "interest_tags": [
+            "stories",
+            "mysteries"
+          ],
+          "prerequisites": [
+            "ela-4-2-prove-it"
+          ],
+          "spark": {
+            "hook": "Good readers talk to the book in their heads. 'Why did she do that? What's going to happen? Wait, that doesn't make sense!' Do you?",
+            "concept": "Strong readers ask **questions before, during and after** reading. Before: *What do I think this is about?* During: *Why did that happen? What does this word mean?* After: *What was the author trying to show?* Some answers are **right there** in one sentence; others you must **think and search** across pages; some need **your own thinking plus the text**. When you answer, **prove it**: point to the page and the words that support you.",
+            "narration": "Good readers talk to the book in their heads. 'Why did she do that? What's going to happen? Wait, that doesn't make sense!' Do you? Strong readers ask questions before, during and after reading. Before: What do I think this is about? During: Why did that happen? What does this word mean? After: What was the author trying to show? Some answers are right there in one sentence; others you must think and search across pages; some need your own thinking plus the text. When you answer, prove it: point to the page and the words that support you.",
+            "parent_tip": "RL.3.1 and RI.3.1. Grade 2 practised proving answers; now he generates his own questions. The QAR categories help.",
+            "cpa": {
+              "concrete": "Read a chapter with 5 sticky notes; stick a question wherever you wonder something.",
+              "pictorial": "Sort your questions into right there, think and search, and author and me.",
+              "abstract": "Answer + page number + the words that prove it."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A question you can answer by finding one sentence in the book is",
+                "choices": [
+                  "a right-there question",
+                  "an author-and-me question",
+                  "not a real question",
+                  "an opinion"
+                ],
+                "answer": 0,
+                "explain": "The answer is right there."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which question needs your own thinking plus the text?",
+                "choices": [
+                  "What colour was the dog?",
+                  "What page is chapter 2?",
+                  "Why do you think the girl kept the secret?",
+                  "What is the title?"
+                ],
+                "answer": 2,
+                "hint": "Is the answer written word for word?",
+                "explain": "You infer from clues."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The best way to support your answer is to",
+                "choices": [
+                  "point to the words and page that prove it",
+                  "say 'because I think so'",
+                  "guess quickly",
+                  "ask someone else"
+                ],
+                "answer": 0,
+                "explain": "Text evidence."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Ask a question about a book you're reading and answer it with evidence.",
+                "look_for": [
+                  "Asks a real question",
+                  "Gives an answer",
+                  "Quotes or points to the text"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Asking questions while reading helps you",
+                "choices": [
+                  "understand and remember",
+                  "read faster only",
+                  "skip hard parts",
+                  "stop thinking"
+                ],
+                "answer": 0,
+                "explain": "Active reading."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Good readers ask questions while they read. Let's catch your questions!"
+            },
+            {
+              "kind": "do",
+              "text": "Before reading a chapter, look at the title and picture. Write one question."
+            },
+            {
+              "kind": "do",
+              "text": "While you read, stick a note wherever you wonder something. Aim for 5."
+            },
+            {
+              "kind": "ask",
+              "text": "Which questions did the book answer? Where exactly? Show me the words."
+            },
+            {
+              "kind": "ask",
+              "text": "Did any question need your own thinking plus clues from the book?"
+            },
+            {
+              "kind": "say",
+              "text": "Pointing to the words that prove your answer is what makes it strong."
+            }
+          ]
+        },
+        {
+          "slug": "ela-17-2-story-mountain",
           "title": "The Story Mountain",
           "difficulty": 2,
           "is_core": true,
@@ -1763,7 +2216,9 @@
           "interest_tags": [
             "adventure"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "ela-17-1-questions-while-reading"
+          ],
           "spark": {
             "hook": "Almost every story climbs the same mountain. Once you can see it, you can predict where a story is going.",
             "concept": "**Plot** climbs a mountain: exposition (meet the characters), rising action (problems grow), **climax** (the biggest moment), falling action, resolution. The **conflict** is the force pushing against the character.",
@@ -1859,7 +2314,7 @@
           ]
         },
         {
-          "slug": "ela-17-2-character-change",
+          "slug": "ela-17-3-character-change",
           "title": "Character Change",
           "difficulty": 3,
           "is_core": true,
@@ -1872,7 +2327,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-17-1-story-mountain"
+            "ela-17-2-story-mountain"
           ],
           "spark": {
             "hook": "At the start the knight is scared of everything. By the end he faces the dragon. What changed inside him?",
@@ -1961,7 +2416,133 @@
           ]
         },
         {
-          "slug": "ela-17-3-narrator-point-of-view",
+          "slug": "ela-17-4-summarizing-fiction",
+          "title": "Summaries That Skip the Small Stuff",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "comprehension",
+            "summary",
+            "story_elements",
+            "retelling"
+          ],
+          "interest_tags": [
+            "stories"
+          ],
+          "prerequisites": [
+            "ela-17-2-story-mountain",
+            "ela-4-3-swbs-summary"
+          ],
+          "spark": {
+            "hook": "Your friend asks what your book is about. You start at page 1 and talk for 10 minutes. Their eyes glaze over. How do you tell it in 30 seconds?",
+            "concept": "A **retell** tells everything; a **summary** tells only what **matters most**, in your **own words** and in **order**. A strong story summary names the **main character**, the **problem**, the **key events** (usually 3), and how it **ends**. Leave out small details, dialogue and your opinion. Use *Somebody–Wanted–But–So–Then* to plan, then join it into 3 to 5 sentences. A summary of a chapter book can be done **chapter by chapter**.",
+            "narration": "Your friend asks what your book is about. You start at page 1 and talk for 10 minutes. Their eyes glaze over. How do you tell it in 30 seconds? A retell tells everything; a summary tells only what matters most, in your own words and in order. A strong story summary names the main character, the problem, the key events (usually 3), and how it ends. Leave out small details, dialogue and your opinion. Use Somebody–Wanted–But–So–Then to plan, then join it into 3 to 5 sentences. A summary of a chapter book can be done chapter by chapter.",
+            "parent_tip": "Grade 2 used Somebody–Wanted–But–So. Push for importance-ranking: which three events would the story fall apart without?",
+            "cpa": {
+              "concrete": "Retell a favourite movie in 30 seconds with a timer.",
+              "pictorial": "Fill a Somebody–Wanted–But–So–Then chart, then cross out any small detail.",
+              "abstract": "Summary = who + problem + key events + ending, no opinions."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A summary should include",
+                "choices": [
+                  "the main character, problem, key events and ending",
+                  "every detail",
+                  "your favourite part only",
+                  "all the dialogue"
+                ],
+                "answer": 0,
+                "explain": "Only what matters most."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which does NOT belong in a summary?",
+                "choices": [
+                  "The character's main problem",
+                  "'I thought this book was awesome'",
+                  "How the problem is solved",
+                  "The most important event"
+                ],
+                "answer": 1,
+                "explain": "No opinions."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the summary parts in order",
+                "items": [
+                  "Who the story is about",
+                  "What they want",
+                  "What gets in the way",
+                  "How it ends"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Summarise a book or movie in 3 to 5 sentences.",
+                "look_for": [
+                  "Names character and problem",
+                  "Key events in order",
+                  "Ending, no opinions"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A summary is different from a retell because it",
+                "choices": [
+                  "keeps only the most important parts",
+                  "is longer",
+                  "adds new events",
+                  "uses the author's exact words"
+                ],
+                "answer": 0,
+                "explain": "Short and selective."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Summaries are like movie trailers: just the big stuff!"
+            },
+            {
+              "kind": "do",
+              "text": "Tell your grown-up a favourite movie in exactly 30 seconds. Use a timer."
+            },
+            {
+              "kind": "ask",
+              "text": "What did you leave out? Was that okay?"
+            },
+            {
+              "kind": "do",
+              "text": "Fill in a chart for your current book: Somebody, Wanted, But, So, Then."
+            },
+            {
+              "kind": "do",
+              "text": "Join it into 3 to 5 sentences in your own words."
+            },
+            {
+              "kind": "ask",
+              "text": "Did you sneak in any opinions or tiny details? Cross them out."
+            }
+          ]
+        },
+        {
+          "slug": "ela-17-5-narrator-point-of-view",
           "title": "Whose Point of View?",
           "difficulty": 3,
           "is_core": true,
@@ -1978,7 +2559,7 @@
             "animals"
           ],
           "prerequisites": [
-            "ela-17-2-character-change"
+            "ela-17-3-character-change"
           ],
           "spark": {
             "hook": "In the usual story, the wolf is the villain. But what if the wolf told the story? Would he say he was just borrowing a cup of sugar?",
@@ -2088,7 +2669,149 @@
           ]
         },
         {
-          "slug": "ela-17-4-finding-theme",
+          "slug": "ela-17-6-graphic-novel-panels",
+          "title": "Reading Graphic Novels",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "comprehension",
+            "illustrations",
+            "graphic_novels",
+            "visual_literacy"
+          ],
+          "interest_tags": [
+            "comics",
+            "art",
+            "stories"
+          ],
+          "prerequisites": [
+            "ela-17-5-narrator-point-of-view",
+            "ela-5-4-illustrations"
+          ],
+          "spark": {
+            "hook": "In a comic, a character's face fills the whole panel, and there are no words at all. How can a picture with no words tell you so much?",
+            "concept": "In graphic novels and picture books, **illustrations carry meaning** the words don't say. **Panels** show moments in order; the **gutter** (space between) makes you imagine what happened in between. **Close-ups** show feelings; **wide shots** show setting. **Speech balloons** hold talk, **thought bubbles** hold thinking, and **captions** hold the narrator. Colour and lighting set the **mood**: dark blues feel sad or scary, warm yellows feel happy. Good readers read the pictures as carefully as the words.",
+            "narration": "In a comic, a character's face fills the whole panel, and there are no words at all. How can a picture with no words tell you so much? In graphic novels and picture books, illustrations carry meaning the words don't say. Panels show moments in order; the gutter (space between) makes you imagine what happened in between. Close-ups show feelings; wide shots show setting. Speech balloons hold talk, thought bubbles hold thinking, and captions hold the narrator. Colour and lighting set the mood: dark blues feel sad or scary, warm yellows feel happy. Good readers read the pictures as carefully as the words.",
+            "parent_tip": "RL.3.7. Grade 2 looked at picture clues; graphic novels add panel order, framing and mood. Count them as real reading.",
+            "cpa": {
+              "concrete": "Cut a comic strip into panels",
+              "pictorial": "shuffle them",
+              "abstract": "and put them back in order."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A thought bubble shows",
+                "choices": [
+                  "what a character is thinking",
+                  "what a character says aloud",
+                  "the narrator",
+                  "the setting"
+                ],
+                "answer": 0,
+                "explain": "Thinking, not talking."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An artist zooms in on a character's face to show",
+                "choices": [
+                  "their feelings",
+                  "the weather",
+                  "the time of day",
+                  "the setting"
+                ],
+                "answer": 0,
+                "hint": "What can you see best in a close-up?",
+                "explain": "Close-ups show emotion."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The space between panels where you imagine what happened is the",
+                "choices": [
+                  "gutter",
+                  "caption",
+                  "balloon",
+                  "border"
+                ],
+                "answer": 0,
+                "explain": "Your mind fills the gap."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Dark blue colours and shadows usually create a mood that is",
+                "choices": [
+                  "sad or scary",
+                  "silly",
+                  "happy",
+                  "sleepy only"
+                ],
+                "answer": 0,
+                "explain": "Colour sets mood."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how the pictures in a comic or picture book you know add to the story.",
+                "look_for": [
+                  "Gives a specific example",
+                  "Says what the picture shows that words don't",
+                  "Mentions mood or feeling"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A caption box in a comic usually holds",
+                "choices": [
+                  "the narrator's words",
+                  "a character's speech",
+                  "a sound effect only",
+                  "the title"
+                ],
+                "answer": 0,
+                "explain": "Narration."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Pictures can tell you things the words never say!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a page of a graphic novel or comic. Find a panel with no words at all."
+            },
+            {
+              "kind": "ask",
+              "text": "What does that panel tell you? How do you know?"
+            },
+            {
+              "kind": "ask",
+              "text": "Find a close-up and a wide shot. Why do you think the artist chose each?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 4-panel comic about your morning. Use a speech balloon, a thought bubble and a caption."
+            },
+            {
+              "kind": "ask",
+              "text": "What happened in the gutters, the spaces between your panels?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-17-7-finding-theme",
           "title": "Finding the Theme",
           "difficulty": 3,
           "is_core": true,
@@ -2101,7 +2824,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-17-3-narrator-point-of-view"
+            "ela-17-6-graphic-novel-panels"
           ],
           "spark": {
             "hook": "The story is about a tortoise and a hare. But the theme isn't about animals at all. What's it really about?",
@@ -2190,7 +2913,7 @@
           ]
         },
         {
-          "slug": "ela-17-5-idioms-nonliteral",
+          "slug": "ela-17-8-idioms-nonliteral",
           "title": "Idioms: Words That Don't Mean What They Say",
           "difficulty": 2,
           "is_core": true,
@@ -2318,7 +3041,7 @@
           ]
         },
         {
-          "slug": "ela-17-6-chapter-books-build",
+          "slug": "ela-17-9-chapter-books-build",
           "title": "Chapter Books: How Each Chapter Builds",
           "difficulty": 3,
           "is_core": true,
@@ -2336,7 +3059,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "ela-17-1-story-mountain"
+            "ela-17-2-story-mountain"
           ],
           "spark": {
             "hook": "Why do chapter books so often end chapters with a cliffhanger, like \"And then the door creaked open…\"?",
@@ -2446,7 +3169,7 @@
           ]
         },
         {
-          "slug": "ela-17-7-books-in-a-series",
+          "slug": "ela-17-10-books-in-a-series",
           "title": "Same Author, Same Characters: Books in a Series",
           "difficulty": 3,
           "is_core": true,
@@ -2463,7 +3186,7 @@
             "animals"
           ],
           "prerequisites": [
-            "ela-17-6-chapter-books-build"
+            "ela-17-9-chapter-books-build"
           ],
           "spark": {
             "hook": "You've read two books about the same character. Is the character exactly the same in both? Is the problem the same?",
@@ -2627,10 +3350,18 @@
     {
       "slug": "ela-18-roots-two",
       "title": "Roots of Science & Number",
-      "summary": "Number Roots. Measurement & Science Roots. Suffixes That Change Jobs.",
+      "summary": "Number Roots. Measurement & Science Roots. Suffixes That Change Jobs. Context Clue Toolkit. Thinking Words & Feeling Words.",
       "big_idea": "Greek and Latin roots for numbers, measurement and science unlock words in every subject.",
       "quarter": 2,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.3.4a Context clues"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.5b–c Real-life word connections and shades of meaning for states of mind"
+        },
         {
           "framework": "CCSS",
           "ref": "L.3.4.C Root words as clues"
@@ -2976,6 +3707,285 @@
             {
               "kind": "ask",
               "text": "How does -less change the meaning of a word?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-18-4-context-clue-types",
+          "title": "Context Clue Toolkit",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "vocabulary",
+            "context_clues",
+            "roots",
+            "strategies"
+          ],
+          "interest_tags": [
+            "nature",
+            "mysteries"
+          ],
+          "prerequisites": [
+            "ela-18-3-suffixes-that-change-jobs",
+            "ela-7-1-context-clues"
+          ],
+          "spark": {
+            "hook": "\"The arid desert, so dry that nothing grew, stretched for miles.\" You've never seen the word arid. But do you already know what it means?",
+            "concept": "Authors often leave **clues** near a hard word. A **definition clue** explains it (*arid, so dry that…*). A **synonym clue** gives a word that means the same (*enormous, or huge*). An **antonym clue** shows the opposite (*Unlike his timid sister, Leo was bold*). An **example clue** lists examples (*reptiles, such as snakes and lizards*). If there's no clue, look **inside** the word for a root or prefix you know. Then **test** your meaning by putting it back in the sentence.",
+            "narration": "\"The arid desert, so dry that nothing grew, stretched for miles.\" You've never seen the word arid. But do you already know what it means? Authors often leave clues near a hard word. A definition clue explains it (arid, so dry that…). A synonym clue gives a word that means the same (enormous, or huge). An antonym clue shows the opposite (Unlike his timid sister, Leo was bold). An example clue lists examples (reptiles, such as snakes and lizards). If there's no clue, look inside the word for a root or prefix you know. Then test your meaning by putting it back in the sentence.",
+            "parent_tip": "Grade 2 introduced context clues. Naming the four types makes the strategy deliberate. L.3.4a.",
+            "cpa": {
+              "concrete": "Hunt for 5 hard words in a nonfiction book; write the clue type next to each.",
+              "pictorial": "Make a 4-square chart: definition, synonym, antonym, example.",
+              "abstract": "Clue → guess → test in the sentence."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Reptiles, such as snakes and lizards, are cold-blooded.' This is",
+                "choices": [
+                  "a definition clue",
+                  "an antonym clue",
+                  "an example clue",
+                  "no clue"
+                ],
+                "answer": 2,
+                "explain": "'Such as' introduces examples."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Unlike his timid sister, Leo was bold.' Timid most likely means",
+                "choices": [
+                  "brave",
+                  "shy and fearful",
+                  "tall",
+                  "loud"
+                ],
+                "answer": 1,
+                "hint": "What does 'unlike' tell you?",
+                "explain": "Opposite of bold."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'The enormous, or huge, whale breached.' This is",
+                "choices": [
+                  "a synonym clue",
+                  "an example clue",
+                  "an antonym clue",
+                  "a definition clue"
+                ],
+                "answer": 0,
+                "explain": "'Or huge' means the same."
+              },
+              {
+                "kind": "choice",
+                "prompt": "After guessing a word's meaning, you should",
+                "choices": [
+                  "test it by putting it back in the sentence",
+                  "stop reading",
+                  "skip the sentence",
+                  "memorise the spelling"
+                ],
+                "answer": 0,
+                "explain": "Does it make sense?"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Find a hard word in a book and explain how a context clue helped you.",
+                "look_for": [
+                  "Names the word",
+                  "Names the clue type",
+                  "Gives a meaning that fits"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The frigid air, so cold it hurt, filled the cave.' Frigid means",
+                "choices": [
+                  "very cold",
+                  "very hot",
+                  "wet",
+                  "dark"
+                ],
+                "answer": 0,
+                "explain": "Definition clue."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Authors hide clues near hard words. Let's learn the four kinds!"
+            },
+            {
+              "kind": "ask",
+              "text": "In 'The arid desert, so dry that nothing grew', what does arid mean? Which words told you?"
+            },
+            {
+              "kind": "say",
+              "text": "That's a definition clue. Others are synonym, antonym and example clues."
+            },
+            {
+              "kind": "do",
+              "text": "Find the clue in: 'Unlike his timid sister, Leo was bold.' What does timid mean? What kind of clue is it?"
+            },
+            {
+              "kind": "do",
+              "text": "Find 3 tricky words in a book. For each, write your guess and the clue type."
+            },
+            {
+              "kind": "ask",
+              "text": "Put your meaning back in the sentence. Does it still make sense?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-18-5-thinking-feeling-words",
+          "title": "Thinking Words & Feeling Words",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 11,
+          "xp": 10,
+          "concept_tags": [
+            "vocabulary",
+            "shades_of_meaning",
+            "word_choice",
+            "connotation"
+          ],
+          "interest_tags": [
+            "people",
+            "stories"
+          ],
+          "prerequisites": [
+            "ela-18-4-context-clue-types",
+            "ela-7-3-shades-of-meaning"
+          ],
+          "spark": {
+            "hook": "\"I knew it would rain.\" \"I suspected it would rain.\" \"I wondered if it would rain.\" Same weather, but very different minds. How sure was each person?",
+            "concept": "Some words show **how sure** someone is: *wondered* (not sure) → *suspected* → *believed* → *knew* (certain). Others show **how strong** a feeling is: *content* → *happy* → *delighted* → *overjoyed*. Choosing the exact word lets readers feel what a character feels. Real-life words help too: someone who is *helpful* or *considerate* or *generous* is kind in slightly different ways. Line words up on a **word line** from weakest to strongest.",
+            "narration": "\"I knew it would rain.\" \"I suspected it would rain.\" \"I wondered if it would rain.\" Same weather, but very different minds. How sure was each person? Some words show how sure someone is: wondered (not sure) → suspected → believed → knew (certain). Others show how strong a feeling is: content → happy → delighted → overjoyed. Choosing the exact word lets readers feel what a character feels. Real-life words help too: someone who is helpful or considerate or generous is kind in slightly different ways. Line words up on a word line from weakest to strongest.",
+            "parent_tip": "L.3.5b–c. Grade 2 did shades of meaning for adjectives; now the focus is mental-state verbs and real-life connections.",
+            "cpa": {
+              "concrete": "Write 'wondered",
+              "pictorial": "suspected",
+              "abstract": "believed"
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order from least sure to most sure",
+                "items": [
+                  "wondered",
+                  "suspected",
+                  "believed",
+                  "knew"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word shows the STRONGEST happiness?",
+                "choices": [
+                  "content",
+                  "pleased",
+                  "overjoyed",
+                  "okay"
+                ],
+                "answer": 2,
+                "explain": "Strongest on the word line."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'I ___ it would snow, but I wasn't sure at all.'",
+                "choices": [
+                  "knew",
+                  "wondered",
+                  "proved",
+                  "remembered"
+                ],
+                "answer": 1,
+                "hint": "Which word shows uncertainty?",
+                "explain": "Not sure."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Someone who shares everything they have is best called",
+                "choices": [
+                  "generous",
+                  "curious",
+                  "timid",
+                  "furious"
+                ],
+                "answer": 0,
+                "explain": "Kind with what they own."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between 'I believe' and 'I know'.",
+                "look_for": [
+                  "Belief is less certain",
+                  "Knowing has proof",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is milder?",
+                "choices": [
+                  "furious",
+                  "annoyed"
+                ],
+                "answer": 1,
+                "explain": "Annoyed is a little angry."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some words tell how sure we are. Let's line them up!"
+            },
+            {
+              "kind": "do",
+              "text": "Write wondered, suspected, believed and knew on cards. Line them up from least sure to most sure."
+            },
+            {
+              "kind": "ask",
+              "text": "Why did you put suspected where you did?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a word line for angry: annoyed, angry, furious, cross. Which is weakest? Strongest?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which word fits best: 'When I lost my favourite toy, I felt ___'? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Describe someone you know who is kind using a more exact word, like generous or considerate."
             }
           ]
         }
@@ -3435,6 +4445,14 @@
       "standards": [
         {
           "framework": "CCSS",
+          "ref": "W.3.5 Revise and edit with guidance"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.3.10 Write routinely"
+        },
+        {
+          "framework": "CCSS",
           "ref": "W.3.3 Write narratives using effective technique, descriptive details and clear event sequences"
         },
         {
@@ -3485,7 +4503,7 @@
             "animals"
           ],
           "prerequisites": [
-            "ela-17-1-story-mountain"
+            "ela-17-2-story-mountain"
           ],
           "spark": {
             "hook": "A story where nothing goes wrong is boring. \"Max ate breakfast. Then he played. Then he slept.\" Yawn! What's missing?",
@@ -3617,7 +4635,7 @@
           ],
           "prerequisites": [
             "ela-20-1-planning-story-problem",
-            "ela-21-3-punctuating-dialogue"
+            "ela-21-4-punctuating-dialogue"
           ],
           "spark": {
             "hook": "\"Mia was scared.\" Or: \"Mia's hands shook. She whispered, 'Is someone there?'\" Which one makes you feel it?",
@@ -3867,6 +4885,275 @@
               "text": "Rewrite your last paragraph so the ending ties back to what the character wanted at the start."
             }
           ]
+        },
+        {
+          "slug": "ela-20-4-revising-with-feedback",
+          "title": "Revising with Feedback",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "revising",
+            "feedback",
+            "editing"
+          ],
+          "interest_tags": [
+            "stories",
+            "art"
+          ],
+          "prerequisites": [
+            "ela-20-3-time-words-endings",
+            "ela-13-4-revising"
+          ],
+          "spark": {
+            "hook": "Professional authors rewrite their books many times, and editors write all over their pages. Is getting feedback a sign you did badly?",
+            "concept": "Revising means **re-seeing** your writing to make it better, not just fixing spelling. Ask for feedback with **Glow and Grow**: one thing that works well and one thing to improve. Then revise with the **ARMS** moves: **Add** (details, dialogue), **Remove** (things that don't belong), **Move** (put events in a better order), **Substitute** (a stronger word). **Editing** comes last: capitals, punctuation and spelling with the **CUPS** checklist. Good feedback is **specific** and **kind**.",
+            "narration": "Professional authors rewrite their books many times, and editors write all over their pages. Is getting feedback a sign you did badly? Revising means re-seeing your writing to make it better, not just fixing spelling. Ask for feedback with Glow and Grow: one thing that works well and one thing to improve. Then revise with the ARMS moves: Add (details, dialogue), Remove (things that don't belong), Move (put events in a better order), Substitute (a stronger word). Editing comes last: capitals, punctuation and spelling with the CUPS checklist. Good feedback is specific and kind.",
+            "parent_tip": "W.3.5. Grade 2 introduced revising and editing checklists. Model receiving feedback gracefully by asking him to critique your writing too.",
+            "cpa": {
+              "concrete": "Swap a story draft with a grown-up; each writes one glow and one grow on sticky notes.",
+              "pictorial": "Revise with four coloured pencils, one for each ARMS move.",
+              "abstract": "Revise (ARMS) first, edit (CUPS) last."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Revising is mostly about",
+                "choices": [
+                  "making the ideas and words better",
+                  "fixing only spelling",
+                  "making it longer no matter what",
+                  "copying neatly"
+                ],
+                "answer": 0,
+                "explain": "Re-seeing the writing."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In ARMS, the S stands for",
+                "choices": [
+                  "Substitute a stronger word",
+                  "Spell",
+                  "Stop",
+                  "Shorten"
+                ],
+                "answer": 0,
+                "hint": "What could you swap 'nice' for?",
+                "explain": "Swap a weak word for a strong one."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which feedback is most helpful?",
+                "choices": [
+                  "It's good.",
+                  "It's bad.",
+                  "Your opening hooked me, but I got confused about where they were in the middle.",
+                  "Write more."
+                ],
+                "answer": 2,
+                "explain": "Specific and kind."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the steps in order",
+                "items": [
+                  "Write a draft",
+                  "Get feedback",
+                  "Revise with ARMS",
+                  "Edit with CUPS"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between revising and editing.",
+                "look_for": [
+                  "Revising changes ideas and words",
+                  "Editing fixes conventions",
+                  "Order"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Editing checks",
+                "choices": [
+                  "capitals, punctuation and spelling",
+                  "the plot only",
+                  "the title only",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "CUPS."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Even famous authors rewrite their stories. Let's make yours even better!"
+            },
+            {
+              "kind": "do",
+              "text": "Read your story aloud to your grown-up. Ask for one glow (what works) and one grow (what to improve)."
+            },
+            {
+              "kind": "ask",
+              "text": "Was the feedback specific? How can you use it?"
+            },
+            {
+              "kind": "do",
+              "text": "Revise using ARMS: Add a detail, Remove something that doesn't belong, Move something, Substitute a stronger word."
+            },
+            {
+              "kind": "do",
+              "text": "Now edit with CUPS: capitals, usage, punctuation, spelling."
+            },
+            {
+              "kind": "ask",
+              "text": "Read the old and new versions. Which is better? Why?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-20-5-writers-notebook",
+          "title": "The Writer's Notebook",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 10,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "fluency",
+            "journaling",
+            "ideas"
+          ],
+          "interest_tags": [
+            "stories",
+            "nature",
+            "people"
+          ],
+          "prerequisites": [
+            "ela-20-1-planning-story-problem"
+          ],
+          "spark": {
+            "hook": "Many writers carry a notebook everywhere and jot down odd things they notice. What would you collect if you had one?",
+            "concept": "A **writer's notebook** is a place to **collect ideas** and **practise** without worrying about mistakes. Fill it with **quick writes** (write nonstop for 5 minutes), lists (*things that make me laugh*), small observations, overheard words, sketches and questions. Writing often builds **stamina** and **fluency**. Later, you can mine the notebook for story and essay ideas. The rule: date each entry and keep writing even if it's messy.",
+            "narration": "Many writers carry a notebook everywhere and jot down odd things they notice. What would you collect if you had one? A writer's notebook is a place to collect ideas and practise without worrying about mistakes. Fill it with quick writes (write nonstop for 5 minutes), lists (things that make me laugh), small observations, overheard words, sketches and questions. Writing often builds stamina and fluency. Later, you can mine the notebook for story and essay ideas. The rule: date each entry and keep writing even if it's messy.",
+            "parent_tip": "W.3.10 routine writing. Write in your own notebook alongside him; never correct notebook entries.",
+            "cpa": {
+              "concrete": "Decorate a notebook and write the first 5-minute quick write about your favourite place.",
+              "pictorial": "Make an idea list: 10 moments I remember, 10 things I wonder about.",
+              "abstract": "Notice → jot → later grow it into a piece."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A quick write means",
+                "choices": [
+                  "writing nonstop for a short time without fixing mistakes",
+                  "copying a book",
+                  "writing one perfect sentence",
+                  "typing only"
+                ],
+                "answer": 0,
+                "explain": "Stamina and ideas."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why do writers keep notebooks?",
+                "choices": [
+                  "To collect ideas to use later",
+                  "To get grades",
+                  "To practise handwriting only",
+                  "Because they must"
+                ],
+                "answer": 0,
+                "explain": "An idea bank."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a good notebook entry?",
+                "choices": [
+                  "Nothing, because it's not perfect",
+                  "A list of strange things I noticed at the park",
+                  "Only finished stories",
+                  "A copy of a recipe"
+                ],
+                "answer": 1,
+                "hint": "What could become a story later?",
+                "explain": "Observations are gold."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Share one notebook entry and explain how it could become a longer piece.",
+                "look_for": [
+                  "Shares an entry",
+                  "Names a piece it could grow into",
+                  "Describes next steps"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a writer's notebook, messy writing is",
+                "choices": [
+                  "fine, because it's for ideas",
+                  "not allowed",
+                  "always wrong",
+                  "only for adults"
+                ],
+                "answer": 0,
+                "explain": "It's a practice space."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Writers collect ideas the way scientists collect samples!"
+            },
+            {
+              "kind": "do",
+              "text": "Set a timer for 5 minutes and write nonstop about your favourite place. Don't stop to fix anything."
+            },
+            {
+              "kind": "ask",
+              "text": "How did that feel? Did you surprise yourself?"
+            },
+            {
+              "kind": "do",
+              "text": "Make two lists: 10 moments you remember and 10 things you wonder about."
+            },
+            {
+              "kind": "do",
+              "text": "Go on a 5-minute noticing walk. Jot down 3 sounds, 3 sights and one funny thing."
+            },
+            {
+              "kind": "ask",
+              "text": "Which idea in your notebook could grow into a story?"
+            }
+          ]
         }
       ],
       "osce_stations": [
@@ -3925,10 +5212,14 @@
     {
       "slug": "ela-21-poetry-forms",
       "title": "Poetry Forms & Dialogue",
-      "summary": "Haiku & Syllables. Limericks & Rhyme Schemes. Punctuating Dialogue.",
+      "summary": "Haiku & Syllables. Limericks & Rhyme Schemes. Personification & Imagery. Punctuating Dialogue.",
       "big_idea": "Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.3.5a Literal and nonliteral meanings (L.4.5 preview: personification)"
+        },
         {
           "framework": "CCSS",
           "ref": "RL.3.5 Refer to parts of poems (stanza)"
@@ -4148,7 +5439,137 @@
           ]
         },
         {
-          "slug": "ela-21-3-punctuating-dialogue",
+          "slug": "ela-21-3-personification-imagery",
+          "title": "Personification & Imagery",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "poetry",
+            "figurative_language",
+            "imagery",
+            "personification"
+          ],
+          "interest_tags": [
+            "nature",
+            "art",
+            "weather"
+          ],
+          "prerequisites": [
+            "ela-21-1-haiku-syllables",
+            "ela-9-2-metaphor-simile"
+          ],
+          "spark": {
+            "hook": "\"The wind howled and clawed at the windows.\" Wind can't howl or claw. So why does that sentence feel so real and so scary?",
+            "concept": "**Personification** gives human actions or feelings to things that aren't human: *the wind howled*, *the sun smiled*. **Imagery** is language that makes pictures in your senses: what you see, hear, smell, taste and touch. Poets combine these with **similes** (*like* or *as*) and **metaphors** to make readers *feel* a place. Strong imagery uses **specific** nouns and verbs, not just adjectives: *the kettle shrieked* beats *the loud kettle*.",
+            "narration": "\"The wind howled and clawed at the windows.\" Wind can't howl or claw. So why does that sentence feel so real and so scary? Personification gives human actions or feelings to things that aren't human: the wind howled, the sun smiled. Imagery is language that makes pictures in your senses: what you see, hear, smell, taste and touch. Poets combine these with similes (like or as) and metaphors to make readers feel a place. Strong imagery uses specific nouns and verbs, not just adjectives: the kettle shrieked beats the loud kettle.",
+            "parent_tip": "Grade 2 met simile and metaphor. Personification and sensory imagery are the next layer (Cambridge Stage 4 poetry, L.4.5 preview).",
+            "cpa": {
+              "concrete": "Go outside and write 5 sensory notes; turn 2 into personification.",
+              "pictorial": "Draw a five-senses web around a topic like 'storm' and write a short poem from it.",
+              "abstract": "Personification: thing + human action."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The sun smiled down on the town.' This is",
+                "choices": [
+                  "a simile",
+                  "personification",
+                  "a rhyme",
+                  "a fact"
+                ],
+                "answer": 1,
+                "explain": "The sun can't really smile."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which line uses imagery of SOUND?",
+                "choices": [
+                  "The sky was blue.",
+                  "The kettle shrieked on the stove.",
+                  "The pie smelled sweet.",
+                  "The rock felt rough."
+                ],
+                "answer": 1,
+                "hint": "Which sense does each line use?",
+                "explain": "Shrieked is a sound."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'The stars were diamonds.' This is a",
+                "choices": [
+                  "metaphor",
+                  "simile",
+                  "personification",
+                  "haiku"
+                ],
+                "answer": 0,
+                "explain": "Says the stars ARE diamonds."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write two lines about rain using personification and explain what the reader should feel.",
+                "look_for": [
+                  "Uses personification",
+                  "Uses sensory detail",
+                  "Names the feeling"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Giving human actions to an object is called",
+                "choices": [
+                  "personification",
+                  "alliteration",
+                  "rhyme",
+                  "a fact"
+                ],
+                "answer": 0,
+                "explain": "Person-ification."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Poets can make wind howl and the sun smile. Let's try it!"
+            },
+            {
+              "kind": "do",
+              "text": "Look out the window. Pick one thing, like a tree or a cloud. What is it doing?"
+            },
+            {
+              "kind": "do",
+              "text": "Describe it as if it were a person: The tree ___. The cloud ___."
+            },
+            {
+              "kind": "ask",
+              "text": "How does 'the wind howled' make you feel compared with 'the wind was loud'?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a five-senses web for a storm. Write a 4-line poem using one personification and one simile."
+            },
+            {
+              "kind": "ask",
+              "text": "Which line in your poem makes the strongest picture? Why?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-21-4-punctuating-dialogue",
           "title": "Punctuating Dialogue",
           "difficulty": 3,
           "is_core": true,
@@ -4161,7 +5582,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-21-2-limericks-rhyme-schemes"
+            "ela-21-3-personification-imagery"
           ],
           "spark": {
             "hook": "\"Help\" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.",
@@ -4312,6 +5733,10 @@
       "big_idea": "Nonfiction is built in patterns. Spotting the structure, using search tools and comparing sources help you learn from any text.",
       "quarter": 3,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RI.3.3 Cause and effect in historical and scientific texts"
+        },
         {
           "framework": "CCSS",
           "ref": "RI.3.2 Determine the main idea and recount key details"
@@ -4634,7 +6059,148 @@
           ]
         },
         {
-          "slug": "ela-22-3-search-tools",
+          "slug": "ela-22-3-cause-effect-texts",
+          "title": "Cause & Effect in History and Science",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "nonfiction",
+            "cause_effect",
+            "text_structure",
+            "comprehension"
+          ],
+          "interest_tags": [
+            "history",
+            "science",
+            "nature"
+          ],
+          "prerequisites": [
+            "ela-22-2-text-structures",
+            "ela-10-4-steps-and-connections"
+          ],
+          "spark": {
+            "hook": "When wolves came back to Yellowstone, the rivers changed shape. How could wolves possibly move a river?",
+            "concept": "Nonfiction often explains **why** things happen. A **cause** makes something happen; an **effect** is what happens. Signal words: *because*, *so*, *as a result*, *therefore*, *led to*, *since*. Causes and effects can form a **chain**: wolves returned → elk stopped overgrazing near rivers → trees grew back → roots held the banks → rivers changed shape. Draw a **chain diagram** to keep track. In history, ask: *What caused this event? What did it lead to?*",
+            "narration": "When wolves came back to Yellowstone, the rivers changed shape. How could wolves possibly move a river? Nonfiction often explains why things happen. A cause makes something happen; an effect is what happens. Signal words: because, so, as a result, therefore, led to, since. Causes and effects can form a chain: wolves returned → elk stopped overgrazing near rivers → trees grew back → roots held the banks → rivers changed shape. Draw a chain diagram to keep track. In history, ask: What caused this event? What did it lead to?",
+            "parent_tip": "RI.3.3 and RI.3.8. Grade 2 did steps and connections; chains of causes are the next step. Links to Grade 3 science (ecosystems).",
+            "cpa": {
+              "concrete": "Set up a domino chain and label each domino with a step in a cause-and-effect story.",
+              "pictorial": "Draw a cause-effect chain for a science or history text you read.",
+              "abstract": "Cause → effect → which becomes the next cause."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Because it rained all week, the river flooded.' The cause is",
+                "choices": [
+                  "the river flooded",
+                  "it rained all week",
+                  "the week",
+                  "the river"
+                ],
+                "answer": 1,
+                "explain": "What made it happen."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a cause-and-effect signal word?",
+                "choices": [
+                  "first",
+                  "as a result",
+                  "also",
+                  "for example"
+                ],
+                "answer": 1,
+                "explain": "Shows an effect."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the chain in order",
+                "items": [
+                  "Wolves returned to the park",
+                  "Elk avoided the riverbanks",
+                  "Trees grew back by the rivers",
+                  "Roots held the banks steady"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In a chain, an effect can",
+                "choices": [
+                  "become the cause of the next event",
+                  "never cause anything",
+                  "only happen once",
+                  "be the same as the title"
+                ],
+                "answer": 0,
+                "hint": "What did the trees growing back lead to?",
+                "explain": "Like dominoes."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain a cause-and-effect chain from something you learned in science or history.",
+                "look_for": [
+                  "Names a first cause",
+                  "At least two effects",
+                  "Uses signal words"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The pond froze, so the ducks flew south.' The effect is",
+                "choices": [
+                  "the ducks flew south",
+                  "the pond froze",
+                  "so",
+                  "the ducks"
+                ],
+                "answer": 0,
+                "explain": "What happened as a result."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Some texts are chains of because! Let's follow one."
+            },
+            {
+              "kind": "do",
+              "text": "Line up 5 dominoes. Label them: wolves return, elk move, trees grow, roots hold banks, rivers change. Knock the first one!"
+            },
+            {
+              "kind": "ask",
+              "text": "Which domino was the first cause? What was the last effect?"
+            },
+            {
+              "kind": "do",
+              "text": "Find signal words in a nonfiction text: because, so, as a result, led to."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a cause-and-effect chain from something you read in science or history."
+            },
+            {
+              "kind": "ask",
+              "text": "Can one effect have more than one cause? Think of an example."
+            }
+          ]
+        },
+        {
+          "slug": "ela-22-4-search-tools",
           "title": "Search Smart: Index, Keywords & Links",
           "difficulty": 3,
           "is_core": true,
@@ -4769,7 +6335,7 @@
           ]
         },
         {
-          "slug": "ela-22-4-two-authors-my-view",
+          "slug": "ela-22-5-two-authors-my-view",
           "title": "Two Authors, One Topic & My Own View",
           "difficulty": 4,
           "is_core": true,
@@ -5356,10 +6922,18 @@
     {
       "slug": "ela-24-opinion",
       "title": "Opinion Writing & Speeches",
-      "summary": "Claims, Reasons & Evidence. Answering the Other Side. Speaking to Persuade.",
+      "summary": "Claims, Reasons & Evidence. Letters & Emails That Get Answers. Answering the Other Side. Book Club Talk. Speaking to Persuade.",
       "big_idea": "A strong opinion piece states a clear claim, backs it with reasons and evidence, answers the other side, and ends with a call to action.",
       "quarter": 4,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "W.3.4 Task, purpose and audience"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "SL.3.1 Collaborative discussions"
+        },
         {
           "framework": "CCSS",
           "ref": "W.3.1 Opinion pieces with reasons"
@@ -5483,7 +7057,150 @@
           ]
         },
         {
-          "slug": "ela-24-2-answering-other-side",
+          "slug": "ela-24-2-letters-emails-audience",
+          "title": "Letters & Emails That Get Answers",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "writing",
+            "letters",
+            "audience",
+            "purpose",
+            "digital_citizenship"
+          ],
+          "interest_tags": [
+            "people",
+            "community",
+            "animals"
+          ],
+          "prerequisites": [
+            "ela-24-1-claims-reasons-evidence",
+            "ela-3-7-letter-commas"
+          ],
+          "spark": {
+            "hook": "You want the town to put a crosswalk near the park. Who should you write to, and how do you make a busy grown-up actually read it?",
+            "concept": "Before you write, ask: **Who is my audience?** and **What do I want them to do?** A formal letter or email has a **greeting** (*Dear Mayor Lee,*), a clear **first sentence** saying why you're writing, **reasons** with facts, a **polite request**, and a **closing** (*Sincerely,* and your first name). Write to a friend in a relaxed voice; write to an official in a **polite, formal** voice. In emails, use a clear **subject line**, keep it short, and never share private information like your address unless a grown-up says it's safe.",
+            "narration": "You want the town to put a crosswalk near the park. Who should you write to, and how do you make a busy grown-up actually read it? Before you write, ask: Who is my audience? and What do I want them to do? A formal letter or email has a greeting (Dear Mayor Lee,), a clear first sentence saying why you're writing, reasons with facts, a polite request, and a closing (Sincerely, and your first name). Write to a friend in a relaxed voice; write to an official in a polite, formal voice. In emails, use a clear subject line, keep it short, and never share private information like your address unless a grown-up says it's safe.",
+            "parent_tip": "W.3.4 (task, purpose, audience). Sending a real letter and getting a reply is hugely motivating. Supervise any email.",
+            "cpa": {
+              "concrete": "Write a real letter to a grandparent and a formal email (with a grown-up) to a library or museum asking a question.",
+              "pictorial": "Label the parts of a sample formal letter.",
+              "abstract": "Audience + purpose → voice + format."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A formal letter to the mayor should start",
+                "choices": [
+                  "Hey Mayor!",
+                  "Dear Mayor Lee,",
+                  "Yo,",
+                  "To whoever"
+                ],
+                "answer": 1,
+                "explain": "Polite greeting."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The first sentence of a request letter should",
+                "choices": [
+                  "say why you are writing",
+                  "tell a joke",
+                  "list your hobbies",
+                  "give your address"
+                ],
+                "answer": 0,
+                "explain": "Get to the point."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the best email subject line?",
+                "choices": [
+                  "Hi",
+                  "Question",
+                  "Question about the dinosaur exhibit hours",
+                  "URGENT!!!"
+                ],
+                "answer": 2,
+                "hint": "Which tells the reader what the email is about?",
+                "explain": "Clear and specific."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which should you NOT put in an email to someone you don't know?",
+                "choices": [
+                  "your question",
+                  "a polite thank-you",
+                  "your home address",
+                  "your first name"
+                ],
+                "answer": 2,
+                "explain": "Keep private information private."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Write the first three sentences of a letter asking for a crosswalk near your park.",
+                "look_for": [
+                  "Polite greeting",
+                  "States purpose",
+                  "Gives a reason"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A formal letter usually ends with",
+                "choices": [
+                  "Sincerely, and your name",
+                  "Bye!!",
+                  "See ya",
+                  "nothing"
+                ],
+                "answer": 0,
+                "explain": "A polite closing."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Letters can change things, if they reach the right person and say it the right way!"
+            },
+            {
+              "kind": "ask",
+              "text": "Who would you write to about a crosswalk? Who about a missing library book?"
+            },
+            {
+              "kind": "do",
+              "text": "Label the parts of a letter: greeting, why I'm writing, reasons, request, closing."
+            },
+            {
+              "kind": "do",
+              "text": "Write a short formal email (with your grown-up) to a museum or library asking a real question. Add a clear subject line."
+            },
+            {
+              "kind": "ask",
+              "text": "How is your email different from a note to a friend?"
+            },
+            {
+              "kind": "ask",
+              "text": "What private information should you never put in an email to someone you don't know?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-24-3-answering-other-side",
           "title": "Answering the Other Side",
           "difficulty": 4,
           "is_core": true,
@@ -5496,7 +7213,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "ela-24-1-claims-reasons-evidence"
+            "ela-24-2-letters-emails-audience"
           ],
           "spark": {
             "hook": "The smartest arguers say, 'Some people think... but...' Facing the other side makes your case stronger.",
@@ -5585,7 +7302,136 @@
           ]
         },
         {
-          "slug": "ela-24-3-speaking-persuade",
+          "slug": "ela-24-4-book-club-discussion",
+          "title": "Book Club Talk",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "speaking",
+            "listening",
+            "discussion",
+            "comprehension"
+          ],
+          "interest_tags": [
+            "stories",
+            "people"
+          ],
+          "prerequisites": [
+            "ela-24-3-answering-other-side",
+            "ela-13-7-speaking-listening"
+          ],
+          "spark": {
+            "hook": "In a great book club, people argue, laugh and change their minds. In a bad one, everyone just says 'I liked it.' What's the difference?",
+            "concept": "A good discussion **builds**. Come **prepared** with notes or a question. **Take turns**, look at the speaker, and **link** to what others said: *I agree with ___ because…*, *I see it differently because…*, *Can you say more about…?* Use **evidence** from the book. It's fine to **change your mind** when someone gives a good reason. At the end, **summarise** what the group thinks and what you still wonder.",
+            "narration": "In a great book club, people argue, laugh and change their minds. In a bad one, everyone just says 'I liked it.' What's the difference? A good discussion builds. Come prepared with notes or a question. Take turns, look at the speaker, and link to what others said: I agree with  because…, I see it differently because…, Can you say more about…? Use evidence from the book. It's fine to change your mind when someone gives a good reason. At the end, summarise what the group thinks and what you still wonder.",
+            "parent_tip": "SL.3.1. A sibling, cousin or grown-up group works. Model disagreeing politely with evidence.",
+            "cpa": {
+              "concrete": "Hold a family book club on a short story; each person brings one question and one favourite quote.",
+              "pictorial": "Make sentence-starter cards (agree, disagree, add on, ask) and use each at least once.",
+              "abstract": "Prepare → link → evidence → summarise."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which comment BUILDS on someone else's idea?",
+                "choices": [
+                  "I liked it.",
+                  "I agree with Sam, and I'd add that the dog was brave too.",
+                  "Next question.",
+                  "That's wrong."
+                ],
+                "answer": 1,
+                "explain": "Links to what was said."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If someone gives a strong reason, it's okay to",
+                "choices": [
+                  "change your mind",
+                  "ignore it",
+                  "stop talking",
+                  "leave"
+                ],
+                "answer": 0,
+                "explain": "Good thinkers update."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To prepare for a book club you should",
+                "choices": [
+                  "read the book and bring a question or a quote",
+                  "bring nothing",
+                  "plan to talk the whole time",
+                  "only read the cover"
+                ],
+                "answer": 0,
+                "hint": "What could you bring to start a discussion?",
+                "explain": "Come ready."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Disagree politely with this opinion and give evidence: 'The main character was selfish.'",
+                "look_for": [
+                  "Polite starter",
+                  "Gives a reason",
+                  "Points to the text"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Can you say more about that?' is a way to",
+                "choices": [
+                  "ask someone to explain their idea",
+                  "end the discussion",
+                  "disagree rudely",
+                  "change the subject"
+                ],
+                "answer": 0,
+                "explain": "A follow-up question."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's run a book club where ideas build on each other!"
+            },
+            {
+              "kind": "do",
+              "text": "Before the club, read a short story and write one question and one favourite line."
+            },
+            {
+              "kind": "do",
+              "text": "During the club, use each sentence starter at least once: I agree because, I see it differently because, Can you say more about?"
+            },
+            {
+              "kind": "ask",
+              "text": "Did anyone change your mind? What did they say that convinced you?"
+            },
+            {
+              "kind": "do",
+              "text": "At the end, sum up what the group thinks in two sentences."
+            },
+            {
+              "kind": "ask",
+              "text": "What made this better than just saying 'I liked it'?"
+            }
+          ]
+        },
+        {
+          "slug": "ela-24-5-speaking-persuade",
           "title": "Speaking to Persuade",
           "difficulty": 3,
           "is_core": false,
@@ -5600,7 +7446,7 @@
             "performing"
           ],
           "prerequisites": [
-            "ela-24-2-answering-other-side"
+            "ela-24-4-book-club-discussion"
           ],
           "spark": {
             "hook": "The same speech can bore people or fire them up. The difference is how it's delivered.",

@@ -2,7 +2,7 @@ t: Poetry Forms & Dialogue
 id: poetry-forms
 qtr: 3
 idea: Poets choose forms (haiku, limerick, free verse) the way builders choose materials. Punctuation makes dialogue readable.
-std: ['CCSS: RL.3.5 Refer to parts of poems (stanza)', 'CCSS: L.3.2.C Commas and quotation marks in dialogue', 'MCT (approach): Music of poetry', 'Cambridge Primary English: Stage 4 Reading — poetry', 'IB PYP: How We Express Ourselves']
+std: ['CCSS: L.3.5a Literal and nonliteral meanings (L.4.5 preview: personification)', 'CCSS: RL.3.5 Refer to parts of poems (stanza)', 'CCSS: L.3.2.C Commas and quotation marks in dialogue', 'MCT (approach): Music of poetry', 'Cambridge Primary English: Stage 4 Reading — poetry', 'IB PYP: How We Express Ourselves']
 p:
 - t: Haiku & Syllables
   d: 2
@@ -10,7 +10,7 @@ p:
   int: [nature]
   hook: A whole moment captured in just 17 syllables. Japanese poets have done it for centuries.
   idea: 'A **haiku** has 3 lines of 5, 7 and 5 syllables, usually about nature and a single moment. Count syllables by clapping: `fog-horn` = 2.'
-  k: ["A haiku is a tiny poem that paints one moment in nature!", "do: Clap the syllables in your name. Then clap \"butterfly\" and \"rain\".", "A haiku has 3 lines: 5 syllables, then 7, then 5.", "do: Look out the window. Pick one small thing you see.", "do: Write a haiku about it. Clap each line to check your count.", "ask: Does your haiku paint just one moment? What picture does it make in your mind?"]
+  k: [A haiku is a tiny poem that paints one moment in nature!, 'do: Clap the syllables in your name. Then clap "butterfly" and "rain".', 'A haiku has 3 lines: 5 syllables, then 7, then 5.', 'do: Look out the window. Pick one small thing you see.', 'do: Write a haiku about it. Clap each line to check your count.', 'ask: Does your haiku paint just one moment? What picture does it make in your mind?']
   tip: Go outside and write a haiku together about something you can see right now.
   q: ['# How many syllables in ''butterfly''? = 3 :: but-ter-fly.', '? A haiku''s syllable pattern is | 7-5-7 | *5-7-5 | 5-5-5 | 3-5-3 :: Five, seven, five.', '@ Say a 5-syllable line about the weather. | Exactly 5 syllables | About weather | A clear image']
   r: ['# Syllables in ''elephant''? = 3 :: el-e-phant.']
@@ -20,17 +20,31 @@ p:
   tags: [poetry, limerick, rhyme_scheme]
   hook: There once was a cat from Peru... Limericks are poems built for giggles.
   idea: 'A **limerick** has 5 lines with rhyme scheme **AABBA**: lines 1, 2, 5 are long and rhyme; lines 3 and 4 are short and rhyme. Its bouncy rhythm sets up a funny ending.'
-  k: ["Limericks are silly five-line poems with a bouncy beat!", "do: Read a limerick aloud and clap the rhythm.", "ask: Which lines rhyme with each other? Label them with A and B.", "Lines 1, 2 and 5 rhyme (A). Lines 3 and 4 are short and rhyme with each other (B). That's AABBA!", "do: Write a limerick that starts: \"There once was a cat from...\""]
+  k: [Limericks are silly five-line poems with a bouncy beat!, 'do: Read a limerick aloud and clap the rhythm.', 'ask: Which lines rhyme with each other? Label them with A and B.', 'Lines 1, 2 and 5 rhyme (A). Lines 3 and 4 are short and rhyme with each other (B). That''s AABBA!', 'do: Write a limerick that starts: "There once was a cat from..."']
   tip: Laugh! Write a limerick about a family member (kindly).
   q: ['? A limerick''s rhyme scheme is | ABAB | *AABBA | AABB | ABCD :: Lines 1, 2, 5 rhyme; 3 and 4 rhyme.', '? Which word rhymes with ''Peru'' for line 2? | cat | *shoe | hat | dog :: Peru / shoe.', '@ Make up the first two lines of a limerick. | Two lines rhyme | Bouncy rhythm | Sets up a character']
   r: ['? How many lines in a limerick? | 3 | 4 | *5 | 14 :: Five lines.']
   id: limericks-rhyme-schemes
+- t: Personification & Imagery
+  id: personification-imagery
+  d: 3
+  m: 12
+  tags: [poetry, figurative_language, imagery, personification]
+  int: [nature, art, weather]
+  hook: '"The wind howled and clawed at the windows." Wind can''t howl or claw. So why does that sentence feel so real and so scary?'
+  idea: '**Personification** gives human actions or feelings to things that aren''t human: *the wind howled*, *the sun smiled*. **Imagery** is language that makes pictures in your senses: what you see, hear, smell, taste and touch. Poets combine these with **similes** (*like* or *as*) and **metaphors** to make readers *feel* a place. Strong imagery uses **specific** nouns and verbs, not just adjectives: *the kettle shrieked* beats *the loud kettle*.'
+  cpa: [Go outside and write 5 sensory notes; turn 2 into personification., Draw a five-senses web around a topic like 'storm' and write a short poem from it., 'Personification: thing + human action.']
+  k: [Poets can make wind howl and the sun smile. Let's try it!, 'do: Look out the window. Pick one thing, like a tree or a cloud. What is it doing?', 'do: Describe it as if it were a person: The tree ___. The cloud ___.', 'ask: How does ''the wind howled'' make you feel compared with ''the wind was loud''?', 'do: Make a five-senses web for a storm. Write a 4-line poem using one personification and one simile.', 'ask: Which line in your poem makes the strongest picture? Why?']
+  tip: Grade 2 met simile and metaphor. Personification and sensory imagery are the next layer (Cambridge Stage 4 poetry, L.4.5 preview).
+  pre: [haiku-syllables, 'ela:metaphor-simile']
+  q: ['? ''The sun smiled down on the town.'' This is | a simile | *personification | a rhyme | a fact :: The sun can''t really smile.', '? Which line uses imagery of SOUND? | The sky was blue. | *The kettle shrieked on the stove. | The pie smelled sweet. | The rock felt rough. :: Shrieked is a sound. ;; Which sense does each line use?', '? ''The stars were diamonds.'' This is a | *metaphor | simile | personification | haiku :: Says the stars ARE diamonds.', '@ Write two lines about rain using personification and explain what the reader should feel. | Uses personification | Uses sensory detail | Names the feeling']
+  r: ['? Giving human actions to an object is called | *personification | alliteration | rhyme | a fact :: Person-ification.']
 - t: Punctuating Dialogue
   d: 3
   tags: [writing, punctuation, dialogue]
   hook: '"Help" said the knight. Wait, does that look right? Dialogue has its own punctuation rules.'
   idea: 'Quotation marks go around the **exact words** spoken. Punctuation goes **inside**: `"Help!" shouted the knight.` Use a comma before a tag: `The knight said, "Run."` Start a new paragraph for each new speaker.'
-  k: ["Quotation marks are like a speech bubble around the exact words someone says!", "do: Write: Help shouted the knight. Now add quotation marks around only the words the knight said.", "ask: Where does the exclamation mark go: inside or outside the quotation marks?", "Punctuation goes inside: \"Help!\" shouted the knight.", "do: Write a short conversation between two characters. Start a new line each time the speaker changes."]
+  k: [Quotation marks are like a speech bubble around the exact words someone says!, 'do: Write: Help shouted the knight. Now add quotation marks around only the words the knight said.', 'ask: Where does the exclamation mark go: inside or outside the quotation marks?', 'Punctuation goes inside: "Help!" shouted the knight.', 'do: Write a short conversation between two characters. Start a new line each time the speaker changes.']
   tip: Have him write a 4-line conversation between two toys. New speaker, new line.
   q: ['? Which is correct? | "Run", said Mom. | *"Run," said Mom. | "Run" said Mom. | Run, "said Mom." :: The comma goes inside the quotes.', '? Where do quotation marks go? | Around the whole sentence | *Around the exact words spoken | Around the speaker''s name | Nowhere :: Only the spoken words.', '? When does a new paragraph start in dialogue? | Every sentence | *When the speaker changes | Never | After 5 lines :: New speaker, new paragraph.']
   r: ['? Correct: | She said "hi." | *She said, "Hi." | She said, hi. | "She said hi." :: Comma, quotes, capital.']

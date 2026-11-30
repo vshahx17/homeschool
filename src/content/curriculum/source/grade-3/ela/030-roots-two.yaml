@@ -2,7 +2,7 @@ t: Roots of Science & Number
 id: roots-two
 qtr: 2
 idea: Greek and Latin roots for numbers, measurement and science unlock words in every subject.
-std: ['CCSS: L.3.4.C Root words as clues', 'CCSS: L.4.4.B Greek and Latin affixes and roots', 'MCT (approach): Caesar''s English roots', 'Cambridge Primary English: Stage 4 Vocabulary — word origins', 'IB PYP: Language — word study']
+std: ['CCSS: L.3.4a Context clues', 'CCSS: L.3.5b–c Real-life word connections and shades of meaning for states of mind', 'CCSS: L.3.4.C Root words as clues', 'CCSS: L.4.4.B Greek and Latin affixes and roots', 'MCT (approach): Caesar''s English roots', 'Cambridge Primary English: Stage 4 Vocabulary — word origins', 'IB PYP: Language — word study']
 p:
 - t: Number Roots
   d: 2
@@ -10,7 +10,7 @@ p:
   int: [space, animals]
   hook: An octopus has 8 arms. An octagon has 8 sides. October was the 8th month in the old Roman calendar. Spot the pattern?
   idea: '**Number roots**: uni/mono (1), bi/di (2), tri (3), quad/tetra (4), penta (5), hexa (6), oct (8), dec (10), cent (100), milli (1,000). They hide in shapes, animals and inventions.'
-  k: ["Numbers hide inside lots of words. Let's find them!", "ask: A bicycle has two wheels. A tricycle has three. What do bi and tri mean?", "do: Hunt for number roots: unicorn, octopus, century, pentagon, triangle. What number hides in each?", "ask: Why do you think a centipede is called that? Does it really have 100 legs?", "do: Invent a new word using a number root, like \"octoshoe\". What would it mean?"]
+  k: [Numbers hide inside lots of words. Let's find them!, 'ask: A bicycle has two wheels. A tricycle has three. What do bi and tri mean?', 'do: Hunt for number roots: unicorn, octopus, century, pentagon, triangle. What number hides in each?', 'ask: Why do you think a centipede is called that? Does it really have 100 legs?', 'do: Invent a new word using a number root, like "octoshoe". What would it mean?']
   tip: Hunt for number roots in the world (bicycle, tripod, centipede) and keep a running list.
   q: ['? A pentagon has how many sides? | 4 | *5 | 6 | 8 :: Penta = 5.', '? ''Bilingual'' means speaking | one language | *two languages | three languages | no languages :: Bi = 2.', '# How many years in a century? = 100 :: Cent = 100.']
   r: ['? A tripod has | *three legs | two legs | four legs | one leg :: Tri = 3.']
@@ -20,7 +20,7 @@ p:
   tags: [etymology, roots, science]
   hook: Thermometer, speedometer, pedometer. What does every -meter do?
   idea: '**meter/metr** (measure), **therm** (heat), **photo** (light), **scope** (look), **graph** (write), **phon** (sound). Combine them: `thermometer` = heat measurer, `telescope` = far looker.'
-  k: ["Science words are made of building blocks. Let's take them apart!", "therm means heat, meter means measure, tele means far, scope means look.", "ask: So what does a thermometer do? What does a telescope do?", "do: Make a word chart: photo, graph, phon, scope, meter. Write what each one means.", "ask: Can you guess what a \"phonograph\" was? Phon means sound and graph means write."]
+  k: [Science words are made of building blocks. Let's take them apart!, 'therm means heat, meter means measure, tele means far, scope means look.', 'ask: So what does a thermometer do? What does a telescope do?', 'do: Make a word chart: photo, graph, phon, scope, meter. Write what each one means.', 'ask: Can you guess what a "phonograph" was? Phon means sound and graph means write.']
   tip: Have him invent words with roots (a 'photometer' measures light!). It shows he owns them.
   q: ['? A thermos keeps drinks | *hot or cold | light | loud | wet :: Therm = heat.', '? A microscope helps you | hear small sounds | *see small things | write small | measure heat :: Micro + scope.', '? ''Phonograph'' literally means | *sound writer | light looker | heat measurer | far writer :: Phon + graph.']
   r: ['? A periscope lets you | *look around | measure | write | hear :: Peri = around, scope = look.']
@@ -30,11 +30,39 @@ p:
   tags: [etymology, suffixes, parts_of_speech]
   hook: Add -ful to hope and you get hopeful. Add -less and you get hopeless. One letter cluster flips the meaning!
   idea: '**Suffixes** change a word''s job: -ful, -less, -ous (adjectives), -ness, -ment, -tion (nouns), -ly (adverbs), -ize, -ify (verbs). `Move` → `movement` (noun) → `movable` (adjective).'
-  k: ["Suffixes are like costumes that change a word's job!", "do: Start with \"move\". Add -ment. Add -able. Say each new word in a sentence.", "ask: Is \"movement\" a thing, an action or a describing word? What about \"movable\"?", "do: Make three new words from \"hope\" using -ful, -less and -fully.", "ask: How does -less change the meaning of a word?"]
+  k: [Suffixes are like costumes that change a word's job!, 'do: Start with "move". Add -ment. Add -able. Say each new word in a sentence.', 'ask: Is "movement" a thing, an action or a describing word? What about "movable"?', 'do: Make three new words from "hope" using -ful, -less and -fully.', 'ask: How does -less change the meaning of a word?']
   tip: Pick one base word and see how many forms he can build (act, action, active, actor, activate).
   q: ['? Which suffix turns ''kind'' into a noun? | -ly | *-ness | -ful | -ize :: Kindness is a thing.', '? ''Fearless'' means | full of fear | *without fear | fear again | before fear :: -less = without.', '~ Sort by part of speech | Noun: happiness, movement / Adjective: joyful, dangerous / Adverb: quickly, softly :: Suffixes signal the word''s job.']
   r: ['? ''Enjoyment'' is a | verb | *noun | adjective | adverb :: -ment makes nouns.']
   id: suffixes-that-change-jobs
+- t: Context Clue Toolkit
+  id: context-clue-types
+  d: 3
+  m: 12
+  tags: [vocabulary, context_clues, roots, strategies]
+  int: [nature, mysteries]
+  hook: '"The arid desert, so dry that nothing grew, stretched for miles." You''ve never seen the word arid. But do you already know what it means?'
+  idea: Authors often leave **clues** near a hard word. A **definition clue** explains it (*arid, so dry that…*). A **synonym clue** gives a word that means the same (*enormous, or huge*). An **antonym clue** shows the opposite (*Unlike his timid sister, Leo was bold*). An **example clue** lists examples (*reptiles, such as snakes and lizards*). If there's no clue, look **inside** the word for a root or prefix you know. Then **test** your meaning by putting it back in the sentence.
+  cpa: [Hunt for 5 hard words in a nonfiction book; write the clue type next to each., 'Make a 4-square chart: definition, synonym, antonym, example.', Clue → guess → test in the sentence.]
+  k: [Authors hide clues near hard words. Let's learn the four kinds!, 'ask: In ''The arid desert, so dry that nothing grew'', what does arid mean? Which words told you?', 'That''s a definition clue. Others are synonym, antonym and example clues.', 'do: Find the clue in: ''Unlike his timid sister, Leo was bold.'' What does timid mean? What kind of clue is it?', 'do: Find 3 tricky words in a book. For each, write your guess and the clue type.', 'ask: Put your meaning back in the sentence. Does it still make sense?']
+  tip: Grade 2 introduced context clues. Naming the four types makes the strategy deliberate. L.3.4a.
+  pre: [suffixes-that-change-jobs, 'ela:context-clues']
+  q: ['? ''Reptiles, such as snakes and lizards, are cold-blooded.'' This is | a definition clue | an antonym clue | *an example clue | no clue :: ''Such as'' introduces examples.', '? ''Unlike his timid sister, Leo was bold.'' Timid most likely means | brave | *shy and fearful | tall | loud :: Opposite of bold. ;; What does ''unlike'' tell you?', '? ''The enormous, or huge, whale breached.'' This is | *a synonym clue | an example clue | an antonym clue | a definition clue :: ''Or huge'' means the same.', '? After guessing a word''s meaning, you should | *test it by putting it back in the sentence | stop reading | skip the sentence | memorise the spelling :: Does it make sense?', '@ Find a hard word in a book and explain how a context clue helped you. | Names the word | Names the clue type | Gives a meaning that fits']
+  r: ['? ''The frigid air, so cold it hurt, filled the cave.'' Frigid means | *very cold | very hot | wet | dark :: Definition clue.']
+- t: Thinking Words & Feeling Words
+  id: thinking-feeling-words
+  d: 3
+  m: 11
+  tags: [vocabulary, shades_of_meaning, word_choice, connotation]
+  int: [people, stories]
+  hook: '"I knew it would rain." "I suspected it would rain." "I wondered if it would rain." Same weather, but very different minds. How sure was each person?'
+  idea: 'Some words show **how sure** someone is: *wondered* (not sure) → *suspected* → *believed* → *knew* (certain). Others show **how strong** a feeling is: *content* → *happy* → *delighted* → *overjoyed*. Choosing the exact word lets readers feel what a character feels. Real-life words help too: someone who is *helpful* or *considerate* or *generous* is kind in slightly different ways. Line words up on a **word line** from weakest to strongest.'
+  cpa: [Write 'wondered, suspected, believed, knew' on cards; act each out with a face and order them., 'Draw a word line for happy and another for angry, from mild to strong.', Mild → strong; unsure → certain.]
+  k: [Some words tell how sure we are. Let's line them up!, 'do: Write wondered, suspected, believed and knew on cards. Line them up from least sure to most sure.', 'ask: Why did you put suspected where you did?', 'do: Make a word line for angry: annoyed, angry, furious, cross. Which is weakest? Strongest?', 'ask: Which word fits best: ''When I lost my favourite toy, I felt ___''? Why?', 'do: Describe someone you know who is kind using a more exact word, like generous or considerate.']
+  tip: L.3.5b–c. Grade 2 did shades of meaning for adjectives; now the focus is mental-state verbs and real-life connections.
+  pre: [context-clue-types, 'ela:shades-of-meaning']
+  q: ['> Order from least sure to most sure | wondered | suspected | believed | knew', '? Which word shows the STRONGEST happiness? | content | pleased | *overjoyed | okay :: Strongest on the word line.', '? ''I ___ it would snow, but I wasn''t sure at all.'' | knew | *wondered | proved | remembered :: Not sure. ;; Which word shows uncertainty?', '? Someone who shares everything they have is best called | *generous | curious | timid | furious :: Kind with what they own.', '@ Explain the difference between ''I believe'' and ''I know''. | Belief is less certain | Knowing has proof | Example']
+  r: ['? Which is milder? | furious | *annoyed :: Annoyed is a little angry.']
 o:
 - t: The Word Inventor
   set: Prepare cards with roots (therm, photo, tele, micro, scope, graph, meter, phon, aqua, bio) and suffixes.

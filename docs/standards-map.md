@@ -469,6 +469,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Grammar in Action (`ela-16-grammar-in-action`)
 
+- **CCSS**: L.3.2d Possessives
+- **CCSS**: L.3.1a,g Adverbs and comparing with adverbs
 - **CCSS**: L.3.1.C Use abstract nouns
 - **CCSS**: L.3.1.E Form and use the simple verb tenses
 - **CCSS**: L.3.1.F Ensure subject-verb and pronoun-antecedent agreement
@@ -480,6 +482,9 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · How Stories Work (`ela-17-story-elements`)
 
+- **CCSS**: RL.3.1 Ask and answer questions with text evidence
+- **CCSS**: RL.3.2 Recount and summarise stories
+- **CCSS**: RL.3.7 How illustrations contribute
 - **CCSS**: RL.3.3 Describe characters and their actions
 - **CCSS**: RL.3.2 Central message
 - **CCSS**: RL.3.5 Parts of a story
@@ -489,6 +494,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Roots of Science & Number (`ela-18-roots-two`)
 
+- **CCSS**: L.3.4a Context clues
+- **CCSS**: L.3.5b–c Real-life word connections and shades of meaning for states of mind
 - **CCSS**: L.3.4.C Root words as clues
 - **CCSS**: L.4.4.B Greek and Latin affixes and roots
 - **MCT (approach)**: Caesar's English roots
@@ -505,6 +512,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Writing Stories That Grip (`ela-20-narrative-writing`)
 
+- **CCSS**: W.3.5 Revise and edit with guidance
+- **CCSS**: W.3.10 Write routinely
 - **CCSS**: W.3.3 Write narratives using effective technique, descriptive details and clear event sequences
 - **CCSS**: W.3.3.A Establish a situation and introduce a narrator and/or characters
 - **CCSS**: W.3.3.B Use dialogue and descriptions of actions, thoughts and feelings
@@ -516,6 +525,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Poetry Forms & Dialogue (`ela-21-poetry-forms`)
 
+- **CCSS**: L.3.5a Literal and nonliteral meanings (L.4.5 preview: personification)
 - **CCSS**: RL.3.5 Refer to parts of poems (stanza)
 - **CCSS**: L.3.2.C Commas and quotation marks in dialogue
 - **MCT (approach)**: Music of poetry
@@ -524,6 +534,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Reading to Learn (`ela-22-reading-to-learn`)
 
+- **CCSS**: RI.3.3 Cause and effect in historical and scientific texts
 - **CCSS**: RI.3.2 Determine the main idea and recount key details
 - **CCSS**: RI.3.3 Describe the relationship between events, ideas or steps using time, sequence and cause/effect
 - **CCSS**: RI.3.5 Use text features and search tools to locate information
@@ -544,6 +555,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 ### Grade 3 · Opinion Writing & Speeches (`ela-24-opinion`)
 
+- **CCSS**: W.3.4 Task, purpose and audience
+- **CCSS**: SL.3.1 Collaborative discussions
 - **CCSS**: W.3.1 Opinion pieces with reasons
 - **CCSS**: SL.3.4 Report with appropriate facts and clear speech
 - **IB PYP**: Communication skills
