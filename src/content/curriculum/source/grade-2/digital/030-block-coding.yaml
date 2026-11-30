@@ -13,6 +13,7 @@ p:
   int: [animals, stories, games]
   hook: In ScratchJr or Scratch, you're the director. The characters (sprites) do nothing until you write their script.
   idea: 'A sprite is a character or object. An event block starts a script: ''when green flag clicked'' or ''when this sprite is tapped''. Below it, blocks run in sequence from top to bottom. Each sprite can have its own scripts, so a cat can dance while a dog barks. Start in ScratchJr on the iPhone or iPad, then move to Scratch on the Mac when he''s ready to read more blocks.'
+  k: ["In ScratchJr or Scratch, you're the director and the sprites are your actors!", "do: Open ScratchJr or Scratch. Pick a sprite and snap a \"when green flag clicked\" block at the top.", "do: Add three blocks underneath, like move, turn and say. Click the green flag!", "ask: What order did your blocks run in? What happens if you swap the top two?", "Event blocks start scripts. Then blocks run in sequence, top to bottom.", "ask: Can you add a second sprite that does something different at the same time?"]
   narr: Meet your sprites! They're waiting for instructions. Snap an event block on top, like 'when green flag clicked', then add blocks underneath. Click the flag, and action!
   tip: Sit beside him for the first project, then step back. Ask 'What do you want it to do?' rather than touching the screen.
   pre: [loops-conditionals]
@@ -26,11 +27,26 @@ p:
   int: [space, games]
   hook: How does a game know exactly where your spaceship is? Every spot on the screen has an address made of two numbers.
   idea: 'Scratch''s stage is a grid. x tells how far left or right (bigger x is further right), and y tells how far up or down (bigger y is higher). The center is (0, 0). Left of center, x is negative, like a number line that keeps going below zero. ''go to x: 100 y: 50'' jumps there; ''change x by 10'' inside a ''repeat'' loop glides the sprite smoothly.'
+  k: ["Every spot on the stage has an address made of two numbers!", "The middle of the stage is x: 0, y: 0. X goes left and right. Y goes up and down.", "do: Put a \"go to x: 0 y: 0\" block in your script. Click it. Where's your sprite?", "do: Change it to x: 100. Click again. Then try y: 100.", "ask: Which number moved your sprite sideways? Which moved it up? What do you think x: -100 does?", "do: Try \"repeat 10, change x by 10\" to make your sprite glide smoothly!"]
   narr: The stage is a giant grid. X says left or right. Y says up or down. The very middle is zero, zero. Let's send your sprite on a mission!
   tip: This connects to the number line and to Humanities' latitude and longitude. Mention it!
-  pre: [sprites-events, "math:arrays-scaling"]
+  pre: [sprites-events, 'math:arrays-scaling']
   q: ['? In Scratch, the center of the stage is… | *x: 0, y: 0 | x: 100, y: 100 :: The origin.', '? To move a sprite UP, which number gets bigger? | *y | x :: y is up and down.', '# A sprite is at x: 20. It runs ''repeat 5: change x by 10''. What is x now? = 70 :: 20 + 5 × 10 = 70.', '? A sprite at x: −50 is… | *Left of the center | Right of the center :: Negative x is left.']
   r: ['# x is 0. Run ''change x by −10'' three times. What is x? = -30 :: 0 − 30 = −30.']
+- t: 'Animate a Story: Plan, Code, Play'
+  id: animate-a-story
+  d: 3
+  m: 16
+  tags: [block_coding, storyboard, timing, messages, planning]
+  int: [stories, animals, art]
+  hook: Movies start as drawings on a storyboard before any camera rolls. Coders do the same thing before they write a single block.
+  idea: 'A **storyboard** is a plan: boxes showing what happens first, next and last, before you code. In ScratchJr, a story can have several **pages** (scenes). **Wait** blocks control **timing**, so characters take turns talking. A sprite can **send a message** (an orange envelope block) and another sprite can **start when it gets that message**, so actions happen in the right order. Plan, code one scene, **test**, then add the next.'
+  k: [Let's make a cartoon! Real animators plan before they start., 'do: Fold paper into 3 boxes. Draw your story: beginning, middle and end. Who are the characters? What do they say?', 'ask: What happens first? What has to happen before the next character talks?', 'do: In ScratchJr, code your first scene. Use a wait block so your characters take turns.', 'do: Make one character send a message, and make the other start when it gets the message.', 'ask: Play it. Does it match your storyboard? What will you fix or add next?']
+  cpa: ['Three-box storyboard, then code one scene at a time in ScratchJr.', Draw arrows on the storyboard showing which sprite sends a message to which., Plan → code one scene → test → next scene.]
+  tip: CSTA 1A-AP-12 asks for a plan before code. Let him narrate his storyboard to you first; the story usually gets better.
+  pre: [sprites-events, 'ela:story-structure']
+  q: ['? What is a storyboard? | *A plan of the story in boxes, made before coding | A board for surfing | The last scene :: Plan first. ;; Movie-makers draw one first too.', '? Two characters keep talking at the same time. Which block helps them take turns? | *A wait block | A bigger sprite | A new background :: Timing matters.', '? One sprite sends a message. What can another sprite do? | *Start its script when it gets the message | Nothing at all | Delete the first sprite :: Messages link scripts.', '> Put the animator''s steps in order. | Draw a storyboard | Code the first scene | Test it | Add the next scene :: Plan, code, test, add.', '@ Show your animated story and explain how you made the characters take turns. | Story has a beginning, middle and end | Uses wait or messages | Explains the timing']
+  r: ['? Why plan with a storyboard first? | *To know what to code and in what order | Because coding is not allowed first :: Plans save time.']
 - t: 'Variables: Make a Game That Keeps Score'
   id: variables-games
   d: 4
@@ -39,6 +55,7 @@ p:
   int: [games, sports]
   hook: 'Every game you''ve played remembers your score. That memory has a name: a variable.'
   idea: 'A variable is a labelled box that holds a value that can change, like ''score'' or ''lives''. ''set score to 0'' at the start, ''change score by 1'' when you catch a star. Combine with conditionals: ''if touching star then change score by 1''. ''if score = 10 then say You win!''. Good games are fair, a little challenging, and fun to play again.'
+  k: ["Games need to remember things, like your score. That's what variables do!", "A variable is a labelled box that holds a number that can change.", "do: In Scratch, make a variable called \"score\". Add \"set score to 0\" under the green flag.", "do: Make a star sprite. When it's touched, add \"change score by 1\".", "ask: What would happen if you forgot \"set score to 0\" at the start?", "ask: How could you make the game say \"You win!\" when the score reaches 10?"]
   narr: A variable is a box with a label that remembers a number. Score starts at zero. Catch a star, and score goes up by one! Let's build a game.
   tip: Playtest his game and give one 'glow' (what's great) and one 'grow' (what to try next).
   q: ['? A variable is… | *A labelled box that holds a value that can change | A sprite''s costume :: Like ''score''.', '# Score starts at 0. You catch 4 stars (+1 each) and hit 1 rock (−2). What''s the score? = 2 :: 4 − 2 = 2.', '? Where should ''set score to 0'' go? | *Under ''when green flag clicked'', at the very start | At the end of the game :: Reset at the start of each game.', '@ Describe your game''s rules: how do you win and how do you lose? | Uses a variable (score or lives) | Has a win condition | Has a challenge or lose condition']

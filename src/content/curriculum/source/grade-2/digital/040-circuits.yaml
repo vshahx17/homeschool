@@ -5,6 +5,19 @@ idea: Electricity only flows in a complete loop. Switches open and close the loo
 std: ['NGSS: 4-PS3-2 Energy can be transferred by electric currents (stretch)', 'NGSS: 4-PS3-4 Design a device that converts energy (stretch)', 'NGSS: 2-PS1-2 Test materials for a purpose (conductors and insulators)', 'ISTE: 1.4 Innovative designer', 'CSTA: 1A-CS-02 Computing device components', 'Cambridge Primary Science: Stage 4 Physics — electricity (stretch)', 'Singapore Primary Science: Energy — electrical systems (enriched)']
 sum: Light up LEDs with coin batteries and copper tape, find conductors and insulators, and add switches. The electronics inside every gadget, made visible.
 p:
+- t: Safe with Electricity
+  id: electricity-safety
+  d: 1
+  m: 10
+  tags: [electrical_safety, batteries, circuits, safety]
+  int: [home]
+  hook: The little battery in your circuit kit is safe to play with. The wall outlet behind the couch is NOT. What's the difference?
+  idea: 'Electricity is powerful. **Small batteries** (like AA and coin cells) push only a **little** electricity, so they''re safe for our circuits. **Wall outlets** push **a lot** of electricity and can badly hurt you. Safety rules: **never** put anything in an outlet, **never** touch outlets, cords or plugs with **wet hands**, stay away from **fallen power lines**, and **don''t take apart** anything that plugs into the wall. Keep coin batteries away from little kids and pets (they''re dangerous to swallow). If a battery gets **hot**, unhook it and tell a grown-up.'
+  k: ['Before we build circuits, let''s become electricity safety experts!', 'Small batteries push a little electricity, so they''re safe for our projects. Wall outlets push a LOT, and that can really hurt.', 'ask: Which is safe to use for our light-up projects: a AA battery or a wall outlet?', 'do: Walk around your home with your grown-up. Point to each outlet and say "Not for projects!"', 'ask: Why should you never touch a plug with wet hands?', 'do: Make a safety poster with three electricity rules and stick it near where you build.']
+  cpa: ['Safety walk: find every outlet and name the rule.', Draw a 'safe' and 'not safe' poster., Batteries for projects; outlets never.]
+  tip: 'Do this before any circuit work. Store coin cells up high: they are a serious swallowing hazard for younger siblings and pets.'
+  q: ['? Which is safe for our circuit projects? | *A AA battery | A wall outlet :: Small batteries push only a little electricity.', '? Why should you never touch a plug with wet hands? | *Water helps electricity flow into your body | Plugs get rusty | It''s rude :: Water and electricity don''t mix. ;; Is water a conductor?', '~ Safe or not safe? | Safe: Building with AA batteries, Unplugging with dry hands and a grown-up / Not safe: Poking an outlet, Touching a fallen power line, Taking apart a TV :: Know the rules.', '? A battery in your circuit gets hot. What should you do? | *Unhook it and tell a grown-up | Keep going | Put it in your pocket :: Hot means stop.', '@ Teach your grown-up three electricity safety rules. | Never touch outlets | Dry hands | Tell a grown-up if something is hot or broken']
+  r: ['? Wall outlets push… | *A lot of electricity | Hardly any electricity :: That''s why they''re not for projects.']
 - t: The Complete Loop
   id: closed-circuits
   xp: 12
@@ -14,6 +27,7 @@ p:
   idea: 'Electricity flows only around a complete, closed loop called a circuit: from the battery, through wires, through the device, and back to the battery. Break the loop anywhere and it stops. An LED has a long leg (+) and a short leg (−); it only lights when + connects toward the battery''s + side. Safety rules: only use small batteries (coin cells or AA), never wall sockets, and keep coin batteries away from little siblings (they''re dangerous if swallowed).'
   narr: Electricity is like a race car on a circular track. If the track is complete, it zooms around and lights the LED. Break the track, and it stops!
   cpa: ['Paper circuit: copper tape on card, a CR2032 coin battery and an LED. Fold the corner to press the battery.', Draw the loop with arrows showing the path., Battery (+) → LED long leg → LED short leg → battery (−).]
+  k: ["Electricity only flows around a complete loop. Let's make a light turn on!", "do: Hold an LED's long leg on the + side of a coin battery and the short leg on the − side. Does it light?", "ask: Now flip the LED around. Does it still light? Why do you think that is?", "Electricity goes out of the battery, through the LED and back again. That loop is called a circuit.", "do: Build it with copper tape on card. Then lift one piece of tape. What happens?", "ask: Why does breaking the loop anywhere stop the light?"]
   tip: Coin cell batteries are a serious swallowing hazard for the 4-year-old. Store them up high and count them back after each session.
   q: ['? Why won''t the LED light if there''s a gap in the copper tape? | *The loop isn''t complete, so electricity can''t flow | The tape is the wrong colour :: Circuits need a closed loop.', '? The LED''s long leg is… | *Positive (+) | Negative (−) :: Long leg = plus.', '? Your LED doesn''t light. The loop looks complete. What should you try first? | *Flip the LED around | Throw it away :: LEDs only work one way round.', '? Which power source is safe for kids'' circuit projects? | *A coin cell or AA battery | A wall socket :: Never use wall power.']
   r: ['? A circuit must be… | *A complete loop | A straight line :: Closed loop.']
@@ -25,9 +39,10 @@ p:
   int: [science, food]
   hook: Could a spoon, a pencil, a cookie or a banana complete your circuit? Let's make a tester and find out.
   idea: 'A conductor lets electricity flow through it easily: most metals (copper, aluminium foil, a steel spoon) and even the graphite in a pencil. An insulator blocks it: plastic, rubber, wood, paper, glass. That''s why wires are metal inside and plastic outside. Make a tester: leave a gap in your circuit and bridge it with different objects.'
+  k: ["Some materials let electricity through, and some block it. Let's test them!", "do: Make a circuit with a gap in it. Touch different objects across the gap: a spoon, foil, a pencil tip, an eraser, paper, a coin.", "ask: Which ones made the light turn on? Which ones didn't?", "Things that let electricity flow are conductors. Things that block it are insulators.", "do: Sort your objects into two piles: conductors and insulators.", "ask: Why are wires made of metal inside and plastic outside?"]
   narr: Conductors let electricity zoom through. Insulators block it. Let's build a tester and try everything in the kitchen drawer!
   tip: Draw a thick pencil line on paper and use it to bridge the gap. A dim glow is a great discovery.
-  pre: [closed-circuits, "science:fair-test"]
+  pre: [closed-circuits, 'science:fair-test']
   q: ['~ Conductor or insulator? | Conductor: Aluminium foil, Steel spoon, Copper tape / Insulator: Plastic ruler, Rubber band, Wooden block :: Metals conduct; plastic, rubber and wood insulate.', '? Why are wires covered in plastic? | *Plastic is an insulator that keeps electricity in the wire | To make them colourful :: Insulation keeps us safe.', '? A thick pencil line makes the LED glow dimly. What does that tell you? | *Graphite is a (weak) conductor | Pencils are batteries :: Graphite conducts a little.']
   r: ['? Which is a conductor? | *A metal paperclip | A rubber eraser :: Metals conduct.']
 - t: Switches, Series and Parallel
@@ -38,11 +53,26 @@ p:
   int: [robots, holidays]
   hook: 'Holiday lights: when one old-style bulb burned out, the whole string went dark. Modern strings stay lit. What changed?'
   idea: 'A switch opens or closes a gap in the loop: a paper flap with copper tape works perfectly. In a series circuit, parts are in one single loop; if one LED breaks, the loop breaks and they all go out. In a parallel circuit, each LED has its own loop to the battery; one can fail and the rest stay lit. A switch is an input, the same idea as a keyboard key or a game button.'
+  k: ["Let's control the light with a switch, and then connect two lights in two different ways!", "do: Make a paper flap with copper tape on it. Fold it down to close the gap in your circuit, and lift it to open it.", "ask: Your flap is a switch. Is a switch an input or an output?", "do: Connect two LEDs in one single loop. Then take one out. What happens to the other?", "do: Now give each LED its own path to the battery. Take one out again.", "ask: Which way keeps the other light on? Why might houses use that way?"]
   narr: A switch opens and closes the loop. Click, light on! Click, light off! And in a parallel circuit, every light gets its own path, so one broken light doesn't ruin the rest.
   tip: Build both versions with two LEDs and pull one out. Seeing it beats any explanation.
   q: ['? What does a switch do? | *Opens or closes a gap in the circuit | Makes the battery bigger :: Open = off, closed = on.', '? Two LEDs in one single loop (series). One breaks. What happens? | *Both go out | The other stays on :: The only loop is broken.', '? Two LEDs, each with its own path to the battery (parallel). One breaks. What happens? | *The other stays on | Both go out :: The other loop is still complete.', '? A game controller button is most like… | *A switch | An LED :: Pressing it closes a circuit.']
   r: ['? Most house lights are wired in… | *Parallel | Series :: So one bulb can fail without darkening the house.']
   ext: 'Design a ''burglar alarm'' for your bedroom door: a switch that closes when the door opens.'
+- t: 'Light, Sound, Motion: Electricity Changes Form'
+  id: electricity-changes-form
+  d: 3
+  m: 14
+  tags: [energy_transfer, motors, buzzers, circuits]
+  int: [toys, inventions]
+  hook: The same battery can light a bulb, beep a buzzer or spin a fan. How can one battery do three different jobs?
+  idea: 'Electricity is a kind of **energy**. Devices in a circuit **change** it into other kinds of energy. An **LED** changes it into **light**. A **buzzer** changes it into **sound**. A **motor** changes it into **motion**: it spins. Many things also make a little **heat**. Flip the battery around and a motor spins the **other way**, but an LED won''t light at all (it only works one way round). Inventors choose the right **output device** for the job: a doorbell needs a buzzer, a fan needs a motor.'
+  k: ['One battery, three jobs! Let''s see electricity change into light, sound and motion.', 'do: Build a circuit with a battery and an LED. What does the electricity turn into?', 'do: Swap the LED for a small buzzer, then for a small motor. Watch, listen and feel.', 'ask: Light, sound or motion: what did each device make?', 'do: Flip the battery around for the motor. Then try flipping it for the LED.', 'ask: What happened to the motor? What happened to the LED? Why might they be different?']
+  cpa: ['Swap an LED, a buzzer and a small motor into the same circuit.', 'Chart: Device | Electricity becomes… | Used in…', 'Electrical energy → light, sound, motion (and heat).']
+  tip: Small 3V hobby motors and piezo buzzers are cheap. Put a bit of tape on the motor shaft as a flag so the spin direction is easy to see. NGSS 4-PS3-4 (stretch).
+  pre: [closed-circuits, electricity-safety, 'science:energy']
+  q: ['~ What does the electricity turn into? | Light: LED, Flashlight bulb / Sound: Buzzer, Speaker / Motion: Fan motor, Toy car motor :: Output devices change energy.', '? A doorbell needs to make a noise. Which device should you use? | *A buzzer | An LED | A motor :: Pick the right output. ;; Which one makes sound?', '? You flip the battery around in a motor circuit. What happens? | *The motor spins the other way | It explodes | Nothing ever changes :: Direction of flow changes direction of spin.', '? You flip the battery around in an LED circuit. What happens? | *The LED doesn''t light | It glows brighter | It plays music :: LEDs only work one way round.', '@ Invent a gadget that uses two different output devices. What does each one do? | Names two output devices | Says what energy each makes | Explains the gadget''s purpose']
+  r: ['? A motor changes electricity into… | *Motion | Light :: It spins.']
 o:
 - t: The Light-Up Greeting Card
   id: light-up-card
