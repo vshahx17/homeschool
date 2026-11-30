@@ -1,0 +1,57 @@
+t: Unplugged Computational Thinking
+id: unplugged
+qtr: 1
+idea: Computers are fast but completely literal. Clear, step-by-step thinking is the real skill behind coding.
+std: ['CSTA: 1A-AP-08 Model daily processes by creating and following algorithms', 'CSTA: 1A-AP-10 Develop programs with sequences and simple loops', 'CSTA: 1A-AP-11 Decompose the steps needed to solve a problem', 'CSTA: 1A-AP-14 Debug errors in an algorithm or program', 'IB PYP: How the world works: technology', 'Cambridge Primary Computing: Stage 2 Computational thinking', 'ISTE: 5 Computational Thinker', 'Gifted: Bebras challenge (Mini level)']
+sum: 'Think like a computer before touching one: precise algorithms, loops, conditionals, breaking big problems into small ones, and calm debugging.'
+p:
+- t: Algorithms & Literal Instructions
+  id: algorithms
+  d: 2
+  m: 12
+  tags: [algorithms, sequencing, precision]
+  int: [robots, food]
+  hook: Tell a robot to 'put peanut butter on the bread' and it might smash the whole jar onto the loaf. It never opened the lid, because you never told it to.
+  idea: 'An algorithm is a step-by-step recipe with zero guesswork. Computers are super fast and 100% literal: they do exactly what you say, not what you meant. Good algorithms have the right steps, in the right order, with nothing left out. On a grid, ''Turn Right'' only rotates the robot; it still needs ''Forward'' to move.'
+  narr: Time to think like a programmer! A computer does exactly what you say, step by step. Miss one tiny step, and things go silly. Let's write some perfect instructions.
+  cpa: [He gives you exact instructions to make a sandwich; you follow them literally (and comically)., Draw arrow cards on a grid to guide a robot to treasure., 'Forward, Forward, Turn Right, Forward.']
+  tip: Be a hilariously literal robot. The laughter is the lesson.
+  q: ['? A robot faces North on a grid. The treasure is 2 steps straight ahead, then 1 step to the right. Which algorithm reaches it? | *Forward, Forward, Turn Right, Forward | Forward, Turn Right, Forward, Forward | Turn Right, Forward, Forward | Forward, Forward, Forward :: Two steps north, turn to face east, one step. ;; Trace the robot''s nose. Turning doesn''t move it.', '> Put the tooth-brushing algorithm in order. | Open the toothpaste cap | Squeeze toothpaste onto the brush | Brush for two minutes | Rinse the brush :: Each step depends on the one before.', '? Why must a robot''s instructions be exact? | *Robots do exactly what they''re told, not what you meant | Robots are lazy :: Computers are literal.', '@ Give me (the robot) instructions to put on a shoe. I''ll follow them exactly! | Steps in a sensible order | Includes small steps (loosen laces, open the shoe) | Revises after seeing the robot fail', '? A robot is facing North on a grid. The treasure is 2 steps straight ahead, then 1 step to the right. Which algorithm reaches it? | *Forward, Forward, Turn Right, Forward | Forward, Turn Right, Forward, Forward | Turn Right, Forward, Forward | Forward, Forward, Forward :: Trace the robot''s nose! Turning right only rotates the robot—it still needs a Forward step. ;; Trace the robot''s nose! Turning right only rotates the robot—it still needs a Forward step.']
+  r: ['? An algorithm is… | *A step-by-step set of instructions | A type of robot :: A precise recipe.']
+  type: drag_drop
+- t: Loops and If-Then Choices
+  id: loops-conditionals
+  m: 14
+  xp: 12
+  tags: [loops, conditionals, patterns]
+  int: [robots, games, music]
+  hook: Would you rather write 'jump' 100 times, or just once with 'repeat 100'? Programmers are proudly lazy.
+  idea: 'A loop repeats instructions: ''Repeat 4 times: Forward, Turn Right'' draws a square. A conditional makes a decision: ''IF it''s raining THEN take an umbrella ELSE wear sunglasses.'' Together, loops and conditionals let short programs do big, smart things, like a robot vacuum that repeats ''move forward, and IF you bump a wall THEN turn''.'
+  narr: 'A loop says: do it again! A conditional says: if this happens, then do that. With loops and ifs, a tiny program can be very clever.'
+  tip: 'Make up a clapping game with a loop and a rule: ''repeat 3 times: clap clap stomp; if I raise my hand, freeze''.'
+  q: ['? ''Repeat 4 times: Forward, Turn Right'' draws a… | *Square | Triangle | Straight line :: Four equal sides, four turns.', '# ''Repeat 3 times: clap, clap, stomp.'' How many claps? = 6 :: 2 claps × 3 = 6.', '? Game rule: IF the number is even THEN say ''beep'' ELSE say ''boop''. The number is 7. What do you say? | *Boop | Beep :: 7 is odd, so the ELSE part runs.', '# IF your score is more than 10 THEN add 5 bonus points. Your score is 12. What''s your new score? = 17 :: 12 > 10, so 12 + 5 = 17.', '@ Invent an IF-THEN-ELSE rule for your morning. | Has a condition (IF …) | Has an action (THEN …) | Has an alternative (ELSE …)', '? A robot runs: REPEAT 3 TIMES { Step Forward 2, Jump 1 }. How many total steps forward does the robot take? | *6 steps | 3 steps | 5 steps | 9 steps :: 3 loops × 2 steps each loop = 6 steps! ;; 3 loops × 2 steps each loop = 6 steps!', '? Rule: IF card is RED, score +2 points. ELSE, score -1 point. You draw Red, Black, Red. What is your score? | *3 points | 4 points | 1 point | 5 points :: +2 (Red), -1 (Black -> 1), +2 (Red -> 3)! ;; +2 (Red), -1 (Black -> 1), +2 (Red -> 3)!']
+  r: ['# Repeat 5 times: Forward 2. How many squares does the robot move? = 10 :: 5 × 2 = 10.']
+- t: Break It Down, Find the Bug
+  id: decomposition-debugging
+  m: 14
+  xp: 12
+  tags: [decomposition, debugging, growth_mindset]
+  int: [space, robots]
+  hook: '''Build a rocket'' sounds impossible. ''Design the nose cone'' sounds doable. And when the Mars rover goes the wrong way, engineers don''t panic. They hunt for the bug.'
+  idea: Decomposition means slicing a giant task into small mini-missions. Debugging means finding and fixing mistakes (bugs). Great engineers step through their instructions one line at a time, compare what should happen with what did happen, and find the exact step where it broke. Bugs aren't failures; they're clues.
+  narr: Big problems get smaller when you break them into pieces. And when something goes wrong, we don't get mad. We get curious! Let's catch some bugs.
+  tip: 'Praise calm debugging out loud: ''I love how you checked each step.'' This matters more than the answer.'
+  q: ['? To brush teeth, a robot ran: 1. Put toothpaste on brush. 2. Open toothpaste cap. 3. Brush teeth. Which steps should be swapped? | *Steps 1 and 2 | Steps 2 and 3 | Steps 1 and 3 | No swap needed :: You can''t squeeze toothpaste before opening the cap.', '? A robot should draw a square with ''Repeat 3: Forward, Turn Right.'' What''s the bug? | *It should repeat 4 times | It should turn left :: A square needs 4 sides.', '? What''s the best first step when your code doesn''t work? | *Read it one step at a time and compare with what happened | Delete everything | Give up :: Step through to find the exact broken line.', '@ Decompose ''Throw a surprise birthday party'' into 4 clear mini-missions. | Four distinct sub-tasks | Covers guests, food, decorations or place | Mentions keeping it secret or timing', '? To brush teeth, a robot ran: 1. Put toothpaste on brush. 2. Open toothpaste cap. 3. Brush teeth. Which two steps need to be swapped? | *Steps 1 and 2 | Steps 2 and 3 | Steps 1 and 3 | No swap needed :: You can''t squeeze toothpaste out before opening the cap! ;; You can''t squeeze toothpaste out before opening the cap!', '@ Tap the mic and decompose ''Throw a surprise birthday party'' into 4 clear mini-missions. | Mentions guests | Mentions food | Mentions decorations | Mentions plan | Hint if stuck: Think: Who is coming? What will they eat? Where will it happen? How do we keep it secret?']
+  r: ['? Decomposition means… | *Breaking a big problem into small parts | Making things rot :: Big task → mini-missions.']
+o:
+- t: Program the Parent Robot
+  id: parent-robot
+  m: 6
+  set: Clear a path from a doorway to a table with a plastic cup on the floor somewhere along it. You are the robot and will follow commands literally.
+  ask: 'Say: ''I am a completely literal robot. Write or speak an exact algorithm to guide me from the doorway to pick up the cup and put it on the table, using only: STEP FORWARD (N), TURN LEFT, TURN RIGHT, PICK UP, PUT DOWN.'' Bonus credit for using a REPEAT.'
+  mat: [A plastic cup, Clear floor space, 'Optional: arrow cards or masking-tape grid']
+  tw: Place a chair in the middle of the path. 'Debug your algorithm to route me around the obstacle without starting over.'
+  r:
+  - {prompt: 'Precise, unambiguous commands in the right sequence?', '0': Vague commands ('go over there')., '1': 'Mostly precise, one or two missing steps.', '2': Precise and complete; robot reaches the table.}
+  - {prompt: 'Did he debug around the obstacle calmly, editing rather than restarting?', '0': Got frustrated or restarted., '1': Fixed it with hints., '2': 'Edited only the needed steps, calmly.'}
+  - {prompt: 'Could he name the exact step where the bug happened and why the fix worked?', '0': No., '1': Knew roughly where., '2': Named the step and explained the fix.}

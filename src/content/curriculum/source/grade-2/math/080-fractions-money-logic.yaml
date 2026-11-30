@@ -1,0 +1,92 @@
+t: Fractions, Money & Strategic Problem Solving
+id: fractions-money-logic
+qtr: 4
+idea: Fractions are fair shares, money is place value, and a systematic list never misses a case.
+std: ['CCSS: 2.OA.C.4 Arrays: total of objects in rows and columns', 'CCSS: 3.OA.A.1 Interpret products as equal groups (stretch)', 'Beast Academy (approach): Venn diagrams, systematic counting and knights-and-knaves logic', 'IB PYP: How we organize ourselves: classifying and reasoning', 'Singapore Dimensions: 2B Ch.10-12', 'Beast Academy: 2D Ch.12']
+p:
+- t: Unit Fractions & Comparing Slices
+  id: unit-fractions-comparing-slices
+  d: 4
+  tags: [unit_fractions_comparing]
+  int: []
+  hook: Don't get fooled by big denominators! Let's slice pizzas like a fraction master.
+  idea: A fraction's bottom number (**denominator**) tells how many equal slices cut the whole pizza. The BIGGER the denominator, the SMALLER each slice—so `1/3` is bigger than `1/8`!
+  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
+  q: ['? Would you rather have 1/4 of a giant pizza or 1/6 of the exact same pizza (if you''re super hungry)? | *1/4 | 1/6 | They are equal | Impossible to tell :: Sharing with 4 people gives bigger slices than sharing with 6! ;; Sharing with 4 people gives bigger slices than sharing with 6!']
+  r: []
+  depth: outline
+- t: Dollars, Cents & Making Exact Change
+  id: dollars-cents-making-exact
+  d: 4
+  tags: [dollars_cents_making]
+  int: []
+  hook: Connect fractions and mental math at the cash register!
+  idea: Money is real-world Base-100 fractions! `$1.00 = 100 cents`, a quarter is `1/4` of a dollar (`25¢`), and a dime is `1/10` (`10¢`). Count up to the next dollar first when making change.
+  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
+  q: ['? A smoothie costs $4.65. You pay with a $10.00 bill. How much change should you get back? | *$5.35 | $5.45 | $6.35 | $4.35 :: Hop from $4.65 to $5.00 (+35¢), then from $5.00 to $10.00 (+$5.00)! ;; Hop from $4.65 to $5.00 (+35¢), then from $5.00 to $10.00 (+$5.00)!']
+  r: []
+  depth: outline
+- t: The Outfit Tree
+  id: systematic-counting
+  m: 14
+  xp: 12
+  tags: [combinatorics, tree_diagrams, systematic_counting]
+  int: [food, fashion]
+  hook: With 3 shirts and 2 pairs of pants, how many different outfits can you wear before you repeat?
+  idea: 'A tree diagram branches for each choice. Each shirt grows 2 pants-branches, so 3 shirts make 3 × 2 = 6 outfits. When order matters, like friends standing in a line, the first spot has 3 choices, the next 2, the last 1: 3 × 2 × 1 = 6 orders.'
+  narr: Let's grow a tree! Each shirt grows a branch for every pair of pants. Count the leaves at the end, and that's how many outfits.
+  cpa: [Lay out 3 real shirts and 2 pants; build each outfit., 'Draw the tree: 3 branches, each splitting into 2.', 3 × 2 = 6.]
+  tip: Encourage him to predict before drawing, then check with the tree.
+  pre: []
+  q: ['# 3 shirts and 2 pairs of pants. How many different outfits? = 6 :: Each shirt goes with 2 pants: 3 × 2 = 6.', '# An ice cream shop has 4 flavours and 2 kinds of cone. How many different single-scoop choices? = 8 :: 4 × 2 = 8.', '# How many 2-digit numbers can you make from the digits 1, 2 and 3 without repeating a digit? = 6 :: 12, 13, 21, 23, 31, 32.', '# In how many different orders can 3 friends stand in a line? = 6 :: 3 choices for first, 2 for second, 1 for last: 6.', '? How many different ways can you make 30¢ using ONLY dimes (10¢) and nickels (5¢)? | *4 ways | 3 ways | 5 ways | 2 ways :: List by number of dimes: 3 dimes (0n), 2 dimes (2n), 1 dime (4n), 0 dimes (6n) -> 4 ways! ;; List by number of dimes: 3 dimes (0n), 2 dimes (2n), 1 dime (4n), 0 dimes (6n) -> 4 ways!']
+  r: ['# 2 hats and 3 scarves. How many hat-and-scarf combos? = 6 :: 2 × 3 = 6.', '# 4 friends each shake hands with every other friend once. How many handshakes? = 6 :: AB, AC, AD, BC, BD, CD = 6. ;; List them: A-B, A-C, …']
+  type: multiple_choice
+  ext: A sandwich needs 1 bread (3 kinds), 1 filling (4 kinds) and optional cheese (yes or no). How many sandwiches?
+- t: Circles That Overlap
+  id: venn-diagrams
+  m: 13
+  x: 1
+  xp: 12
+  tags: [venn_diagrams, classification, logic]
+  int: [animals]
+  hook: Is a frog a water animal or a land animal? Both! When things belong to two groups, we need overlapping circles.
+  idea: 'A Venn diagram uses circles for groups. Things in both groups go in the overlap. Things in neither go outside the circles. When counting, the overlap is easy to count twice by accident: 12 like pizza and 9 like tacos, with 4 who like both, means only 17 different kids, not 21.'
+  narr: Two circles, overlapping in the middle. If something belongs to both groups, it lives in the middle. If it belongs to neither, it lives outside. Let's sort some animals!
+  cpa: [Make two yarn loops on the floor that overlap. Sort toy animals into 'lives in water' and 'has legs'., Draw two circles and write names in each region., Pizza only = 12 − 4 = 8. Total = 8 + 4 + 5 = 17.]
+  tip: Survey the family about real preferences. Real data makes the overlap meaningful.
+  pre: []
+  q: ['~ Sort the animals into the Venn diagram. | Lives in water only: Fish, Jellyfish / Has legs only: Dog, Eagle / Both: Frog, Crab :: Frogs and crabs live in water and have legs.', '# 12 kids like pizza, 9 like tacos and 4 like both. How many like pizza only? = 8 :: 12 − 4 = 8.', '# Same kids: how many like at least one of the two foods? = 17 :: 8 pizza only + 4 both + 5 tacos only = 17. ;; Don''t count the 4 twice.', '? The circles are ''Even'' and ''More than 10''. Where does 7 go? | Even only | More than 10 only | Both | *Outside both circles :: 7 is odd and less than 10.']
+  r: ['# 8 kids like cats, 5 like dogs and 2 like both. How many like dogs only? = 3 :: 5 − 2 = 3.', '? Circles ''Even'' and ''More than 10''. Where does 12 go? | Even only | More than 10 only | *Both | Outside :: 12 is even and more than 10.']
+- t: Island of Knights and Knaves
+  id: knights-knaves
+  d: 4
+  x: 1
+  tags: [logic, proof_by_contradiction]
+  int: [castles, mystery]
+  hook: On a strange island, knights always tell the truth and knaves always lie. You meet two islanders. Who is who?
+  idea: 'Logic puzzles are solved by trying a case and checking for a contradiction. Suppose someone is a knight: is everything they say true? If that leads to nonsense, they must be a knave. Some statements are impossible for anyone: nobody on the island can say ''I am a knave''.'
+  narr: 'Knights always tell the truth. Knaves always lie. Here''s the detective trick: pretend someone is a knight and see if everything still makes sense. If it breaks, they must be a knave!'
+  tip: Act it out with two stuffed animals. Ask 'What if Ben is a knight? Then what must be true?'
+  pre: [venn-diagrams]
+  q: ['? Ava says, ''I am a knave.'' What is going on? | *No islander could ever say that | Ava is a knight | Ava is a knave :: A knight would be lying, and a knave would be telling the truth. Neither can happen.', '? Ben says, ''Cal is a knight.'' Cal says, ''Ben and I are different types.'' What are they? | Both knights | *Both knaves | Ben knight, Cal knave | Ben knave, Cal knight :: If Ben were a knight, Cal would be a knight too, but then Cal''s ''we''re different'' would be a lie. So Ben is a knave, which makes Cal a knave, and Cal''s statement is indeed false. ;; Try ''Ben is a knight'' first and see if it breaks.', '? Dee says, ''Eli and I are both knaves.'' What are Dee and Eli? | Dee knight, Eli knave | *Dee knave, Eli knight | Both knaves :: A knight couldn''t call herself a knave, so Dee is a knave and her statement is false. Since Dee is a knave, Eli must be a knight.', '@ Explain how you figured out who was lying. What did you assume first? | Assumed one person''s type first | Followed what that would mean | Spotted a contradiction and switched']
+  r: ['? A knave says, ''I love broccoli.'' Does the knave love broccoli? | Yes | *No :: Knaves always lie.', '? A knight says, ''The treasure is not in the red box.'' Is the treasure in the red box? | Yes | *No :: Knights tell the truth.']
+  ext: Write your own knights-and-knaves puzzle for a parent to solve.
+o:
+- t: The Foster City Café Capstone
+  id: foster-city-cafe-capstone
+  set: 'Lay out: Menu card; Play money or real coins/bills; Paper circle + scissors. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Run a 10-minute family café with a 4-item menu: Waffle ($4.50), Berry Bowl ($3.75), Cocoa ($2.25), Half-Sandwich ($3.50). Take a 3-item order, compute the exact total, make exact change from $20.00, and cut a paper ''pizza'' into eighths to serve 3/8 to one guest.'
+  mat: [Menu card, Play money or real coins/bills, Paper circle + scissors]
+  tw: After serving 3/8 of the pizza to Guest 1 and 2/8 to Guest 2, what fraction of the pizza is left over for the chef?
+  r: ['Calculates decimal total, exact change from $20, and remaining 3/8 fraction accurately.', Handles multi-step order and twist smoothly under playful café pressure., Proves the change and fraction math out loud to the customer.]
+- t: The Party Planner
+  id: party-planner
+  m: 6
+  set: Cut paper 'breads' in 2 colours and 'fillings' in 3 colours. Lay two yarn loops on the table as a Venn diagram labelled 'likes cake' and 'likes ice cream'. Prepare 6 guest cards with their preferences.
+  ask: 'Say: ''You''re planning a party! First, how many different sandwiches can we make with these breads and fillings? Prove you haven''t missed any.'' Then: ''Sort the guest cards into the Venn diagram and tell me how many cakes and how many ice creams to buy.'''
+  mat: ['Paper cutouts: 2 breads, 3 fillings', 2 loops of yarn, 6 guest cards with likes]
+  tw: '''We just got a fourth filling. How many sandwiches now? Answer without making them all.'' (2 × 4 = 8.)'
+  r:
+  - {prompt: 'Did he count the 6 sandwiches systematically and sort the Venn correctly?', '0': Random listing with repeats or misses; Venn mis-sorted., '1': One of the two tasks correct., '2': 'Both correct, with an organized list or tree.'}
+  - {prompt: 'Could he use multiplication for the new filling without listing?', '0': Had to rebuild everything., '1': Counted on from 6 by adding 2., '2': Said 2 × 4 = 8 straight away.}
+  - {prompt: 'Could he explain why his count is complete?', '0': No explanation., '1': '''I checked.''', '2': '''Each bread goes with every filling, so it''s breads times fillings.'''}

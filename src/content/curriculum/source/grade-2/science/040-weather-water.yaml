@@ -1,0 +1,72 @@
+t: Weather, Atmosphere & Water Cycle
+id: weather-water
+qtr: 3
+idea: The sun powers the water cycle, and air pressure and temperature differences make wind and weather.
+std: ['NGSS: 2-ESS2-3 Water is found in solid and liquid forms', 'NGSS: 2-ESS1-1 Earth events can occur quickly or slowly', 'NGSS: 2-ESS2-1 Compare solutions to slow or prevent wind or water changing land', 'NGSS: 5-LS2-1 Movement of matter among plants, animals and decomposers (stretch)', 'IB PYP: Sharing the planet', 'Beast Academy: Science 3B Weather', 'NGSS: 3-ESS2', 'Cambridge: Stage 3 Es']
+p:
+- t: The Never-Ending Water Journey
+  id: water-cycle-weather
+  d: 2
+  m: 13
+  tags: [water_cycle, weather, condensation, data]
+  int: [weather, ocean]
+  hook: The water in your glass may once have been rain over the Amazon, a dinosaur's drink, or a cloud over the Pacific.
+  idea: The sun heats water, which evaporates into invisible water vapor. High in the cool sky, vapor condenses into tiny droplets that form clouds. When droplets join and get heavy, they fall as precipitation (rain, snow, hail). Water collects in oceans, lakes and the ground, and the loop begins again. Meteorologists predict weather by measuring temperature, rain, wind and clouds, and spotting patterns in the data.
+  narr: Up, up, up goes the water when the sun warms it. It cools into clouds. Then down it comes as rain. And round and round it goes, forever!
+  tip: 'Start a one-week weather log in a simple spreadsheet together: date, temperature, rain, clouds. It''s the data for this chapter''s OSCE.'
+  pre: [states-of-matter]
+  q: ['> Put the water cycle in order. | Sun heats ocean water (evaporation) | Vapor cools into clouds (condensation) | Drops fall as rain or snow (precipitation) | Water flows back to rivers and seas (collection) :: Evaporation, condensation, precipitation, collection.', '? Why does a cold glass of lemonade get wet on the outside? | *Water vapor in the air condenses on the cold glass | Lemonade leaks through :: Cold surfaces turn vapor back into liquid.', '? Tall, dark, puffy clouds rolling in usually mean… | *A storm might be coming | Clear skies all week :: Those are storm clouds.', '? Which tool measures how much rain fell? | *Rain gauge | Thermometer | Compass :: A rain gauge collects and measures rain.', '? Why do tiny water droplets form on the OUTSIDE of an ice-cold glass of lemonade on a warm day? | *Water vapor in the warm air cooled and condensed on the glass. | Lemonade leaked through solid glass. | The ice melted through the wall. | Rain fell indoors. :: Warm invisible gas + cold surface = condensation! ;; Warm invisible gas + cold surface = condensation!']
+  r: ['? Clouds form by… | *Condensation | Evaporation :: Vapor cools into droplets.']
+- t: Air Pressure, Wind & Coastal Fog
+  id: air-pressure-wind-coastal
+  tags: [air_pressure_wind]
+  int: []
+  hook: Uncover the invisible engine that drives wind and Bay Area coastal fog!
+  idea: Air has weight! Warm air expands and rises (**low pressure**); cool air sinks (**high pressure**). **Wind** is simply air rushing from high-pressure zones to low-pressure zones—which is why Foster City gets breezy afternoon bay winds!
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['? On a sunny afternoon, land heats up faster than the ocean, causing warm inland air to rise. Which way does the cool ocean breeze blow? | *From the cool ocean toward the warm land | Straight down into the ground | From the land out to space | Air never moves :: Cool air rushes in to replace the rising warm air! ;; Cool air rushes in to replace the rising warm air!']
+  r: []
+  depth: outline
+- t: Cloud Detective (Cumulus, Stratus, Cirrus)
+  id: cloud-detective
+  tags: [cloud_detective]
+  int: []
+  hook: Look up! Read the clouds to predict tomorrow's weather.
+  idea: 'Clouds are sky forecasts: **Cumulus** (puffy cotton balls = fair weather, unless they tower into dark *cumulonimbus* storm anvils), **Stratus** (flat grey blankets = drizzle/fog), **Cirrus** (high wispy ice feathers = weather changing soon).'
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['@ Tap the mic and describe the difference between fluffy Cumulus clouds and flat Stratus clouds. | Mentions puffy | Mentions cotton | Mentions flat | Mentions blanket | Mentions fog | Hint if stuck: Stratus sounds like ''stratosphere/layers''—a flat blanket!']
+  r: []
+  depth: outline
+- t: Moving Plates, Wearing Rock
+  id: plates-erosion
+  d: 4
+  m: 14
+  x: 1
+  tags: [plate_tectonics, erosion, earthquakes, volcanoes]
+  int: [volcanoes, dinosaurs]
+  hook: The ground under California is creeping northwest about as fast as your fingernails grow. One day, millions of years from now, Los Angeles will be next to San Francisco.
+  idea: 'Earth''s outer shell is cracked into giant plates that slowly move. Where plates meet, they can crash (making mountains), pull apart (letting lava rise) or grind past each other (causing earthquakes, like the San Andreas Fault). Meanwhile wind, water and ice wear rock down and carry it away: erosion. Some Earth changes are fast (earthquakes, landslides); others take millions of years (canyons).'
+  narr: The Earth's crust is like a cracked eggshell, and the pieces are always slowly moving. Where they bump, we get earthquakes and volcanoes. And rivers slowly carve canyons, grain by grain.
+  tip: 'Model plates with graham crackers on frosting: push together, pull apart, slide past.'
+  pre: []
+  q: ['? Earth''s outer shell is broken into giant pieces called… | *Plates | Tiles | Bricks :: Tectonic plates.', '? Many earthquakes and volcanoes happen… | *Where plates meet | Evenly everywhere :: Plate edges are where the action is.', '? A river slowly carving a deep canyon over millions of years is… | *Erosion | Condensation :: Water wearing rock away.', '? Which slows erosion on a hillside? | *Planting grass and trees | Removing all plants :: Roots hold soil in place.']
+  r: ['? Which Earth change happens fast? | *An earthquake | Carving a canyon :: Seconds versus millions of years.']
+o:
+- t: The Foster City Meteorologist
+  id: foster-city-meteorologist
+  set: 'Lay out: 3-5 day weather log; Simple thermometer or weather app reading. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Observe the sky, wind direction, and temperature outside for 3–5 days (record in a mini log). Then deliver a 60-second TV Weather Forecast explaining what cloud type you saw today and how evaporation/condensation or bay breezes shaped our local weather.
+  mat: [3-5 day weather log, Simple thermometer or weather app reading]
+  tw: 'A viewer asks: ''Wait—what is the difference between WEATHER today and Foster City''s CLIMATE?'' Answer live on air!'
+  r: [Correctly identifies cloud type and uses water-cycle/wind concepts accurately., Distinguishes weather (today's conditions) from climate (long-term seasonal pattern)., Presents data clearly and enthusiastically like a real broadcaster.]
+- t: The Weather Reporter
+  id: weather-reporter
+  m: 6
+  set: Use his one-week weather log (window thermometer, a jar rain gauge, cloud sketches) entered in a simple spreadsheet or chart. Set up a 'news desk'.
+  ask: 'Say: ''You''re live on the Channel 7 weather report! Show the audience this week''s chart, describe the pattern, and give tomorrow''s forecast with a reason.'''
+  mat: [His weather log (paper or spreadsheet chart), A thermometer and a jar rain gauge, A 'news desk']
+  tw: '''Breaking news: a cold front arrives tonight! What changes in your forecast, and why?'''
+  r:
+  - {prompt: 'Did he read the chart correctly and use weather vocabulary?', '0': Misread the data., '1': Read it with help., '2': 'Read the chart correctly and used words like condensation, precipitation, temperature.'}
+  - {prompt: 'Did he adjust the forecast for the cold front?', '0': No change., '1': Said 'colder' only., '2': 'Predicted colder temperatures and possible rain or clouds, with a reason.'}
+  - {prompt: 'Was the forecast clear and justified with evidence from the data?', '0': No reason given., '1': A reason without data., '2': Pointed to a pattern in his own data.}

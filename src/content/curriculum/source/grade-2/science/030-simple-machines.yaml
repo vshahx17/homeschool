@@ -1,0 +1,64 @@
+t: Simple Machines & Mechanical Advantage
+id: simple-machines
+qtr: 2
+idea: Simple machines trade distance for force, so a small push over a long way lifts something heavy.
+std: ['NGSS: K-PS2-1 Effects of pushes and pulls on motion', 'NGSS: 3-PS2-1 Balanced and unbalanced forces (stretch)', 'NGSS: 4-PS3-3 Energy changes when objects collide (stretch)', 'NGSS: K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function', 'Beast Academy: Science 3A Forces', 'Cambridge: Stage 3 Pf', 'IB PYP: How the World Works']
+p:
+- t: Levers, Ramps and Pulleys
+  id: simple-machines
+  xp: 12
+  tags: [simple_machines, levers, inclined_planes, pulleys, force]
+  int: [architecture, castles]
+  hook: How did ancient builders lift stone blocks heavier than cars without engines? With machines so simple you use them every day.
+  idea: 'A lever is a bar that turns on a point called a fulcrum (seesaw, scissors, bottle opener). The farther from the fulcrum you push, the less force you need. An inclined plane (ramp) lets you lift something with less force by pushing it over a longer distance. A pulley is a wheel with a rope that changes the direction of a pull (flagpole, well bucket). The trade-off is always the same: less force, more distance.'
+  narr: 'Simple machines make work easier. A ramp lets you push instead of lift. A lever lets a small push move something big. But there''s a trade: less force means more distance!'
+  tip: Build a lever with a ruler and a marker as fulcrum. Move the marker and feel the difference lifting a cup of coins.
+  pre: [gravity-friction]
+  q: ['? On a seesaw, how can a small child lift a bigger adult? | *Sit farther from the middle (fulcrum) | Sit closer to the middle :: More distance from the fulcrum means more lifting power.', '? Why is it easier to push a heavy box up a long gentle ramp than to lift it straight up? | *You push with less force over a longer distance | The box gets lighter :: The ramp trades force for distance.', '~ Which simple machine? | Lever: Bottle opener, Seesaw / Inclined plane: Wheelchair ramp, Slide / Pulley: Flagpole rope, Well bucket :: Levers pivot, ramps slope, pulleys use a wheel and rope.', '? Where is the fulcrum on a pair of scissors? | *The screw in the middle | The tips | The handles :: The blades pivot around the screw.', '? You want to lift a heavy rock using a wooden plank and a fulcrum stone. Where should you place the fulcrum to use the LEAST effort? | *Close to the heavy rock | Close to your hands | Far away from the plank | On top of the rock :: A longer handle on your side multiplies your pushing power! ;; A longer handle on your side multiplies your pushing power!']
+  r: ['? A ramp is a(n)… | *Inclined plane | Pulley :: A sloped surface.']
+  type: drag_drop
+  ext: Design a machine using two simple machines together to lift a toy onto a shelf.
+- t: Inclined Planes, Wedges & Screws
+  id: inclined-planes-wedges-screws
+  tags: [simple_machines, inclined_planes, wedges, screws]
+  int: [vehicles, mountains]
+  hook: A screw, an axe and a wheelchair ramp are secretly the same machine.
+  idea: An **inclined plane** (ramp) trades extra distance for less lifting force. A **wedge** (axe, knife, front of a boat) is two ramps back-to-back that split things apart. A **screw** is simply a tiny ramp wrapped around a cylinder!
+  narr: Spot the hidden ramps disguised as axes, zippers, and spiral staircases! An inclined plane (ramp) trades extra distance for less lifting force. A wedge (axe, knife, front of a boat) is two ramps back-to-back that split things apart. A screw is simply a tiny ramp wrapped around a cylinder!
+  tip: 'Wrap a paper right-triangle around a pencil: the slope becomes a screw thread.'
+  q: ['? Why do mountain roads zigzag in switchbacks instead of going straight up the cliff? | *Longer gentle ramps require less force from car engines. | Road builders forgot their rulers. | Cars cannot drive straight. | Zigzags make the mountain shorter. :: Think of the trade-off: longer distance = less force! ;; Think of the trade-off: longer distance = less force!', '? An axe blade is a… | *Wedge | Pulley | Lever :: Two ramps back to back that split wood.', '? A screw is really… | *A ramp wrapped around a cylinder | A tiny wheel | A lever :: Wrap a slope around a pencil and see.', '? A longer, gentler ramp means… | *Less force over more distance | More force over less distance :: The trade-off of every simple machine.']
+  r: ['? The front of a boat that splits the water works like a… | *Wedge | Pulley :: It''s shaped to split.']
+- t: Pulleys, Wheels & Gears
+  id: pulleys-wheels-gears
+  d: 4
+  tags: [simple_machines, pulleys, gears, wheel_and_axle]
+  int: [vehicles, robots]
+  hook: How does a tiny kid lift a heavy flag to the top of a pole? A wheel, a rope, and gravity on your side.
+  idea: A **pulley** uses a grooved wheel and rope to change the direction of your pull (pulling DOWN with gravity is easier than lifting UP). Adding more pulleys splits the load's weight across multiple ropes!
+  narr: See how cranes lift steel beams 50 stories into the sky using ropes and wheels! A pulley uses a grooved wheel and rope to change the direction of your pull (pulling DOWN with gravity is easier than lifting UP). Adding more pulleys splits the load's weight across multiple ropes!
+  tip: Look at bike gears together. Count teeth on the front and back gear and turn the pedal once.
+  q: ['@ Tap the mic and name TWO simple machines hidden on a regular bicycle, and explain what each one does. | Mentions wheel | Mentions axle | Mentions lever | Mentions gears | Mentions pulley | Mentions screw | Hint if stuck: Look at the wheels, the brake handles, the pedals, and the chain gears!', '? A single pulley at the top of a flagpole helps because… | *You can pull down to lift the flag up | It makes the flag lighter :: It changes the direction of the pull.', '? Using two pulleys together lets you… | *Split the load across more rope, so you pull with less force | Make the load disappear :: More rope, less force, more pulling distance.', '? On a bike, a big front gear and a small back gear make the wheel… | *Turn many times per pedal: faster but harder | Turn slower :: Gears trade force for speed.']
+  r: ['? A doorknob is a… | *Wheel and axle | Wedge :: A big wheel turning a small axle.']
+- t: Stored Energy, Moving Energy
+  id: energy
+  m: 13
+  x: 1
+  xp: 12
+  tags: [energy, kinetic, potential, energy_transfer]
+  int: [theme_parks, sports]
+  hook: A roller coaster has no engine on its biggest drop. Where does all that speed come from?
+  idea: 'Potential energy is stored energy: a coaster at the top of a hill, a stretched rubber band, a wound-up toy. Kinetic energy is the energy of motion. As the coaster drops, stored energy turns into motion energy. Energy is never destroyed; it changes form. A bouncing ball bounces lower each time because some energy turns into sound, heat and squish.'
+  narr: At the top of the hill, the roller coaster is full of stored energy. Whoosh! Down it goes, and the stored energy turns into speed. Energy never disappears. It just changes form.
+  tip: Drop a ball from different heights and measure bounce height. Real data, real conversation.
+  pre: [gravity-friction]
+  q: ['? A roller coaster car has the most stored (potential) energy… | *at the top of the highest hill | at the bottom :: Height stores energy.', '? A stretched rubber band has… | *Stored (potential) energy | No energy :: Let go, and it moves.', '> A ball falls from a shelf. Put the moments in order. | Held still on the shelf: all stored energy | Falling: stored energy turning into motion | Just before the floor: fastest, most motion energy :: Stored energy becomes motion energy as it falls.', '@ Why does a bouncing ball bounce lower each time? Where does the energy go? | Says energy changes into other forms | Mentions sound, heat or squishing | Does not say energy is destroyed']
+  r: ['? A rolling ball has… | *Kinetic (motion) energy | Only stored energy :: Motion = kinetic.']
+  type: drag_drop
+o:
+- t: The Lever Lift Challenge
+  id: lever-lift-challenge
+  set: 'Lay out: 12-inch sturdy ruler; Marker or triangular block (fulcrum); Heavy hardcover book. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Use a sturdy ruler (lever) and a thick marker or wooden block (fulcrum) to lift a heavy hardcover book using ONLY one finger. Test 3 different fulcrum positions (near your finger, in the middle, near the book) and prove which gives the greatest mechanical advantage.
+  mat: [12-inch sturdy ruler, Marker or triangular block (fulcrum), Heavy hardcover book]
+  tw: Notice how high the book actually rose when it was easiest to lift. What is the 'hidden cost' (trade-off) of using less force?
+  r: [Identifies fulcrum near the load as requiring the least force., 'Recognizes the force-vs-distance trade-off (pushed finger farther, book rose less).', 'Uses terms lever, fulcrum, load, and effort accurately.']

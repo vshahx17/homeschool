@@ -1,0 +1,65 @@
+t: 'Coding with Blocks: ScratchJr to Scratch'
+id: block-coding
+qtr: 2
+idea: A program is an algorithm a computer can run. Events start code, loops repeat it, and variables remember things.
+std: ['CSTA: 1A-AP-09 Model how programs store and manipulate data with numbers or symbols', 'CSTA: 1A-AP-10 Programs with sequences and simple loops', 'CSTA: 1A-AP-12 Develop plans that describe a program''s sequence of events', 'CSTA: 1B-AP-10 Programs that include sequences, events, loops and conditionals (stretch)', 'CSTA: 1B-AP-10', 'Cross-curricular: Scratch / Python Readiness', 'Cambridge Primary Computing: Stage 2–3 Programming', 'ISTE: 5d Computational Thinker — automation', 'IB PYP: How We Express Ourselves']
+sum: Make characters move, talk and react. Events, sequences, loops, coordinates and variables, all by snapping blocks together.
+p:
+- t: Sprites, Events and Sequences
+  id: sprites-events
+  d: 2
+  xp: 12
+  tags: [block_coding, events, sequencing, sprites]
+  int: [animals, stories, games]
+  hook: In ScratchJr or Scratch, you're the director. The characters (sprites) do nothing until you write their script.
+  idea: 'A sprite is a character or object. An event block starts a script: ''when green flag clicked'' or ''when this sprite is tapped''. Below it, blocks run in sequence from top to bottom. Each sprite can have its own scripts, so a cat can dance while a dog barks. Start in ScratchJr on the iPhone or iPad, then move to Scratch on the Mac when he''s ready to read more blocks.'
+  narr: Meet your sprites! They're waiting for instructions. Snap an event block on top, like 'when green flag clicked', then add blocks underneath. Click the flag, and action!
+  tip: Sit beside him for the first project, then step back. Ask 'What do you want it to do?' rather than touching the screen.
+  pre: [loops-conditionals]
+  q: ['? In Scratch, what is a sprite? | *A character or object you program | A type of drink | The background :: Sprites are the actors.', '? Which block starts a script when you click the green flag? | *''when green flag clicked'' | ''move 10 steps'' | ''say Hello'' :: Event blocks go on top.', '> Put the script in order so the cat walks, then talks. | when green flag clicked | move 10 steps | say ''Hi!'' for 2 seconds :: Event first, then actions top to bottom.', '@ Show me a 3-block ScratchJr or Scratch script you made. What does each block do? | Starts with an event block | Explains each block | Program runs as described', '@ Tap the mic and invent TWO ''WHEN -> THEN'' event rules for a space-explorer video game. | Mentions when | Mentions then | Mentions if | Mentions press | Mentions touch | Hint if stuck: Example: ''WHEN the ship touches an asteroid, THEN lose 1 shield!''']
+  r: ['? Blocks run in which order? | *Top to bottom | Bottom to top | Random :: Sequence matters.']
+- t: 'The Stage Is a Grid: x and y'
+  id: coordinates-motion
+  d: 4
+  xp: 15
+  tags: [coordinates, block_coding, loops, negative_numbers]
+  int: [space, games]
+  hook: How does a game know exactly where your spaceship is? Every spot on the screen has an address made of two numbers.
+  idea: 'Scratch''s stage is a grid. x tells how far left or right (bigger x is further right), and y tells how far up or down (bigger y is higher). The center is (0, 0). Left of center, x is negative, like a number line that keeps going below zero. ''go to x: 100 y: 50'' jumps there; ''change x by 10'' inside a ''repeat'' loop glides the sprite smoothly.'
+  narr: The stage is a giant grid. X says left or right. Y says up or down. The very middle is zero, zero. Let's send your sprite on a mission!
+  tip: This connects to the number line and to Humanities' latitude and longitude. Mention it!
+  pre: [sprites-events, math-6-3-arrays-scaling]
+  q: ['? In Scratch, the center of the stage is… | *x: 0, y: 0 | x: 100, y: 100 :: The origin.', '? To move a sprite UP, which number gets bigger? | *y | x :: y is up and down.', '# A sprite is at x: 20. It runs ''repeat 5: change x by 10''. What is x now? = 70 :: 20 + 5 × 10 = 70.', '? A sprite at x: −50 is… | *Left of the center | Right of the center :: Negative x is left.']
+  r: ['# x is 0. Run ''change x by −10'' three times. What is x? = -30 :: 0 − 30 = −30.']
+- t: 'Variables: Make a Game That Keeps Score'
+  id: variables-games
+  d: 4
+  xp: 15
+  tags: [variables, conditionals, game_design, block_coding]
+  int: [games, sports]
+  hook: 'Every game you''ve played remembers your score. That memory has a name: a variable.'
+  idea: 'A variable is a labelled box that holds a value that can change, like ''score'' or ''lives''. ''set score to 0'' at the start, ''change score by 1'' when you catch a star. Combine with conditionals: ''if touching star then change score by 1''. ''if score = 10 then say You win!''. Good games are fair, a little challenging, and fun to play again.'
+  narr: A variable is a box with a label that remembers a number. Score starts at zero. Catch a star, and score goes up by one! Let's build a game.
+  tip: Playtest his game and give one 'glow' (what's great) and one 'grow' (what to try next).
+  q: ['? A variable is… | *A labelled box that holds a value that can change | A sprite''s costume :: Like ''score''.', '# Score starts at 0. You catch 4 stars (+1 each) and hit 1 rock (−2). What''s the score? = 2 :: 4 − 2 = 2.', '? Where should ''set score to 0'' go? | *Under ''when green flag clicked'', at the very start | At the end of the game :: Reset at the start of each game.', '@ Describe your game''s rules: how do you win and how do you lose? | Uses a variable (score or lives) | Has a win condition | Has a challenge or lose condition']
+  r: ['? ''change score by 1'' makes the score… | *Go up by one | Reset to 1 :: Change adds; set replaces.']
+  ext: Add a timer variable that counts down from 30 and ends the game at 0.
+o:
+- t: The Arcade Game Designer
+  id: arcade-designer
+  m: 8
+  set: Before the station, he builds a small catch-or-dodge game in Scratch (or ScratchJr) using a loop, coordinates and a score variable.
+  ask: 'Say: ''Welcome to Game Day! Give me a 2-minute tour of your game: what happens, how the code works, and then let me play.'' Play it honestly.'
+  mat: [Mac with Scratch (scratch.mit.edu) or iPad/iPhone with ScratchJr]
+  tw: '''Players say it''s too easy. Change ONE thing in the code to make it harder, and show me which block you changed.'''
+  r:
+  - {prompt: 'Does the game use an event, a loop and a variable correctly?', '0': Game doesn't run., '1': 'Runs, but one concept missing.', '2': 'Event, loop and score variable all work.'}
+  - {prompt: 'Could he make it harder with one targeted code change?', '0': Couldn't change it., '1': Changed it with help., '2': 'Changed speed, timing or spawn rate on his own.'}
+  - {prompt: 'Could he explain how his code works, block by block?', '0': No., '1': Explained the general idea., '2': Explained specific blocks and why they're there.}
+- t: The Card-Game Algorithm Designer
+  id: card-game-algorithm-designer
+  set: 'Lay out: Deck of playing cards; Paper and marker. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Using a standard deck of playing cards, write a 3-rule 'Robot Card Game' on paper that uses at least ONE Loop ('Repeat 5 times') and ONE Conditional ('IF heart/diamond THEN ..., ELSE ...'). Test it with me for 5 rounds!
+  mat: [Deck of playing cards, Paper and marker]
+  tw: 'Add a nested twist: ''IF it is a face card (J, Q, K), double the points!'' Trace one tricky card to prove your code has no bugs.'
+  r: [Correctly applies both Loop and IF/THEN/ELSE logic with zero ambiguity., Integrates the nested twist cleanly and handles edge cases., Traces the rules step-by-step like a computer executing code.]

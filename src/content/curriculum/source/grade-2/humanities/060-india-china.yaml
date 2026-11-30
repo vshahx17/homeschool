@@ -1,0 +1,44 @@
+t: Ancient India & China
+id: india-china
+qtr: 3
+idea: India and China invented systems (zero, paper, the compass) that changed the whole world.
+std: ['Curiosity Chronicles: Ancient Ch.10-15', 'IB PYP: Sharing the Planet', 'CA HSS: 6.5 and 6.6 (enriched) Ancient India and China', 'C3: D2.Geo.4.K-2 Environmental characteristics of places', 'Cambridge Primary Global Perspectives: Stage 2 Culture']
+p:
+- t: Indus Valley Urban Planning & Zero
+  id: indus-valley-urban-planning
+  tags: [indus_valley_urban]
+  int: []
+  hook: Explore the world's first planned grid cities and the invention of Zero!
+  idea: Over 4,000 years ago, Indus Valley cities like **Mohenjo-Daro** had grid streets, standardized baked bricks, and indoor drainage pipes! Centuries later, Indian mathematicians gifted the world the **number zero (0)** and our Base-10 place-value numerals.
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? Why was inventing the placeholder ''0'' in Ancient India such a massive breakthrough for math? | *It let people write huge place-value numbers like 205 and 1,000 easily. | It looked like a nice circle. | It replaced all other numbers. | It made Roman numerals longer. :: Without zero, how would you tell 25 apart from 205 or 2,005? ;; Without zero, how would you tell 25 apart from 205 or 2,005?']
+  r: []
+  depth: outline
+- t: Four Great Inventions of Ancient China
+  id: four-great-inventions-ancient
+  tags: [four_great_inventions]
+  int: []
+  hook: Discover four ancient inventions that shaped the modern world!
+  idea: Ancient Chinese inventors changed global history with **paper** (cheap, light writing), **printing**, the **magnetic compass** (safe ocean navigation), and **silk**. Notice how paper + printing multiplied how fast humanity could share knowledge!
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? How did inventing the magnetic compass change sea exploration? | *Sailors could find North even in thick fog or cloudy nights without seeing stars. | It made boats sail twice as fast. | It melted icebergs. | It predicted fish locations. :: Before compasses, cloudy skies meant sailors got lost instantly! ;; Before compasses, cloudy skies meant sailors got lost instantly!']
+  r: []
+  depth: outline
+- t: Connecting Civilizations (Comparing Systems)
+  id: connecting-civilizations
+  tags: [connecting_civilizations]
+  int: []
+  hook: Zoom out like a world historian and spot the universal patterns!
+  idea: 'Great historians compare **patterns**: Egypt, Mesopotamia, Indus, and China ALL solved water control, food storage, standardized measurement, and long-distance trade—just using the local materials around them.'
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['@ Tap the mic and pick ONE ancient invention (zero, paper, the arch, or the compass) that you think changed the world the MOST, and defend your choice! | Mentions because | Mentions changed | Mentions world | Mentions without | Hint if stuck: Imagine what today''s world would look like if that single invention never existed!']
+  r: []
+  depth: outline
+o:
+- t: The Time-Traveler's Hall of Fame
+  id: time-travelers-hall-fame
+  set: 'Lay out: Paper to draw a 1-2-3 podium. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Rank 3 ancient breakthroughs (Zero, Paper, Compass, or Indoor Plumbing) in a 1st-2nd-3rd podium. Defend your #1 winner with 2 real-world examples of how we STILL rely on it every single day in Foster City.'
+  mat: [Paper to draw a 1-2-3 podium]
+  tw: 'I''ll argue for your #3 choice instead! Listen to my case and give a respectful rebuttal explaining why your #1 still edges it out.'
+  r: [Accurately links each invention to its origin and real-world function., Connects ancient innovations directly to modern daily life., 'Delivers a thoughtful, respectful rebuttal during the twist.']

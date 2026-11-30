@@ -1,0 +1,58 @@
+t: Iterative Engineering Design Capstone
+id: engineering-design
+qtr: 4
+idea: Engineers define the problem, build, test, measure and improve, and failure is data.
+std: ['NGSS: K-2-ETS1 / 3-5-ETS1', 'IB PYP: How the World Works', 'Cambridge Primary Science: Stage 2–3 Thinking and Working Scientifically', 'Singapore Primary Science: Interactions (enriched)', 'ISTE: 4 Innovative Designer']
+p:
+- t: Criteria, Constraints & Blueprints
+  id: criteria-constraints-blueprints
+  d: 4
+  tags: [criteria_constraints_blueprints]
+  int: []
+  hook: Think like a NASA or Bay Bridge structural engineer!
+  idea: 'Every real engineering mission has **Criteria** (what success looks like: ''must span 6 inches and hold 20 pennies'') and **Constraints** (limits: ''only 10 index cards, tape, and 15 minutes''). Always sketch a blueprint BEFORE touching tape!'
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['? In a bridge challenge, ''You may only use 10 index cards and 1 foot of tape'' is an example of a: | *Constraint (limit) | Hypothesis | Variable | Conclusion :: Constraints are the rules and limits you must work inside! ;; Constraints are the rules and limits you must work inside!']
+  r: []
+  depth: outline
+- t: Why Triangles & Corrugation Are Super Strong
+  id: why-triangles-corrugation-are
+  d: 4
+  tags: [why_triangles_corrugation]
+  int: []
+  hook: Turn flimsy paper into a skyscraper-grade beam using geometry!
+  idea: A flat sheet of paper flops under 1 penny. Fold that exact same paper into **accordion pleats (triangles)** or roll it into a **cylinder**, and it can hold a heavy book! Shapes distribute weight and resist bending.
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['? Why do steel bridges (like the San Mateo–Hayward or Golden Gate approaches) use tons of triangles in their trusses? | *Triangles cannot be squished out of shape without bending a side. | Triangles use less paint. | Squares are invisible. | Circles are illegal on bridges. :: Push on the corner of a square and it leans; push on a triangle and it locks rigid! ;; Push on the corner of a square and it leans; push on a triangle and it locks rigid!']
+  r: []
+  depth: outline
+- t: Fail Fast, Measure & Iterate (V1 -> V2)
+  id: fail-fast-measure-iterate
+  d: 4
+  tags: [fail_fast_measure]
+  int: []
+  hook: Celebrate Version 1's weak spot—that's how Version 2 becomes unstoppable!
+  idea: In engineering, a collapsed prototype isn't a 'bad grade'—it's **gold-mine data**! Watch *where* Version 1 buckled, change ONE thing to reinforce that weak spot, and test Version 2.
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['@ Tap the mic and explain: If your paper bridge sags right in the middle when you add coins, what is ONE structural upgrade you would make for Version 2? | Mentions fold | Mentions triangle | Mentions arch | Mentions beam | Mentions cylinder | Mentions middle | Hint if stuck: Think about folding pleats, adding an arch underneath, or rolling tubes!']
+  r: []
+  depth: outline
+o:
+- t: The Bridge Inspector Capstone
+  id: bridge-inspector-capstone
+  set: 'Lay out: 8 index cards; 12 inches masking tape; 2 stacks of books (6 inches apart); 30-50 pennies; Ruler. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Criteria: Build a bridge spanning a 6-inch gap between two stacks of books that holds at least 25 pennies. Constraints: Only 8 index cards and 12 inches of masking tape. Sketch your blueprint, build V1, test to failure, then iterate V2 to beat V1''s record!'
+  mat: [8 index cards, 12 inches masking tape, 2 stacks of books (6 inches apart), 30-50 pennies, Ruler]
+  tw: Earthquake test! Gently shake one book stack. How did your bridge react, and what could engineers add to make bridges earthquake-resistant in California?
+  r: ['Uses structural geometry (folds, tubes, arches, or triangles) rather than flat paper.', Diagnoses V1's failure point accurately and improves load capacity in V2., 'Explains criteria, constraints, and why the chosen shape distributed force.']
+- t: The Bridge Inspector
+  id: bridge-inspector
+  m: 8
+  set: Place two stacks of books 6 inches apart. Give him 10 index cards, 30 cm of tape and a cup of pennies.
+  ask: 'Say: ''The town needs a bridge across the 6-inch river. Build one from these cards and tape. Predict how many pennies it will hold, then test it.'''
+  mat: [10 index cards, Tape, Pennies, Books, Ruler]
+  tw: '''Flood season! The river widens to 8 inches. Redesign your bridge to hold at least as many pennies.'''
+  r:
+  - {prompt: 'Did he use shape (folds, beams, arches) to make the cards stronger?', '0': Flat card only., '1': 'Some folding, without a reason.', '2': 'Deliberate folds or layers, explaining they resist bending.'}
+  - {prompt: 'Did his redesign handle the longer span?', '0': Collapsed with no changes., '1': Improved with hints., '2': Added supports or stiffer beams on his own.}
+  - {prompt: 'Could he explain why the new design is stronger?', '0': No explanation., '1': '''It has more cards.''', '2': Explains how the shape spreads the pennies' weight.}

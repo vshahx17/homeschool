@@ -5,7 +5,8 @@ Compile the compact YAML curriculum sources into the app's JSON format.
   python3 -I scripts/content/compile_yaml.py            # all grades under source/
   npm run seed:check                                     # then validate
 
-Sources: src/content/curriculum/source/grade-<g>/<subject>.yaml
+Sources: src/content/curriculum/source/grade-<g>/<subject>.yaml, or a <subject>/ folder
+         with _subject.yaml and one NNN-<chapter>.yaml per chapter
 Output:  src/content/curriculum/grade-<g>/<subject>.json
 
 Chapters are numbered along the grade continuum: if Grade 2 math has 8 chapters,
@@ -160,8 +161,21 @@ def resolve_prereqs(chapters, subject, grade):
             p["prerequisites"] = fixed
 
 
+def load_source(path: Path):
+    """A subject is either one <subject>.yaml, or a <subject>/ folder holding _subject.yaml
+    (subject, title, approach) plus one file per chapter, compiled in file-name order."""
+    if path.is_file():
+        return yaml.safe_load(quote_scalars(path.read_text()))
+    doc = yaml.safe_load(quote_scalars((path / "_subject.yaml").read_text()))
+    doc["chapters"] = []
+    for f in sorted(path.glob("[0-9]*.yaml")):
+        ch = yaml.safe_load(quote_scalars(f.read_text()))
+        doc["chapters"].append(ch)
+    return doc
+
+
 def compile_file(path: Path, grade: str):
-    doc = yaml.safe_load(quote_scalars(path.read_text()))
+    doc = load_source(path)
     subject = doc["subject"]
     offset = lower_grade_chapters(subject, grade)
     chapters = []
@@ -241,7 +255,7 @@ def compile_file(path: Path, grade: str):
 def main():
     for gdir in sorted(SRC.glob("grade-*"), key=lambda p: ORDER.index(p.name[6:])):
         grade = gdir.name[6:]
-        for f in sorted(gdir.glob("*.yaml")):
+        for f in sorted([*gdir.glob("*.yaml"), *(d for d in gdir.iterdir() if d.is_dir())]):
             compile_file(f, grade)
 
 

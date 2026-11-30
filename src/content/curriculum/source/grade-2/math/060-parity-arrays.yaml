@@ -1,0 +1,49 @@
+t: Odds, Evens & Multiplication Arrays
+id: parity-arrays
+qtr: 3
+idea: Even and odd follow rules you can prove, and multiplication is just rows of equal groups.
+std: ['Beast Academy: 2C Ch.9', 'Singapore Dimensions: 2A Ch.6-7', 'CCSS: 2.OA.C.3 Odd or even', 'CCSS: 2.OA.C.4 Rectangular arrays', 'Cambridge Primary Mathematics: Stage 2 Number — odd and even, arrays']
+p:
+- t: Parity Proofs (Odd/Even Superpowers)
+  id: parity-proofs
+  tags: [parity_proofs]
+  int: []
+  hook: Prove math truths for giant numbers without even adding them!
+  idea: Even numbers are made of neat pairs; odd numbers always have **1 lonely leftover**. When you add two odd numbers, their two lonely leftovers hold hands and form a new pair—so `Odd + Odd = Even` ALWAYS, even for million-digit numbers!
+  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
+  q: ['? Without adding, will 473 + 219 + 805 be ODD or EVEN? | *Odd | Even | Impossible to tell | Zero :: Three odd numbers! Two odds pair up to make Even, then Even + the third Odd = Odd! ;; Three odd numbers! Two odds pair up to make Even, then Even + the third Odd = Odd!']
+  r: []
+  depth: outline
+- t: Checkerboard & Stepping-Stone Parity
+  id: checkerboard-stepping-stone-parity
+  tags: [checkerboard_stepping_stone]
+  int: []
+  hook: Use checkerboard parity to solve impossible-looking logic puzzles in 5 seconds!
+  idea: On a checkerboard, every step moves you from a **black square to a white square** (or white to black). That means after an EVEN number of steps you land on your starting color; after an ODD number of steps you land on the opposite color!
+  tip: Ask him to show it with objects or a drawing before he writes numbers. If he can teach it back to you, he owns it.
+  q: ['? A frog starts on Lily Pad A and hops back and forth between Pad A and Pad B. After 99 hops, which pad is the frog sitting on? | *Pad B | Pad A | In the water | Halfway between :: Hop 1 = Pad B (odd), Hop 2 = Pad A (even). 99 is odd, so Pad B! ;; Hop 1 = Pad B (odd), Hop 2 = Pad A (even). 99 is odd, so Pad B!']
+  r: []
+  depth: outline
+- t: Arrays & Giant Machines
+  id: arrays-scaling
+  m: 14
+  xp: 12
+  tags: [multiplication, arrays, scaling]
+  int: [robots, gardening]
+  hook: The Giant Machine makes things 3 times bigger. Feed it a 7 cm toy robot and out walks a 21 cm robot!
+  idea: 'Multiplication counts equal groups. An array of 4 rows with 6 in each row is 4 × 6 = 24. Turn the array sideways and it''s 6 rows of 4: the same 24, so 4 × 6 = 6 × 4. Scaling means making something a number of times as big: 3 times as tall as 7 cm is 3 × 7 = 21 cm.'
+  narr: An array is a neat rectangle of things, in rows and columns. Count the rows, count how many in each row, and multiply. Turn it on its side and the total stays the same!
+  cpa: ['Arrange 24 coins in rows. How many different rectangles can you make?', Draw a 4 by 6 dot array; circle the rows., 4 × 6 = 6 × 4 = 24.]
+  tip: 'Connect back to area: an array is a rectangle of tiles.'
+  pre: [area-tiling]
+  q: ['# An array has 4 rows of 6 stars. How many stars? = 24 :: 4 × 6 = 24.', '? Which is the same as 3 × 5? | *5 × 3 | 3 + 5 | 5 + 5 :: Turn a 3 by 5 array sideways and it is 5 by 3.', '# A robot is 3 times as tall as a 7 cm toy. How tall is the robot? = 21 cm :: 3 × 7 = 21.', '# A garden has 5 rows of 8 carrots. Rabbits eat one whole row. How many carrots are left? = 32 :: 4 rows of 8 remain: 32.', '? If you know 5 × 6 = 30, how can you quickly find 7 × 6? | *Add two more 6s (30 + 12 = 42) | Add 2 (30 + 2 = 32) | Add 7 (30 + 7 = 37) | Double 30 to get 60 :: 7 groups of 6 is just 5 groups of 6 PLUS 2 more groups of 6! ;; 7 groups of 6 is just 5 groups of 6 PLUS 2 more groups of 6!']
+  r: ['# 2 rows of 9 apples. How many apples? = 18 :: 2 × 9 = 18.', '# 4 times as many as 5 is… = 20 :: 4 × 5 = 20.']
+  type: interactive_svg
+o:
+- t: The Chocolate Bar Factory
+  id: chocolate-bar-factory
+  set: 'Lay out: 24 pennies, blocks, or graph paper. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: You have 24 coins (or LEGO studs) representing chocolate squares. Build ALL possible rectangular chocolate bars (e.g., 1×24, 2×12, 3×8, 4×6) and write the multiplication equation for each.
+  mat: ['24 pennies, blocks, or graph paper']
+  tw: Now I add 1 extra square to make 25, then 2 more to make 23 (remove 2). Why can't you build ANY rectangle for 23 except a skinny 1×23 strip?
+  r: [Finds all 4 distinct rectangle factor pairs of 24 systematically., Intuitively grasps why 23 cannot split into equal rows (early prime number concept!)., Explains why 3×8 and 8×3 are the same bar rotated.]

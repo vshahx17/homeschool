@@ -216,7 +216,387 @@
           "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones."
         },
         {
-          "slug": "math-1-2-comparing-magnitudes",
+          "slug": "math-1-2-expanded-form",
+          "title": "Expanded Form Explorers",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "expanded_form"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "math-1-1-base-ten-bundling"
+          ],
+          "spark": {
+            "hook": "A secret agent writes 507 as 500 + 7. Her partner writes it as 5 hundreds and 7 ones. Are they sending the same message?",
+            "concept": "**Standard form** is how we usually write a number: 507. **Expanded form** splits it by place: 500 + 0 + 7, or 500 + 7. **Word-and-unit form** says 5 hundreds, 0 tens, 7 ones. All three name the same amount, like three outfits on the same person.",
+            "narration": "A secret agent writes 507 as 500 + 7. Her partner writes it as 5 hundreds and 7 ones. Are they sending the same message? Standard form is how we usually write a number: 507. Expanded form splits it by place: 500 + 0 + 7, or 500 + 7. Word-and-unit form says 5 hundreds, 0 tens, 7 ones. All three name the same amount, like three outfits on the same person.",
+            "parent_tip": "Place-value 'arrow cards' (300, 60, 2 stacked) are easy to make from index cards and make expanded form physical.",
+            "cpa": {
+              "concrete": "Build 362 with crates, rods and stones, then pull the three piles apart.",
+              "pictorial": "Draw place-value cards: a 300 card with a 60 card and a 2 card laid on top.",
+              "abstract": "362 = 300 + 60 + 2 = 3 hundreds + 6 tens + 2 ones."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What is 400 + 30 + 9 in standard form?",
+                "answer": 439,
+                "explain": "4 hundreds, 3 tens, 9 ones."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the expanded form of 806?",
+                "choices": [
+                  "80 + 6",
+                  "800 + 6",
+                  "800 + 60",
+                  "8 + 0 + 6"
+                ],
+                "answer": 1,
+                "explain": "The 8 is worth 800 and the 6 is worth 6; the zero holds the tens place."
+              },
+              {
+                "kind": "number",
+                "prompt": "7 hundreds + 15 ones = ?",
+                "answer": 715,
+                "explain": "700 + 15 = 715. Fifteen ones is 1 ten and 5 ones."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "300 + 9 is",
+                "choices": [
+                  "39",
+                  "309",
+                  "390"
+                ],
+                "answer": 1,
+                "explain": "No tens, so a zero sits in the tens place."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-3-number-names",
+          "title": "Number Names to One Thousand",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "number_words"
+          ],
+          "interest_tags": [
+            "reading"
+          ],
+          "prerequisites": [
+            "math-1-2-expanded-form"
+          ],
+          "spark": {
+            "hook": "A cheque says 'four hundred twelve dollars' in words and $412 in digits. Why would a bank want both?",
+            "concept": "We read numbers by place: hundreds first, then the tens-and-ones part as one word. 412 is **four hundred twelve**; 690 is **six hundred ninety**. Hyphens join tens and ones: 47 is **forty-seven**. Writing numbers in words makes them hard to change, which is why cheques use both.",
+            "narration": "A cheque says 'four hundred twelve dollars' in words and $412 in digits. Why would a bank want both? We read numbers by place: hundreds first, then the tens-and-ones part as one word. 412 is four hundred twelve; 690 is six hundred ninety. Hyphens join tens and ones: 47 is forty-seven. Writing numbers in words makes them hard to change, which is why cheques use both.",
+            "parent_tip": "Practise with real prices and street numbers on walks. Spelling 'forty' (no u) is worth a quick note.",
+            "cpa": {
+              "concrete": "Say a number aloud while pointing at each place card.",
+              "pictorial": "Match word cards (four hundred, twelve) to digit cards.",
+              "abstract": "Words ↔ digits, both ways."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Write 'six hundred five' in digits.",
+                "answer": 605,
+                "explain": "No tens, so 6-0-5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How do you write 940 in words?",
+                "choices": [
+                  "nine hundred four",
+                  "nine hundred forty",
+                  "ninety-four hundred",
+                  "nine forty"
+                ],
+                "answer": 1,
+                "explain": "9 hundreds and 4 tens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is spelled correctly?",
+                "choices": [
+                  "fourty-two",
+                  "forty-two",
+                  "fortytwo",
+                  "four-ty two"
+                ],
+                "answer": 1,
+                "explain": "Forty has no u, and a hyphen joins tens and ones."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Write 'two hundred eighteen' in digits.",
+                "answer": 218,
+                "explain": "200 + 18."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-4-zero-placeholder",
+          "title": "Zero, the Placeholder Hero",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "zero"
+          ],
+          "interest_tags": [
+            "history",
+            "space"
+          ],
+          "prerequisites": [
+            "math-1-3-number-names"
+          ],
+          "spark": {
+            "hook": "The Romans had no symbol for zero. Try writing 'three hundred and five' without one. What goes wrong?",
+            "concept": "Zero is a **placeholder**: it holds an empty place so the other digits stay where they belong. Without it, 305 and 35 would look the same. Zero was developed as a written number by mathematicians in **India** and spread through the Islamic world to Europe. It changed math forever.",
+            "narration": "The Romans had no symbol for zero. Try writing 'three hundred and five' without one. What goes wrong? Zero is a placeholder: it holds an empty place so the other digits stay where they belong. Without it, 305 and 35 would look the same. Zero was developed as a written number by mathematicians in India and spread through the Islamic world to Europe. It changed math forever.",
+            "parent_tip": "Ask what number you'd get if the zero 'fell out' of 4,007. The answer (47) shows its job vividly.",
+            "cpa": {
+              "concrete": "Build 305 with crates and stones and leave an empty rod tray. Point to the gap.",
+              "pictorial": "Draw a place-value chart and write 0 in the empty column.",
+              "abstract": "305 ≠ 35 because the 0 keeps the 3 in the hundreds place."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In 708, the zero tells us",
+                "choices": [
+                  "there is nothing",
+                  "there are no tens",
+                  "there are no hundreds",
+                  "the number is small"
+                ],
+                "answer": 1,
+                "explain": "It holds the tens place empty."
+              },
+              {
+                "kind": "number",
+                "prompt": "What number has 6 hundreds, no tens and 2 ones?",
+                "answer": 602,
+                "explain": "The zero holds the tens place."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 350 and 35 are different numbers, even though both use a 3 and a 5.",
+                "look_for": [
+                  "The zero moves the digits up a place",
+                  "3 means 300 in 350",
+                  "3 means 30 in 35"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is greater: 503 or 530?",
+                "choices": [
+                  "503",
+                  "530"
+                ],
+                "answer": 1,
+                "explain": "Same hundreds; 3 tens beats 0 tens."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-5-skip-counting",
+          "title": "Skip-Counting Highways",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "skip_counting",
+            "number_patterns"
+          ],
+          "interest_tags": [
+            "cars",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-1-4-zero-placeholder"
+          ],
+          "spark": {
+            "hook": "Mile markers on a highway jump by 5s. A hiking trail marks every 100 metres. How do you count to 1,000 without saying every number?",
+            "concept": "**Skip counting** means jumping by the same amount: by 5s (5, 10, 15…), 10s (10, 20, 30…) or 100s (100, 200, 300…). You can start anywhere: from 35 by 10s goes 45, 55, 65. Skip counting is the road to multiplication.",
+            "narration": "Mile markers on a highway jump by 5s. A hiking trail marks every 100 metres. How do you count to 1,000 without saying every number? Skip counting means jumping by the same amount: by 5s (5, 10, 15…), 10s (10, 20, 30…) or 100s (100, 200, 300…). You can start anywhere: from 35 by 10s goes 45, 55, 65. Skip counting is the road to multiplication.",
+            "parent_tip": "Count by 5s using a clock face and by 10s using dimes. Real objects make the jumps meaningful.",
+            "cpa": {
+              "concrete": "Hop along a number line chalked on the driveway, counting by 5s.",
+              "pictorial": "Shade every 10th square on a hundreds chart and spot the column.",
+              "abstract": "Count by 100s from 250: 350, 450, 550…"
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Continue the 5s highway",
+                "items": [
+                  "65",
+                  "70",
+                  "75",
+                  "80"
+                ],
+                "explain": "Add 5 each time."
+              },
+              {
+                "kind": "number",
+                "prompt": "Count by 10s from 47. What is the fourth number after 47?",
+                "answer": 87,
+                "explain": "57, 67, 77, 87."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Counting by 100s from 320, which number do you say?",
+                "choices": [
+                  "330",
+                  "720",
+                  "750",
+                  "1,032"
+                ],
+                "answer": 1,
+                "explain": "420, 520, 620, 720: the tens and ones stay the same."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Count back by 10s from 93: 93, 83, 73, ___",
+                "answer": 63,
+                "explain": "Subtract 10 each time."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-6-ten-more-less",
+          "title": "Ten More, Ten Less, a Hundred More",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "mental_math",
+            "place_value"
+          ],
+          "interest_tags": [
+            "games"
+          ],
+          "prerequisites": [
+            "math-1-5-skip-counting"
+          ],
+          "spark": {
+            "hook": "Your score is 487. You earn a 10-point bonus, then a 100-point bonus. Can you know your new score instantly, without adding?",
+            "concept": "Adding or subtracting **10** only changes the **tens digit**; adding or subtracting **100** only changes the **hundreds digit**, unless you cross a boundary. 487 + 10 = 497 and 497 + 10 = 507 (ten tens make a new hundred!).",
+            "narration": "Your score is 487. You earn a 10-point bonus, then a 100-point bonus. Can you know your new score instantly, without adding? Adding or subtracting 10 only changes the tens digit; adding or subtracting 100 only changes the hundreds digit, unless you cross a boundary. 487 + 10 = 497 and 497 + 10 = 507 (ten tens make a new hundred!).",
+            "parent_tip": "The boundary-crossing case (497 + 10) is where the real understanding shows. Spend time there.",
+            "cpa": {
+              "concrete": "Add or remove a rod or crate from a built number and read it.",
+              "pictorial": "Use a hundreds chart: down one row is +10, up one row is −10.",
+              "abstract": "Only the tens (or hundreds) digit moves."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What is 100 more than 638?",
+                "answer": 738,
+                "explain": "Only the hundreds digit changes."
+              },
+              {
+                "kind": "number",
+                "prompt": "What is 10 less than 402?",
+                "answer": 392,
+                "explain": "Open a hundred: 40 tens − 1 ten = 39 tens, so 392."
+              },
+              {
+                "kind": "choice",
+                "prompt": "595 + 10 =",
+                "choices": [
+                  "5,105",
+                  "605",
+                  "695",
+                  "596"
+                ],
+                "answer": 1,
+                "explain": "Nine tens plus one ten makes a new hundred."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "10 more than 290 is ___",
+                "answer": 300,
+                "explain": "29 tens + 1 ten = 30 tens."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-7-comparing-magnitudes",
           "title": "Number-Line Distance & Comparing",
           "difficulty": 2,
           "is_core": true,
@@ -231,7 +611,7 @@
             "space"
           ],
           "prerequisites": [
-            "math-1-1-base-ten-bundling"
+            "math-1-6-ten-more-less"
           ],
           "spark": {
             "hook": "Mission control spots three asteroids heading our way: 409 tonnes, 490 tonnes and 94 tonnes. Which one should the shields block first? The biggest, of course. But which is biggest?",
@@ -372,7 +752,228 @@
           "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?"
         },
         {
-          "slug": "math-1-3-alien-counting",
+          "slug": "math-1-8-number-line-estimation",
+          "title": "Estimating on the Empty Number Line",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "number_line",
+            "estimation"
+          ],
+          "interest_tags": [
+            "sports"
+          ],
+          "prerequisites": [
+            "math-1-7-comparing-magnitudes"
+          ],
+          "spark": {
+            "hook": "A long-jump pit is 0 to 10 metres. Where would you mark a 4-metre jump without a ruler?",
+            "concept": "On a number line, every number has a **place**, and the distance between numbers matters. To place a number, find the halfway point and other landmarks first. 250 sits halfway between 0 and 500; 750 sits three-quarters of the way to 1,000.",
+            "narration": "A long-jump pit is 0 to 10 metres. Where would you mark a 4-metre jump without a ruler? On a number line, every number has a place, and the distance between numbers matters. To place a number, find the halfway point and other landmarks first. 250 sits halfway between 0 and 500; 750 sits three-quarters of the way to 1,000.",
+            "parent_tip": "Ask 'how did you decide?' every time. Reasoning about halfway is the skill, not perfect accuracy.",
+            "cpa": {
+              "concrete": "Stretch a rope across the room labelled 0 and 100; stand where 30 would be.",
+              "pictorial": "Mark 0 and 1,000 on paper, then place 500, 250 and 900.",
+              "abstract": "Halfway landmarks make good estimates."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On a line from 0 to 100, about where is 48?",
+                "choices": [
+                  "near 0",
+                  "just before the middle",
+                  "near 100",
+                  "at the end"
+                ],
+                "answer": 1,
+                "explain": "50 is the middle; 48 is just before it."
+              },
+              {
+                "kind": "number",
+                "prompt": "What number is halfway between 300 and 400?",
+                "answer": 350,
+                "explain": "Half of the 100-gap is 50."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a line from 0 to 1,000, a dot is about one-quarter of the way. Best estimate?",
+                "choices": [
+                  "100",
+                  "250",
+                  "500",
+                  "750"
+                ],
+                "answer": 1,
+                "explain": "A quarter of 1,000 is 250."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What number is halfway between 0 and 600?",
+                "answer": 300,
+                "explain": "Half of 600."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-9-rounding-tens",
+          "title": "Rounding to the Nearest Ten",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rounding",
+            "estimation",
+            "number_line"
+          ],
+          "interest_tags": [
+            "shopping"
+          ],
+          "prerequisites": [
+            "math-1-8-number-line-estimation"
+          ],
+          "spark": {
+            "hook": "A toy costs $38. Your friend says 'about $40'. Another says 'about $30'. Who is closer, and how do you know?",
+            "concept": "**Rounding** finds the nearest friendly number. To round 38 to the nearest ten, find the tens it sits between (30 and 40) and see which is closer: 38 is 2 from 40 but 8 from 30, so it rounds to **40**. A number exactly in the middle (35) rounds **up** by convention.",
+            "narration": "A toy costs $38. Your friend says 'about $40'. Another says 'about $30'. Who is closer, and how do you know? Rounding finds the nearest friendly number. To round 38 to the nearest ten, find the tens it sits between (30 and 40) and see which is closer: 38 is 2 from 40 but 8 from 30, so it rounds to 40. A number exactly in the middle (35) rounds up by convention.",
+            "parent_tip": "Teach the number-line picture before the 'look at the ones' rule, so the rule makes sense.",
+            "cpa": {
+              "concrete": "Draw a 'rounding hill' from 30 up to the top at 35 and down to 40; roll a marble from 38.",
+              "pictorial": "Mark 30 and 40 on a number line and place 38.",
+              "abstract": "Look at the ones digit: 0–4 round down, 5–9 round up."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 63 to the nearest ten.",
+                "answer": 60,
+                "explain": "63 is 3 from 60 and 7 from 70."
+              },
+              {
+                "kind": "number",
+                "prompt": "Round 475 to the nearest ten.",
+                "answer": 480,
+                "explain": "Exactly halfway, so round up."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which numbers round to 50?",
+                "choices": [
+                  "44 and 56",
+                  "46 and 54",
+                  "40 and 59",
+                  "55 and 45"
+                ],
+                "answer": 1,
+                "explain": "Numbers from 45 up to 54 round to 50."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 82 to the nearest ten.",
+                "answer": 80,
+                "explain": "2 ones rounds down."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-10-rounding-hundreds",
+          "title": "Rounding to the Nearest Hundred",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "rounding",
+            "estimation"
+          ],
+          "interest_tags": [
+            "space",
+            "sports"
+          ],
+          "prerequisites": [
+            "math-1-9-rounding-tens"
+          ],
+          "spark": {
+            "hook": "812 fans came to the school concert. The newsletter says 'about 800 fans'. Is that fair, or should it say 900?",
+            "concept": "To round to the nearest **hundred**, find the hundreds a number sits between and see which is closer. 812 is between 800 and 900, and much closer to **800**. Look at the **tens** digit: 0–4 round down, 5–9 round up. 650 rounds up to 700.",
+            "narration": "812 fans came to the school concert. The newsletter says 'about 800 fans'. Is that fair, or should it say 900? To round to the nearest hundred, find the hundreds a number sits between and see which is closer. 812 is between 800 and 900, and much closer to 800. Look at the tens digit: 0–4 round down, 5–9 round up. 650 rounds up to 700.",
+            "parent_tip": "Ask why rounding helps: checking answers, quick budgets, headlines. Connect it to estimating sums later.",
+            "cpa": {
+              "concrete": "Mark 800 and 900 on a number line with 850 in the middle; place 812 and 870.",
+              "pictorial": "Compare distances: 812 − 800 = 12, 900 − 812 = 88.",
+              "abstract": "Tens digit decides when rounding to hundreds."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 349 to the nearest hundred.",
+                "answer": 300,
+                "explain": "4 tens is less than 5 tens, so round down."
+              },
+              {
+                "kind": "number",
+                "prompt": "Round 651 to the nearest hundred.",
+                "answer": 700,
+                "explain": "5 tens rounds up."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Rounded to the nearest hundred, which number becomes 500?",
+                "choices": [
+                  "438",
+                  "463",
+                  "551",
+                  "590"
+                ],
+                "answer": 1,
+                "explain": "463 is between 400 and 500 and closer to 500."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round 128 to the nearest hundred.",
+                "answer": 100,
+                "explain": "2 tens rounds down."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-11-alien-counting",
           "title": "Planet Pentar and the Beep-Bots",
           "difficulty": 4,
           "is_core": true,
@@ -519,7 +1120,7 @@
           "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?"
         },
         {
-          "slug": "math-1-4-digit-detective",
+          "slug": "math-1-12-digit-detective",
           "title": "Stretch: Digit Detective",
           "difficulty": 5,
           "is_core": false,
@@ -534,7 +1135,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "math-1-2-comparing-magnitudes"
+            "math-1-7-comparing-magnitudes"
           ],
           "spark": {
             "hook": "A mystery number has left clues all over the crime scene. Only a Digit Detective can catch it.",
@@ -586,6 +1187,80 @@
                 "prompt": "A 3-digit number has all three digits the same, and they add up to 12. What is it?",
                 "answer": 444,
                 "explain": "12 ÷ 3 = 4, so 444."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-1-13-roman-numerals",
+          "title": "Roman Numerals",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "roman_numerals",
+            "number_systems",
+            "place_value"
+          ],
+          "interest_tags": [
+            "history",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-1-11-alien-counting"
+          ],
+          "spark": {
+            "hook": "Clock faces, movie credits and the Super Bowl still use Roman numerals. How did Romans write 49 without a zero?",
+            "concept": "Romans used letters: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000**. Values add up (XVI = 16), but a smaller letter **before** a bigger one subtracts (IV = 4, XL = 40). Roman numerals have **no place value and no zero**, which made arithmetic very hard.",
+            "narration": "Clock faces, movie credits and the Super Bowl still use Roman numerals. How did Romans write 49 without a zero? Romans used letters: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000. Values add up (XVI = 16), but a smaller letter before a bigger one subtracts (IV = 4, XL = 40). Roman numerals have no place value and no zero, which made arithmetic very hard.",
+            "parent_tip": "Compare it with our base-10 system. Why might place value and zero have won?"
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "What number is XXVII?",
+                "answer": 27,
+                "explain": "X + X + V + I + I = 10 + 10 + 5 + 1 + 1."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How do Romans write 9?",
+                "choices": [
+                  "VIIII",
+                  "IX",
+                  "XI",
+                  "IIX"
+                ],
+                "answer": 1,
+                "explain": "One before ten means 10 − 1."
+              },
+              {
+                "kind": "number",
+                "prompt": "What number is CXLIV?",
+                "answer": 144,
+                "explain": "C = 100, XL = 40, IV = 4."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "XL means",
+                "choices": [
+                  "60",
+                  "40",
+                  "15",
+                  "90"
+                ],
+                "answer": 1,
+                "explain": "X before L means 50 − 10."
               }
             ]
           },
@@ -698,7 +1373,7 @@
     {
       "slug": "math-2-addition-strategies",
       "title": "Addition Strategies & Bar Models",
-      "summary": "Friendly Numbers. Radar for Friendly Pairs. Bar-Model Builders.",
+      "summary": "Doubles & Near Doubles. Make a Ten. Friendly Numbers. Radar for Friendly Pairs. Split It! Tens and Ones. Jumping on the Number Line. Adding Three or More Numbers. Column Addition. Column Addition with Regrouping. Adding Hundreds in Your Head. Estimating Sums. Bar-Model Builders. Magic Squares.",
       "big_idea": "Numbers can be moved, split and regrouped without changing the total, so pick the friendliest path.",
       "quarter": 1,
       "standards": [
@@ -725,7 +1400,149 @@
       ],
       "pearls": [
         {
-          "slug": "math-2-1-mental-compensation",
+          "slug": "math-2-1-doubles-near-doubles",
+          "title": "Doubles & Near Doubles",
+          "difficulty": 1,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition_facts",
+            "doubles",
+            "mental_math"
+          ],
+          "interest_tags": [
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Everyone knows 7 + 7 = 14. So why do so many people count on their fingers for 7 + 8?",
+            "concept": "**Doubles** (6 + 6, 25 + 25) are easy to remember. A **near double** is one more or one less: 7 + 8 = double 7 + 1 = **15**. Big doubles work too: 40 + 41 = 80 + 1 = 81. Using a fact you know to find one you don't is real mathematical thinking.",
+            "narration": "Everyone knows 7 + 7 = 14. So why do so many people count on their fingers for 7 + 8? Doubles (6 + 6, 25 + 25) are easy to remember. A near double is one more or one less: 7 + 8 = double 7 + 1 = 15. Big doubles work too: 40 + 41 = 80 + 1 = 81. Using a fact you know to find one you don't is real mathematical thinking.",
+            "parent_tip": "Ask 'which double helps?' rather than 'what's the answer?'. The strategy is the lesson.",
+            "cpa": {
+              "concrete": "Build 7 and 8 with cubes; snap off the extra 1 to show double 7 plus 1.",
+              "pictorial": "Draw domino pairs: a double and its near-double neighbour.",
+              "abstract": "7 + 8 = 7 + 7 + 1."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Use a double: 9 + 8 = ?",
+                "answer": 17,
+                "explain": "Double 8 is 16, plus 1."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which double helps with 35 + 36?",
+                "choices": [
+                  "30 + 30",
+                  "35 + 35",
+                  "36 + 40",
+                  "3 + 3"
+                ],
+                "answer": 1,
+                "explain": "Double 35 is 70, plus 1 is 71."
+              },
+              {
+                "kind": "number",
+                "prompt": "50 + 49 = ?",
+                "answer": 99,
+                "explain": "Double 50 is 100, minus 1."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "6 + 7 = ?",
+                "answer": 13,
+                "explain": "Double 6 plus 1."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-2-make-a-ten",
+          "title": "Make a Ten",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition_facts",
+            "bridging_ten",
+            "mental_math"
+          ],
+          "interest_tags": [
+            "games"
+          ],
+          "prerequisites": [
+            "math-2-1-doubles-near-doubles"
+          ],
+          "spark": {
+            "hook": "The number 10 is the best friend of every adder. How can you turn 8 + 5 into a 'ten problem'?",
+            "concept": "To **make a ten**, borrow from one number to fill the other up to 10. 8 + 5: take 2 from the 5 to make 8 into 10, leaving 3, so 10 + 3 = **13**. The same move bridges any ten: 38 + 5 = 40 + 3 = **43**.",
+            "narration": "The number 10 is the best friend of every adder. How can you turn 8 + 5 into a 'ten problem'? To make a ten, borrow from one number to fill the other up to 10. 8 + 5: take 2 from the 5 to make 8 into 10, leaving 3, so 10 + 3 = 13. The same move bridges any ten: 38 + 5 = 40 + 3 = 43.",
+            "parent_tip": "Ten-frames printed on paper with beans as counters are perfect. This strategy is a Singapore favourite.",
+            "cpa": {
+              "concrete": "Fill a ten-frame with 8 counters, then add 5 more: watch 2 fill the frame.",
+              "pictorial": "Draw the ten-frame and split the 5 into 2 and 3.",
+              "abstract": "8 + 5 = 8 + 2 + 3 = 10 + 3."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Make a ten: 9 + 6 = ?",
+                "answer": 15,
+                "explain": "9 + 1 = 10, then 10 + 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "To make a ten in 7 + 6, split the 6 into",
+                "choices": [
+                  "4 and 2",
+                  "3 and 3",
+                  "5 and 1",
+                  "6 and 0"
+                ],
+                "answer": 1,
+                "explain": "7 needs 3 to make 10."
+              },
+              {
+                "kind": "number",
+                "prompt": "47 + 8 = ?",
+                "answer": 55,
+                "explain": "47 + 3 = 50, then 50 + 5."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 + 7 = ?",
+                "answer": 15,
+                "explain": "8 + 2 = 10, then 10 + 5."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-3-mental-compensation",
           "title": "Friendly Numbers",
           "difficulty": 3,
           "is_core": true,
@@ -851,7 +1668,7 @@
           "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198."
         },
         {
-          "slug": "math-2-2-friendly-pairs",
+          "slug": "math-2-4-friendly-pairs",
           "title": "Radar for Friendly Pairs",
           "difficulty": 3,
           "is_core": true,
@@ -867,7 +1684,7 @@
             "space"
           ],
           "prerequisites": [
-            "math-2-1-mental-compensation"
+            "math-2-3-mental-compensation"
           ],
           "spark": {
             "hook": "A long chain like 17 + 26 + 13 + 4 looks like hard work. Turn on your radar and look for numbers that want to be partners.",
@@ -947,7 +1764,517 @@
           "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?"
         },
         {
-          "slug": "math-2-3-bar-models",
+          "slug": "math-2-5-split-strategy",
+          "title": "Split It! Tens and Ones",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "place_value",
+            "mental_math"
+          ],
+          "interest_tags": [
+            "sports"
+          ],
+          "prerequisites": [
+            "math-2-4-friendly-pairs"
+          ],
+          "spark": {
+            "hook": "Two teams scored 46 and 37 points. Can you add them in your head by taking them apart?",
+            "concept": "The **split strategy** adds tens to tens and ones to ones, then combines: 46 + 37 → 40 + 30 = 70 and 6 + 7 = 13, so 70 + 13 = **83**. It works because of place value: we're just re-packaging the same amount.",
+            "narration": "Two teams scored 46 and 37 points. Can you add them in your head by taking them apart? The split strategy adds tens to tens and ones to ones, then combines: 46 + 37 → 40 + 30 = 70 and 6 + 7 = 13, so 70 + 13 = 83. It works because of place value: we're just re-packaging the same amount.",
+            "parent_tip": "Insist he says the tens as 'forty plus thirty', not 'four plus three', so the value stays visible.",
+            "cpa": {
+              "concrete": "Build both numbers with rods and stones; push all rods together, then all stones.",
+              "pictorial": "Draw the split as a tree: 46 → 40 and 6.",
+              "abstract": "(40 + 30) + (6 + 7) = 70 + 13 = 83."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "52 + 36 = ?",
+                "answer": 88,
+                "explain": "50 + 30 = 80, 2 + 6 = 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "68 + 25 = ?",
+                "answer": 93,
+                "explain": "60 + 20 = 80, 8 + 5 = 13, 80 + 13 = 93."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 45 + 38, what are the tens added together?",
+                "choices": [
+                  "4 + 3",
+                  "40 + 30",
+                  "45 + 30",
+                  "5 + 8"
+                ],
+                "answer": 1,
+                "explain": "Tens are worth 40 and 30."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "34 + 45 = ?",
+                "answer": 79,
+                "explain": "70 + 9."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-6-jump-strategy",
+          "title": "Jumping on the Number Line",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "number_line",
+            "mental_math"
+          ],
+          "interest_tags": [
+            "sports",
+            "animals"
+          ],
+          "prerequisites": [
+            "math-2-5-split-strategy"
+          ],
+          "spark": {
+            "hook": "A kangaroo starts at 57 and makes a jump of 30, then a jump of 8. Where does it land?",
+            "concept": "The **jump strategy** keeps the first number whole and jumps along the number line: first by tens, then by ones. 57 + 38: 57 → 87 (jump 30) → 95 (jump 8). You can also jump to a friendly ten first: 87 → 90 → 95.",
+            "narration": "A kangaroo starts at 57 and makes a jump of 30, then a jump of 8. Where does it land? The jump strategy keeps the first number whole and jumps along the number line: first by tens, then by ones. 57 + 38: 57 → 87 (jump 30) → 95 (jump 8). You can also jump to a friendly ten first: 87 → 90 → 95.",
+            "parent_tip": "Ask him to compare split and jump on the same problem. Which felt easier, and why?",
+            "cpa": {
+              "concrete": "Hop along a floor number line made of tape.",
+              "pictorial": "Draw an empty number line with arcs for each jump.",
+              "abstract": "57 + 30 + 8 = 95."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Start at 64, jump 20, then jump 7. Where do you land?",
+                "answer": 91,
+                "explain": "64 + 20 = 84, + 7 = 91."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the jumps for 45 + 27",
+                "items": [
+                  "Start at 45",
+                  "Jump 20 to 65",
+                  "Jump 5 to 70",
+                  "Jump 2 to 72"
+                ],
+                "explain": "Tens, then to a friendly ten, then the rest."
+              },
+              {
+                "kind": "number",
+                "prompt": "238 + 50 = ?",
+                "answer": 288,
+                "explain": "Five jumps of ten from 238."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "76 + 19 = ?",
+                "answer": 95,
+                "explain": "Jump 20 to 96, back 1."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-7-adding-three-numbers",
+          "title": "Adding Three or More Numbers",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "commutative",
+            "associative"
+          ],
+          "interest_tags": [
+            "shopping"
+          ],
+          "prerequisites": [
+            "math-2-6-jump-strategy"
+          ],
+          "spark": {
+            "hook": "A shopping basket has items costing 17, 25 and 3 dollars. Is there a smart order to add them?",
+            "concept": "When adding several numbers, the **order and grouping don't change the total**. So look for pairs that make friendly numbers: 17 + 25 + 3 → (17 + 3) + 25 = 20 + 25 = **45**. Mathematicians call these the **commutative** and **associative** properties.",
+            "narration": "A shopping basket has items costing 17, 25 and 3 dollars. Is there a smart order to add them? When adding several numbers, the order and grouping don't change the total. So look for pairs that make friendly numbers: 17 + 25 + 3 → (17 + 3) + 25 = 20 + 25 = 45. Mathematicians call these the commutative and associative properties.",
+            "parent_tip": "Ask him to explain why the total doesn't change when the order does. Moving piles around is the proof.",
+            "cpa": {
+              "concrete": "Put three piles of beans on the table and combine them in different orders.",
+              "pictorial": "Circle the pair that makes a ten or a hundred.",
+              "abstract": "a + b + c = (a + c) + b."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "16 + 9 + 4 = ?",
+                "answer": 29,
+                "explain": "16 + 4 = 20, + 9."
+              },
+              {
+                "kind": "number",
+                "prompt": "35 + 48 + 65 = ?",
+                "answer": 148,
+                "explain": "35 + 65 = 100, + 48."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which pair should you add first in 27 + 14 + 13?",
+                "choices": [
+                  "27 + 14",
+                  "27 + 13",
+                  "14 + 13",
+                  "It doesn't help"
+                ],
+                "answer": 1,
+                "explain": "27 + 13 = 40, a friendly number."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 + 7 + 2 + 3 = ?",
+                "answer": 20,
+                "explain": "Two pairs make 10 each."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-8-column-addition",
+          "title": "Column Addition",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "written_method",
+            "place_value"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-2-7-adding-three-numbers"
+          ],
+          "spark": {
+            "hook": "People have added numbers in neat columns for hundreds of years. Why line them up?",
+            "concept": "In **column addition**, digits are lined up by place: ones under ones, tens under tens, hundreds under hundreds. Add each column, **starting with the ones**. Lining up matters: 324 + 51 means 4 + 1 ones, 2 + 5 tens and 3 hundreds, giving **375**.",
+            "narration": "People have added numbers in neat columns for hundreds of years. Why line them up? In column addition, digits are lined up by place: ones under ones, tens under tens, hundreds under hundreds. Add each column, starting with the ones. Lining up matters: 324 + 51 means 4 + 1 ones, 2 + 5 tens and 3 hundreds, giving 375.",
+            "parent_tip": "Squared paper keeps columns straight. The classic mistake is lining up on the left, so check that first.",
+            "cpa": {
+              "concrete": "Build 324 and 51 with crates, rods and stones in a place-value mat.",
+              "pictorial": "Write the numbers in a grid with place headings H, T, O.",
+              "abstract": "Add ones, then tens, then hundreds."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "432 + 215 = ?",
+                "answer": 647,
+                "explain": "2 + 5 = 7, 3 + 1 = 4, 4 + 2 = 6."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why must the digits be lined up by place?",
+                "choices": [
+                  "It looks tidy",
+                  "So we add ones to ones and tens to tens",
+                  "So the answer is bigger",
+                  "It doesn't matter"
+                ],
+                "answer": 1,
+                "explain": "Each column is one place value."
+              },
+              {
+                "kind": "number",
+                "prompt": "603 + 85 = ?",
+                "answer": 688,
+                "explain": "3 + 5 = 8, 0 + 8 = 8, 6 hundreds."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "251 + 437 = ?",
+                "answer": 688,
+                "explain": "No regrouping needed."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-9-column-addition-regrouping",
+          "title": "Column Addition with Regrouping",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "regrouping",
+            "written_method"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-2-8-column-addition"
+          ],
+          "spark": {
+            "hook": "In 58 + 27 the ones make 15. You can't write 15 in one column. What happens to the extra ten?",
+            "concept": "When a column adds up to **10 or more**, bundle ten of them and **carry** (regroup) one to the next column. 58 + 27: 8 + 7 = 15 ones → write 5, regroup 1 ten. Tens: 5 + 2 + 1 = 8 tens. Answer **85**. It's Captain Bundle's rule written on paper.",
+            "narration": "In 58 + 27 the ones make 15. You can't write 15 in one column. What happens to the extra ten? When a column adds up to 10 or more, bundle ten of them and carry (regroup) one to the next column. 58 + 27: 8 + 7 = 15 ones → write 5, regroup 1 ten. Tens: 5 + 2 + 1 = 8 tens. Answer 85. It's Captain Bundle's rule written on paper.",
+            "parent_tip": "Always ask 'what does that little 1 mean?' The answer should be 'one ten', not just 'carry the one'.",
+            "cpa": {
+              "concrete": "Add 58 and 27 with rods and stones; trade 10 stones for a rod.",
+              "pictorial": "Draw the trade as a little 1 above the tens column.",
+              "abstract": "15 ones = 1 ten + 5 ones."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "67 + 26 = ?",
+                "answer": 93,
+                "explain": "7 + 6 = 13: write 3, regroup 1 ten. 6 + 2 + 1 = 9 tens."
+              },
+              {
+                "kind": "number",
+                "prompt": "348 + 275 = ?",
+                "answer": 623,
+                "explain": "Regroup in the ones and in the tens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 456 + 37, the small 1 written above the tens column stands for",
+                "choices": [
+                  "one",
+                  "one ten",
+                  "one hundred",
+                  "a mistake"
+                ],
+                "answer": 1,
+                "explain": "6 + 7 = 13 ones = 1 ten and 3 ones."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "129 + 64 = ?",
+                "answer": 193,
+                "explain": "9 + 4 = 13 ones."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-10-adding-hundreds",
+          "title": "Adding Hundreds in Your Head",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "addition",
+            "mental_math",
+            "place_value"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "math-2-9-column-addition-regrouping"
+          ],
+          "spark": {
+            "hook": "A rocket climbs 400 km, then 350 km more. Can you add without paper?",
+            "concept": "Mental addition with hundreds uses the same strategies: add hundreds first (400 + 300 = 700), then the rest (+ 50) to get **750**. For 298 + 145, use compensation: 300 + 145 = 445, then take back 2 to get **443**.",
+            "narration": "A rocket climbs 400 km, then 350 km more. Can you add without paper? Mental addition with hundreds uses the same strategies: add hundreds first (400 + 300 = 700), then the rest (+ 50) to get 750. For 298 + 145, use compensation: 300 + 145 = 445, then take back 2 to get 443.",
+            "parent_tip": "Mix strategies on purpose. Ask him to choose the best strategy before solving.",
+            "cpa": {
+              "concrete": "Use crates and rods to add 400 + 350.",
+              "pictorial": "Draw jumps of 100 on a number line from 0 to 1,000.",
+              "abstract": "298 + 145 = 300 + 145 − 2."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "500 + 270 = ?",
+                "answer": 770,
+                "explain": "5 hundreds + 2 hundreds + 70."
+              },
+              {
+                "kind": "number",
+                "prompt": "399 + 226 = ?",
+                "answer": 625,
+                "explain": "400 + 226 = 626, minus 1."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Best first step for 450 + 350?",
+                "choices": [
+                  "add the ones",
+                  "add 400 + 300 and 50 + 50",
+                  "count by ones",
+                  "use fingers"
+                ],
+                "answer": 1,
+                "explain": "700 + 100 = 800."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "600 + 125 = ?",
+                "answer": 725,
+                "explain": "Hundreds first."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-11-estimating-sums",
+          "title": "Estimating Sums",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "estimation",
+            "rounding",
+            "addition"
+          ],
+          "interest_tags": [
+            "shopping"
+          ],
+          "prerequisites": [
+            "math-2-10-adding-hundreds"
+          ],
+          "spark": {
+            "hook": "You have $100 and want items costing $38, $27 and $41. Before paying, can you tell if you have enough?",
+            "concept": "An **estimate** is a quick, sensible answer. Round each number to a friendly ten, then add: 38 + 27 + 41 → 40 + 30 + 40 = **110**. That's more than $100, so you may be short! Estimates also catch mistakes: if you calculate 38 + 27 = 155, the estimate 70 tells you something went wrong.",
+            "narration": "You have $100 and want items costing $38, $27 and $41. Before paying, can you tell if you have enough? An estimate is a quick, sensible answer. Round each number to a friendly ten, then add: 38 + 27 + 41 → 40 + 30 + 40 = 110. That's more than $100, so you may be short! Estimates also catch mistakes: if you calculate 38 + 27 = 155, the estimate 70 tells you something went wrong.",
+            "parent_tip": "Make 'estimate first' a habit on every addition this week. It's the most useful skill in the chapter.",
+            "cpa": {
+              "concrete": "Shop with price tags: estimate the total, then add exactly.",
+              "pictorial": "Write estimate and exact answer side by side.",
+              "abstract": "Round, add, compare."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Round each to the nearest ten and add: 42 + 37. Estimated total?",
+                "answer": 80,
+                "explain": "40 + 40."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Sam says 59 + 32 = 191. Which estimate shows he's wrong?",
+                "choices": [
+                  "60 + 30 = 90",
+                  "50 + 30 = 80",
+                  "100 + 100 = 200",
+                  "5 + 3 = 8"
+                ],
+                "answer": 0,
+                "explain": "The real answer is about 90, not 191."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Items cost $48, $21 and $29. Is $100 enough?",
+                "choices": [
+                  "Yes, it's about $100 and exactly $98",
+                  "No, it's about $200",
+                  "No, it's $110",
+                  "Can't tell"
+                ],
+                "answer": 0,
+                "explain": "50 + 20 + 30 = 100; exactly 98."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Estimate 71 + 18 by rounding to tens.",
+                "answer": 90,
+                "explain": "70 + 20."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-2-12-bar-models",
           "title": "Bar-Model Builders",
           "difficulty": 3,
           "is_core": true,
@@ -1043,6 +2370,74 @@
           },
           "depth": "full",
           "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight."
+        },
+        {
+          "slug": "math-2-13-magic-squares",
+          "title": "Magic Squares",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "addition",
+            "logic",
+            "puzzles"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "history"
+          ],
+          "prerequisites": [
+            "math-2-12-bar-models"
+          ],
+          "spark": {
+            "hook": "A legend says a turtle came out of a Chinese river with a 3×3 grid of numbers on its shell. Every row, column and diagonal added up to 15!",
+            "concept": "In a **magic square** every row, column and diagonal has the same **magic sum**. The Lo Shu square uses 1–9 with sum 15 and 5 in the centre. Solving one uses addition, reasoning and checking every line.",
+            "narration": "A legend says a turtle came out of a Chinese river with a 3×3 grid of numbers on its shell. Every row, column and diagonal added up to 15! In a magic square every row, column and diagonal has the same magic sum. The Lo Shu square uses 1–9 with sum 15 and 5 in the centre. Solving one uses addition, reasoning and checking every line.",
+            "parent_tip": "Give him nine numbered cards to slide around. Working out why 5 must be in the middle is a lovely proof."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "In a 3×3 magic square using 1 to 9, what is the magic sum?",
+                "answer": 15,
+                "explain": "1 + 2 + … + 9 = 45, shared by 3 rows."
+              },
+              {
+                "kind": "number",
+                "prompt": "A row has 8, 1 and ___. The magic sum is 15. Missing number?",
+                "answer": 6,
+                "explain": "15 − 9."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which number belongs in the centre of the 1-to-9 magic square?",
+                "choices": [
+                  "1",
+                  "5",
+                  "9",
+                  "7"
+                ],
+                "answer": 1,
+                "explain": "It's in four lines; 5 is the middle number."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Column: 4, 9, ___ with magic sum 15.",
+                "answer": 2,
+                "explain": "15 − 13."
+              }
+            ]
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [
@@ -1099,7 +2494,7 @@
     {
       "slug": "math-3-subtraction-comparison",
       "title": "Subtraction & Comparison Bar Models",
-      "summary": "Counting Up (The Shopkeeper's Trick). Subtracting in Friendly Chunks. Comparison Bar Models (More Than / Fewer Than).",
+      "summary": "Fact Families. Subtracting Tens & Hundreds. Counting Up (The Shopkeeper's Trick). Subtracting in Friendly Chunks. Constant Difference. Comparison Bar Models (More Than / Fewer Than). Column Subtraction. Column Subtraction with Regrouping. Checking with the Inverse. Two-Step Word Problems. Estimating Differences. Digit-Reversal Puzzles.",
       "big_idea": "Subtraction is a distance. You can count up, take away, or compare, and the gap stays the same.",
       "quarter": 2,
       "standards": [
@@ -1126,7 +2521,158 @@
       ],
       "pearls": [
         {
-          "slug": "math-3-1-counting-up",
+          "slug": "math-3-1-fact-families-add-sub",
+          "title": "Fact Families",
+          "difficulty": 1,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "inverse_operations",
+            "fact_families"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Three numbers live in a house: 8, 5 and 13. They can make four different number sentences. What are they?",
+            "concept": "Addition and subtraction are **inverse** operations: one undoes the other. The family 5, 8, 13 gives 5 + 8 = 13, 8 + 5 = 13, 13 − 8 = 5 and 13 − 5 = 8. If you know one fact, you know the whole family.",
+            "narration": "Three numbers live in a house: 8, 5 and 13. They can make four different number sentences. What are they? Addition and subtraction are inverse operations: one undoes the other. The family 5, 8, 13 gives 5 + 8 = 13, 8 + 5 = 13, 13 − 8 = 5 and 13 − 5 = 8. If you know one fact, you know the whole family.",
+            "parent_tip": "Number-bond triangles (whole at top, parts below) make missing-number problems easy later.",
+            "cpa": {
+              "concrete": "Make 13 with two colours of cubes (5 red, 8 blue); cover one colour to show subtraction.",
+              "pictorial": "Draw a number-bond triangle: 13 at the top, 5 and 8 below.",
+              "abstract": "Write all four sentences of the family."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which belongs in the 6, 9, 15 family?",
+                "choices": [
+                  "15 + 6 = 21",
+                  "15 − 9 = 6",
+                  "9 − 6 = 3",
+                  "6 + 15 = 21"
+                ],
+                "answer": 1,
+                "explain": "The whole is 15; the parts are 6 and 9."
+              },
+              {
+                "kind": "number",
+                "prompt": "14 − 6 = ? (Think: 6 + ? = 14)",
+                "answer": 8,
+                "explain": "6 + 8 = 14."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort into the 7, 9, 16 family or not",
+                "buckets": [
+                  {
+                    "label": "In the family",
+                    "items": [
+                      "16 − 7 = 9",
+                      "9 + 7 = 16"
+                    ]
+                  },
+                  {
+                    "label": "Not in the family",
+                    "items": [
+                      "9 − 7 = 2",
+                      "16 + 9 = 25"
+                    ]
+                  }
+                ],
+                "explain": "Only sentences using 7, 9 and 16."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "17 − 8 = ?",
+                "answer": 9,
+                "explain": "8 + 9 = 17."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-2-subtracting-tens-hundreds",
+          "title": "Subtracting Tens & Hundreds",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "mental_math",
+            "place_value"
+          ],
+          "interest_tags": [
+            "games"
+          ],
+          "prerequisites": [
+            "math-3-1-fact-families-add-sub"
+          ],
+          "spark": {
+            "hook": "You have 760 game coins and spend 300, then 40. Can you track your coins without paper?",
+            "concept": "Taking away **tens** changes only the tens digit, and taking away **hundreds** changes only the hundreds digit, unless you cross a boundary. 760 − 300 = 460, and 460 − 40 = **420**. For 503 − 10, open a hundred: 50 tens − 1 ten = 49 tens, so **493**.",
+            "narration": "You have 760 game coins and spend 300, then 40. Can you track your coins without paper? Taking away tens changes only the tens digit, and taking away hundreds changes only the hundreds digit, unless you cross a boundary. 760 − 300 = 460, and 460 − 40 = 420. For 503 − 10, open a hundred: 50 tens − 1 ten = 49 tens, so 493.",
+            "parent_tip": "Practise crossing a hundred (305 − 10) until it's easy. It prepares column subtraction.",
+            "cpa": {
+              "concrete": "Remove crates and rods from a built number.",
+              "pictorial": "Count back on a number line by 100s and 10s.",
+              "abstract": "Only the hundreds (or tens) digit changes, unless you cross."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "850 − 400 = ?",
+                "answer": 450,
+                "explain": "8 hundreds − 4 hundreds."
+              },
+              {
+                "kind": "number",
+                "prompt": "372 − 50 = ?",
+                "answer": 322,
+                "explain": "7 tens − 5 tens = 2 tens."
+              },
+              {
+                "kind": "number",
+                "prompt": "406 − 20 = ?",
+                "answer": 386,
+                "explain": "Open a hundred: 40 tens − 2 tens = 38 tens."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "930 − 200 = ?",
+                "answer": 730,
+                "explain": "Hundreds digit drops by 2."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-3-counting-up",
           "title": "Counting Up (The Shopkeeper's Trick)",
           "difficulty": 3,
           "is_core": true,
@@ -1141,7 +2687,9 @@
             "food",
             "markets"
           ],
-          "prerequisites": [],
+          "prerequisites": [
+            "math-3-2-subtracting-tens-hundreds"
+          ],
           "spark": {
             "hook": "Shopkeepers rarely subtract. When you pay $1.00 for a 67¢ treat, they count up: 'seventy, eighty, ninety, one dollar.'",
             "concept": "Subtraction is really just **measuring the gap** between two numbers. Instead of borrowing across zeros in `100 - 67`, hop UP from 67 to 70 (+3) and from 70 to 100 (+30). Total gap = `33`!",
@@ -1215,7 +2763,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-3-2-subtracting-in-friendly-chunks",
+          "slug": "math-3-4-subtracting-in-friendly-chunks",
           "title": "Subtracting in Friendly Chunks",
           "difficulty": 3,
           "is_core": true,
@@ -1228,7 +2776,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-3-1-counting-up"
+            "math-3-3-counting-up"
           ],
           "spark": {
             "hook": "94 − 38 looks scary. Chop the 38 into friendly chunks and it falls apart.",
@@ -1293,7 +2841,79 @@
           "depth": "full"
         },
         {
-          "slug": "math-3-3-comparison-bar-models",
+          "slug": "math-3-5-constant-difference",
+          "title": "Constant Difference",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "mental_math",
+            "difference"
+          ],
+          "interest_tags": [
+            "family"
+          ],
+          "prerequisites": [
+            "math-3-4-subtracting-in-friendly-chunks"
+          ],
+          "spark": {
+            "hook": "Mum is 31 years older than you. In 5 years, how much older will she be? Still 31! Can that trick make subtraction easier?",
+            "concept": "The **difference** between two numbers stays the same if you add (or subtract) the same amount to **both**. So 83 − 29 = 84 − 30 = **54**. Shift both numbers so the second one is friendly. It's like two people walking together: the gap never changes.",
+            "narration": "Mum is 31 years older than you. In 5 years, how much older will she be? Still 31! Can that trick make subtraction easier? The difference between two numbers stays the same if you add (or subtract) the same amount to both. So 83 − 29 = 84 − 30 = 54. Shift both numbers so the second one is friendly. It's like two people walking together: the gap never changes.",
+            "parent_tip": "The age example is the best explanation. Keep coming back to it.",
+            "cpa": {
+              "concrete": "Two cube towers of 8 and 3; add 2 to each and compare the gap.",
+              "pictorial": "Show both numbers sliding along a number line together.",
+              "abstract": "83 − 29 = 84 − 30."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "62 − 19 = 63 − 20 = ?",
+                "answer": 43,
+                "explain": "Add 1 to both."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the same as 300 − 198?",
+                "choices": [
+                  "300 − 200",
+                  "302 − 200",
+                  "298 − 200",
+                  "300 − 2"
+                ],
+                "answer": 1,
+                "explain": "Add 2 to both numbers."
+              },
+              {
+                "kind": "number",
+                "prompt": "105 − 97 = ?",
+                "answer": 8,
+                "explain": "108 − 100 = 8."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "71 − 48 = ?",
+                "answer": 23,
+                "explain": "73 − 50."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-6-comparison-bar-models",
           "title": "Comparison Bar Models (More Than / Fewer Than)",
           "difficulty": 4,
           "is_core": true,
@@ -1308,7 +2928,7 @@
             "games"
           ],
           "prerequisites": [
-            "math-3-2-subtracting-in-friendly-chunks"
+            "math-3-5-constant-difference"
           ],
           "spark": {
             "hook": "'Ben has 19 more than Aria.' Many kids add 64 + 19 straight away. Draw the bars and the trick disappears.",
@@ -1366,6 +2986,448 @@
                 "prompt": "Zoe has 72 shells, 15 more than Kai. How many does Kai have?",
                 "answer": 57,
                 "explain": "72 − 15 = 57."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-7-column-subtraction",
+          "title": "Column Subtraction",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "written_method",
+            "place_value"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-3-6-comparison-bar-models"
+          ],
+          "spark": {
+            "hook": "Big subtractions like 785 − 342 look scary. What if you only ever had to subtract one column at a time?",
+            "concept": "In **column subtraction**, line up places and subtract each column, **starting with the ones**: 785 − 342 → 5 − 2 = 3 ones, 8 − 4 = 4 tens, 7 − 3 = 4 hundreds, so **443**. The top number is the whole; you're taking a part away from each place.",
+            "narration": "Big subtractions like 785 − 342 look scary. What if you only ever had to subtract one column at a time? In column subtraction, line up places and subtract each column, starting with the ones: 785 − 342 → 5 − 2 = 3 ones, 8 − 4 = 4 tens, 7 − 3 = 4 hundreds, so 443. The top number is the whole; you're taking a part away from each place.",
+            "parent_tip": "Before any calculation, have him estimate: about 800 − 300 = 500.",
+            "cpa": {
+              "concrete": "Build 785 with crates, rods and stones; remove 342 place by place.",
+              "pictorial": "Write both numbers on squared paper under H, T, O.",
+              "abstract": "Subtract ones, then tens, then hundreds."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "896 − 254 = ?",
+                "answer": 642,
+                "explain": "6 − 4, 9 − 5, 8 − 2."
+              },
+              {
+                "kind": "number",
+                "prompt": "579 − 46 = ?",
+                "answer": 533,
+                "explain": "Line up the ones: 9 − 6, 7 − 4, 5 hundreds."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In column subtraction you start with the",
+                "choices": [
+                  "hundreds",
+                  "ones",
+                  "biggest digit",
+                  "top left"
+                ],
+                "answer": 1,
+                "explain": "Ones first, so regrouping can flow left later."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "648 − 135 = ?",
+                "answer": 513,
+                "explain": "No regrouping needed."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-8-column-subtraction-regrouping",
+          "title": "Column Subtraction with Regrouping",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "regrouping",
+            "written_method"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-3-7-column-subtraction"
+          ],
+          "spark": {
+            "hook": "In 52 − 27, you can't take 7 ones from 2 ones. Captain Bundle has a solution in the cargo bay. What is it?",
+            "concept": "When the top digit is too small, **regroup**: open one ten into 10 ones. 52 − 27: 5 tens 2 ones becomes 4 tens 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. Answer **25**. The number hasn't changed, only how it's packaged.",
+            "narration": "In 52 − 27, you can't take 7 ones from 2 ones. Captain Bundle has a solution in the cargo bay. What is it? When the top digit is too small, regroup: open one ten into 10 ones. 52 − 27: 5 tens 2 ones becomes 4 tens 12 ones. 12 − 7 = 5 ones; 4 − 2 = 2 tens. Answer 25. The number hasn't changed, only how it's packaged.",
+            "parent_tip": "The common error is 'smaller from bigger' (7 − 2 = 5). Ask: are we taking away 7 or 2?",
+            "cpa": {
+              "concrete": "Build 52 with rods and stones; open a rod into 10 stones before subtracting.",
+              "pictorial": "Cross out the 5, write 4, and write 12 in the ones.",
+              "abstract": "52 = 40 + 12."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "63 − 28 = ?",
+                "answer": 35,
+                "explain": "Regroup: 5 tens 13 ones. 13 − 8 = 5; 5 − 2 = 3."
+              },
+              {
+                "kind": "number",
+                "prompt": "524 − 167 = ?",
+                "answer": 357,
+                "explain": "Regroup in the ones and the tens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A student writes 74 − 38 = 44. What mistake did they make?",
+                "choices": [
+                  "Added instead",
+                  "Subtracted 4 from 8 instead of regrouping",
+                  "Forgot the tens",
+                  "Nothing"
+                ],
+                "answer": 1,
+                "explain": "8 − 4 is the wrong way round; regroup to 14 − 8 = 6. The answer is 36."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "81 − 46 = ?",
+                "answer": 35,
+                "explain": "7 tens 11 ones minus 4 tens 6 ones."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-9-checking-inverse",
+          "title": "Checking with the Inverse",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "subtraction",
+            "inverse_operations",
+            "checking"
+          ],
+          "interest_tags": [
+            "detective"
+          ],
+          "prerequisites": [
+            "math-3-8-column-subtraction-regrouping"
+          ],
+          "spark": {
+            "hook": "You worked out 403 − 178 = 225. How could you prove it's right without doing it again?",
+            "concept": "Because addition undoes subtraction, you can **check** any subtraction by adding: if 403 − 178 = 225, then 225 + 178 must equal **403**. If it doesn't, find the mistake. Checking with the inverse is what careful mathematicians do.",
+            "narration": "You worked out 403 − 178 = 225. How could you prove it's right without doing it again? Because addition undoes subtraction, you can check any subtraction by adding: if 403 − 178 = 225, then 225 + 178 must equal 403. If it doesn't, find the mistake. Checking with the inverse is what careful mathematicians do.",
+            "parent_tip": "Make checking routine on every regrouping problem for a week.",
+            "cpa": {
+              "concrete": "Take 178 beans from a pile of 403 (or a smaller example), then put them back.",
+              "pictorial": "Draw a bar: whole 403, parts 178 and 225.",
+              "abstract": "Difference + part = whole."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To check 92 − 37 = 55, you should calculate",
+                "choices": [
+                  "92 + 37",
+                  "55 + 37",
+                  "55 − 37",
+                  "92 − 55"
+                ],
+                "answer": 1,
+                "explain": "The answer plus the part taken away gives the whole."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Maya says 300 − 126 = 184. Check it: 184 + 126 =",
+                "choices": [
+                  "300",
+                  "310, so she's wrong",
+                  "284",
+                  "174"
+                ],
+                "answer": 1,
+                "explain": "300 − 126 is 174."
+              },
+              {
+                "kind": "number",
+                "prompt": "Check by adding: 518 − 249 = ?",
+                "answer": 269,
+                "explain": "269 + 249 = 518."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "If 71 − 26 = 45, then which is true?",
+                "choices": [
+                  "45 − 26 = 71",
+                  "45 + 26 = 71",
+                  "71 + 45 = 26"
+                ],
+                "answer": 1,
+                "explain": "Inverse check."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-10-two-step-problems",
+          "title": "Two-Step Word Problems",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "word_problems",
+            "bar_models",
+            "addition",
+            "subtraction"
+          ],
+          "interest_tags": [
+            "animals",
+            "shopping"
+          ],
+          "prerequisites": [
+            "math-3-9-checking-inverse"
+          ],
+          "spark": {
+            "hook": "A zoo had 85 penguins. 24 moved to a new zoo, then 17 chicks hatched. How many penguins now? Two things happened, so there are two steps.",
+            "concept": "Some stories need **two steps**. Draw a bar model, decide what to find first, then use that answer in step 2: 85 − 24 = 61, then 61 + 17 = **78**. Always ask: does my answer make sense in the story?",
+            "narration": "A zoo had 85 penguins. 24 moved to a new zoo, then 17 chicks hatched. How many penguins now? Two things happened, so there are two steps. Some stories need two steps. Draw a bar model, decide what to find first, then use that answer in step 2: 85 − 24 = 61, then 61 + 17 = 78. Always ask: does my answer make sense in the story?",
+            "parent_tip": "Ask him to underline what the question is actually asking. Many errors come from answering the wrong question.",
+            "cpa": {
+              "concrete": "Act it out with toy animals or beans.",
+              "pictorial": "Draw one bar for step 1 and extend it for step 2.",
+              "abstract": "Write two number sentences."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A library had 120 books, lent out 45, then got 30 back. How many books are in the library?",
+                "answer": 105,
+                "explain": "120 − 45 = 75, 75 + 30 = 105."
+              },
+              {
+                "kind": "number",
+                "prompt": "Ana has 50 stickers. Ben has 18 fewer. How many do they have together?",
+                "answer": 82,
+                "explain": "Ben has 32; 50 + 32 = 82."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order the steps for 'Leo had $40, earned $15, then spent $22'",
+                "items": [
+                  "Find 40 + 15 = 55",
+                  "Find 55 − 22 = 33",
+                  "Check: does $33 make sense?"
+                ],
+                "explain": "Step 1, step 2, check."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "64 children; 29 go home, then 12 arrive. How many now?",
+                "answer": 47,
+                "explain": "35 + 12."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-11-estimating-differences",
+          "title": "Estimating Differences",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "estimation",
+            "rounding",
+            "subtraction"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "math-3-10-two-step-problems"
+          ],
+          "spark": {
+            "hook": "A plane flew 912 km and a train went 388 km. About how much further did the plane go?",
+            "concept": "Round each number to a friendly hundred (or ten), then subtract: 912 − 388 → 900 − 400 = **500**. The exact answer (524) should be close. Estimating first helps you spot answers that are way off.",
+            "narration": "A plane flew 912 km and a train went 388 km. About how much further did the plane go? Round each number to a friendly hundred (or ten), then subtract: 912 − 388 → 900 − 400 = 500. The exact answer (524) should be close. Estimating first helps you spot answers that are way off.",
+            "parent_tip": "Ask whether the estimate is likely too big or too small, and why. That's sophisticated reasoning.",
+            "cpa": {
+              "concrete": "Place both numbers on a number line marked in hundreds.",
+              "pictorial": "Write estimate and exact answer side by side.",
+              "abstract": "Round, subtract, compare."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Estimate 793 − 412 by rounding to hundreds.",
+                "answer": 400,
+                "explain": "800 − 400."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Tom calculated 602 − 298 = 104. Is that sensible?",
+                "choices": [
+                  "Yes",
+                  "No, about 600 − 300 = 300",
+                  "No, about 900",
+                  "Can't tell"
+                ],
+                "answer": 1,
+                "explain": "The real answer is 304."
+              },
+              {
+                "kind": "number",
+                "prompt": "Estimate 87 − 39 by rounding to tens.",
+                "answer": 50,
+                "explain": "90 − 40."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Estimate 510 − 190 to the nearest hundred.",
+                "answer": 300,
+                "explain": "500 − 200."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-3-12-digit-reversal",
+          "title": "Digit-Reversal Puzzles",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "subtraction",
+            "patterns",
+            "puzzles"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "science_magic"
+          ],
+          "prerequisites": [
+            "math-3-11-estimating-differences"
+          ],
+          "spark": {
+            "hook": "Pick a two-digit number, reverse its digits, and subtract the smaller from the bigger. 72 − 27 = 45. 91 − 19 = 72. Notice anything magic?",
+            "concept": "Reversing a two-digit number and subtracting always gives a **multiple of 9** (9, 18, 27, 36…). Why? 72 is 7 tens + 2, and 27 is 2 tens + 7; their difference is 5 tens − 5 ones = 5 × 9. Patterns like this are a mathematician's favourite clues.",
+            "narration": "Pick a two-digit number, reverse its digits, and subtract the smaller from the bigger. 72 − 27 = 45. 91 − 19 = 72. Notice anything magic? Reversing a two-digit number and subtracting always gives a multiple of 9 (9, 18, 27, 36…). Why? 72 is 7 tens + 2, and 27 is 2 tens + 7; their difference is 5 tens − 5 ones = 5 × 9. Patterns like this are a mathematician's favourite clues.",
+            "parent_tip": "Let him try ten numbers before telling him the pattern. Then ask him to explain why it works."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "83 − 38 = ?",
+                "answer": 45,
+                "explain": "5 × 9."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Reversing and subtracting always gives a multiple of",
+                "choices": [
+                  "2",
+                  "5",
+                  "9",
+                  "10"
+                ],
+                "answer": 2,
+                "explain": "9, 18, 27, 36, 45…"
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 61 − 16 must be a multiple of 9.",
+                "look_for": [
+                  "Uses tens and ones",
+                  "Difference of digits is 5",
+                  "5 tens minus 5 ones is 5 nines"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "94 − 49 = ?",
+                "answer": 45,
+                "explain": "Another multiple of 9."
               }
             ]
           },
@@ -1465,7 +3527,147 @@
       ],
       "pearls": [
         {
-          "slug": "math-4-1-parentheses",
+          "slug": "math-4-1-equal-sign-balanced",
+          "title": "The Equal Sign Means 'Balanced'",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "equality",
+            "equal_sign",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Is 8 = 8 true? What about 5 + 3 = 4 + 4? Many people think '=' means 'the answer comes next'. It doesn't!",
+            "concept": "The **equal sign** means **both sides have the same value**, like a balanced scale. So 5 + 3 = 4 + 4 is true, and 9 = 6 + 3 is true too. 7 + 2 = 9 + 1 is **false** because 9 ≠ 10. Reading = as 'is the same as' prepares you for algebra.",
+            "narration": "Is 8 = 8 true? What about 5 + 3 = 4 + 4? Many people think '=' means 'the answer comes next'. It doesn't! The equal sign means both sides have the same value, like a balanced scale. So 5 + 3 = 4 + 4 is true, and 9 = 6 + 3 is true too. 7 + 2 = 9 + 1 is false because 9 ≠ 10. Reading = as 'is the same as' prepares you for algebra.",
+            "parent_tip": "Research shows many children misread '=' as 'write the answer'. Fixing it now saves trouble for years.",
+            "cpa": {
+              "concrete": "Put cubes on both pans of a balance (or a hanger): 5 + 3 on one side, 4 + 4 on the other.",
+              "pictorial": "Draw a seesaw with each side's total written underneath.",
+              "abstract": "Read = as 'is the same as'."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is true?",
+                "choices": [
+                  "6 + 4 = 10 + 2",
+                  "12 = 7 + 5",
+                  "3 + 3 = 33",
+                  "9 − 1 = 10"
+                ],
+                "answer": 1,
+                "explain": "Both sides equal 12."
+              },
+              {
+                "kind": "number",
+                "prompt": "8 + 6 = ___ + 10",
+                "answer": 4,
+                "explain": "The left side is 14, so ___ + 10 = 14."
+              },
+              {
+                "kind": "choice",
+                "prompt": "True or false: 20 − 5 = 10 + 5",
+                "choices": [
+                  "True",
+                  "False"
+                ],
+                "answer": 0,
+                "explain": "Both sides are 15."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "9 + 3 = 7 + ___",
+                "answer": 5,
+                "explain": "Both sides must equal 12."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-2-missing-numbers",
+          "title": "Missing Numbers Anywhere",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "missing_number",
+            "inverse_operations",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "detective"
+          ],
+          "prerequisites": [
+            "math-4-1-equal-sign-balanced"
+          ],
+          "spark": {
+            "hook": "A smudge covers a number: ___ − 18 = 25. Can a detective work out what's underneath?",
+            "concept": "A missing number can be anywhere: at the start, the middle or the end. Use the **inverse**: ___ − 18 = 25 means the whole is 25 + 18 = **43**. A bar model shows which numbers are parts and which is the whole.",
+            "narration": "A smudge covers a number: ___ − 18 = 25. Can a detective work out what's underneath? A missing number can be anywhere: at the start, the middle or the end. Use the inverse:  − 18 = 25 means the whole is 25 + 18 = 43. A bar model shows which numbers are parts and which is the whole.",
+            "parent_tip": "Ask 'is the missing number a part or the whole?' before calculating.",
+            "cpa": {
+              "concrete": "Hide some beans under a cup; tell how many remain after removing 18.",
+              "pictorial": "Draw a bar with the whole and the parts labelled, putting ? on the unknown.",
+              "abstract": "Find the whole by adding; find a part by subtracting."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "___ + 27 = 60",
+                "answer": 33,
+                "explain": "60 − 27."
+              },
+              {
+                "kind": "number",
+                "prompt": "54 − ___ = 19",
+                "answer": 35,
+                "explain": "54 − 19."
+              },
+              {
+                "kind": "number",
+                "prompt": "___ − 36 = 48",
+                "answer": 84,
+                "explain": "The whole is 48 + 36."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "45 + ___ = 72",
+                "answer": 27,
+                "explain": "72 − 45."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-3-parentheses",
           "title": "The Grouping Rule",
           "difficulty": 3,
           "is_core": true,
@@ -1479,7 +3681,7 @@
             "food"
           ],
           "prerequisites": [
-            "math-2-3-bar-models"
+            "math-2-12-bar-models"
           ],
           "spark": {
             "hook": "'Twenty minus five plus three' could mean two different things. Mathematicians invented hugging brackets so nobody argues.",
@@ -1558,7 +3760,7 @@
           "depth": "full"
         },
         {
-          "slug": "math-4-2-balance-scales",
+          "slug": "math-4-4-balance-scales",
           "title": "The Royal Balance",
           "difficulty": 3,
           "is_core": true,
@@ -1573,7 +3775,7 @@
             "castles"
           ],
           "prerequisites": [
-            "math-2-1-mental-compensation"
+            "math-2-3-mental-compensation"
           ],
           "spark": {
             "hook": "The Queen's scale never lies. If it's level, both sides weigh exactly the same. The royal jeweller uses it to find the weight of mystery gems.",
@@ -1657,7 +3859,7 @@
           "extension": "Two squares and a circle balance 20. A circle balances two squares. What does each weigh?"
         },
         {
-          "slug": "math-4-3-working-backwards",
+          "slug": "math-4-5-working-backwards",
           "title": "Rewind the Tape",
           "difficulty": 4,
           "is_core": true,
@@ -1672,7 +3874,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "math-4-2-balance-scales"
+            "math-4-4-balance-scales"
           ],
           "spark": {
             "hook": "A magician ends with 25 cards and asks you how many she started with. The trick: press rewind.",
@@ -1747,6 +3949,366 @@
           },
           "depth": "full",
           "extension": "I take a number, add 4, double it, then subtract 6, and get 20. What was my number?"
+        },
+        {
+          "slug": "math-4-6-number-machines",
+          "title": "Number Machines",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "functions",
+            "patterns",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "robots",
+            "inventing"
+          ],
+          "prerequisites": [
+            "math-4-5-working-backwards"
+          ],
+          "spark": {
+            "hook": "Feed 3 into a robot and out comes 8. Feed it 10, out comes 15. What is the robot's secret rule?",
+            "concept": "A **number machine** (a function) applies the same rule to every input. Find the rule by comparing inputs and outputs: 3 → 8, 10 → 15 means **add 5**. Once you know the rule, you can run the machine forwards or backwards.",
+            "narration": "Feed 3 into a robot and out comes 8. Feed it 10, out comes 15. What is the robot's secret rule? A number machine (a function) applies the same rule to every input. Find the rule by comparing inputs and outputs: 3 → 8, 10 → 15 means add 5. Once you know the rule, you can run the machine forwards or backwards.",
+            "parent_tip": "Use rules with two steps (double then add 1) once one-step rules are easy.",
+            "cpa": {
+              "concrete": "Be the machine: a parent whispers a rule, he feeds in numbers and guesses.",
+              "pictorial": "Make an input/output table.",
+              "abstract": "output = input + 5."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Rule: add 9. Input 26. Output?",
+                "answer": 35,
+                "explain": "26 + 9."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 4 → 8, 7 → 14, 10 → 20, the rule is",
+                "choices": [
+                  "add 4",
+                  "double",
+                  "add 10",
+                  "subtract 4"
+                ],
+                "answer": 1,
+                "explain": "Each output is twice the input."
+              },
+              {
+                "kind": "number",
+                "prompt": "Rule: subtract 12. The output is 30. What was the input?",
+                "answer": 42,
+                "explain": "Run it backwards: 30 + 12."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Rule: add 20. Input 55. Output?",
+                "answer": 75,
+                "explain": "55 + 20."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-7-growing-patterns",
+          "title": "Growing Patterns",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "patterns",
+            "sequences",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "building",
+            "nature"
+          ],
+          "prerequisites": [
+            "math-4-6-number-machines"
+          ],
+          "spark": {
+            "hook": "Build a tower with 1 block, then 3, then 5, then 7. How many blocks will the 10th tower have, without building it?",
+            "concept": "A **growing pattern** changes by a rule each step. 1, 3, 5, 7 grows by **2**. To jump ahead, think: step 1 is 1, and each step adds 2, so step 10 is 1 + 9 × 2 = **19**. Patterns can grow by adding, doubling, or in shapes.",
+            "narration": "Build a tower with 1 block, then 3, then 5, then 7. How many blocks will the 10th tower have, without building it? A growing pattern changes by a rule each step. 1, 3, 5, 7 grows by 2. To jump ahead, think: step 1 is 1, and each step adds 2, so step 10 is 1 + 9 × 2 = 19. Patterns can grow by adding, doubling, or in shapes.",
+            "parent_tip": "Ask 'what changes and what stays the same?' It's the key question for all patterns.",
+            "cpa": {
+              "concrete": "Build the first four towers of a pattern with LEGO.",
+              "pictorial": "Draw them and write the number of blocks under each.",
+              "abstract": "Find the rule, then predict step 10."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Continue the pattern 4, 7, 10, 13",
+                "items": [
+                  "16",
+                  "19",
+                  "22"
+                ],
+                "explain": "Add 3 each time."
+              },
+              {
+                "kind": "number",
+                "prompt": "5, 10, 20, 40, ___",
+                "answer": 80,
+                "explain": "Double each time."
+              },
+              {
+                "kind": "number",
+                "prompt": "A pattern starts at 2 and adds 4 each step. What is step 6?",
+                "answer": 22,
+                "explain": "2 + 5 × 4."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "30, 27, 24, 21, ___",
+                "answer": 18,
+                "explain": "Subtract 3."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-8-mystery-letters",
+          "title": "Mystery Letters",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "variables",
+            "equations",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "spy",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-4-7-growing-patterns"
+          ],
+          "spark": {
+            "hook": "Spies hide numbers behind letters. If n + 15 = 40, what is n?",
+            "concept": "A **letter** can stand for an unknown number. In n + 15 = 40, n is the number that makes the balance true: **25**. Letters are just boxes with names. The same letter means the same number everywhere in a puzzle.",
+            "narration": "Spies hide numbers behind letters. If n + 15 = 40, what is n? A letter can stand for an unknown number. In n + 15 = 40, n is the number that makes the balance true: 25. Letters are just boxes with names. The same letter means the same number everywhere in a puzzle.",
+            "parent_tip": "Use first letters of words (b for bags, c for cats) so letters feel meaningful, not random.",
+            "cpa": {
+              "concrete": "Hide a number card under a letter card on a balance.",
+              "pictorial": "Draw a bar model with n as one part.",
+              "abstract": "n + 15 = 40, so n = 40 − 15."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "If a + 12 = 30, what is a?",
+                "answer": 18,
+                "explain": "30 − 12."
+              },
+              {
+                "kind": "number",
+                "prompt": "If m − 8 = 17, what is m?",
+                "answer": 25,
+                "explain": "17 + 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "If b + b = 18, what is b?",
+                "answer": 9,
+                "explain": "The same letter, the same number: 9 + 9."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "If 50 − k = 20, what is k?",
+                "answer": 30,
+                "explain": "50 − 20."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-9-two-shape-balance",
+          "title": "Two-Shape Balance Puzzles",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "equations",
+            "balance",
+            "logic"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-4-8-mystery-letters"
+          ],
+          "spark": {
+            "hook": "Two circles balance one square. A square and a circle together weigh 12. How much is each shape?",
+            "concept": "With two unknowns, use one balance to **swap** shapes in the other. A square is worth two circles, so square + circle = 3 circles = 12, which means a circle is **4** and a square is **8**. Swapping equal things is called **substitution**.",
+            "narration": "Two circles balance one square. A square and a circle together weigh 12. How much is each shape? With two unknowns, use one balance to swap shapes in the other. A square is worth two circles, so square + circle = 3 circles = 12, which means a circle is 4 and a square is 8. Swapping equal things is called substitution.",
+            "parent_tip": "Real balance scales and mystery bags of coins make this concrete. Draw each swap step by step."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A triangle weighs as much as 3 stars. Triangle + star = 20. How much is a star?",
+                "answer": 5,
+                "explain": "4 stars = 20."
+              },
+              {
+                "kind": "number",
+                "prompt": "Two cubes = one cylinder. Cylinder + cube = 15. What is the cylinder?",
+                "answer": 10,
+                "explain": "3 cubes = 15, so cube = 5."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you found the weights in a two-shape puzzle.",
+                "look_for": [
+                  "Swapped one shape for its equal",
+                  "Solved for one shape",
+                  "Found the other"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A box = 2 balls. 2 boxes = 16. What is one ball?",
+                "answer": 4,
+                "explain": "One box is 8."
+              }
+            ]
+          },
+          "depth": "full"
+        },
+        {
+          "slug": "math-4-10-expressions-from-stories",
+          "title": "Writing Expressions from Stories",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 10,
+          "concept_tags": [
+            "expressions",
+            "word_problems",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "animals",
+            "shopping"
+          ],
+          "prerequisites": [
+            "math-4-8-mystery-letters"
+          ],
+          "spark": {
+            "hook": "'Ella has some marbles. She gets 6 more.' How could you write that in math, even without knowing how many she started with?",
+            "concept": "An **expression** is a math phrase: m + 6 means 'some marbles, plus 6 more'. Words give clues: **more, total, altogether** suggest +; **fewer, left, difference** suggest −. Writing the expression first helps solve the story.",
+            "narration": "'Ella has some marbles. She gets 6 more.' How could you write that in math, even without knowing how many she started with? An expression is a math phrase: m + 6 means 'some marbles, plus 6 more'. Words give clues: more, total, altogether suggest +; fewer, left, difference suggest −. Writing the expression first helps solve the story.",
+            "parent_tip": "Warn against keyword-only reading: 'Sam has 5 more than Jo' can lead to subtraction if Sam's number is known.",
+            "cpa": {
+              "concrete": "Act out the story with a hidden handful of marbles.",
+              "pictorial": "Draw the bar with an unknown part.",
+              "abstract": "Translate words to symbols."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Tom had t stickers and gave away 4.' Which expression?",
+                "choices": [
+                  "t + 4",
+                  "t − 4",
+                  "4 − t",
+                  "4t"
+                ],
+                "answer": 1,
+                "explain": "Gave away means take away."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'A bus had 20 people. Some got off.' If p got off, how many are left?",
+                "choices": [
+                  "20 + p",
+                  "20 − p",
+                  "p − 20",
+                  "20p"
+                ],
+                "answer": 1,
+                "explain": "Started with 20, took away p."
+              },
+              {
+                "kind": "number",
+                "prompt": "'Kim has k = 12 shells and finds 9 more.' Evaluate k + 9.",
+                "answer": 21,
+                "explain": "12 + 9."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Six more than n' is",
+                "choices": [
+                  "n − 6",
+                  "n + 6",
+                  "6 − n",
+                  "6n"
+                ],
+                "answer": 1,
+                "explain": "More means add."
+              }
+            ]
+          },
+          "depth": "full"
         }
       ],
       "osce_stations": [

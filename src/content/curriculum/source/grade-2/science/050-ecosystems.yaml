@@ -1,0 +1,49 @@
+t: Ecosystems, Food Webs & Energy Flow
+id: ecosystems
+qtr: 4
+idea: Energy flows from the sun through producers, consumers and decomposers, and every link matters.
+std: ['NGSS: 2-LS4 / 5-LS2', 'Cambridge: Stage 3-4 Be', 'IB PYP: Sharing the Planet', 'NGSS: 5-PS3-1 (stretch) Energy in animals'' food was once energy from the Sun', 'Singapore Primary Science: Interactions — food chains and food webs']
+p:
+- t: Producers, Consumers & Decomposers
+  id: producers-consumers-decomposers
+  d: 4
+  tags: [producers_consumers_decomposers]
+  int: []
+  hook: Trace solar energy as it flows through every living thing on Earth!
+  idea: Almost all energy on Earth starts at the **Sun**. **Producers** (plants/algae) capture sunlight to make food. **Consumers** eat plants or animals. **Decomposers** (fungi, worms, bacteria) recycle dead matter back into rich soil!
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['? What would happen to a forest if all DECOMPOSERS (mushrooms, worms, bacteria) disappeared? | *Dead leaves and logs would pile up forever and soil would lose its nutrients. | Trees would grow twice as fast. | Animals would stop breathing. | Sunlight would turn off. :: Decomposers are nature''s recycling crew! ;; Decomposers are nature''s recycling crew!']
+  r: []
+  depth: outline
+- t: Food Webs & Trophic Cascades
+  id: food-webs
+  d: 4
+  xp: 15
+  tags: [ecosystems, food_webs, systems_thinking, decomposers]
+  int: [animals, nature]
+  hook: When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?
+  idea: 'Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.'
+  narr: The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!
+  tip: 'Build a web with yarn: each family member is a creature holding strings. ''Remove'' one and see who feels the tug.'
+  pre: []
+  q: ['> Order this food chain from the sun to the top predator. | Sun | Grass | Rabbit | Fox :: Energy flows from the sun upward.', '? If all the frogs in a pond disappeared, what might happen to the insects they eat? | *Insects could increase a lot | Insects would vanish too :: Fewer predators, more prey.', '? Wolves eat deer, and deer eat young saplings. If all the wolves disappear, what happens to the forest over 10 years? | *Deer boom, saplings get eaten, the forest thins | Nothing changes | The forest grows faster :: A trophic cascade: losing a predator ripples down.', '? Which is a decomposer? | *Mushroom | Hawk | Deer :: Fungi break down dead material.', '@ Pick an animal you love. What does it eat, what eats it, and what would change if it disappeared? | Names food and predator correctly | Describes at least one ripple effect | Uses words like producer, consumer or decomposer', '? In California coastal waters: Kelp -> Sea Urchins -> Sea Otters. If Sea Otters return and grow in number, what happens to the Kelp forest? | *Kelp grows healthier because otters keep urchin numbers in check. | Kelp disappears completely. | Otters eat all the kelp. | Nothing changes. :: More otters = fewer urchins = more surviving kelp! ;; More otters = fewer urchins = more surviving kelp!']
+  r: ['? Plants are called producers because… | *they make food from sunlight | they eat animals :: Photosynthesis.']
+- t: Adaptations & Human Stewardship
+  id: adaptations-human-stewardship
+  d: 4
+  tags: [adaptations_human_stewardship]
+  int: []
+  hook: Spot the survival superpowers built into Bay Area wildlife!
+  idea: Every organism has **structural** (pelican pouch, webbed feet) and **behavioral** (migration, burrowing) adaptations suited to its habitat. Healthy cities protect local wetlands and bays so wildlife and humans thrive together.
+  tip: Let him predict before he tests. Write the prediction down so he can compare it with what happened.
+  q: ['@ Tap the mic and name ONE structural adaptation of a bird or ocean animal, and explain how it helps it survive. | Mentions beak | Mentions webbed | Mentions feathers | Mentions fins | Mentions camouflage | Mentions survive | Hint if stuck: Think of a pelican''s scoop beak, a heron''s long legs, or a seal''s blubber!']
+  r: []
+  depth: outline
+o:
+- t: The Baylands Ecologist
+  id: baylands-ecologist
+  set: 'Lay out: iPhone camera (optional); Paper and colored pencils. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Take a short walk to the Foster City Lagoon, Leo J. Ryan Park, or Bay Trail (or your backyard). Spot/photograph 3 living (biotic) organisms and 2 non-living (abiotic) factors, then draw a local mini food web showing how energy flows from the Sun through them.
+  mat: [iPhone camera (optional), Paper and colored pencils]
+  tw: Suppose plastic trash washes into the lagoon. Point to where in your food web it causes harm and propose 1 practical action our family or city can take.
+  r: [Correctly labels biotic/abiotic factors and draws arrows pointing in the direction of energy flow (Sun -> Producer -> Consumer)., Traces human impact realistically and suggests an actionable conservation step., 'Uses producer, consumer, decomposer, and adaptation accurately.']

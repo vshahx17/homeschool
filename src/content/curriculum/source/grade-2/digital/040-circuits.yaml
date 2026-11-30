@@ -1,0 +1,57 @@
+t: Electricity & Circuits
+id: circuits
+qtr: 2
+idea: Electricity only flows in a complete loop. Switches open and close the loop.
+std: ['NGSS: 4-PS3-2 Energy can be transferred by electric currents (stretch)', 'NGSS: 4-PS3-4 Design a device that converts energy (stretch)', 'NGSS: 2-PS1-2 Test materials for a purpose (conductors and insulators)', 'ISTE: 1.4 Innovative designer', 'CSTA: 1A-CS-02 Computing device components', 'Cambridge Primary Science: Stage 4 Physics — electricity (stretch)', 'Singapore Primary Science: Energy — electrical systems (enriched)']
+sum: Light up LEDs with coin batteries and copper tape, find conductors and insulators, and add switches. The electronics inside every gadget, made visible.
+p:
+- t: The Complete Loop
+  id: closed-circuits
+  xp: 12
+  tags: [circuits, electricity, led, polarity, safety]
+  int: [robots, space]
+  hook: A coin battery, a tiny LED and two strips of copper tape. Connect them just right, and you make light from nothing but a loop.
+  idea: 'Electricity flows only around a complete, closed loop called a circuit: from the battery, through wires, through the device, and back to the battery. Break the loop anywhere and it stops. An LED has a long leg (+) and a short leg (−); it only lights when + connects toward the battery''s + side. Safety rules: only use small batteries (coin cells or AA), never wall sockets, and keep coin batteries away from little siblings (they''re dangerous if swallowed).'
+  narr: Electricity is like a race car on a circular track. If the track is complete, it zooms around and lights the LED. Break the track, and it stops!
+  cpa: ['Paper circuit: copper tape on card, a CR2032 coin battery and an LED. Fold the corner to press the battery.', Draw the loop with arrows showing the path., Battery (+) → LED long leg → LED short leg → battery (−).]
+  tip: Coin cell batteries are a serious swallowing hazard for the 4-year-old. Store them up high and count them back after each session.
+  q: ['? Why won''t the LED light if there''s a gap in the copper tape? | *The loop isn''t complete, so electricity can''t flow | The tape is the wrong colour :: Circuits need a closed loop.', '? The LED''s long leg is… | *Positive (+) | Negative (−) :: Long leg = plus.', '? Your LED doesn''t light. The loop looks complete. What should you try first? | *Flip the LED around | Throw it away :: LEDs only work one way round.', '? Which power source is safe for kids'' circuit projects? | *A coin cell or AA battery | A wall socket :: Never use wall power.']
+  r: ['? A circuit must be… | *A complete loop | A straight line :: Closed loop.']
+- t: Conductor or Insulator?
+  id: conductors-insulators
+  d: 2
+  m: 13
+  tags: [conductors, insulators, materials, fair_test]
+  int: [science, food]
+  hook: Could a spoon, a pencil, a cookie or a banana complete your circuit? Let's make a tester and find out.
+  idea: 'A conductor lets electricity flow through it easily: most metals (copper, aluminium foil, a steel spoon) and even the graphite in a pencil. An insulator blocks it: plastic, rubber, wood, paper, glass. That''s why wires are metal inside and plastic outside. Make a tester: leave a gap in your circuit and bridge it with different objects.'
+  narr: Conductors let electricity zoom through. Insulators block it. Let's build a tester and try everything in the kitchen drawer!
+  tip: Draw a thick pencil line on paper and use it to bridge the gap. A dim glow is a great discovery.
+  pre: [closed-circuits, science-1-1-fair-test]
+  q: ['~ Conductor or insulator? | Conductor: Aluminium foil, Steel spoon, Copper tape / Insulator: Plastic ruler, Rubber band, Wooden block :: Metals conduct; plastic, rubber and wood insulate.', '? Why are wires covered in plastic? | *Plastic is an insulator that keeps electricity in the wire | To make them colourful :: Insulation keeps us safe.', '? A thick pencil line makes the LED glow dimly. What does that tell you? | *Graphite is a (weak) conductor | Pencils are batteries :: Graphite conducts a little.']
+  r: ['? Which is a conductor? | *A metal paperclip | A rubber eraser :: Metals conduct.']
+- t: Switches, Series and Parallel
+  id: switches-series-parallel
+  d: 4
+  xp: 15
+  tags: [switches, series_circuits, parallel_circuits, inputs]
+  int: [robots, holidays]
+  hook: 'Holiday lights: when one old-style bulb burned out, the whole string went dark. Modern strings stay lit. What changed?'
+  idea: 'A switch opens or closes a gap in the loop: a paper flap with copper tape works perfectly. In a series circuit, parts are in one single loop; if one LED breaks, the loop breaks and they all go out. In a parallel circuit, each LED has its own loop to the battery; one can fail and the rest stay lit. A switch is an input, the same idea as a keyboard key or a game button.'
+  narr: A switch opens and closes the loop. Click, light on! Click, light off! And in a parallel circuit, every light gets its own path, so one broken light doesn't ruin the rest.
+  tip: Build both versions with two LEDs and pull one out. Seeing it beats any explanation.
+  q: ['? What does a switch do? | *Opens or closes a gap in the circuit | Makes the battery bigger :: Open = off, closed = on.', '? Two LEDs in one single loop (series). One breaks. What happens? | *Both go out | The other stays on :: The only loop is broken.', '? Two LEDs, each with its own path to the battery (parallel). One breaks. What happens? | *The other stays on | Both go out :: The other loop is still complete.', '? A game controller button is most like… | *A switch | An LED :: Pressing it closes a circuit.']
+  r: ['? Most house lights are wired in… | *Parallel | Series :: So one bulb can fail without darkening the house.']
+  ext: 'Design a ''burglar alarm'' for your bedroom door: a switch that closes when the door opens.'
+o:
+- t: The Light-Up Greeting Card
+  id: light-up-card
+  m: 8
+  set: Card stock, copper tape (with conductive adhesive), 2 LEDs, a CR2032 coin battery, binder clip, and a template if you like. Supervise the coin battery.
+  ask: 'Say: ''Make a greeting card for someone you love where an LED lights up when you press a spot. Explain your circuit to me before you show the person.'''
+  mat: [Card stock, Copper tape, 2 LEDs, 1 CR2032 coin battery, Binder clip, Markers]
+  tw: '''Now make a second LED light up too, so that if one fails the other still works.'' (Parallel.)'
+  r:
+  - {prompt: 'Complete loop, correct LED direction, and a working press-switch?', '0': Doesn't light., '1': 'Lights, but switch or polarity needed help.', '2': Lights reliably with a working switch.}
+  - {prompt: 'Did he add the second LED in parallel?', '0': Couldn't add it., '1': 'Added it in series, or parallel with help.', '2': 'Parallel on his own, and tested by removing one.'}
+  - {prompt: 'Could he trace the electricity''s path with his finger and explain it?', '0': No., '1': Traced it partly., '2': Traced the full loop and explained the switch.}

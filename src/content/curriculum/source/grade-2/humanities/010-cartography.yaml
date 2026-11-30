@@ -1,0 +1,71 @@
+t: Cartography, Geography & Landforms
+id: cartography
+qtr: 1
+idea: Maps are models of the world. Physical geography explains many human choices.
+std: ['CA HSS: 2.2 Map skills: locate places on maps and globes, use a legend, directions and scale', 'C3: D2.Geo.2.K-2 Use maps, globes and other representations to describe places', 'IB PYP: Where we are in place and time', 'Digital literacy: Compare paper maps with digital maps and GPS', 'IB PYP: Where We Are in Place and Time', 'CA History-Social Science: 2.2']
+sum: Decode the secret language of maps, zoom out to continents and oceans, and read the landforms that decide where people live.
+p:
+- t: Compass Rose, Legend & Scale
+  id: map-tools
+  d: 2
+  m: 13
+  tags: [maps, compass_rose, legend, scale, directions]
+  int: [pirates, adventure]
+  hook: Every treasure map speaks a secret code. Crack three tools and you can read any map on Earth, or even on your phone.
+  idea: 'The compass rose shows directions: North, South, East, West, and in-between ones like Northeast and Southwest. Most maps put North at the top. The legend (or key) explains what each symbol means. The scale shows how distance on paper matches real distance: if 1 inch means 5 miles, then 3 inches means 15 miles. Digital maps on a phone use the same three tools; the blue dot is GPS showing where you are.'
+  narr: Every map has three secret tools. The compass rose shows direction. The legend tells you what the symbols mean. And the scale tells you how far things really are. Let's crack the code!
+  cpa: ['Find North in your home using a phone compass app. Label the walls N, S, E, W.', Draw a map of your bedroom with a legend of 4 symbols., Scale 1 inch = 5 miles; 3 inches = 15 miles.]
+  tip: Compare a paper map of your town with the same area on a phone map. What's the same? What's different?
+  q: ['? On most maps, which direction is at the top? | *North | South | East :: North is usually up.', '? Which part of a map explains what the symbols mean? | *Legend (key) | Compass rose | Title :: The legend is the key to the code.', '# On a map, 1 inch equals 5 miles. Foster City and Half Moon Bay are 3 inches apart. How many real miles apart are they? = 15 miles :: 5, 10, 15.', '? You''re walking with the sunrise in front of you in the morning. Which way are you facing? | *East | West | North :: The sun rises in the east.', '@ Tell me how to get from your bed to the kitchen using only North, South, East and West. | Uses cardinal directions | Gives steps in order | Directions match the real layout', '? On a map, 1 inch equals 5 miles. If Foster City and Half Moon Bay are 3 inches apart on the map, how many real miles apart are they? | *15 miles | 8 miles | 3 miles | 20 miles :: Count by 5s three times: 5, 10, 15! ;; Count by 5s three times: 5, 10, 15!']
+  r: ['? The opposite of East is… | *West | North :: East and West are opposites.', '# Scale: 1 cm = 10 km. 4 cm on the map is how many km? = 40 :: 4 × 10 = 40.']
+- t: Continents, Oceans & Peninsulas
+  id: continents-landforms
+  d: 2
+  m: 13
+  tags: [continents, oceans, landforms, local_geography]
+  int: [ocean, animals]
+  hook: Zoom out to satellite view. Earth is mostly blue, with seven giant pieces of land. And you live on a special landform with water on three sides!
+  idea: There are seven continents (Africa, Antarctica, Asia, Australia, Europe, North America, South America) and five oceans (Pacific, Atlantic, Indian, Southern, Arctic). A peninsula is land with water on three sides, like the San Francisco Peninsula where Foster City sits. An island has water all around. A strait is a narrow water passage between two pieces of land, and a bay is water partly surrounded by land.
+  narr: 'Let''s zoom out! Seven continents and five oceans. And look: our home is on a peninsula, with water on three sides!'
+  tip: Spin a globe (or a digital globe) and play 'land or water?' with eyes closed. About 7 in 10 landings should be water.
+  q: ['? San Mateo County has the Pacific Ocean to the west, San Francisco Bay to the east and water to the north. What landform is it part of? | *A peninsula | An island | A desert | A plateau :: Water on three sides = peninsula. ;; Count the sides with water.', '# How many continents are there? = 7 :: Africa, Antarctica, Asia, Australia, Europe, North America, South America.', '? Which is the largest ocean? | *Pacific | Atlantic | Arctic :: The Pacific is bigger than all the land on Earth combined.', '~ Island or peninsula? | Island (water all around): Hawaii''s Big Island, Madagascar / Peninsula (water on three sides): Florida, Italy :: Count the water sides.', '? San Mateo County has the Pacific Ocean on the west and San Francisco Bay on the east, with water to the north. What landform is it part of? | *A peninsula | An island | A desert | A plateau :: Water on THREE sides = peninsula! ;; Water on THREE sides = peninsula!']
+  r: ['? Which continent do you live on? | *North America | Europe | Asia :: California is in North America.']
+- t: Reading Physical & Topographic Maps
+  id: physical-maps
+  m: 14
+  xp: 12
+  tags: [maps, topography, elevation, political_maps]
+  int: [mountains, trains]
+  hook: If you were building a railroad across a whole continent, which map would you look at first?
+  idea: 'A political map shows human-made borders: countries, states, cities. A physical map shows nature: mountains, rivers, deserts, elevation (often with color, green low and brown high). A topographic map uses contour lines; each line joins places at the same height, and lines close together mean a steep slope. Physical features often explain why borders, roads and cities ended up where they are.'
+  narr: 'Political maps show people''s borders. Physical maps show nature''s borders: mountains, rivers and valleys. And on a topographic map, lines squeezed close together mean it''s steep!'
+  tip: 'Make contour lines with a clay ''mountain'': slice it into layers and trace each layer from above.'
+  pre: [map-tools]
+  q: ['? On a topographic map, contour lines very close together mean… | *A steep slope | Flat land | A lake :: Height changes fast over a short distance.', '? A political map mainly shows… | *Borders, countries and cities | Only mountains and rivers :: Human-made boundaries.', '? Many old borders follow… | *Rivers and mountain ridges | Random straight lines :: Natural barriers were easy boundaries.', '@ You''re building a railroad across a continent. Would you look at a political or a physical map first, and why? | Chooses physical (or both, with reason) | Mentions mountains or rivers as obstacles | Mentions steepness or bridges', '@ Tap the mic and explain: If you were building a new railroad across a continent, would you look at a political map or a physical map first, and why? | Mentions physical | Mentions mountains | Mentions rivers | Mentions steep | Hint if stuck: Trains can''t easily climb giant mountains or cross wide rivers without bridges!']
+  r: ['? A map showing mountains and rivers is a… | *Physical map | Political map :: Nature''s features.']
+- t: 'Stretch: A Grid for the Whole Planet'
+  id: latitude-longitude
+  d: 4
+  m: 14
+  x: 1
+  xp: 20
+  tags: [latitude, longitude, coordinates, gps]
+  int: [space, adventure]
+  hook: How does a phone know exactly where you are, anywhere on Earth? It uses an invisible grid wrapped around the planet.
+  idea: Lines of latitude run east-west, like rungs on a ladder, measuring how far north or south you are from the equator (0°). Lines of longitude run north-south from pole to pole, measuring how far east or west you are from the Prime Meridian in Greenwich, England. Every place has a pair of coordinates. GPS satellites help your phone calculate yours. Near the equator it's warm all year; near the poles it's cold.
+  narr: Imagine an invisible net around the Earth. Latitude lines go across, longitude lines go from pole to pole. Where they cross, you get an address for any spot on the planet!
+  tip: Offered when humanities is accelerating. Look up your home's coordinates on a phone map together.
+  q: ['? The equator is at what latitude? | *0° | 90° | 180° :: It''s the starting line for latitude.', '? Lines that run from the North Pole to the South Pole are lines of… | *Longitude | Latitude :: Longitude lines are ''long'' from pole to pole.', '? Places near the equator are usually… | *Warm all year | Snowy all year :: The sun shines most directly there.']
+  r: ['? Latitude tells you how far… | *North or south of the equator | East or west of England :: Latitude = north/south.']
+o:
+- t: The Island Cartographer
+  id: island-cartographer
+  m: 8
+  set: Give him blank paper, coloured pencils and a ruler. Allow 10 minutes to draw before the 5-minute station.
+  ask: 'Say: ''Design a brand-new island. Your map MUST include a compass rose, a legend with at least 4 symbols (mountains, river, forest, harbor), a scale bar and a peninsula.'' Then ask for a tour.'
+  mat: [Blank paper, Coloured pencils, Ruler]
+  tw: '''A ship arrives from the Southwest looking for fresh water and wood to fix its mast. Trace the safest route using compass directions, like "sail Northeast, then hike North".'''
+  r:
+  - {prompt: 'Compass rose, legend, scale and a correctly drawn peninsula included?', '0': Two or more missing., '1': One missing or incorrect., '2': All four present and correct.}
+  - {prompt: 'Did he navigate the twist logically with correct directions and terrain awareness?', '0': Directions wrong., '1': 'Correct directions, ignores terrain.', '2': Correct directions that avoid mountains and use the river.}
+  - {prompt: 'Could he explain why the harbor and town are where they are?', '0': No reason., '1': One reason., '2': 'Links placement to water, shelter or resources.'}

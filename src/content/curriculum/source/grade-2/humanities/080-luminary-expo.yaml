@@ -1,0 +1,47 @@
+t: IB PYP Transdisciplinary Capstone Exhibition
+id: luminary-expo
+qtr: 4
+idea: Big questions connect every subject. Research, build and explain your own answer to an audience.
+std: ['IB PYP: Exhibition Framework', 'Cross-curricular: Cross-Curricular Synthesis', 'C3: D4.2.K-2 Construct an explanation', 'C3: D4.7.K-2 Take group or individual action', 'Cambridge Primary Global Perspectives: Stage 2 Collaboration and Communication']
+p:
+- t: Choosing a Big Essential Question
+  id: choosing-big-essential-question
+  d: 4
+  tags: [choosing_big_essential]
+  int: []
+  hook: Step into the IB PYP Exhibition! Pick a big question worthy of a young scholar.
+  idea: 'An **Essential Question** cannot be answered in 1 second on Google. Instead of ''When was the Golden Gate Bridge built?'', ask: **''How do bridges overcome gravity, earthquakes, and geography to connect human communities?''**'
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? Which of these is a deep IB Essential Question? | *How can cities design parks and waterways so both people and wildlife thrive? | How many legs does a spider have? | What color is the sky? | What year is it? :: Essential questions invite research, math, science, and real-world design! ;; Essential questions invite research, math, science, and real-world design!']
+  r: []
+  depth: outline
+- t: Connecting All 4 Worlds (Math + Science + ELA + Humanities)
+  id: connecting-all-4-worlds
+  d: 4
+  tags: [connecting_all_4]
+  int: []
+  hook: Unite Numberia, Lexicon Island, Inventor's Forge, and Chronicle Continents into one masterpiece!
+  idea: 'Real-world problems don''t stay inside one school subject! Your Capstone weaves **all 4 worlds** together: a real **Math** calculation/graph, a **Science** principle/model, a **Humanities** map/history link, and a crisp **ELA** CER summary.'
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['@ Tap the mic and pitch your Capstone Exhibition topic! Tell us your Essential Question and ONE way it connects Math or Science to real life. | Mentions question | Mentions math | Mentions science | Mentions model | Mentions show | Hint if stuck: Pick a topic you''re genuinely excited to teach your family about!']
+  r: []
+  depth: outline
+- t: Rehearsing Your 5-Minute Luminary Talk
+  id: rehearsing-your-5-minute
+  d: 4
+  tags: [rehearsing_your_5]
+  int: []
+  hook: Final dress rehearsal! Polish your voice, visuals, and Q&A confidence.
+  idea: Great presenters make eye contact, point to their physical model or poster, explain the *'why'* behind their math/science, and welcome audience questions with curiosity (saying 'Great question—let's figure that out!' if they don't know).
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? During Q&A, an audience member asks a super tough question you don''t know the answer to. What does a confident scholar say? | *''That''s a great question! I haven''t tested that yet, here''s my hypothesis—let''s research it!'' | Make up a fake fact. | Run out of the room. | Freeze and stay silent. :: Real scientists love questions they haven''t solved yet! ;; Real scientists love questions they haven''t solved yet!']
+  r: []
+  depth: outline
+o:
+- t: The Year-End Luminary Expo
+  id: year-end-luminary-expo
+  set: 'Lay out: Poster board or slides; Physical build/model; CER summary card. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Deliver a 5-minute family Expo presentation answering your Essential Question. Display: (1) a physical model, map, or diagram, (2) one Math calculation or data chart, and (3) a 5-sentence CER written summary. Host a 2-minute Q&A afterward!'
+  mat: [Poster board or slides, Physical build/model, CER summary card]
+  tw: 'Reflection Question: ''Looking back across this whole year, what was the hardest puzzle or build you got stuck on—and what strategy helped you break through?'''
+  r: ['Integrates accurate Math, Science, Humanities, and ELA elements seamlessly.', Connects the exhibition topic to real life and handles audience Q&A thoughtfully., 'Presents with poise, clarity, enthusiasm, and genuine pride in learning.']

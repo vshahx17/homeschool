@@ -1,0 +1,155 @@
+t: Visual Algebra & Expressions
+id: visual-algebra
+qtr: 2
+idea: An equation is a balance. Whatever you do to one side, do to the other, and an unknown can be found.
+std: ['CCSS: 2.OA.A.1 One- and two-step word problems with unknowns in all positions', 'CCSS: 1.OA.D.8 Determine the unknown in an addition or subtraction equation', 'Singapore (approach): Bar models for part-whole and comparison problems', 'Beast Academy (approach): Balance puzzles and working backwards', 'Beast Academy: 2B Ch.5', 'AoPS: Pre-Algebra Readiness', 'Singapore Dimensions: 2A Word problems with bar models', 'Cambridge Primary Mathematics: Stage 3 Algebra — finding unknowns']
+sum: 'Mystery boxes, balance scales and bar models: the first steps of algebra, drawn rather than written.'
+p:
+- t: The Equal Sign Means 'Balanced'
+  id: equal-sign-balanced
+  d: 2
+  tags: [equality, equal_sign, algebraic_thinking]
+  int: [puzzles]
+  hook: Is 8 = 8 true? What about 5 + 3 = 4 + 4? Many people think '=' means 'the answer comes next'. It doesn't!
+  idea: The **equal sign** means **both sides have the same value**, like a balanced scale. So 5 + 3 = 4 + 4 is true, and 9 = 6 + 3 is true too. 7 + 2 = 9 + 1 is **false** because 9 ≠ 10. Reading = as 'is the same as' prepares you for algebra.
+  cpa: ['Put cubes on both pans of a balance (or a hanger): 5 + 3 on one side, 4 + 4 on the other.', Draw a seesaw with each side's total written underneath., Read = as 'is the same as'.]
+  tip: Research shows many children misread '=' as 'write the answer'. Fixing it now saves trouble for years.
+  q: ['? Which is true? | 6 + 4 = 10 + 2 | *12 = 7 + 5 | 3 + 3 = 33 | 9 − 1 = 10 :: Both sides equal 12.', '# 8 + 6 = ___ + 10 = 4 :: The left side is 14, so ___ + 10 = 14.', '? True or false: 20 − 5 = 10 + 5 | *True | False :: Both sides are 15.']
+  r: ['# 9 + 3 = 7 + ___ = 5 :: Both sides must equal 12.']
+- t: Missing Numbers Anywhere
+  id: missing-numbers
+  d: 2
+  tags: [missing_number, inverse_operations, algebraic_thinking]
+  int: [detective]
+  hook: 'A smudge covers a number: ___ − 18 = 25. Can a detective work out what''s underneath?'
+  idea: 'A missing number can be anywhere: at the start, the middle or the end. Use the **inverse**: ___ − 18 = 25 means the whole is 25 + 18 = **43**. A bar model shows which numbers are parts and which is the whole.'
+  cpa: [Hide some beans under a cup; tell how many remain after removing 18., 'Draw a bar with the whole and the parts labelled, putting ? on the unknown.', Find the whole by adding; find a part by subtracting.]
+  tip: Ask 'is the missing number a part or the whole?' before calculating.
+  q: ['# ___ + 27 = 60 = 33 :: 60 − 27.', '# 54 − ___ = 19 = 35 :: 54 − 19.', '# ___ − 36 = 48 = 84 :: The whole is 48 + 36.']
+  r: ['# 45 + ___ = 72 = 27 :: 72 − 45.']
+- t: The Grouping Rule
+  id: parentheses
+  m: 12
+  tags: [order_of_operations, expressions]
+  int: [food]
+  hook: '''Twenty minus five plus three'' could mean two different things. Mathematicians invented hugging brackets so nobody argues.'
+  idea: Parentheses say 'do me first'. 20 − (5 + 3) means take away 5 and 3 together, which is 12. (20 − 5) + 3 means take away 5, then add 3 back, which is 18. Same numbers, different stories, different answers.
+  narr: Parentheses are like a hug around numbers. Whatever's inside the hug happens first. Let's see how moving the hug changes the story.
+  tip: Have him tell a cookie story for each expression. The story makes the grouping obvious.
+  pre: [bar-models]
+  q: ['# 20 − (5 + 3) = ? = 12 :: Inside first: 5 + 3 = 8. Then 20 − 8 = 12.', '# (20 − 5) + 3 = ? = 18 :: Inside first: 20 − 5 = 15. Then 15 + 3 = 18.', '? Where do the parentheses go so that 10 − 4 − 2 = 8? | (10 − 4) − 2 | *10 − (4 − 2) :: 10 − (4 − 2) = 10 − 2 = 8.', '? Which story matches 30 − (6 + 4)? | *You had 30 cookies and gave 6 to Ana and 4 to Ben | You had 30 cookies, gave 6 away, then baked 4 more :: 6 and 4 are both given away, so they are grouped together.', '? What is the value of 20 - (8 + 4)? | *8 | 16 | 12 | 24 :: Solve inside the parentheses first: 8 + 4 = 12. Then 20 - 12 = 8. ;; Solve inside the parentheses first: 8 + 4 = 12. Then 20 - 12 = 8.']
+  r: ['# 15 − (10 − 3) = ? = 8 :: 10 − 3 = 7, then 15 − 7 = 8.', '# (15 − 10) − 3 = ? = 2 :: 15 − 10 = 5, then 5 − 3 = 2.']
+  type: multiple_choice
+- t: The Royal Balance
+  id: balance-scales
+  m: 14
+  xp: 12
+  tags: [algebra, equality, balance]
+  int: [castles]
+  hook: The Queen's scale never lies. If it's level, both sides weigh exactly the same. The royal jeweller uses it to find the weight of mystery gems.
+  idea: A level balance means the two sides are equal. You can take the same thing off both sides and it stays level. If a circle balances two triangles, you can swap any circle for two triangles. Swapping and removing let you find the weight of one shape.
+  narr: 'When the scale is level, both sides are equal. Here''s the secret: you can take the same thing off both sides, and it stays balanced. Let''s use that to find the mystery gems!'
+  cpa: ['Make a hanger balance: a coat hanger, two paper cups and string. Balance coins against marbles.', Draw a scale with shapes. Cross out matching shapes on both sides., '▲ + ▲ = ● and ● + ▲ = 15, so ▲ + ▲ + ▲ = 15 and ▲ = 5.']
+  tip: This is the Day 1 diagnostic puzzle extended. If he solved it then, move quickly to the third and fourth items.
+  pre: [mental-compensation]
+  q:
+  - {kind: balance, prompt: 'One circle balances two triangles. A circle and a triangle together weigh 15. What does one triangle weigh?', left: ● + ▲, right: '15', answer: 5, hint: Swap the circle for two triangles., explain: '● + ▲ = ▲ + ▲ + ▲ = 15, so one triangle is 5 (and the circle is 10).'}
+  - {kind: balance, prompt: 'Three apples balance one apple and 10 grams. What does one apple weigh?', left: 🍎🍎🍎, right: 🍎 + 10 g, answer: 5, hint: Take one apple off each side., explain: 'Removing an apple from both sides leaves 2 apples = 10 g, so one apple is 5 g.'}
+  - '? The scale is level with marbles on both sides. You take 2 marbles off the left. What keeps it level? | *Take 2 marbles off the right too | Add 2 marbles to the right | Do nothing :: Do the same thing to both sides.'
+  - '# □ + □ + 4 = 18. What is □? = 7 :: Take 4 off both sides: □ + □ = 14, so □ = 7.'
+  - '# On a balanced scale, 3 identical cubes plus a 6-lb weight balance a 21-lb weight. What is the weight of 1 cube? = 5 :: Remove 6 lbs from both sides! Now 3 cubes = 15 lbs. Split 15 equally among 3 cubes. ;; Remove 6 lbs from both sides! Now 3 cubes = 15 lbs. Split 15 equally among 3 cubes.'
+  r:
+  - {kind: balance, prompt: 'Two stars balance 12 grams. What does one star weigh?', left: ★★, right: 12 g, answer: 6, explain: 12 split into 2 equal parts is 6.}
+  - '# □ + 6 = 15. What is □? = 9 :: 15 − 6 = 9.'
+  type: balance_scale
+  ext: Two squares and a circle balance 20. A circle balances two squares. What does each weigh?
+- t: Rewind the Tape
+  id: working-backwards
+  d: 4
+  m: 14
+  xp: 15
+  tags: [working_backwards, inverse_operations, algebra]
+  int: [mystery]
+  hook: 'A magician ends with 25 cards and asks you how many she started with. The trick: press rewind.'
+  idea: When you know the ending and the steps, undo each step in reverse order. Adding becomes subtracting, doubling becomes halving. Then check by playing the story forward again.
+  narr: Let's press rewind! Start at the end and undo each step, last step first. Adding turns into taking away. Doubling turns into halving.
+  tip: Model the checking step out loud every time. Checking forward is the habit that makes this skill reliable.
+  q: ['# I think of a number, add 9, and get 25. What was my number? = 16 :: Undo +9: 25 − 9 = 16.', '# Zara had some marbles. She won 12, then lost 5, and now has 30. How many did she start with? = 23 :: Undo −5: 35. Undo +12: 23. Check: 23 + 12 − 5 = 30. ;; Undo the last step first.', '# A number is doubled, then 3 is added. The answer is 19. What was the number? = 8 :: Undo +3: 16. Undo doubling: 8.', '@ Explain your working-backwards strategy. What happens to ''add'' when you go backwards? | Starts from the end | Undoes steps in reverse order | Says add becomes subtract (or doubling becomes halving) | Mentions checking forward', '? I thought of a secret number, doubled it, and subtracted 4. The final answer is 12. What was my secret number? | *8 | 4 | 10 | 16 :: Reverse the steps from 12! Opposite of -4 is +4 (16). Opposite of doubling is cutting in half (8). ;; Reverse the steps from 12! Opposite of -4 is +4 (16). Opposite of doubling is cutting in half (8).']
+  r: ['# Something minus 8 is 14. What is the something? = 22 :: 14 + 8 = 22.', '# A number doubled is 18. What is the number? = 9 :: Half of 18 is 9.']
+  type: multiple_choice
+  ext: I take a number, add 4, double it, then subtract 6, and get 20. What was my number?
+- t: Number Machines
+  id: number-machines
+  d: 3
+  tags: [functions, patterns, algebraic_thinking]
+  int: [robots, inventing]
+  hook: Feed 3 into a robot and out comes 8. Feed it 10, out comes 15. What is the robot's secret rule?
+  idea: 'A **number machine** (a function) applies the same rule to every input. Find the rule by comparing inputs and outputs: 3 → 8, 10 → 15 means **add 5**. Once you know the rule, you can run the machine forwards or backwards.'
+  cpa: ['Be the machine: a parent whispers a rule, he feeds in numbers and guesses.', Make an input/output table., output = input + 5.]
+  tip: Use rules with two steps (double then add 1) once one-step rules are easy.
+  q: ['# Rule: add 9. Input 26. Output? = 35 :: 26 + 9.', '? In 4 → 8, 7 → 14, 10 → 20, the rule is | add 4 | *double | add 10 | subtract 4 :: Each output is twice the input.', '# Rule: subtract 12. The output is 30. What was the input? = 42 :: Run it backwards: 30 + 12.']
+  r: ['# Rule: add 20. Input 55. Output? = 75 :: 55 + 20.']
+- t: Growing Patterns
+  id: growing-patterns
+  d: 3
+  tags: [patterns, sequences, algebraic_thinking]
+  int: [building, nature]
+  hook: Build a tower with 1 block, then 3, then 5, then 7. How many blocks will the 10th tower have, without building it?
+  idea: 'A **growing pattern** changes by a rule each step. 1, 3, 5, 7 grows by **2**. To jump ahead, think: step 1 is 1, and each step adds 2, so step 10 is 1 + 9 × 2 = **19**. Patterns can grow by adding, doubling, or in shapes.'
+  cpa: [Build the first four towers of a pattern with LEGO., Draw them and write the number of blocks under each., 'Find the rule, then predict step 10.']
+  tip: Ask 'what changes and what stays the same?' It's the key question for all patterns.
+  q: ['> Continue the pattern 4, 7, 10, 13 | 16 | 19 | 22 :: Add 3 each time.', '# 5, 10, 20, 40, ___ = 80 :: Double each time.', '# A pattern starts at 2 and adds 4 each step. What is step 6? = 22 :: 2 + 5 × 4.']
+  r: ['# 30, 27, 24, 21, ___ = 18 :: Subtract 3.']
+- t: Mystery Letters
+  id: mystery-letters
+  d: 3
+  tags: [variables, equations, algebraic_thinking]
+  int: [spy, puzzles]
+  hook: Spies hide numbers behind letters. If n + 15 = 40, what is n?
+  idea: 'A **letter** can stand for an unknown number. In n + 15 = 40, n is the number that makes the balance true: **25**. Letters are just boxes with names. The same letter means the same number everywhere in a puzzle.'
+  cpa: [Hide a number card under a letter card on a balance., Draw a bar model with n as one part., 'n + 15 = 40, so n = 40 − 15.']
+  tip: Use first letters of words (b for bags, c for cats) so letters feel meaningful, not random.
+  q: ['# If a + 12 = 30, what is a? = 18 :: 30 − 12.', '# If m − 8 = 17, what is m? = 25 :: 17 + 8.', '# If b + b = 18, what is b? = 9 :: The same letter, the same number: 9 + 9.']
+  r: ['# If 50 − k = 20, what is k? = 30 :: 50 − 20.']
+- t: Two-Shape Balance Puzzles
+  id: two-shape-balance
+  d: 5
+  x: 1
+  tags: [equations, balance, logic]
+  int: [puzzles]
+  hook: Two circles balance one square. A square and a circle together weigh 12. How much is each shape?
+  idea: With two unknowns, use one balance to **swap** shapes in the other. A square is worth two circles, so square + circle = 3 circles = 12, which means a circle is **4** and a square is **8**. Swapping equal things is called **substitution**.
+  tip: Real balance scales and mystery bags of coins make this concrete. Draw each swap step by step.
+  q: ['# A triangle weighs as much as 3 stars. Triangle + star = 20. How much is a star? = 5 :: 4 stars = 20.', '# Two cubes = one cylinder. Cylinder + cube = 15. What is the cylinder? = 10 :: 3 cubes = 15, so cube = 5.', '@ Explain how you found the weights in a two-shape puzzle. | Swapped one shape for its equal | Solved for one shape | Found the other']
+  r: ['# A box = 2 balls. 2 boxes = 16. What is one ball? = 4 :: One box is 8.']
+- t: Writing Expressions from Stories
+  id: expressions-from-stories
+  d: 3
+  tags: [expressions, word_problems, algebraic_thinking]
+  int: [animals, shopping]
+  hook: '''Ella has some marbles. She gets 6 more.'' How could you write that in math, even without knowing how many she started with?'
+  idea: 'An **expression** is a math phrase: m + 6 means ''some marbles, plus 6 more''. Words give clues: **more, total, altogether** suggest +; **fewer, left, difference** suggest −. Writing the expression first helps solve the story.'
+  cpa: [Act out the story with a hidden handful of marbles., Draw the bar with an unknown part., Translate words to symbols.]
+  tip: 'Warn against keyword-only reading: ''Sam has 5 more than Jo'' can lead to subtraction if Sam''s number is known.'
+  q: ['? ''Tom had t stickers and gave away 4.'' Which expression? | t + 4 | *t − 4 | 4 − t | 4t :: Gave away means take away.', '? ''A bus had 20 people. Some got off.'' If p got off, how many are left? | 20 + p | *20 − p | p − 20 | 20p :: Started with 20, took away p.', '# ''Kim has k = 12 shells and finds 9 more.'' Evaluate k + 9. = 21 :: 12 + 9.']
+  r: ['? ''Six more than n'' is | n − 6 | *n + 6 | 6 − n | 6n :: More means add.']
+o:
+- t: The Mystery Vault Lock
+  id: mystery-vault-lock
+  set: 'Lay out: Sealed envelope/box with a small treat or sticker; Whiteboard. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'A treasure box is locked with a 2-clue algebra riddle: Clue 1: (★ + ★) + 6 = 20. Clue 2: ★ + ▲ = 16. Solve for ★ and ▲ using a sketch of a balance scale, then check your answers by plugging them back in.'
+  mat: [Sealed envelope/box with a small treat or sticker, Whiteboard]
+  tw: Now YOU invent a 2-step mystery number machine for me (the parent) to solve by working backwards!
+  r: [Correctly solves ★ = 7 and ▲ = 9 and verifies both equations., 'Creates a valid, solvable reverse-machine puzzle for the parent.', Explains the 'do the same to both sides' balance rule clearly.]
+- t: The Mystery Bag Market
+  id: mystery-bag-market
+  m: 6
+  set: Build a hanger balance (coat hanger, two cups, string). Fill three opaque bags (socks work) with the same secret number of marbles each, 4 per bag is ideal. Keep extra loose marbles handy.
+  ask: 'Say: ''Welcome to the market! Each mystery bag holds the same number of marbles, but the seller won''t say how many. Use the scale to find out without peeking.'' Put 1 bag in one cup and loose marbles in the other until it balances. Then ask him to predict what balances 2 bags.'
+  mat: ['Coat hanger, two paper cups and string', 3 socks or opaque bags, About 20 marbles or coins]
+  tw: Put 2 bags in one cup and 1 bag + 4 marbles in the other. 'It balances. Without opening, how many marbles are in a bag?'
+  r:
+  - {prompt: 'Did he use ''level means equal'' to find the bag''s count?', '0': Guessed or peeked., '1': Found it by trial and error with help., '2': Balanced it methodically and stated the count.}
+  - {prompt: 'Could he solve the twist by removing a bag from both sides?', '0': Could not start., '1': 'Solved it after a hint (''what''s the same on both sides?'').', '2': Removed one bag from each side mentally and said 4.}
+  - {prompt: 'Could he explain why taking the same thing off both sides keeps the balance?', '0': No explanation., '1': '''Because it''s fair.''', '2': '''Both sides lost the same weight, so they''re still equal.'''}
+  ext: 'Write the twist as a number sentence with boxes: □ + □ = □ + 4.'

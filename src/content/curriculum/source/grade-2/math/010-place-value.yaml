@@ -1,0 +1,218 @@
+t: Place Value & Number Architecture
+id: place-value
+qtr: 1
+idea: A digit's value depends on where it lives. Ten of one place make one of the next.
+std: ['CCSS: 2.NBT.A.1 Hundreds, tens and ones', 'CCSS: 2.NBT.A.4 Compare three-digit numbers with >, =, <', 'CCSS: 2.NBT.B.9 Explain why addition and subtraction strategies work', 'Singapore (approach): Numbers to 1,000 with base-10 bundling (CPA)', 'Beast Academy (approach): Place value puzzles and other number bases', 'Cambridge Primary: Stage 3 Number: place value to 1,000', 'Beast Academy: 2A Ch.1-2', 'Singapore Dimensions: 2A Ch.1', 'Cambridge: Stage 3 Np']
+sum: Numbers are buildings made of bundles. Bundle, unbundle, compare and calculate mentally to 1,000, then visit alien planets that bundle in fives and twos.
+p:
+- t: Captain Bundle's Star-Stones
+  id: base-ten-bundling
+  d: 2
+  m: 12
+  tags: [place_value, regrouping]
+  int: [space]
+  hook: 'Captain Bundle runs the cargo bay on a space station. Star-stones arrive loose, and loose stones roll everywhere in zero gravity! So the Captain has one rule: every 10 loose stones get strapped into a rod, and every 10 rods get packed into a crate.'
+  idea: We write numbers by counting crates (hundreds), rods (tens) and loose stones (ones). In 346 the 3 means 3 crates, the 4 means 4 rods and the 6 means 6 loose stones. Ten ones can always be traded for one ten, and one ten can be opened up into ten ones. The amount never changes, only the packaging.
+  narr: 'Welcome to the cargo bay! Captain Bundle has a rule: ten loose star-stones make one rod, and ten rods make one crate. When we write a number, each spot tells us how many crates, rods and loose stones there are. Let''s pack some cargo!'
+  cpa: ['Count out 34 dried beans or pasta pieces. Bundle tens into small cups or zip bags. How many full bags? How many loose?', 'Draw each ten as a tall stick and each one as a dot. Draw 34, then 43. What changed?', Write 34 = 3 tens + 4 ones = 30 + 4.]
+  tip: Let him do the bundling with his hands before any writing. If he says '23 tens' for 230 he has the deep idea; celebrate it.
+  q:
+  - kind: choice
+    prompt: Mia has 4 rods of ten and 7 loose stones. How many stones is that?
+    choices: ['47', '74', '11', '407']
+    answer: 0
+    explain: 4 tens is 40, plus 7 ones makes 47.
+    visual: ▮▮▮▮ •••••••
+  - '# How many tens are in 230? (Careful: count the crates too!) = 23 :: 2 crates hold 20 rods, plus 3 more rods makes 23 tens. ;; Each crate of 100 holds 10 rods.'
+  - '? Which number is the same as 5 hundreds, 12 tens and 3 ones? | 5,123 | *623 | 523 | 6,203 :: 12 tens is 120. 500 + 120 + 3 = 623. ;; 12 tens is more than one hundred.'
+  - '? Which bundle is exactly the same number as 425? | *3 hundreds, 12 tens, 5 ones | 4 hundreds, 12 tens, 5 ones | 3 hundreds, 2 tens, 15 ones | 4 hundreds, 20 tens, 5 ones :: 3 hundreds is 300, 12 tens is 120, plus 5 makes 425. ;; Trade 1 hundred for 10 tens.'
+  - '~ Sort each number by what its 7 is worth. | 7 hundreds: 714, 782 / 7 tens: 172, 870 / 7 ones: 407, 657 :: Look at where the 7 sits: left spot is hundreds, middle is tens, right is ones.'
+  - '@ Explain why 10 ones and 1 ten are the same amount, even though they look different. | Says you can trade or bundle 10 ones into 1 ten | Says the amount stays the same, only the packaging changes | Gives an example, such as 10 beans in a bag'
+  - '? Which of these bundles equals the exact same number as 425? | *3 hundreds, 12 tens, 5 ones | 4 hundreds, 12 tens, 5 ones | 3 hundreds, 2 tens, 15 ones | 4 hundreds, 20 tens, 5 ones :: Trade 1 hundred for 10 tens! 3 hundreds = 300, 12 tens = 120, plus 5 = 425. ;; Trade 1 hundred for 10 tens! 3 hundreds = 300, 12 tens = 120, plus 5 = 425.'
+  - '# Drag the right number of Hundreds, Tens, and Ones blocks to build 200 + 13 tens + 14 ones. = 344 :: 13 tens is 130, and 14 ones is 14. Add 200 + 130 + 14! ;; 13 tens is 130, and 14 ones is 14. Add 200 + 130 + 14!'
+  r: ['# 3 hundreds, 0 tens and 8 ones make what number? = 308 :: The zero holds the tens place empty: 308.', '? Which number has 6 tens? | *362 | 236 | 623 :: In 362 the 6 is in the tens place.', '# Build 200 + 13 tens + 14 ones. What number is it? = 344 :: 200 + 130 + 14 = 344.']
+  type: drag_drop
+  ext: Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones.
+- t: Expanded Form Explorers
+  id: expanded-form
+  d: 2
+  tags: [place_value, expanded_form]
+  int: [space]
+  hook: A secret agent writes 507 as 500 + 7. Her partner writes it as 5 hundreds and 7 ones. Are they sending the same message?
+  idea: '**Standard form** is how we usually write a number: 507. **Expanded form** splits it by place: 500 + 0 + 7, or 500 + 7. **Word-and-unit form** says 5 hundreds, 0 tens, 7 ones. All three name the same amount, like three outfits on the same person.'
+  cpa: ['Build 362 with crates, rods and stones, then pull the three piles apart.', 'Draw place-value cards: a 300 card with a 60 card and a 2 card laid on top.', 362 = 300 + 60 + 2 = 3 hundreds + 6 tens + 2 ones.]
+  tip: Place-value 'arrow cards' (300, 60, 2 stacked) are easy to make from index cards and make expanded form physical.
+  q: ['# What is 400 + 30 + 9 in standard form? = 439 :: 4 hundreds, 3 tens, 9 ones.', '? Which is the expanded form of 806? | 80 + 6 | *800 + 6 | 800 + 60 | 8 + 0 + 6 :: The 8 is worth 800 and the 6 is worth 6; the zero holds the tens place.', '# 7 hundreds + 15 ones = ? = 715 :: 700 + 15 = 715. Fifteen ones is 1 ten and 5 ones.']
+  r: ['? 300 + 9 is | 39 | *309 | 390 :: No tens, so a zero sits in the tens place.']
+- t: Number Names to One Thousand
+  id: number-names
+  d: 2
+  tags: [place_value, number_words]
+  int: [reading]
+  hook: A cheque says 'four hundred twelve dollars' in words and $412 in digits. Why would a bank want both?
+  idea: 'We read numbers by place: hundreds first, then the tens-and-ones part as one word. 412 is **four hundred twelve**; 690 is **six hundred ninety**. Hyphens join tens and ones: 47 is **forty-seven**. Writing numbers in words makes them hard to change, which is why cheques use both.'
+  cpa: [Say a number aloud while pointing at each place card., 'Match word cards (four hundred, twelve) to digit cards.', 'Words ↔ digits, both ways.']
+  tip: Practise with real prices and street numbers on walks. Spelling 'forty' (no u) is worth a quick note.
+  q: ['# Write ''six hundred five'' in digits. = 605 :: No tens, so 6-0-5.', '? How do you write 940 in words? | nine hundred four | *nine hundred forty | ninety-four hundred | nine forty :: 9 hundreds and 4 tens.', '? Which is spelled correctly? | fourty-two | *forty-two | fortytwo | four-ty two :: Forty has no u, and a hyphen joins tens and ones.']
+  r: ['# Write ''two hundred eighteen'' in digits. = 218 :: 200 + 18.']
+- t: Zero, the Placeholder Hero
+  id: zero-placeholder
+  d: 3
+  tags: [place_value, zero]
+  int: [history, space]
+  hook: The Romans had no symbol for zero. Try writing 'three hundred and five' without one. What goes wrong?
+  idea: 'Zero is a **placeholder**: it holds an empty place so the other digits stay where they belong. Without it, 305 and 35 would look the same. Zero was developed as a written number by mathematicians in **India** and spread through the Islamic world to Europe. It changed math forever.'
+  cpa: [Build 305 with crates and stones and leave an empty rod tray. Point to the gap., Draw a place-value chart and write 0 in the empty column., 305 ≠ 35 because the 0 keeps the 3 in the hundreds place.]
+  tip: Ask what number you'd get if the zero 'fell out' of 4,007. The answer (47) shows its job vividly.
+  q: ['? In 708, the zero tells us | there is nothing | *there are no tens | there are no hundreds | the number is small :: It holds the tens place empty.', '# What number has 6 hundreds, no tens and 2 ones? = 602 :: The zero holds the tens place.', '@ Explain why 350 and 35 are different numbers, even though both use a 3 and a 5. | The zero moves the digits up a place | 3 means 300 in 350 | 3 means 30 in 35']
+  r: ['? Which is greater: 503 or 530? | 503 | *530 :: Same hundreds; 3 tens beats 0 tens.']
+- t: Skip-Counting Highways
+  id: skip-counting
+  d: 2
+  tags: [skip_counting, number_patterns]
+  int: [cars, sports]
+  hook: Mile markers on a highway jump by 5s. A hiking trail marks every 100 metres. How do you count to 1,000 without saying every number?
+  idea: '**Skip counting** means jumping by the same amount: by 5s (5, 10, 15…), 10s (10, 20, 30…) or 100s (100, 200, 300…). You can start anywhere: from 35 by 10s goes 45, 55, 65. Skip counting is the road to multiplication.'
+  cpa: ['Hop along a number line chalked on the driveway, counting by 5s.', Shade every 10th square on a hundreds chart and spot the column., 'Count by 100s from 250: 350, 450, 550…']
+  tip: Count by 5s using a clock face and by 10s using dimes. Real objects make the jumps meaningful.
+  q: ['> Continue the 5s highway | 65 | 70 | 75 | 80 :: Add 5 each time.', '# Count by 10s from 47. What is the fourth number after 47? = 87 :: 57, 67, 77, 87.', '? Counting by 100s from 320, which number do you say? | 330 | *720 | 750 | 1,032 :: 420, 520, 620, 720: the tens and ones stay the same.']
+  r: ['# Count back by 10s from 93: 93, 83, 73, ___ = 63 :: Subtract 10 each time.']
+- t: Ten More, Ten Less, a Hundred More
+  id: ten-more-less
+  d: 2
+  tags: [mental_math, place_value]
+  int: [games]
+  hook: Your score is 487. You earn a 10-point bonus, then a 100-point bonus. Can you know your new score instantly, without adding?
+  idea: Adding or subtracting **10** only changes the **tens digit**; adding or subtracting **100** only changes the **hundreds digit**, unless you cross a boundary. 487 + 10 = 497 and 497 + 10 = 507 (ten tens make a new hundred!).
+  cpa: [Add or remove a rod or crate from a built number and read it., 'Use a hundreds chart: down one row is +10, up one row is −10.', Only the tens (or hundreds) digit moves.]
+  tip: The boundary-crossing case (497 + 10) is where the real understanding shows. Spend time there.
+  q: ['# What is 100 more than 638? = 738 :: Only the hundreds digit changes.', '# What is 10 less than 402? = 392 :: Open a hundred: 40 tens − 1 ten = 39 tens, so 392.', '? 595 + 10 = | 5,105 | *605 | 695 | 596 :: Nine tens plus one ten makes a new hundred.']
+  r: ['# 10 more than 290 is ___ = 300 :: 29 tens + 1 ten = 30 tens.']
+- t: Number-Line Distance & Comparing
+  id: comparing-magnitudes
+  d: 2
+  m: 12
+  tags: [place_value, comparison, number_line]
+  int: [space]
+  hook: 'Mission control spots three asteroids heading our way: 409 tonnes, 490 tonnes and 94 tonnes. Which one should the shields block first? The biggest, of course. But which is biggest?'
+  idea: 'To compare numbers, start at the biggest place. More crates always wins, no matter how many rods or stones the other number has. If the crates tie, compare rods, then stones. The symbols < and > open their wide side toward the bigger number. A number line shows how far apart numbers are, not just which is bigger. Even better than asking which is bigger: ask how far apart. Jump to friendly landmarks like 100 or 250 to measure any distance quickly.'
+  narr: When numbers race, the hundreds go first! Whoever has more hundreds wins. If it's a tie, we check the tens, then the ones. Let's find the biggest asteroid.
+  cpa: ['Build 409 and 490 with bags of ten and loose beans (or draw crates). Which pile is bigger?', 'Draw a number line from 0 to 1,000 with marks at each hundred. Place 409, 490 and 94 on it.', Write 490 > 409 > 94 and read it aloud.]
+  tip: Ask 'How much bigger?' as well as 'Which is bigger?'. It plants subtraction as distance.
+  q: ['? Which asteroid is heavier: 409 tonnes or 490 tonnes? | 409 | *490 :: Both have 4 hundreds. 490 has 9 tens, 409 has 0 tens.', '> Put these from least to greatest. | 189 | 198 | 819 | 891 :: Compare hundreds first: 1 hundred comes before 8 hundreds. Then compare tens.', '? Which symbol makes this true?  3 hundreds and 5 ones  ___  35 | < | *> | = :: 3 hundreds and 5 ones is 305, which is greater than 35. ;; Write the first number in digits first.', '# Make the greatest 3-digit number using the digits 4, 0 and 7 once each. = 740 :: Put the biggest digit in the biggest place: 7 hundreds, 4 tens, 0 ones.', '? Which number sits exactly halfway between 70 and 130? | 90 | *100 | 105 | 110 :: The distance is 60. Half of 60 is 30, and 70 + 30 = 100. ;; How far is it from 70 to 130? Take half of that.', '? On a number line, which number is closest to 500? | 452 | 541 | *509 | 560 :: 509 is only 9 away from 500. 452 is 48 away.', '@ Why is 409 bigger than 399, even though 399 has two big nines? | Compares the hundreds place first | Says 409 has 4 hundreds and 399 has only 3 | Mentions 409 is past 400 on the number line', '? Which number sits at the exact halfway point between 70 and 130? | 90 | *100 | 105 | 110 :: The total distance from 70 to 130 is 60. Half of 60 is 30. Jump 30 steps forward from 70! ;; The total distance from 70 to 130 is 60. Half of 60 is 30. Jump 30 steps forward from 70!', '@ Tap the mic and explain: Why is 409 larger than 399, even though 399 has two big nines in it? | Mentions hundreds place | Mentions 400 | Mentions 300 | Mentions place value | Hint if stuck: Always compare the biggest place value on the left first!']
+  r: ['# Make the smallest 3-digit number with the digits 3, 9 and 1. = 139 :: Smallest digit in the biggest place: 139.', '? Which is less: 671 or 617? | 671 | *617 :: Same hundreds; 1 ten is less than 7 tens.']
+  type: drag_drop
+  ext: Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?
+- t: Estimating on the Empty Number Line
+  id: number-line-estimation
+  d: 3
+  tags: [number_line, estimation]
+  int: [sports]
+  hook: A long-jump pit is 0 to 10 metres. Where would you mark a 4-metre jump without a ruler?
+  idea: On a number line, every number has a **place**, and the distance between numbers matters. To place a number, find the halfway point and other landmarks first. 250 sits halfway between 0 and 500; 750 sits three-quarters of the way to 1,000.
+  cpa: [Stretch a rope across the room labelled 0 and 100; stand where 30 would be., 'Mark 0 and 1,000 on paper, then place 500, 250 and 900.', Halfway landmarks make good estimates.]
+  tip: Ask 'how did you decide?' every time. Reasoning about halfway is the skill, not perfect accuracy.
+  q: ['? On a line from 0 to 100, about where is 48? | near 0 | *just before the middle | near 100 | at the end :: 50 is the middle; 48 is just before it.', '# What number is halfway between 300 and 400? = 350 :: Half of the 100-gap is 50.', '? On a line from 0 to 1,000, a dot is about one-quarter of the way. Best estimate? | 100 | *250 | 500 | 750 :: A quarter of 1,000 is 250.']
+  r: ['# What number is halfway between 0 and 600? = 300 :: Half of 600.']
+- t: Rounding to the Nearest Ten
+  id: rounding-tens
+  d: 3
+  tags: [rounding, estimation, number_line]
+  int: [shopping]
+  hook: A toy costs $38. Your friend says 'about $40'. Another says 'about $30'. Who is closer, and how do you know?
+  idea: '**Rounding** finds the nearest friendly number. To round 38 to the nearest ten, find the tens it sits between (30 and 40) and see which is closer: 38 is 2 from 40 but 8 from 30, so it rounds to **40**. A number exactly in the middle (35) rounds **up** by convention.'
+  cpa: [Draw a 'rounding hill' from 30 up to the top at 35 and down to 40; roll a marble from 38., Mark 30 and 40 on a number line and place 38., 'Look at the ones digit: 0–4 round down, 5–9 round up.']
+  tip: Teach the number-line picture before the 'look at the ones' rule, so the rule makes sense.
+  q: ['# Round 63 to the nearest ten. = 60 :: 63 is 3 from 60 and 7 from 70.', '# Round 475 to the nearest ten. = 480 :: Exactly halfway, so round up.', '? Which numbers round to 50? | 44 and 56 | *46 and 54 | 40 and 59 | 55 and 45 :: Numbers from 45 up to 54 round to 50.']
+  r: ['# Round 82 to the nearest ten. = 80 :: 2 ones rounds down.']
+- t: Rounding to the Nearest Hundred
+  id: rounding-hundreds
+  d: 3
+  tags: [rounding, estimation]
+  int: [space, sports]
+  hook: 812 fans came to the school concert. The newsletter says 'about 800 fans'. Is that fair, or should it say 900?
+  idea: 'To round to the nearest **hundred**, find the hundreds a number sits between and see which is closer. 812 is between 800 and 900, and much closer to **800**. Look at the **tens** digit: 0–4 round down, 5–9 round up. 650 rounds up to 700.'
+  cpa: [Mark 800 and 900 on a number line with 850 in the middle; place 812 and 870., 'Compare distances: 812 − 800 = 12, 900 − 812 = 88.', Tens digit decides when rounding to hundreds.]
+  tip: 'Ask why rounding helps: checking answers, quick budgets, headlines. Connect it to estimating sums later.'
+  q: ['# Round 349 to the nearest hundred. = 300 :: 4 tens is less than 5 tens, so round down.', '# Round 651 to the nearest hundred. = 700 :: 5 tens rounds up.', '? Rounded to the nearest hundred, which number becomes 500? | 438 | *463 | 551 | 590 :: 463 is between 400 and 500 and closer to 500.']
+  r: ['# Round 128 to the nearest hundred. = 100 :: 2 tens rounds down.']
+- t: Planet Pentar and the Beep-Bots
+  id: alien-counting
+  d: 4
+  xp: 15
+  tags: [place_value, number_bases, binary]
+  int: [space, coding, robots]
+  hook: 'The aliens of Planet Pentar have only five fingers in total, so they bundle in fives, not tens. And the Beep-Bots on their moon have only two choices: light on or light off.'
+  idea: 'We bundle in tens because we have ten fingers, but any number can be the bundle size. On Pentar, the places are ones, fives and twenty-fives. Pentar ''23'' means 2 fives and 3 ones, which is our 13. Beep-Bots use bundles of two (binary): each light is worth 1, 2, 4 or 8, doubling each time. Lights ''on, off, on'' with values 4, 2, 1 mean 4 + 1 = 5.'
+  narr: On Planet Pentar, they count in fives! When they write two-three, they mean two fives and three ones. That's thirteen in our numbers. And the Beep-Bots count with lights. Each light is worth double the one before it. Let's decode their messages!
+  cpa: ['Bundle 13 beans in groups of 5. How many bundles and loose beans? Write it Pentar-style.', 'Draw three light bulbs labelled 4, 2, 1. Shade some in and add their values.', Pentar 23 = 2 × 5 + 3 = 13. Binary 101 = 4 + 0 + 1 = 5.]
+  tip: 'This is a stretch idea, so expect wonder, not speed. If it lands, ask: ''What would counting look like for an octopus with 8 arms?'''
+  pre: [base-ten-bundling]
+  q:
+  - '? A Pentar alien holds up 3 full Hands (fives) and 2 single fingers. What Earth number is that? | 15 | *17 | 23 | 32 :: 5, 10, 15, then 2 more is 17. ;; Count by fives three times, then add 2.'
+  - '# Pentar aliens write 12. That means 1 five and 2 ones. What is that in our numbers? = 7 :: 1 five + 2 ones = 7.'
+  - '? In Pentar numbers, what comes right after 14? | 15 | *20 | 41 :: The ones are full at 4, so they bundle: 2 fives and 0 ones, written 20. ;; Pentar has no digit 5. What happens when the ones are full?'
+  - kind: choice
+    prompt: A Beep-Bot shows lights ON OFF ON. The lights are worth 4, 2 and 1. What number is it?
+    choices: ['101', '5', '3', '6']
+    answer: 1
+    visual: 💡 ⚫ 💡
+    explain: 4 + 0 + 1 = 5.
+  - '# How would Pentar aliens write our number 9? = 14 :: 9 is 1 five and 4 ones, so they write 14.'
+  - '@ Why do you think humans count in tens? What would counting be like if we had 8 fingers? | Connects bundles of ten to ten fingers | Says we would bundle in eights | Notices the next place would be 8 × 8 = 64, or explains that the digit 8 would not exist'
+  - '? An alien holds up 3 full Hands (5s) and 2 single fingers. What Earth number is that? | 15 | *17 | 23 | 32 :: Count by fives three times (5, 10, 15), then add 2 more. ;; Count by fives three times (5, 10, 15), then add 2 more.'
+  - '? How would a Planet Penta alien write the Earth number 14? | *2 Hands, 4 ones | 3 Hands, 1 one | 1 Hand, 9 ones | 2 Hands, 2 ones :: How many groups of 5 fit inside 14? Two groups of 5 make 10, leaving 4 left over. ;; How many groups of 5 fit inside 14? Two groups of 5 make 10, leaving 4 left over.'
+  r: ['# Pentar 21 is how many in our numbers? = 11 :: 2 fives + 1 = 11.', '? Beep-Bot lights ON ON OFF (worth 4, 2, 1). What number? | *6 | 110 | 3 :: 4 + 2 = 6.']
+  type: interactive_svg
+  ext: Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?
+- t: 'Stretch: Digit Detective'
+  id: digit-detective
+  d: 5
+  x: 1
+  xp: 20
+  tags: [place_value, logic, systematic_counting]
+  int: [mystery]
+  hook: A mystery number has left clues all over the crime scene. Only a Digit Detective can catch it.
+  idea: 'Clue puzzles combine place value with logic. Use one clue to narrow the suspects, then the next clue to narrow them again. When you are counting possibilities, be systematic: list them in order so you never miss one or count one twice.'
+  narr: Detective, we have a case! A sneaky number is hiding. Read each clue and cross out the suspects that don't fit. Be systematic, and you'll catch it.
+  tip: Offered only when he is accelerating. Let him struggle productively for a few minutes before offering the hint; ask 'What do you know for sure?'
+  pre: [comparing-magnitudes]
+  q: ['# I am a 3-digit number. My tens digit is 0. My hundreds digit is double my ones digit. My digits add up to 9. Who am I? = 603 :: Ones 3, hundreds 6, tens 0: 6 + 0 + 3 = 9. So 603. ;; Try ones digits 1, 2, 3, 4 and check the sum.', '# How many 2-digit numbers have digits that add up to 5? = 5 :: 14, 23, 32, 41 and 50. (05 is not a 2-digit number.) ;; Start with 14 and list them in order.', '# Ana writes every number from 1 to 30. How many times does she write the digit 2? = 13 :: Ones place: 2, 12, 22 (3 times). Tens place: 20 to 29 (10 times). 3 + 10 = 13. ;; Count 2s in the ones place and in the tens place separately.', '@ Is there a biggest number? Convince me. | Says you can always add 1 to any number | Mentions places keep going (thousands, millions…) | Gives a clear reason rather than just ''no''']
+  r: ['# A 3-digit number has all three digits the same, and they add up to 12. What is it? = 444 :: 12 ÷ 3 = 4, so 444.']
+  type: multiple_choice
+- t: Roman Numerals
+  id: roman-numerals
+  d: 4
+  x: 1
+  tags: [roman_numerals, number_systems, place_value]
+  int: [history, puzzles]
+  hook: Clock faces, movie credits and the Super Bowl still use Roman numerals. How did Romans write 49 without a zero?
+  idea: 'Romans used letters: **I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1,000**. Values add up (XVI = 16), but a smaller letter **before** a bigger one subtracts (IV = 4, XL = 40). Roman numerals have **no place value and no zero**, which made arithmetic very hard.'
+  tip: Compare it with our base-10 system. Why might place value and zero have won?
+  q: ['# What number is XXVII? = 27 :: X + X + V + I + I = 10 + 10 + 5 + 1 + 1.', '? How do Romans write 9? | VIIII | *IX | XI | IIX :: One before ten means 10 − 1.', '# What number is CXLIV? = 144 :: C = 100, XL = 40, IV = 4.']
+  r: ['? XL means | 60 | *40 | 15 | 90 :: X before L means 50 − 10.']
+o:
+- t: The Base-10 Vault Architect
+  id: vault-architect
+  m: 6
+  set: 'Make play money: index cards labelled $100, $10 and $1 (at least 40 tens and 30 ones). Have a whiteboard ready.'
+  ask: 'Say: ''You''re the bank vault designer. A customer needs $346, but the bank is completely OUT of $100 bills! Build $346 using only $10s and $1s, and prove it''s exact.'''
+  mat: ['Play money or index cards labelled $100, $10, $1', Whiteboard and marker]
+  tw: '''The customer wants to swap 2 of the $10 bills for $1 coins, for parking change. How many $10s and $1s now, and did the total change?'' (32 tens and 26 ones, still $346.)'
+  r:
+  - {prompt: 'Did he regroup 300 into 30 tens (34 tens and 6 ones in total)?', '0': Couldn't build $346 without hundreds., '1': Got there by counting up with help., '2': Built 34 tens and 6 ones and explained that 300 is 30 tens.}
+  - {prompt: 'Did he adapt to the swap (32 tens and 26 ones)?', '0': Lost track of the total., '1': Swapped correctly but wasn't sure the total held., '2': Swapped smoothly and confirmed the total is still $346.}
+  - {prompt: 'Could he explain why trading 1 ten for 10 ones keeps the value the same?', '0': No explanation., '1': '''It''s the same money.''', '2': '''One ten is worth ten ones, so the total doesn''t change, only the bills.'''}
+  ext: The bank runs out of $10 bills too. How many $1 coins make $346?
+- t: The Star-Stone Bank (alternate)
+  id: star-stone-bank
+  m: 6
+  set: Set out about 200 dried beans or pasta pieces, 25 small cups or zip bags (rods of ten), a few bowls (crates of 100) and paper slips for receipts. You play a space traveller; he is the banker.
+  ask: 'Say: ''Welcome to the Star-Stone Bank! I''d like to deposit these stones.'' Hand over a messy pile of 146 loose beans. He must bundle them, tell you how many crates, rods and loose stones, and write a receipt with the number. Then deposit a second pile of 38 and ask for your new total.'
+  mat: [About 200 dried beans or pasta, 25 small cups or zip bags, 3 bowls, Paper slips and a pencil]
+  tw: '''I need to withdraw 7 loose stones, but your vault only has full rods and crates.'' (He must open a rod and explain why the total is still correct.)'
+  r:
+  - {prompt: 'Did he bundle by tens and write the digits in the right places?', '0': Counted one by one or wrote digits in the wrong places., '1': Bundled correctly but needed help writing or adding the receipt., '2': 'Bundled, wrote 146 and the new total 184 correctly on his own.'}
+  - {prompt: 'Could he unbundle a ten to handle the withdrawal?', '0': Got stuck or said it was impossible., '1': Unbundled with a hint., '2': Opened a rod on his own and gave the correct balance (177).}
+  - {prompt: 'Could he explain why opening a rod doesn''t change the amount?', '0': No explanation., '1': 'Partial: ''it''s the same beans''.', '2': 'Clear: ''one ten is the same as ten ones, so the total doesn''t change.'''}
+  ext: Open a Pentar branch of the bank that bundles in fives. Deposit 13 stones; what does the receipt say?

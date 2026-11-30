@@ -1,0 +1,58 @@
+t: Ancient Greece & Rome
+id: greece-rome
+qtr: 3
+idea: Greece and Rome tested new ways for citizens to govern and built engineering that still stands.
+std: ['Curiosity Chronicles: Ancient Ch.16-24', 'IB PYP: How We Organize Ourselves', 'CA HSS: 6.4 and 6.7 (enriched) Ancient Greece and Rome', 'C3: D2.His.3.K-2 Generate questions about individuals and groups', 'Cambridge Primary Global Perspectives: Stage 2 Values']
+p:
+- t: Direct Democracy vs. Republic
+  id: direct-democracy-republic
+  tags: [direct_democracy_republic]
+  int: []
+  hook: Compare how ancient Athens and Rome solved the puzzle of who gets to make the laws!
+  idea: Ancient Athens experimented with **Direct Democracy** (citizens gathered on a hill to vote on every law themselves). Rome grew too huge for everyone to fit on one hill, so they built a **Republic**—citizens voted for **representatives** to make laws for them!
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? Why does the United States use a Republic (voting for representatives) instead of having all 330 million people gather in one stadium to vote on every law? | *Too many people live across a huge country for everyone to debate every single law. | Stadiums don''t have microphones. | Representatives don''t need to read. | Direct democracy is illegal everywhere. :: Think about how scale changes how a group makes decisions! ;; Think about how scale changes how a group makes decisions!']
+  r: []
+  depth: outline
+- t: 'Roman Engineering: Arches, Aqueducts & Roads'
+  id: roman-engineering-arches-aqueducts
+  tags: [roman_engineering_arches]
+  int: []
+  hook: Discover why the curved arch is one of the strongest shapes ever invented!
+  idea: Roman engineers mastered the **stone arch** (which channels heavy weight sideways and down into pillars) and built gravity-fed **aqueducts** carrying fresh mountain water 50 miles into cities—some still stand 2,000 years later!
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? How did Roman aqueducts move millions of gallons of water into Rome without electric pumps? | *Gravity—by building a super-gentle downhill slope for miles | Giant windmills | Steam engines | Bucket brigades :: Water always flows downhill—engineers just kept the slope exact! ;; Water always flows downhill—engineers just kept the slope exact!']
+  r: []
+  depth: outline
+- t: Greek Myths & Socratic Questioning
+  id: greek-myths-socratic-questioning
+  tags: [greek_myths_socratic]
+  int: []
+  hook: Think like Socrates! Test ideas with curious 'Why?' questions.
+  idea: Greek myths (like Icarus or Athena & Arachne) taught human lessons about pride and wisdom. Meanwhile, philosopher **Socrates** taught by asking deep *'Why?'* questions to test whether an idea really held up.
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['@ Tap the mic and explain the lesson of Icarus (who flew too close to the sun with wax wings) in one clear sentence. | Mentions listen | Mentions pride | Mentions careful | Mentions limits | Mentions warning | Hint if stuck: What mistake caused Icarus''s wings to melt?']
+  r: []
+  depth: outline
+- t: How Laws Solve Shared Problems
+  id: laws-shared-problems
+  m: 13
+  x: 1
+  xp: 12
+  tags: [civics, laws, fairness, common_resources, digital_citizenship]
+  int: [community]
+  hook: A park belongs to everyone. So whose job is it to keep it clean? Without a rule, maybe nobody's.
+  idea: 'When many people share something (a road, a park, a lake, the internet), it can be ruined if everyone uses it carelessly. Laws and rules help people share fairly and stay safe: speed limits near schools, no littering, taking turns. In many towns a city council, elected by residents, makes local laws. Good rules are clear, fair to everyone, and have a reason people can understand. Online communities need rules too: be kind, keep private information private.'
+  narr: When lots of people share something, we need rules so it stays safe and fair for everyone. That's what laws are for!
+  tip: 'Write a family ''constitution'' together: three rules, each with a reason.'
+  pre: []
+  q: ['? Why do towns have low speed limits near schools? | *To keep children safe where many people share the road | To make drivers late :: Shared spaces need safety rules.', '? A shared park can be ruined if… | *Everyone uses it carelessly with no rules | People take turns on the swings :: Common resources need care.', '? Who makes local laws in many towns? | *A city council | The school principal | The newspaper :: Elected by residents.', '? Which is a good rule for an online game chat? | *Never share your address or password | Share your full name with everyone :: Keep private information private.', '@ Invent a fair family rule for sharing the tablet. How would you make sure it''s fair for everyone? | Clear rule | Reason for the rule | A fair way to enforce or take turns']
+  r: ['? A good rule should be… | *Clear and fair to everyone | Secret :: People must understand and accept it.']
+o:
+- t: The Town Council Debate
+  id: town-council-debate
+  set: 'Lay out: Optional scratch paper for 3 bullet points. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Propose ONE new rule or upgrade for our house (or a Foster City park). Present a 60-second speech with 1 clear Claim and 2 strong Reasons, then answer 1 Socratic counter-argument question from me.
+  mat: [Optional scratch paper for 3 bullet points]
+  tw: What if 3 people vote YES and 3 people vote NO? Design a fair tie-breaking system that everyone would respect.
+  r: [Presents a structured Claim + 2 logical reasons., Handles counter-argument calmly and invents a fair civic tie-breaker., Speaks persuasively and listens respectfully to the opposing point.]

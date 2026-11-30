@@ -1,0 +1,44 @@
+t: Nonfiction Analysis & Visual Data
+id: nonfiction
+qtr: 3
+idea: Nonfiction makes claims. Readers find the main idea, check the evidence, and separate fact from opinion.
+std: ['IB PYP: Research Skills', 'Cambridge: Stage 3 Ri', 'CCSS: RI.2.5 Use text features to locate information', 'CCSS: RI.2.7 Explain how images contribute to a text', 'Singapore EL Syllabus: Primary 2 Reading and viewing — information texts']
+p:
+- t: Main Idea vs. Supporting Details
+  id: main-idea-supporting-details
+  tags: [main_idea_supporting]
+  int: []
+  hook: Separate the big tabletop idea from the supporting legs!
+  idea: 'Think of a nonfiction paragraph like a table: the **Main Idea** is the tabletop (the big point), and the **Supporting Details** are the legs holding it up. Don''t mistake one cool fact for the whole tabletop!'
+  tip: Read the examples aloud together and ask him to make up one of his own. Silly sentences are fine; they stick better.
+  q: ['? A passage explains that octopuses have 3 hearts, change skin color in a blink, and squeeze through coin-sized holes. What is the BEST Main Idea? | *Octopuses have extraordinary body adaptations for survival. | Octopuses have three hearts. | Coins are small and shiny. | The ocean is very deep. :: Pick the umbrella sentence that covers ALL THREE facts! ;; Pick the umbrella sentence that covers ALL THREE facts!']
+  r: []
+  depth: outline
+- t: Reading Charts, Captions & Diagrams
+  id: reading-charts-captions-diagrams
+  tags: [reading_charts_captions]
+  int: []
+  hook: Extract hidden facts from charts and diagrams like a data journalist!
+  idea: Smart readers NEVER skip boxes, captions, or charts! In science and history books, half the most important data lives inside **diagrams, legends, and bar graphs**.
+  tip: Read the examples aloud together and ask him to make up one of his own. Silly sentences are fine; they stick better.
+  q: ['? A bar graph shows Rainfall in Foster City: Jan = 4 in, Apr = 1 in, Jul = 0 in, Nov = 2 in. How much MORE rain fell in January than November? | *2 inches | 6 inches | 4 inches | 1 inch :: Compare Jan (4) and Nov (2): 4 - 2 = 2 inches. ;; Compare Jan (4) and Nov (2): 4 - 2 = 2 inches.']
+  r: []
+  depth: outline
+- t: Fact vs. Opinion vs. Reasoned Judgment
+  id: fact-opinion-reasoned-judgment
+  tags: [fact_opinion_reasoned]
+  int: []
+  hook: Spot the difference between a provable fact and a personal opinion!
+  idea: A **Fact** can be proven true or false (`Mount Everest is 29,031 ft tall`). An **Opinion** is a personal feeling (`Blue is the best color`). A **Reasoned Judgment** is a claim backed by evidence (`Hybrid cars reduce city smog because they burn less fuel`).
+  tip: Read the examples aloud together and ask him to make up one of his own. Silly sentences are fine; they stick better.
+  q: ['@ Tap the mic and say ONE Fact and ONE Opinion about your favorite animal. | Mentions fact | Mentions opinion | Hint if stuck: Make sure the Fact can be checked in an encyclopedia!']
+  r: []
+  depth: outline
+o:
+- t: The Museum Exhibit Curator
+  id: museum-exhibit-curator
+  set: 'Lay out: Any kid-friendly nonfiction book or National Geographic Kids article. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: 'Open a nonfiction book or magazine page (science/nature/space). In 2 minutes, brief me as a museum visitor: state the page''s Main Idea, 2 Supporting Details, and explain ONE chart, photo caption, or diagram on the page.'
+  mat: [Any kid-friendly nonfiction book or National Geographic Kids article]
+  tw: Point to one sentence on the page and tell me if it is a Fact or an Opinion—and how you could double-check it.
+  r: [Distinguishes Main Idea from Supporting Details and reads visual text features accurately., Correctly classifies fact vs. opinion and suggests a verification method., Summarizes in his own words without reading word-for-word.]

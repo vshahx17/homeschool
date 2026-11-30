@@ -1,0 +1,56 @@
+t: Nomads to River Valley Civilizations
+id: river-civilizations
+qtr: 1
+idea: Farming created surplus food, and surplus let people settle, specialize and build civilizations.
+std: ['CA HSS: 6.1–6.2 Early humans and river civilizations (accelerated preview)', 'CA HSS: 2.4 Producers and consumers; how people depend on each other', 'IB PYP: Where we are in place and time; How we organize ourselves', 'Curiosity Chronicles: Ancient Ch.1-3', 'IB PYP: Human Systems']
+sum: 'The biggest turning point in human history: from wandering hunter-gatherers to farmers, and the first great cities that grew beside rivers.'
+p:
+- t: Hunter-Gatherers vs. Early Farmers
+  id: hunters-farmers
+  d: 2
+  m: 13
+  tags: [prehistory, agriculture, surplus]
+  int: [animals, adventure]
+  hook: Travel back 10,000 years. You have no house, no shop, and tonight's dinner is somewhere out there, running or growing.
+  idea: 'For most of human history people were nomads, moving to follow herds and ripening plants. Then people learned to plant seeds and tame animals: agriculture. Farming let people stay in one place, build permanent villages and store extra food (a surplus). With a surplus, not everyone had to find food all day.'
+  narr: Ten thousand years ago, people moved from place to place, hunting and gathering. Then someone planted a seed and waited. That simple idea changed everything!
+  tip: 'Plant a few beans in a cup. Ask: if this were all your food, how would your life change?'
+  q: ['? What was the biggest superpower farming gave ancient people? | *Surplus food, so not everyone had to hunt all day | Faster horses | Skyscrapers | Electricity :: Extra food freed people for other jobs.', '? Why did hunter-gatherers move so often? | *To follow animals and ripe plants | They liked camping :: Food moved with the seasons.', '~ Nomad life or farming life? | Nomads: Tents or temporary shelters, Following herds / Farmers: Permanent villages, Storing grain :: Farming lets people stay put.', '? What was the biggest superpower that farming gave ancient humans? | *Surplus (extra) food so not everyone had to hunt all day. | Faster horses for racing. | Instant skyscrapers. | Electricity. :: When farmers grow extra grain, other people have time to become builders, potters, and inventors! ;; When farmers grow extra grain, other people have time to become builders, potters, and inventors!']
+  r: ['? A ''surplus'' is… | *Extra beyond what you need | Not enough :: Surplus = extra.']
+- t: Why Civilizations Grew by Rivers
+  id: river-valleys
+  m: 14
+  xp: 12
+  tags: [civilizations, rivers, geography, silt]
+  int: [ancient_egypt, ancient_civilizations]
+  hook: The first four great civilizations were thousands of miles apart, yet they all made the same choice. They built beside giant rivers.
+  idea: 'Egypt grew along the Nile, Mesopotamia (''land between rivers'') between the Tigris and Euphrates, the Harappan civilization along the Indus, and early China along the Yellow River. Rivers gave drinking water, fish, and highways for boats. When rivers flooded gently and pulled back, they left silt: rich, dark mud full of nutrients for crops. But floods could also destroy homes, so people had to plan.'
+  narr: The Nile, the Tigris and Euphrates, the Indus, the Yellow River. Four rivers, four great civilizations. Why rivers? Water, food, travel, and magic mud called silt!
+  tip: Find the four rivers on a globe or a digital map. What do the places have in common?
+  pre: [hunters-farmers, physical-maps]
+  q: ['? After a river gently flooded and pulled back, what treasure did it leave on the fields? | *Rich, dark mud (silt) full of nutrients | Salt water | Ice | Desert sand :: Silt is natural plant food.', '? Which river did ancient Egypt grow along? | *Nile | Amazon | Thames :: Egypt is called the gift of the Nile.', '? Mesopotamia means ''land between rivers.'' Which two? | *Tigris and Euphrates | Nile and Congo :: Today mostly in Iraq.', '? What was a danger of living by a river? | *Floods could destroy homes | There was no water :: Rivers give and take.']
+  r: ['? Which river is linked with early China? | *Yellow River | Mississippi :: Also called the Huang He.']
+- t: Canals, Jobs and Cities
+  id: irrigation-specialization
+  m: 14
+  xp: 12
+  tags: [irrigation, specialization, engineering, economics]
+  int: [architecture, ancient_civilizations]
+  hook: How did digging a ditch lead to the invention of writing, doctors and architects?
+  idea: 'Ancient engineers dug irrigation canals to carry river water to dry fields and to steer floods away from houses. Bigger harvests meant bigger surpluses, so people could specialize: become toolmakers, potters, scribes, builders, doctors. Specialists traded what they made, towns grew into cities, and someone had to keep records of all that trade, which led to writing.'
+  narr: A canal carries water to thirsty fields. More food means some people can become potters, builders or scribes. And just like that, cities are born!
+  tip: In a sandbox or tray, dig a 'river' and canals, then pour water. Which fields get watered?
+  q: ['? What is an irrigation canal for? | *Carrying water to fields | Keeping out enemies | Racing boats :: It waters crops.', '? Why could some people become potters or scribes instead of farmers? | *Farmers grew extra food to share or trade | Nobody needed food anymore :: Surplus allows specialization.', '> Put the chain of events in order. | Canals water more fields | Farmers grow a surplus | People specialize in other jobs | Towns grow into cities :: Each step makes the next possible.', '@ If you lived in an ancient Mesopotamian village, which job would you choose (farmer, canal engineer, potter or scribe), and how would you help the town? | Chooses a job | Explains what that job produces | Explains who needs it or how it''s traded', '@ Tap the mic and explain: If you lived in an ancient Mesopotamian village, which specialized job would you choose (farmer, canal engineer, potter, or scribe) and how would you help the town? | Mentions help | Mentions trade | Mentions village | Mentions job | Hint if stuck: Think about what your job creates that other villagers need!']
+  r: ['? ''Specialize'' means… | *Focus on one kind of job | Do every job :: Specialists are experts.']
+o:
+- t: The Ancient Town Founder
+  id: town-founder
+  m: 8
+  set: 'Draw or describe three sites: (A) a high snowy mountain peak, (B) a flat river valley with yearly floods, (C) a dry desert oasis with one tiny well. Provide paper, or clay and blocks to model.'
+  ask: 'Say: ''You''re leading 50 ancient settlers looking for a home. Pick your spot, give me 3 reasons, and sketch how you''ll protect houses from floods while still watering crops.'''
+  mat: ['Paper and pencil, or clay and blocks to model the river and canals']
+  tw: '''A drought hits for 2 months and the river drops low! How does your town''s design or food-storage plan keep everyone alive?'''
+  r:
+  - {prompt: 'Chose the river valley and cited fresh water, fertile silt and boat transport?', '0': Chose a poor site with weak reasons., '1': 'Good site, one or two reasons.', '2': River valley with three solid reasons.}
+  - {prompt: 'Sensible flood protection (higher ground, levees, canals) and a drought plan (granaries, reservoirs)?', '0': No plan., '1': 'Plan for floods or drought, not both.', '2': Both planned sensibly.}
+  - {prompt: 'Clearly connected geography to survival and specialization?', '0': No connection., '1': Connected geography to survival only., '2': 'Connected geography, surplus and jobs.'}

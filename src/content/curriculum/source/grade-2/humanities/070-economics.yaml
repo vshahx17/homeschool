@@ -1,0 +1,61 @@
+t: Economics, Scarcity & Opportunity Cost
+id: economics
+qtr: 4
+idea: Every choice has a cost, prices respond to supply and demand, and money can be spent, saved or shared.
+std: ['CA HSS: 2.4 Basic economic reasoning: producers, consumers and choices', 'CA HSS: 3.4.1 Why we have rules and laws', 'C3: D2.Eco.1.K-2 Explain how scarcity requires choices', 'IB PYP: How We Organize Ourselves', 'CA Economics: 2.4']
+p:
+- t: Scarcity & Opportunity Cost
+  id: scarcity-opportunity-cost
+  m: 12
+  xp: 12
+  tags: [economics, scarcity, opportunity_cost, decision_making]
+  int: [sports, games]
+  hook: 'Saturday: soccer game or the science museum? You can''t do both. Whatever you skip has a name.'
+  idea: Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.
+  narr: We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!
+  tip: 'Narrate your own choices this week: ''I chose X, so my opportunity cost was Y.'''
+  q: ['? Scarcity means… | *There''s not enough of something for everyone who wants it | There''s too much of something :: Limited supply, unlimited wants.', '? You choose soccer over the museum. Your opportunity cost is… | *The museum trip you gave up | Soccer :: The next-best option you skipped.', '? On a long desert trip, which is most scarce? | *Water | Sand :: Sand is everywhere; water isn''t.', '@ Tell me a choice you made today and what you gave up. | Names a real choice | Names the opportunity cost correctly', '? You have 1 free hour on Saturday. Your top two choices are (1) riding bikes or (2) building a robot. You choose riding bikes. What is your Opportunity Cost? | *The hour of building a robot you gave up | The price of the bike | Zero, because riding bikes is free | Sleeping :: Even ''free'' activities have an opportunity cost—your time! ;; Even ''free'' activities have an opportunity cost—your time!']
+  r: ['? Time is scarce because… | *There are only 24 hours in a day | Clocks are expensive :: Limited time forces choices.']
+- t: Supply & Demand at the Lemonade Stand
+  id: supply-demand
+  d: 4
+  m: 13
+  xp: 15
+  tags: [economics, supply, demand, prices]
+  int: [food, markets]
+  hook: Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?
+  idea: Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.
+  narr: Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.
+  tip: Track the price of one fruit at your grocery store (or its app) over a few weeks.
+  q: ['? Everyone wants the new toy, but the store has only a few. The price will likely… | *Go up | Go down :: High demand, low supply.', '? A farm grows far too many tomatoes this summer. Tomato prices will likely… | *Fall | Rise :: High supply.', '? On a hot day, more people want lemonade. That''s a rise in… | *Demand | Supply :: Wanting more = demand.', '# You sell 10 cups at 50¢ each. How many cents do you earn? = 500 ¢ :: 10 × 50 = 500¢, which is $5.', '? A rare trading card only has 5 copies in the whole school, and 40 kids want it. What happens to its trade value? | *Value goes UP (high demand, low supply). | Value drops to zero. | Value stays the same as a common card. | The card disappears. :: Scarce supply + huge demand = high value! ;; Scarce supply + huge demand = high value!']
+  r: ['? Supply means… | *How much is available | How much people want :: Supply = available.']
+- t: Spend, Save, Share & Invest (Revenue vs. Profit)
+  id: spend-save-share-invest
+  d: 4
+  tags: [spend_save_share]
+  int: []
+  hook: 'Learn the #1 math secret of every entrepreneur: Revenue minus Costs equals Profit!'
+  idea: If your lemonade stand takes in `$25` (**Revenue**), you didn't keep $25! Subtract the `$9` you spent on lemons and cups (**Costs**), and your true **Profit** is `$16`. Smart builders split profit into Spend, Save, and Re-invest.
+  tip: 'Connect it to something he knows: a place you''ve visited, a shop in Foster City, or a book he loves.'
+  q: ['? You spend $12 on supplies for a bake sale and sell 10 cookies for $2 each ($20 revenue). What is your PROFIT? | *$8 | $20 | $32 | $12 :: Profit = Revenue ($20) - Costs ($12) = $8! ;; Profit = Revenue ($20) - Costs ($12) = $8!']
+  r: []
+  depth: outline
+o:
+- t: The Mini-Entrepreneur Pitch
+  id: mini-entrepreneur-pitch
+  set: 'Lay out: Paper and pencil. Read the scenario aloud and let him work without hints. Ask the twist only after his first answer.'
+  ask: Design a weekend kid-business (lemonade stand, dog-walking, bookmark shop, or origami studio). List your Supply Costs, set a fair Price per item, calculate how many items you must sell to cover costs (break-even), and compute your Profit if you sell 12 items.
+  mat: [Paper and pencil]
+  tw: It suddenly starts raining and foot traffic drops in half (low demand)! How will you adapt your price, location, or product to still make a profit?
+  r: ['Correctly distinguishes Revenue, Costs, and Profit with accurate math.', 'Adapts creatively to the low-demand rain twist (e.g., switch to hot cocoa, move indoors, bundle discount).', 'Uses scarcity, opportunity cost, demand, and profit accurately.']
+- t: The Foster City Café
+  id: foster-city-cafe
+  m: 7
+  set: Give him $20 in play money and a 4-item café menu (e.g. sandwich $8, soup $6, juice $3, cookie $2). You're the customer, then the café owner.
+  ask: 'Say: ''You have $20 to buy lunch for two people. Choose what to buy, tell me what it costs and what change you get. What did you give up? That''s your opportunity cost.'''
+  mat: [$20 in play money, A 4-item menu card]
+  tw: '''Oh no, the soup is sold out, and because it''s a hot day, juice now costs $4! What do you change?'''
+  r:
+  - {prompt: 'Correct total, change and opportunity cost?', '0': Over budget or wrong change., '1': 'Correct math, no opportunity cost.', '2': Correct math and named the opportunity cost.}
+  - {prompt: 'Did he re-plan for the sold-out item and price rise?', '0': Stuck., '1': Re-planned but went over budget., '2': Re-planned within budget.}
+  - {prompt: 'Could he explain why juice got more expensive?', '0': No., '1': '''The café wanted more money.''', '2': '''More people want juice on a hot day: demand went up.'''}
