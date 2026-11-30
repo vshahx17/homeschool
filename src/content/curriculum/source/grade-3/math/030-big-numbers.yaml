@@ -2,7 +2,7 @@ t: Numbers to 10,000 & Estimation
 id: big-numbers
 qtr: 2
 idea: Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.
-std: ['CCSS: 3.NBT.A.1 Round to the nearest 10 or 100', 'CCSS: 4.NBT.A.2 Read and compare multi-digit numbers', 'Singapore Dimensions (approach): Numbers to 10,000', 'Cambridge Primary Mathematics: Stage 4 Number — place value to 10,000', 'Singapore Dimensions: 3A Numbers to 10,000']
+std: ['CCSS: 3.NBT.A.1 Round to the nearest 10 or 100', 'CCSS: 4.NBT.A.2 Read and compare multi-digit numbers', 'Singapore Dimensions (approach): Numbers to 10,000', 'Cambridge Primary Mathematics: Stage 4 Number — place value to 10,000 and negative numbers in context', 'Singapore Dimensions: 3A Numbers to 10,000']
 p:
 - t: Thousands Make the World
   d: 2
@@ -80,6 +80,20 @@ p:
   q: ['? 298 + 512 is about | 700 | *800 | 900 | 1,000 :: 300 + 500 = 800.', '? Someone says 703 − 298 = 505. Is it reasonable? | Yes | *No, it should be about 400 | No, it should be about 1,000 | Can''t tell :: 700 − 300 = 400, so 505 is suspicious (real: 405).', '@ Why estimate before calculating? | Catches mistakes | Quick check | Knows roughly what to expect']
   r: ['? 51 + 49 + 98 is about | *200 | 150 | 250 | 300 :: 50 + 50 + 100.']
   id: estimate-then-check
+- t: Below Zero
+  id: negative-numbers-thermometer
+  d: 3
+  m: 12
+  tags: [negative_numbers, number_line, temperature]
+  int: [weather, space, science]
+  hook: On a winter night in Alaska the thermometer reads 5 below zero. How do you write a number that's less than nothing?
+  idea: 'Numbers continue **below zero** on a number line: −1, −2, −3 and so on. They are called **negative numbers**, and we see them on **thermometers**, in elevators (floor −1 is a basement), and in sea depth. The further left (or lower) a number is, the **smaller** it is: −5 is colder than −2. To find a temperature change, count the **jumps**: from −3 °C to 4 °C is 3 jumps up to 0, then 4 more, so **7 degrees warmer**.'
+  cpa: ['Use a real thermometer, or draw one from −10 to 10 °C, and slide a paper clip up and down.', Draw a vertical number line through 0 and mark the morning and afternoon temperatures., Change across 0 = distance to 0 + distance from 0.]
+  k: [Numbers keep going below zero! You'll see them on thermometers., 'do: Draw a thermometer from −10 to 10. Mark 0 in a bright colour.', 'ask: Which is colder, −5 or −2? How can you tell on your thermometer?', 'do: It''s −3 in the morning and 4 in the afternoon. Count the jumps from −3 to 4.', 'ask: How many jumps to get to 0? How many after that? What''s the total change?', 'ask: Where else have you seen numbers below zero?']
+  tip: Cambridge Stage 4 includes negative numbers in context. Keep it to temperatures and number lines; no negative arithmetic rules yet.
+  pre: [comparing-ordering-10000]
+  q: ['? Which temperature is colder? | −2 °C | *−6 °C | 0 °C | 3 °C :: Further below zero is colder.', '# The temperature goes from −3 °C to 4 °C. How many degrees did it rise? = 7 :: 3 to reach 0, then 4 more.', '> Order from coldest to warmest | −8 °C | −1 °C | 0 °C | 5 °C', '? It was 2 °C and the temperature dropped 5 degrees. Now it is | 3 °C | *−3 °C | −7 °C | 7 °C :: 2 down to 0, then 3 more below zero. ;; How many degrees does it drop to reach 0?', '@ Explain how you find the difference between −4 °C and 6 °C. | Counts to zero | Then from zero | Total 10']
+  r: ['? On a number line, −5 is | *to the left of −1 | to the right of 0 | the same as 5 | bigger than 2 :: Smaller numbers are further left.']
 o:
 - t: The Mountain Ranking Board
   set: Write these heights on cards — Mt. Diablo 3,849 ft, Mt. Tam 2,574 ft, Mt. Hamilton 4,265 ft, Mission Peak 2,517 ft.

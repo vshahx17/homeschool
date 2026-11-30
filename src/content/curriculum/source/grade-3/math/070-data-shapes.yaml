@@ -2,7 +2,7 @@ t: Data & Shapes
 id: data-shapes
 qtr: 4
 idea: Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.
-std: ['CCSS: 3.MD.B.3 Scaled picture and bar graphs', 'CCSS: 3.G.A.1 Quadrilateral categories', 'CCSS: 3.G.A.2 Partition shapes into equal areas', 'CCSS: 3.MD.B.4 Measure to halves and quarters of an inch', 'Cambridge Primary: Stage 4 Statistics', 'Singapore Dimensions: 3B Graphs, angles, perpendicular and parallel lines', 'IB PYP: Mathematics — data handling']
+std: ['CCSS: 3.MD.B.3 Scaled picture and bar graphs', 'CCSS: 3.G.A.1 Quadrilateral categories', 'CCSS: 3.G.A.2 Partition shapes into equal areas', 'CCSS: 3.MD.B.4 Measure to halves and quarters of an inch', 'Cambridge Primary: Stage 4 Statistics, 3D shapes and nets, position and reflection', 'Singapore Dimensions: 3B Graphs, angles, perpendicular and parallel lines', 'IB PYP: Mathematics — data handling']
 p:
 - t: Right Angles & Angle Detectives
   id: right-angles-detectives
@@ -60,6 +60,20 @@ p:
   pre: [scaled-picture-graphs, 'math:bar-graphs']
   q: ['# A bar reaches 35 for soccer and 20 for tennis. How many more chose soccer? = 15 :: 35 − 20.', '? A graph has a scale of 10 and a bar halfway between 30 and 40. What''s its value? | 30 | *35 | 40 :: Halfway between 30 and 40. ;; What number is in the middle of 30 and 40?', '? Your biggest count is 48. Which scale fits best? | Count by 1s | *Count by 5s or 10s | Count by 100s :: The bar fits without being tiny.', '# Bars show 15 apples, 25 bananas and 10 pears. How many fruits altogether? = 50 :: 15 + 25 + 10.', '@ Make a bar graph of four favourites in your family and say two things it shows. | Has title, labels and a scale | Bars match the data | States a comparison']
   r: ['# Scale counts by 2s. A bar ends one line above 8. What is it? = 10 :: 8 + 2.']
+- t: Frequency Tables
+  id: frequency-tables
+  d: 3
+  m: 12
+  tags: [data, tables, tally, statistics]
+  int: [sports, animals, games]
+  hook: You rolled a die 60 times. Writing every roll in a list would be a mess. How can you organise the results so anyone can read them in seconds?
+  idea: A **frequency table** shows how often each result happened. Make a row for each category, **tally** as you go (groups of 5 are quick to count), then write the **frequency** as a number. Add the frequencies to check the **total** matches how many times you collected data. From a table you can find the **most** and **least** common results, compare, and draw a scaled bar graph. Two-way tables compare two things at once, like favourite fruit for kids and grown-ups.
+  cpa: [Roll a die 60 times and tally the results in a table., Turn your frequency table into a scaled bar graph., Sum of frequencies = total number of data items.]
+  k: [Let's organise messy data so it tells a story!, 'do: Roll a die 60 times. Tally each roll in a table with rows for 1 to 6.', 'do: Count each tally and write the frequency as a number.', 'ask: Do your frequencies add up to 60? Why should they?', 'ask: Which number came up most? Do you think that would happen again if you rolled 60 more times?', 'do: Draw a bar graph from your table with a scale of 2.']
+  tip: Ask about fairness. A fair die should give roughly 10 of each, never exactly. A good preview of probability.
+  pre: [scaled-bar-graphs, 'math:tally-marks']
+  q: ['# A table shows 12 red, 8 blue, 15 green and 5 yellow cars. How many cars in total? = 40 :: 12 + 8 + 15 + 5.', '? In the same table, which colour is most common? | red | blue | *green | yellow :: 15 is the biggest frequency.', '# How many more green cars than blue cars? = 7 :: 15 − 8.', '? The frequencies add to 38, but 40 cars were counted. This means | *some data was missed or miscounted | the table is perfect | there were 38 colours | nothing :: Totals must match. ;; What should the frequencies add up to?', '@ Explain why tallying in groups of 5 helps. | Quick to count | Fewer mistakes | Example']
+  r: ['# Frequencies 7, 9 and 4. Total? = 20 :: 7 + 9 + 4.']
 - t: Quadrilateral Family Tree
   d: 3
   tags: [geometry, quadrilaterals, classification]
@@ -72,6 +86,48 @@ p:
   q: ['? Is every square a rectangle? | *Yes, it has 4 right angles | No, its sides are equal | Only big squares | No, squares aren''t parallelograms :: Squares meet every rectangle rule.', '? Which shape is ALWAYS a rhombus? | Rectangle | *Square | Trapezoid | Parallelogram :: Squares always have 4 equal sides.', '~ Sort by right angles | 4 right angles: square, rectangle / Not always: rhombus, parallelogram, trapezoid :: Only squares and rectangles must have 4 right angles.']
   r: ['? A rectangle with 4 equal sides is a | rhombus only | *square | trapezoid | kite :: Equal sides + right angles = square.']
   id: quadrilateral-family-tree
+- t: Nets of 3D Shapes
+  id: nets-of-solids
+  d: 3
+  m: 13
+  tags: [geometry, 3d_shapes, nets, faces_edges_vertices]
+  int: [building, art, puzzles]
+  hook: If you unfold a cereal box and lay it flat, what shape do you get? Could you fold it back into a box?
+  idea: 'A **net** is a flat pattern that folds up into a 3D shape. A cube''s net has **6 squares**; there are **11 different** cube nets, but some arrangements of 6 squares won''t fold into a cube. Describe solids by **faces** (flat surfaces), **edges** (where faces meet) and **vertices** (corners): a cube has 6 faces, 12 edges and 8 vertices. A **prism** has two matching ends joined by rectangles; a **pyramid** has one base and triangles meeting at a point.'
+  cpa: [Carefully unfold a cardboard box; then draw, cut and fold your own cube net., Draw 6-square arrangements and predict which fold into a cube before testing., 'Cube: 6 faces, 12 edges, 8 vertices.']
+  k: [Every box starts life flat! Let's explore nets., 'do: Carefully unfold a small cardboard box. Lay it flat. What shapes do you see?', 'ask: How many faces did the box have? Count the edges and corners on another box.', 'do: Draw 6 squares joined in a cross shape on paper. Cut it out and fold it. Does it make a cube?', 'do: Now draw 6 squares in a straight line. Predict: will it fold into a cube? Test it!', 'ask: What rule did you discover about which nets work?']
+  tip: Cambridge Stage 4 expects nets of cubes and cuboids. Let him find several of the 11 cube nets himself.
+  pre: [quadrilateral-family-tree, 'math:solid-shapes']
+  q: ['# How many edges does a cube have? = 12 :: 4 on top, 4 on bottom, 4 up the sides.', '# How many faces does a triangular prism have? = 5 :: 2 triangles + 3 rectangles.', '? Six squares in one straight row | *cannot fold into a cube | always make a cube | make a pyramid | make a cylinder :: The end squares overlap. ;; Try folding it in your head.', '? A shape with a square base and four triangles meeting at a point is a | *square pyramid | cube | prism | cone :: Pyramid.', '@ Describe a cuboid using faces, edges and vertices. | 6 faces | 12 edges | 8 vertices']
+  r: ['# How many vertices does a cube have? = 8 :: 4 on top, 4 on bottom.']
+- t: Reflections on a Grid
+  id: reflection-grid
+  d: 3
+  m: 12
+  tags: [geometry, symmetry, reflection, transformation]
+  int: [art, puzzles]
+  hook: Hold a word up to a mirror and it flips backwards. Ambulances write AMBULANCE backwards on the front. Why?
+  idea: A **reflection** flips a shape over a **mirror line**. Each point of the image is the **same distance** from the mirror line as the original, on the opposite side. On a grid, count squares from each corner to the line, then count the same number on the other side. The reflected shape is the same size and shape, but **facing the other way**. If a shape is its own reflection, it has a **line of symmetry**.
+  cpa: [Use a small mirror on a drawn shape and draw what you see on the other side., 'On grid paper, reflect an L-shape over a vertical and then a horizontal line by counting squares.', 'Same distance from the mirror, opposite side.']
+  k: [Mirrors flip things. Let's make perfect reflections on a grid!, 'do: Draw an L-shape on grid paper next to a thick line. Put a small mirror on the line and look.', 'do: Now draw the reflection without the mirror. Count squares from each corner to the line, then count the same on the other side.', 'ask: Is your reflection the same size? Which way does it face?', 'do: Check with the mirror. Did you get it right?', 'ask: Why do ambulances write their name backwards on the front?']
+  tip: Grade 2 found lines of symmetry. Here he creates reflections. Cambridge Stage 4 position and transformation.
+  pre: [nets-of-solids, 'math:symmetry-lines']
+  q: ['? A point is 3 squares left of a vertical mirror line. Its reflection is | *3 squares right of the line | 3 squares left | on the line | 6 squares right :: Same distance, other side.', '? A reflected shape is | *the same size but flipped | bigger | smaller | rotated a quarter turn :: Reflections don''t change size.', '? Which capital letter looks the same when reflected in a vertical mirror? | *A | F | R | J :: A has a vertical line of symmetry. ;; Imagine a mirror down the middle.', '@ Explain how to reflect a shape on a grid without a mirror. | Count squares to the line | Same number on the other side | Join the points']
+  r: ['? A shape that matches its own reflection has | *a line of symmetry | no corners | an obtuse angle | a net :: Its two halves match.']
+- t: Position, Direction & Grid References
+  id: grid-position-directions
+  d: 3
+  m: 12
+  tags: [geometry, position, coordinates, directions, maps]
+  int: [maps, games, adventure]
+  hook: Pirate map instructions say 'Start at the palm tree. Walk 3 squares east and 2 squares north.' Where's the treasure?
+  idea: 'We describe **position** on a grid with **grid references**: a letter for the column and a number for the row, like **C4**, or with coordinates. We describe **movement** with directions: **north, south, east, west** and the number of squares, or with **turns**: a quarter turn (right angle) clockwise or anticlockwise. Directions must be exact so anyone can follow them, just like code for a robot.'
+  cpa: [Hide a toy and write grid directions to it on a map of a room; have someone follow them., Play battleships on a 6 × 6 grid using letter-number references., 'Across first (letter), then up (number).']
+  k: [Let's be treasure hunters with a map grid!, 'do: Draw a 6 by 6 grid. Label columns A to F and rows 1 to 6. Draw a palm tree in B2.', 'do: From the palm tree, go 3 squares east and 2 squares north. Draw the treasure. What''s its grid reference?', 'ask: If you face north and make a quarter turn clockwise, which way are you facing?', 'do: Hide a toy in your room. Write directions for your grown-up to find it.', 'ask: Did the directions work? What would you change to make them clearer?']
+  tip: Cambridge Stage 4 position and movement. Links to coding (turtle moves) and maps in humanities.
+  pre: [right-angles-detectives, 'math:partition-rows-columns']
+  q: ['? From B2, move 3 east and 2 north. You land on | *E4 | D4 | E3 | B5 :: B → C → D → E, 2 → 3 → 4.', '? Facing north, you make a quarter turn clockwise. Now you face | *east | west | south | north :: Clockwise from north is east.', '# Facing east, how many quarter turns clockwise to face west? = 2 :: East → south → west.', '? In a grid reference like C4, the letter usually tells | *the column (across) | the row (up) | the direction | the distance :: Across first, then up. ;; Which comes first, across or up?', '@ Give directions from your bed to the door using compass directions and squares or steps. | Uses directions | Gives distances | Can be followed exactly']
+  r: ['? Facing south, a half turn makes you face | *north | east | west | south :: Half turn = opposite.']
 - t: Shapes Cut into Equal Areas
   id: partition-equal-area
   d: 3

@@ -2,7 +2,7 @@ t: Measurement, Area & Perimeter
 id: measurement
 qtr: 3
 idea: Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.
-std: ['CCSS: 3.MD.A.1 Time to the minute and elapsed time', 'CCSS: 3.MD.A.2 Mass and liquid volume', 'CCSS: 3.MD.C.7 Area by multiplying', 'CCSS: 3.MD.D.8 Perimeter', 'CCSS: 2.MD.C.8 / 4.MD.A.2 Money and measurement word problems', 'Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time', 'Singapore Dimensions: 3A Length, mass and volume; 3B Money, time, area and perimeter']
+std: ['CCSS: 3.MD.A.1 Time to the minute and elapsed time', 'CCSS: 3.MD.A.2 Mass and liquid volume', 'CCSS: 3.MD.C.5–6 Area in square units', 'CCSS: 3.MD.C.7 Area by multiplying and the distributive property', 'CCSS: 3.MD.D.8 Perimeter', 'CCSS: 2.MD.C.8 / 4.MD.A.2 Money and measurement word problems', 'Cambridge Primary Mathematics: Stage 4 Measure — area, perimeter and time', 'Singapore Dimensions: 3A Length, mass and volume; 3B Money, time, area and perimeter']
 p:
 - t: Time to the Minute
   id: time-to-the-minute
@@ -44,6 +44,20 @@ p:
   pre: [time-to-the-minute, elapsed-time-timeline]
   q: ['? 15:40 is | 5:40 a.m. | *3:40 p.m. | 5:40 p.m. | 1:54 p.m. :: 15 − 12 = 3, afternoon.', '? 8:15 p.m. in 24-hour time is | 08:15 | 18:15 | *20:15 | 28:15 :: 8 + 12 = 20.', '# A flight leaves at 09:45 and lands at 13:15. How many minutes is the flight? = 210 :: 3 hours 30 minutes.', '? Which is the latest time? | 11:59 | *21:05 | 09:30 | 12:45 :: 21:05 is 9:05 p.m. ;; Turn each into a.m. or p.m.', '@ Explain why trains and hospitals use the 24-hour clock. | No a.m./p.m. mix-ups | Each time is unique | Example']
   r: ['? 00:00 means | *midnight | noon | 12 p.m. | 24 o''clock in the afternoon :: The day starts at 00:00.']
+- t: Seconds, Minutes, Hours & Days
+  id: time-units-conversion
+  d: 3
+  m: 12
+  tags: [time, conversion, units, elapsed_time]
+  int: [sports, space, travel]
+  hook: A movie is 135 minutes long. Is that more or less than 2 hours? And how many seconds is a minute-long hold-your-breath challenge... no, don't try it!
+  idea: 'Time units don''t use tens like metric units. **60 seconds = 1 minute**, **60 minutes = 1 hour**, **24 hours = 1 day** and **7 days = 1 week**. To change hours to minutes, **multiply by 60**: 2 h = 120 min. To change minutes into hours and minutes, take out groups of 60: 135 min = 120 + 15 = **2 h 15 min**. When adding times, regroup 60 minutes into an hour, not 100: 1 h 45 min + 30 min = **2 h 15 min**.'
+  cpa: ['Use a stopwatch: time 60 seconds of jumping, then work out how many seconds are in 3 minutes.', 'Draw a conversion chart: s ×60 → min ×60 → h ×24 → days.', 'Regroup at 60, not at 10 or 100.']
+  k: ['Time has its own groups. Watch out: they''re 60s, not 10s!', 'do: Use a stopwatch and time exactly 1 minute. How many seconds was it?', 'ask: How many minutes are in 2 hours? How did you work it out?', 'do: A movie is 135 minutes. Take out groups of 60. How many hours and minutes is it?', 'ask: What''s 1 hour 45 minutes plus 30 minutes? Did you regroup at 60?', 'ask: Why can''t we just add times like normal numbers?']
+  tip: The classic mistake is regrouping at 100 (1:45 + 0:30 = 1:75). Use the clock face to show why 60 matters.
+  pre: [twenty-four-hour-clock, elapsed-time-timeline]
+  q: ['# How many minutes are in 3 hours? = 180 :: 3 × 60.', '# 135 minutes = 2 hours and how many minutes? = 15 :: 135 − 120.', '? 1 h 45 min + 30 min = | 1 h 75 min | *2 h 15 min | 2 h 5 min | 1 h 15 min :: 75 min = 1 h 15 min. ;; How many minutes make an hour?', '# How many hours are in 2 days? = 48 :: 2 × 24.', '# A race took 2 minutes 10 seconds. How many seconds is that? = 130 :: 120 + 10.', '@ Explain why time adds differently from ordinary numbers. | 60 minutes in an hour | Regroup at 60 | Example']
+  r: ['# How many seconds are in 4 minutes? = 240 :: 4 × 60.']
 - t: Area Is Rows Times Columns
   d: 2
   tags: [area, multiplication, arrays]
@@ -55,6 +69,34 @@ p:
   q: ['# A rug is 5 ft by 9 ft. What is its area in square feet? = 45 :: 5 × 9.', '# A square has sides of 7 cm. Area in sq cm? = 49 :: 7 × 7.', '# A rectangle has area 36 and length 9. What is its width? = 4 :: 9 × 4 = 36.']
   r: ['# Area of a 3 m by 12 m patio? = 36 :: 3 × 12.']
   id: area-is-rows-times
+- t: Square Centimetres & Square Metres
+  id: area-units-square-cm-m
+  d: 3
+  m: 12
+  tags: [area, units, measurement]
+  int: [building, art, home]
+  hook: Would you measure the area of a postage stamp and the area of a soccer field with the same size squares? What would happen if you tried?
+  idea: 'Area is measured in **square units**: how many unit squares cover a surface. A **square centimetre (cm²)** is a square 1 cm on each side, good for small things like a book cover. A **square metre (m²)** is a square 1 m on each side, good for floors and gardens. Always write the unit: a rectangle 4 cm by 3 cm has an area of **12 cm²**, not just 12. Using the wrong size unit gives huge or tiny numbers that are hard to use.'
+  cpa: [Make a 1 m × 1 m square from newspaper and tape; see how many people can stand on it. Cut a 1 cm square to compare., Find the area of a book cover by drawing a 1 cm grid on it., 'Area = length × width, written in square units.']
+  k: [Area needs the right size squares. Let's make some!, 'do: Cut a tiny 1 cm by 1 cm square of paper. That''s one square centimetre.', 'do: Now tape newspaper into a 1 metre by 1 metre square. That''s one square metre! How many people can stand on it?', 'ask: Which unit would you use for a phone screen? For your bedroom floor?', 'do: Measure a book cover in cm and work out its area. Write cm² after it.', 'ask: Why do we write a little 2 after cm?']
+  tip: The newspaper square metre is memorable. Singapore 3B uses cm² and m².
+  pre: [area-is-rows-times]
+  q: ['# A rectangle is 4 cm long and 3 cm wide. Area in cm²? = 12 cm² :: 4 × 3.', '? The best unit for the area of a classroom floor is | cm² | *m² | km | cm :: Floors are measured in square metres.', '# A garden is 6 m by 5 m. Area in m²? = 30 m² :: 6 × 5.', '? A stamp has an area of about | *6 cm² | 6 m² | 60 m² | 6 km :: A small square of a few centimetres. ;; Is a stamp tiny or huge?', '@ Explain the difference between 1 cm² and 1 m². | Side lengths 1 cm vs 1 m | When to use each | Example']
+  r: ['# A square has sides of 5 cm. Area in cm²? = 25 cm² :: 5 × 5.']
+- t: Area Splits & the Distributive Property
+  id: area-distributive-property
+  d: 4
+  m: 13
+  tags: [area, distributive, multiplication, algebraic_thinking]
+  int: [building, puzzles]
+  hook: A rug is 8 m by 7 m. You don't know 8 × 7 by heart yet. Could you cut the rug in two to find the area?
+  idea: 'Any rectangle can be **split** into two smaller rectangles, and the area stays the same. An 8 × 7 rectangle can be split into 8 × 5 and 8 × 2: 40 + 16 = **56**. That''s the **distributive property**: `8 × 7 = 8 × 5 + 8 × 2`. You can split either side, any way you like, as long as the pieces add up to the whole length. This is the same trick as the distributive breakup and the area model, now seen as real areas.'
+  cpa: [Draw an 8 × 7 rectangle on grid paper; cut it into two rectangles in two different ways and add the areas., 'Write each split as an equation: 8 × 7 = 8 × 5 + 8 × 2.', a × (b + c) = a × b + a × c.]
+  k: [Big rectangles can be split into friendly ones. The area doesn't change!, 'do: Draw an 8 by 7 rectangle on grid paper. Draw a line to split it into 8 by 5 and 8 by 2.', 'ask: What''s the area of each piece? What''s the total?', 'do: Now split it a different way, like 4 by 7 and 4 by 7. Do you get the same total?', Writing it as 8 × 7 = 8 × 5 + 8 × 2 is called the distributive property., 'ask: How would you split a 6 by 13 rectangle to make it easy?']
+  tip: CCSS 3.MD.C.7c connects area and the distributive property. Let him choose his own splits; there's no single right one.
+  pre: [area-units-square-cm-m, distributive-breakup]
+  q: ['# 8 × 7 = 8 × 5 + 8 × ?. What is the missing number? = 2 :: 5 + 2 = 7.', '# A 6 × 13 rectangle is split into 6 × 10 and 6 × 3. What is the total area? = 78 :: 60 + 18.', '? Which split of a 9 × 6 rectangle is correct? | 9 × 3 + 9 × 2 | *9 × 4 + 9 × 2 | 9 × 6 + 9 × 1 | 4 × 6 + 4 × 6 :: 4 + 2 = 6. ;; Do the parts add up to 6?', '# An L-shaped room is a 5 × 4 rectangle joined to a 5 × 2 rectangle. Total area in m²? = 30 m² :: 20 + 10.', '@ Show two different ways to split a 7 × 8 rectangle and find its area. | Two correct splits | Same total 56 | Writes equations']
+  r: ['# 4 × 12 = 4 × 10 + 4 × ? = 2 :: 10 + 2 = 12.']
 - t: Area of Combined Rectangles
   id: area-combined-rectangles
   d: 4
@@ -108,6 +150,20 @@ p:
   q: ['? About how heavy is an apple? | 2 g | *200 g | 2 kg | 20 kg :: About 150–250 grams.', '# 4 L = ? mL = 4000 :: 1 L = 1,000 mL.', '# A bag of 3 kg of rice and a 500 g bag of beans. Total grams? = 3500 :: 3,000 + 500.']
   r: ['? Best unit for a bathtub of water? | mL | *L | g | kg :: Liters measure larger volumes.']
   id: grams-kilograms-liters
+- t: Reading Scales with Intervals
+  id: reading-scales-intervals
+  d: 3
+  m: 12
+  tags: [measurement, scales, intervals, mass, capacity]
+  int: [cooking, science]
+  hook: The kitchen scale needle stops between two numbers, and there are only little marks with no numbers on them. How much does the flour weigh?
+  idea: 'Measuring tools often label only some marks. Work out the **interval** (what each small mark is worth): if 0 and 500 g are 5 marks apart, each mark is 500 ÷ 5 = **100 g**. Then count marks from the last labelled number. A needle halfway between two marks is halfway between their values. The same skill reads **jugs** (millilitres), **thermometers** and **rulers**, and it''s the same thinking as reading a scaled bar graph.'
+  cpa: [Weigh 5 objects on a kitchen scale and record the readings; pour water into a measuring jug and read the level at eye height., 'Draw 3 scales with different intervals (each mark 2, 5, 50) and practise reading them.', Interval = difference between labels ÷ number of spaces.]
+  k: [Scales don't label every mark. Let's work out the secret value of each mark!, 'do: Look at a kitchen scale or measuring jug. Find two numbers that are labelled.', 'ask: How many spaces are between them? So what is each little mark worth?', 'do: Weigh 3 things and read each scale carefully. Write the unit!', 'ask: If the needle stops halfway between two marks, what''s the value?', 'do: Fill a jug to 350 mL. Put your eyes level with the line to check.']
+  tip: Count spaces, not marks, to find the interval. Singapore 3A emphasises reading scales for mass and volume.
+  pre: [grams-kilograms-liters, scaled-bar-graphs]
+  q: ['# 0 and 500 g are 5 spaces apart. How many grams is each small mark? = 100 g :: 500 ÷ 5.', '# A jug is labelled every 200 mL with 4 spaces between labels. What is each space worth in mL? = 50 mL :: 200 ÷ 4.', '? On a scale where each mark is 10 kg, the needle is 3 marks past 40 kg. It reads | 43 kg | *70 kg | 30 kg | 403 kg :: 40 + 30.', '# The needle is halfway between 600 g and 700 g. What is the reading? = 650 g :: The middle of the hundred.', '@ Explain how you find the value of each mark on a scale. | Finds labelled numbers | Counts spaces | Divides']
+  r: ['# Labels 0 and 20 with 4 spaces. Each mark is worth? = 5 :: 20 ÷ 4.']
 - t: Metres, Centimetres & Kilometres
   id: metric-length-conversion
   d: 3

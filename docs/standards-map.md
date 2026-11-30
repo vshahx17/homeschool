@@ -178,7 +178,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: 3.NBT.A.1 Round to the nearest 10 or 100
 - **CCSS**: 4.NBT.A.2 Read and compare multi-digit numbers
 - **Singapore Dimensions (approach)**: Numbers to 10,000
-- **Cambridge Primary Mathematics**: Stage 4 Number — place value to 10,000
+- **Cambridge Primary Mathematics**: Stage 4 Number — place value to 10,000 and negative numbers in context
 - **Singapore Dimensions**: 3A Numbers to 10,000
 
 ### Grade 3 · Multi-Digit Operations (`math-16-multi-digit`)
@@ -202,7 +202,8 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 - **CCSS**: 3.MD.A.1 Time to the minute and elapsed time
 - **CCSS**: 3.MD.A.2 Mass and liquid volume
-- **CCSS**: 3.MD.C.7 Area by multiplying
+- **CCSS**: 3.MD.C.5–6 Area in square units
+- **CCSS**: 3.MD.C.7 Area by multiplying and the distributive property
 - **CCSS**: 3.MD.D.8 Perimeter
 - **CCSS**: 2.MD.C.8 / 4.MD.A.2 Money and measurement word problems
 - **Cambridge Primary Mathematics**: Stage 4 Measure — area, perimeter and time
@@ -214,12 +215,13 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CCSS**: 3.G.A.1 Quadrilateral categories
 - **CCSS**: 3.G.A.2 Partition shapes into equal areas
 - **CCSS**: 3.MD.B.4 Measure to halves and quarters of an inch
-- **Cambridge Primary**: Stage 4 Statistics
+- **Cambridge Primary**: Stage 4 Statistics, 3D shapes and nets, position and reflection
 - **Singapore Dimensions**: 3B Graphs, angles, perpendicular and parallel lines
 - **IB PYP**: Mathematics — data handling
 
 ### Grade 3 · Problem-Solving Strategies (`math-20-problem-solving`)
 
+- **CCSS**: 3.OA.A.4 Unknown in a multiplication or division equation
 - **CCSS**: 3.OA.D.8 Two-step word problems
 - **CCSS**: 3.OA.D.9 Arithmetic patterns
 - **Beast Academy (approach)**: Strategy problems and logic

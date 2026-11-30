@@ -1848,7 +1848,7 @@
     {
       "slug": "math-15-big-numbers",
       "title": "Numbers to 10,000 & Estimation",
-      "summary": "Thousands Make the World. Renaming Big Numbers. Comparing & Ordering to 10,000. Patterns with Big Numbers. Rounding to Landmarks. Estimate, Then Check.",
+      "summary": "Thousands Make the World. Renaming Big Numbers. Comparing & Ordering to 10,000. Patterns with Big Numbers. Rounding to Landmarks. Estimate, Then Check. Below Zero.",
       "big_idea": "Place value keeps going. Rounding finds the nearest landmark, so you can estimate and catch mistakes.",
       "quarter": 2,
       "standards": [
@@ -1866,7 +1866,7 @@
         },
         {
           "framework": "Cambridge Primary Mathematics",
-          "ref": "Stage 4 Number — place value to 10,000"
+          "ref": "Stage 4 Number — place value to 10,000 and negative numbers in context"
         },
         {
           "framework": "Singapore Dimensions",
@@ -2540,6 +2540,139 @@
             {
               "kind": "ask",
               "text": "If you got 3,480, how would your estimate tell you something went wrong?"
+            }
+          ]
+        },
+        {
+          "slug": "math-15-7-negative-numbers-thermometer",
+          "title": "Below Zero",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "negative_numbers",
+            "number_line",
+            "temperature"
+          ],
+          "interest_tags": [
+            "weather",
+            "space",
+            "science"
+          ],
+          "prerequisites": [
+            "math-15-3-comparing-ordering-10000"
+          ],
+          "spark": {
+            "hook": "On a winter night in Alaska the thermometer reads 5 below zero. How do you write a number that's less than nothing?",
+            "concept": "Numbers continue **below zero** on a number line: −1, −2, −3 and so on. They are called **negative numbers**, and we see them on **thermometers**, in elevators (floor −1 is a basement), and in sea depth. The further left (or lower) a number is, the **smaller** it is: −5 is colder than −2. To find a temperature change, count the **jumps**: from −3 °C to 4 °C is 3 jumps up to 0, then 4 more, so **7 degrees warmer**.",
+            "narration": "On a winter night in Alaska the thermometer reads 5 below zero. How do you write a number that's less than nothing? Numbers continue below zero on a number line: −1, −2, −3 and so on. They are called negative numbers, and we see them on thermometers, in elevators (floor −1 is a basement), and in sea depth. The further left (or lower) a number is, the smaller it is: −5 is colder than −2. To find a temperature change, count the jumps: from −3 °C to 4 °C is 3 jumps up to 0, then 4 more, so 7 degrees warmer.",
+            "parent_tip": "Cambridge Stage 4 includes negative numbers in context. Keep it to temperatures and number lines; no negative arithmetic rules yet.",
+            "cpa": {
+              "concrete": "Use a real thermometer, or draw one from −10 to 10 °C, and slide a paper clip up and down.",
+              "pictorial": "Draw a vertical number line through 0 and mark the morning and afternoon temperatures.",
+              "abstract": "Change across 0 = distance to 0 + distance from 0."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which temperature is colder?",
+                "choices": [
+                  "−2 °C",
+                  "−6 °C",
+                  "0 °C",
+                  "3 °C"
+                ],
+                "answer": 1,
+                "explain": "Further below zero is colder."
+              },
+              {
+                "kind": "number",
+                "prompt": "The temperature goes from −3 °C to 4 °C. How many degrees did it rise?",
+                "answer": 7,
+                "explain": "3 to reach 0, then 4 more."
+              },
+              {
+                "kind": "order",
+                "prompt": "Order from coldest to warmest",
+                "items": [
+                  "−8 °C",
+                  "−1 °C",
+                  "0 °C",
+                  "5 °C"
+                ],
+                "explain": "Talk through why together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "It was 2 °C and the temperature dropped 5 degrees. Now it is",
+                "choices": [
+                  "3 °C",
+                  "−3 °C",
+                  "−7 °C",
+                  "7 °C"
+                ],
+                "answer": 1,
+                "hint": "How many degrees does it drop to reach 0?",
+                "explain": "2 down to 0, then 3 more below zero."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you find the difference between −4 °C and 6 °C.",
+                "look_for": [
+                  "Counts to zero",
+                  "Then from zero",
+                  "Total 10"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On a number line, −5 is",
+                "choices": [
+                  "to the left of −1",
+                  "to the right of 0",
+                  "the same as 5",
+                  "bigger than 2"
+                ],
+                "answer": 0,
+                "explain": "Smaller numbers are further left."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Numbers keep going below zero! You'll see them on thermometers."
+            },
+            {
+              "kind": "do",
+              "text": "Draw a thermometer from −10 to 10. Mark 0 in a bright colour."
+            },
+            {
+              "kind": "ask",
+              "text": "Which is colder, −5 or −2? How can you tell on your thermometer?"
+            },
+            {
+              "kind": "do",
+              "text": "It's −3 in the morning and 4 in the afternoon. Count the jumps from −3 to 4."
+            },
+            {
+              "kind": "ask",
+              "text": "How many jumps to get to 0? How many after that? What's the total change?"
+            },
+            {
+              "kind": "ask",
+              "text": "Where else have you seen numbers below zero?"
             }
           ]
         }
@@ -4138,7 +4271,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-19-7-line-plots-measuring-data",
+            "math-19-11-line-plots-measuring-data",
             "math-17-2-fractions-number-line"
           ],
           "spark": {
@@ -4421,7 +4554,7 @@
     {
       "slug": "math-18-measurement",
       "title": "Measurement, Area & Perimeter",
-      "summary": "Time to the Minute. Elapsed Time on a Timeline. The 24-Hour Clock. Area Is Rows Times Columns. Area of Combined Rectangles. Same Perimeter, Different Area. Perimeter Puzzles & Missing Sides. Grams, Kilograms & Liters. Metres, Centimetres & Kilometres. Money, Change & Budgets. Measurement Word Problems.",
+      "summary": "Time to the Minute. Elapsed Time on a Timeline. The 24-Hour Clock. Seconds, Minutes, Hours & Days. Area Is Rows Times Columns. Square Centimetres & Square Metres. Area Splits & the Distributive Property. Area of Combined Rectangles. Same Perimeter, Different Area. Perimeter Puzzles & Missing Sides. Grams, Kilograms & Liters. Reading Scales with Intervals. Metres, Centimetres & Kilometres. Money, Change & Budgets. Measurement Word Problems.",
       "big_idea": "Measuring means choosing a unit and counting it. Area covers, perimeter goes around, and both can be reasoned without counting every square.",
       "quarter": 3,
       "standards": [
@@ -4435,7 +4568,11 @@
         },
         {
           "framework": "CCSS",
-          "ref": "3.MD.C.7 Area by multiplying"
+          "ref": "3.MD.C.5–6 Area in square units"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.MD.C.7 Area by multiplying and the distributive property"
         },
         {
           "framework": "CCSS",
@@ -4811,7 +4948,131 @@
           ]
         },
         {
-          "slug": "math-18-4-area-is-rows-times",
+          "slug": "math-18-4-time-units-conversion",
+          "title": "Seconds, Minutes, Hours & Days",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "time",
+            "conversion",
+            "units",
+            "elapsed_time"
+          ],
+          "interest_tags": [
+            "sports",
+            "space",
+            "travel"
+          ],
+          "prerequisites": [
+            "math-18-3-twenty-four-hour-clock",
+            "math-18-2-elapsed-time-timeline"
+          ],
+          "spark": {
+            "hook": "A movie is 135 minutes long. Is that more or less than 2 hours? And how many seconds is a minute-long hold-your-breath challenge... no, don't try it!",
+            "concept": "Time units don't use tens like metric units. **60 seconds = 1 minute**, **60 minutes = 1 hour**, **24 hours = 1 day** and **7 days = 1 week**. To change hours to minutes, **multiply by 60**: 2 h = 120 min. To change minutes into hours and minutes, take out groups of 60: 135 min = 120 + 15 = **2 h 15 min**. When adding times, regroup 60 minutes into an hour, not 100: 1 h 45 min + 30 min = **2 h 15 min**.",
+            "narration": "A movie is 135 minutes long. Is that more or less than 2 hours? And how many seconds is a minute-long hold-your-breath challenge... no, don't try it! Time units don't use tens like metric units. 60 seconds = 1 minute, 60 minutes = 1 hour, 24 hours = 1 day and 7 days = 1 week. To change hours to minutes, multiply by 60: 2 h = 120 min. To change minutes into hours and minutes, take out groups of 60: 135 min = 120 + 15 = 2 h 15 min. When adding times, regroup 60 minutes into an hour, not 100: 1 h 45 min + 30 min = 2 h 15 min.",
+            "parent_tip": "The classic mistake is regrouping at 100 (1:45 + 0:30 = 1:75). Use the clock face to show why 60 matters.",
+            "cpa": {
+              "concrete": "Use a stopwatch: time 60 seconds of jumping, then work out how many seconds are in 3 minutes.",
+              "pictorial": "Draw a conversion chart: s ×60 → min ×60 → h ×24 → days.",
+              "abstract": "Regroup at 60, not at 10 or 100."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many minutes are in 3 hours?",
+                "answer": 180,
+                "explain": "3 × 60."
+              },
+              {
+                "kind": "number",
+                "prompt": "135 minutes = 2 hours and how many minutes?",
+                "answer": 15,
+                "explain": "135 − 120."
+              },
+              {
+                "kind": "choice",
+                "prompt": "1 h 45 min + 30 min =",
+                "choices": [
+                  "1 h 75 min",
+                  "2 h 15 min",
+                  "2 h 5 min",
+                  "1 h 15 min"
+                ],
+                "answer": 1,
+                "hint": "How many minutes make an hour?",
+                "explain": "75 min = 1 h 15 min."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many hours are in 2 days?",
+                "answer": 48,
+                "explain": "2 × 24."
+              },
+              {
+                "kind": "number",
+                "prompt": "A race took 2 minutes 10 seconds. How many seconds is that?",
+                "answer": 130,
+                "explain": "120 + 10."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why time adds differently from ordinary numbers.",
+                "look_for": [
+                  "60 minutes in an hour",
+                  "Regroup at 60",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many seconds are in 4 minutes?",
+                "answer": 240,
+                "explain": "4 × 60."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Time has its own groups. Watch out: they're 60s, not 10s!"
+            },
+            {
+              "kind": "do",
+              "text": "Use a stopwatch and time exactly 1 minute. How many seconds was it?"
+            },
+            {
+              "kind": "ask",
+              "text": "How many minutes are in 2 hours? How did you work it out?"
+            },
+            {
+              "kind": "do",
+              "text": "A movie is 135 minutes. Take out groups of 60. How many hours and minutes is it?"
+            },
+            {
+              "kind": "ask",
+              "text": "What's 1 hour 45 minutes plus 30 minutes? Did you regroup at 60?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why can't we just add times like normal numbers?"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-5-area-is-rows-times",
           "title": "Area Is Rows Times Columns",
           "difficulty": 2,
           "is_core": true,
@@ -4824,7 +5085,7 @@
           ],
           "interest_tags": [],
           "prerequisites": [
-            "math-18-3-twenty-four-hour-clock"
+            "math-18-4-time-units-conversion"
           ],
           "spark": {
             "hook": "How many floor tiles cover a 6-by-8 room? You could count all of them... or be clever.",
@@ -4897,7 +5158,250 @@
           ]
         },
         {
-          "slug": "math-18-5-area-combined-rectangles",
+          "slug": "math-18-6-area-units-square-cm-m",
+          "title": "Square Centimetres & Square Metres",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "area",
+            "units",
+            "measurement"
+          ],
+          "interest_tags": [
+            "building",
+            "art",
+            "home"
+          ],
+          "prerequisites": [
+            "math-18-5-area-is-rows-times"
+          ],
+          "spark": {
+            "hook": "Would you measure the area of a postage stamp and the area of a soccer field with the same size squares? What would happen if you tried?",
+            "concept": "Area is measured in **square units**: how many unit squares cover a surface. A **square centimetre (cm²)** is a square 1 cm on each side, good for small things like a book cover. A **square metre (m²)** is a square 1 m on each side, good for floors and gardens. Always write the unit: a rectangle 4 cm by 3 cm has an area of **12 cm²**, not just 12. Using the wrong size unit gives huge or tiny numbers that are hard to use.",
+            "narration": "Would you measure the area of a postage stamp and the area of a soccer field with the same size squares? What would happen if you tried? Area is measured in square units: how many unit squares cover a surface. A square centimetre (cm²) is a square 1 cm on each side, good for small things like a book cover. A square metre (m²) is a square 1 m on each side, good for floors and gardens. Always write the unit: a rectangle 4 cm by 3 cm has an area of 12 cm², not just 12. Using the wrong size unit gives huge or tiny numbers that are hard to use.",
+            "parent_tip": "The newspaper square metre is memorable. Singapore 3B uses cm² and m².",
+            "cpa": {
+              "concrete": "Make a 1 m × 1 m square from newspaper and tape; see how many people can stand on it. Cut a 1 cm square to compare.",
+              "pictorial": "Find the area of a book cover by drawing a 1 cm grid on it.",
+              "abstract": "Area = length × width, written in square units."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A rectangle is 4 cm long and 3 cm wide. Area in cm²?",
+                "answer": 12,
+                "unit": "cm²",
+                "explain": "4 × 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The best unit for the area of a classroom floor is",
+                "choices": [
+                  "cm²",
+                  "m²",
+                  "km",
+                  "cm"
+                ],
+                "answer": 1,
+                "explain": "Floors are measured in square metres."
+              },
+              {
+                "kind": "number",
+                "prompt": "A garden is 6 m by 5 m. Area in m²?",
+                "answer": 30,
+                "unit": "m²",
+                "explain": "6 × 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A stamp has an area of about",
+                "choices": [
+                  "6 cm²",
+                  "6 m²",
+                  "60 m²",
+                  "6 km"
+                ],
+                "answer": 0,
+                "hint": "Is a stamp tiny or huge?",
+                "explain": "A small square of a few centimetres."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between 1 cm² and 1 m².",
+                "look_for": [
+                  "Side lengths 1 cm vs 1 m",
+                  "When to use each",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A square has sides of 5 cm. Area in cm²?",
+                "answer": 25,
+                "unit": "cm²",
+                "explain": "5 × 5."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Area needs the right size squares. Let's make some!"
+            },
+            {
+              "kind": "do",
+              "text": "Cut a tiny 1 cm by 1 cm square of paper. That's one square centimetre."
+            },
+            {
+              "kind": "do",
+              "text": "Now tape newspaper into a 1 metre by 1 metre square. That's one square metre! How many people can stand on it?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which unit would you use for a phone screen? For your bedroom floor?"
+            },
+            {
+              "kind": "do",
+              "text": "Measure a book cover in cm and work out its area. Write cm² after it."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we write a little 2 after cm?"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-7-area-distributive-property",
+          "title": "Area Splits & the Distributive Property",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "area",
+            "distributive",
+            "multiplication",
+            "algebraic_thinking"
+          ],
+          "interest_tags": [
+            "building",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-18-6-area-units-square-cm-m",
+            "math-12-2-distributive-breakup"
+          ],
+          "spark": {
+            "hook": "A rug is 8 m by 7 m. You don't know 8 × 7 by heart yet. Could you cut the rug in two to find the area?",
+            "concept": "Any rectangle can be **split** into two smaller rectangles, and the area stays the same. An 8 × 7 rectangle can be split into 8 × 5 and 8 × 2: 40 + 16 = **56**. That's the **distributive property**: `8 × 7 = 8 × 5 + 8 × 2`. You can split either side, any way you like, as long as the pieces add up to the whole length. This is the same trick as the distributive breakup and the area model, now seen as real areas.",
+            "narration": "A rug is 8 m by 7 m. You don't know 8 × 7 by heart yet. Could you cut the rug in two to find the area? Any rectangle can be split into two smaller rectangles, and the area stays the same. An 8 × 7 rectangle can be split into 8 × 5 and 8 × 2: 40 + 16 = 56. That's the distributive property: 8 × 7 = 8 × 5 + 8 × 2. You can split either side, any way you like, as long as the pieces add up to the whole length. This is the same trick as the distributive breakup and the area model, now seen as real areas.",
+            "parent_tip": "CCSS 3.MD.C.7c connects area and the distributive property. Let him choose his own splits; there's no single right one.",
+            "cpa": {
+              "concrete": "Draw an 8 × 7 rectangle on grid paper; cut it into two rectangles in two different ways and add the areas.",
+              "pictorial": "Write each split as an equation: 8 × 7 = 8 × 5 + 8 × 2.",
+              "abstract": "a × (b + c) = a × b + a × c."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 × 7 = 8 × 5 + 8 × ?. What is the missing number?",
+                "answer": 2,
+                "explain": "5 + 2 = 7."
+              },
+              {
+                "kind": "number",
+                "prompt": "A 6 × 13 rectangle is split into 6 × 10 and 6 × 3. What is the total area?",
+                "answer": 78,
+                "explain": "60 + 18."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which split of a 9 × 6 rectangle is correct?",
+                "choices": [
+                  "9 × 3 + 9 × 2",
+                  "9 × 4 + 9 × 2",
+                  "9 × 6 + 9 × 1",
+                  "4 × 6 + 4 × 6"
+                ],
+                "answer": 1,
+                "hint": "Do the parts add up to 6?",
+                "explain": "4 + 2 = 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "An L-shaped room is a 5 × 4 rectangle joined to a 5 × 2 rectangle. Total area in m²?",
+                "answer": 30,
+                "unit": "m²",
+                "explain": "20 + 10."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Show two different ways to split a 7 × 8 rectangle and find its area.",
+                "look_for": [
+                  "Two correct splits",
+                  "Same total 56",
+                  "Writes equations"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "4 × 12 = 4 × 10 + 4 × ?",
+                "answer": 2,
+                "explain": "10 + 2 = 12."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Big rectangles can be split into friendly ones. The area doesn't change!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw an 8 by 7 rectangle on grid paper. Draw a line to split it into 8 by 5 and 8 by 2."
+            },
+            {
+              "kind": "ask",
+              "text": "What's the area of each piece? What's the total?"
+            },
+            {
+              "kind": "do",
+              "text": "Now split it a different way, like 4 by 7 and 4 by 7. Do you get the same total?"
+            },
+            {
+              "kind": "say",
+              "text": "Writing it as 8 × 7 = 8 × 5 + 8 × 2 is called the distributive property."
+            },
+            {
+              "kind": "ask",
+              "text": "How would you split a 6 by 13 rectangle to make it easy?"
+            }
+          ]
+        },
+        {
+          "slug": "math-18-8-area-combined-rectangles",
           "title": "Area of Combined Rectangles",
           "difficulty": 4,
           "is_core": true,
@@ -4914,7 +5418,7 @@
             "home"
           ],
           "prerequisites": [
-            "math-18-4-area-is-rows-times",
+            "math-18-5-area-is-rows-times",
             "math-12-2-distributive-breakup"
           ],
           "spark": {
@@ -5013,7 +5517,7 @@
           ]
         },
         {
-          "slug": "math-18-6-same-perimeter-different-area",
+          "slug": "math-18-9-same-perimeter-different-area",
           "title": "Same Perimeter, Different Area",
           "difficulty": 4,
           "is_core": true,
@@ -5029,7 +5533,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-18-5-area-combined-rectangles"
+            "math-18-8-area-combined-rectangles"
           ],
           "spark": {
             "hook": "You have 20 m of fence for a rabbit pen. Which rectangle gives the rabbit the most room?",
@@ -5115,7 +5619,7 @@
           ]
         },
         {
-          "slug": "math-18-7-perimeter-missing-sides",
+          "slug": "math-18-10-perimeter-missing-sides",
           "title": "Perimeter Puzzles & Missing Sides",
           "difficulty": 4,
           "is_core": true,
@@ -5132,7 +5636,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-18-6-same-perimeter-different-area"
+            "math-18-9-same-perimeter-different-area"
           ],
           "spark": {
             "hook": "A fence goes all the way around a garden, but one side's measurement got smudged. Can you still find how long it is?",
@@ -5230,7 +5734,7 @@
           ]
         },
         {
-          "slug": "math-18-8-grams-kilograms-liters",
+          "slug": "math-18-11-grams-kilograms-liters",
           "title": "Grams, Kilograms & Liters",
           "difficulty": 2,
           "is_core": true,
@@ -5247,7 +5751,7 @@
             "cooking"
           ],
           "prerequisites": [
-            "math-18-7-perimeter-missing-sides"
+            "math-18-10-perimeter-missing-sides"
           ],
           "spark": {
             "hook": "A paperclip weighs about 1 gram. A big bottle of water is about 1 kilogram. How heavy is a watermelon?",
@@ -5332,7 +5836,127 @@
           ]
         },
         {
-          "slug": "math-18-9-metric-length-conversion",
+          "slug": "math-18-12-reading-scales-intervals",
+          "title": "Reading Scales with Intervals",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "measurement",
+            "scales",
+            "intervals",
+            "mass",
+            "capacity"
+          ],
+          "interest_tags": [
+            "cooking",
+            "science"
+          ],
+          "prerequisites": [
+            "math-18-11-grams-kilograms-liters",
+            "math-19-4-scaled-bar-graphs"
+          ],
+          "spark": {
+            "hook": "The kitchen scale needle stops between two numbers, and there are only little marks with no numbers on them. How much does the flour weigh?",
+            "concept": "Measuring tools often label only some marks. Work out the **interval** (what each small mark is worth): if 0 and 500 g are 5 marks apart, each mark is 500 ÷ 5 = **100 g**. Then count marks from the last labelled number. A needle halfway between two marks is halfway between their values. The same skill reads **jugs** (millilitres), **thermometers** and **rulers**, and it's the same thinking as reading a scaled bar graph.",
+            "narration": "The kitchen scale needle stops between two numbers, and there are only little marks with no numbers on them. How much does the flour weigh? Measuring tools often label only some marks. Work out the interval (what each small mark is worth): if 0 and 500 g are 5 marks apart, each mark is 500 ÷ 5 = 100 g. Then count marks from the last labelled number. A needle halfway between two marks is halfway between their values. The same skill reads jugs (millilitres), thermometers and rulers, and it's the same thinking as reading a scaled bar graph.",
+            "parent_tip": "Count spaces, not marks, to find the interval. Singapore 3A emphasises reading scales for mass and volume.",
+            "cpa": {
+              "concrete": "Weigh 5 objects on a kitchen scale and record the readings; pour water into a measuring jug and read the level at eye height.",
+              "pictorial": "Draw 3 scales with different intervals (each mark 2, 5, 50) and practise reading them.",
+              "abstract": "Interval = difference between labels ÷ number of spaces."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "0 and 500 g are 5 spaces apart. How many grams is each small mark?",
+                "answer": 100,
+                "unit": "g",
+                "explain": "500 ÷ 5."
+              },
+              {
+                "kind": "number",
+                "prompt": "A jug is labelled every 200 mL with 4 spaces between labels. What is each space worth in mL?",
+                "answer": 50,
+                "unit": "mL",
+                "explain": "200 ÷ 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a scale where each mark is 10 kg, the needle is 3 marks past 40 kg. It reads",
+                "choices": [
+                  "43 kg",
+                  "70 kg",
+                  "30 kg",
+                  "403 kg"
+                ],
+                "answer": 1,
+                "explain": "40 + 30."
+              },
+              {
+                "kind": "number",
+                "prompt": "The needle is halfway between 600 g and 700 g. What is the reading?",
+                "answer": 650,
+                "unit": "g",
+                "explain": "The middle of the hundred."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you find the value of each mark on a scale.",
+                "look_for": [
+                  "Finds labelled numbers",
+                  "Counts spaces",
+                  "Divides"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Labels 0 and 20 with 4 spaces. Each mark is worth?",
+                "answer": 5,
+                "explain": "20 ÷ 4."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Scales don't label every mark. Let's work out the secret value of each mark!"
+            },
+            {
+              "kind": "do",
+              "text": "Look at a kitchen scale or measuring jug. Find two numbers that are labelled."
+            },
+            {
+              "kind": "ask",
+              "text": "How many spaces are between them? So what is each little mark worth?"
+            },
+            {
+              "kind": "do",
+              "text": "Weigh 3 things and read each scale carefully. Write the unit!"
+            },
+            {
+              "kind": "ask",
+              "text": "If the needle stops halfway between two marks, what's the value?"
+            },
+            {
+              "kind": "do",
+              "text": "Fill a jug to 350 mL. Put your eyes level with the line to check."
+            }
+          ]
+        },
+        {
+          "slug": "math-18-13-metric-length-conversion",
           "title": "Metres, Centimetres & Kilometres",
           "difficulty": 3,
           "is_core": true,
@@ -5350,7 +5974,7 @@
             "nature"
           ],
           "prerequisites": [
-            "math-18-8-grams-kilograms-liters",
+            "math-18-11-grams-kilograms-liters",
             "math-6-2-choosing-units"
           ],
           "spark": {
@@ -5467,7 +6091,7 @@
           ]
         },
         {
-          "slug": "math-18-10-money-change-budgets",
+          "slug": "math-18-14-money-change-budgets",
           "title": "Money, Change & Budgets",
           "difficulty": 3,
           "is_core": true,
@@ -5594,7 +6218,7 @@
           ]
         },
         {
-          "slug": "math-18-11-measurement-word-problems",
+          "slug": "math-18-15-measurement-word-problems",
           "title": "Measurement Word Problems",
           "difficulty": 3,
           "is_core": true,
@@ -5612,7 +6236,7 @@
             "science"
           ],
           "prerequisites": [
-            "math-18-8-grams-kilograms-liters",
+            "math-18-11-grams-kilograms-liters",
             "math-14-5-equal-groups-word-problems"
           ],
           "spark": {
@@ -5777,7 +6401,7 @@
     {
       "slug": "math-19-data-shapes",
       "title": "Data & Shapes",
-      "summary": "Right Angles & Angle Detectives. Parallel & Perpendicular Lines. Scaled Picture Graphs. Scaled Bar Graphs. Quadrilateral Family Tree. Shapes Cut into Equal Areas. Line Plots & Measuring Data.",
+      "summary": "Right Angles & Angle Detectives. Parallel & Perpendicular Lines. Scaled Picture Graphs. Scaled Bar Graphs. Frequency Tables. Quadrilateral Family Tree. Nets of 3D Shapes. Reflections on a Grid. Position, Direction & Grid References. Shapes Cut into Equal Areas. Line Plots & Measuring Data.",
       "big_idea": "Graphs tell stories with numbers, and shapes are sorted by their properties, not their looks.",
       "quarter": 4,
       "standards": [
@@ -5799,7 +6423,7 @@
         },
         {
           "framework": "Cambridge Primary",
-          "ref": "Stage 4 Statistics"
+          "ref": "Stage 4 Statistics, 3D shapes and nets, position and reflection"
         },
         {
           "framework": "Singapore Dimensions",
@@ -5829,7 +6453,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-19-5-quadrilateral-family-tree",
+            "math-19-6-quadrilateral-family-tree",
             "math-6-9-polygons-angles"
           ],
           "spark": {
@@ -6310,7 +6934,131 @@
           ]
         },
         {
-          "slug": "math-19-5-quadrilateral-family-tree",
+          "slug": "math-19-5-frequency-tables",
+          "title": "Frequency Tables",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "data",
+            "tables",
+            "tally",
+            "statistics"
+          ],
+          "interest_tags": [
+            "sports",
+            "animals",
+            "games"
+          ],
+          "prerequisites": [
+            "math-19-4-scaled-bar-graphs",
+            "math-7-2-tally-marks"
+          ],
+          "spark": {
+            "hook": "You rolled a die 60 times. Writing every roll in a list would be a mess. How can you organise the results so anyone can read them in seconds?",
+            "concept": "A **frequency table** shows how often each result happened. Make a row for each category, **tally** as you go (groups of 5 are quick to count), then write the **frequency** as a number. Add the frequencies to check the **total** matches how many times you collected data. From a table you can find the **most** and **least** common results, compare, and draw a scaled bar graph. Two-way tables compare two things at once, like favourite fruit for kids and grown-ups.",
+            "narration": "You rolled a die 60 times. Writing every roll in a list would be a mess. How can you organise the results so anyone can read them in seconds? A frequency table shows how often each result happened. Make a row for each category, tally as you go (groups of 5 are quick to count), then write the frequency as a number. Add the frequencies to check the total matches how many times you collected data. From a table you can find the most and least common results, compare, and draw a scaled bar graph. Two-way tables compare two things at once, like favourite fruit for kids and grown-ups.",
+            "parent_tip": "Ask about fairness. A fair die should give roughly 10 of each, never exactly. A good preview of probability.",
+            "cpa": {
+              "concrete": "Roll a die 60 times and tally the results in a table.",
+              "pictorial": "Turn your frequency table into a scaled bar graph.",
+              "abstract": "Sum of frequencies = total number of data items."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A table shows 12 red, 8 blue, 15 green and 5 yellow cars. How many cars in total?",
+                "answer": 40,
+                "explain": "12 + 8 + 15 + 5."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In the same table, which colour is most common?",
+                "choices": [
+                  "red",
+                  "blue",
+                  "green",
+                  "yellow"
+                ],
+                "answer": 2,
+                "explain": "15 is the biggest frequency."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many more green cars than blue cars?",
+                "answer": 7,
+                "explain": "15 − 8."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The frequencies add to 38, but 40 cars were counted. This means",
+                "choices": [
+                  "some data was missed or miscounted",
+                  "the table is perfect",
+                  "there were 38 colours",
+                  "nothing"
+                ],
+                "answer": 0,
+                "hint": "What should the frequencies add up to?",
+                "explain": "Totals must match."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why tallying in groups of 5 helps.",
+                "look_for": [
+                  "Quick to count",
+                  "Fewer mistakes",
+                  "Example"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Frequencies 7, 9 and 4. Total?",
+                "answer": 20,
+                "explain": "7 + 9 + 4."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's organise messy data so it tells a story!"
+            },
+            {
+              "kind": "do",
+              "text": "Roll a die 60 times. Tally each roll in a table with rows for 1 to 6."
+            },
+            {
+              "kind": "do",
+              "text": "Count each tally and write the frequency as a number."
+            },
+            {
+              "kind": "ask",
+              "text": "Do your frequencies add up to 60? Why should they?"
+            },
+            {
+              "kind": "ask",
+              "text": "Which number came up most? Do you think that would happen again if you rolled 60 more times?"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a bar graph from your table with a scale of 2."
+            }
+          ]
+        },
+        {
+          "slug": "math-19-6-quadrilateral-family-tree",
           "title": "Quadrilateral Family Tree",
           "difficulty": 3,
           "is_core": true,
@@ -6326,7 +7074,7 @@
             "building"
           ],
           "prerequisites": [
-            "math-19-4-scaled-bar-graphs"
+            "math-19-5-frequency-tables"
           ],
           "spark": {
             "hook": "Is a square a rectangle? Is a rectangle a square? Shapes have family trees, and some belong to several families at once.",
@@ -6437,7 +7185,397 @@
           ]
         },
         {
-          "slug": "math-19-6-partition-equal-area",
+          "slug": "math-19-7-nets-of-solids",
+          "title": "Nets of 3D Shapes",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "geometry",
+            "3d_shapes",
+            "nets",
+            "faces_edges_vertices"
+          ],
+          "interest_tags": [
+            "building",
+            "art",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-19-6-quadrilateral-family-tree",
+            "math-8-1-solid-shapes"
+          ],
+          "spark": {
+            "hook": "If you unfold a cereal box and lay it flat, what shape do you get? Could you fold it back into a box?",
+            "concept": "A **net** is a flat pattern that folds up into a 3D shape. A cube's net has **6 squares**; there are **11 different** cube nets, but some arrangements of 6 squares won't fold into a cube. Describe solids by **faces** (flat surfaces), **edges** (where faces meet) and **vertices** (corners): a cube has 6 faces, 12 edges and 8 vertices. A **prism** has two matching ends joined by rectangles; a **pyramid** has one base and triangles meeting at a point.",
+            "narration": "If you unfold a cereal box and lay it flat, what shape do you get? Could you fold it back into a box? A net is a flat pattern that folds up into a 3D shape. A cube's net has 6 squares; there are 11 different cube nets, but some arrangements of 6 squares won't fold into a cube. Describe solids by faces (flat surfaces), edges (where faces meet) and vertices (corners): a cube has 6 faces, 12 edges and 8 vertices. A prism has two matching ends joined by rectangles; a pyramid has one base and triangles meeting at a point.",
+            "parent_tip": "Cambridge Stage 4 expects nets of cubes and cuboids. Let him find several of the 11 cube nets himself.",
+            "cpa": {
+              "concrete": "Carefully unfold a cardboard box; then draw",
+              "pictorial": "cut and fold your own cube net.",
+              "abstract": "Draw 6-square arrangements and predict which fold into a cube before testing."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many edges does a cube have?",
+                "answer": 12,
+                "explain": "4 on top, 4 on bottom, 4 up the sides."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many faces does a triangular prism have?",
+                "answer": 5,
+                "explain": "2 triangles + 3 rectangles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Six squares in one straight row",
+                "choices": [
+                  "cannot fold into a cube",
+                  "always make a cube",
+                  "make a pyramid",
+                  "make a cylinder"
+                ],
+                "answer": 0,
+                "hint": "Try folding it in your head.",
+                "explain": "The end squares overlap."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A shape with a square base and four triangles meeting at a point is a",
+                "choices": [
+                  "square pyramid",
+                  "cube",
+                  "prism",
+                  "cone"
+                ],
+                "answer": 0,
+                "explain": "Pyramid."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Describe a cuboid using faces, edges and vertices.",
+                "look_for": [
+                  "6 faces",
+                  "12 edges",
+                  "8 vertices"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many vertices does a cube have?",
+                "answer": 8,
+                "explain": "4 on top, 4 on bottom."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Every box starts life flat! Let's explore nets."
+            },
+            {
+              "kind": "do",
+              "text": "Carefully unfold a small cardboard box. Lay it flat. What shapes do you see?"
+            },
+            {
+              "kind": "ask",
+              "text": "How many faces did the box have? Count the edges and corners on another box."
+            },
+            {
+              "kind": "do",
+              "text": "Draw 6 squares joined in a cross shape on paper. Cut it out and fold it. Does it make a cube?"
+            },
+            {
+              "kind": "do",
+              "text": "Now draw 6 squares in a straight line. Predict: will it fold into a cube? Test it!"
+            },
+            {
+              "kind": "ask",
+              "text": "What rule did you discover about which nets work?"
+            }
+          ]
+        },
+        {
+          "slug": "math-19-8-reflection-grid",
+          "title": "Reflections on a Grid",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "geometry",
+            "symmetry",
+            "reflection",
+            "transformation"
+          ],
+          "interest_tags": [
+            "art",
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-19-7-nets-of-solids",
+            "math-8-3-symmetry-lines"
+          ],
+          "spark": {
+            "hook": "Hold a word up to a mirror and it flips backwards. Ambulances write AMBULANCE backwards on the front. Why?",
+            "concept": "A **reflection** flips a shape over a **mirror line**. Each point of the image is the **same distance** from the mirror line as the original, on the opposite side. On a grid, count squares from each corner to the line, then count the same number on the other side. The reflected shape is the same size and shape, but **facing the other way**. If a shape is its own reflection, it has a **line of symmetry**.",
+            "narration": "Hold a word up to a mirror and it flips backwards. Ambulances write AMBULANCE backwards on the front. Why? A reflection flips a shape over a mirror line. Each point of the image is the same distance from the mirror line as the original, on the opposite side. On a grid, count squares from each corner to the line, then count the same number on the other side. The reflected shape is the same size and shape, but facing the other way. If a shape is its own reflection, it has a line of symmetry.",
+            "parent_tip": "Grade 2 found lines of symmetry. Here he creates reflections. Cambridge Stage 4 position and transformation.",
+            "cpa": {
+              "concrete": "Use a small mirror on a drawn shape and draw what you see on the other side.",
+              "pictorial": "On grid paper, reflect an L-shape over a vertical and then a horizontal line by counting squares.",
+              "abstract": "Same distance from the mirror, opposite side."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A point is 3 squares left of a vertical mirror line. Its reflection is",
+                "choices": [
+                  "3 squares right of the line",
+                  "3 squares left",
+                  "on the line",
+                  "6 squares right"
+                ],
+                "answer": 0,
+                "explain": "Same distance, other side."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A reflected shape is",
+                "choices": [
+                  "the same size but flipped",
+                  "bigger",
+                  "smaller",
+                  "rotated a quarter turn"
+                ],
+                "answer": 0,
+                "explain": "Reflections don't change size."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which capital letter looks the same when reflected in a vertical mirror?",
+                "choices": [
+                  "A",
+                  "F",
+                  "R",
+                  "J"
+                ],
+                "answer": 0,
+                "hint": "Imagine a mirror down the middle.",
+                "explain": "A has a vertical line of symmetry."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how to reflect a shape on a grid without a mirror.",
+                "look_for": [
+                  "Count squares to the line",
+                  "Same number on the other side",
+                  "Join the points"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A shape that matches its own reflection has",
+                "choices": [
+                  "a line of symmetry",
+                  "no corners",
+                  "an obtuse angle",
+                  "a net"
+                ],
+                "answer": 0,
+                "explain": "Its two halves match."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Mirrors flip things. Let's make perfect reflections on a grid!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw an L-shape on grid paper next to a thick line. Put a small mirror on the line and look."
+            },
+            {
+              "kind": "do",
+              "text": "Now draw the reflection without the mirror. Count squares from each corner to the line, then count the same on the other side."
+            },
+            {
+              "kind": "ask",
+              "text": "Is your reflection the same size? Which way does it face?"
+            },
+            {
+              "kind": "do",
+              "text": "Check with the mirror. Did you get it right?"
+            },
+            {
+              "kind": "ask",
+              "text": "Why do ambulances write their name backwards on the front?"
+            }
+          ]
+        },
+        {
+          "slug": "math-19-9-grid-position-directions",
+          "title": "Position, Direction & Grid References",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "geometry",
+            "position",
+            "coordinates",
+            "directions",
+            "maps"
+          ],
+          "interest_tags": [
+            "maps",
+            "games",
+            "adventure"
+          ],
+          "prerequisites": [
+            "math-19-1-right-angles-detectives",
+            "math-8-5-partition-rows-columns"
+          ],
+          "spark": {
+            "hook": "Pirate map instructions say 'Start at the palm tree. Walk 3 squares east and 2 squares north.' Where's the treasure?",
+            "concept": "We describe **position** on a grid with **grid references**: a letter for the column and a number for the row, like **C4**, or with coordinates. We describe **movement** with directions: **north, south, east, west** and the number of squares, or with **turns**: a quarter turn (right angle) clockwise or anticlockwise. Directions must be exact so anyone can follow them, just like code for a robot.",
+            "narration": "Pirate map instructions say 'Start at the palm tree. Walk 3 squares east and 2 squares north.' Where's the treasure? We describe position on a grid with grid references: a letter for the column and a number for the row, like C4, or with coordinates. We describe movement with directions: north, south, east, west and the number of squares, or with turns: a quarter turn (right angle) clockwise or anticlockwise. Directions must be exact so anyone can follow them, just like code for a robot.",
+            "parent_tip": "Cambridge Stage 4 position and movement. Links to coding (turtle moves) and maps in humanities.",
+            "cpa": {
+              "concrete": "Hide a toy and write grid directions to it on a map of a room; have someone follow them.",
+              "pictorial": "Play battleships on a 6 × 6 grid using letter-number references.",
+              "abstract": "Across first (letter), then up (number)."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "From B2, move 3 east and 2 north. You land on",
+                "choices": [
+                  "E4",
+                  "D4",
+                  "E3",
+                  "B5"
+                ],
+                "answer": 0,
+                "explain": "B → C → D → E, 2 → 3 → 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Facing north, you make a quarter turn clockwise. Now you face",
+                "choices": [
+                  "east",
+                  "west",
+                  "south",
+                  "north"
+                ],
+                "answer": 0,
+                "explain": "Clockwise from north is east."
+              },
+              {
+                "kind": "number",
+                "prompt": "Facing east, how many quarter turns clockwise to face west?",
+                "answer": 2,
+                "explain": "East → south → west."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In a grid reference like C4, the letter usually tells",
+                "choices": [
+                  "the column (across)",
+                  "the row (up)",
+                  "the direction",
+                  "the distance"
+                ],
+                "answer": 0,
+                "hint": "Which comes first, across or up?",
+                "explain": "Across first, then up."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give directions from your bed to the door using compass directions and squares or steps.",
+                "look_for": [
+                  "Uses directions",
+                  "Gives distances",
+                  "Can be followed exactly"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Facing south, a half turn makes you face",
+                "choices": [
+                  "north",
+                  "east",
+                  "west",
+                  "south"
+                ],
+                "answer": 0,
+                "explain": "Half turn = opposite."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Let's be treasure hunters with a map grid!"
+            },
+            {
+              "kind": "do",
+              "text": "Draw a 6 by 6 grid. Label columns A to F and rows 1 to 6. Draw a palm tree in B2."
+            },
+            {
+              "kind": "do",
+              "text": "From the palm tree, go 3 squares east and 2 squares north. Draw the treasure. What's its grid reference?"
+            },
+            {
+              "kind": "ask",
+              "text": "If you face north and make a quarter turn clockwise, which way are you facing?"
+            },
+            {
+              "kind": "do",
+              "text": "Hide a toy in your room. Write directions for your grown-up to find it."
+            },
+            {
+              "kind": "ask",
+              "text": "Did the directions work? What would you change to make them clearer?"
+            }
+          ]
+        },
+        {
+          "slug": "math-19-10-partition-equal-area",
           "title": "Shapes Cut into Equal Areas",
           "difficulty": 3,
           "is_core": true,
@@ -6455,7 +7593,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-18-4-area-is-rows-times",
+            "math-18-5-area-is-rows-times",
             "math-17-1-unit-fractions-fair-shares",
             "math-8-7-equal-shares-different-shapes"
           ],
@@ -6556,7 +7694,7 @@
           ]
         },
         {
-          "slug": "math-19-7-line-plots-measuring-data",
+          "slug": "math-19-11-line-plots-measuring-data",
           "title": "Line Plots & Measuring Data",
           "difficulty": 3,
           "is_core": false,
@@ -6571,7 +7709,7 @@
             "nature"
           ],
           "prerequisites": [
-            "math-19-6-partition-equal-area"
+            "math-19-10-partition-equal-area"
           ],
           "spark": {
             "hook": "Measure 10 leaves from the backyard to the nearest half inch. What size is most common?",
@@ -6697,10 +7835,14 @@
     {
       "slug": "math-20-problem-solving",
       "title": "Problem-Solving Strategies",
-      "summary": "Two-Step Problems with Bar Models. Guess, Check & Improve. Patterns & Function Machines. Work Backwards. Logic Grids. Draw It to Solve It.",
+      "summary": "Two-Step Problems with Bar Models. Letters for Unknowns. Order of Operations. Guess, Check & Improve. Patterns & Function Machines. Odd & Even Detectives. Work Backwards. Logic Grids. Draw It to Solve It.",
       "big_idea": "Good problem solvers have a toolkit — draw it, make a table, work backwards, look for a pattern — and they choose the right tool.",
       "quarter": 4,
       "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.A.4 Unknown in a multiplication or division equation"
+        },
         {
           "framework": "CCSS",
           "ref": "3.OA.D.8 Two-step word problems"
@@ -6821,7 +7963,243 @@
           ]
         },
         {
-          "slug": "math-20-2-guess-check-improve",
+          "slug": "math-20-2-unknown-letter-equations",
+          "title": "Letters for Unknowns",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "algebra",
+            "equations",
+            "unknowns",
+            "multiplication",
+            "division"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "codes"
+          ],
+          "prerequisites": [
+            "math-14-2-fact-families-missing-factor",
+            "math-20-1-two-step-problems-bar",
+            "math-4-8-mystery-letters"
+          ],
+          "spark": {
+            "hook": "A mystery box: 7 × n = 56. Mathematicians all over the world write puzzles like this. What is n hiding?",
+            "concept": "A **letter** can stand for an unknown number: in `7 × n = 56`, n is the number that makes the equation true. Use what you know about **fact families**: if 7 × n = 56, then n = 56 ÷ 7 = **8**. Always **check** by putting your answer back in: 7 × 8 = 56 ✓. You can write an equation for a word problem: \"Some boxes of 6 eggs make 42 eggs\" becomes `b × 6 = 42`, so b = 7. In a **two-step** problem, write one equation for each step or one bigger equation.",
+            "narration": "A mystery box: 7 × n = 56. Mathematicians all over the world write puzzles like this. What is n hiding? A letter can stand for an unknown number: in 7 × n = 56, n is the number that makes the equation true. Use what you know about fact families: if 7 × n = 56, then n = 56 ÷ 7 = 8. Always check by putting your answer back in: 7 × 8 = 56 ✓. You can write an equation for a word problem: \"Some boxes of 6 eggs make 42 eggs\" becomes b × 6 = 42, so b = 7. In a two-step problem, write one equation for each step or one bigger equation.",
+            "parent_tip": "CCSS 3.OA.A.4 and 3.OA.D.8 ask for a letter as the unknown. Grade 2 did addition mystery letters; this extends to × and ÷.",
+            "cpa": {
+              "concrete": "Hide counters under a cup; show 7 cups with the same number under each and 56 total. Find what's under one cup.",
+              "pictorial": "Draw a bar model with 7 equal parts labelled n and a total of 56.",
+              "abstract": "Unknown factor = product ÷ known factor."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "7 × n = 56. What is n?",
+                "answer": 8,
+                "explain": "56 ÷ 7."
+              },
+              {
+                "kind": "number",
+                "prompt": "36 ÷ m = 4. What is m?",
+                "answer": 9,
+                "explain": "36 ÷ 9 = 4."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which equation matches: 'Some boxes of 6 eggs make 42 eggs'?",
+                "choices": [
+                  "b × 6 = 42",
+                  "b + 6 = 42",
+                  "42 × 6 = b",
+                  "6 ÷ b = 42"
+                ],
+                "answer": 0,
+                "hint": "Which operation joins equal groups?",
+                "explain": "Number of boxes times 6 eggs each."
+              },
+              {
+                "kind": "number",
+                "prompt": "5 bags of 8 apples, then 9 apples were eaten. a = apples left. What is a?",
+                "answer": 31,
+                "explain": "5 × 8 − 9."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you solved k × 4 = 28 and how you checked it.",
+                "look_for": [
+                  "Uses division or a fact family",
+                  "k = 7",
+                  "Checks by multiplying"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "9 × y = 63. What is y?",
+                "answer": 7,
+                "explain": "63 ÷ 9."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "A letter can be a secret number. Let's crack some!"
+            },
+            {
+              "kind": "do",
+              "text": "Put the same number of counters under 4 cups so there are 20 counters in all. Ask your grown-up to work out what's under each cup."
+            },
+            {
+              "kind": "say",
+              "text": "Now write it as an equation: 4 × c = 20. What is c?"
+            },
+            {
+              "kind": "ask",
+              "text": "How can a division fact help you find a missing factor?"
+            },
+            {
+              "kind": "do",
+              "text": "Write an equation for this story: Some packs of 6 pencils make 42 pencils. Use p for the packs. Solve it and check."
+            },
+            {
+              "kind": "ask",
+              "text": "Why do we put our answer back into the equation?"
+            }
+          ]
+        },
+        {
+          "slug": "math-20-3-order-of-operations",
+          "title": "Order of Operations",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "algebra",
+            "operations",
+            "parentheses",
+            "expressions"
+          ],
+          "interest_tags": [
+            "puzzles",
+            "games"
+          ],
+          "prerequisites": [
+            "math-20-2-unknown-letter-equations",
+            "math-4-3-parentheses"
+          ],
+          "spark": {
+            "hook": "Two calculators give different answers to 3 + 4 × 2. One says 14, the other 11. Can they both be right?",
+            "concept": "Mathematicians agreed on an **order** so everyone gets the same answer. First do anything in **parentheses**. Then **multiply and divide** from left to right. Then **add and subtract** from left to right. So `3 + 4 × 2 = 3 + 8 = 11`, but `(3 + 4) × 2 = 7 × 2 = 14`. Parentheses let you **change** the order on purpose. Writing a word problem as one expression often needs them: 3 bags of 5 apples plus 2 more is `3 × 5 + 2`.",
+            "narration": "Two calculators give different answers to 3 + 4 × 2. One says 14, the other 11. Can they both be right? Mathematicians agreed on an order so everyone gets the same answer. First do anything in parentheses. Then multiply and divide from left to right. Then add and subtract from left to right. So 3 + 4 × 2 = 3 + 8 = 11, but (3 + 4) × 2 = 7 × 2 = 14. Parentheses let you change the order on purpose. Writing a word problem as one expression often needs them: 3 bags of 5 apples plus 2 more is 3 × 5 + 2.",
+            "parent_tip": "Grade 2 used parentheses with + and −. Avoid 'PEMDAS' as a slogan; it misleads (× doesn't always come before ÷).",
+            "cpa": {
+              "concrete": "Play 'target 20': use 2, 3, 4 and any operations and parentheses to make 20.",
+              "pictorial": "Underline the step you do first in each expression, then rewrite it smaller.",
+              "abstract": "Parentheses → × and ÷ → + and −."
+            }
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "3 + 4 × 2 = ?",
+                "answer": 11,
+                "explain": "Multiply first: 3 + 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "(3 + 4) × 2 = ?",
+                "answer": 14,
+                "explain": "Parentheses first: 7 × 2."
+              },
+              {
+                "kind": "number",
+                "prompt": "20 − 12 ÷ 4 = ?",
+                "answer": 17,
+                "explain": "Divide first: 20 − 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which expression shows '3 bags of 5 apples and 2 more apples'?",
+                "choices": [
+                  "3 × 5 + 2",
+                  "3 × (5 + 2)",
+                  "3 + 5 × 2",
+                  "(3 + 2) × 5"
+                ],
+                "answer": 0,
+                "hint": "Which part is the equal groups?",
+                "explain": "15 + 2 = 17 apples."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 2 + 3 × 4 is 14 and not 20.",
+                "look_for": [
+                  "Multiply before adding",
+                  "Shows the steps",
+                  "Mentions agreed order"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "10 − 2 × 3 = ?",
+                "answer": 4,
+                "explain": "Multiply first."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Same numbers, different answers? Let's find out why!"
+            },
+            {
+              "kind": "ask",
+              "text": "What do you get for 3 + 4 × 2 if you go left to right? What if you multiply first?"
+            },
+            {
+              "kind": "say",
+              "text": "Mathematicians agreed: parentheses first, then multiply and divide, then add and subtract."
+            },
+            {
+              "kind": "do",
+              "text": "Work out (3 + 4) × 2 and 3 + 4 × 2. Underline what you do first each time."
+            },
+            {
+              "kind": "do",
+              "text": "Play 'target': use 2, 3 and 4 with any operations and parentheses to make 20. Then 10. Then 14."
+            },
+            {
+              "kind": "ask",
+              "text": "Why is it important that everyone follows the same order?"
+            }
+          ]
+        },
+        {
+          "slug": "math-20-4-guess-check-improve",
           "title": "Guess, Check & Improve",
           "difficulty": 4,
           "is_core": true,
@@ -6936,7 +8314,7 @@
           ]
         },
         {
-          "slug": "math-20-3-patterns-function-machines",
+          "slug": "math-20-5-patterns-function-machines",
           "title": "Patterns & Function Machines",
           "difficulty": 3,
           "is_core": true,
@@ -6952,7 +8330,7 @@
             "robots"
           ],
           "prerequisites": [
-            "math-20-2-guess-check-improve"
+            "math-20-4-guess-check-improve"
           ],
           "spark": {
             "hook": "A robot takes in 3 and spits out 10. It takes in 5 and spits out 16. What is the robot doing?",
@@ -7031,7 +8409,145 @@
           ]
         },
         {
-          "slug": "math-20-4-work-backwards",
+          "slug": "math-20-6-odd-even-products",
+          "title": "Odd & Even Detectives",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "patterns",
+            "parity",
+            "multiplication",
+            "reasoning"
+          ],
+          "interest_tags": [
+            "puzzles"
+          ],
+          "prerequisites": [
+            "math-12-4-patterns-times-table",
+            "math-9-2-parity-proofs"
+          ],
+          "spark": {
+            "hook": "Without working anything out, can you tell whether 347 × 6 is odd or even? There's a two-second trick!",
+            "concept": "Odd and even follow rules you can **prove**. Adding: even + even = even, odd + odd = **even**, odd + even = odd. Multiplying: if **any** factor is even, the product is **even**, because it can be split into pairs: 347 × 6 is even. Odd × odd = **odd**. Patterns in the times table come from these rules: the 4s are all even; the 5s go odd, even, odd, even. Use them to catch mistakes: 7 × 9 can't be 64!",
+            "narration": "Without working anything out, can you tell whether 347 × 6 is odd or even? There's a two-second trick! Odd and even follow rules you can prove. Adding: even + even = even, odd + odd = even, odd + even = odd. Multiplying: if any factor is even, the product is even, because it can be split into pairs: 347 × 6 is even. Odd × odd = odd. Patterns in the times table come from these rules: the 4s are all even; the 5s go odd, even, odd, even. Use them to catch mistakes: 7 × 9 can't be 64!",
+            "parent_tip": "CCSS 3.OA.D.9. Grade 2 proved sums; extend to products and use the rules as error checks.",
+            "cpa": {
+              "concrete": "Make 3 × 4 and 3 × 5 with counters in arrays; try to pair every counter up.",
+              "pictorial": "Fill in an odd/even table for +, − and ×.",
+              "abstract": "Any even factor → even product."
+            }
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "347 × 6 is",
+                "choices": [
+                  "even",
+                  "odd",
+                  "impossible to tell",
+                  "zero"
+                ],
+                "answer": 0,
+                "explain": "Any even factor makes the product even."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Odd × odd is always",
+                "choices": [
+                  "odd",
+                  "even",
+                  "1",
+                  "zero"
+                ],
+                "answer": 0,
+                "explain": "No partner for the leftover."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which could be the answer to 7 × 9?",
+                "choices": [
+                  "64",
+                  "63",
+                  "62",
+                  "60"
+                ],
+                "answer": 1,
+                "hint": "Is 7 × 9 odd or even?",
+                "explain": "Odd × odd is odd."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The sum of three odd numbers is",
+                "choices": [
+                  "odd",
+                  "even",
+                  "zero",
+                  "always 9"
+                ],
+                "answer": 0,
+                "explain": "odd + odd = even, even + odd = odd."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why any number times 2 is even.",
+                "look_for": [
+                  "Makes pairs",
+                  "Example",
+                  "Explains the rule"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "13 × 15 is",
+                "choices": [
+                  "odd",
+                  "even"
+                ],
+                "answer": 0,
+                "explain": "Odd × odd."
+              }
+            ]
+          },
+          "depth": "full",
+          "coach": [
+            {
+              "kind": "say",
+              "text": "Odd and even have secret rules. Once you know them, you can spot mistakes instantly!"
+            },
+            {
+              "kind": "do",
+              "text": "Build 3 rows of 4 counters. Can you pair up every counter? Now try 3 rows of 5."
+            },
+            {
+              "kind": "ask",
+              "text": "Which array had a leftover? Why?"
+            },
+            {
+              "kind": "do",
+              "text": "Make a table: odd × odd, odd × even, even × even. Test each with two examples."
+            },
+            {
+              "kind": "ask",
+              "text": "Is 347 × 6 odd or even? How do you know without multiplying?"
+            },
+            {
+              "kind": "ask",
+              "text": "Your friend says 7 × 9 = 64. How do you know straight away it's wrong?"
+            }
+          ]
+        },
+        {
+          "slug": "math-20-7-work-backwards",
           "title": "Work Backwards",
           "difficulty": 4,
           "is_core": true,
@@ -7046,7 +8562,7 @@
             "puzzles"
           ],
           "prerequisites": [
-            "math-20-3-patterns-function-machines"
+            "math-20-6-odd-even-products"
           ],
           "spark": {
             "hook": "I'm thinking of a number. I doubled it, added 6, and got 20. What was my number? Rewind the tape!",
@@ -7126,7 +8642,7 @@
           ]
         },
         {
-          "slug": "math-20-5-logic-grids",
+          "slug": "math-20-8-logic-grids",
           "title": "Logic Grids",
           "difficulty": 4,
           "is_core": false,
@@ -7142,7 +8658,7 @@
             "mystery"
           ],
           "prerequisites": [
-            "math-20-4-work-backwards"
+            "math-20-7-work-backwards"
           ],
           "spark": {
             "hook": "Three friends, three pets, three clues. Who owns the parrot? A grid will crack the case.",
@@ -7231,7 +8747,7 @@
           ]
         },
         {
-          "slug": "math-20-6-draw-diagram-solve",
+          "slug": "math-20-9-draw-diagram-solve",
           "title": "Draw It to Solve It",
           "difficulty": 4,
           "is_core": true,
@@ -7249,9 +8765,9 @@
             "sports"
           ],
           "prerequisites": [
-            "math-20-2-guess-check-improve",
-            "math-20-3-patterns-function-machines",
-            "math-20-4-work-backwards"
+            "math-20-4-guess-check-improve",
+            "math-20-5-patterns-function-machines",
+            "math-20-7-work-backwards"
           ],
           "spark": {
             "hook": "A snail climbs 3 metres up a 10-metre well every day but slides down 2 metres every night. On which day does it reach the top? Most people get this wrong without a picture!",
