@@ -10,7 +10,7 @@ const FILL: Record<AvatarColor, [string, string]> = {
 };
 
 /** Decorative island illustration; each subject gets a different landmark. */
-export function Island({ color, landmark }: { color: AvatarColor; landmark: "peaks" | "reef" | "gear" | "compass" }) {
+export function Island({ color, landmark }: { color: AvatarColor; landmark: "peaks" | "reef" | "gear" | "compass" | "chip" }) {
   const [top, side] = FILL[color];
   return (
     <svg viewBox="0 0 200 150" className="h-full w-full drop-shadow-[0_12px_24px_rgba(0,0,0,0.35)]" aria-hidden>
@@ -48,6 +48,20 @@ export function Island({ color, landmark }: { color: AvatarColor; landmark: "pea
           <circle r="21" fill="#fff6e0" />
           <path d="M0 -17 L6 0 L0 17 L-6 0 Z" fill={side} />
           <path d="M0 -17 L6 0 L-6 0 Z" fill="#ff6f61" />
+        </g>
+      )}
+      {landmark === "chip" && (
+        <g transform="translate(100 50)">
+          {[-12, -4, 4, 12].map((d) => (
+            <g key={d} fill="#fff6e0">
+              <rect x={d - 2} y="-26" width="4" height="8" rx="1" />
+              <rect x={d - 2} y="18" width="4" height="8" rx="1" />
+              <rect x="-26" y={d - 2} width="8" height="4" rx="1" />
+              <rect x="18" y={d - 2} width="8" height="4" rx="1" />
+            </g>
+          ))}
+          <rect x="-19" y="-19" width="38" height="38" rx="6" fill="#fff6e0" />
+          <rect x="-10" y="-10" width="20" height="20" rx="3" fill={top} />
         </g>
       )}
     </svg>

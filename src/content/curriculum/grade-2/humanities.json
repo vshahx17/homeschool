@@ -1,0 +1,1482 @@
+{
+  "subject": "humanities",
+  "grade_level": "2",
+  "title": "Global Humanities",
+  "approach": "Story-driven world history and geography (in the spirit of narrative histories like Story of the World and Curiosity Chronicles), anchored in maps and in IB PYP questions: where are we in place and time, and how do we organize ourselves?",
+  "chapters": [
+    {
+      "slug": "humanities-1-cartography",
+      "title": "Cartography, Geography & Landforms",
+      "quarter": 1,
+      "summary": "Decode the secret language of maps, zoom out to continents and oceans, and read the landforms that decide where people live.",
+      "big_idea": "Maps are models of the world. Physical geography explains many human choices.",
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.2 Map skills: locate places on maps and globes, use a legend, directions and scale"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Geo.2.K-2 Use maps, globes and other representations to describe places"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where we are in place and time"
+        },
+        {
+          "framework": "Digital literacy",
+          "ref": "Compare paper maps with digital maps and GPS"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-1-1-map-tools",
+          "title": "Compass Rose, Legend & Scale",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "maps",
+            "compass_rose",
+            "legend",
+            "scale",
+            "directions"
+          ],
+          "interest_tags": [
+            "pirates",
+            "adventure"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Every treasure map speaks a secret code. Crack three tools and you can read any map on Earth, or even on your phone.",
+            "concept": "The compass rose shows directions: North, South, East, West, and in-between ones like Northeast and Southwest. Most maps put North at the top. The legend (or key) explains what each symbol means. The scale shows how distance on paper matches real distance: if 1 inch means 5 miles, then 3 inches means 15 miles. Digital maps on a phone use the same three tools; the blue dot is GPS showing where you are.",
+            "narration": "Every map has three secret tools. The compass rose shows direction. The legend tells you what the symbols mean. And the scale tells you how far things really are. Let's crack the code!",
+            "cpa": {
+              "concrete": "Find North in your home using a phone compass app. Label the walls N, S, E, W.",
+              "pictorial": "Draw a map of your bedroom with a legend of 4 symbols.",
+              "abstract": "Scale 1 inch = 5 miles; 3 inches = 15 miles."
+            },
+            "parent_tip": "Compare a paper map of your town with the same area on a phone map. What's the same? What's different?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On most maps, which direction is at the top?",
+                "choices": [
+                  "North",
+                  "South",
+                  "East"
+                ],
+                "answer": 0,
+                "explain": "North is usually up."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which part of a map explains what the symbols mean?",
+                "choices": [
+                  "Legend (key)",
+                  "Compass rose",
+                  "Title"
+                ],
+                "answer": 0,
+                "explain": "The legend is the key to the code."
+              },
+              {
+                "kind": "number",
+                "prompt": "On a map, 1 inch equals 5 miles. Foster City and Half Moon Bay are 3 inches apart. How many real miles apart are they?",
+                "answer": 15,
+                "unit": "miles",
+                "explain": "5, 10, 15."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You're walking with the sunrise in front of you in the morning. Which way are you facing?",
+                "choices": [
+                  "East",
+                  "West",
+                  "North"
+                ],
+                "answer": 0,
+                "explain": "The sun rises in the east."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell me how to get from your bed to the kitchen using only North, South, East and West.",
+                "look_for": [
+                  "Uses cardinal directions",
+                  "Gives steps in order",
+                  "Directions match the real layout"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The opposite of East is…",
+                "choices": [
+                  "West",
+                  "North"
+                ],
+                "answer": 0,
+                "explain": "East and West are opposites."
+              },
+              {
+                "kind": "number",
+                "prompt": "Scale: 1 cm = 10 km. 4 cm on the map is how many km?",
+                "answer": 40,
+                "explain": "4 × 10 = 40."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-1-2-continents-landforms",
+          "title": "Continents, Oceans & Peninsulas",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "continents",
+            "oceans",
+            "landforms",
+            "local_geography"
+          ],
+          "interest_tags": [
+            "ocean",
+            "animals"
+          ],
+          "prerequisites": [
+            "humanities-1-1-map-tools"
+          ],
+          "spark": {
+            "hook": "Zoom out to satellite view. Earth is mostly blue, with seven giant pieces of land. And you live on a special landform with water on three sides!",
+            "concept": "There are seven continents (Africa, Antarctica, Asia, Australia, Europe, North America, South America) and five oceans (Pacific, Atlantic, Indian, Southern, Arctic). A peninsula is land with water on three sides, like the San Francisco Peninsula where Foster City sits. An island has water all around. A strait is a narrow water passage between two pieces of land, and a bay is water partly surrounded by land.",
+            "narration": "Let's zoom out! Seven continents and five oceans. And look: our home is on a peninsula, with water on three sides!",
+            "parent_tip": "Spin a globe (or a digital globe) and play 'land or water?' with eyes closed. About 7 in 10 landings should be water."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "San Mateo County has the Pacific Ocean to the west, San Francisco Bay to the east and water to the north. What landform is it part of?",
+                "choices": [
+                  "A peninsula",
+                  "An island",
+                  "A desert",
+                  "A plateau"
+                ],
+                "answer": 0,
+                "hint": "Count the sides with water.",
+                "explain": "Water on three sides = peninsula."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many continents are there?",
+                "answer": 7,
+                "explain": "Africa, Antarctica, Asia, Australia, Europe, North America, South America."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the largest ocean?",
+                "choices": [
+                  "Pacific",
+                  "Atlantic",
+                  "Arctic"
+                ],
+                "answer": 0,
+                "explain": "The Pacific is bigger than all the land on Earth combined."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Island or peninsula?",
+                "buckets": [
+                  {
+                    "label": "Island (water all around)",
+                    "items": [
+                      "Hawaii's Big Island",
+                      "Madagascar"
+                    ]
+                  },
+                  {
+                    "label": "Peninsula (water on three sides)",
+                    "items": [
+                      "Florida",
+                      "Italy"
+                    ]
+                  }
+                ],
+                "explain": "Count the water sides."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which continent do you live on?",
+                "choices": [
+                  "North America",
+                  "Europe",
+                  "Asia"
+                ],
+                "answer": 0,
+                "explain": "California is in North America."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-1-3-physical-maps",
+          "title": "Reading Physical & Topographic Maps",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "maps",
+            "topography",
+            "elevation",
+            "political_maps"
+          ],
+          "interest_tags": [
+            "mountains",
+            "trains"
+          ],
+          "prerequisites": [
+            "humanities-1-1-map-tools"
+          ],
+          "spark": {
+            "hook": "If you were building a railroad across a whole continent, which map would you look at first?",
+            "concept": "A political map shows human-made borders: countries, states, cities. A physical map shows nature: mountains, rivers, deserts, elevation (often with color, green low and brown high). A topographic map uses contour lines; each line joins places at the same height, and lines close together mean a steep slope. Physical features often explain why borders, roads and cities ended up where they are.",
+            "narration": "Political maps show people's borders. Physical maps show nature's borders: mountains, rivers and valleys. And on a topographic map, lines squeezed close together mean it's steep!",
+            "parent_tip": "Make contour lines with a clay 'mountain': slice it into layers and trace each layer from above."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On a topographic map, contour lines very close together mean…",
+                "choices": [
+                  "A steep slope",
+                  "Flat land",
+                  "A lake"
+                ],
+                "answer": 0,
+                "explain": "Height changes fast over a short distance."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A political map mainly shows…",
+                "choices": [
+                  "Borders, countries and cities",
+                  "Only mountains and rivers"
+                ],
+                "answer": 0,
+                "explain": "Human-made boundaries."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Many old borders follow…",
+                "choices": [
+                  "Rivers and mountain ridges",
+                  "Random straight lines"
+                ],
+                "answer": 0,
+                "explain": "Natural barriers were easy boundaries."
+              },
+              {
+                "kind": "voice",
+                "prompt": "You're building a railroad across a continent. Would you look at a political or a physical map first, and why?",
+                "look_for": [
+                  "Chooses physical (or both, with reason)",
+                  "Mentions mountains or rivers as obstacles",
+                  "Mentions steepness or bridges"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A map showing mountains and rivers is a…",
+                "choices": [
+                  "Physical map",
+                  "Political map"
+                ],
+                "answer": 0,
+                "explain": "Nature's features."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-1-4-latitude-longitude",
+          "title": "Stretch: A Grid for the Whole Planet",
+          "difficulty": 4,
+          "is_core": false,
+          "minutes": 14,
+          "xp": 20,
+          "concept_tags": [
+            "latitude",
+            "longitude",
+            "coordinates",
+            "gps"
+          ],
+          "interest_tags": [
+            "space",
+            "adventure"
+          ],
+          "prerequisites": [
+            "humanities-1-3-physical-maps"
+          ],
+          "spark": {
+            "hook": "How does a phone know exactly where you are, anywhere on Earth? It uses an invisible grid wrapped around the planet.",
+            "concept": "Lines of latitude run east-west, like rungs on a ladder, measuring how far north or south you are from the equator (0°). Lines of longitude run north-south from pole to pole, measuring how far east or west you are from the Prime Meridian in Greenwich, England. Every place has a pair of coordinates. GPS satellites help your phone calculate yours. Near the equator it's warm all year; near the poles it's cold.",
+            "narration": "Imagine an invisible net around the Earth. Latitude lines go across, longitude lines go from pole to pole. Where they cross, you get an address for any spot on the planet!",
+            "parent_tip": "Offered when humanities is accelerating. Look up your home's coordinates on a phone map together."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The equator is at what latitude?",
+                "choices": [
+                  "0°",
+                  "90°",
+                  "180°"
+                ],
+                "answer": 0,
+                "explain": "It's the starting line for latitude."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Lines that run from the North Pole to the South Pole are lines of…",
+                "choices": [
+                  "Longitude",
+                  "Latitude"
+                ],
+                "answer": 0,
+                "explain": "Longitude lines are 'long' from pole to pole."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Places near the equator are usually…",
+                "choices": [
+                  "Warm all year",
+                  "Snowy all year"
+                ],
+                "answer": 0,
+                "explain": "The sun shines most directly there."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Latitude tells you how far…",
+                "choices": [
+                  "North or south of the equator",
+                  "East or west of England"
+                ],
+                "answer": 0,
+                "explain": "Latitude = north/south."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-1-osce-island-cartographer",
+          "title": "The Island Cartographer",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Give him blank paper, coloured pencils and a ruler. Allow 10 minutes to draw before the 5-minute station.",
+          "scenario_prompt": "Say: 'Design a brand-new island. Your map MUST include a compass rose, a legend with at least 4 symbols (mountains, river, forest, harbor), a scale bar and a peninsula.' Then ask for a tour.",
+          "materials": [
+            "Blank paper",
+            "Coloured pencils",
+            "Ruler"
+          ],
+          "twist_question": "'A ship arrives from the Southwest looking for fresh water and wood to fix its mast. Trace the safest route using compass directions, like \"sail Northeast, then hike North\".'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Compass rose, legend, scale and a correctly drawn peninsula included?",
+              "max": 2,
+              "levels": {
+                "0": "Two or more missing.",
+                "1": "One missing or incorrect.",
+                "2": "All four present and correct."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he navigate the twist logically with correct directions and terrain awareness?",
+              "max": 2,
+              "levels": {
+                "0": "Directions wrong.",
+                "1": "Correct directions, ignores terrain.",
+                "2": "Correct directions that avoid mountains and use the river."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why the harbor and town are where they are?",
+              "max": 2,
+              "levels": {
+                "0": "No reason.",
+                "1": "One reason.",
+                "2": "Links placement to water, shelter or resources."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-2-river-civilizations",
+      "title": "Nomads to River Valley Civilizations",
+      "quarter": 1,
+      "summary": "The biggest turning point in human history: from wandering hunter-gatherers to farmers, and the first great cities that grew beside rivers.",
+      "big_idea": "Farming created surplus food, and surplus let people settle, specialize and build civilizations.",
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "6.1–6.2 Early humans and river civilizations (accelerated preview)"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "2.4 Producers and consumers; how people depend on each other"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Where we are in place and time; How we organize ourselves"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-2-1-hunters-farmers",
+          "title": "Hunter-Gatherers vs. Early Farmers",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "prehistory",
+            "agriculture",
+            "surplus"
+          ],
+          "interest_tags": [
+            "animals",
+            "adventure"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Travel back 10,000 years. You have no house, no shop, and tonight's dinner is somewhere out there, running or growing.",
+            "concept": "For most of human history people were nomads, moving to follow herds and ripening plants. Then people learned to plant seeds and tame animals: agriculture. Farming let people stay in one place, build permanent villages and store extra food (a surplus). With a surplus, not everyone had to find food all day.",
+            "narration": "Ten thousand years ago, people moved from place to place, hunting and gathering. Then someone planted a seed and waited. That simple idea changed everything!",
+            "parent_tip": "Plant a few beans in a cup. Ask: if this were all your food, how would your life change?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What was the biggest superpower farming gave ancient people?",
+                "choices": [
+                  "Surplus food, so not everyone had to hunt all day",
+                  "Faster horses",
+                  "Skyscrapers",
+                  "Electricity"
+                ],
+                "answer": 0,
+                "explain": "Extra food freed people for other jobs."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did hunter-gatherers move so often?",
+                "choices": [
+                  "To follow animals and ripe plants",
+                  "They liked camping"
+                ],
+                "answer": 0,
+                "explain": "Food moved with the seasons."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Nomad life or farming life?",
+                "buckets": [
+                  {
+                    "label": "Nomads",
+                    "items": [
+                      "Tents or temporary shelters",
+                      "Following herds"
+                    ]
+                  },
+                  {
+                    "label": "Farmers",
+                    "items": [
+                      "Permanent villages",
+                      "Storing grain"
+                    ]
+                  }
+                ],
+                "explain": "Farming lets people stay put."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A 'surplus' is…",
+                "choices": [
+                  "Extra beyond what you need",
+                  "Not enough"
+                ],
+                "answer": 0,
+                "explain": "Surplus = extra."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-2-2-river-valleys",
+          "title": "Why Civilizations Grew by Rivers",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "civilizations",
+            "rivers",
+            "geography",
+            "silt"
+          ],
+          "interest_tags": [
+            "ancient_egypt",
+            "ancient_civilizations"
+          ],
+          "prerequisites": [
+            "humanities-2-1-hunters-farmers",
+            "humanities-1-3-physical-maps"
+          ],
+          "spark": {
+            "hook": "The first four great civilizations were thousands of miles apart, yet they all made the same choice. They built beside giant rivers.",
+            "concept": "Egypt grew along the Nile, Mesopotamia ('land between rivers') between the Tigris and Euphrates, the Harappan civilization along the Indus, and early China along the Yellow River. Rivers gave drinking water, fish, and highways for boats. When rivers flooded gently and pulled back, they left silt: rich, dark mud full of nutrients for crops. But floods could also destroy homes, so people had to plan.",
+            "narration": "The Nile, the Tigris and Euphrates, the Indus, the Yellow River. Four rivers, four great civilizations. Why rivers? Water, food, travel, and magic mud called silt!",
+            "parent_tip": "Find the four rivers on a globe or a digital map. What do the places have in common?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "After a river gently flooded and pulled back, what treasure did it leave on the fields?",
+                "choices": [
+                  "Rich, dark mud (silt) full of nutrients",
+                  "Salt water",
+                  "Ice",
+                  "Desert sand"
+                ],
+                "answer": 0,
+                "explain": "Silt is natural plant food."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which river did ancient Egypt grow along?",
+                "choices": [
+                  "Nile",
+                  "Amazon",
+                  "Thames"
+                ],
+                "answer": 0,
+                "explain": "Egypt is called the gift of the Nile."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Mesopotamia means 'land between rivers.' Which two?",
+                "choices": [
+                  "Tigris and Euphrates",
+                  "Nile and Congo"
+                ],
+                "answer": 0,
+                "explain": "Today mostly in Iraq."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What was a danger of living by a river?",
+                "choices": [
+                  "Floods could destroy homes",
+                  "There was no water"
+                ],
+                "answer": 0,
+                "explain": "Rivers give and take."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which river is linked with early China?",
+                "choices": [
+                  "Yellow River",
+                  "Mississippi"
+                ],
+                "answer": 0,
+                "explain": "Also called the Huang He."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-2-3-irrigation-specialization",
+          "title": "Canals, Jobs and Cities",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "irrigation",
+            "specialization",
+            "engineering",
+            "economics"
+          ],
+          "interest_tags": [
+            "architecture",
+            "ancient_civilizations"
+          ],
+          "prerequisites": [
+            "humanities-2-2-river-valleys"
+          ],
+          "spark": {
+            "hook": "How did digging a ditch lead to the invention of writing, doctors and architects?",
+            "concept": "Ancient engineers dug irrigation canals to carry river water to dry fields and to steer floods away from houses. Bigger harvests meant bigger surpluses, so people could specialize: become toolmakers, potters, scribes, builders, doctors. Specialists traded what they made, towns grew into cities, and someone had to keep records of all that trade, which led to writing.",
+            "narration": "A canal carries water to thirsty fields. More food means some people can become potters, builders or scribes. And just like that, cities are born!",
+            "parent_tip": "In a sandbox or tray, dig a 'river' and canals, then pour water. Which fields get watered?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What is an irrigation canal for?",
+                "choices": [
+                  "Carrying water to fields",
+                  "Keeping out enemies",
+                  "Racing boats"
+                ],
+                "answer": 0,
+                "explain": "It waters crops."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why could some people become potters or scribes instead of farmers?",
+                "choices": [
+                  "Farmers grew extra food to share or trade",
+                  "Nobody needed food anymore"
+                ],
+                "answer": 0,
+                "explain": "Surplus allows specialization."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put the chain of events in order.",
+                "items": [
+                  "Canals water more fields",
+                  "Farmers grow a surplus",
+                  "People specialize in other jobs",
+                  "Towns grow into cities"
+                ],
+                "explain": "Each step makes the next possible."
+              },
+              {
+                "kind": "voice",
+                "prompt": "If you lived in an ancient Mesopotamian village, which job would you choose (farmer, canal engineer, potter or scribe), and how would you help the town?",
+                "look_for": [
+                  "Chooses a job",
+                  "Explains what that job produces",
+                  "Explains who needs it or how it's traded"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Specialize' means…",
+                "choices": [
+                  "Focus on one kind of job",
+                  "Do every job"
+                ],
+                "answer": 0,
+                "explain": "Specialists are experts."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-2-osce-town-founder",
+          "title": "The Ancient Town Founder",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Draw or describe three sites: (A) a high snowy mountain peak, (B) a flat river valley with yearly floods, (C) a dry desert oasis with one tiny well. Provide paper, or clay and blocks to model.",
+          "scenario_prompt": "Say: 'You're leading 50 ancient settlers looking for a home. Pick your spot, give me 3 reasons, and sketch how you'll protect houses from floods while still watering crops.'",
+          "materials": [
+            "Paper and pencil, or clay and blocks to model the river and canals"
+          ],
+          "twist_question": "'A drought hits for 2 months and the river drops low! How does your town's design or food-storage plan keep everyone alive?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Chose the river valley and cited fresh water, fertile silt and boat transport?",
+              "max": 2,
+              "levels": {
+                "0": "Chose a poor site with weak reasons.",
+                "1": "Good site, one or two reasons.",
+                "2": "River valley with three solid reasons."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Sensible flood protection (higher ground, levees, canals) and a drought plan (granaries, reservoirs)?",
+              "max": 2,
+              "levels": {
+                "0": "No plan.",
+                "1": "Plan for floods or drought, not both.",
+                "2": "Both planned sensibly."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Clearly connected geography to survival and specialization?",
+              "max": 2,
+              "levels": {
+                "0": "No connection.",
+                "1": "Connected geography to survival only.",
+                "2": "Connected geography, surplus and jobs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-3-innovation-trade",
+      "title": "Ancient Innovation & Trade",
+      "quarter": 2,
+      "summary": "Writing, money, aqueducts, pyramids and the Silk Road: the inventions that let strangers share ideas and goods across the ancient world.",
+      "big_idea": "Inventions solve problems, and trade spreads both goods and ideas.",
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.4.3 How and why people trade and use money"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "6.2.9 Development of writing (accelerated preview)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How we organize ourselves"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-3-1-writing-systems",
+          "title": "From Pictures to Letters",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "writing_systems",
+            "cuneiform",
+            "hieroglyphs",
+            "alphabet"
+          ],
+          "interest_tags": [
+            "ancient_egypt",
+            "codes"
+          ],
+          "prerequisites": [
+            "humanities-2-3-irrigation-specialization"
+          ],
+          "spark": {
+            "hook": "The first writing wasn't stories or poems. It was a list of who owed whom how much grain.",
+            "concept": "In Sumer (Mesopotamia), traders pressed wedge-shaped marks into wet clay tablets: cuneiform. Egyptians carved hieroglyphs, mixing pictures for things and symbols for sounds. A pictograph is a picture of a thing; an alphabet letter stands for a sound. The Phoenicians, a trading people, spread an alphabet that became Greek and then the Latin letters you're reading now.",
+            "narration": "Long ago, people pressed little wedge shapes into clay to keep track of grain. That was the start of writing! Later came alphabets, where each letter stands for a sound.",
+            "parent_tip": "Press 'cuneiform' into play-dough with a chopstick end. Then ask him to invent a symbol for 'dog'."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why did people first invent writing in Sumer?",
+                "choices": [
+                  "To keep track of grain and trade",
+                  "To write birthday cards"
+                ],
+                "answer": 0,
+                "explain": "Records came first."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Cuneiform was pressed into…",
+                "choices": [
+                  "Clay tablets",
+                  "Paper",
+                  "Glass"
+                ],
+                "answer": 0,
+                "explain": "Wet clay, then dried."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What's the difference between a pictograph and an alphabet letter?",
+                "choices": [
+                  "A pictograph shows a thing; a letter stands for a sound",
+                  "There is no difference"
+                ],
+                "answer": 0,
+                "explain": "Letters are sound symbols."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent 5 pictographs for your family and 'write' a sentence with them. Tell me what it says.",
+                "look_for": [
+                  "Creates clear symbols",
+                  "Combines them into a message",
+                  "Notices a limitation (hard to show ideas like 'yesterday')"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Egyptian picture-writing is called…",
+                "choices": [
+                  "Hieroglyphs",
+                  "Cuneiform"
+                ],
+                "answer": 0,
+                "explain": "Carved on temple walls."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-3-2-barter-currency",
+          "title": "Barter or Coins?",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "economics",
+            "barter",
+            "money",
+            "trade"
+          ],
+          "interest_tags": [
+            "food",
+            "markets"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You're a baker who needs new shoes. The shoemaker doesn't want bread. Now what?",
+            "concept": "Barter means trading goods directly: 3 fish for a basket. It only works when both people want what the other has. Money solves this: everyone accepts it, it's easy to carry and count, and it doesn't rot like fish. Early money included shells, metal bars and finally coins stamped by kings. Today a lot of money is just numbers on a computer.",
+            "narration": "Before coins, people traded things directly. That's barter. But what if nobody wants your fish? Money fixed that problem!",
+            "parent_tip": "Play a 2-minute barter game with toys, then repeat with play coins. Which was easier?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Barter means…",
+                "choices": [
+                  "Trading goods directly, like 3 fish for a basket",
+                  "Paying with coins"
+                ],
+                "answer": 0,
+                "explain": "No money involved."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A baker wants shoes, but the shoemaker doesn't want bread. What's the problem?",
+                "choices": [
+                  "They can't trade unless both want what the other has",
+                  "Bread is too heavy"
+                ],
+                "answer": 0,
+                "explain": "Barter needs a double match."
+              },
+              {
+                "kind": "number",
+                "prompt": "At a market, 1 goat = 4 baskets and 1 basket = 3 fish. How many fish for 1 goat?",
+                "answer": 12,
+                "explain": "4 baskets × 3 fish = 12."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did coins help trade?",
+                "choices": [
+                  "Everyone accepts them and they're easy to carry and count",
+                  "They're shiny"
+                ],
+                "answer": 0,
+                "explain": "Money is a shared tool."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which doesn't rot: fish or coins?",
+                "choices": [
+                  "Coins",
+                  "Fish"
+                ],
+                "answer": 0,
+                "explain": "Money keeps its value."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-3-3-wonders-silk-road",
+          "title": "Aqueducts, Pyramids & the Silk Road",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "engineering",
+            "trade_routes",
+            "cultural_exchange"
+          ],
+          "interest_tags": [
+            "architecture",
+            "ancient_civilizations"
+          ],
+          "prerequisites": [
+            "humanities-3-2-barter-currency"
+          ],
+          "spark": {
+            "hook": "Roman water flowed for miles without a single pump. Chinese silk reached Rome without a single airplane. How?",
+            "concept": "Roman aqueducts carried water downhill on a very gentle slope, so gravity did all the work. Egyptian pyramids were built with ramps, levers and thousands of organized workers. The Silk Road was a network of trade routes linking China to the Mediterranean. Along with silk and spices, it carried ideas, inventions like paper, religions and languages.",
+            "narration": "The Romans used gravity to carry water for miles. And along the Silk Road, traders carried silk, spices and even ideas from China all the way to Europe!",
+            "parent_tip": "Link to science: aqueducts use gravity, pyramids use ramps and levers."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Roman aqueducts carried…",
+                "choices": [
+                  "Water",
+                  "Soldiers",
+                  "Silk"
+                ],
+                "answer": 0,
+                "explain": "Fresh water for cities."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Aqueducts sloped gently downhill. Which force moved the water?",
+                "choices": [
+                  "Gravity",
+                  "Wind",
+                  "Magnets"
+                ],
+                "answer": 0,
+                "explain": "Water flows downhill."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The Silk Road was…",
+                "choices": [
+                  "A network of trade routes linking China to the Mediterranean",
+                  "One road paved with silk"
+                ],
+                "answer": 0,
+                "explain": "Many routes, many traders."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Besides goods, what else traveled the Silk Road?",
+                "choices": [
+                  "Ideas, inventions like paper, religions and languages",
+                  "Nothing else"
+                ],
+                "answer": 0,
+                "explain": "Trade spreads culture."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick an ancient invention. What problem did it solve, and what do we use today that does the same job?",
+                "look_for": [
+                  "Names an invention",
+                  "States the problem it solved",
+                  "Names a modern equivalent"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which invention travelled from China on the Silk Road?",
+                "choices": [
+                  "Paper",
+                  "Television"
+                ],
+                "answer": 0,
+                "explain": "Paper changed record-keeping everywhere."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-3-osce-silk-road-post",
+          "title": "The Silk Road Trading Post",
+          "minutes": 7,
+          "xp": 25,
+          "setup": "Set up a market stall with 'goods' (toy items or picture cards: silk, spices, paper, horses, jade). Start with barter, then hand out play coins.",
+          "scenario_prompt": "Say: 'You run a trading post on the Silk Road. I'm a merchant from Rome. Let's trade!' Barter first, then switch to coins. Ask which system was easier and why.",
+          "materials": [
+            "Toy goods or picture cards",
+            "Play coins"
+          ],
+          "twist_question": "'The camel caravan is three weeks late. Spices are suddenly rare! What happens to their price, and why?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he explain barter vs. money correctly?",
+              "max": 2,
+              "levels": {
+                "0": "Confused the two.",
+                "1": "Correct with help.",
+                "2": "Explains the double-match problem and how coins fix it."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he reason that scarce spices cost more?",
+              "max": 2,
+              "levels": {
+                "0": "No connection.",
+                "1": "Raised the price without a reason.",
+                "2": "Raised the price because few spices and many buyers."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain how trade spreads ideas, not just goods?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "Mentioned one idea.",
+                "2": "Explains with an example (paper, numbers, stories)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "humanities-4-economics-civics",
+      "title": "Economics & Civic Systems",
+      "quarter": 3,
+      "summary": "Why we can't have everything, how prices move, and how communities make fair rules to share what they have.",
+      "big_idea": "Every choice has a cost, and laws help people share scarce things fairly.",
+      "standards": [
+        {
+          "framework": "CA HSS",
+          "ref": "2.4 Basic economic reasoning: producers, consumers and choices"
+        },
+        {
+          "framework": "CA HSS",
+          "ref": "3.4.1 Why we have rules and laws"
+        },
+        {
+          "framework": "C3",
+          "ref": "D2.Eco.1.K-2 Explain how scarcity requires choices"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "humanities-4-1-scarcity-opportunity-cost",
+          "title": "Scarcity & Opportunity Cost",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 12,
+          "concept_tags": [
+            "economics",
+            "scarcity",
+            "opportunity_cost",
+            "decision_making"
+          ],
+          "interest_tags": [
+            "sports",
+            "games"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Saturday: soccer game or the science museum? You can't do both. Whatever you skip has a name.",
+            "concept": "Scarcity means there isn't enough of something (time, money, water, cookies) for everyone who wants it. So we must choose. The opportunity cost of a choice is the next-best thing you gave up. Choosing soccer means the museum is your opportunity cost. Good decision-makers think about what they give up, not just what they get.",
+            "narration": "We can't have everything, so we have to choose. And whatever we give up is called the opportunity cost. Every choice has one!",
+            "parent_tip": "Narrate your own choices this week: 'I chose X, so my opportunity cost was Y.'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Scarcity means…",
+                "choices": [
+                  "There's not enough of something for everyone who wants it",
+                  "There's too much of something"
+                ],
+                "answer": 0,
+                "explain": "Limited supply, unlimited wants."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You choose soccer over the museum. Your opportunity cost is…",
+                "choices": [
+                  "The museum trip you gave up",
+                  "Soccer"
+                ],
+                "answer": 0,
+                "explain": "The next-best option you skipped."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a long desert trip, which is most scarce?",
+                "choices": [
+                  "Water",
+                  "Sand"
+                ],
+                "answer": 0,
+                "explain": "Sand is everywhere; water isn't."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Tell me a choice you made today and what you gave up.",
+                "look_for": [
+                  "Names a real choice",
+                  "Names the opportunity cost correctly"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Time is scarce because…",
+                "choices": [
+                  "There are only 24 hours in a day",
+                  "Clocks are expensive"
+                ],
+                "answer": 0,
+                "explain": "Limited time forces choices."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-4-2-supply-demand",
+          "title": "Supply & Demand at the Lemonade Stand",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 15,
+          "concept_tags": [
+            "economics",
+            "supply",
+            "demand",
+            "prices"
+          ],
+          "interest_tags": [
+            "food",
+            "markets"
+          ],
+          "prerequisites": [
+            "humanities-4-1-scarcity-opportunity-cost"
+          ],
+          "spark": {
+            "hook": "Why do strawberries cost less in summer than in winter? Why do concert tickets sell out?",
+            "concept": "Supply is how much of something is available. Demand is how much people want it. When lots of people want something rare, the price tends to go up. When there's plenty and few want it, the price tends to fall. A hot day raises demand for lemonade; a huge tomato harvest raises the supply of tomatoes.",
+            "narration": "Lots of people want it, and there isn't much? The price goes up! Lots of it, and not many people want it? The price goes down. That's supply and demand.",
+            "parent_tip": "Track the price of one fruit at your grocery store (or its app) over a few weeks."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Everyone wants the new toy, but the store has only a few. The price will likely…",
+                "choices": [
+                  "Go up",
+                  "Go down"
+                ],
+                "answer": 0,
+                "explain": "High demand, low supply."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A farm grows far too many tomatoes this summer. Tomato prices will likely…",
+                "choices": [
+                  "Fall",
+                  "Rise"
+                ],
+                "answer": 0,
+                "explain": "High supply."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a hot day, more people want lemonade. That's a rise in…",
+                "choices": [
+                  "Demand",
+                  "Supply"
+                ],
+                "answer": 0,
+                "explain": "Wanting more = demand."
+              },
+              {
+                "kind": "number",
+                "prompt": "You sell 10 cups at 50¢ each. How many cents do you earn?",
+                "answer": 500,
+                "unit": "¢",
+                "explain": "10 × 50 = 500¢, which is $5."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Supply means…",
+                "choices": [
+                  "How much is available",
+                  "How much people want"
+                ],
+                "answer": 0,
+                "explain": "Supply = available."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "humanities-4-3-laws-shared-problems",
+          "title": "How Laws Solve Shared Problems",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "civics",
+            "laws",
+            "fairness",
+            "common_resources",
+            "digital_citizenship"
+          ],
+          "interest_tags": [
+            "community"
+          ],
+          "prerequisites": [
+            "humanities-4-1-scarcity-opportunity-cost"
+          ],
+          "spark": {
+            "hook": "A park belongs to everyone. So whose job is it to keep it clean? Without a rule, maybe nobody's.",
+            "concept": "When many people share something (a road, a park, a lake, the internet), it can be ruined if everyone uses it carelessly. Laws and rules help people share fairly and stay safe: speed limits near schools, no littering, taking turns. In many towns a city council, elected by residents, makes local laws. Good rules are clear, fair to everyone, and have a reason people can understand. Online communities need rules too: be kind, keep private information private.",
+            "narration": "When lots of people share something, we need rules so it stays safe and fair for everyone. That's what laws are for!",
+            "parent_tip": "Write a family 'constitution' together: three rules, each with a reason."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why do towns have low speed limits near schools?",
+                "choices": [
+                  "To keep children safe where many people share the road",
+                  "To make drivers late"
+                ],
+                "answer": 0,
+                "explain": "Shared spaces need safety rules."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A shared park can be ruined if…",
+                "choices": [
+                  "Everyone uses it carelessly with no rules",
+                  "People take turns on the swings"
+                ],
+                "answer": 0,
+                "explain": "Common resources need care."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Who makes local laws in many towns?",
+                "choices": [
+                  "A city council",
+                  "The school principal",
+                  "The newspaper"
+                ],
+                "answer": 0,
+                "explain": "Elected by residents."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a good rule for an online game chat?",
+                "choices": [
+                  "Never share your address or password",
+                  "Share your full name with everyone"
+                ],
+                "answer": 0,
+                "explain": "Keep private information private."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a fair family rule for sharing the tablet. How would you make sure it's fair for everyone?",
+                "look_for": [
+                  "Clear rule",
+                  "Reason for the rule",
+                  "A fair way to enforce or take turns"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A good rule should be…",
+                "choices": [
+                  "Clear and fair to everyone",
+                  "Secret"
+                ],
+                "answer": 0,
+                "explain": "People must understand and accept it."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "humanities-4-osce-foster-city-cafe",
+          "title": "The Foster City Café",
+          "minutes": 7,
+          "xp": 25,
+          "setup": "Give him $20 in play money and a 4-item café menu (e.g. sandwich $8, soup $6, juice $3, cookie $2). You're the customer, then the café owner.",
+          "scenario_prompt": "Say: 'You have $20 to buy lunch for two people. Choose what to buy, tell me what it costs and what change you get. What did you give up? That's your opportunity cost.'",
+          "materials": [
+            "$20 in play money",
+            "A 4-item menu card"
+          ],
+          "twist_question": "'Oh no, the soup is sold out, and because it's a hot day, juice now costs $4! What do you change?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Correct total, change and opportunity cost?",
+              "max": 2,
+              "levels": {
+                "0": "Over budget or wrong change.",
+                "1": "Correct math, no opportunity cost.",
+                "2": "Correct math and named the opportunity cost."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he re-plan for the sold-out item and price rise?",
+              "max": 2,
+              "levels": {
+                "0": "Stuck.",
+                "1": "Re-planned but went over budget.",
+                "2": "Re-planned within budget."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why juice got more expensive?",
+              "max": 2,
+              "levels": {
+                "0": "No.",
+                "1": "'The café wanted more money.'",
+                "2": "'More people want juice on a hot day: demand went up.'"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

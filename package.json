@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seed:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed-curriculum.mts",
+    "seed:sql": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seed-curriculum.mts --sql",
+    "test": "node --test tests/"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

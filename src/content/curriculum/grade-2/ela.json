@@ -1,0 +1,2019 @@
+{
+  "subject": "ela",
+  "grade_level": "2",
+  "title": "ELA & Rhetoric",
+  "approach": "Grammar as a story about how sentences are built (in the spirit of Michael Clay Thompson's Island level), Greek and Latin roots as word-power tools, poetry read aloud, and early argument through Claim, Evidence, Reasoning. Lots of talk, little busywork.",
+  "chapters": [
+    {
+      "slug": "ela-1-architecture-of-language",
+      "title": "The Architecture of Language",
+      "summary": "Meet the eight parts of speech as characters, find the two halves of every sentence, and learn how voice changes who gets the spotlight.",
+      "big_idea": "A word's job depends on how it's used. Every sentence has a subject and a predicate.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.2.1 Conventions of standard English grammar"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.3.1a Explain the function of nouns, pronouns, verbs, adjectives and adverbs (stretch)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.2.6 Use adjectives and adverbs to describe"
+        },
+        {
+          "framework": "MCT-style",
+          "ref": "Parts of speech and parts of sentence, taught conceptually"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Stage 3 English: grammar and punctuation"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-1-1-parts-of-speech",
+          "title": "The Word Village",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "parts_of_speech",
+            "grammar"
+          ],
+          "interest_tags": [
+            "stories"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "In the Word Village, eight neighbours each have one job. Every sentence you've ever said was built by these eight.",
+            "concept": "Noun Nell names a person, place, thing or idea (comet, Lisbon, courage). Pronoun Pip stands in for a noun (she, it, they). Verb Vic shows action or being (whispered, is). Adjective Ada describes a noun (shiny, three). Adverb Avi tells how, when or where about a verb (quickly, tomorrow, outside). Preposition Perry shows position or relation (under, after, with). Conjunction Connie joins words or ideas (and, but, or). Interjection Izzy shouts a feeling (Wow! Oops!). A word can change jobs: in 'I run' run is a verb; in 'a long run' it's a noun.",
+            "narration": "Welcome to the Word Village! Eight neighbours live here, and each one has a special job. Nell names things. Vic does the action. Ada describes. Let's meet them all and see what jobs they do in a sentence.",
+            "cpa": {
+              "concrete": "Write words on coloured index cards (one colour per part of speech) and build silly sentences.",
+              "pictorial": "Draw each character with a symbol: Nell's name tag, Vic's running shoes, Perry's arrow.",
+              "abstract": "Label each word: The (adj) tiny (adj) robot (n) quickly (adv) beeped (v)."
+            },
+            "parent_tip": "Keep it playful: you say a word, he names the character. Words that switch jobs ('light', 'run', 'fly') are the most fun."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Send each word to its village neighbour.",
+                "buckets": [
+                  {
+                    "label": "Noun",
+                    "items": [
+                      "comet",
+                      "Lisbon"
+                    ]
+                  },
+                  {
+                    "label": "Verb",
+                    "items": [
+                      "whispered",
+                      "is"
+                    ]
+                  },
+                  {
+                    "label": "Adjective",
+                    "items": [
+                      "shiny",
+                      "three"
+                    ]
+                  }
+                ],
+                "explain": "Nouns name, verbs act or be, adjectives describe nouns."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 'The colossal octopus vanished silently,' which word is the adjective (the costume designer)?",
+                "choices": [
+                  "colossal",
+                  "octopus",
+                  "vanished",
+                  "silently"
+                ],
+                "answer": 0,
+                "hint": "Which word describes the noun 'octopus'?",
+                "explain": "'Colossal' describes the octopus."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 'The tiny robot quickly beeped,' which part of speech is 'quickly'?",
+                "choices": [
+                  "Noun",
+                  "Adjective",
+                  "Adverb",
+                  "Verb"
+                ],
+                "answer": 2,
+                "explain": "'Quickly' tells how the robot beeped, so it's an adverb."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word is a preposition in 'The cat slept under the warm blanket'?",
+                "choices": [
+                  "cat",
+                  "slept",
+                  "under",
+                  "warm"
+                ],
+                "answer": 2,
+                "explain": "'Under' shows where the cat is in relation to the blanket."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Wow! We found a fossil.' What part of speech is 'Wow'?",
+                "choices": [
+                  "Interjection",
+                  "Conjunction",
+                  "Pronoun"
+                ],
+                "answer": 0,
+                "explain": "Interjections burst out with feeling."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Can the same word play two characters? Try 'run' in two sentences and tell me its job in each.",
+                "look_for": [
+                  "Makes a sentence where 'run' is an action (verb)",
+                  "Makes a sentence where 'run' is a thing (noun)",
+                  "Explains that the job depends on how the word is used"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'And' is a…",
+                "choices": [
+                  "Conjunction",
+                  "Adverb",
+                  "Noun"
+                ],
+                "answer": 0,
+                "explain": "Connie the conjunction joins things."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'She' is a…",
+                "choices": [
+                  "Noun",
+                  "Pronoun",
+                  "Verb"
+                ],
+                "answer": 1,
+                "explain": "'She' stands in for a noun."
+              }
+            ]
+          },
+          "extension": "Write one sentence that uses all eight parts of speech. (Hint: start with an interjection!)"
+        },
+        {
+          "slug": "ela-1-2-action-linking-verbs",
+          "title": "Electric Verbs and Equals-Sign Verbs",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "verbs",
+            "linking_verbs",
+            "word_choice",
+            "grammar"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [
+            "ela-1-1-parts-of-speech"
+          ],
+          "spark": {
+            "hook": "Some verbs crackle with electricity: sprinted, shattered, plummeted. Others work quietly like an equals sign.",
+            "concept": "Action verbs show what someone does (sprinted, whispered). Linking verbs (is, was, are, became, seems) connect the subject to a description, like an equals sign: 'The sea is calm' means sea = calm. Writers swap weak verbs (went, moved) for vivid ones (plummeted, tiptoed) to paint a sharper picture.",
+            "narration": "Action verbs are full of electricity: the hawk plummeted! Linking verbs are like an equals sign: the sea is calm. Let's spot them and power up some sentences.",
+            "parent_tip": "Play 'verb upgrade': you say a plain sentence ('The dog went home'), he upgrades the verb three times."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which sentence upgrades a weak verb into a vivid action verb?",
+                "choices": [
+                  "The hawk plummeted toward the meadow.",
+                  "The hawk went down to the meadow.",
+                  "The hawk was in the meadow.",
+                  "The hawk moved near the meadow."
+                ],
+                "answer": 0,
+                "explain": "'Plummeted' paints a dramatic, fast picture."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 'The dragon became sleepy,' what kind of verb is 'became'?",
+                "choices": [
+                  "Linking verb",
+                  "Action verb"
+                ],
+                "answer": 0,
+                "explain": "It links dragon to sleepy, like dragon = sleepy."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort the verbs.",
+                "buckets": [
+                  {
+                    "label": "Action",
+                    "items": [
+                      "sprinted",
+                      "shattered",
+                      "whispered"
+                    ]
+                  },
+                  {
+                    "label": "Linking",
+                    "items": [
+                      "is",
+                      "was",
+                      "seems"
+                    ]
+                  }
+                ],
+                "explain": "Action verbs do; linking verbs connect."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Say 'The car went down the road' three times, upgrading the verb each time. How does the picture change?",
+                "look_for": [
+                  "Three different vivid verbs",
+                  "Describes how each changes the picture or mood"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The soup is hot.' 'Is' is a…",
+                "choices": [
+                  "Linking verb",
+                  "Action verb"
+                ],
+                "answer": 0,
+                "explain": "Soup = hot."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the most vivid verb for a fast runner?",
+                "choices": [
+                  "dashed",
+                  "went",
+                  "was"
+                ],
+                "answer": 0,
+                "explain": "'Dashed' shows speed."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-1-3-subject-predicate",
+          "title": "The Two Poles of a Sentence",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "subject_predicate",
+            "sentences",
+            "grammar"
+          ],
+          "interest_tags": [
+            "dragons",
+            "ocean"
+          ],
+          "prerequisites": [
+            "ela-1-1-parts-of-speech"
+          ],
+          "spark": {
+            "hook": "Every sentence is like a magnet with two poles. Without both, it falls apart.",
+            "concept": "The subject is who or what the sentence is about. The predicate tells what the subject does or is. 'The enormous whale | sang all night.' The simple subject is the key noun (whale); the simple predicate is the key verb (sang). A group of words missing either pole is a fragment, not a sentence.",
+            "narration": "Every sentence has two halves. The subject tells us who or what. The predicate tells us what they did. Let's split some sentences down the middle!",
+            "cpa": {
+              "concrete": "Write a sentence on a paper strip and cut it into subject and predicate. Swap halves with another sentence.",
+              "pictorial": "Draw a vertical line between subject and predicate.",
+              "abstract": "Subject: The three sleepy dragons. Predicate: yawned."
+            },
+            "parent_tip": "Swapping halves between sentences ('The enormous whale / laughed at the clown') is hilarious and teaches the concept fast."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "What is the subject of 'The enormous whale sang all night'?",
+                "choices": [
+                  "The enormous whale",
+                  "sang",
+                  "all night"
+                ],
+                "answer": 0,
+                "explain": "The sentence is about the enormous whale."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What is the predicate of 'My little brother laughed at the clown'?",
+                "choices": [
+                  "My little brother",
+                  "laughed at the clown",
+                  "the clown"
+                ],
+                "answer": 1,
+                "explain": "The predicate tells what the subject did."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a complete sentence?",
+                "choices": [
+                  "Ran across the field.",
+                  "The fox ran across the field.",
+                  "The quick fox."
+                ],
+                "answer": 1,
+                "explain": "It has a subject (the fox) and a predicate (ran across the field)."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Find the simple subject in 'The three sleepy dragons yawned.'",
+                "choices": [
+                  "three",
+                  "sleepy",
+                  "dragons",
+                  "yawned"
+                ],
+                "answer": 2,
+                "explain": "'Dragons' is the key noun the sentence is about."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Fix this broken fragment by adding a vivid predicate: 'The rusty submarine deep beneath the waves…'",
+                "look_for": [
+                  "Adds a verb that tells what the submarine did or was",
+                  "Makes a complete thought",
+                  "Chooses a vivid verb (groaned, drifted, surfaced)"
+                ]
+              },
+              {
+                "kind": "voice",
+                "prompt": "Say a sentence. Now keep the predicate and swap in a new subject. How did the meaning change?",
+                "look_for": [
+                  "Gives a complete sentence",
+                  "Correctly keeps the predicate and changes the subject",
+                  "Describes how the meaning changed"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Subject of 'Grandma baked bread'?",
+                "choices": [
+                  "Grandma",
+                  "baked",
+                  "bread"
+                ],
+                "answer": 0,
+                "explain": "The sentence is about Grandma."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a fragment?",
+                "choices": [
+                  "Under the bridge.",
+                  "Trolls live under the bridge."
+                ],
+                "answer": 0,
+                "explain": "It has no subject or verb."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-1-4-active-passive",
+          "title": "Who Gets the Spotlight?",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "active_voice",
+            "passive_voice",
+            "grammar",
+            "rhetoric"
+          ],
+          "interest_tags": [
+            "sports",
+            "news"
+          ],
+          "prerequisites": [
+            "ela-1-3-subject-predicate"
+          ],
+          "spark": {
+            "hook": "'Maya kicked the ball' and 'The ball was kicked by Maya' say the same thing. So why would anyone choose one over the other?",
+            "concept": "In active voice the doer is the subject: 'Maya kicked the ball.' In passive voice the thing that received the action becomes the subject: 'The ball was kicked by Maya.' Passive often uses 'was' or 'were' plus 'by'. Writers use active voice to sound clear and lively, and passive when the doer is unknown or less important: 'The window was broken.'",
+            "narration": "Who gets the spotlight? In an active sentence, the doer stands on stage: Maya kicked the ball! In a passive sentence, the ball steps into the spotlight: the ball was kicked by Maya.",
+            "parent_tip": "Point out passive voice in news headlines or signs ('Shoes must be worn'). Ask: who is hiding?"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which sentence is active?",
+                "choices": [
+                  "The ball was kicked by Maya.",
+                  "Maya kicked the ball."
+                ],
+                "answer": 1,
+                "explain": "The doer, Maya, is the subject."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Make it active: 'The cake was eaten by the dog.'",
+                "choices": [
+                  "The dog ate the cake.",
+                  "The cake ate the dog.",
+                  "The dog was eating."
+                ],
+                "answer": 0,
+                "explain": "Put the doer (the dog) first."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why might a reporter write 'The window was broken' instead of 'Tom broke the window'?",
+                "choices": [
+                  "They don't know, or don't want to say, who did it",
+                  "It is shorter",
+                  "Passive is always better"
+                ],
+                "answer": 0,
+                "explain": "Passive voice can hide the doer."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 'The castle was built by giants,' who did the action?",
+                "choices": [
+                  "The castle",
+                  "The giants"
+                ],
+                "answer": 1,
+                "explain": "The giants did the building."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The song was sung by the choir' is…",
+                "choices": [
+                  "Active",
+                  "Passive"
+                ],
+                "answer": 1,
+                "explain": "The receiver (the song) is the subject."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Make it active: 'The tree was climbed by Raj.'",
+                "choices": [
+                  "Raj climbed the tree.",
+                  "The tree climbed Raj."
+                ],
+                "answer": 0,
+                "explain": "Raj, the doer, goes first."
+              }
+            ]
+          },
+          "extension": "Rewrite a fairy tale sentence in passive voice to make a villain sound innocent."
+        },
+        {
+          "slug": "ela-1-5-sentence-xray",
+          "title": "Stretch: Sentence X-Ray",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 20,
+          "concept_tags": [
+            "sentence_analysis",
+            "direct_object",
+            "phrases",
+            "clauses"
+          ],
+          "interest_tags": [
+            "castles"
+          ],
+          "prerequisites": [
+            "ela-1-4-active-passive"
+          ],
+          "spark": {
+            "hook": "Doctors use X-rays to see bones. Grammarians use four X-ray layers to see how a sentence is built.",
+            "concept": "Layer 1: parts of speech (each word's job). Layer 2: parts of the sentence (subject, predicate, and the direct object, which receives the action: 'Lena painted a rainbow'). Layer 3: phrases, groups of words without their own subject and verb ('from the old oak'). Layer 4: clauses, groups with a subject and verb. 'I sang, and Dad danced' has two clauses.",
+            "narration": "Let's X-ray a sentence! First we see each word's job. Then the subject and predicate. Then phrases, and finally clauses. Four layers, one sentence.",
+            "parent_tip": "Offered when ELA is accelerating. Do it on a whiteboard with four coloured markers, one per layer."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In 'Lena painted a rainbow,' what is the direct object?",
+                "choices": [
+                  "Lena",
+                  "painted",
+                  "rainbow"
+                ],
+                "answer": 2,
+                "explain": "The rainbow receives the action of painting."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a prepositional phrase in 'The owl hooted from the old oak'?",
+                "choices": [
+                  "The owl",
+                  "hooted",
+                  "from the old oak"
+                ],
+                "answer": 2,
+                "explain": "It starts with the preposition 'from'."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How many clauses are in 'I sang, and Dad danced'?",
+                "choices": [
+                  "1",
+                  "2",
+                  "3"
+                ],
+                "answer": 1,
+                "explain": "'I sang' and 'Dad danced' each have a subject and verb."
+              },
+              {
+                "kind": "voice",
+                "prompt": "X-ray this sentence out loud: 'The brave knight crossed the bridge.'",
+                "look_for": [
+                  "Names parts of speech (the/brave adjectives, knight noun, crossed verb, bridge noun)",
+                  "Subject 'the brave knight', predicate 'crossed the bridge'",
+                  "Direct object 'bridge'",
+                  "One clause"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Direct object in 'The puppy chewed my shoe'?",
+                "choices": [
+                  "puppy",
+                  "chewed",
+                  "shoe"
+                ],
+                "answer": 2,
+                "explain": "The shoe receives the chewing."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-1-osce-sentence-surgeon",
+          "title": "The Sentence Surgeon",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Write 'The big dog ran fast to the nice park.' on index cards, one word per card. Have blank cards and a marker ready.",
+          "scenario_prompt": "Say: 'A boring newspaper printed this sentence. As Chief Editor, perform surgery: replace the dull adjectives and verb with vivid upgrades, then show me the exact dividing line between subject and predicate.'",
+          "materials": [
+            "Index cards with the sentence cut into single words",
+            "Blank cards and a marker"
+          ],
+          "twist_question": "'Now flip the mood! Change ONLY the verb and one adjective so the sentence sounds spooky instead of happy.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he identify nouns, adjectives, the verb and the subject/predicate split?",
+              "max": 2,
+              "levels": {
+                "0": "Most labels or the split wrong.",
+                "1": "Mostly right with one or two slips.",
+                "2": "All correct, split in the right place."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he shift the tone to spooky by swapping only the verb and one adjective?",
+              "max": 2,
+              "levels": {
+                "0": "Tone didn't change, or rewrote everything.",
+                "1": "Tone shifted but changed extra words.",
+                "2": "Spooky tone with exactly the allowed swaps."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why the new verb makes a stronger mental movie?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It sounds cooler.'",
+                "2": "Explains what the reader now sees, hears or feels."
+              }
+            }
+          ]
+        },
+        {
+          "slug": "ela-1-osce-sentence-factory",
+          "title": "The Sentence Factory Inspector (alternate)",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Prepare about 24 word cards on coloured index cards: nouns (blue), verbs (red), adjectives (green), adverbs (orange), plus 'the', 'a', 'under', 'and', 'Wow!'. Include a few words that can be two parts of speech ('light', 'run').",
+          "scenario_prompt": "Say: 'You're the inspector at the Sentence Factory. Build me three sentences from these cards. For each one, show me the subject and predicate and tell me the job of each word.' Hand him a deliberately broken 'sentence' (a fragment) and ask him to fix it.",
+          "materials": [
+            "24 coloured index cards with words",
+            "A marker",
+            "A strip of paper to split subject from predicate"
+          ],
+          "twist_question": "'A customer ordered a passive sentence! Turn one of your sentences around so the thing that received the action comes first.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he build complete sentences and label word jobs correctly?",
+              "max": 2,
+              "levels": {
+                "0": "Fragments, or most labels wrong.",
+                "1": "Complete sentences with a few labelling errors.",
+                "2": "Complete sentences, subject/predicate split right, labels correct."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he fix the fragment and convert to passive?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't do either.",
+                "1": "Did one, or both with a hint.",
+                "2": "Fixed the fragment and made a correct passive sentence."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why a fragment isn't a sentence?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It sounds wrong.'",
+                "2": "'It's missing a subject (or a predicate), so we don't know who did what.'"
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 1
+    },
+    {
+      "slug": "ela-2-active-reading",
+      "title": "Active Reading & Text Evidence",
+      "quarter": 1,
+      "summary": "Read like a detective: track why characters act, prove every answer with the text, and summarize a whole story in four sentences.",
+      "big_idea": "An answer about a story is only as strong as the evidence behind it.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.2.1 Ask and answer who, what, where, when, why and how questions"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.2.3 Describe how characters respond to major events"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.2.2 Recount stories and determine their central message"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Language: reading for meaning"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Stage 3 English: reading comprehension"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-2-1-character-motivation",
+          "title": "Character Motivation Detective",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "inference",
+            "character_motivation",
+            "author_intent",
+            "evidence"
+          ],
+          "interest_tags": [
+            "animals",
+            "stories"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Read this fable together: \"Pell the fox was always hungry, and the hens of Hollow Farm were always nervous. One stormy night the farmer's lantern blew out, and the hens could not find their way back to the coop. Pell could have feasted. Instead, he carried the lantern's last glowing ember in a clay pot, blowing on it softly, and led the hens home. In the morning the farmer left a basket of bread at the edge of the forest. 'Why help them?' asked Pell's sister. Pell shrugged. 'A hungry night is better than a lonely winter.'\"",
+            "concept": "Characters want things, and what they want explains what they do. That's motivation. Authors rarely say it straight out, so readers infer it from clues: actions, words and what happens next. A strong answer names the motivation and points to evidence in the text. Authors also add events (like a storm) on purpose, to test a character.",
+            "narration": "Pell the fox had a choice. He was hungry, but he helped the hens. Why? The author doesn't tell us directly. We have to be detectives and find the clues in the story.",
+            "parent_tip": "Ask 'How do you know?' after every answer. The habit of pointing to evidence is the whole point."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Tariq hid his torn map behind his back and smiled brightly when the captain walked in. Why did he hide the map?",
+                "choices": [
+                  "He didn't want the captain to worry or lose trust in him",
+                  "He forgot he was holding it",
+                  "It was a birthday surprise",
+                  "The map was too heavy"
+                ],
+                "answer": 0,
+                "hint": "Combine two clues: the map is torn, and his smile is forced.",
+                "explain": "A torn map and a too-bright smile suggest he's covering a mistake."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What did Pell want more than one big meal?",
+                "choices": [
+                  "Friendship and trust for the long winter",
+                  "To steal the lantern",
+                  "To scare the hens"
+                ],
+                "answer": 0,
+                "explain": "'A hungry night is better than a lonely winter.'"
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which detail shows the farmer trusted Pell afterwards?",
+                "choices": [
+                  "He left bread at the forest edge",
+                  "The storm blew out the lantern",
+                  "Pell had a sister"
+                ],
+                "answer": 0,
+                "explain": "The gift is evidence of a new relationship."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why did the author include a storm?",
+                "choices": [
+                  "To create a problem that tests Pell's choice",
+                  "To teach about weather"
+                ],
+                "answer": 0,
+                "explain": "The storm gives Pell a chance to choose."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Do you agree with Pell's choice? Give one reason and one piece of evidence from the story.",
+                "look_for": [
+                  "States an opinion clearly",
+                  "Gives a reason",
+                  "Quotes or points to a specific detail from the story"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A character's 'motivation' is…",
+                "choices": [
+                  "the reason they do something",
+                  "where the story happens"
+                ],
+                "answer": 0,
+                "explain": "Motivation = why."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The best answer to a 'why' question includes…",
+                "choices": [
+                  "evidence from the text",
+                  "a guess"
+                ],
+                "answer": 0,
+                "explain": "Readers prove their answers."
+              }
+            ]
+          },
+          "extension": "Write what happens next winter, when Pell is very hungry. Does the farmer remember?"
+        },
+        {
+          "slug": "ela-2-2-prove-it",
+          "title": "Prove It! Text Evidence",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 12,
+          "concept_tags": [
+            "evidence",
+            "inference",
+            "speaking"
+          ],
+          "interest_tags": [
+            "stories"
+          ],
+          "prerequisites": [
+            "ela-2-1-character-motivation"
+          ],
+          "spark": {
+            "hook": "An opinion without evidence is just a guess. Detectives never accuse without proof.",
+            "concept": "Anchor every answer with a bridge phrase: 'I know this because the text says…'. Strong evidence is specific (a quote, an action, a scene), not general ('it was in the book'). One claim can have several pieces of evidence; the best is the one that leaves no other explanation.",
+            "narration": "Here's the magic bridge: I know this because the text says. Use it every time, and your answers become rock solid.",
+            "parent_tip": "During any read-aloud, pause and ask 'What makes you think that?' Praise the specific detail he points to."
+          },
+          "check": {
+            "type": "voice_response",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which is the strongest evidence that Pell the fox is kind?",
+                "choices": [
+                  "He carried the ember to lead the hens home",
+                  "He was always hungry",
+                  "He had a sister"
+                ],
+                "answer": 0,
+                "explain": "It's a specific action that shows kindness."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which answer uses the bridge phrase correctly?",
+                "choices": [
+                  "I know Mara is clever because the text says she copied the beavers' curved design.",
+                  "Mara is clever.",
+                  "I like Mara."
+                ],
+                "answer": 0,
+                "explain": "It names the trait and points to the text."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Think of your favourite book character. State ONE trait (brave, clever, kind) and prove it with a specific scene.",
+                "look_for": [
+                  "Names one clear trait",
+                  "Uses 'because' or the bridge phrase",
+                  "Describes a specific scene, not a general summary"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Good evidence is…",
+                "choices": [
+                  "specific, like a quote or action",
+                  "a feeling about the book"
+                ],
+                "answer": 0,
+                "explain": "Point to exactly where."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-2-3-swbs-summary",
+          "title": "60-Second Story Arc: Somebody-Wanted-But-So",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 12,
+          "concept_tags": [
+            "summarizing",
+            "story_structure",
+            "speaking"
+          ],
+          "interest_tags": [
+            "stories"
+          ],
+          "prerequisites": [
+            "ela-2-2-prove-it"
+          ],
+          "spark": {
+            "hook": "Can you pack a whole adventure into four sentences? With the SWBS engine you can.",
+            "concept": "Somebody (the main character) Wanted (a goal) But (a problem got in the way) So (how it was solved). A summary leaves out small details and keeps the spine of the story. 'Then' is a summary's enemy: it turns a summary into a retelling.",
+            "narration": "Somebody, Wanted, But, So. Four words, one whole story. Let's try it with a story you know.",
+            "parent_tip": "Try SWBS on a movie he just watched. Set a 60-second timer; it keeps him from retelling every scene."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In Somebody-Wanted-But-So, which word introduces the problem?",
+                "choices": [
+                  "But",
+                  "Somebody",
+                  "Wanted",
+                  "So"
+                ],
+                "answer": 0,
+                "explain": "'But' signals the roadblock."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put Mara's story in SWBS order.",
+                "items": [
+                  "Mara (Somebody)",
+                  "wanted a bridge that wouldn't wash away (Wanted)",
+                  "but the spring torrent kept destroying the wooden one (But)",
+                  "so she copied the beavers and built pointed stone piers (So)"
+                ],
+                "explain": "Somebody, Wanted, But, So."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a summary, not a retelling?",
+                "choices": [
+                  "Pell wanted food but chose to save the hens, so he earned the farmer's trust.",
+                  "First Pell was hungry. Then it rained. Then the lantern went out. Then…"
+                ],
+                "answer": 0,
+                "explain": "A summary keeps only the spine."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Summarize a favourite movie in SWBS, in under 60 seconds.",
+                "look_for": [
+                  "All four parts present",
+                  "Clear goal and problem",
+                  "Under 60 seconds",
+                  "No long 'and then' chains"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The 'So' part tells…",
+                "choices": [
+                  "how the problem was solved",
+                  "who the character is"
+                ],
+                "answer": 0,
+                "explain": "So = resolution."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-2-osce-book-critic-podcast",
+          "title": "The Book Critic Podcast",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Have his current chapter book and the app's voice recorder (or a phone) ready. Let him plan for 5 minutes with an SWBS card.",
+          "scenario_prompt": "Say: 'Welcome to Kids Book Review Live! Record a 60 to 90 second episode reviewing a book you read recently. Include an SWBS summary (no spoiling the ending!), one clear opinion, and two specific pieces of evidence.'",
+          "materials": [
+            "His current chapter book",
+            "Microphone: the app's voice recorder on iPhone or Mac"
+          ],
+          "twist_question": "A listener calls in: 'Who would NOT enjoy this book, and why?' He answers on the spot.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Clean SWBS structure, with the opinion backed by 2 concrete text details?",
+              "max": 2,
+              "levels": {
+                "0": "Retelling, no clear opinion.",
+                "1": "SWBS or evidence present, not both.",
+                "2": "Clear SWBS plus an opinion with 2 specific details."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he answer the caller's audience question thoughtfully?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't answer.",
+                "1": "'Someone who doesn't like books.'",
+                "2": "Names a kind of reader and a real reason (too scary, slow start)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Clear, expressive delivery with at least 2 vivid words?",
+              "max": 2,
+              "levels": {
+                "0": "Hard to follow.",
+                "1": "Clear but flat.",
+                "2": "Expressive, clear, with vivid adjectives or verbs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ela-3-etymology",
+      "title": "Etymology & Word Power",
+      "summary": "Greek and Latin roots are keys that unlock thousands of English words. Learn ten keys and start decoding big words alone.",
+      "big_idea": "Big words are built from small meaningful parts. Know the parts, and you can work out the word.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "L.2.4c Use a known root word as a clue to an unknown word"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.4.4b Use Greek and Latin affixes and roots (stretch)"
+        },
+        {
+          "framework": "MCT-style",
+          "ref": "Latin and Greek stems as vocabulary foundation"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-3-1-bio-geo",
+          "title": "Life and Earth: bio & geo",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 11,
+          "xp": 10,
+          "concept_tags": [
+            "etymology",
+            "greek_roots",
+            "vocabulary"
+          ],
+          "interest_tags": [
+            "nature",
+            "dinosaurs"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Scientists named whole sciences using old Greek word-pieces. Learn two pieces and you'll understand a dozen jobs.",
+            "concept": "Bio means life. Geo means earth. -logy means 'the study of', and graph means 'write' or 'draw'. So biology is the study of life, geology is the study of the earth (rocks, volcanoes), geography is drawing or describing the earth, and a biography is the written story of someone's life.",
+            "narration": "Bio means life. Geo means earth. Put them with logy, which means study, and you get biology and geology. Words are like Lego. Let's snap some together!",
+            "parent_tip": "Keep a 'root wall' on the fridge. Each new root gets a sticky note and every word he finds with it."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Geo' means…",
+                "choices": [
+                  "earth",
+                  "life",
+                  "water"
+                ],
+                "answer": 0,
+                "explain": "Geo is Greek for earth."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A 'biography' is a written story of someone's…",
+                "choices": [
+                  "life",
+                  "rocks",
+                  "map"
+                ],
+                "answer": 0,
+                "explain": "Bio (life) + graph (write)."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What might a geologist study?",
+                "choices": [
+                  "Volcanoes and rocks",
+                  "Insects",
+                  "Music"
+                ],
+                "answer": 0,
+                "explain": "Geo-logy: study of the earth."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word means 'the study of life'?",
+                "choices": [
+                  "Geology",
+                  "Biology",
+                  "Geography"
+                ],
+                "answer": 1,
+                "explain": "Bio + logy."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Bio' means…",
+                "choices": [
+                  "life",
+                  "earth",
+                  "far"
+                ],
+                "answer": 0,
+                "explain": "As in biology."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A paleontologist studies ancient life from fossils. Which part of 'paleontology' means 'the study of'?",
+                "choices": [
+                  "-logy",
+                  "paleo-"
+                ],
+                "answer": 0,
+                "explain": "-logy means the study of."
+              }
+            ]
+          },
+          "extension": "Invent a new science: what would 'dinology' or 'aquabiology' study?"
+        },
+        {
+          "slug": "ela-3-2-tele-port",
+          "title": "Far and Carry: tele & port",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "etymology",
+            "greek_roots",
+            "latin_roots",
+            "vocabulary"
+          ],
+          "interest_tags": [
+            "space",
+            "vehicles"
+          ],
+          "prerequisites": [
+            "ela-3-1-bio-geo"
+          ],
+          "spark": {
+            "hook": "Every science-fiction story has a teleporter. The word was built from two ancient roots long before anyone imagined the machine.",
+            "concept": "Tele (Greek) means far. Port (Latin) means carry. Scope means look, phone means sound, and trans means across. A telescope looks far; a telephone carries sound far; something portable can be carried; transport carries things across distances; a teleporter would carry you far away instantly.",
+            "narration": "Tele means far. Port means carry. So a telescope lets you look far, and something portable is easy to carry. What do you think a teleporter would do?",
+            "parent_tip": "Go on a 'port hunt' through the house and a book: airport, report, passport, support, import."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Telescope = far + look. Telephone = far + …",
+                "choices": [
+                  "sound",
+                  "carry",
+                  "write"
+                ],
+                "answer": 0,
+                "explain": "Phone means sound."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A 'portable' speaker is one you can…",
+                "choices": [
+                  "carry",
+                  "hear from far away",
+                  "break"
+                ],
+                "answer": 0,
+                "explain": "Port means carry."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Trans means 'across'. What does 'transport' mean?",
+                "choices": [
+                  "To carry across",
+                  "To look far",
+                  "To write across"
+                ],
+                "answer": 0,
+                "explain": "Trans + port."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What would a 'teleporter' do?",
+                "choices": [
+                  "Carry you far away instantly",
+                  "Write far away",
+                  "Look at sounds"
+                ],
+                "answer": 0,
+                "explain": "Tele (far) + port (carry)."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Name three words with 'port' in them and what each means.",
+                "look_for": [
+                  "Gives at least three real 'port' words",
+                  "Connects each to the idea of carrying",
+                  "Explains at least one clearly (e.g. airport: where planes carry people)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Tele' means…",
+                "choices": [
+                  "far",
+                  "carry",
+                  "life"
+                ],
+                "answer": 0,
+                "explain": "As in television: seeing far."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Im' can mean 'in'. To 'import' toys means to…",
+                "choices": [
+                  "carry them into a country",
+                  "throw them away"
+                ],
+                "answer": 0,
+                "explain": "In + carry."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-3-3-struct-and-more",
+          "title": "Builders and Lookers: struct, spect, graph, aqua",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "etymology",
+            "latin_roots",
+            "greek_roots",
+            "prefixes",
+            "vocabulary"
+          ],
+          "interest_tags": [
+            "architecture",
+            "ocean"
+          ],
+          "prerequisites": [
+            "ela-3-2-tele-port"
+          ],
+          "spark": {
+            "hook": "Inspectors, constructors and autograph hunters all have roots hiding in their names.",
+            "concept": "Struct (Latin) means build: construct, structure, destruction. Spect (Latin) means look: inspect, spectator, spectacles. Graph (Greek) means write: autograph (auto = self), paragraph. Aqua (Latin) means water: aquarium, aquatic. Prefixes change meaning too: de- often means undo or down, so destruction is un-building.",
+            "narration": "Struct means build. Spect means look. Graph means write. And aqua means water! With these keys, big words like 'spectator' and 'destruction' are easy to unlock.",
+            "parent_tip": "Turn it into a game: you say a root, he races to say a word with it. Then swap."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Construct' means to…",
+                "choices": [
+                  "build",
+                  "look",
+                  "say"
+                ],
+                "answer": 0,
+                "explain": "Struct means build."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What does an inspector do?",
+                "choices": [
+                  "Looks closely",
+                  "Builds things",
+                  "Writes songs"
+                ],
+                "answer": 0,
+                "explain": "In + spect: looks into."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Auto means self. An 'autograph' is something you…",
+                "choices": [
+                  "write yourself",
+                  "see far away",
+                  "build yourself"
+                ],
+                "answer": 0,
+                "explain": "Auto + graph: self + write."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which word has a root meaning 'water'?",
+                "choices": [
+                  "Aquarium",
+                  "Structure",
+                  "Spectator"
+                ],
+                "answer": 0,
+                "explain": "Aqua means water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Destruction = de (undo) + struct (build). It means…",
+                "choices": [
+                  "Un-building, wrecking",
+                  "Building again",
+                  "Looking down"
+                ],
+                "answer": 0,
+                "explain": "Undoing what was built."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Spect' means…",
+                "choices": [
+                  "look",
+                  "build",
+                  "carry"
+                ],
+                "answer": 0,
+                "explain": "As in spectacles."
+              },
+              {
+                "kind": "choice",
+                "prompt": "An 'aquatic' animal lives…",
+                "choices": [
+                  "in water",
+                  "in trees"
+                ],
+                "answer": 0,
+                "explain": "Aqua means water."
+              }
+            ]
+          },
+          "extension": "Decode 'introspection' (intro = inside). What does it mean to be introspective?"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-3-osce-word-museum",
+          "title": "The Word Museum Curator",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Give him sticky notes and 5 minutes to build a museum of root families: stick each word on a household object it relates to (telephone on the phone, aquarium on a fish bowl or water glass, structure on a bookshelf).",
+          "scenario_prompt": "Say: 'Welcome, Curator! Give me a tour of your Word Museum. For each exhibit, tell me the root, what it means, and how it helps explain the word.'",
+          "materials": [
+            "Sticky notes and a marker",
+            "The fridge 'root wall' if you made one"
+          ],
+          "twist_question": "'A visitor found a word no one has seen before: GEOSCOPE. What might it be?' (Something that looks at the earth.) Then try 'aquaport' or 'biostruct'.",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he match roots to correct meanings?",
+              "max": 2,
+              "levels": {
+                "0": "Most roots wrong.",
+                "1": "Some roots right, some confused.",
+                "2": "At least five exhibits with correct roots and meanings."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he define a made-up word from its roots?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't attempt.",
+                "1": "Defined it with a hint.",
+                "2": "Combined both roots into a sensible definition on his own."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why knowing roots helps?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It's a trick.'",
+                "2": "'If I know the pieces, I can figure out words I've never seen.'"
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 2
+    },
+    {
+      "slug": "ela-4-poetics-reading",
+      "title": "Poetics & Figurative Language",
+      "summary": "How writers make pictures and music with words: similes, metaphors, rhythm, rhyme and alliteration.",
+      "big_idea": "Writers choose every word on purpose. Good readers ask why, and prove their answer with evidence.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "RL.2.3 Describe how characters respond to major events and challenges"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.2.4 Describe how words and phrases supply rhythm and meaning"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "L.5.5a Interpret similes and metaphors (stretch)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "RL.3.1 Ask and answer questions, referring explicitly to the text (stretch)"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-4-1-metaphor-simile",
+          "title": "Word Pictures: Simile & Metaphor",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "figurative_language",
+            "simile",
+            "metaphor"
+          ],
+          "interest_tags": [
+            "space",
+            "animals"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "'The moon is a silver coin.' The moon isn't money, so why does that sentence feel so right?",
+            "concept": "A simile compares two different things using 'like' or 'as': 'She ran like the wind.' A metaphor says one thing IS another: 'The moon is a silver coin.' Both help the reader see something in a new way. To understand one, ask: what do the two things have in common?",
+            "narration": "A simile says something is like something else. A metaphor is bolder. It says one thing is another! Let's paint some word pictures.",
+            "parent_tip": "Collect similes and metaphors from his current read-aloud book; he'll start spotting them everywhere."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'The moon is a silver coin' is a…",
+                "choices": [
+                  "Simile",
+                  "Metaphor"
+                ],
+                "answer": 1,
+                "explain": "It says the moon IS a coin, without 'like' or 'as'."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'She ran like the wind' is a…",
+                "choices": [
+                  "Simile",
+                  "Metaphor"
+                ],
+                "answer": 0,
+                "explain": "It uses 'like'."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What does 'The classroom was a zoo' really mean?",
+                "choices": [
+                  "It was noisy and wild",
+                  "There were animals in it"
+                ],
+                "answer": 0,
+                "explain": "The class shares the wild noise of a zoo."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In 'His voice was as soft as a cat's paw,' what two things are compared?",
+                "choices": [
+                  "Voice and a cat's paw",
+                  "Voice and a cat's meow"
+                ],
+                "answer": 0,
+                "explain": "Both are gentle and soft."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Make a simile about something in the room. Then turn it into a metaphor.",
+                "look_for": [
+                  "Simile uses 'like' or 'as'",
+                  "Metaphor drops 'like/as' and says one thing is the other",
+                  "The comparison makes sense (a shared quality)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "'Her smile was sunshine' is a…",
+                "choices": [
+                  "Simile",
+                  "Metaphor"
+                ],
+                "answer": 1,
+                "explain": "No 'like' or 'as'."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'As busy as a bee' is a…",
+                "choices": [
+                  "Simile",
+                  "Metaphor"
+                ],
+                "answer": 0,
+                "explain": "It uses 'as'."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-4-2-rhythm-alliteration",
+          "title": "The Music of Words",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 11,
+          "xp": 10,
+          "concept_tags": [
+            "poetry",
+            "rhythm",
+            "alliteration",
+            "rhyme",
+            "syllables"
+          ],
+          "interest_tags": [
+            "music"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Poems are songs without instruments. The music comes from beats, rhymes and repeated sounds.",
+            "concept": "Rhythm is the beat of a line, made by stressed and unstressed syllables: TWIN-kle TWIN-kle LIT-tle STAR. Rhyme is matching end sounds (light, bright). Alliteration is repeating the first sound of nearby words: silly snakes slide south. Syllables are the beats in a word: but-ter-fly has three.",
+            "narration": "Clap with me: TWIN-kle, TWIN-kle, LIT-tle STAR. That's rhythm! And when words start with the same sound, like silly snakes slide south, that's alliteration.",
+            "parent_tip": "Clap and stomp the rhythms. Body movement locks in stressed syllables."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which line has alliteration?",
+                "choices": [
+                  "Silly snakes slide south",
+                  "The cat sat on a mat"
+                ],
+                "answer": 0,
+                "explain": "Four words start with the s sound. (The second line rhymes instead.)"
+              },
+              {
+                "kind": "number",
+                "prompt": "How many syllables are in 'butterfly'?",
+                "answer": 3,
+                "explain": "But-ter-fly."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which pair rhymes?",
+                "choices": [
+                  "light / bright",
+                  "moon / mine"
+                ],
+                "answer": 0,
+                "explain": "Both end in the -ight sound."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Say four words that alliterate with your name, then clap the beats in your full name.",
+                "look_for": [
+                  "Four words with the same starting sound as his name",
+                  "Correct syllable count when clapping"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many syllables in 'elephant'?",
+                "answer": 3,
+                "explain": "El-e-phant."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Peter picked peppers' shows…",
+                "choices": [
+                  "Alliteration",
+                  "Rhyme"
+                ],
+                "answer": 0,
+                "explain": "Repeated p sounds at the start."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-4-osce-poetry-cafe",
+          "title": "The Poetry Café Open Mic",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Set up a 'stage' (a cushion) and a 'microphone' (a wooden spoon). Give him 10 minutes beforehand to write or dictate a 4-line poem on a topic he loves.",
+          "scenario_prompt": "Say: 'Welcome to the Poetry Café! Tonight's poet must include a simile, a metaphor and some alliteration.' He performs, then points out each device in his poem.",
+          "materials": [
+            "A cushion stage and a spoon microphone",
+            "Paper and pencil, or you take dictation"
+          ],
+          "twist_question": "'Perform it again as if the speaker is scared. Now as if they're proud. What changed in your voice and rhythm, and why?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did the poem contain a correct simile, metaphor and alliteration?",
+              "max": 2,
+              "levels": {
+                "0": "None or mislabelled.",
+                "1": "Two of the three correct.",
+                "2": "All three present and correctly identified."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he change the performance's mood on request?",
+              "max": 2,
+              "levels": {
+                "0": "Performed the same way.",
+                "1": "Changed volume only.",
+                "2": "Changed pace, volume and emphasis to fit the mood."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why a device makes the poem better?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It sounds nice.'",
+                "2": "'The simile helps you picture it' or 'alliteration makes it fun to say.'"
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 3
+    },
+    {
+      "slug": "ela-5-structured-persuasion",
+      "title": "Structured Persuasion",
+      "summary": "Make a claim, back it with evidence, and connect them with reasoning, first out loud and then in a paragraph.",
+      "big_idea": "Opinions persuade when they are backed by evidence and clear reasoning.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "W.2.1 Opinion pieces with reasons and a concluding statement"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "W.3.1 Opinion pieces with linking words (stretch)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "SL.2.4 Tell a story or recount an experience with relevant facts"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Communication skills: presenting and debating"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "ela-5-1-cer-oral",
+          "title": "Claim, Evidence, Reasoning",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "argument",
+            "claim_evidence_reasoning",
+            "speaking"
+          ],
+          "interest_tags": [
+            "animals",
+            "sports"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "'Dogs are better than goldfish!' 'No way!' Arguments like this go in circles, unless someone knows the secret recipe: C-E-R.",
+            "concept": "A Claim is what you believe ('Dogs make better pets than goldfish'). Evidence is a fact that supports it ('Dogs can learn many words'). Reasoning explains why the evidence proves the claim ('Because dogs understand us, they can be real companions'). Opinions without evidence are easy to ignore; evidence without reasoning leaves the listener guessing.",
+            "narration": "Want to win an argument fairly? Use the recipe: Claim, Evidence, Reasoning. Say what you think. Give a fact. Then explain why the fact proves your point.",
+            "parent_tip": "Have a friendly dinner-table debate. Award a point only when evidence AND reasoning are both given."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort each sentence into Claim, Evidence or Reasoning.",
+                "buckets": [
+                  {
+                    "label": "Claim",
+                    "items": [
+                      "Dogs make better pets than goldfish."
+                    ]
+                  },
+                  {
+                    "label": "Evidence",
+                    "items": [
+                      "Dogs can learn the meaning of many words."
+                    ]
+                  },
+                  {
+                    "label": "Reasoning",
+                    "items": [
+                      "Because they understand us, dogs can be real companions."
+                    ]
+                  }
+                ],
+                "explain": "Claim = belief, Evidence = fact, Reasoning = why the fact supports the belief."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the strongest evidence for 'Our town needs a new library'?",
+                "choices": [
+                  "The library has a 3-month waiting list for books",
+                  "I like libraries",
+                  "Libraries are buildings"
+                ],
+                "answer": 0,
+                "explain": "It's a fact that shows a real need."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a claim (an opinion), not a fact?",
+                "choices": [
+                  "Recess should be longer",
+                  "Recess is 20 minutes long"
+                ],
+                "answer": 0,
+                "explain": "'Should' shows an opinion someone could argue with."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Give a 30-second C-E-R: Should kids be allowed to choose their own bedtime?",
+                "look_for": [
+                  "States a clear claim",
+                  "Gives at least one piece of evidence",
+                  "Explains the reasoning linking evidence to the claim",
+                  "Stays on topic"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Reasoning explains…",
+                "choices": [
+                  "why the evidence supports the claim",
+                  "the title of the story"
+                ],
+                "answer": 0,
+                "explain": "It's the bridge between evidence and claim."
+              },
+              {
+                "kind": "choice",
+                "prompt": "'Ice cream is the best dessert' is a…",
+                "choices": [
+                  "Claim",
+                  "Fact"
+                ],
+                "answer": 0,
+                "explain": "It's an opinion."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "ela-5-2-cer-paragraph",
+          "title": "The Persuasion Paragraph",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "argument",
+            "paragraph_writing",
+            "linking_words"
+          ],
+          "interest_tags": [
+            "nature"
+          ],
+          "prerequisites": [
+            "ela-5-1-cer-oral"
+          ],
+          "spark": {
+            "hook": "You've argued out loud. Now let's put it on paper so it can persuade someone who isn't even in the room.",
+            "concept": "A persuasive paragraph has a shape: (1) a claim, (2) a first piece of evidence, (3) a second piece of evidence, (4) reasoning that ties them together, and (5) a conclusion that restates the claim in new words. Linking words guide the reader: 'For example,' 'Also,' 'This shows that,' 'That is why.'",
+            "narration": "A persuasive paragraph is like a sandwich. The claim is the top bread. The evidence and reasoning are the filling. And the conclusion is the bottom bread that holds it all together.",
+            "parent_tip": "He can dictate while you write. The goal is structure and thinking, not handwriting stamina."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put this paragraph in order.",
+                "items": [
+                  "Our school should have a garden.",
+                  "For example, students could learn how plants grow by watching them every day.",
+                  "Also, the vegetables could be used in school lunches.",
+                  "This shows that a garden would help us learn and eat healthy food.",
+                  "That is why every school should plant a garden."
+                ],
+                "explain": "Claim, evidence, evidence, reasoning, conclusion."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which sentence best ends a persuasive paragraph?",
+                "choices": [
+                  "That is why every family should recycle.",
+                  "Once upon a time there was a bin.",
+                  "Recycling bins are blue."
+                ],
+                "answer": 0,
+                "explain": "It restates the claim."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which linking words introduce evidence?",
+                "choices": [
+                  "For example,",
+                  "Once upon a time",
+                  "The end."
+                ],
+                "answer": 0,
+                "explain": "'For example' signals a supporting fact."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Dictate a 4–5 sentence paragraph arguing for one change at home.",
+                "look_for": [
+                  "Opens with a clear claim",
+                  "Two pieces of evidence",
+                  "A reasoning sentence",
+                  "A concluding sentence",
+                  "Uses at least one linking word"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The first sentence of a persuasive paragraph is usually the…",
+                "choices": [
+                  "claim",
+                  "conclusion"
+                ],
+                "answer": 0,
+                "explain": "Say what you believe first."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "ela-5-osce-town-council-pitch",
+          "title": "60-Second Town Council Pitch",
+          "minutes": 5,
+          "xp": 25,
+          "setup": "You play the Mayor behind a 'council desk'. He chooses one change for your town (a new park feature, a bike lane, a library event). Give him 5 minutes to plan with a C-E-R card.",
+          "scenario_prompt": "Say: 'The Town Council is now in session. You have 60 seconds to persuade us.' Start a timer. Listen without interrupting.",
+          "materials": [
+            "A timer",
+            "An index card for C-E-R notes"
+          ],
+          "twist_question": "As the Mayor: 'That sounds nice, but it costs too much money. Why should we spend it on this?' (He must respond with a counter-argument.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did the pitch have a clear claim, evidence and reasoning?",
+              "max": 2,
+              "levels": {
+                "0": "No clear claim.",
+                "1": "Claim and evidence, but reasoning missing or weak.",
+                "2": "All three parts, clearly connected."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he answer the Mayor's objection?",
+              "max": 2,
+              "levels": {
+                "0": "Gave up or repeated the pitch.",
+                "1": "Responded, but without a new reason.",
+                "2": "Offered a new reason or a compromise (e.g. fundraising, cheaper version)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Was he clear, confident and on time?",
+              "max": 2,
+              "levels": {
+                "0": "Hard to follow.",
+                "1": "Mostly clear, ran long or short.",
+                "2": "Clear, confident and within about 60 seconds."
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 3
+    }
+  ]
+}

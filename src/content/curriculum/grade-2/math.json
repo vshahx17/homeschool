@@ -1,0 +1,2180 @@
+{
+  "subject": "math",
+  "grade_level": "2",
+  "title": "Math & Logic",
+  "approach": "Concrete → Pictorial → Abstract mastery in the Singapore style, with non-routine, puzzle-first problems in the spirit of Beast Academy. Every Pearl asks 'why does this work?', not just 'what is the answer?'.",
+  "chapters": [
+    {
+      "slug": "math-1-place-value",
+      "title": "Place Value & Number Architecture",
+      "summary": "Numbers are buildings made of bundles. Bundle, unbundle, compare and calculate mentally to 1,000, then visit alien planets that bundle in fives and twos.",
+      "big_idea": "A digit's value depends on where it lives. Ten of one place make one of the next.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "2.NBT.A.1 Hundreds, tens and ones"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "2.NBT.A.4 Compare three-digit numbers with >, =, <"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "2.NBT.B.9 Explain why addition and subtraction strategies work"
+        },
+        {
+          "framework": "Singapore-style",
+          "ref": "Numbers to 1,000 with base-10 bundling (CPA)"
+        },
+        {
+          "framework": "Beast Academy-style",
+          "ref": "Place value puzzles and other number bases"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Stage 3 Number: place value to 1,000"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-1-1-base-ten-bundling",
+          "title": "Captain Bundle's Star-Stones",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "regrouping"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Captain Bundle runs the cargo bay on a space station. Star-stones arrive loose, and loose stones roll everywhere in zero gravity! So the Captain has one rule: every 10 loose stones get strapped into a rod, and every 10 rods get packed into a crate.",
+            "concept": "We write numbers by counting crates (hundreds), rods (tens) and loose stones (ones). In 346 the 3 means 3 crates, the 4 means 4 rods and the 6 means 6 loose stones. Ten ones can always be traded for one ten, and one ten can be opened up into ten ones. The amount never changes, only the packaging.",
+            "narration": "Welcome to the cargo bay! Captain Bundle has a rule: ten loose star-stones make one rod, and ten rods make one crate. When we write a number, each spot tells us how many crates, rods and loose stones there are. Let's pack some cargo!",
+            "cpa": {
+              "concrete": "Count out 34 dried beans or pasta pieces. Bundle tens into small cups or zip bags. How many full bags? How many loose?",
+              "pictorial": "Draw each ten as a tall stick and each one as a dot. Draw 34, then 43. What changed?",
+              "abstract": "Write 34 = 3 tens + 4 ones = 30 + 4."
+            },
+            "parent_tip": "Let him do the bundling with his hands before any writing. If he says '23 tens' for 230 he has the deep idea; celebrate it."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Mia has 4 rods of ten and 7 loose stones. How many stones is that?",
+                "choices": [
+                  "47",
+                  "74",
+                  "11",
+                  "407"
+                ],
+                "answer": 0,
+                "explain": "4 tens is 40, plus 7 ones makes 47.",
+                "visual": "▮▮▮▮ •••••••"
+              },
+              {
+                "kind": "number",
+                "prompt": "How many tens are in 230? (Careful: count the crates too!)",
+                "answer": 23,
+                "hint": "Each crate of 100 holds 10 rods.",
+                "explain": "2 crates hold 20 rods, plus 3 more rods makes 23 tens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which number is the same as 5 hundreds, 12 tens and 3 ones?",
+                "choices": [
+                  "5,123",
+                  "623",
+                  "523",
+                  "6,203"
+                ],
+                "answer": 1,
+                "hint": "12 tens is more than one hundred.",
+                "explain": "12 tens is 120. 500 + 120 + 3 = 623."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which bundle is exactly the same number as 425?",
+                "choices": [
+                  "3 hundreds, 12 tens, 5 ones",
+                  "4 hundreds, 12 tens, 5 ones",
+                  "3 hundreds, 2 tens, 15 ones",
+                  "4 hundreds, 20 tens, 5 ones"
+                ],
+                "answer": 0,
+                "hint": "Trade 1 hundred for 10 tens.",
+                "explain": "3 hundreds is 300, 12 tens is 120, plus 5 makes 425."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sort each number by what its 7 is worth.",
+                "buckets": [
+                  {
+                    "label": "7 hundreds",
+                    "items": [
+                      "714",
+                      "782"
+                    ]
+                  },
+                  {
+                    "label": "7 tens",
+                    "items": [
+                      "172",
+                      "870"
+                    ]
+                  },
+                  {
+                    "label": "7 ones",
+                    "items": [
+                      "407",
+                      "657"
+                    ]
+                  }
+                ],
+                "explain": "Look at where the 7 sits: left spot is hundreds, middle is tens, right is ones."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 10 ones and 1 ten are the same amount, even though they look different.",
+                "look_for": [
+                  "Says you can trade or bundle 10 ones into 1 ten",
+                  "Says the amount stays the same, only the packaging changes",
+                  "Gives an example, such as 10 beans in a bag"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "3 hundreds, 0 tens and 8 ones make what number?",
+                "answer": 308,
+                "explain": "The zero holds the tens place empty: 308."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which number has 6 tens?",
+                "choices": [
+                  "362",
+                  "236",
+                  "623"
+                ],
+                "answer": 0,
+                "explain": "In 362 the 6 is in the tens place."
+              },
+              {
+                "kind": "number",
+                "prompt": "Build 200 + 13 tens + 14 ones. What number is it?",
+                "answer": 344,
+                "explain": "200 + 130 + 14 = 344."
+              }
+            ]
+          },
+          "extension": "Show 145 three different ways, for example 14 tens and 5 ones, or 1 hundred and 45 ones."
+        },
+        {
+          "slug": "math-1-2-comparing-magnitudes",
+          "title": "Number-Line Distance & Comparing",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "place_value",
+            "comparison",
+            "number_line"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "math-1-1-base-ten-bundling"
+          ],
+          "spark": {
+            "hook": "Mission control spots three asteroids heading our way: 409 tonnes, 490 tonnes and 94 tonnes. Which one should the shields block first? The biggest, of course. But which is biggest?",
+            "concept": "To compare numbers, start at the biggest place. More crates always wins, no matter how many rods or stones the other number has. If the crates tie, compare rods, then stones. The symbols < and > open their wide side toward the bigger number. A number line shows how far apart numbers are, not just which is bigger. Even better than asking which is bigger: ask how far apart. Jump to friendly landmarks like 100 or 250 to measure any distance quickly.",
+            "narration": "When numbers race, the hundreds go first! Whoever has more hundreds wins. If it's a tie, we check the tens, then the ones. Let's find the biggest asteroid.",
+            "cpa": {
+              "concrete": "Build 409 and 490 with bags of ten and loose beans (or draw crates). Which pile is bigger?",
+              "pictorial": "Draw a number line from 0 to 1,000 with marks at each hundred. Place 409, 490 and 94 on it.",
+              "abstract": "Write 490 > 409 > 94 and read it aloud."
+            },
+            "parent_tip": "Ask 'How much bigger?' as well as 'Which is bigger?'. It plants subtraction as distance."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which asteroid is heavier: 409 tonnes or 490 tonnes?",
+                "choices": [
+                  "409",
+                  "490"
+                ],
+                "answer": 1,
+                "explain": "Both have 4 hundreds. 490 has 9 tens, 409 has 0 tens."
+              },
+              {
+                "kind": "order",
+                "prompt": "Put these from least to greatest.",
+                "items": [
+                  "189",
+                  "198",
+                  "819",
+                  "891"
+                ],
+                "explain": "Compare hundreds first: 1 hundred comes before 8 hundreds. Then compare tens."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which symbol makes this true?  3 hundreds and 5 ones  ___  35",
+                "choices": [
+                  "<",
+                  ">",
+                  "="
+                ],
+                "answer": 1,
+                "hint": "Write the first number in digits first.",
+                "explain": "3 hundreds and 5 ones is 305, which is greater than 35."
+              },
+              {
+                "kind": "number",
+                "prompt": "Make the greatest 3-digit number using the digits 4, 0 and 7 once each.",
+                "answer": 740,
+                "explain": "Put the biggest digit in the biggest place: 7 hundreds, 4 tens, 0 ones."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which number sits exactly halfway between 70 and 130?",
+                "choices": [
+                  "90",
+                  "100",
+                  "105",
+                  "110"
+                ],
+                "answer": 1,
+                "hint": "How far is it from 70 to 130? Take half of that.",
+                "explain": "The distance is 60. Half of 60 is 30, and 70 + 30 = 100."
+              },
+              {
+                "kind": "choice",
+                "prompt": "On a number line, which number is closest to 500?",
+                "choices": [
+                  "452",
+                  "541",
+                  "509",
+                  "560"
+                ],
+                "answer": 2,
+                "explain": "509 is only 9 away from 500. 452 is 48 away."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why is 409 bigger than 399, even though 399 has two big nines?",
+                "look_for": [
+                  "Compares the hundreds place first",
+                  "Says 409 has 4 hundreds and 399 has only 3",
+                  "Mentions 409 is past 400 on the number line"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Make the smallest 3-digit number with the digits 3, 9 and 1.",
+                "answer": 139,
+                "explain": "Smallest digit in the biggest place: 139."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is less: 671 or 617?",
+                "choices": [
+                  "671",
+                  "617"
+                ],
+                "answer": 1,
+                "explain": "Same hundreds; 1 ten is less than 7 tens."
+              }
+            ]
+          },
+          "extension": "Using the digits 2, 5 and 8, make every possible 3-digit number and order them. How many are there?"
+        },
+        {
+          "slug": "math-1-3-mental-compensation",
+          "title": "Friendly Numbers",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "mental_math",
+            "compensation",
+            "addition",
+            "subtraction"
+          ],
+          "interest_tags": [],
+          "prerequisites": [
+            "math-1-1-base-ten-bundling"
+          ],
+          "spark": {
+            "hook": "Some numbers are prickly, like 48 and 37. Some are friendly, like 50. Math wizards don't fight prickly numbers. They make them friendly first.",
+            "concept": "Compensation means changing a problem into an easier one with the same answer. For adding, move some from one number to the other: 48 + 37 is the same as 50 + 35, because we moved 2 from the 37 to the 48. For subtracting, shift both numbers the same way: 62 − 29 is the same as 63 − 30, because the gap between them did not change.",
+            "narration": "Here's a wizard trick. To add 48 and 37, give 2 to the 48 so it becomes 50. Now the 37 becomes 35. Fifty plus thirty-five is easy: eighty-five! The total didn't change. We only moved things around.",
+            "cpa": {
+              "concrete": "Make two piles, 48 and 37 beans. Move 2 beans from one pile to the other. Did the total change?",
+              "pictorial": "Draw a number line. Show 62 − 29 as a jump, then slide both ends one step right to 63 − 30. Same size jump!",
+              "abstract": "48 + 37 = 50 + 35 = 85, and 62 − 29 = 63 − 30 = 33."
+            },
+            "parent_tip": "For subtraction, many kids want to add to one number only. Act it out: two kids standing 29 steps apart both step forward once; the distance stays the same."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "To add 48 + 37, Leo moves 2 from the 37 to the 48. What new problem does he get?",
+                "choices": [
+                  "50 + 35",
+                  "50 + 37",
+                  "46 + 39",
+                  "48 + 40"
+                ],
+                "answer": 0,
+                "explain": "48 gains 2 (50) and 37 loses 2 (35)."
+              },
+              {
+                "kind": "number",
+                "prompt": "Use a friendly number: 99 + 46 = ?",
+                "answer": 145,
+                "hint": "99 is almost 100.",
+                "explain": "100 + 46 = 146, then take back the extra 1: 145."
+              },
+              {
+                "kind": "number",
+                "prompt": "63 − 29 = ?  (Hint: add 1 to both numbers.)",
+                "answer": 34,
+                "explain": "64 − 30 = 34. The gap is the same."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a fair swap for 198 + 75?",
+                "choices": [
+                  "200 + 73",
+                  "200 + 75",
+                  "198 + 80",
+                  "190 + 75"
+                ],
+                "answer": 0,
+                "explain": "Move 2 from 75 to 198: 200 + 73 = 273."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain why 52 − 28 gives the same answer as 54 − 30.",
+                "look_for": [
+                  "Both numbers went up by the same amount (2)",
+                  "The distance or gap between them stays the same",
+                  "Uses a number line or a picture to show it"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "38 + 27 = ?",
+                "answer": 65,
+                "explain": "40 + 25 = 65."
+              },
+              {
+                "kind": "number",
+                "prompt": "81 − 19 = ?",
+                "answer": 62,
+                "explain": "82 − 20 = 62."
+              }
+            ]
+          },
+          "extension": "Invent your own friendly-number trick for 397 + 245, then for 503 − 198."
+        },
+        {
+          "slug": "math-1-4-friendly-pairs",
+          "title": "Radar for Friendly Pairs",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 12,
+          "concept_tags": [
+            "mental_math",
+            "commutative",
+            "associative",
+            "addition"
+          ],
+          "interest_tags": [
+            "space"
+          ],
+          "prerequisites": [
+            "math-1-3-mental-compensation"
+          ],
+          "spark": {
+            "hook": "A long chain like 17 + 26 + 13 + 4 looks like hard work. Turn on your radar and look for numbers that want to be partners.",
+            "concept": "In addition, order doesn't matter (we can swap and regroup). So scan a long chain for partners that make a ten or a hundred first: (17 + 13) + (26 + 4) = 30 + 30 = 60. This is the commutative and associative property, but you can call it the Partner Power.",
+            "narration": "Turn on your number radar! Scan for partners that make friendly tens. Seventeen and thirteen make thirty. Twenty-six and four make thirty. Thirty plus thirty is sixty. Easy!",
+            "cpa": {
+              "concrete": "Write each number on a card. Physically slide partner cards together.",
+              "pictorial": "Draw rainbow arcs connecting partners that make 10s.",
+              "abstract": "14 + 29 + 16 + 11 = (14 + 16) + (29 + 11) = 30 + 40 = 70."
+            },
+            "parent_tip": "If he already does this instinctively, skip to the extension. No need to drill what he owns."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Pair up 14 + 29 + 16 + 11 into friendly groups. What's the total?",
+                "answer": 70,
+                "hint": "Which ones digits add to 10?",
+                "explain": "(14 + 16) + (29 + 11) = 30 + 40 = 70."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which pairs are best partners in 38 + 45 + 62 + 5?",
+                "choices": [
+                  "38 with 62, and 45 with 5",
+                  "38 with 45, and 62 with 5",
+                  "38 with 5, and 45 with 62"
+                ],
+                "answer": 0,
+                "explain": "38 + 62 = 100 and 45 + 5 = 50, so the total is 150."
+              },
+              {
+                "kind": "number",
+                "prompt": "25 + 17 + 75 + 3 = ?",
+                "answer": 120,
+                "explain": "(25 + 75) + (17 + 3) = 100 + 20 = 120."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why are you allowed to add numbers in a different order and still get the right answer?",
+                "look_for": [
+                  "Says order doesn't change the total in addition",
+                  "Gives an example (like 3 + 7 and 7 + 3)",
+                  "Notices it doesn't work the same for subtraction (stretch)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "6 + 27 + 4 + 3 = ?",
+                "answer": 40,
+                "explain": "(6 + 4) + (27 + 3) = 10 + 30 = 40."
+              },
+              {
+                "kind": "number",
+                "prompt": "55 + 18 + 45 = ?",
+                "answer": 118,
+                "explain": "(55 + 45) + 18 = 118."
+              }
+            ]
+          },
+          "extension": "Add every number from 1 to 20 using partners. (Hint: 1 + 19, 2 + 18 …) What do you get?"
+        },
+        {
+          "slug": "math-1-5-alien-counting",
+          "title": "Planet Pentar and the Beep-Bots",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "place_value",
+            "number_bases",
+            "binary"
+          ],
+          "interest_tags": [
+            "space",
+            "coding",
+            "robots"
+          ],
+          "prerequisites": [
+            "math-1-1-base-ten-bundling"
+          ],
+          "spark": {
+            "hook": "The aliens of Planet Pentar have only five fingers in total, so they bundle in fives, not tens. And the Beep-Bots on their moon have only two choices: light on or light off.",
+            "concept": "We bundle in tens because we have ten fingers, but any number can be the bundle size. On Pentar, the places are ones, fives and twenty-fives. Pentar '23' means 2 fives and 3 ones, which is our 13. Beep-Bots use bundles of two (binary): each light is worth 1, 2, 4 or 8, doubling each time. Lights 'on, off, on' with values 4, 2, 1 mean 4 + 1 = 5.",
+            "narration": "On Planet Pentar, they count in fives! When they write two-three, they mean two fives and three ones. That's thirteen in our numbers. And the Beep-Bots count with lights. Each light is worth double the one before it. Let's decode their messages!",
+            "cpa": {
+              "concrete": "Bundle 13 beans in groups of 5. How many bundles and loose beans? Write it Pentar-style.",
+              "pictorial": "Draw three light bulbs labelled 4, 2, 1. Shade some in and add their values.",
+              "abstract": "Pentar 23 = 2 × 5 + 3 = 13. Binary 101 = 4 + 0 + 1 = 5."
+            },
+            "parent_tip": "This is a stretch idea, so expect wonder, not speed. If it lands, ask: 'What would counting look like for an octopus with 8 arms?'"
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A Pentar alien holds up 3 full Hands (fives) and 2 single fingers. What Earth number is that?",
+                "choices": [
+                  "15",
+                  "17",
+                  "23",
+                  "32"
+                ],
+                "answer": 1,
+                "hint": "Count by fives three times, then add 2.",
+                "explain": "5, 10, 15, then 2 more is 17."
+              },
+              {
+                "kind": "number",
+                "prompt": "Pentar aliens write 12. That means 1 five and 2 ones. What is that in our numbers?",
+                "answer": 7,
+                "explain": "1 five + 2 ones = 7."
+              },
+              {
+                "kind": "choice",
+                "prompt": "In Pentar numbers, what comes right after 14?",
+                "choices": [
+                  "15",
+                  "20",
+                  "41"
+                ],
+                "answer": 1,
+                "hint": "Pentar has no digit 5. What happens when the ones are full?",
+                "explain": "The ones are full at 4, so they bundle: 2 fives and 0 ones, written 20."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A Beep-Bot shows lights ON OFF ON. The lights are worth 4, 2 and 1. What number is it?",
+                "choices": [
+                  "101",
+                  "5",
+                  "3",
+                  "6"
+                ],
+                "answer": 1,
+                "visual": "💡 ⚫ 💡",
+                "explain": "4 + 0 + 1 = 5."
+              },
+              {
+                "kind": "number",
+                "prompt": "How would Pentar aliens write our number 9?",
+                "answer": 14,
+                "explain": "9 is 1 five and 4 ones, so they write 14."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why do you think humans count in tens? What would counting be like if we had 8 fingers?",
+                "look_for": [
+                  "Connects bundles of ten to ten fingers",
+                  "Says we would bundle in eights",
+                  "Notices the next place would be 8 × 8 = 64, or explains that the digit 8 would not exist"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Pentar 21 is how many in our numbers?",
+                "answer": 11,
+                "explain": "2 fives + 1 = 11."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Beep-Bot lights ON ON OFF (worth 4, 2, 1). What number?",
+                "choices": [
+                  "6",
+                  "110",
+                  "3"
+                ],
+                "answer": 0,
+                "explain": "4 + 2 = 6."
+              }
+            ]
+          },
+          "extension": "Write the numbers 1 to 15 in Beep-Bot binary using four lights (8, 4, 2, 1). What pattern do you see in the ones light?"
+        },
+        {
+          "slug": "math-1-6-digit-detective",
+          "title": "Stretch: Digit Detective",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 20,
+          "concept_tags": [
+            "place_value",
+            "logic",
+            "systematic_counting"
+          ],
+          "interest_tags": [
+            "mystery"
+          ],
+          "prerequisites": [
+            "math-1-2-comparing-magnitudes"
+          ],
+          "spark": {
+            "hook": "A mystery number has left clues all over the crime scene. Only a Digit Detective can catch it.",
+            "concept": "Clue puzzles combine place value with logic. Use one clue to narrow the suspects, then the next clue to narrow them again. When you are counting possibilities, be systematic: list them in order so you never miss one or count one twice.",
+            "narration": "Detective, we have a case! A sneaky number is hiding. Read each clue and cross out the suspects that don't fit. Be systematic, and you'll catch it.",
+            "parent_tip": "Offered only when he is accelerating. Let him struggle productively for a few minutes before offering the hint; ask 'What do you know for sure?'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "I am a 3-digit number. My tens digit is 0. My hundreds digit is double my ones digit. My digits add up to 9. Who am I?",
+                "answer": 603,
+                "hint": "Try ones digits 1, 2, 3, 4 and check the sum.",
+                "explain": "Ones 3, hundreds 6, tens 0: 6 + 0 + 3 = 9. So 603."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many 2-digit numbers have digits that add up to 5?",
+                "answer": 5,
+                "hint": "Start with 14 and list them in order.",
+                "explain": "14, 23, 32, 41 and 50. (05 is not a 2-digit number.)"
+              },
+              {
+                "kind": "number",
+                "prompt": "Ana writes every number from 1 to 30. How many times does she write the digit 2?",
+                "answer": 13,
+                "hint": "Count 2s in the ones place and in the tens place separately.",
+                "explain": "Ones place: 2, 12, 22 (3 times). Tens place: 20 to 29 (10 times). 3 + 10 = 13."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Is there a biggest number? Convince me.",
+                "look_for": [
+                  "Says you can always add 1 to any number",
+                  "Mentions places keep going (thousands, millions…)",
+                  "Gives a clear reason rather than just 'no'"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A 3-digit number has all three digits the same, and they add up to 12. What is it?",
+                "answer": 444,
+                "explain": "12 ÷ 3 = 4, so 444."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-1-osce-vault-architect",
+          "title": "The Base-10 Vault Architect",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Make play money: index cards labelled $100, $10 and $1 (at least 40 tens and 30 ones). Have a whiteboard ready.",
+          "scenario_prompt": "Say: 'You're the bank vault designer. A customer needs $346, but the bank is completely OUT of $100 bills! Build $346 using only $10s and $1s, and prove it's exact.'",
+          "materials": [
+            "Play money or index cards labelled $100, $10, $1",
+            "Whiteboard and marker"
+          ],
+          "twist_question": "'The customer wants to swap 2 of the $10 bills for $1 coins, for parking change. How many $10s and $1s now, and did the total change?' (32 tens and 26 ones, still $346.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he regroup 300 into 30 tens (34 tens and 6 ones in total)?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't build $346 without hundreds.",
+                "1": "Got there by counting up with help.",
+                "2": "Built 34 tens and 6 ones and explained that 300 is 30 tens."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he adapt to the swap (32 tens and 26 ones)?",
+              "max": 2,
+              "levels": {
+                "0": "Lost track of the total.",
+                "1": "Swapped correctly but wasn't sure the total held.",
+                "2": "Swapped smoothly and confirmed the total is still $346."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why trading 1 ten for 10 ones keeps the value the same?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It's the same money.'",
+                "2": "'One ten is worth ten ones, so the total doesn't change, only the bills.'"
+              }
+            }
+          ],
+          "extension": "The bank runs out of $10 bills too. How many $1 coins make $346?"
+        },
+        {
+          "slug": "math-1-osce-star-stone-bank",
+          "title": "The Star-Stone Bank (alternate)",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Set out about 200 dried beans or pasta pieces, 25 small cups or zip bags (rods of ten), a few bowls (crates of 100) and paper slips for receipts. You play a space traveller; he is the banker.",
+          "scenario_prompt": "Say: 'Welcome to the Star-Stone Bank! I'd like to deposit these stones.' Hand over a messy pile of 146 loose beans. He must bundle them, tell you how many crates, rods and loose stones, and write a receipt with the number. Then deposit a second pile of 38 and ask for your new total.",
+          "materials": [
+            "About 200 dried beans or pasta",
+            "25 small cups or zip bags",
+            "3 bowls",
+            "Paper slips and a pencil"
+          ],
+          "twist_question": "'I need to withdraw 7 loose stones, but your vault only has full rods and crates.' (He must open a rod and explain why the total is still correct.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he bundle by tens and write the digits in the right places?",
+              "max": 2,
+              "levels": {
+                "0": "Counted one by one or wrote digits in the wrong places.",
+                "1": "Bundled correctly but needed help writing or adding the receipt.",
+                "2": "Bundled, wrote 146 and the new total 184 correctly on his own."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he unbundle a ten to handle the withdrawal?",
+              "max": 2,
+              "levels": {
+                "0": "Got stuck or said it was impossible.",
+                "1": "Unbundled with a hint.",
+                "2": "Opened a rod on his own and gave the correct balance (177)."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why opening a rod doesn't change the amount?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "Partial: 'it's the same beans'.",
+                "2": "Clear: 'one ten is the same as ten ones, so the total doesn't change.'"
+              }
+            }
+          ],
+          "extension": "Open a Pentar branch of the bank that bundles in fives. Deposit 13 stones; what does the receipt say?"
+        }
+      ],
+      "quarter": 1
+    },
+    {
+      "slug": "math-2-visual-algebra",
+      "title": "Visual Algebra & Expressions",
+      "summary": "Mystery boxes, balance scales and bar models: the first steps of algebra, drawn rather than written.",
+      "big_idea": "An equation is a balance. Whatever you do to one side, do to the other, and an unknown can be found.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "2.OA.A.1 One- and two-step word problems with unknowns in all positions"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "1.OA.D.8 Determine the unknown in an addition or subtraction equation"
+        },
+        {
+          "framework": "Singapore-style",
+          "ref": "Bar models for part-whole and comparison problems"
+        },
+        {
+          "framework": "Beast Academy-style",
+          "ref": "Balance puzzles and working backwards"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-2-1-balance-scales",
+          "title": "The Royal Balance",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "algebra",
+            "equality",
+            "balance"
+          ],
+          "interest_tags": [
+            "castles"
+          ],
+          "prerequisites": [
+            "math-1-3-mental-compensation"
+          ],
+          "spark": {
+            "hook": "The Queen's scale never lies. If it's level, both sides weigh exactly the same. The royal jeweller uses it to find the weight of mystery gems.",
+            "concept": "A level balance means the two sides are equal. You can take the same thing off both sides and it stays level. If a circle balances two triangles, you can swap any circle for two triangles. Swapping and removing let you find the weight of one shape.",
+            "narration": "When the scale is level, both sides are equal. Here's the secret: you can take the same thing off both sides, and it stays balanced. Let's use that to find the mystery gems!",
+            "cpa": {
+              "concrete": "Make a hanger balance: a coat hanger, two paper cups and string. Balance coins against marbles.",
+              "pictorial": "Draw a scale with shapes. Cross out matching shapes on both sides.",
+              "abstract": "▲ + ▲ = ● and ● + ▲ = 15, so ▲ + ▲ + ▲ = 15 and ▲ = 5."
+            },
+            "parent_tip": "This is the Day 1 diagnostic puzzle extended. If he solved it then, move quickly to the third and fourth items."
+          },
+          "check": {
+            "type": "balance_scale",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "balance",
+                "prompt": "One circle balances two triangles. A circle and a triangle together weigh 15. What does one triangle weigh?",
+                "left": "● + ▲",
+                "right": "15",
+                "answer": 5,
+                "hint": "Swap the circle for two triangles.",
+                "explain": "● + ▲ = ▲ + ▲ + ▲ = 15, so one triangle is 5 (and the circle is 10)."
+              },
+              {
+                "kind": "balance",
+                "prompt": "Three apples balance one apple and 10 grams. What does one apple weigh?",
+                "left": "🍎🍎🍎",
+                "right": "🍎 + 10 g",
+                "answer": 5,
+                "hint": "Take one apple off each side.",
+                "explain": "Removing an apple from both sides leaves 2 apples = 10 g, so one apple is 5 g."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The scale is level with marbles on both sides. You take 2 marbles off the left. What keeps it level?",
+                "choices": [
+                  "Take 2 marbles off the right too",
+                  "Add 2 marbles to the right",
+                  "Do nothing"
+                ],
+                "answer": 0,
+                "explain": "Do the same thing to both sides."
+              },
+              {
+                "kind": "number",
+                "prompt": "□ + □ + 4 = 18. What is □?",
+                "answer": 7,
+                "explain": "Take 4 off both sides: □ + □ = 14, so □ = 7."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "balance",
+                "prompt": "Two stars balance 12 grams. What does one star weigh?",
+                "left": "★★",
+                "right": "12 g",
+                "answer": 6,
+                "explain": "12 split into 2 equal parts is 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "□ + 6 = 15. What is □?",
+                "answer": 9,
+                "explain": "15 − 6 = 9."
+              }
+            ]
+          },
+          "extension": "Two squares and a circle balance 20. A circle balances two squares. What does each weigh?"
+        },
+        {
+          "slug": "math-2-2-bar-models",
+          "title": "Bar-Model Builders",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "bar_model",
+            "word_problems",
+            "comparison"
+          ],
+          "interest_tags": [
+            "animals",
+            "ocean"
+          ],
+          "prerequisites": [
+            "math-2-1-balance-scales"
+          ],
+          "spark": {
+            "hook": "Word problems can be tangled like seaweed. Bar models untangle them: draw the story as bars, and the answer appears.",
+            "concept": "A part-whole bar shows a total split into parts. A comparison bar puts two bars side by side; the extra bit on the longer bar is the difference. Draw first, then decide whether to add, subtract or split. Equal parts are drawn as equal-length boxes.",
+            "narration": "Let's draw the story! One bar for each thing. If one has more, its bar sticks out further. That extra piece is the difference.",
+            "cpa": {
+              "concrete": "Use Lego or paper strips: one strip for Sam's stickers, a longer strip for Priya's.",
+              "pictorial": "Draw two bars, label what you know with numbers and the unknown with a ?.",
+              "abstract": "Write the number sentence the bar shows, like 34 + 18 = ?."
+            },
+            "parent_tip": "Insist on the drawing even when he can do it in his head. The bar model pays off hugely in harder problems later."
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Sam has 34 stickers. Priya has 18 more than Sam. How many does Priya have?",
+                "answer": 52,
+                "explain": "Priya's bar is Sam's bar plus 18: 34 + 18 = 52."
+              },
+              {
+                "kind": "number",
+                "prompt": "Ari and Bo have 50 shells together. Ari has 10 more than Bo. How many does Bo have?",
+                "answer": 20,
+                "hint": "Take the extra 10 away first, then share equally.",
+                "explain": "50 − 10 = 40, shared into two equal bars is 20. Bo has 20, Ari has 30."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which bar model fits: 'A whale shark weighs 3 times as much as a dolphin'?",
+                "choices": [
+                  "One box for the dolphin, three equal boxes for the whale shark",
+                  "Two equal bars",
+                  "One long bar and one short bar of any size"
+                ],
+                "answer": 0,
+                "explain": "'3 times as much' means three copies of the dolphin's box."
+              },
+              {
+                "kind": "number",
+                "prompt": "A 45 cm ribbon is cut into 3 equal pieces. How long is each piece?",
+                "answer": 15,
+                "unit": "cm",
+                "explain": "Three equal boxes make 45, so each box is 15."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Mo has 26 cards. He has 9 fewer than Lin. How many does Lin have?",
+                "answer": 35,
+                "explain": "Lin's bar is longer by 9: 26 + 9 = 35."
+              },
+              {
+                "kind": "number",
+                "prompt": "40 marbles are split into two parts. One part is 17. What is the other?",
+                "answer": 23,
+                "explain": "40 − 17 = 23."
+              }
+            ]
+          },
+          "extension": "A cat, a dog and a rabbit weigh 30 kg altogether. The dog weighs as much as the cat and rabbit together. The cat weighs twice as much as the rabbit. Find each weight."
+        },
+        {
+          "slug": "math-2-3-parentheses",
+          "title": "The Grouping Rule",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "order_of_operations",
+            "expressions"
+          ],
+          "interest_tags": [
+            "food"
+          ],
+          "prerequisites": [
+            "math-2-2-bar-models"
+          ],
+          "spark": {
+            "hook": "'Twenty minus five plus three' could mean two different things. Mathematicians invented hugging brackets so nobody argues.",
+            "concept": "Parentheses say 'do me first'. 20 − (5 + 3) means take away 5 and 3 together, which is 12. (20 − 5) + 3 means take away 5, then add 3 back, which is 18. Same numbers, different stories, different answers.",
+            "narration": "Parentheses are like a hug around numbers. Whatever's inside the hug happens first. Let's see how moving the hug changes the story.",
+            "parent_tip": "Have him tell a cookie story for each expression. The story makes the grouping obvious."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "20 − (5 + 3) = ?",
+                "answer": 12,
+                "explain": "Inside first: 5 + 3 = 8. Then 20 − 8 = 12."
+              },
+              {
+                "kind": "number",
+                "prompt": "(20 − 5) + 3 = ?",
+                "answer": 18,
+                "explain": "Inside first: 20 − 5 = 15. Then 15 + 3 = 18."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where do the parentheses go so that 10 − 4 − 2 = 8?",
+                "choices": [
+                  "(10 − 4) − 2",
+                  "10 − (4 − 2)"
+                ],
+                "answer": 1,
+                "explain": "10 − (4 − 2) = 10 − 2 = 8."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which story matches 30 − (6 + 4)?",
+                "choices": [
+                  "You had 30 cookies and gave 6 to Ana and 4 to Ben",
+                  "You had 30 cookies, gave 6 away, then baked 4 more"
+                ],
+                "answer": 0,
+                "explain": "6 and 4 are both given away, so they are grouped together."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "15 − (10 − 3) = ?",
+                "answer": 8,
+                "explain": "10 − 3 = 7, then 15 − 7 = 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "(15 − 10) − 3 = ?",
+                "answer": 2,
+                "explain": "15 − 10 = 5, then 5 − 3 = 2."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "math-2-4-working-backwards",
+          "title": "Rewind the Tape",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 15,
+          "concept_tags": [
+            "working_backwards",
+            "inverse_operations",
+            "algebra"
+          ],
+          "interest_tags": [
+            "mystery"
+          ],
+          "prerequisites": [
+            "math-2-1-balance-scales"
+          ],
+          "spark": {
+            "hook": "A magician ends with 25 cards and asks you how many she started with. The trick: press rewind.",
+            "concept": "When you know the ending and the steps, undo each step in reverse order. Adding becomes subtracting, doubling becomes halving. Then check by playing the story forward again.",
+            "narration": "Let's press rewind! Start at the end and undo each step, last step first. Adding turns into taking away. Doubling turns into halving.",
+            "parent_tip": "Model the checking step out loud every time. Checking forward is the habit that makes this skill reliable."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "I think of a number, add 9, and get 25. What was my number?",
+                "answer": 16,
+                "explain": "Undo +9: 25 − 9 = 16."
+              },
+              {
+                "kind": "number",
+                "prompt": "Zara had some marbles. She won 12, then lost 5, and now has 30. How many did she start with?",
+                "answer": 23,
+                "hint": "Undo the last step first.",
+                "explain": "Undo −5: 35. Undo +12: 23. Check: 23 + 12 − 5 = 30."
+              },
+              {
+                "kind": "number",
+                "prompt": "A number is doubled, then 3 is added. The answer is 19. What was the number?",
+                "answer": 8,
+                "explain": "Undo +3: 16. Undo doubling: 8."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain your working-backwards strategy. What happens to 'add' when you go backwards?",
+                "look_for": [
+                  "Starts from the end",
+                  "Undoes steps in reverse order",
+                  "Says add becomes subtract (or doubling becomes halving)",
+                  "Mentions checking forward"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Something minus 8 is 14. What is the something?",
+                "answer": 22,
+                "explain": "14 + 8 = 22."
+              },
+              {
+                "kind": "number",
+                "prompt": "A number doubled is 18. What is the number?",
+                "answer": 9,
+                "explain": "Half of 18 is 9."
+              }
+            ]
+          },
+          "extension": "I take a number, add 4, double it, then subtract 6, and get 20. What was my number?"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-2-osce-mystery-bag-market",
+          "title": "The Mystery Bag Market",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Build a hanger balance (coat hanger, two cups, string). Fill three opaque bags (socks work) with the same secret number of marbles each, 4 per bag is ideal. Keep extra loose marbles handy.",
+          "scenario_prompt": "Say: 'Welcome to the market! Each mystery bag holds the same number of marbles, but the seller won't say how many. Use the scale to find out without peeking.' Put 1 bag in one cup and loose marbles in the other until it balances. Then ask him to predict what balances 2 bags.",
+          "materials": [
+            "Coat hanger, two paper cups and string",
+            "3 socks or opaque bags",
+            "About 20 marbles or coins"
+          ],
+          "twist_question": "Put 2 bags in one cup and 1 bag + 4 marbles in the other. 'It balances. Without opening, how many marbles are in a bag?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he use 'level means equal' to find the bag's count?",
+              "max": 2,
+              "levels": {
+                "0": "Guessed or peeked.",
+                "1": "Found it by trial and error with help.",
+                "2": "Balanced it methodically and stated the count."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he solve the twist by removing a bag from both sides?",
+              "max": 2,
+              "levels": {
+                "0": "Could not start.",
+                "1": "Solved it after a hint ('what's the same on both sides?').",
+                "2": "Removed one bag from each side mentally and said 4."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why taking the same thing off both sides keeps the balance?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'Because it's fair.'",
+                "2": "'Both sides lost the same weight, so they're still equal.'"
+              }
+            }
+          ],
+          "extension": "Write the twist as a number sentence with boxes: □ + □ = □ + 4."
+        },
+        {
+          "slug": "math-2-osce-grocery-run",
+          "title": "The Foster City Grocery Run",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Write a menu on price cards: Salmon $19, Pasta $8, Broccoli $6, Berries $9, Bread $7, Ice Cream $11. Give him paper for a bar model.",
+          "scenario_prompt": "Say: 'You have a $50 budget to buy dinner for the family. Choose 3 items. Draw a bar model showing what you spent and how much money is left.'",
+          "materials": [
+            "Paper or whiteboard",
+            "Menu price cards"
+          ],
+          "twist_question": "'Surprise! The store gives you a $3 coupon off your total. Without erasing your whole bar model, show how the Spent bar and the Leftover bar change.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he add 3 items with mental strategies and find the correct change from $50?",
+              "max": 2,
+              "levels": {
+                "0": "Sum or change incorrect.",
+                "1": "Correct with help or by column method only.",
+                "2": "Correct total and leftover, using a mental strategy."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he adjust the total down $3 and the leftover up $3?",
+              "max": 2,
+              "levels": {
+                "0": "Couldn't apply the coupon.",
+                "1": "Changed one bar but not the other.",
+                "2": "Both bars adjusted correctly."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain which trick made adding faster (e.g. making 20 from 19)?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "Named a step without why.",
+                "2": "Explained his friendly-number strategy clearly."
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 1
+    },
+    {
+      "slug": "math-3-geometry",
+      "title": "Geometry, Perimeter & Spatial Proof",
+      "summary": "Shapes, fences and floors. Measure around, cover inside, and prove things about shapes by moving them.",
+      "big_idea": "Perimeter measures the edge; area counts the squares inside. Shapes with the same area can have very different perimeters.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "2.G.A.1 Recognize and draw shapes with specified attributes"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "2.G.A.2 Partition a rectangle into rows and columns of squares"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.MD.C.5–7 Area by tiling (stretch)"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.MD.D.8 Perimeter, including same area with different perimeters (stretch)"
+        },
+        {
+          "framework": "Beast Academy-style",
+          "ref": "Polyominoes, symmetry and perimeter puzzles"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-3-1-polygons-angles",
+          "title": "The Polygon Parade",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "geometry",
+            "polygons",
+            "angles"
+          ],
+          "interest_tags": [
+            "architecture"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Look around the room: windows, tiles, the TV, a slice of pizza. The world is a parade of polygons.",
+            "concept": "A polygon is a closed shape made only of straight sides. It is named by its number of sides: triangle 3, quadrilateral 4, pentagon 5, hexagon 6, octagon 8. Where two sides meet is a vertex. A right angle is a square corner, like the corner of a sheet of paper. Smaller than that is acute; bigger is obtuse.",
+            "narration": "A polygon has straight sides and no gaps. Count the sides to name it. And the corner of a piece of paper is a right angle. Let's use it to test some corners!",
+            "cpa": {
+              "concrete": "Fold a paper corner as an 'angle tester'. Hunt for 3 right angles, 1 acute and 1 obtuse angle in the house.",
+              "pictorial": "Draw a pentagon and a hexagon; dot every vertex.",
+              "abstract": "Hexagon: 6 sides, 6 vertices."
+            },
+            "parent_tip": "The angle-tester hunt is the heart of this Pearl. Let it run long if he's into it."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "How many vertices does a hexagon have?",
+                "choices": [
+                  "5",
+                  "6",
+                  "8"
+                ],
+                "answer": 1,
+                "explain": "A hexagon has 6 sides and 6 vertices."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Polygon or not a polygon?",
+                "buckets": [
+                  {
+                    "label": "Polygon",
+                    "items": [
+                      "Triangle",
+                      "Square",
+                      "Pentagon"
+                    ]
+                  },
+                  {
+                    "label": "Not a polygon",
+                    "items": [
+                      "Circle",
+                      "Shape with a curved side",
+                      "Open shape with a gap"
+                    ]
+                  }
+                ],
+                "explain": "Polygons are closed and have only straight sides."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which angle is smaller than a right angle?",
+                "choices": [
+                  "Acute",
+                  "Obtuse",
+                  "Straight"
+                ],
+                "answer": 0,
+                "explain": "Acute angles are 'a-cute little' angles, smaller than a square corner."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many right angles does a rectangle have?",
+                "answer": 4,
+                "explain": "Every corner of a rectangle is a square corner."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which shape has 5 sides?",
+                "choices": [
+                  "Hexagon",
+                  "Pentagon",
+                  "Octagon"
+                ],
+                "answer": 1,
+                "explain": "Penta means five."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many sides does an octagon have?",
+                "answer": 8,
+                "explain": "Octo means eight, like an octopus."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "math-3-2-perimeter-puzzles",
+          "title": "Fence Around the Dragon",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "perimeter",
+            "measurement",
+            "spatial_reasoning"
+          ],
+          "interest_tags": [
+            "dragons",
+            "animals"
+          ],
+          "prerequisites": [
+            "math-3-1-polygons-angles"
+          ],
+          "spark": {
+            "hook": "The village needs a fence around the dragon's field. Fence costs gold, so they need the exact distance around.",
+            "concept": "Perimeter is the total distance around a shape: add every side. For a rectangle, opposite sides match, so a 7 by 3 rectangle has perimeter 7 + 3 + 7 + 3 = 20. Surprise: cutting a square corner out of a rectangle doesn't change the perimeter, because the two new edges slide out to replace the old ones.",
+            "narration": "Perimeter means walking all the way around the edge. Add up every side. And here's a puzzle: if we cut a corner out of the field, does the fence get shorter? Let's find out!",
+            "cpa": {
+              "concrete": "Use string around a book, then measure the string with a ruler.",
+              "pictorial": "On grid paper draw a 6 by 4 rectangle, then cut a 2 by 2 corner. Count the edges both times.",
+              "abstract": "P = 6 + 4 + 6 + 4 = 20."
+            },
+            "parent_tip": "The 'corner cut' result surprises adults too. Let him prove it by pushing the notch's edges outward with his fingers."
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A rectangle is 7 cm long and 3 cm wide. What is its perimeter?",
+                "answer": 20,
+                "unit": "cm",
+                "explain": "7 + 3 + 7 + 3 = 20."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A square corner is cut out of a 10 by 6 rectangle, making a staircase shape. What happens to the perimeter?",
+                "choices": [
+                  "It stays the same",
+                  "It gets smaller",
+                  "It gets bigger"
+                ],
+                "answer": 0,
+                "explain": "The two new edges are exactly as long as the two pieces of edge that were removed."
+              },
+              {
+                "kind": "number",
+                "prompt": "A square has a perimeter of 24 cm. How long is one side?",
+                "answer": 6,
+                "unit": "cm",
+                "explain": "4 equal sides make 24, so each is 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "A triangle has sides of 5 cm, 5 cm and one more side. Its perimeter is 16 cm. How long is the third side?",
+                "answer": 6,
+                "unit": "cm",
+                "explain": "16 − 5 − 5 = 6."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Perimeter of a square with 4 cm sides?",
+                "answer": 16,
+                "explain": "4 + 4 + 4 + 4 = 16."
+              },
+              {
+                "kind": "number",
+                "prompt": "Perimeter of a 5 by 2 rectangle?",
+                "answer": 14,
+                "explain": "5 + 2 + 5 + 2 = 14."
+              }
+            ]
+          },
+          "extension": "Draw two different shapes on grid paper that each have a perimeter of 12."
+        },
+        {
+          "slug": "math-3-3-area-tiling",
+          "title": "Tiling the Throne Room",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "area",
+            "arrays",
+            "measurement"
+          ],
+          "interest_tags": [
+            "castles",
+            "architecture"
+          ],
+          "prerequisites": [
+            "math-3-2-perimeter-puzzles"
+          ],
+          "spark": {
+            "hook": "The King wants a new tile floor. The tiler must know how many square tiles to bring: not one too many, not one too few.",
+            "concept": "Area is how many unit squares cover a shape with no gaps or overlaps. A rectangle 4 tiles long and 3 tiles wide has 3 rows of 4, which is 12 tiles. Perimeter is the fence; area is the lawn. Two shapes can have the same area but different perimeters.",
+            "narration": "Area means covering the floor with square tiles. Count the rows and how many in each row. Is the area the same as the perimeter? Not at all! Let's see why.",
+            "cpa": {
+              "concrete": "Cover a book with sticky notes or crackers. Count them.",
+              "pictorial": "Shade a 4 by 3 rectangle on grid paper; count by rows.",
+              "abstract": "3 rows of 4 = 4 + 4 + 4 = 12 square units."
+            },
+            "parent_tip": "Pair this with real tiles: bathroom floor, a chocolate bar, a waffle."
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "A rectangle is 4 tiles long and 3 tiles wide. How many tiles cover it?",
+                "answer": 12,
+                "explain": "3 rows of 4 tiles = 12."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Two rectangles both have an area of 12 squares. Must they have the same perimeter?",
+                "choices": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 1,
+                "explain": "A 2 by 6 has perimeter 16, but a 3 by 4 has perimeter 14."
+              },
+              {
+                "kind": "number",
+                "prompt": "A 5 by 5 floor has a 2 by 2 rug on it. How many floor squares are NOT covered?",
+                "answer": 21,
+                "explain": "25 − 4 = 21."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain the difference between perimeter and area using a fence and a lawn.",
+                "look_for": [
+                  "Perimeter is the distance around (the fence)",
+                  "Area is the space inside (the lawn)",
+                  "Area is counted in squares"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "Area of a 3 by 3 square, in tiles?",
+                "answer": 9,
+                "explain": "3 rows of 3 = 9."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Area is measured by counting…",
+                "choices": [
+                  "squares",
+                  "lines"
+                ],
+                "answer": 0,
+                "explain": "Area counts unit squares."
+              }
+            ]
+          },
+          "extension": "With 24 square tiles, how many different rectangles can you build? Which has the smallest perimeter?"
+        },
+        {
+          "slug": "math-3-4-polyominoes-symmetry",
+          "title": "Polyomino Puzzles & Mirror Lines",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "polyominoes",
+            "symmetry",
+            "spatial_reasoning",
+            "systematic_counting"
+          ],
+          "interest_tags": [
+            "games",
+            "art"
+          ],
+          "prerequisites": [
+            "math-3-3-area-tiling"
+          ],
+          "spark": {
+            "hook": "Glue squares together edge to edge and you get polyominoes, the shapes in many block-stacking games. How many different ones can you make?",
+            "concept": "Shapes made of 4 squares are tetrominoes. If flipping or turning a shape makes it match another, they count as the same. There are exactly 5 different tetrominoes. A line of symmetry is a fold line where both halves match like a mirror.",
+            "narration": "Let's build shapes from four squares. But watch out: if you can turn or flip one shape to make another, they're twins and only count once!",
+            "cpa": {
+              "concrete": "Cut out 20 paper squares (or use Lego) and build every tetromino you can.",
+              "pictorial": "Draw each one on grid paper. Cross out twins.",
+              "abstract": "Record: 5 tetrominoes (I, O, T, L, S shapes)."
+            },
+            "parent_tip": "Systematic search is the real lesson: start with all 4 in a row, then 3 in a row plus one, and so on."
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many different tetrominoes are there, if flips and turns count as the same?",
+                "answer": 5,
+                "hint": "Start with 4 in a row, then 3 in a row plus one more square.",
+                "explain": "The line, the square, the T, the L and the S (zigzag)."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which capital letter has a line of symmetry?",
+                "choices": [
+                  "F",
+                  "A",
+                  "G",
+                  "R"
+                ],
+                "answer": 1,
+                "explain": "A folds down the middle into matching halves."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many lines of symmetry does a square have?",
+                "answer": 4,
+                "hint": "Don't forget the diagonals.",
+                "explain": "Up-down, left-right and two diagonals."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A pentomino is made of how many squares?",
+                "choices": [
+                  "4",
+                  "5",
+                  "6"
+                ],
+                "answer": 1,
+                "explain": "Penta means five."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "How many lines of symmetry does a rectangle (not a square) have?",
+                "answer": 2,
+                "explain": "Only up-down and left-right; diagonals don't match."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which has NO line of symmetry?",
+                "choices": [
+                  "Heart",
+                  "Letter S",
+                  "Circle"
+                ],
+                "answer": 1,
+                "explain": "S matches itself when turned, but not when folded."
+              }
+            ]
+          },
+          "extension": "There are 12 pentominoes. Can you find at least 8?"
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-3-osce-zoo-enclosure",
+          "title": "The Zoo Enclosure Architect",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Give him 24 straws or toothpicks (fence pieces, each 1 unit) and a stack of sticky notes or Lego squares (1 unit tiles). Set a timer for 5 minutes.",
+          "scenario_prompt": "Say: 'You're the zoo architect. The zebras need a rectangular pen using exactly 24 fence pieces. Build one and tell me how many grass tiles fit inside.' Then ask for a second, different rectangle with the same 24 pieces.",
+          "materials": [
+            "24 straws or toothpicks",
+            "36 sticky notes or Lego squares",
+            "Grid paper and pencil"
+          ],
+          "twist_question": "'The penguins need the most space possible with the same 24 fence pieces. Which rectangle gives the most room?' (6 by 6, area 36.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he build a rectangle with perimeter 24 and count its area correctly?",
+              "max": 2,
+              "levels": {
+                "0": "Perimeter or area incorrect.",
+                "1": "One of the two correct, or needed help counting.",
+                "2": "Both correct for two different rectangles."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he find the biggest pen in the twist?",
+              "max": 2,
+              "levels": {
+                "0": "Did not compare options.",
+                "1": "Tried a few and found a big one, not the biggest.",
+                "2": "Found 6 by 6 = 36, ideally by trying options in order."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain that the same fence can enclose different amounts of space?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "Noticed areas differ but not why.",
+                "2": "Explained that squarer shapes hold more inside the same fence."
+              }
+            }
+          ],
+          "extension": "If the pen can use a wall as one side (no fence needed there), what's the biggest pen now?"
+        }
+      ],
+      "quarter": 2
+    },
+    {
+      "slug": "math-4-combinatorics-logic",
+      "title": "Combinatorics & Logic",
+      "summary": "Counting without listing, sorting with circles, catching liars and seeing multiplication as rectangles.",
+      "big_idea": "Organized thinking beats guessing: list systematically, draw the structure, and test every assumption.",
+      "standards": [
+        {
+          "framework": "CCSS",
+          "ref": "2.OA.C.4 Arrays: total of objects in rows and columns"
+        },
+        {
+          "framework": "CCSS",
+          "ref": "3.OA.A.1 Interpret products as equal groups (stretch)"
+        },
+        {
+          "framework": "Beast Academy-style",
+          "ref": "Venn diagrams, systematic counting and knights-and-knaves logic"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "How we organize ourselves: classifying and reasoning"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "math-4-1-venn-diagrams",
+          "title": "Circles That Overlap",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "venn_diagrams",
+            "classification",
+            "logic"
+          ],
+          "interest_tags": [
+            "animals"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Is a frog a water animal or a land animal? Both! When things belong to two groups, we need overlapping circles.",
+            "concept": "A Venn diagram uses circles for groups. Things in both groups go in the overlap. Things in neither go outside the circles. When counting, the overlap is easy to count twice by accident: 12 like pizza and 9 like tacos, with 4 who like both, means only 17 different kids, not 21.",
+            "narration": "Two circles, overlapping in the middle. If something belongs to both groups, it lives in the middle. If it belongs to neither, it lives outside. Let's sort some animals!",
+            "cpa": {
+              "concrete": "Make two yarn loops on the floor that overlap. Sort toy animals into 'lives in water' and 'has legs'.",
+              "pictorial": "Draw two circles and write names in each region.",
+              "abstract": "Pizza only = 12 − 4 = 8. Total = 8 + 4 + 5 = 17."
+            },
+            "parent_tip": "Survey the family about real preferences. Real data makes the overlap meaningful."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort the animals into the Venn diagram.",
+                "buckets": [
+                  {
+                    "label": "Lives in water only",
+                    "items": [
+                      "Fish",
+                      "Jellyfish"
+                    ]
+                  },
+                  {
+                    "label": "Has legs only",
+                    "items": [
+                      "Dog",
+                      "Eagle"
+                    ]
+                  },
+                  {
+                    "label": "Both",
+                    "items": [
+                      "Frog",
+                      "Crab"
+                    ]
+                  }
+                ],
+                "explain": "Frogs and crabs live in water and have legs."
+              },
+              {
+                "kind": "number",
+                "prompt": "12 kids like pizza, 9 like tacos and 4 like both. How many like pizza only?",
+                "answer": 8,
+                "explain": "12 − 4 = 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "Same kids: how many like at least one of the two foods?",
+                "answer": 17,
+                "hint": "Don't count the 4 twice.",
+                "explain": "8 pizza only + 4 both + 5 tacos only = 17."
+              },
+              {
+                "kind": "choice",
+                "prompt": "The circles are 'Even' and 'More than 10'. Where does 7 go?",
+                "choices": [
+                  "Even only",
+                  "More than 10 only",
+                  "Both",
+                  "Outside both circles"
+                ],
+                "answer": 3,
+                "explain": "7 is odd and less than 10."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "8 kids like cats, 5 like dogs and 2 like both. How many like dogs only?",
+                "answer": 3,
+                "explain": "5 − 2 = 3."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Circles 'Even' and 'More than 10'. Where does 12 go?",
+                "choices": [
+                  "Even only",
+                  "More than 10 only",
+                  "Both",
+                  "Outside"
+                ],
+                "answer": 2,
+                "explain": "12 is even and more than 10."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "math-4-2-systematic-counting",
+          "title": "The Outfit Tree",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "combinatorics",
+            "tree_diagrams",
+            "systematic_counting"
+          ],
+          "interest_tags": [
+            "food",
+            "fashion"
+          ],
+          "prerequisites": [
+            "math-4-1-venn-diagrams"
+          ],
+          "spark": {
+            "hook": "With 3 shirts and 2 pairs of pants, how many different outfits can you wear before you repeat?",
+            "concept": "A tree diagram branches for each choice. Each shirt grows 2 pants-branches, so 3 shirts make 3 × 2 = 6 outfits. When order matters, like friends standing in a line, the first spot has 3 choices, the next 2, the last 1: 3 × 2 × 1 = 6 orders.",
+            "narration": "Let's grow a tree! Each shirt grows a branch for every pair of pants. Count the leaves at the end, and that's how many outfits.",
+            "cpa": {
+              "concrete": "Lay out 3 real shirts and 2 pants; build each outfit.",
+              "pictorial": "Draw the tree: 3 branches, each splitting into 2.",
+              "abstract": "3 × 2 = 6."
+            },
+            "parent_tip": "Encourage him to predict before drawing, then check with the tree."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "3 shirts and 2 pairs of pants. How many different outfits?",
+                "answer": 6,
+                "explain": "Each shirt goes with 2 pants: 3 × 2 = 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "An ice cream shop has 4 flavours and 2 kinds of cone. How many different single-scoop choices?",
+                "answer": 8,
+                "explain": "4 × 2 = 8."
+              },
+              {
+                "kind": "number",
+                "prompt": "How many 2-digit numbers can you make from the digits 1, 2 and 3 without repeating a digit?",
+                "answer": 6,
+                "explain": "12, 13, 21, 23, 31, 32."
+              },
+              {
+                "kind": "number",
+                "prompt": "In how many different orders can 3 friends stand in a line?",
+                "answer": 6,
+                "explain": "3 choices for first, 2 for second, 1 for last: 6."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "2 hats and 3 scarves. How many hat-and-scarf combos?",
+                "answer": 6,
+                "explain": "2 × 3 = 6."
+              },
+              {
+                "kind": "number",
+                "prompt": "4 friends each shake hands with every other friend once. How many handshakes?",
+                "answer": 6,
+                "hint": "List them: A-B, A-C, …",
+                "explain": "AB, AC, AD, BC, BD, CD = 6."
+              }
+            ]
+          },
+          "extension": "A sandwich needs 1 bread (3 kinds), 1 filling (4 kinds) and optional cheese (yes or no). How many sandwiches?"
+        },
+        {
+          "slug": "math-4-3-knights-knaves",
+          "title": "Island of Knights and Knaves",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "logic",
+            "proof_by_contradiction"
+          ],
+          "interest_tags": [
+            "castles",
+            "mystery"
+          ],
+          "prerequisites": [
+            "math-4-1-venn-diagrams"
+          ],
+          "spark": {
+            "hook": "On a strange island, knights always tell the truth and knaves always lie. You meet two islanders. Who is who?",
+            "concept": "Logic puzzles are solved by trying a case and checking for a contradiction. Suppose someone is a knight: is everything they say true? If that leads to nonsense, they must be a knave. Some statements are impossible for anyone: nobody on the island can say 'I am a knave'.",
+            "narration": "Knights always tell the truth. Knaves always lie. Here's the detective trick: pretend someone is a knight and see if everything still makes sense. If it breaks, they must be a knave!",
+            "parent_tip": "Act it out with two stuffed animals. Ask 'What if Ben is a knight? Then what must be true?'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Ava says, 'I am a knave.' What is going on?",
+                "choices": [
+                  "No islander could ever say that",
+                  "Ava is a knight",
+                  "Ava is a knave"
+                ],
+                "answer": 0,
+                "explain": "A knight would be lying, and a knave would be telling the truth. Neither can happen."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Ben says, 'Cal is a knight.' Cal says, 'Ben and I are different types.' What are they?",
+                "choices": [
+                  "Both knights",
+                  "Both knaves",
+                  "Ben knight, Cal knave",
+                  "Ben knave, Cal knight"
+                ],
+                "answer": 1,
+                "hint": "Try 'Ben is a knight' first and see if it breaks.",
+                "explain": "If Ben were a knight, Cal would be a knight too, but then Cal's 'we're different' would be a lie. So Ben is a knave, which makes Cal a knave, and Cal's statement is indeed false."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Dee says, 'Eli and I are both knaves.' What are Dee and Eli?",
+                "choices": [
+                  "Dee knight, Eli knave",
+                  "Dee knave, Eli knight",
+                  "Both knaves"
+                ],
+                "answer": 1,
+                "explain": "A knight couldn't call herself a knave, so Dee is a knave and her statement is false. Since Dee is a knave, Eli must be a knight."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Explain how you figured out who was lying. What did you assume first?",
+                "look_for": [
+                  "Assumed one person's type first",
+                  "Followed what that would mean",
+                  "Spotted a contradiction and switched"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A knave says, 'I love broccoli.' Does the knave love broccoli?",
+                "choices": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 1,
+                "explain": "Knaves always lie."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A knight says, 'The treasure is not in the red box.' Is the treasure in the red box?",
+                "choices": [
+                  "Yes",
+                  "No"
+                ],
+                "answer": 1,
+                "explain": "Knights tell the truth."
+              }
+            ]
+          },
+          "extension": "Write your own knights-and-knaves puzzle for a parent to solve."
+        },
+        {
+          "slug": "math-4-4-arrays-scaling",
+          "title": "Arrays & Giant Machines",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 12,
+          "concept_tags": [
+            "multiplication",
+            "arrays",
+            "scaling"
+          ],
+          "interest_tags": [
+            "robots",
+            "gardening"
+          ],
+          "prerequisites": [
+            "math-4-2-systematic-counting",
+            "math-3-3-area-tiling"
+          ],
+          "spark": {
+            "hook": "The Giant Machine makes things 3 times bigger. Feed it a 7 cm toy robot and out walks a 21 cm robot!",
+            "concept": "Multiplication counts equal groups. An array of 4 rows with 6 in each row is 4 × 6 = 24. Turn the array sideways and it's 6 rows of 4: the same 24, so 4 × 6 = 6 × 4. Scaling means making something a number of times as big: 3 times as tall as 7 cm is 3 × 7 = 21 cm.",
+            "narration": "An array is a neat rectangle of things, in rows and columns. Count the rows, count how many in each row, and multiply. Turn it on its side and the total stays the same!",
+            "cpa": {
+              "concrete": "Arrange 24 coins in rows. How many different rectangles can you make?",
+              "pictorial": "Draw a 4 by 6 dot array; circle the rows.",
+              "abstract": "4 × 6 = 6 × 4 = 24."
+            },
+            "parent_tip": "Connect back to area: an array is a rectangle of tiles."
+          },
+          "check": {
+            "type": "interactive_svg",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "An array has 4 rows of 6 stars. How many stars?",
+                "answer": 24,
+                "explain": "4 × 6 = 24."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is the same as 3 × 5?",
+                "choices": [
+                  "5 × 3",
+                  "3 + 5",
+                  "5 + 5"
+                ],
+                "answer": 0,
+                "explain": "Turn a 3 by 5 array sideways and it is 5 by 3."
+              },
+              {
+                "kind": "number",
+                "prompt": "A robot is 3 times as tall as a 7 cm toy. How tall is the robot?",
+                "answer": 21,
+                "unit": "cm",
+                "explain": "3 × 7 = 21."
+              },
+              {
+                "kind": "number",
+                "prompt": "A garden has 5 rows of 8 carrots. Rabbits eat one whole row. How many carrots are left?",
+                "answer": 32,
+                "explain": "4 rows of 8 remain: 32."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "number",
+                "prompt": "2 rows of 9 apples. How many apples?",
+                "answer": 18,
+                "explain": "2 × 9 = 18."
+              },
+              {
+                "kind": "number",
+                "prompt": "4 times as many as 5 is…",
+                "answer": 20,
+                "explain": "4 × 5 = 20."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "math-4-osce-party-planner",
+          "title": "The Party Planner",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Cut paper 'breads' in 2 colours and 'fillings' in 3 colours. Lay two yarn loops on the table as a Venn diagram labelled 'likes cake' and 'likes ice cream'. Prepare 6 guest cards with their preferences.",
+          "scenario_prompt": "Say: 'You're planning a party! First, how many different sandwiches can we make with these breads and fillings? Prove you haven't missed any.' Then: 'Sort the guest cards into the Venn diagram and tell me how many cakes and how many ice creams to buy.'",
+          "materials": [
+            "Paper cutouts: 2 breads, 3 fillings",
+            "2 loops of yarn",
+            "6 guest cards with likes"
+          ],
+          "twist_question": "'We just got a fourth filling. How many sandwiches now? Answer without making them all.' (2 × 4 = 8.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he count the 6 sandwiches systematically and sort the Venn correctly?",
+              "max": 2,
+              "levels": {
+                "0": "Random listing with repeats or misses; Venn mis-sorted.",
+                "1": "One of the two tasks correct.",
+                "2": "Both correct, with an organized list or tree."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he use multiplication for the new filling without listing?",
+              "max": 2,
+              "levels": {
+                "0": "Had to rebuild everything.",
+                "1": "Counted on from 6 by adding 2.",
+                "2": "Said 2 × 4 = 8 straight away."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why his count is complete?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'I checked.'",
+                "2": "'Each bread goes with every filling, so it's breads times fillings.'"
+              }
+            }
+          ]
+        }
+      ],
+      "quarter": 2
+    }
+  ]
+}

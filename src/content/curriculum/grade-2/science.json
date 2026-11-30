@@ -1,0 +1,1388 @@
+{
+  "subject": "science",
+  "grade_level": "2",
+  "title": "Applied Science & Engineering",
+  "approach": "Phenomenon first, then a fair test. Children act as junior scientists and engineers (in the spirit of William & Mary gifted units and Beast Academy-style reasoning): predict, test one variable, explain with evidence, redesign.",
+  "chapters": [
+    {
+      "slug": "science-1-matter",
+      "title": "Scientific Method, Matter & Buoyancy",
+      "quarter": 1,
+      "summary": "How scientists test ideas fairly, what everything is made of, and why a steel ship floats while a pebble sinks.",
+      "big_idea": "Change one thing at a time. Matter is made of tiny moving particles, and how tightly they pack explains melting, floating and mixing.",
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "2-PS1-1 Describe and classify materials by their properties"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-PS1-2 Test materials to find which best suits a purpose"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-PS1-4 Some changes from heating or cooling can be reversed and some cannot"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-3 Compare two designs that solve the same problem"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-PS1-1 Particle model of matter (stretch)"
+        },
+        {
+          "framework": "Cambridge Primary",
+          "ref": "Stage 3 Science: materials and thinking and working scientifically"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-1-1-fair-test",
+          "title": "The Art of the Fair Test",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "scientific_method",
+            "variables",
+            "fair_test",
+            "hypothesis"
+          ],
+          "interest_tags": [
+            "vehicles",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "You fold a new paper airplane AND throw it harder. It flies farther! But was it the fold or the throw? Nobody can tell.",
+            "concept": "Real scientists change only ONE thing (the variable) and keep everything else the same (the controls). First make a prediction (a hypothesis): 'I think hot water dissolves sugar faster because…'. Then test, measure and compare. If you change two things at once, you can't know which one made the difference.",
+            "narration": "Welcome to the Inventor's Forge! A scientist's secret rule: change only one thing at a time. Keep everything else exactly the same. That's a fair test.",
+            "cpa": {
+              "concrete": "Race two toy cars down the same ramp. Change only one thing: the ramp's height.",
+              "pictorial": "Draw a table: what I change | what I keep the same | what I measure.",
+              "abstract": "Variable: ramp height. Controls: same car, same start line, same floor. Measure: distance rolled."
+            },
+            "parent_tip": "Use this vocabulary all year: 'What's our ONE change? What stays the same?'"
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Maya tests if plants grow taller in sun or shade. Plant A gets sun and 2 cups of water. Plant B gets shade and no water. Why is this unfair?",
+                "choices": [
+                  "She changed two things (light AND water)",
+                  "She should have used rocks",
+                  "Sunlight doesn't affect plants",
+                  "She needs to wait 100 years"
+                ],
+                "answer": 0,
+                "hint": "To test light fairly, what must be the same?",
+                "explain": "Both plants need the same water, so only light is different."
+              },
+              {
+                "kind": "choice",
+                "prompt": "You want to know if hot water dissolves sugar faster than cold water. What should you change?",
+                "choices": [
+                  "Only the water temperature",
+                  "The temperature and the amount of sugar",
+                  "The cup size"
+                ],
+                "answer": 0,
+                "explain": "Change one variable: temperature."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Sugar test: what do you change, and what stays the same?",
+                "buckets": [
+                  {
+                    "label": "Change",
+                    "items": [
+                      "Water temperature"
+                    ]
+                  },
+                  {
+                    "label": "Keep the same",
+                    "items": [
+                      "Amount of water",
+                      "Size of sugar cube",
+                      "How much you stir",
+                      "Size of cup"
+                    ]
+                  }
+                ],
+                "explain": "One change, many controls."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Plan a fair test: which paper towel brand soaks up the most water?",
+                "look_for": [
+                  "Names one variable (towel brand)",
+                  "Names at least two controls (same size piece, same amount of water, same time)",
+                  "Says what to measure"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In a fair test you change…",
+                "choices": [
+                  "one thing",
+                  "everything"
+                ],
+                "answer": 0,
+                "explain": "Only one variable."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A hypothesis is…",
+                "choices": [
+                  "a prediction you can test",
+                  "the final answer"
+                ],
+                "answer": 0,
+                "explain": "It's a testable guess with a reason."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-1-2-states-of-matter",
+          "title": "The Molecular Dance",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "states_of_matter",
+            "particles",
+            "melting",
+            "evaporation"
+          ],
+          "interest_tags": [
+            "space",
+            "food"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "Zoom in with your molecular microscope. Everything, even you, is made of particles too small to see, and they never stop dancing.",
+            "concept": "In a solid, particles are packed tight and only wiggle in place, so it keeps its shape. In a liquid, they slide past each other, so it takes the shape of its container. In a gas, they zoom around freely and fill any space. Heating makes particles move faster (ice melts, water evaporates); cooling slows them down (steam condenses, water freezes).",
+            "narration": "In a solid, the particles hold hands and wiggle. In a liquid, they slide and slip past each other. In a gas, they zoom around the room! Let's dance like particles.",
+            "cpa": {
+              "concrete": "Watch an ice cube melt on a plate, then a few drops of water dry up in the sun.",
+              "pictorial": "Draw three boxes: tightly packed dots, loose dots, scattered dots with motion lines.",
+              "abstract": "Solid → (heat) → liquid → (heat) → gas."
+            },
+            "parent_tip": "Act it out together: link arms and wiggle (solid), shuffle loosely (liquid), run around (gas)."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Sort by state of matter.",
+                "buckets": [
+                  {
+                    "label": "Solid",
+                    "items": [
+                      "Ice cube",
+                      "Pencil"
+                    ]
+                  },
+                  {
+                    "label": "Liquid",
+                    "items": [
+                      "Juice",
+                      "Honey"
+                    ]
+                  },
+                  {
+                    "label": "Gas",
+                    "items": [
+                      "Steam",
+                      "Air in a balloon"
+                    ]
+                  }
+                ],
+                "explain": "Solids keep shape, liquids flow, gases spread out."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does water take the shape of any cup, while an ice cube keeps its shape?",
+                "choices": [
+                  "Liquid particles slide past each other; ice particles are locked in place",
+                  "Ice is heavier",
+                  "Water has no particles",
+                  "Cups are magnetic"
+                ],
+                "answer": 0,
+                "explain": "It's about how tightly the particles hold together."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Honey and water are both liquids. Why does honey pour so slowly?",
+                "choices": [
+                  "Its particles cling to each other more (it's thicker)",
+                  "It's a solid",
+                  "It's always colder"
+                ],
+                "answer": 0,
+                "explain": "Thicker liquids have particles that hold on more."
+              },
+              {
+                "kind": "choice",
+                "prompt": "What happens to ice particles when you heat them?",
+                "choices": [
+                  "They move faster and slide apart (melting)",
+                  "They stop moving",
+                  "They disappear"
+                ],
+                "answer": 0,
+                "explain": "Heat = faster particles."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "In which state do particles zoom around and fill any container?",
+                "choices": [
+                  "Gas",
+                  "Liquid",
+                  "Solid"
+                ],
+                "answer": 0,
+                "explain": "Gas particles spread out."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A puddle drying in the sun is…",
+                "choices": [
+                  "evaporation",
+                  "freezing"
+                ],
+                "answer": 0,
+                "explain": "Liquid water becomes gas."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-1-3-density-buoyancy",
+          "title": "Why Steel Ships Float",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "density",
+            "buoyancy",
+            "displacement"
+          ],
+          "interest_tags": [
+            "ocean",
+            "vehicles"
+          ],
+          "prerequisites": [
+            "science-1-2-states-of-matter"
+          ],
+          "spark": {
+            "hook": "A cargo ship made of steel weighs as much as thousands of elephants, yet it floats in San Francisco Bay. A small steel bolt sinks. How?",
+            "concept": "Density is how tightly packed the stuff in an object is. Things denser than water sink; less dense things float. Size doesn't decide it: a big log floats and a tiny pebble sinks. A ship's hull is shaped wide and hollow so it traps air and pushes aside (displaces) lots of water; the whole ship is, on average, less dense than the water it pushes away.",
+            "narration": "A solid ball of steel sinks. But shape that same steel into a wide, hollow boat, and it floats! The boat pushes aside lots of water, and the water pushes back up.",
+            "cpa": {
+              "concrete": "Drop a ball of clay in water (sinks). Reshape the same clay into a bowl (floats).",
+              "pictorial": "Draw the water level before and after placing the boat. Mark the displaced water.",
+              "abstract": "Floats if the object's average density is less than water's."
+            },
+            "parent_tip": "Don't correct 'heavy things sink' right away. Let the log-and-pebble test surprise him."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A big log floats but a small pebble sinks. Why?",
+                "choices": [
+                  "The pebble is denser; floating depends on how packed the material is, not size",
+                  "Small things always sink",
+                  "Logs are big"
+                ],
+                "answer": 0,
+                "explain": "Density, not size."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A grape sinks in plain water. What could make it float?",
+                "choices": [
+                  "Stirring lots of salt into the water",
+                  "Colder water",
+                  "A bigger glass"
+                ],
+                "answer": 0,
+                "explain": "Salt makes the water denser than the grape."
+              },
+              {
+                "kind": "order",
+                "prompt": "Layer these liquids from bottom (densest) to top.",
+                "items": [
+                  "Honey",
+                  "Water",
+                  "Vegetable oil"
+                ],
+                "explain": "Honey sinks below water; oil floats on top."
+              },
+              {
+                "kind": "voice",
+                "prompt": "A tight ball of clay sinks. How could you reshape the same clay so it floats? Why would that work?",
+                "look_for": [
+                  "Suggests a hollow, wide shape (bowl or boat)",
+                  "Mentions trapping air",
+                  "Mentions pushing aside more water"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which floats on water?",
+                "choices": [
+                  "Vegetable oil",
+                  "Honey"
+                ],
+                "answer": 0,
+                "explain": "Oil is less dense than water."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does a steel ship float?",
+                "choices": [
+                  "Its hollow shape pushes aside lots of water",
+                  "Steel is lighter than water"
+                ],
+                "answer": 0,
+                "explain": "Shape and displacement."
+              }
+            ]
+          },
+          "extension": "Make an egg float halfway down a glass using salt water and fresh water layers."
+        },
+        {
+          "slug": "science-1-4-mixtures-reactions",
+          "title": "Mix It or Make It New?",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "mixtures",
+            "chemical_reactions",
+            "reversible_change",
+            "fair_test"
+          ],
+          "interest_tags": [
+            "food",
+            "volcanoes"
+          ],
+          "prerequisites": [
+            "science-1-1-fair-test",
+            "science-1-2-states-of-matter"
+          ],
+          "spark": {
+            "hook": "Stir sand into water and you can get the sand back. Bake a cake and you can never get the eggs back. What's the difference?",
+            "concept": "In a mixture, things are just mixed together and can be separated again: trail mix, sand and water, salt water (evaporate the water to get the salt). In a chemical reaction, a brand-new substance forms: baking a cake, rusting iron, baking soda fizzing with vinegar. Clues to a reaction: new gas bubbles, a color change, heat or light, a new smell. Melting chocolate is reversible; burning toast is not.",
+            "narration": "Some changes can be undone, like melting chocolate. Others make something totally new, like baking a cake. Scientists look for clues: bubbles, color changes and heat. Let's be chemistry detectives!",
+            "parent_tip": "Do the baking soda and vinegar fizz in a cup on a tray. Ask: is the fizz a new substance? (Yes, a gas called carbon dioxide.)"
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "sort",
+                "prompt": "Mixture or new substance?",
+                "buckets": [
+                  {
+                    "label": "Mixture (can separate)",
+                    "items": [
+                      "Salad",
+                      "Sand and iron filings"
+                    ]
+                  },
+                  {
+                    "label": "New substance (reaction)",
+                    "items": [
+                      "Baking a cake",
+                      "A rusty nail"
+                    ]
+                  }
+                ],
+                "explain": "Reactions make something new that can't easily be undone."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which are signs of a chemical reaction?",
+                "choices": [
+                  "New gas bubbles, a color change, heat or light",
+                  "Just changing shape"
+                ],
+                "answer": 0,
+                "explain": "Changing shape alone is not a reaction."
+              },
+              {
+                "kind": "choice",
+                "prompt": "How could you get the salt back out of salt water?",
+                "choices": [
+                  "Let the water evaporate",
+                  "Use a magnet",
+                  "Freeze it"
+                ],
+                "answer": 0,
+                "explain": "The water leaves as gas; salt stays behind."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Melting chocolate is…",
+                "choices": [
+                  "Reversible (it can harden again)",
+                  "Irreversible"
+                ],
+                "answer": 0,
+                "explain": "Cool it and it's solid chocolate again."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Burning toast is…",
+                "choices": [
+                  "Irreversible",
+                  "Reversible"
+                ],
+                "answer": 0,
+                "explain": "You can't un-burn toast."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-1-5-oobleck",
+          "title": "Stretch: Is Oobleck a Solid or a Liquid?",
+          "difficulty": 5,
+          "is_core": false,
+          "minutes": 15,
+          "xp": 20,
+          "concept_tags": [
+            "states_of_matter",
+            "non_newtonian",
+            "classification"
+          ],
+          "interest_tags": [
+            "slime",
+            "food"
+          ],
+          "prerequisites": [
+            "science-1-2-states-of-matter"
+          ],
+          "spark": {
+            "hook": "Mix 2 cups of cornstarch with 1 cup of water. Punch it and it's hard. Let your hand rest and it sinks right in. Is it a solid or a liquid?",
+            "concept": "Some materials break the simple rules. Oobleck behaves like a solid when you push it hard and fast (the cornstarch grains jam together) and like a liquid when you move slowly (the grains slide past each other). Scientists call it non-Newtonian. Real science is full of things that don't fit neat categories, so we describe how they behave instead.",
+            "narration": "Oobleck is a rule-breaker! Squeeze it fast and it's hard as a rock. Let go and it melts through your fingers. Let's investigate.",
+            "parent_tip": "Offered when science is accelerating. Messy but unforgettable; use a tray. Don't pour leftovers down the sink."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "When you squeeze oobleck quickly in your fist, it acts like a…",
+                "choices": [
+                  "Solid",
+                  "Gas",
+                  "Liquid"
+                ],
+                "answer": 0,
+                "explain": "The grains jam together under fast pressure."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Could you run across a pool of oobleck?",
+                "choices": [
+                  "Yes, if you keep moving fast",
+                  "No, never",
+                  "Only if it's frozen"
+                ],
+                "answer": 0,
+                "explain": "Fast steps make it act solid; stop and you sink."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Invent a useful product made from a material like oobleck. How would it help people?",
+                "look_for": [
+                  "Uses the hard-when-hit property",
+                  "Names who it helps (e.g. helmets, pothole filler)"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Letting your hand rest on oobleck, it acts like a…",
+                "choices": [
+                  "Liquid",
+                  "Solid"
+                ],
+                "answer": 0,
+                "explain": "Slow movement lets grains slide."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-1-osce-foil-boat",
+          "title": "The Foil Boat Engineer",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Cut two 6 × 6 inch squares of aluminium foil. Fill a large bowl with water and have 30 to 50 pennies and a towel ready.",
+          "scenario_prompt": "Say: 'You're a cargo-ship engineer. Fold one foil square into a ship that holds as many pennies as possible. Tell me your hypothesis BEFORE loading. Count the maximum load, then design Version 2 to beat your own record.'",
+          "materials": [
+            "2 squares of aluminium foil (6 × 6 in)",
+            "Large bowl of water",
+            "30 to 50 pennies",
+            "Towel"
+          ],
+          "twist_question": "'What if all the pennies must go on just ONE side of the boat? Why does it tip faster, and how could you redesign the hull to stay balanced?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he connect a wide, hollow shape and trapped air to floating and displacement?",
+              "max": 2,
+              "levels": {
+                "0": "No link between shape and floating.",
+                "1": "Says 'bigger floats' without why.",
+                "2": "Explains that a wide hull pushes aside more water."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did Version 2 improve based on Version 1's failure, and did he explain weight balance in the twist?",
+              "max": 2,
+              "levels": {
+                "0": "V2 is the same or random.",
+                "1": "V2 changed but reasoning unclear.",
+                "2": "V2 fixes the observed failure, and he explains spreading weight evenly."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Clear hypothesis, and named the ONE variable changed between V1 and V2?",
+              "max": 2,
+              "levels": {
+                "0": "No hypothesis.",
+                "1": "Hypothesis without a reason, or several variables changed.",
+                "2": "Clear hypothesis with a reason; one named change."
+              }
+            }
+          ],
+          "extension": "Graph pennies held by V1 and V2 in the app or on paper."
+        },
+        {
+          "slug": "science-1-osce-mystery-substance",
+          "title": "The Mystery Substance Lab (alternate)",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Three unlabelled cups of white powder: salt, sugar and baking soda. Water, vinegar, three spoons and a magnifying glass. Adult supervision; no tasting.",
+          "scenario_prompt": "Say: 'The lab's labels fell off! Design tests to figure out which powder is which. Explain each test before you do it.'",
+          "materials": [
+            "Salt, sugar, baking soda in unlabelled cups",
+            "Water and vinegar",
+            "Spoons and a magnifier"
+          ],
+          "twist_question": "'One more cup is a mix of two powders. How can you tell?' (It fizzes a little with vinegar and also looks crystal-like under the magnifier.)",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he use properties (look, dissolving, fizzing) to identify the powders?",
+              "max": 2,
+              "levels": {
+                "0": "Guessed.",
+                "1": "Identified one powder by testing.",
+                "2": "Identified all three with fair tests."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Could he reason about the mixed cup?",
+              "max": 2,
+              "levels": {
+                "0": "No idea.",
+                "1": "Guessed it's a mix without evidence.",
+                "2": "Used two tests to show two different properties."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain what the vinegar fizz means?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It bubbles.'",
+                "2": "'Bubbles mean a new gas, so baking soda reacted.'"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-2-forces-machines",
+      "title": "Forces, Energy & Simple Machines",
+      "quarter": 2,
+      "summary": "Pushes, pulls, friction and gravity, the six simple machines that multiply our strength, and energy that changes form but never vanishes.",
+      "big_idea": "Machines don't create energy; they trade force for distance. Energy changes form but is never destroyed.",
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "K-PS2-1 Effects of pushes and pulls on motion"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "3-PS2-1 Balanced and unbalanced forces (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "4-PS3-3 Energy changes when objects collide (stretch)"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "K-2-ETS1-2 Develop a sketch or model to show how a shape helps an object function"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-2-1-gravity-friction",
+          "title": "Gravity Pulls, Friction Grips",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 12,
+          "xp": 10,
+          "concept_tags": [
+            "forces",
+            "gravity",
+            "friction",
+            "air_resistance"
+          ],
+          "interest_tags": [
+            "sports",
+            "vehicles"
+          ],
+          "prerequisites": [
+            "science-1-1-fair-test"
+          ],
+          "spark": {
+            "hook": "Why does a soccer ball roll forever on a gym floor but stop quickly on grass? Why can't you walk on ice in socks?",
+            "concept": "A force is a push or a pull. Gravity pulls everything toward the Earth. Friction is the grip between surfaces that slows sliding and rolling: rough surfaces (carpet, grass, rubber soles) have more, smooth ones (ice, polished wood) have less. Air resistance is friction from air: a flat sheet of paper falls slowly, but crumple it into a ball and it drops fast.",
+            "narration": "Gravity pulls everything down. Friction grabs and slows things down. Let's race some balls on different floors and find out who has the most grip!",
+            "parent_tip": "Do the paper-and-book drop: flat paper vs. book, then crumpled paper vs. book."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Why does a ball rolling on carpet stop sooner than on a wooden floor?",
+                "choices": [
+                  "Carpet has more friction",
+                  "Carpet has more gravity"
+                ],
+                "answer": 0,
+                "explain": "Rough surfaces grip more."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Drop a book and a flat sheet of paper together. Which lands first?",
+                "choices": [
+                  "The book; air pushes more on the wide, light paper",
+                  "The paper",
+                  "Always both together"
+                ],
+                "answer": 0,
+                "explain": "Air resistance slows the paper."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which shoes help most on an icy path?",
+                "choices": [
+                  "Bumpy rubber soles",
+                  "Smooth plastic soles"
+                ],
+                "answer": 0,
+                "explain": "More friction, more grip."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Crumple the paper into a ball and drop it with the book. What changed, and why?",
+                "look_for": [
+                  "Notices they land closer together",
+                  "Explains less air pushes on the small ball",
+                  "Mentions gravity pulls both"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "The force that pulls things down is…",
+                "choices": [
+                  "Gravity",
+                  "Friction"
+                ],
+                "answer": 0,
+                "explain": "Gravity pulls toward Earth."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-2-2-simple-machines",
+          "title": "Levers, Ramps and Pulleys",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 12,
+          "concept_tags": [
+            "simple_machines",
+            "levers",
+            "inclined_planes",
+            "pulleys",
+            "force"
+          ],
+          "interest_tags": [
+            "architecture",
+            "castles"
+          ],
+          "prerequisites": [
+            "science-2-1-gravity-friction"
+          ],
+          "spark": {
+            "hook": "How did ancient builders lift stone blocks heavier than cars without engines? With machines so simple you use them every day.",
+            "concept": "A lever is a bar that turns on a point called a fulcrum (seesaw, scissors, bottle opener). The farther from the fulcrum you push, the less force you need. An inclined plane (ramp) lets you lift something with less force by pushing it over a longer distance. A pulley is a wheel with a rope that changes the direction of a pull (flagpole, well bucket). The trade-off is always the same: less force, more distance.",
+            "narration": "Simple machines make work easier. A ramp lets you push instead of lift. A lever lets a small push move something big. But there's a trade: less force means more distance!",
+            "parent_tip": "Build a lever with a ruler and a marker as fulcrum. Move the marker and feel the difference lifting a cup of coins."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "On a seesaw, how can a small child lift a bigger adult?",
+                "choices": [
+                  "Sit farther from the middle (fulcrum)",
+                  "Sit closer to the middle"
+                ],
+                "answer": 0,
+                "explain": "More distance from the fulcrum means more lifting power."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why is it easier to push a heavy box up a long gentle ramp than to lift it straight up?",
+                "choices": [
+                  "You push with less force over a longer distance",
+                  "The box gets lighter"
+                ],
+                "answer": 0,
+                "explain": "The ramp trades force for distance."
+              },
+              {
+                "kind": "sort",
+                "prompt": "Which simple machine?",
+                "buckets": [
+                  {
+                    "label": "Lever",
+                    "items": [
+                      "Bottle opener",
+                      "Seesaw"
+                    ]
+                  },
+                  {
+                    "label": "Inclined plane",
+                    "items": [
+                      "Wheelchair ramp",
+                      "Slide"
+                    ]
+                  },
+                  {
+                    "label": "Pulley",
+                    "items": [
+                      "Flagpole rope",
+                      "Well bucket"
+                    ]
+                  }
+                ],
+                "explain": "Levers pivot, ramps slope, pulleys use a wheel and rope."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Where is the fulcrum on a pair of scissors?",
+                "choices": [
+                  "The screw in the middle",
+                  "The tips",
+                  "The handles"
+                ],
+                "answer": 0,
+                "explain": "The blades pivot around the screw."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A ramp is a(n)…",
+                "choices": [
+                  "Inclined plane",
+                  "Pulley"
+                ],
+                "answer": 0,
+                "explain": "A sloped surface."
+              }
+            ]
+          },
+          "extension": "Design a machine using two simple machines together to lift a toy onto a shelf."
+        },
+        {
+          "slug": "science-2-3-energy",
+          "title": "Stored Energy, Moving Energy",
+          "difficulty": 3,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 12,
+          "concept_tags": [
+            "energy",
+            "kinetic",
+            "potential",
+            "energy_transfer"
+          ],
+          "interest_tags": [
+            "theme_parks",
+            "sports"
+          ],
+          "prerequisites": [
+            "science-2-1-gravity-friction"
+          ],
+          "spark": {
+            "hook": "A roller coaster has no engine on its biggest drop. Where does all that speed come from?",
+            "concept": "Potential energy is stored energy: a coaster at the top of a hill, a stretched rubber band, a wound-up toy. Kinetic energy is the energy of motion. As the coaster drops, stored energy turns into motion energy. Energy is never destroyed; it changes form. A bouncing ball bounces lower each time because some energy turns into sound, heat and squish.",
+            "narration": "At the top of the hill, the roller coaster is full of stored energy. Whoosh! Down it goes, and the stored energy turns into speed. Energy never disappears. It just changes form.",
+            "parent_tip": "Drop a ball from different heights and measure bounce height. Real data, real conversation."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A roller coaster car has the most stored (potential) energy…",
+                "choices": [
+                  "at the top of the highest hill",
+                  "at the bottom"
+                ],
+                "answer": 0,
+                "explain": "Height stores energy."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A stretched rubber band has…",
+                "choices": [
+                  "Stored (potential) energy",
+                  "No energy"
+                ],
+                "answer": 0,
+                "explain": "Let go, and it moves."
+              },
+              {
+                "kind": "order",
+                "prompt": "A ball falls from a shelf. Put the moments in order.",
+                "items": [
+                  "Held still on the shelf: all stored energy",
+                  "Falling: stored energy turning into motion",
+                  "Just before the floor: fastest, most motion energy"
+                ],
+                "explain": "Stored energy becomes motion energy as it falls."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Why does a bouncing ball bounce lower each time? Where does the energy go?",
+                "look_for": [
+                  "Says energy changes into other forms",
+                  "Mentions sound, heat or squishing",
+                  "Does not say energy is destroyed"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "A rolling ball has…",
+                "choices": [
+                  "Kinetic (motion) energy",
+                  "Only stored energy"
+                ],
+                "answer": 0,
+                "explain": "Motion = kinetic."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-2-osce-bridge-inspector",
+          "title": "The Bridge Inspector",
+          "minutes": 8,
+          "xp": 25,
+          "setup": "Place two stacks of books 6 inches apart. Give him 10 index cards, 30 cm of tape and a cup of pennies.",
+          "scenario_prompt": "Say: 'The town needs a bridge across the 6-inch river. Build one from these cards and tape. Predict how many pennies it will hold, then test it.'",
+          "materials": [
+            "10 index cards",
+            "Tape",
+            "Pennies",
+            "Books",
+            "Ruler"
+          ],
+          "twist_question": "'Flood season! The river widens to 8 inches. Redesign your bridge to hold at least as many pennies.'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he use shape (folds, beams, arches) to make the cards stronger?",
+              "max": 2,
+              "levels": {
+                "0": "Flat card only.",
+                "1": "Some folding, without a reason.",
+                "2": "Deliberate folds or layers, explaining they resist bending."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did his redesign handle the longer span?",
+              "max": 2,
+              "levels": {
+                "0": "Collapsed with no changes.",
+                "1": "Improved with hints.",
+                "2": "Added supports or stiffer beams on his own."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Could he explain why the new design is stronger?",
+              "max": 2,
+              "levels": {
+                "0": "No explanation.",
+                "1": "'It has more cards.'",
+                "2": "Explains how the shape spreads the pennies' weight."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science-3-earth-ecosystems",
+      "title": "Earth Systems & Ecosystems",
+      "quarter": 3,
+      "summary": "Water that travels in a never-ending loop, food webs where every creature matters, and a planet whose surface slowly moves and wears away.",
+      "big_idea": "Earth is a set of connected systems. Change one part, and the effects ripple through the rest.",
+      "standards": [
+        {
+          "framework": "NGSS",
+          "ref": "2-ESS2-3 Water is found in solid and liquid forms"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-ESS1-1 Earth events can occur quickly or slowly"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "2-ESS2-1 Compare solutions to slow or prevent wind or water changing land"
+        },
+        {
+          "framework": "NGSS",
+          "ref": "5-LS2-1 Movement of matter among plants, animals and decomposers (stretch)"
+        },
+        {
+          "framework": "IB PYP",
+          "ref": "Sharing the planet"
+        }
+      ],
+      "pearls": [
+        {
+          "slug": "science-3-1-water-cycle-weather",
+          "title": "The Never-Ending Water Journey",
+          "difficulty": 2,
+          "is_core": true,
+          "minutes": 13,
+          "xp": 10,
+          "concept_tags": [
+            "water_cycle",
+            "weather",
+            "condensation",
+            "data"
+          ],
+          "interest_tags": [
+            "weather",
+            "ocean"
+          ],
+          "prerequisites": [
+            "science-1-2-states-of-matter"
+          ],
+          "spark": {
+            "hook": "The water in your glass may once have been rain over the Amazon, a dinosaur's drink, or a cloud over the Pacific.",
+            "concept": "The sun heats water, which evaporates into invisible water vapor. High in the cool sky, vapor condenses into tiny droplets that form clouds. When droplets join and get heavy, they fall as precipitation (rain, snow, hail). Water collects in oceans, lakes and the ground, and the loop begins again. Meteorologists predict weather by measuring temperature, rain, wind and clouds, and spotting patterns in the data.",
+            "narration": "Up, up, up goes the water when the sun warms it. It cools into clouds. Then down it comes as rain. And round and round it goes, forever!",
+            "parent_tip": "Start a one-week weather log in a simple spreadsheet together: date, temperature, rain, clouds. It's the data for this chapter's OSCE."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Put the water cycle in order.",
+                "items": [
+                  "Sun heats ocean water (evaporation)",
+                  "Vapor cools into clouds (condensation)",
+                  "Drops fall as rain or snow (precipitation)",
+                  "Water flows back to rivers and seas (collection)"
+                ],
+                "explain": "Evaporation, condensation, precipitation, collection."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Why does a cold glass of lemonade get wet on the outside?",
+                "choices": [
+                  "Water vapor in the air condenses on the cold glass",
+                  "Lemonade leaks through"
+                ],
+                "answer": 0,
+                "explain": "Cold surfaces turn vapor back into liquid."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Tall, dark, puffy clouds rolling in usually mean…",
+                "choices": [
+                  "A storm might be coming",
+                  "Clear skies all week"
+                ],
+                "answer": 0,
+                "explain": "Those are storm clouds."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which tool measures how much rain fell?",
+                "choices": [
+                  "Rain gauge",
+                  "Thermometer",
+                  "Compass"
+                ],
+                "answer": 0,
+                "explain": "A rain gauge collects and measures rain."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Clouds form by…",
+                "choices": [
+                  "Condensation",
+                  "Evaporation"
+                ],
+                "answer": 0,
+                "explain": "Vapor cools into droplets."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-3-2-food-webs",
+          "title": "Food Webs & Trophic Cascades",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 15,
+          "xp": 15,
+          "concept_tags": [
+            "ecosystems",
+            "food_webs",
+            "systems_thinking",
+            "decomposers"
+          ],
+          "interest_tags": [
+            "animals",
+            "nature"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "When wolves returned to Yellowstone, rivers changed shape. How can an animal change a river?",
+            "concept": "Energy flows from the sun to plants (producers), to animals that eat plants (herbivores), to animals that eat animals (carnivores). Decomposers (mushrooms, worms, bacteria) recycle dead things back into soil. Real ecosystems are webs, not chains: remove one creature and the effects ripple. With wolves back, elk avoided riverbanks, willows regrew, beavers returned and their dams reshaped streams. That ripple is a trophic cascade.",
+            "narration": "The sun feeds the grass. The grass feeds the rabbit. The rabbit feeds the fox. But nature is a web, not a line. Pull one string and the whole web wiggles!",
+            "parent_tip": "Build a web with yarn: each family member is a creature holding strings. 'Remove' one and see who feels the tug."
+          },
+          "check": {
+            "type": "drag_drop",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "order",
+                "prompt": "Order this food chain from the sun to the top predator.",
+                "items": [
+                  "Sun",
+                  "Grass",
+                  "Rabbit",
+                  "Fox"
+                ],
+                "explain": "Energy flows from the sun upward."
+              },
+              {
+                "kind": "choice",
+                "prompt": "If all the frogs in a pond disappeared, what might happen to the insects they eat?",
+                "choices": [
+                  "Insects could increase a lot",
+                  "Insects would vanish too"
+                ],
+                "answer": 0,
+                "explain": "Fewer predators, more prey."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Wolves eat deer, and deer eat young saplings. If all the wolves disappear, what happens to the forest over 10 years?",
+                "choices": [
+                  "Deer boom, saplings get eaten, the forest thins",
+                  "Nothing changes",
+                  "The forest grows faster"
+                ],
+                "answer": 0,
+                "explain": "A trophic cascade: losing a predator ripples down."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which is a decomposer?",
+                "choices": [
+                  "Mushroom",
+                  "Hawk",
+                  "Deer"
+                ],
+                "answer": 0,
+                "explain": "Fungi break down dead material."
+              },
+              {
+                "kind": "voice",
+                "prompt": "Pick an animal you love. What does it eat, what eats it, and what would change if it disappeared?",
+                "look_for": [
+                  "Names food and predator correctly",
+                  "Describes at least one ripple effect",
+                  "Uses words like producer, consumer or decomposer"
+                ]
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Plants are called producers because…",
+                "choices": [
+                  "they make food from sunlight",
+                  "they eat animals"
+                ],
+                "answer": 0,
+                "explain": "Photosynthesis."
+              }
+            ]
+          }
+        },
+        {
+          "slug": "science-3-3-plates-erosion",
+          "title": "Moving Plates, Wearing Rock",
+          "difficulty": 4,
+          "is_core": true,
+          "minutes": 14,
+          "xp": 15,
+          "concept_tags": [
+            "plate_tectonics",
+            "erosion",
+            "earthquakes",
+            "volcanoes"
+          ],
+          "interest_tags": [
+            "volcanoes",
+            "dinosaurs"
+          ],
+          "prerequisites": [],
+          "spark": {
+            "hook": "The ground under California is creeping northwest about as fast as your fingernails grow. One day, millions of years from now, Los Angeles will be next to San Francisco.",
+            "concept": "Earth's outer shell is cracked into giant plates that slowly move. Where plates meet, they can crash (making mountains), pull apart (letting lava rise) or grind past each other (causing earthquakes, like the San Andreas Fault). Meanwhile wind, water and ice wear rock down and carry it away: erosion. Some Earth changes are fast (earthquakes, landslides); others take millions of years (canyons).",
+            "narration": "The Earth's crust is like a cracked eggshell, and the pieces are always slowly moving. Where they bump, we get earthquakes and volcanoes. And rivers slowly carve canyons, grain by grain.",
+            "parent_tip": "Model plates with graham crackers on frosting: push together, pull apart, slide past."
+          },
+          "check": {
+            "type": "multiple_choice",
+            "pass_percent": 75,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Earth's outer shell is broken into giant pieces called…",
+                "choices": [
+                  "Plates",
+                  "Tiles",
+                  "Bricks"
+                ],
+                "answer": 0,
+                "explain": "Tectonic plates."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Many earthquakes and volcanoes happen…",
+                "choices": [
+                  "Where plates meet",
+                  "Evenly everywhere"
+                ],
+                "answer": 0,
+                "explain": "Plate edges are where the action is."
+              },
+              {
+                "kind": "choice",
+                "prompt": "A river slowly carving a deep canyon over millions of years is…",
+                "choices": [
+                  "Erosion",
+                  "Condensation"
+                ],
+                "answer": 0,
+                "explain": "Water wearing rock away."
+              },
+              {
+                "kind": "choice",
+                "prompt": "Which slows erosion on a hillside?",
+                "choices": [
+                  "Planting grass and trees",
+                  "Removing all plants"
+                ],
+                "answer": 0,
+                "explain": "Roots hold soil in place."
+              }
+            ]
+          },
+          "review": {
+            "minutes": 5,
+            "items": [
+              {
+                "kind": "choice",
+                "prompt": "Which Earth change happens fast?",
+                "choices": [
+                  "An earthquake",
+                  "Carving a canyon"
+                ],
+                "answer": 0,
+                "explain": "Seconds versus millions of years."
+              }
+            ]
+          }
+        }
+      ],
+      "osce_stations": [
+        {
+          "slug": "science-3-osce-weather-reporter",
+          "title": "The Weather Reporter",
+          "minutes": 6,
+          "xp": 25,
+          "setup": "Use his one-week weather log (window thermometer, a jar rain gauge, cloud sketches) entered in a simple spreadsheet or chart. Set up a 'news desk'.",
+          "scenario_prompt": "Say: 'You're live on the Channel 7 weather report! Show the audience this week's chart, describe the pattern, and give tomorrow's forecast with a reason.'",
+          "materials": [
+            "His weather log (paper or spreadsheet chart)",
+            "A thermometer and a jar rain gauge",
+            "A 'news desk'"
+          ],
+          "twist_question": "'Breaking news: a cold front arrives tonight! What changes in your forecast, and why?'",
+          "rubric": [
+            {
+              "key": "concept",
+              "label": "Conceptual Accuracy",
+              "prompt": "Did he read the chart correctly and use weather vocabulary?",
+              "max": 2,
+              "levels": {
+                "0": "Misread the data.",
+                "1": "Read it with help.",
+                "2": "Read the chart correctly and used words like condensation, precipitation, temperature."
+              }
+            },
+            {
+              "key": "transfer",
+              "label": "Real-World Transfer",
+              "prompt": "Did he adjust the forecast for the cold front?",
+              "max": 2,
+              "levels": {
+                "0": "No change.",
+                "1": "Said 'colder' only.",
+                "2": "Predicted colder temperatures and possible rain or clouds, with a reason."
+              }
+            },
+            {
+              "key": "articulation",
+              "label": "Articulation",
+              "prompt": "Was the forecast clear and justified with evidence from the data?",
+              "max": 2,
+              "levels": {
+                "0": "No reason given.",
+                "1": "A reason without data.",
+                "2": "Pointed to a pattern in his own data."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
