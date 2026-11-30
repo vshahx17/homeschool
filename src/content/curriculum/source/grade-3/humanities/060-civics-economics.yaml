@@ -4,35 +4,48 @@ qtr: 4
 idea: Local government provides services paid for by taxes. Businesses make choices about production, prices and profit, and citizens shape both.
 std: ['CA HSS: 3.4 Citizenship and government', 'CA HSS: 3.5 Local economy', 'C3: D2.Eco.1.3-5 Choices and opportunity cost', 'C3: D2.Civ.10.3-5 Civic virtues', 'IB PYP: How We Organise Ourselves']
 p:
-- t: Who Runs the City?
-  d: 2
-  tags: [civics, local_government, services]
-  hook: Who fixes potholes, runs the library and decides where the new park goes? Not the President!
-  idea: Cities have a **city council** and **mayor** who make local laws and budgets. Services — police, fire, parks, libraries, roads, water — are paid for by **taxes**. Citizens influence decisions by voting, attending meetings and writing letters.
-  tip: Look up the Foster City council agenda together. Real local issues make civics concrete.
-  q: ['? Who usually decides where a new city park goes? | the President | *the city council | the school principal | a random person :: Local government.', '~ Sort services | Paid by city taxes: library, parks, fire department / Private businesses: grocery store, toy shop, movie theater :: Public vs. private.', '@ Name a change you''d ask the city council for and how you''d ask. | A local issue | A method (letter, meeting) | A reason']
-  r: ['? Taxes pay for | *public services like roads and schools | toys | private houses | vacations :: Shared services.']
-  id: who-runs-city
-- t: Producers, Consumers & Profit
+- t: How a Town Makes a Decision
+  id: town-decision
   d: 3
-  tags: [economics, production, profit]
-  int: [food, markets]
-  hook: A lemonade stand sells 40 cups at $1 each. Is that $40 profit? Not so fast!
-  idea: '**Producers** make goods or services; **consumers** buy them. **Revenue** is money in; **costs** are money out (lemons, sugar, cups). **Profit = revenue − costs.** Businesses decide what to make, how, and at what price.'
-  cpa: [Run a real or pretend lemonade stand with play money., 'Make a table: costs, sales, profit.', Profit = $40 − $15 = $25.]
-  tip: A real stand on a sunny day is the best economics lesson there is.
-  q: ['# Revenue $60, costs $22. Profit? = 38 :: 60 − 22.', '? A baker selling bread is a | consumer | *producer | tax | voter :: Makes goods.', '? To increase profit, a business could | *lower costs or sell more | give everything away | raise costs | close :: Revenue up or costs down.']
-  r: ['# Sold 25 cookies at $2. Ingredients cost $15. Profit? = 35 :: 50 − 15.']
-  id: producers-consumers-profit
-- t: Being a Responsible Citizen
+  m: 15
+  tags: [civics, local_government, budget, public_participation, decision_making]
+  int: [community]
+  hook: 'Your town has money for ONE big project next year: a new skate park, a library upgrade, or fixing old roads. Who decides, and how could you have a say?'
+  idea: 'Local government makes decisions in **public**. Someone **proposes** an idea (a resident, a council member, a city department). City staff study the **costs and benefits**. The **city council** holds a **public meeting** where anyone can speak during **public comment**. Then the council **votes**, and the **mayor** or city manager carries it out. Every town has a **budget**: a plan for spending tax money. Money is **limited**, so choosing one project means **not** choosing another (opportunity cost). Residents can **vote**, **speak at meetings**, **write letters** and **sign petitions**.'
+  k: ['Your town makes big choices in public, and kids can speak up too! Let''s see how.', 'ask: Your town can afford only one: a skate park, a library upgrade, or road repairs. Which would you pick, and why?', 'do: Hold a family "council meeting". Each person gets one minute of public comment for their project.', 'do: Now vote. Write down the result.', 'ask: What did the town give up by choosing that project? That''s the opportunity cost!', 'do: Find your real city council''s website with your grown-up. When is the next meeting?']
+  cpa: [Family council meeting with public comment and a vote., 'Flowchart: proposal → study → public comment → vote → action.', Limited budget → choices → opportunity cost.]
+  tip: Many city councils stream meetings online; watch 5 minutes of public comment together. Builds on Grade 2 levels of government. CA HSS 3.4.4.
+  pre: ['humanities:levels-of-government']
+  q: ['> Put the steps in order. | Someone proposes an idea | Staff study costs and benefits | Residents speak at a public meeting | The council votes | The city carries it out :: Proposal to action.', '? What is a city budget? | *A plan for how the town spends its money | A list of all residents | A kind of law about pets :: A spending plan.', '? Why can''t the town build every project? | *Money is limited, so it must choose | Projects are illegal | Nobody wants them :: Scarcity. ;; What is limited?', '? Which is a way a kid can take part? | *Speak during public comment or write a letter to the council | Vote in city elections | Nothing at all :: Kids can speak up.', '@ Write a 3-sentence public comment for a project you care about. | States the project | Gives a reason with a fact | Asks the council to act']
+  r: ['? During public comment, residents… | *Share their views with the council | Count the votes :: Speak up.']
+- t: 'Our Local Economy: Goods, Services & Jobs'
+  id: local-economy
   d: 3
-  tags: [civics, rights, responsibilities]
-  hook: You have the right to use the park. Do you also have a responsibility to it?
-  idea: '**Rights** are freedoms (speech, safety, education). **Responsibilities** are duties (follow laws, respect others, care for shared spaces, stay informed). Communities work when people do both. Heroes like Cesar Chavez organised peacefully to change unfair rules.'
-  tip: Do a family service project (park cleanup) and talk about responsibility afterwards.
-  q: ['~ Sort | Rights: speaking freely, going to school / Responsibilities: following laws, picking up litter :: Freedoms vs. duties.', '? Cesar Chavez worked to | *improve farmworkers'' lives peacefully | build roads | invent computers | lead an army :: Labour rights.', '@ Describe a responsibility that comes with one of your rights. | Names a right | Matching responsibility | Example']
-  r: ['? Voting is both a right and a | punishment | *responsibility | tax | law :: Civic duty.']
-  id: being-responsible-citizen
+  m: 14
+  tags: [economics, goods_services, resources, local_economy, specialization]
+  int: [community, business]
+  hook: Walk down your nearest shopping street. One shop sells bread. Another cuts hair. Another fixes teeth. Which ones sell things you can hold?
+  idea: '**Goods** are things you can hold (bread, bikes). **Services** are jobs people do for you (haircuts, teaching, fixing pipes). Making them takes **resources**: **natural resources** (water, land, trees), **human resources** (workers and their skills), and **capital resources** (tools, machines, buildings). People **specialize**: each does one kind of work well, then **trades** money for what others make. When you spend money at a local shop, the owner pays workers, who spend at other shops: money **circulates** through the community.'
+  k: [Your neighbourhood is a busy economy! Let's map it., 'do: Walk or think through your local shops. List five businesses.', 'ask: Which ones sell goods you can hold? Which sell services people do for you?', 'do: Pick one business, like a bakery. List its natural resources, human resources and capital resources.', 'ask: When you buy bread, where does your money go next?', Money moves from person to person through the town. That's how a local economy stays alive!]
+  cpa: [Map local businesses and colour-code goods and services., 'Resource chart for one business: natural, human, capital.', 'Money circle: customer → shop → worker → another shop.']
+  tip: 'Interview a local shop owner if you can: ''What resources do you need? What''s hardest?'' Builds on Grade 2 producers and profit. CA HSS 3.5.'
+  pre: ['humanities:farm-to-table', 'humanities:spend-save-share-invest']
+  q: ['~ Good or service? | Good: A loaf of bread, A bicycle / Service: A haircut, A dentist checkup :: Can you hold it?', '? An oven in a bakery is a… | Natural resource | Human resource | *Capital resource :: Tools and machines. ;; Is it from nature, a person, or a tool?', '? A baker''s skill is a… | *Human resource | Natural resource :: Workers and skills.', '? Why do people specialize in one kind of work? | *They get very good at it and trade for other things | It''s the law | They don''t like other jobs :: Specialization and trade.', '@ Choose a local business and describe its goods or services and three resources it uses. | Names goods or services | Names resources of at least two kinds | Explains who its customers are']
+  r: ['? Water and wood are… | *Natural resources | Capital resources :: From nature.']
+- t: Citizens Who Changed Unfair Rules
+  id: citizens-change-rules
+  d: 3
+  m: 14
+  tags: [civics, civic_action, heroes, peaceful_protest, responsibility]
+  int: [community, history]
+  hook: Farm workers in California once picked grapes for very low pay in harsh conditions. A quiet man named Cesar Chavez helped change that, without ever throwing a punch. How?
+  idea: 'Citizens have a **responsibility** to work for fairness. **Cesar Chavez** and **Dolores Huerta** organised farm workers into a **union** in the 1960s. They used **peaceful** tools: **marches**, **strikes** (stopping work), and a **boycott** (asking people not to buy grapes until workers were treated fairly). Millions joined, and growers agreed to better pay and conditions. Dolores Huerta''s motto was "**Sí, se puede**" (Yes, it can be done). Today citizens use **petitions**, **letters**, **voting** and **peaceful protest** to change rules.'
+  k: ['Ordinary people can change unfair rules, peacefully. Let''s meet two who did!', Farm workers once picked grapes in hot fields for very little pay. Cesar Chavez and Dolores Huerta organised them to work together., 'ask: If one worker complains, the boss might not listen. What changes if thousands complain together?', They asked people everywhere not to buy grapes until workers were treated fairly. That's a boycott!, 'do: Think of a rule at school or in your town that you''d like to change. Write a short petition and ask family to sign it.', 'ask: Which peaceful tools could you use: a letter, a petition, a speech or a vote?']
+  cpa: [Write and circulate a family petition for a real change., 'Chart of peaceful tools: march, strike, boycott, petition, letter, vote.', Problem → organise → peaceful action → change.]
+  tip: Cesar Chavez Day is March 31 in California. Builds on Grade 2 rights and responsibilities and heroes. CA HSS 3.4.6.
+  pre: ['humanities:leaders-for-fairness']
+  q: ['? What is a boycott? | *Choosing not to buy something until a problem is fixed | A kind of grape | A big party :: Peaceful pressure.', '? How did Cesar Chavez and Dolores Huerta work for change? | *With peaceful marches, strikes and boycotts | With an army | By staying quiet :: Peaceful organising. ;; Did they fight?', '? Why does working together make citizens stronger? | *Many voices are harder to ignore | One person is always enough :: Organising.', '? What does "Sí, se puede" mean? | *Yes, it can be done | Stop working | Buy grapes :: A motto of hope.', '@ Describe a fair rule you''d like to change and two peaceful ways to work for it. | Names a real problem | Names two peaceful tools | Explains how they might help']
+  r: ['? A petition is… | *A written request signed by many people | A type of vote by the council :: Collect signatures.']
 o:
 - t: The Pop-Up Market Business Plan
   set: Provide play money and a price sheet for supplies (cups $0.10, lemons $0.25 each, sugar $2/bag).

@@ -5,7 +5,7 @@
   "approach": "Year 3 of the path (advanced Grade 4–5 scope). From the Renaissance and the Age of Exploration to California's story and the founding of the United States, read through primary sources, maps and multiple perspectives; civics and economics become working systems he can model. Aligned to the California History–Social Science framework (Grades 4–5), the C3 inquiry arc, Cambridge Primary Global Perspectives and IB PYP transdisciplinary themes, with gifted extensions from National History Day, Junior Great Books discussion and Model UN.",
   "chapters": [
     {
-      "slug": "humanities-17-renaissance",
+      "slug": "humanities-18-renaissance",
       "title": "The Renaissance & the Printing Press",
       "summary": "A Rebirth of Ideas. Leonardo, Michelangelo & Perspective. Gutenberg Changes Everything. Science Revolution Begins.",
       "big_idea": "After the medieval period, Europeans rediscovered Greek and Roman learning, mixed it with ideas from the Islamic world, and asked new questions. The printing press spread those ideas faster than ever before.",
@@ -38,7 +38,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-17-1-rebirth-ideas",
+          "slug": "humanities-18-1-rebirth-ideas",
           "title": "A Rebirth of Ideas",
           "difficulty": 3,
           "is_core": true,
@@ -127,7 +127,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-17-2-leonardo-michelangelo-perspective",
+          "slug": "humanities-18-2-leonardo-michelangelo-perspective",
           "title": "Leonardo, Michelangelo & Perspective",
           "difficulty": 3,
           "is_core": true,
@@ -143,7 +143,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-17-1-rebirth-ideas"
+            "humanities-18-1-rebirth-ideas"
           ],
           "spark": {
             "hook": "Leonardo da Vinci filled thousands of notebook pages with flying machines, anatomy and mirror writing. Was he an artist or a scientist?",
@@ -215,7 +215,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-17-3-gutenberg-changes-everything",
+          "slug": "humanities-18-3-gutenberg-changes-everything",
           "title": "Gutenberg Changes Everything",
           "difficulty": 3,
           "is_core": true,
@@ -231,7 +231,7 @@
             "reading"
           ],
           "prerequisites": [
-            "humanities-17-2-leonardo-michelangelo-perspective"
+            "humanities-18-2-leonardo-michelangelo-perspective"
           ],
           "spark": {
             "hook": "Before 1450, a single book could take a monk a year to copy by hand. What happens to the world when books suddenly cost far less?",
@@ -300,7 +300,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-17-4-science-revolution-begins",
+          "slug": "humanities-18-4-science-revolution-begins",
           "title": "Science Revolution Begins",
           "difficulty": 4,
           "is_core": false,
@@ -316,7 +316,7 @@
             "debate"
           ],
           "prerequisites": [
-            "humanities-17-3-gutenberg-changes-everything"
+            "humanities-18-3-gutenberg-changes-everything"
           ],
           "spark": {
             "hook": "For centuries people believed the Sun circled the Earth. Then Galileo pointed a telescope at Jupiter and saw moons orbiting it. Why was that dangerous?",
@@ -385,7 +385,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-17-osce-renaissance-museum-curator",
+          "slug": "humanities-18-osce-renaissance-museum-curator",
           "title": "The Renaissance Museum Curator",
           "minutes": 10,
           "xp": 25,
@@ -436,7 +436,7 @@
       ]
     },
     {
-      "slug": "humanities-18-age-of-exploration",
+      "slug": "humanities-19-age-of-exploration",
       "title": "The Age of Exploration",
       "summary": "Why Explore?. Voyages That Connected the World. The Columbian Exchange. Perspectives on Encounter.",
       "big_idea": "From the 1400s, European sailors searched for sea routes to Asian trade. Their voyages connected the world, causing the Columbian Exchange of plants, animals and ideas, and devastating consequences for Indigenous peoples through disease, conquest and enslavement.",
@@ -469,7 +469,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-18-1-why-explore",
+          "slug": "humanities-19-1-why-explore",
           "title": "Why Explore?",
           "difficulty": 3,
           "is_core": true,
@@ -569,7 +569,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-18-2-voyages-that-connected-world",
+          "slug": "humanities-19-2-voyages-that-connected-world",
           "title": "Voyages That Connected the World",
           "difficulty": 3,
           "is_core": true,
@@ -586,7 +586,7 @@
             "adventure"
           ],
           "prerequisites": [
-            "humanities-18-1-why-explore"
+            "humanities-19-1-why-explore"
           ],
           "spark": {
             "hook": "Columbus thought he had reached Asia. He died believing it. How could someone be so wrong about where they were?",
@@ -660,7 +660,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-18-3-columbian-exchange",
+          "slug": "humanities-19-3-columbian-exchange",
           "title": "The Columbian Exchange",
           "difficulty": 4,
           "is_core": true,
@@ -676,7 +676,7 @@
             "animals"
           ],
           "prerequisites": [
-            "humanities-18-2-voyages-that-connected-world"
+            "humanities-19-2-voyages-that-connected-world"
           ],
           "spark": {
             "hook": "Italian food without tomatoes, Irish food without potatoes, and Mexico without horses. Before 1492, all were true. Why?",
@@ -761,7 +761,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-18-4-perspectives-encounter",
+          "slug": "humanities-19-4-perspectives-encounter",
           "title": "Perspectives on Encounter",
           "difficulty": 4,
           "is_core": false,
@@ -777,7 +777,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-18-3-columbian-exchange"
+            "humanities-19-3-columbian-exchange"
           ],
           "spark": {
             "hook": "The same day can be called 'discovery' by one group and 'invasion' by another. Who gets to name history?",
@@ -846,7 +846,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-18-osce-explorers-pitch",
+          "slug": "humanities-19-osce-explorers-pitch",
           "title": "The Explorer's Pitch",
           "minutes": 10,
           "xp": 25,
@@ -898,7 +898,7 @@
       ]
     },
     {
-      "slug": "humanities-19-native-california",
+      "slug": "humanities-20-native-california",
       "title": "Native California",
       "summary": "California's Regions. Peoples of the Land. Trade, Baskets & Knowledge.",
       "big_idea": "California's first peoples formed over a hundred distinct nations, speaking dozens of languages, each adapted to its region, from coast to desert to mountains. They built rich cultures through trade, skilled crafts and careful use of the land, and their communities continue today.",
@@ -931,7 +931,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-19-1-californias-regions",
+          "slug": "humanities-20-1-californias-regions",
           "title": "California's Regions",
           "difficulty": 3,
           "is_core": true,
@@ -1043,7 +1043,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-19-2-peoples-land",
+          "slug": "humanities-20-2-peoples-land",
           "title": "Peoples of the Land",
           "difficulty": 3,
           "is_core": true,
@@ -1059,7 +1059,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-19-1-californias-regions"
+            "humanities-20-1-californias-regions"
           ],
           "spark": {
             "hook": "The Chumash built plank canoes for the ocean, while the Miwok gathered acorns in the foothills. How did the land decide what people built?",
@@ -1131,7 +1131,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-19-3-trade-baskets-knowledge",
+          "slug": "humanities-20-3-trade-baskets-knowledge",
           "title": "Trade, Baskets & Knowledge",
           "difficulty": 3,
           "is_core": true,
@@ -1147,7 +1147,7 @@
             "nature"
           ],
           "prerequisites": [
-            "humanities-19-2-peoples-land"
+            "humanities-20-2-peoples-land"
           ],
           "spark": {
             "hook": "Pomo baskets are woven so tightly they can hold water, and some are smaller than a fingernail. What does that tell you about the people who made them?",
@@ -1224,7 +1224,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-19-osce-living-map",
+          "slug": "humanities-20-osce-living-map",
           "title": "The Living Map",
           "minutes": 10,
           "xp": 25,
@@ -1276,7 +1276,7 @@
       ]
     },
     {
-      "slug": "humanities-20-gold-rush",
+      "slug": "humanities-21-gold-rush",
       "title": "Missions, Ranchos & the Gold Rush",
       "summary": "Missions & Their Impact. Mexican California & Ranchos. Gold!. Statehood, Railroads & Immigrants.",
       "big_idea": "Spain built missions and presidios in California, changing Indigenous life profoundly. Mexico's rancho era followed, then the 1848 Gold Rush brought people from around the world and led quickly to statehood in 1850.",
@@ -1313,7 +1313,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-20-1-missions-their-impact",
+          "slug": "humanities-21-1-missions-their-impact",
           "title": "Missions & Their Impact",
           "difficulty": 4,
           "is_core": true,
@@ -1394,7 +1394,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-20-2-mexican-california-ranchos",
+          "slug": "humanities-21-2-mexican-california-ranchos",
           "title": "Mexican California & Ranchos",
           "difficulty": 3,
           "is_core": true,
@@ -1410,7 +1410,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-20-1-missions-their-impact"
+            "humanities-21-1-missions-their-impact"
           ],
           "spark": {
             "hook": "In the 1830s, California's 'money' was cowhides, called 'California banknotes'. How does leather become money?",
@@ -1484,7 +1484,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-20-3-gold",
+          "slug": "humanities-21-3-gold",
           "title": "Gold!",
           "difficulty": 3,
           "is_core": true,
@@ -1500,7 +1500,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-20-2-mexican-california-ranchos"
+            "humanities-21-2-mexican-california-ranchos"
           ],
           "spark": {
             "hook": "In January 1848 a carpenter spotted shiny flakes at Sutter's Mill. Within two years, San Francisco grew from about 1,000 to over 25,000 people. What happened?",
@@ -1569,7 +1569,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-20-4-statehood-railroads-immigrants",
+          "slug": "humanities-21-4-statehood-railroads-immigrants",
           "title": "Statehood, Railroads & Immigrants",
           "difficulty": 4,
           "is_core": false,
@@ -1585,7 +1585,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-20-3-gold"
+            "humanities-21-3-gold"
           ],
           "spark": {
             "hook": "In 1869, a golden spike connected two railroad lines in Utah. A trip from New York to California went from about 6 months to about a week. Who built it?",
@@ -1654,7 +1654,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-20-osce-gold-rush-ledger",
+          "slug": "humanities-21-osce-gold-rush-ledger",
           "title": "The Gold Rush Ledger",
           "minutes": 10,
           "xp": 25,
@@ -1706,7 +1706,7 @@
       ]
     },
     {
-      "slug": "humanities-21-american-revolution",
+      "slug": "humanities-22-american-revolution",
       "title": "Revolution & a New Nation",
       "summary": "Thirteen Colonies. No Taxation Without Representation. The Declaration of Independence. Winning the War.",
       "big_idea": "Thirteen British colonies protested taxation without representation, declared independence in 1776 with a statement of universal rights, and won a revolutionary war. The ideals were bold, though they did not yet apply to everyone.",
@@ -1747,7 +1747,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-21-1-thirteen-colonies",
+          "slug": "humanities-22-1-thirteen-colonies",
           "title": "Thirteen Colonies",
           "difficulty": 3,
           "is_core": true,
@@ -1846,7 +1846,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-21-2-no-taxation-without-representation",
+          "slug": "humanities-22-2-no-taxation-without-representation",
           "title": "No Taxation Without Representation",
           "difficulty": 4,
           "is_core": true,
@@ -1862,7 +1862,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-21-1-thirteen-colonies"
+            "humanities-22-1-thirteen-colonies"
           ],
           "spark": {
             "hook": "Colonists dumped 342 chests of tea into Boston Harbor. They weren't against tea. What were they really protesting?",
@@ -1936,7 +1936,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-21-3-declaration-independence",
+          "slug": "humanities-22-3-declaration-independence",
           "title": "The Declaration of Independence",
           "difficulty": 4,
           "is_core": true,
@@ -1952,7 +1952,7 @@
             "reading"
           ],
           "prerequisites": [
-            "humanities-21-2-no-taxation-without-representation"
+            "humanities-22-2-no-taxation-without-representation"
           ],
           "spark": {
             "hook": "'All men are created equal.' When Thomas Jefferson wrote those words in 1776, he enslaved more than 600 people over his lifetime. How do we make sense of that?",
@@ -2024,7 +2024,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-21-4-winning-war",
+          "slug": "humanities-22-4-winning-war",
           "title": "Winning the War",
           "difficulty": 4,
           "is_core": false,
@@ -2040,7 +2040,7 @@
             "history"
           ],
           "prerequisites": [
-            "humanities-21-3-declaration-independence"
+            "humanities-22-3-declaration-independence"
           ],
           "spark": {
             "hook": "Britain had the world's strongest navy and army. How did a group of colonies with a brand-new army win?",
@@ -2111,7 +2111,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-21-osce-town-meeting-1774",
+          "slug": "humanities-22-osce-town-meeting-1774",
           "title": "The Town Meeting of 1774",
           "minutes": 10,
           "xp": 25,
@@ -2163,7 +2163,7 @@
       ]
     },
     {
-      "slug": "humanities-22-constitution",
+      "slug": "humanities-23-constitution",
       "title": "How the Constitution Works",
       "summary": "Three Branches. Checks & Balances. The Bill of Rights. Federalism & Your Government.",
       "big_idea": "The Constitution created a government that gets its power from the people and splits that power into three branches that check each other. The Bill of Rights protects individual freedoms, and amendments let the system change.",
@@ -2200,7 +2200,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-22-1-three-branches",
+          "slug": "humanities-23-1-three-branches",
           "title": "Three Branches",
           "difficulty": 3,
           "is_core": true,
@@ -2297,7 +2297,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-22-2-checks-balances",
+          "slug": "humanities-23-2-checks-balances",
           "title": "Checks & Balances",
           "difficulty": 4,
           "is_core": true,
@@ -2313,7 +2313,7 @@
             "strategy"
           ],
           "prerequisites": [
-            "humanities-22-1-three-branches"
+            "humanities-23-1-three-branches"
           ],
           "spark": {
             "hook": "The President can say 'no' to a law Congress passes. Then Congress can say 'no' right back. Why build a government that argues with itself?",
@@ -2379,7 +2379,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-22-3-bill-rights",
+          "slug": "humanities-23-3-bill-rights",
           "title": "The Bill of Rights",
           "difficulty": 3,
           "is_core": true,
@@ -2395,7 +2395,7 @@
             "reading"
           ],
           "prerequisites": [
-            "humanities-22-2-checks-balances"
+            "humanities-23-2-checks-balances"
           ],
           "spark": {
             "hook": "Some states refused to approve the Constitution until a list of freedoms was added. What rights did they want written down?",
@@ -2464,7 +2464,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-22-4-federalism-your-government",
+          "slug": "humanities-23-4-federalism-your-government",
           "title": "Federalism & Your Government",
           "difficulty": 3,
           "is_core": false,
@@ -2480,7 +2480,7 @@
             "debate"
           ],
           "prerequisites": [
-            "humanities-22-3-bill-rights"
+            "humanities-23-3-bill-rights"
           ],
           "spark": {
             "hook": "Driving licences come from your state, passports from the nation, and stop signs from your city. Why do different governments do different jobs?",
@@ -2565,7 +2565,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-22-osce-constitution-convention",
+          "slug": "humanities-23-osce-constitution-convention",
           "title": "The Constitution Convention",
           "minutes": 10,
           "xp": 25,
@@ -2617,7 +2617,7 @@
       ]
     },
     {
-      "slug": "humanities-23-markets-money",
+      "slug": "humanities-24-markets-money",
       "title": "Markets, Money & Entrepreneurs",
       "summary": "Supply & Demand. Banks, Saving & Interest. Entrepreneurs & Business Plans. Trade & the Global Economy.",
       "big_idea": "Economies run on choices. Prices come from supply and demand, banks pay interest to savers and charge borrowers, and entrepreneurs take risks to create goods and services people want.",
@@ -2658,7 +2658,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-23-1-supply-demand",
+          "slug": "humanities-24-1-supply-demand",
           "title": "Supply & Demand",
           "difficulty": 4,
           "is_core": true,
@@ -2744,7 +2744,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-23-2-banks-saving-interest",
+          "slug": "humanities-24-2-banks-saving-interest",
           "title": "Banks, Saving & Interest",
           "difficulty": 4,
           "is_core": true,
@@ -2761,7 +2761,7 @@
             "math"
           ],
           "prerequisites": [
-            "humanities-23-1-supply-demand"
+            "humanities-24-1-supply-demand"
           ],
           "spark": {
             "hook": "A bank will pay you to keep your money there. Why would a bank give you free money?",
@@ -2824,7 +2824,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-23-3-entrepreneurs-business-plans",
+          "slug": "humanities-24-3-entrepreneurs-business-plans",
           "title": "Entrepreneurs & Business Plans",
           "difficulty": 4,
           "is_core": true,
@@ -2840,7 +2840,7 @@
             "inventing"
           ],
           "prerequisites": [
-            "humanities-23-2-banks-saving-interest"
+            "humanities-24-2-banks-saving-interest"
           ],
           "spark": {
             "hook": "Levi Strauss sold sturdy jeans to gold miners, and they're still sold 170 years later. What makes a business idea work?",
@@ -2906,7 +2906,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-23-4-trade-global-economy",
+          "slug": "humanities-24-4-trade-global-economy",
           "title": "Trade & the Global Economy",
           "difficulty": 4,
           "is_core": false,
@@ -2922,7 +2922,7 @@
             "money"
           ],
           "prerequisites": [
-            "humanities-23-3-entrepreneurs-business-plans"
+            "humanities-24-3-entrepreneurs-business-plans"
           ],
           "spark": {
             "hook": "Your phone may have been designed in California, built with parts from a dozen countries and assembled in Asia. Why not make it all in one place?",
@@ -2991,7 +2991,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-23-osce-market-day-simulation",
+          "slug": "humanities-24-osce-market-day-simulation",
           "title": "The Market Day Simulation",
           "minutes": 10,
           "xp": 25,
@@ -3044,7 +3044,7 @@
       ]
     },
     {
-      "slug": "humanities-24-human-environment",
+      "slug": "humanities-25-human-environment",
       "title": "People, Places & the Environment",
       "summary": "Latitude, Longitude & Map Projections. California's Water Story. Changing the Land. Global Goals Project.",
       "big_idea": "Geographers study why things are where they are. People adapt to and change their environments, and those changes have effects, both helpful and harmful, that we can measure on maps and solve together.",
@@ -3081,7 +3081,7 @@
       ],
       "pearls": [
         {
-          "slug": "humanities-24-1-latitude-longitude-map-projections",
+          "slug": "humanities-25-1-latitude-longitude-map-projections",
           "title": "Latitude, Longitude & Map Projections",
           "difficulty": 4,
           "is_core": true,
@@ -3164,7 +3164,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-24-2-californias-water-story",
+          "slug": "humanities-25-2-californias-water-story",
           "title": "California's Water Story",
           "difficulty": 4,
           "is_core": true,
@@ -3180,7 +3180,7 @@
             "engineering"
           ],
           "prerequisites": [
-            "humanities-24-1-latitude-longitude-map-projections"
+            "humanities-25-1-latitude-longitude-map-projections"
           ],
           "spark": {
             "hook": "Most of California's rain and snow falls in the north, but most people live in the south. How does water get to Los Angeles?",
@@ -3252,7 +3252,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-24-3-changing-land",
+          "slug": "humanities-25-3-changing-land",
           "title": "Changing the Land",
           "difficulty": 3,
           "is_core": true,
@@ -3268,7 +3268,7 @@
             "cities"
           ],
           "prerequisites": [
-            "humanities-24-2-californias-water-story"
+            "humanities-25-2-californias-water-story"
           ],
           "spark": {
             "hook": "Satellite photos show cities spreading like ink drops over 50 years. What happens to the land, animals and water when a city grows?",
@@ -3359,7 +3359,7 @@
           "depth": "full"
         },
         {
-          "slug": "humanities-24-4-global-goals-project",
+          "slug": "humanities-25-4-global-goals-project",
           "title": "Global Goals Project",
           "difficulty": 4,
           "is_core": false,
@@ -3376,7 +3376,7 @@
             "community"
           ],
           "prerequisites": [
-            "humanities-24-3-changing-land"
+            "humanities-25-3-changing-land"
           ],
           "spark": {
             "hook": "World leaders agreed on 17 Global Goals, like 'clean water for all' and 'life below water'. Could a kid help with one?",
@@ -3445,7 +3445,7 @@
       ],
       "osce_stations": [
         {
-          "slug": "humanities-24-osce-town-planners-map",
+          "slug": "humanities-25-osce-town-planners-map",
           "title": "The Town Planner's Map",
           "minutes": 10,
           "xp": 25,

@@ -11,6 +11,7 @@ p:
   hook: In medieval Europe, a farmer gave crops to a knight, the knight served a lord, and the lord served the king. Why would anyone agree to that?
   idea: '**Feudalism** traded land for loyalty and protection: king → lords → knights → peasants. Castles were defensive homes, built with moats, thick walls and towers when raids were common.'
   cpa: [Build a feudal pyramid with blocks (fewest at the top)., Draw a castle and label its defences., Land ↔ loyalty ↔ protection.]
+  k: ["In medieval Europe, everyone had a place on a pyramid!", "do: Draw a pyramid with four levels: king, lords, knights, peasants.", "ask: What did each level give to the level above? What did they get back?", "Kings gave land, lords gave loyalty, knights gave protection, and peasants farmed the land.", "ask: Why were castles built with moats and thick walls?", "do: Design your own castle defence. What would keep invaders out?"]
   tip: Ask what each level gives and gets. Feudalism is a big trade agreement.
   q: ['> Order the feudal pyramid from top | King | Lords | Knights | Peasants :: Fewest at the top.', '? Peasants worked the land in exchange for | gold | *protection and a place to live | votes | education :: Protection.', '? A moat helped a castle by | *making it hard to reach the walls | providing fish only | looking nice | cooling it :: Defence.']
   r: ['? A knight received land from a lord in exchange for | *military service | taxes | crops only | nothing :: Loyalty and service.']
@@ -21,6 +22,7 @@ p:
   int: [space, inventing]
   hook: The word 'algebra' comes from Arabic. So do 'algorithm', 'chemistry' and 'zero' as we use it. Where did they come from?
   idea: During the **Islamic Golden Age** (around 800–1250 CE), scholars in Baghdad's **House of Wisdom** translated Greek and Indian books, and advanced **algebra** (al-Khwarizmi), optics (Ibn al-Haytham), astronomy and medicine. They spread Hindu–Arabic numerals.
+  k: ["In Baghdad, scholars gathered the world's knowledge in one amazing library!", "ask: If books from Greece and India were in different languages, what would scholars need to do?", "They translated them! Then they made new discoveries in maths, medicine and astronomy.", "The word \"algebra\" comes from a book by al-Khwarizmi!", "do: Write 2,026 in Roman numerals (MMXXVI). Then in our digits. Which is easier?", "ask: Our digits travelled from India through Baghdad to Europe. Why did people adopt them?"]
   tip: Show how Roman numerals make multiplication hard, then try it with Hindu–Arabic numerals.
   q: ['? ''Algorithm'' comes from the name of | *al-Khwarizmi | Aristotle | Euclid | Caesar :: The mathematician of Baghdad.', '? The House of Wisdom was in | Rome | *Baghdad | London | Beijing :: Abbasid caliphate.', '? Hindu–Arabic numerals are easier than Roman numerals because | *they use place value and zero | they''re longer | they use letters | they''re older :: Place value.']
   r: ['? Ibn al-Haytham studied | *light and vision | castles | farming | music only :: Optics.']
@@ -31,6 +33,7 @@ p:
   int: [inventing]
   hook: Paper money, gunpowder, the magnetic compass and printing — China had them all centuries before Europe.
   idea: Under the **Tang and Song dynasties**, China invented **movable-type printing**, the **compass** for navigation, **gunpowder**, and **paper money**. Civil service **exams** chose officials by merit, not birth.
+  k: ["China's Tang and Song dynasties invented things that changed the world!", "ask: Remember the four great inventions? Which ones do you still use?", "The Song dynasty also made paper money, and movable type for printing.", "do: Make movable type: write letters on small squares of card. Arrange them to print different words.", "ask: Officials were picked by exams, not by who their parents were. Why might that be fairer?"]
   tip: Make a simple compass with a magnetised needle on a floating cork — and link back to science magnets.
   q: ['? The compass helped sailors because | *it shows direction using Earth''s magnetism | it measures speed | it makes wind | it counts stars :: Navigation.', '? China''s civil service exams chose officials by | birth | *merit | lottery | strength :: Tested knowledge.', '@ Which Chinese invention changed the world most? Give a reason. | Picks one | Reason with effect | Uses an example']
   r: ['? Movable type made it easier to | *print many books | build walls | sail | fight :: Printing.']
@@ -41,6 +44,7 @@ p:
   tags: [medieval, disease, change]
   hook: In the 1340s a plague killed about a third of Europe's people. Afterwards, workers suddenly had more power. Why?
   idea: The **Black Death** spread along trade routes. With fewer workers, survivors could demand **higher wages**, weakening feudalism. Historians study how disasters cause long-term **change**.
+  k: ["A terrible disease spread along trade routes, and it changed the world afterwards.", "ask: How could trade routes help a disease travel far?", "The Black Death killed about one in three people in Europe.", "ask: With fewer workers left, what do you think happened to workers' pay?", "Survivors could ask for more money, and the old feudal pyramid began to crumble.", "do: Draw a cause-and-effect chain: trade → disease spreads → fewer workers → higher pay → feudalism weakens."]
   tip: 'Keep it age-appropriate: focus on cause and effect rather than grim details.'
   q: ['? The plague spread fast along | mountains | *trade routes | deserts only | rivers only :: Ships and caravans.', '? After the plague, workers could ask for more pay because | *workers were scarce | they were richer | kings asked them | they had robots :: Supply and demand.', '@ How can a bad event cause a good change later? | A cause | An effect | Explains the link']
   r: ['? The Black Death weakened | *feudalism | trade forever | the Roman Empire | China''s exams :: Labour changes.']

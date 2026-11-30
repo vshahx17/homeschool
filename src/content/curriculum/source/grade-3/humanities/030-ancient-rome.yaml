@@ -9,26 +9,31 @@ p:
   tags: [rome, republic, empire, government]
   hook: Romans hated kings so much they threw theirs out. 500 years later they had an emperor with even more power. How did that happen?
   idea: The **Roman Republic** elected senators and consuls to represent citizens — a **representative** system. Civil wars and powerful generals (Julius Caesar) ended it; **Augustus** became the first emperor, ruling a huge empire.
+  k: ["Rome started as a republic but ended up with an emperor. How did that happen?", "Remember: in a republic, citizens vote for leaders to make laws.", "ask: What could go wrong if one general became more powerful than the whole government?", "Julius Caesar's power grew, and the republic fell apart. Then Augustus became the first emperor.", "do: Draw two pictures: the Roman Senate voting, and one emperor on a throne.", "ask: Which system gives ordinary citizens more say? Why?"]
   tip: Compare Rome's Senate with today's US Senate. Same name, similar ideas.
   q: ['? In a republic, citizens | *elect representatives | obey a king | all vote on every law | have no say :: Representation.', '? The first Roman emperor was | Julius Caesar | *Augustus | Romulus | Nero :: Augustus, 27 BCE.', '@ Why might a republic be harder to keep than a monarchy? | Needs cooperation | Power struggles | Citizens must participate']
   r: ['? The US government borrowed the idea of a Senate from | Egypt | *Rome | China | Sparta :: The Roman Senate.']
   id: republic-empire
-- t: Roads, Aqueducts & Arches
-  d: 3
-  tags: [rome, engineering, technology]
-  int: [building, engineering]
-  hook: Some Roman roads and bridges are still used after 2,000 years. What did Romans know about building that made things last?
-  idea: Romans mastered the **arch** (spreads weight sideways), **concrete**, and **aqueducts** that carried water downhill for miles using a gentle slope. 80,000 km of roads moved armies, traders and ideas.
-  cpa: [Build an arch from sugar cubes or foam blocks with a keystone., Draw an aqueduct's slope from hills to city., 'Arch: weight pushes outward and down into the pillars.']
-  tip: The sugar-cube arch only stands when the keystone goes in — a great 'aha' moment.
-  q: ['? Aqueducts moved water using | pumps | *gravity on a gentle slope | horses | magic :: Slight downhill slope.', '? The keystone of an arch | *locks the arch so weight spreads to the sides | is decoration | is the lightest stone | is at the bottom :: It holds the arch together.', '? Roman roads helped the empire by | *moving armies and trade quickly | blocking enemies | growing food | collecting rain :: Connection.']
-  r: ['? Romans invented a strong building material called | steel | *concrete | plastic | glass :: Roman concrete.']
-  id: roads-aqueducts-arches
+- t: Why Did Rome Fall?
+  id: why-rome-fell
+  d: 4
+  m: 15
+  tags: [ancient_rome, causation, multiple_causes, historical_thinking]
+  int: [history, mystery]
+  hook: Rome had the best roads, the strongest army and the cleverest engineers. Yet in 476 CE the western half of the empire was gone. How could something so mighty collapse?
+  idea: 'Big events usually have **many causes**, not just one. Historians list causes for the fall of the **Western Roman Empire**: the empire was **too big** to defend and govern; there were **weak and quarrelling leaders** (dozens of emperors in 50 years); **money problems** and high taxes; **invasions** by groups like the Goths and Vandals; and the empire **split** into West and East. The **Eastern** half (the **Byzantine Empire**) lasted another **1,000 years**! Historians weigh which causes mattered **most**, and they don''t always agree.'
+  k: ['Rome was super powerful. So why did it fall? Let''s be historians weighing causes!', 'do: Build a tall tower of blocks. Each block is a strength: army, roads, money, leaders.', 'do: Now pull out the "good leaders" block and the "money" block. What happens to the tower?', 'ask: Did the tower fall because of just one missing block, or several?', 'Historians list many causes: too big to defend, weak leaders, money troubles, invasions and a split in two.', 'ask: Which cause do you think mattered most? Give a reason. Historians disagree too!']
+  cpa: ['Block tower: remove ''causes'' one by one.', Cause-and-effect web with 'Rome falls' in the middle., Many causes → one big event.]
+  tip: The key skill is multiple causation and ranking causes with reasons (C3 D2.His.14.3-5). Mention that the Eastern Empire survived until 1453.
+  pre: [republic-empire]
+  q: ['? Most big historical events have… | One single cause | *Many causes working together | No causes :: Multiple causation. ;; Was it only one thing?', '? Which was a cause of the fall of the Western Roman Empire? | *Invasions by groups like the Goths | Too few roads | The invention of the printing press :: Invasions.', '? What happened to the eastern half of the empire? | It fell first | *It lasted about 1,000 more years as the Byzantine Empire | It became Greece''s king :: The East survived.', '? Why was a huge empire hard to defend? | *Borders were long and armies were far apart | It had no army | It was too small :: Size made defence hard.', '@ Pick the cause you think mattered most and defend it. | Names a cause | Gives a reason | Shows how it connects to other causes']
+  r: ['? Historians who rank causes differently… | *Can both use good evidence | Must be wrong :: History involves argument.']
 - t: Laws for Everyone
   d: 4
   tags: [rome, law, civics]
   hook: In early Rome only rich families knew the laws, so they could twist them. Ordinary people demanded the laws be written down for all to see.
   idea: The **Twelve Tables** (450 BCE) put Roman law in public view. Ideas like **innocent until proven guilty** and the right to present evidence began in Roman law and live on in courts today.
+  k: ["Romans wrote their laws on bronze tablets for everyone to read!", "ask: Remember Hammurabi? Why is it fairer when laws are written in public?", "The Romans' Twelve Tables were displayed in the Forum, so judges couldn't make up rules.", "ask: Have you heard \"innocent until proven guilty\"? What does it mean?", "do: Act out a mini trial: one person accused of eating the last cookie. What evidence do you need?"]
   tip: Discuss a family rule that should be 'written down' so it's fair to everyone.
   q: ['? Why did ordinary Romans want written laws? | *So rules couldn''t be secretly changed | to decorate walls | to learn to read | for fun :: Fairness and transparency.', '? ''Innocent until proven guilty'' means | *the accused is treated as innocent unless evidence proves otherwise | everyone is guilty | judges decide alone | no trials :: Burden of proof.', '@ Write one fair rule for your house and explain why it should be public. | A clear rule | Applies to everyone | Why public matters']
   r: ['? The Twelve Tables were | *Rome''s first written laws | dining tables | temples | maps :: 450 BCE.']

@@ -10,6 +10,7 @@ p:
   int: [travel, maps]
   hook: Greece has so many mountains that walking to the next town could take days, but the sea is everywhere. How would that shape a country?
   idea: Mountains divided Greece into independent **city-states** (polis) like Athens and Sparta, each with its own government and army. The sea made Greeks **traders, sailors and colonists** around the Mediterranean.
+  k: ["Greece is full of mountains and surrounded by sea. Let's see how that shaped its history!", "do: Look at a map of Greece. Trace the mountains and the coastline with your finger.", "ask: If mountains separate every valley, would it be easy for one king to rule them all?", "Instead, each valley had its own city-state, with its own rules and army!", "ask: With the sea all around, what jobs might many Greeks have had?", "do: Draw a mountain map with three city-states in different valleys, and boats on the sea."]
   tip: Use a relief map or Google Earth tilted view to see how mountains split the land.
   q: ['? Mountains in Greece led to | one big empire | *many independent city-states | no farming | flat cities :: Geography divided them.', '? Greeks became great sailors because | *the sea surrounded them | they had no mountains | Rome told them | they disliked land :: Coasts everywhere.', '@ How might living on an island change your daily life? | Trade by sea | Fishing | Isolation or independence']
   r: ['? A polis is a | *Greek city-state | temple | ship | god :: Independent city.']
@@ -19,6 +20,7 @@ p:
   tags: [greece, government, compare_contrast]
   hook: Two neighbours, two completely different ways of life. One trained philosophers; the other trained warriors from age seven.
   idea: '**Athens** valued learning, arts and trade, and invented **direct democracy** (citizens voted on laws, though women, slaves and foreigners couldn''t). **Sparta** was an **oligarchy** focused on military strength and discipline.'
+  k: ["Two Greek city-states, two very different ways of life!", "Athens loved learning, art and trade, and let citizens vote. Sparta trained everyone to be tough soldiers.", "ask: Which city would you rather grow up in? Why?", "do: Make a chart: Athens and Sparta. Compare school, government, and what each city valued.", "ask: In Athens, women and enslaved people couldn't vote. Was Athens fair to everyone?"]
   tip: A two-column chart (school, women, government, army) makes a great debate starter.
   q: ['? In Athenian democracy, who could vote? | everyone | *adult male citizens | only the king | women only :: Limited democracy.', '? Spartan boys began military training at about age | 2 | *7 | 15 | 30 :: The agoge.', '@ Would you rather live in Athens or Sparta? Give two reasons. | Clear choice | Two reasons | Uses facts']
   r: ['? Sparta''s government was mainly | democracy | *oligarchy | anarchy | empire :: Rule by a few.']
@@ -29,6 +31,7 @@ p:
   int: [sports, performing]
   hook: Every time you watch the Olympics, go to the theatre, or ask 'why?', you're using a Greek invention.
   idea: 'Greek **legacies**: democracy, the Olympic Games, theatre (comedy and tragedy), philosophy (Socrates asked questions to find truth), geometry (Euclid), medicine (Hippocrates) and columns in architecture.'
+  k: ["Ancient Greeks gave us things we still use every day!", "ask: Have you heard of the Olympic Games? Where did they begin?", "do: Hunt for Greek gifts: look for columns on buildings, a geometry shape, or a theatre near you.", "Greeks gave us democracy, the Olympics, theatre, geometry, medicine ideas and philosophy.", "ask: Which Greek gift do you think matters most today? Why?"]
   tip: Spot Greek columns on buildings in town. Doric, Ionic, Corinthian — make it a game.
   q: ['? The Socratic method is | memorising | *asking questions to test ideas | voting | building temples :: Questions lead to truth.', '? Which is a Greek legacy? | gunpowder | *the Olympic Games | paper money | the compass :: Olympia, 776 BCE.', '@ Ask me three Socratic questions about ''What makes a good friend?'' | Three questions | Each digs deeper | Open-ended']
   r: ['? Hippocrates is known as the father of | geometry | *medicine | theatre | democracy :: Doctors'' Hippocratic Oath.']

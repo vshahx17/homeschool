@@ -8,23 +8,23 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 
 | Framework family | Chapters mapped |
 | --- | ---: |
-| Cambridge Primary / Lower Secondary | 121 of 125 |
-| IB PYP / MYP | 71 of 125 |
-| Common Core (CCSS) | 65 of 125 |
-| Singapore (Dimensions, MOE syllabi) | 53 of 125 |
-| Gifted programs | 43 of 125 |
-| NGSS | 28 of 125 |
-| Teaching approach notes | 27 of 125 |
-| C3 Social Studies | 24 of 125 |
-| California HSS | 23 of 125 |
-| ISTE | 21 of 125 |
-| CSTA Computer Science | 18 of 125 |
-| Cross-curricular | 2 of 125 |
-| Common Sense Media | 2 of 125 |
-| AI4K12 | 2 of 125 |
-| William & Mary | 1 of 125 |
-| Digital literacy | 1 of 125 |
-| Jump$tart Financial Literacy | 1 of 125 |
+| Cambridge Primary / Lower Secondary | 121 of 126 |
+| IB PYP / MYP | 72 of 126 |
+| Common Core (CCSS) | 65 of 126 |
+| Singapore (Dimensions, MOE syllabi) | 53 of 126 |
+| Gifted programs | 43 of 126 |
+| NGSS | 28 of 126 |
+| Teaching approach notes | 27 of 126 |
+| C3 Social Studies | 25 of 126 |
+| California HSS | 24 of 126 |
+| ISTE | 21 of 126 |
+| CSTA Computer Science | 18 of 126 |
+| Cross-curricular | 2 of 126 |
+| Common Sense Media | 2 of 126 |
+| AI4K12 | 2 of 126 |
+| William & Mary | 1 of 126 |
+| Digital literacy | 1 of 126 |
+| Jump$tart Financial Literacy | 1 of 126 |
 
 ## Math
 
@@ -918,7 +918,16 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **CA HSS**: 3.1 Physical and human geography
 - **Cambridge Primary**: Geography Stage 4
 
-### Grade 3 · Community, Government & Money (`humanities-16-civics-economics`)
+### Grade 3 · Our Community Over Time (`humanities-16-community-over-time`)
+
+- **CA HSS**: 3.2 Describe the American Indian nations in the local region long ago and in the recent past
+- **CA HSS**: 3.3 Draw sequence maps and timelines of local history
+- **CA HSS**: 3.4.3 Know the histories of important local and national landmarks, symbols and essential documents
+- **C3**: D2.His.2.3-5 Compare life in specific historical periods to life today
+- **C3**: D2.Geo.5.3-5 Explain how cultural and environmental characteristics affect the distribution and movement of people
+- **IB PYP**: Where we are in place and time
+
+### Grade 3 · Community, Government & Money (`humanities-17-civics-economics`)
 
 - **CA HSS**: 3.4 Citizenship and government
 - **CA HSS**: 3.5 Local economy
@@ -926,7 +935,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **C3**: D2.Civ.10.3-5 Civic virtues
 - **IB PYP**: How We Organise Ourselves
 
-### Grade 4 · The Renaissance & the Printing Press (`humanities-17-renaissance`)
+### Grade 4 · The Renaissance & the Printing Press (`humanities-18-renaissance`)
 
 - **CA HSS**: 7.8 (enriched) The Renaissance
 - **C3**: D2.His.1.3-5 Events in historical context
@@ -935,7 +944,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Express Ourselves
 - **Gifted**: Junior Great Books shared inquiry
 
-### Grade 4 · The Age of Exploration (`humanities-18-age-of-exploration`)
+### Grade 4 · The Age of Exploration (`humanities-19-age-of-exploration`)
 
 - **CA HSS**: 5.2 Early explorations of the Americas
 - **CA HSS**: 4.2.3 Spanish exploration and colonisation of California
@@ -944,7 +953,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Trade and globalisation
 - **IB PYP**: Where We Are in Place and Time
 
-### Grade 4 · Native California (`humanities-19-native-california`)
+### Grade 4 · Native California (`humanities-20-native-california`)
 
 - **CA HSS**: 4.1 Physical and human geography of California
 - **CA HSS**: 4.2.1 Major nations of California Indians and their use of resources
@@ -953,7 +962,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Culture and diversity
 - **IB PYP**: Sharing the Planet
 
-### Grade 4 · Missions, Ranchos & the Gold Rush (`humanities-20-gold-rush`)
+### Grade 4 · Missions, Ranchos & the Gold Rush (`humanities-21-gold-rush`)
 
 - **CA HSS**: 4.2.4–4.2.8 Missions, presidios, pueblos and the Mexican rancho era
 - **CA HSS**: 4.3 Gold Rush and statehood
@@ -963,7 +972,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 5 Migration
 - **IB PYP**: Where We Are in Place and Time
 
-### Grade 4 · Revolution & a New Nation (`humanities-21-american-revolution`)
+### Grade 4 · Revolution & a New Nation (`humanities-22-american-revolution`)
 
 - **CA HSS**: 5.4 Colonial life
 - **CA HSS**: 5.5 Causes of the American Revolution
@@ -974,7 +983,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: National History Day research process
 
-### Grade 4 · How the Constitution Works (`humanities-22-constitution`)
+### Grade 4 · How the Constitution Works (`humanities-23-constitution`)
 
 - **CA HSS**: 5.7 The US Constitution and Bill of Rights
 - **C3**: D2.Civ.3.3-5 Purposes of rules and laws
@@ -984,7 +993,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **IB PYP**: How We Organise Ourselves
 - **Gifted**: Model UN and mock trial skills
 
-### Grade 4 · Markets, Money & Entrepreneurs (`humanities-23-markets-money`)
+### Grade 4 · Markets, Money & Entrepreneurs (`humanities-24-markets-money`)
 
 - **C3**: D2.Eco.1.3-5 Choices and opportunity costs
 - **C3**: D2.Eco.4.3-5 Markets and prices
@@ -995,7 +1004,7 @@ Every chapter is benchmarked against the national core for its subject (CCSS, NG
 - **Cambridge Primary Global Perspectives**: Stage 6 Trade and economics
 - **IB PYP**: How We Organise Ourselves
 
-### Grade 4 · People, Places & the Environment (`humanities-24-human-environment`)
+### Grade 4 · People, Places & the Environment (`humanities-25-human-environment`)
 
 - **C3**: D2.Geo.2.3-5 Maps and spatial patterns
 - **C3**: D2.Geo.5.3-5 Human-environment interaction

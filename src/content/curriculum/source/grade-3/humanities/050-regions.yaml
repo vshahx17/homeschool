@@ -4,22 +4,27 @@ qtr: 3
 idea: Earth is divided into regions by climate, landforms and human activity. Where people live depends on water, climate and resources.
 std: ['C3: D2.Geo.2.3-5 Use maps to explain relationships', 'C3: D2.Geo.4.3-5 Environmental characteristics and culture', 'CA HSS: 3.1 Physical and human geography', 'Cambridge Primary: Geography Stage 4']
 p:
-- t: Climate Zones of the World
-  d: 2
-  tags: [geography, climate_zones, latitude]
-  int: [travel, nature]
-  hook: Why is Brazil hot all year while Norway has months of darkness? It's about where they sit on the globe.
-  idea: '**Climate zones** follow latitude: **tropical** near the equator, **temperate** in the middle, **polar** near the poles. Mountains, oceans and deserts add twists (high mountains are cold even at the equator).'
-  tip: Shine a flashlight on a ball at an angle. The spread-out light near the poles is weaker.
-  q: ['? The tropics are near the | poles | *equator | Arctic | Antarctic :: Low latitudes.', '? Mount Kilimanjaro has snow despite being near the equator because | *high altitude is cold | it''s in the Arctic | it''s windy | magic :: Temperature drops with height.', '? Foster City is in which zone? | tropical | *temperate | polar | desert only :: Mid-latitudes.']
-  r: ['? Polar regions are cold because sunlight | *hits at a low angle and spreads out | never reaches them | is blocked by snow | is stronger :: Angle of sunlight.']
-  id: climate-zones-world
+- t: How Climate Shapes How People Live
+  id: climate-shapes-living
+  d: 3
+  m: 14
+  tags: [human_geography, climate, culture, adaptation, homes]
+  int: [travel, building, food]
+  hook: In the Arctic some homes are built on stilts. In the desert some walls are thick mud. In rainforests roofs are steep. Why does every place build differently?
+  idea: People **adapt** to their climate (you learned in science where climate zones are). In **hot, dry deserts**, houses have **thick walls** and small windows to keep cool, people wear **loose, light** clothes, and farming needs **irrigation**. In **cold** places, homes are **insulated**, people wear **layers**, and food may be **preserved** for winter. In **rainy tropics**, roofs are **steep** and houses may be **raised** to stay dry. Climate shapes **food, clothing, houses, jobs and festivals**. Technology like heating, air conditioning and irrigation now lets people live in harsher places.
+  k: [People everywhere are clever designers. Let's see how climate shapes their lives!, 'ask: If you lived somewhere really hot and dry, what kind of house would keep you cool?', 'do: Look at pictures of homes from a desert, the Arctic and a rainforest. List one clever design feature for each.', 'ask: Why would a rainforest house have a steep roof? Why might an Arctic house be on stilts?', 'do: Make a chart with columns: Climate, Home, Clothes, Food. Fill in two different places.', 'ask: How has technology, like air conditioning, changed where people can live?']
+  cpa: [Compare photos of homes from three climates; build a model desert house and test it in the sun., 'Chart: Climate | Home | Clothes | Food | Jobs.', Climate → adaptations in daily life.]
+  tip: This builds on the science lesson 'Climates Around the World'. Here the focus is people, not weather data. C3 D2.Geo.4.3-5.
+  pre: ['science:climates-around-world']
+  q: ['? Why do many desert houses have thick walls? | *To keep the inside cool in the heat | To keep out snow | Because they''re cheaper to paint :: Thick walls block heat. ;; What is the problem in a desert?', '? Why might houses in rainy places have steep roofs? | *So rain runs off quickly | To catch more rain | For decoration only :: Shed the water.', '? Which clothing fits a hot, dry desert? | Thick fur coats | *Loose, light-coloured clothes | Rubber boots :: Stay cool and shaded.', '? How has technology changed where people live? | *Heating, AC and irrigation let people live in harsher climates | It hasn''t changed anything :: Technology adapts places.', '@ Choose a climate and describe how people there adapt their homes, clothes and food. | Names the climate | Gives at least two adaptations | Explains why each helps']
+  r: ['? People adapt to their climate through… | *Homes, clothes, food and jobs | Only their names :: Daily life.']
 - t: Why People Live Where They Live
   d: 3
   tags: [geography, settlement, population]
   int: [maps]
   hook: A night-time satellite photo shows lights clustered along coasts and rivers, with dark gaps in deserts and mountains. What explains the pattern?
   idea: People settle near **water**, **flat fertile land**, **mild climates**, **resources** and **trade routes**. Population density maps show crowded cities and empty regions. Technology (irrigation, AC) changes where people can live.
+  k: ["People choose where to live for good reasons. Let's find them!", "do: Look at a population map of the US or the world at night. Where are the bright, crowded places?", "ask: What do many big cities have nearby? Look for rivers, coasts and flat land.", "People settle near water, good farmland, mild weather, resources and trade routes.", "ask: How has technology, like air conditioning or irrigation, changed where people can live?"]
   tip: Look at a night-lights map of Earth together and explain the bright and dark spots.
   q: ['? Most big cities grew near | *coasts and rivers | deserts | ice caps | mountain tops :: Water and trade.', '? Population density means | *how many people live in an area | how tall people are | the number of cities | land size :: People per area.', '@ Why do so many people live in the Bay Area? | Mild climate | Jobs and trade | Coast and bay']
   r: ['? A desert usually has | high density | *low population density | many rivers | snow :: Few people.']
@@ -30,6 +35,7 @@ p:
   tags: [geography, maps, projections]
   hook: On many wall maps, Greenland looks as big as Africa. Africa is actually 14 times larger!
   idea: Flattening a round Earth always **distorts** something. The **Mercator** projection keeps directions for sailors but stretches land near the poles. Equal-area maps keep sizes but warp shapes. Globes are most accurate.
+  k: ["Flattening a round Earth onto paper is impossible to do perfectly!", "do: Draw a face on an orange peel. Peel it and try to lay it flat.", "ask: What happened to the face? Did it stretch or tear?", "Every flat map stretches something. Some maps make Greenland look as big as Africa!", "ask: Africa is actually about 14 times bigger than Greenland. Why is a globe more accurate?"]
   tip: Try peeling an orange and flattening the peel. It tears — that's the projection problem.
   q: ['? On a Mercator map, Greenland looks | *much bigger than it is | smaller than it is | correct | invisible :: Stretched near poles.', '? Mercator maps were designed for | *navigation by sea | measuring area | weather | space :: Constant compass bearings.', '@ Why can''t a flat map be perfect? | Earth is a sphere | Flattening stretches or tears | Trade-offs']
   r: ['? The most accurate model of Earth is | *a globe | a Mercator map | a street map | a photo :: Round like Earth.']
