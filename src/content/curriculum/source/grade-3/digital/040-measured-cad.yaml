@@ -11,6 +11,7 @@ p:
   hook: You design a cap for a marker. It prints beautifully — and doesn't fit. What went wrong?
   idea: Measure with a ruler or **calipers** in **millimeters**. Record every dimension on a sketch. Add **tolerance** (a little extra space, ~0.3–0.5 mm) so parts fit together after printing.
   cpa: ['Measure a marker''s diameter with a ruler, then calipers.', Sketch the cap with labelled mm dimensions., Inner diameter = marker diameter + 0.4 mm.]
+  k: ["Engineers measure super carefully, down to the millimetre!", "do: Measure a pencil, an eraser and a phone in millimetres. Write each number on a sketch.", "ask: Why might a hole need to be a tiny bit bigger than the pencil that goes in it?", "That extra space is called tolerance. About half a millimetre helps parts fit after printing!", "do: Measure the same object three times. Are all three numbers the same?"]
   tip: Cheap plastic calipers are worth it. Measuring becomes a game.
   q: ['# A pencil is 7.0 mm wide. With 0.5 mm tolerance, the hole should be how wide? = 7.5 :: 7.0 + 0.5.', '? Why add tolerance? | to save plastic | *so parts fit despite small printing errors | for colour | it''s required by law :: Printed parts vary slightly.', '# 1 cm = how many mm? = 10 :: Metric conversion.']
   r: ['? Calipers measure | weight | *small distances precisely | temperature | time :: Precise length.']
@@ -20,6 +21,7 @@ p:
   tags: [cad, tinkercad, boolean_operations]
   hook: A cookie cutter is just a shape with a hole the same shape inside it. Can you make one in 3D?
   idea: In Tinkercad, **holes** subtract from solids when **grouped** (boolean operations). The **align** tool centres shapes exactly. **Workplanes** let you build on angled faces.
+  k: ["In CAD, you can carve, combine and line things up perfectly!", "do: In Tinkercad, place a cylinder and a smaller \"hole\" cylinder. Select both.", "do: Use the Align tool to centre them exactly. Then group them. What did you make?", "ask: Why is Align better than dragging by eye?", "do: Try a workplane: drop it on a slanted face and build something on it."]
   tip: Make a cookie cutter of his initial and actually use it with play-dough.
   q: ['? Grouping a solid with a hole shape | adds them | *cuts the hole out of the solid | colours them | deletes both :: Subtraction.', '? To centre a hole inside a box precisely, use | eyeballing | *the align tool | zoom | colour :: Exact alignment.', '@ Describe how you''d make a ring in Tinkercad. | Cylinder | Smaller cylinder hole | Align and group']
   r: ['? A workplane lets you | *build on any surface or angle | print faster | measure weight | change colour :: Placement.']
@@ -30,6 +32,7 @@ p:
   int: [inventing]
   hook: Grandma has trouble opening jars. A 3D-printed tool could help — but only if it fits her hands, not yours.
   idea: '**User-centred design** starts by **interviewing** the user, defining their need, sketching several ideas, **prototyping**, and **testing with the user**. The user''s feedback, not your opinion, decides success.'
+  k: ["Great designers ask the user first, not themselves!", "do: Interview someone in your family about a small problem they have. Ask three questions.", "ask: What do they really need? Write it in one sentence.", "do: Sketch three different ideas. Show them to your user and ask which they like and why.", "ask: Did their answer surprise you? Who decides if the design is a success?"]
   tip: A real user (grandparent, sibling) makes this unforgettable. Prepare 3 interview questions.
   q: ['> Order the design steps | Interview the user | Define the need | Sketch ideas | Prototype | Test with the user :: User-centred cycle.', '? The best judge of a design for grandma is | *grandma using it | the designer | the printer | a friend :: The user.', '@ Write three interview questions for a user who wants a better pencil holder. | Open questions | About needs | About problems']
   r: ['? Empathy in design means | *understanding the user''s feelings and needs | making it pretty | making it fast | copying :: User focus.']

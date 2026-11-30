@@ -10,6 +10,7 @@ p:
   int: [sports, animals]
   hook: A coach tracks every player's goals for a season on paper. Then she loses the paper. Was there a better way?
   idea: A **spreadsheet** is a grid of **cells** named by column letter and row number (B3). Each **row** is a record (one player); each **column** is a field (name, goals, games). Sorting and filtering find answers fast.
+  k: ["A spreadsheet is a giant grid where every box has an address!", "do: Open a spreadsheet. Click on cell B3. What letter and number name it?", "do: Type a table: player names in column A, goals in column B, games in column C.", "ask: What does each row hold? What does each column hold?", "do: Sort by goals, biggest first. Who scored the most?"]
   tip: Make a spreadsheet of something he cares about — Pokémon stats, LEGO sets, books read.
   q: ['? Cell C4 is in | row C, column 4 | *column C, row 4 | the 4th sheet | nowhere :: Letter = column, number = row.', '? In a table of pets, each row is | *one pet | one fact type | the title | a chart :: A record.', '? Sorting by ''goals'' largest first shows | *the top scorer at the top | the alphabet | nothing | the oldest player :: Sort order.']
   r: ['? A column holds | *one type of information for every record | one person | a chart | a formula only :: A field.']
@@ -19,6 +20,7 @@ p:
   tags: [data, formulas, spreadsheets]
   hook: Change one number and every total updates instantly. Spreadsheets are calculators that never forget the rules.
   idea: 'A **formula** starts with `=`: `=B2+C2`, `=SUM(B2:B10)`, `=AVERAGE(B2:B10)`. Formulas refer to **cells**, so when data changes, results update automatically.'
+  k: ["Spreadsheets can do maths for you, and update automatically!", "do: In a cell, type =B2+C2 and press Enter. What happened?", "do: Now type =SUM(B2:B6) to add up a whole column.", "ask: Change one of the numbers. What happened to your total?", "Formulas use cell addresses, so the answer changes when the data changes!", "do: Try =AVERAGE(B2:B6). What does it tell you?"]
   tip: Have him change a number and watch the total change. That's the 'aha'.
   q: ['? Which adds cells A1 to A5? | SUM A1 A5 | *=SUM(A1:A5) | A1+A5 | =A1-A5 :: Range with SUM.', '# A1 = 4, A2 = 6, A3 = 8. =AVERAGE(A1:A3) gives? = 6 :: (4 + 6 + 8) ÷ 3.', '? Why use cell references instead of typing numbers? | *Results update when data changes | it''s prettier | it''s slower | no reason :: Live calculations.']
   r: ['# =B1*3 when B1 = 7 gives? = 21 :: 7 × 3.']
@@ -29,10 +31,25 @@ p:
   int: [data]
   hook: Two charts show the same data. One makes sales look like a rocket; the other looks flat. How?
   idea: 'Choose the right chart: **bar** to compare, **line** for change over time, **pie** for parts of a whole. Watch for tricks: a **y-axis not starting at zero** exaggerates differences.'
+  k: ["Charts can tell the truth or play tricks. Let's learn both!", "ask: Which chart is best for comparing favourite fruits? For showing temperature over a week?", "do: Make a bar chart from your spreadsheet data.", "do: Now change the y-axis so it starts at 50 instead of 0. Look again.", "ask: Do the differences look bigger now? Did the numbers change? Why might someone do that?"]
   tip: Find a misleading chart in an advert and discuss it together.
   q: ['? Best chart for daily temperature over a month | pie | *line | bar of names | none :: Change over time.', '? A bar chart''s y-axis starts at 90 instead of 0. Differences look | *bigger than they are | smaller | correct | invisible :: Truncated axis.', '@ Why should charts be honest? | Readers make decisions | Trust | Fair comparisons']
   r: ['? A pie chart shows | *parts of a whole | change over time | a map | a code :: Fractions of 100%.']
   id: charts-that-tell-truth
+- t: 'Data Detectives: Patterns & Predictions'
+  id: data-patterns-predictions
+  d: 4
+  m: 15
+  tags: [data, patterns, prediction, cause_effect, spreadsheets]
+  int: [sports, nature]
+  hook: Your family's electricity bill is higher in some months. Is it random, or is there a pattern you could use to predict next month?
+  idea: 'Data becomes useful when you find **patterns**. Steps: (1) **Collect** data the same way every time. (2) **Organise** it in a spreadsheet. (3) **Chart** it. (4) Look for **trends** (going up, down, repeating) and **outliers** (odd values). (5) Make a **prediction** and **test** it. Be careful: two things changing together doesn''t always mean one **causes** the other. Ice cream sales and sunburns both rise in summer, but ice cream doesn''t cause sunburn: the **sun** causes both.'
+  k: [Data can help you predict the future. Let's be data detectives!, 'do: Record something every day for a week: minutes of reading, the temperature, or steps walked. Put it in a spreadsheet.', 'do: Make a line chart of your data.', 'ask: Do you see a pattern? Is anything going up, going down, or repeating?', 'ask: Use your pattern to predict tomorrow''s number. Then check it tomorrow!', 'ask: Ice cream sales and sunburns both go up in summer. Does ice cream cause sunburn? What does?']
+  cpa: [Track one daily measure for a week in a spreadsheet; chart it., Circle trends and outliers on the chart., Pattern → prediction → test. Together ≠ cause.]
+  tip: The correlation-is-not-causation idea is the gem here. CSTA 1B-DA-07.
+  pre: [charts-that-tell-truth, formulas-do-math]
+  q: ['? A line chart goes up every week. That''s a… | *Trend | Outlier | Formula :: Steady change.', '? One day''s value is far from all the others. That''s an… | *Outlier | Average :: An odd one out. ;; Does it fit the pattern?', '? Ice cream sales and swimming both go up in summer. What''s the best explanation? | Ice cream makes people swim | *Hot weather causes both | Swimming makes people hungry for ice cream only :: A shared cause.', '> Order the data detective''s steps. | Collect data | Organise it in a spreadsheet | Chart it | Find a pattern | Predict and test :: Collect to predict.', '@ Describe a pattern you found in your own data and the prediction you made. | Describes the data | Names a pattern | Makes and checks a prediction']
+  r: ['? A prediction from data should be… | *Tested against new data | Believed without checking :: Test it.']
 o:
 - t: The Family Data Detective
   set: Open a spreadsheet app. Collect a week of data — minutes of reading per family member per day.

@@ -9,6 +9,7 @@ p:
   tags: [privacy, security, passwords]
   hook: Would you tell a stranger your address and when your family is on vacation? Online, people do it by accident every day.
   idea: '**Personal information** (full name, address, school, birthday, photos with location) should stay private. Strong **passwords** are long passphrases (`purple-tiger-eats-37-tacos`) and never shared except with parents.'
+  k: ["Some information is like your house key. Keep it private!", "ask: Which of these should you never share online: your favourite colour, your address, your school, your pet's name?", "do: Make a strong passphrase from four random words and a number, like purple-tiger-eats-37-tacos.", "ask: Why is a long passphrase harder to guess than \"1234\"?", "Never share passwords, except with your parents."]
   tip: Make a family rule list together and post it near the computer.
   q: ['? Which is the strongest password? | 1234 | password | *blue-river-jumps-82-moons | his name :: Long and unusual.', '~ Sort | Private: home address, school name, password / OK to share: favourite colour, a drawing without your name :: Protect identifying info.', '? A game asks for your home address to win a prize. You | *ask a parent first | type it in | share a friend''s | ignore all rules :: Check with an adult.']
   r: ['? You may share your password with | your best friend | *a parent | anyone nice | a game :: Parents only.']
@@ -18,10 +19,25 @@ p:
   tags: [media_literacy, fact_checking, sources]
   hook: '"Scientists discover a dog that can speak French!" The website looks real. How can you tell if it''s true?'
   idea: 'Check: **Who** made it? **When**? Do other **reliable sources** say the same (lateral reading)? Is it trying to make you feel strongly or **sell** something? Photos can be edited or AI-generated.'
+  k: ["Not everything online is true. Let's learn to check!", "do: Find a surprising \"fact\" online with your grown-up.", "ask: Who made this? When? Are they trying to sell something or make you feel strongly?", "do: Open a new tab and search for the same fact on two trusted sites. Do they agree?", "That's called lateral reading. Fact-checkers do it all the time!"]
   tip: Play 'real or fake headline' with a mix of true weird news and invented ones.
   q: ['? Lateral reading means | reading sideways | *checking what other sources say about a claim | reading only the headline | reading fast :: Open new tabs to verify.', '? A red flag for a fake story is | it has sources | *it makes you angry or shocked and has no author | it''s from a museum | it''s old :: Emotional, anonymous.', '@ How would you check if a viral animal photo is real? | Search other sources | Check the creator | Look for editing or AI signs']
   r: ['? Reliable sources usually show | *an author, a date and evidence | only pictures | no names | ads :: Transparency.']
   id: fact-checking-online
+- t: Credit, Copyright & Remixing
+  id: credit-copyright-remix
+  d: 3
+  m: 13
+  tags: [copyright, creative_commons, attribution, digital_citizenship, remix]
+  int: [art, music, games]
+  hook: You found a great song for your Scratch game. Can you just use it? What if someone used your drawing in their game without asking?
+  idea: 'When someone creates something (a drawing, song, photo, story, program), they **own** it: that''s **copyright**. To use their work, you need **permission**. Some creators share with a **Creative Commons** licence that says how you may use it, usually as long as you **give credit** (attribution: name the creator and where you found it). **Public domain** works (very old ones, or ones given away) are free for anyone. On Scratch, **remixing** is allowed, but you must give **credit** and add something **new**. Taking credit for someone else''s work is never OK.'
+  k: ['Creators deserve credit for their work, and that includes you! Let''s learn the rules.', 'ask: If someone put your drawing in their game and said they made it, how would you feel?', 'Creators own what they make. That''s called copyright. To use it, you need permission.', 'do: Find a free-to-use image or sound with a Creative Commons licence. Write a credit: title, creator, where you found it.', 'ask: On Scratch, remixing is allowed. What two things must you do when you remix?', 'do: Add a "Credits" section to your next Scratch project''s notes.']
+  cpa: [Write credits for three images or sounds used in a project., 'Sort examples: OK to use | needs permission | give credit.', Creator + title + source = credit.]
+  tip: Show the Scratch remix tree on a popular project. CSTA 1B-IC-21 asks students to use public domain or Creative Commons media and give credit.
+  pre: [privacy-passwords]
+  q: ['? Who owns a drawing you made yourself? | *You do | Whoever finds it online | Nobody :: Creators own their work.', '? What does "give credit" mean? | *Name the creator and where you found it | Pay with a credit card | Say you made it :: Attribution. ;; Who should be named?', '? You remix someone''s Scratch game. What should you do? | Pretend it''s all yours | *Credit the original and add something new | Delete their name :: Remix with credit.', '? Which is free for anyone to use? | A brand-new pop song | *A public domain work | A friend''s secret story :: Public domain.', '@ Explain how you would use a picture from the internet in a school project the right way. | Checks the licence or asks permission | Gives credit | Doesn''t claim it as their own']
+  r: ['? Copyright protects… | *Creators'' work | Computer viruses :: Ownership of creations.']
 - t: How AI Learns
   d: 4
   tags: [ai, machine_learning, bias]
@@ -29,6 +45,7 @@ p:
   hook: An AI can recognise cats in photos without anyone writing 'cat rules'. How did it learn?
   idea: '**Machine learning** finds patterns in lots of **examples** (training data). If the examples are limited or **biased**, the AI makes mistakes. AI predicts; it doesn''t ''know'' things like people do, so we should check its answers.'
   cpa: [Sort 20 picture cards into 'cat' and 'not cat' and write the rule you used., Draw training data → model → prediction., Biased data → biased predictions.]
+  k: ["AI learns from examples, a bit like you, but also very differently!", "do: Show your grown-up 5 pictures of cats and 5 of dogs. Then show a new picture. Can they guess?", "ask: What patterns helped them decide?", "AI learns patterns from lots of examples, called training data.", "ask: If an AI only saw pictures of brown dogs, what mistake might it make with a white dog?", "Always check AI answers. AI predicts, but it doesn't really know things like people do!"]
   tip: Try Teachable Machine (free, in the browser) to train a model on hand gestures.
   q: ['? An AI trained only on photos of orange cats might | *fail to recognise black cats | recognise every cat | become a cat | refuse to work :: Limited training data.', '? Training data is | *the examples an AI learns from | the computer''s battery | the screen | a password :: Examples.', '@ Why should you double-check an AI''s answer? | It can be wrong | It predicts from patterns | Data may be biased']
   r: ['? Bias in AI often comes from | *unbalanced training data | the keyboard | colours | electricity :: Data shapes predictions.']

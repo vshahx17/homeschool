@@ -4,23 +4,27 @@ qtr: 1
 idea: Variables let programs remember. Conditions and loops let them decide and repeat. Together they make games that respond.
 std: ['CSTA: 1B-AP-09 Variables to store and modify data', 'CSTA: 1B-AP-10 Programs with sequences, events, loops and conditionals', 'Cambridge Primary Computing: Stage 4 Programming', 'ISTE: 5c Computational Thinker — break problems into parts']
 p:
-- t: Variables Keep Score
-  d: 2
-  tags: [coding, variables, scratch]
-  int: [games]
-  hook: Every video game remembers your score, lives and level. Where does it keep them?
-  idea: 'A **variable** is a labelled box that stores a value. In Scratch: `set score to 0`, `change score by 1`. Variables can store numbers or words, and the program can check them later.'
-  cpa: [Use labelled cups with counters to 'store' score and lives., Draw a variable box diagram as the game runs., 'Scratch: when flag clicked → set score to 0; when touching coin → change score by 1.']
-  tip: Pair-program. He drives the mouse; you ask 'what's in the score box right now?'
-  q: ['# score starts at 0. It changes by 1 five times, then by −2 once. Final score? = 3 :: 5 − 2.', '? Why set score to 0 when the flag is clicked? | *So each game starts fresh | to make it faster | it''s decoration | to end the game :: Reset the variable.', '? A variable is like | *a labelled box holding a value | a loop | a sprite | a sound :: Stored data.']
-  r: ['# lives = 3. You touch 2 enemies (−1 each). Lives? = 1 :: 3 − 2.']
-  id: variables-keep-score
+- t: Variables That Change Everything
+  id: variables-timers-input
+  d: 3
+  m: 15
+  tags: [variables, user_input, timers, block_coding]
+  int: [games, puzzles]
+  hook: In Grade 2 your game kept score. Now let's make a game with a countdown clock, lives that run out, and a player who types their own name in!
+  idea: 'Programs can use **many variables** at once: `score`, `lives`, `timer`, `speed`. Variables can be **calculated**: `change speed by 1` every time you score makes the game **harder** as you go. A **countdown timer**: `set timer to 30`, then `repeat until timer = 0: wait 1 second, change timer by -1`. Programs can ask the user for **input**: `ask "What''s your name?" and wait`, then the answer is stored in `answer` and can be saved in a variable like `player`. Good variable **names** say what they hold.'
+  k: ['Your Grade 2 game kept score. Let''s give your new game a clock, lives and a player name!', 'do: In Scratch, make three variables: score, lives and timer. Set them at the green flag: 0, 3 and 30.', 'do: Build a countdown: repeat until timer = 0, wait 1 second, change timer by -1.', 'ask: How will the game know when to end? What should happen when lives reach 0?', 'do: Add "ask What''s your name? and wait", then say "Good luck," joined with the answer.', 'ask: How could you make the game get faster each time you score?']
+  cpa: ['Build a 30-second catch game with score, lives and a timer.', 'Variable table: name | starts at | changes when.', 'Variables can be set, changed, compared and calculated.']
+  tip: 'Builds on Grade 2 ''Variables: Make a Game That Keeps Score''. Ask him to fill in the variable table before coding. CSTA 1B-AP-09.'
+  pre: ['digital:variables-games']
+  q: ['? A timer starts at 30 and changes by -1 every second. How long until it reaches 0? | *30 seconds | 1 second | 60 seconds :: 30 steps of 1. ;; How many times does it subtract 1?', '# Score starts at 0. You catch 4 stars (+1 each) and hit 1 bomb (-2). What is the score? = 2 :: 4 − 2 = 2.', '? Where does Scratch store what a user types after an "ask" block? | *In the "answer" block | In the score | Nowhere :: answer holds the input.', '? Which is the best variable name for how many lives are left? | x | *lives | thing :: Names should say what they hold.', '@ Describe a game that uses three variables and say what each one does. | Names three variables | Explains how each changes | Explains how the game ends']
+  r: ['? A variable''s value can… | *Change while the program runs | Never change :: That''s why it''s called a variable.']
 - t: If, Else & Comparisons
   d: 3
   tags: [coding, conditionals, boolean]
   int: [games, robots]
   hook: '"If the score is more than 10, you win! Else, keep playing." Programs make decisions just like you do.'
   idea: '**Conditionals** test something true or false: `if score > 10 then say ''You win!'' else …`. Comparisons use `>`, `<`, `=`. Combine tests with **and** / **or**.'
+  k: ["Programs can make choices, just like you do!", "ask: If it's raining, you take an umbrella. Else, what do you take?", "do: In Scratch, make a variable called score. Add: if score > 10 then say \"You win!\" else say \"Keep going!\"", "do: Change score to 5, then to 15. Run it each time.", "ask: What's the difference between > and <? Which one did you use?", "do: Add \"and\": if score > 10 and lives > 0. When does the player win now?"]
   tip: Play 'human if/else' — give rules like 'if I clap, jump; else sit'.
   q: ['? if (temperature > 30) say ''Hot'' else say ''Nice''. Temperature is 25. What''s said? | Hot | *Nice | nothing | both :: 25 is not > 30.', '? Which is true when score = 10 and lives = 0? | score > 10 | *score = 10 and lives < 1 | lives > 0 | score < 5 or lives = 3 :: Both parts are true.', '@ Write an if/else rule for a robot crossing the street. | Condition | Action if true | Action if false']
   r: ['? ''or'' is true when | both parts are false | *at least one part is true | both must be true | never :: Either works.']
@@ -32,10 +36,25 @@ p:
   hook: Drawing a square takes 8 blocks. Drawing a 100-sided shape would take 200 — unless you use a loop.
   idea: 'A **repeat** loop runs blocks a set number of times. To draw any regular polygon: `repeat N: move 50, turn 360/N`. **Nested loops** (loops inside loops) make patterns of patterns.'
   cpa: ['Walk a square on the floor: forward 4 steps, turn right — 4 times.', 'Draw the shapes made by repeat 3, 5, 6.', Turn angle = 360 ÷ number of sides.]
+  k: ["Loops can draw amazing shapes with only a few blocks!", "do: With the Pen extension, write: repeat 4, move 50, turn 90. What shape is it?", "ask: How could you draw a triangle? How many times should it repeat? How far should it turn?", "For any shape: repeat N, turn 360 divided by N.", "do: Put your shape loop inside another loop that turns a little each time. What pattern appears?", "ask: A loop inside a loop is called a nested loop. How many times does the inside part run?"]
   tip: The 360 ÷ N discovery is pure math-coding magic. Let him find it.
   q: ['# To draw a hexagon with repeat 6, turn by how many degrees? = 60 :: 360 ÷ 6.', '# A loop ''repeat 4: repeat 3: move'' moves how many times total? = 12 :: Nested: 4 × 3.', '? Why use a loop? | *To avoid repeating the same blocks | to make bugs | to slow down | to add colour :: Shorter, clearer code.']
   r: ['# Turn angle for a pentagon? = 72 :: 360 ÷ 5.']
   id: loops-that-count
+- t: Make Your Own Block (Functions)
+  id: make-your-own-block
+  d: 4
+  m: 15
+  tags: [functions, procedures, decomposition, abstraction, block_coding]
+  int: [art, games]
+  hook: You need to draw 10 houses in your Scratch city. Copying the same 12 blocks 10 times would be a nightmare. What if you could invent a "draw house" block?
+  idea: 'In Scratch, **My Blocks** let you build your **own block** from a group of others. Write the steps once under `define draw house`, then use `draw house` anywhere, as many times as you like. This is a **function** (or procedure). Functions make programs **shorter**, **easier to read** and **easier to fix** (fix the function once and every house is fixed). Add an **input** to make it flexible: `draw square (size)` can draw big or small squares. Breaking a big job into named blocks is **decomposition** and **abstraction**.'
+  k: [Programmers hate repeating themselves. Let's invent our own block!, 'do: In Scratch with the Pen extension, write the blocks to draw a square: repeat 4, move 50, turn 90.', 'do: Click My Blocks and make a new block called "draw square". Move your square code under "define draw square".', 'ask: Now how many blocks do you need to draw 5 squares in different places?', 'do: Edit your block to have an input called size. Use it in the move block. Draw a tiny square and a giant one!', 'ask: If your square had a bug, how many places would you need to fix it?']
+  cpa: [Make a 'draw square (size)' block and draw a pattern of squares., 'Draw a city plan: which parts become their own blocks?', define once → use many times; inputs make it flexible.]
+  tip: CSTA 1B-AP-11 (decompose) and 1B-AP-10. Grade 4 does the same idea in Python with def.
+  pre: [loops-that-count]
+  q: ['? Why make your own block? | *Write steps once and reuse them many times | To make the program longer | Because Scratch requires it :: Reuse. ;; How many times do you write the steps?', '? Your "draw house" block has a bug. How many places must you fix it? | *One, inside the define block | Everywhere you used it :: Fix once.', '? What does an input like (size) do? | *Lets the same block do slightly different jobs | Deletes the block | Changes the sprite''s costume :: Flexible functions.', '? Breaking a big program into named blocks is called… | *Decomposition | Spelling :: Break it down.', '@ Plan the custom blocks you''d need to draw a city. | Names at least two custom blocks | Says what each does | Mentions an input such as size']
+  r: ['? A custom block is a kind of… | *Function | Variable :: A reusable set of steps.']
 - t: Debugging Like a Detective
   d: 4
   x: 1
@@ -43,6 +62,7 @@ p:
   int: [mystery]
   hook: Your game character walks through walls. Something in the code is wrong. Where do you even start?
   idea: '**Debugging** strategy: reproduce the bug, read the code step by step, add `say` blocks to show variable values, change **one thing** at a time, and test again. Most bugs are in the order of blocks or a wrong comparison.'
+  k: ["Every coder makes bugs. Great coders are great bug detectives!", "do: Your grown-up hides one bug in a small Scratch program. Run it. What goes wrong?", "ask: Can you make the bug happen again on purpose?", "do: Read the code one block at a time. Add a \"say\" block to show what a variable is holding.", "ask: Where exactly did the program do something different from what you expected?", "Change only one thing, then test again. That's how detectives work!"]
   tip: Plant a bug in a working project and let him hunt for it.
   q: ['? First step in debugging | change everything | *make the bug happen reliably | delete the project | ask someone else :: Reproduce it.', '? Code: if score > 10 say ''win''. He scores exactly 10 and nothing happens. The fix: | *use score > 9 or score ≥ 10 | delete the if | add a loop | change the colour :: Off-by-one.', '@ Explain why changing one thing at a time matters. | Know which change fixed it | Avoid new bugs | Like a fair test']
   r: ['? Showing a variable''s value on screen helps | *see what the program is really doing | decorate | speed up | nothing :: Visibility.']
